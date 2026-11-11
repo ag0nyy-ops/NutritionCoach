@@ -10,7 +10,7 @@ struct CaloriesDetailScreen: View {
     @Query(sort: \DailyTarget.effectiveFrom) private var targets: [DailyTarget]
     @State private var range = WeightRange.month
 
-    private let ranges: [WeightRange] = [.week, .month, .threeMonths, .sixMonths, .year]
+    private let ranges = WeightRange.allCases          // the same six segments as every other detail page
     private var cal: Calendar { .current }
 
     struct Bucket: Identifiable { let id: Date; let kcal: Double }
@@ -19,11 +19,12 @@ struct CaloriesDetailScreen: View {
     private var daily: [Date: Double] {
         Dictionary(grouping: entries, by: \.day).mapValues { $0.reduce(0) { $0 + $1.nutrition.kcal } }.filter { $0.value > 0 }
     }
+    private var weekly: Bool { range == .sixMonths || range == .year || range == .all }
     private var buckets: [Bucket] {
         let end = cal.startOfDay(for: .now)
-        let start = cal.date(byAdding: .day, value: -((range.days ?? 30) - 1), to: end)!
+        let start = range.days.map { cal.date(byAdding: .day, value: -($0 - 1), to: end)! } ?? (daily.keys.min() ?? end)
         let days = daily.filter { $0.key >= start && $0.key <= end }
-        guard range == .sixMonths || range == .year else { return days.map { Bucket(id: $0.key, kcal: $0.value) }.sorted { $0.id < $1.id } }
+        guard weekly else { return days.map { Bucket(id: $0.key, kcal: $0.value) }.sorted { $0.id < $1.id } }
         let weeks = Dictionary(grouping: days) { cal.dateInterval(of: .weekOfYear, for: $0.key)?.start ?? $0.key }
         return weeks.map { Bucket(id: $0.key, kcal: $0.value.reduce(0) { $0 + $1.value } / Double($0.value.count)) }.sorted { $0.id < $1.id }
     }
@@ -42,7 +43,7 @@ struct CaloriesDetailScreen: View {
             } else {
                 Section {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(range == .sixMonths || range == .year ? "WEEKLY AVERAGE" : "DAILY AVERAGE").font(.footnote.weight(.semibold)).foregroundStyle(.secondary)
+                        Text(weekly ? "WEEKLY AVERAGE" : "DAILY AVERAGE").font(.footnote.weight(.semibold)).foregroundStyle(.secondary)
                         HStack(alignment: .firstTextBaseline, spacing: 4) {
                             Text(NumFmt.grouped(average ?? 0)).font(.largeTitle.weight(.bold)).foregroundStyle(.green)
                             Text("kcal").font(.headline).foregroundStyle(.secondary)
@@ -63,7 +64,7 @@ struct CaloriesDetailScreen: View {
     private var chart: some View {
         Chart {
             ForEach(buckets) { b in
-                BarMark(x: .value("Date", b.id, unit: range == .sixMonths || range == .year ? .weekOfYear : .day), y: .value("kcal", b.kcal)).foregroundStyle(.green.gradient)
+                BarMark(x: .value("Date", b.id, unit: weekly ? .weekOfYear : .day), y: .value("kcal", b.kcal)).foregroundStyle(.green.gradient)
             }
             if let target { RuleMark(y: .value("Target", target)).foregroundStyle(.secondary).lineStyle(StrokeStyle(lineWidth: 1, dash: [4, 3]))
                 .annotation(position: .top, alignment: .trailing) { Text("Target").font(.caption2).foregroundStyle(.secondary) } }

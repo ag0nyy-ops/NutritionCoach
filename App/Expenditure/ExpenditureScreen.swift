@@ -11,11 +11,11 @@ struct ExpenditureScreen: View {
     @Query(sort: \LogEntry.timestamp) private var entries: [LogEntry]
     @Query private var statuses: [DayStatus]
     @AppStorage(SettingsKey.healthEnabled, store: SharedStore.defaults) private var healthOn = false
-    @State private var range = 1
+    @State private var range = 1          // M
     @State private var watch: DayActivity?
     @State private var showSettings = false
     private var model = ExpenditureModel.shared
-    private let ranges = [("M", 4), ("3M", 13), ("6M", 26), ("Y", 52)]
+    private let ranges = [("W", 2), ("M", 4), ("3M", 13), ("6M", 26), ("Y", 52), ("All", 1000)]     // weekly blocks; the same six segments as every other detail page
 
     private var snap: ExpenditureSnapshot { model.snapshot }
     private var unit: WeightUnit { snap.unit }
@@ -70,7 +70,7 @@ struct ExpenditureScreen: View {
                 ExpenditureChart(weeks: weeks)
                 HStack(spacing: 14) {
                     Label("Expenditure", systemImage: "circle.fill").foregroundStyle(.orange, .secondary)
-                    Label("Intake, weekly average", systemImage: "square.fill").foregroundStyle(Color(.systemGray3), .secondary)
+                    Label("Intake, weekly average", systemImage: "circle.dotted").foregroundStyle(Color(.systemGray), .secondary)
                 }
                 .font(.footnote).foregroundStyle(.secondary).labelStyle(LegendLabelStyle())
             } else {
@@ -103,7 +103,9 @@ struct ExpenditureScreen: View {
         let stored = r.storedKcalPerDay ?? 0
         return Section {
             LabeledContent("Average Intake", value: "\(ExpenditureText.kcal(r.avgIntake ?? 0)) kcal")
-            LabeledContent("Weight Change") { Text("\(ExpenditureText.trendRate(r, unit) ?? "—") ≈ \(Fmt.signed(-stored, digits: 0)) kcal/day") }
+            LabeledContent("Weight Change") {
+                Text("\(ExpenditureText.trendRate(r, unit) ?? "—") · \(NumFmt.grouped(abs(stored))) kcal/day \(stored < 0 ? "from stores" : "stored")")
+            }
             LabeledContent("Energy per \(unit.rawValue)") { densityText(r) }
             LabeledContent("Raw Estimate", value: "\(ExpenditureText.kcal(r.raw ?? 0)) kcal")
             if r.blendWeight < 1, let s = r.seed {
@@ -195,23 +197,23 @@ private struct ExpenditureChart: View {
 
     private var bounds: (lo: Double, hi: Double) {
         let vals = weeks.flatMap { [$0.expenditure] + ($0.intake.map { [$0] } ?? []) }
-        let lo = floor(((vals.min() ?? 2000) - 250) / 250) * 250, hi = ceil(((vals.max() ?? 3000) + 100) / 250) * 250
-        return (lo, max(hi, lo + 500))
+        let lo = floor(((vals.min() ?? 2000) - 150) / 500) * 500, hi = ceil(((vals.max() ?? 3000) + 100) / 500) * 500
+        return (lo, max(hi, lo + 1000))
     }
 
     var body: some View {
         let b = bounds
-        let tick = max(250, ceil((b.hi - b.lo) / 3 / 250) * 250)
+        let tick = max(500, ceil((b.hi - b.lo) / 3 / 500) * 500)        // even steps, so "2.0k, 2.5k, 3.0k" never reads as uneven
         let barWidth: CGFloat = weeks.count <= 6 ? 22 : (weeks.count <= 14 ? 16 : (weeks.count <= 28 ? 8 : 4))
         Chart {
-            ForEach(weeks, id: \.endDay) { w in
-                if let intake = w.intake {
-                    BarMark(x: .value("Week ending", w.endDay, unit: .day), yStart: .value("Floor", b.lo), yEnd: .value("Intake", intake), width: .fixed(barWidth))
-                        .foregroundStyle(Color(.systemGray3)).cornerRadius(5)
-                }
+            // intake is a line on the same kcal axis (bars would need a zero baseline, and a cut-off axis made them float and collide with the labels)
+            ForEach(weeks.filter { $0.intake != nil }, id: \.endDay) { w in
+                LineMark(x: .value("Week ending", w.endDay, unit: .day), y: .value("Intake", w.intake ?? 0), series: .value("Series", "Intake"))
+                    .foregroundStyle(Color(.systemGray)).lineStyle(StrokeStyle(lineWidth: 2, lineCap: .round, dash: [5, 4])).interpolationMethod(.monotone)
+                PointMark(x: .value("Week ending", w.endDay, unit: .day), y: .value("Intake", w.intake ?? 0)).foregroundStyle(Color(.systemGray)).symbolSize(weeks.count > 14 ? 10 : 26)
             }
             ForEach(weeks, id: \.endDay) { w in
-                LineMark(x: .value("Week ending", w.endDay, unit: .day), y: .value("Expenditure", w.expenditure))
+                LineMark(x: .value("Week ending", w.endDay, unit: .day), y: .value("Expenditure", w.expenditure), series: .value("Series", "Expenditure"))
                     .foregroundStyle(.orange).lineStyle(StrokeStyle(lineWidth: 3.2, lineCap: .round, lineJoin: .round)).interpolationMethod(.monotone)
                 PointMark(x: .value("Week ending", w.endDay, unit: .day), y: .value("Expenditure", w.expenditure)).foregroundStyle(.orange).symbolSize(weeks.count > 14 ? 14 : 42)
             }

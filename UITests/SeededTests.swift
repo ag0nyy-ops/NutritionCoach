@@ -15,6 +15,20 @@ final class SeededTests: AppTestCase {
         XCTAssertTrue(wait(app.buttons["Accept New Targets"], 8).exists, "the proposal should be pending again")
     }
 
+    func testRingsCardOpensTheDetailScreenWithDayAndWeek() {
+        launch(seeds)
+        let card = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Calories, '")).firstMatch
+        wait(card, 15, "the rings card should be one button starting with Calories")
+        XCTAssertTrue(card.label.contains("Carbs") && card.label.contains("Protein") && card.label.contains("Fat"), card.label)
+        card.tap()
+        XCTAssertTrue(wait(app.navigationBars["Calories"], 8).exists)
+        XCTAssertTrue(wait(any("By Meal"), 5).exists, "Day shows the breakdown by meal")
+        app.buttons["Week"].tap()
+        XCTAssertTrue(wait(any("Last 7 Days"), 5, "Week shows the 7-day chart").exists)
+        app.buttons["Protein"].firstMatch.tap()
+        XCTAssertTrue(wait(app.navigationBars["Protein"], 5).exists)
+    }
+
     /// The Daily Targets "Calories" row (scrolling to it if needed) contains `value`.
     func waitForTargetCalories(_ value: String) -> Bool {
         let row = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'Calories'")).firstMatch

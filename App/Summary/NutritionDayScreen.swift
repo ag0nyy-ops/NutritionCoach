@@ -18,7 +18,7 @@ struct NutritionDayScreen: View {
         let eaten = entries.totals, target = targets.current(on: day)
         List {
             Section {
-                CaloriesCard(eaten: eaten, target: target).listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
+                RingsCard(eaten: eaten, target: target).listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
             }
             Section("Meals") {
                 ForEach(Meal.allCases, id: \.self) { m in

@@ -4,7 +4,7 @@ import NutritionCore
 import NutritionModels
 
 /// Where a Summary card goes. Every card pushes a detail page (tab bar hidden, like Apple Health); none jumps to a tab.
-enum SummaryRoute: Hashable { case weight, calories, macros, energy, activity, bodyFat, leanMass
+enum SummaryRoute: Hashable { case weight, calories, protein, carbs, fat, macros, energy, activity, bodyFat, leanMass
     #if DEBUG
     case expenditureDebug
     #endif
@@ -40,6 +40,14 @@ struct SummaryView: View {
 
     private var today: Date { Calendar.current.startOfDay(for: .now) }
     private var todays: [LogEntry] { allEntries.filter { $0.day == today } }
+    /// What the rings show. Debug flags `-ringsDemo` / `-ringsOver` display made-up totals (display only, nothing is written) to check the card on a device.
+    private var ringTotals: Nutrition {
+        #if DEBUG
+        if UserDefaults.standard.bool(forKey: "ringsDemo") { return Nutrition(kcal: 1482, protein: 128, carbs: 136, fat: 38) }
+        if UserDefaults.standard.bool(forKey: "ringsOver") { return Nutrition(kcal: 2816, protein: 243, carbs: 259, fat: 72) }
+        #endif
+        return todays.totals
+    }
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -47,15 +55,10 @@ struct SummaryView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     AggressiveBannerHost()
-                    if activeGoals.isEmpty && !onboardingDone { setupCard }
                     sectionHeader("Today", trailing: ("Food", { router.tab = .food }))
-                    #if DEBUG
-                    if let v = UserDefaults.standard.string(forKey: "summaryRings"), let style = RingStyleMock(rawValue: v) {
-                        RingCardMock(style: style, eaten: todays.totals, target: targets.current(on: today))      // mock for choosing a style
-                    } else { classicTodayCards }
-                    #else
-                    classicTodayCards
-                    #endif
+                    RingsCard(eaten: ringTotals, target: targets.current(on: today), onOpen: { path.append($0.route) }, onLog: { router.presentAdd() })
+                        .matchedTransitionSource(id: SummaryRoute.calories, in: zoom)
+                    if activeGoals.isEmpty && !onboardingDone { setupCard }          // below the rings, not the first thing on the screen
 
                     sectionHeader("Trends")
                     weightCard
@@ -84,7 +87,10 @@ struct SummaryView: View {
             .navigationDestination(for: SummaryRoute.self) { route in
                 Group { switch route {
                 case .weight: WeightDetailScreen()
-                case .calories: CaloriesDetailScreen()
+                case .calories: NutritionRingsDetailScreen(metric: .calories)
+                case .protein: NutritionRingsDetailScreen(metric: .protein)
+                case .carbs: NutritionRingsDetailScreen(metric: .carbs)
+                case .fat: NutritionRingsDetailScreen(metric: .fat)
                 case .macros: NutritionDayScreen(day: today)
                 case .energy: ExpenditureScreen()
                 case .activity: ActivityDetailScreen(kind: .steps)
@@ -94,7 +100,7 @@ struct SummaryView: View {
                 case .expenditureDebug: ExpenditureDebugView()
                 #endif
                 } }
-                .navigationTransition(.zoom(sourceID: route, in: zoom))
+                .modifier(ZoomIfSource(route: route, zoom: zoom))
             }
             .sheet(isPresented: $showSettings, onDismiss: { Task { await expenditure.refresh(context) } }) { SettingsView() }
             .confirmationDialog("Add", isPresented: $showAddChoices, titleVisibility: .hidden) {
@@ -127,11 +133,6 @@ struct SummaryView: View {
             .controlSize(.large)
         }
         .foodCard()
-    }
-
-    @ViewBuilder private var classicTodayCards: some View {
-        NavigationLink(value: SummaryRoute.calories) { CaloriesCard(eaten: todays.totals, target: targets.current(on: today)) }.matchedTransitionSource(id: SummaryRoute.calories, in: zoom)
-        NavigationLink(value: SummaryRoute.macros) { MacrosCard(eaten: todays.totals, target: targets.current(on: today)) }.matchedTransitionSource(id: SummaryRoute.macros, in: zoom)
     }
 
     private func sectionHeader(_ title: String, trailing: (String, () -> Void)? = nil) -> some View {
@@ -298,63 +299,12 @@ struct SummaryCard<Content: View>: View {
     }
 }
 
-// MARK: today cards
-
-struct CaloriesCard: View {
-    let eaten: Nutrition
-    let target: DailyTarget?
-
-    var body: some View {
-        SummaryCard(title: "Calories", symbol: "fork.knife", tint: .green, trailing: nil) {
-            VStack(alignment: .leading, spacing: 10) {
-                HStack(alignment: .firstTextBaseline) {
-                    BigValue(value: NumFmt.grouped(eaten.kcal), unit: "kcal eaten", size: 34)
-                    Spacer()
-                    if let t = target {
-                        let left = t.kcal - eaten.kcal
-                        VStack(alignment: .trailing, spacing: 0) {
-                            Text("\(NumFmt.grouped(abs(left)))").font(.system(.title3, weight: .semibold)).foregroundStyle(left < 0 ? Color.red : Color.green).monospacedDigit().rolling(left)
-                            Text(left < 0 ? "over" : "left").font(.caption).foregroundStyle(.secondary)
-                        }
-                    }
-                }
-                if let t = target {
-                    ProgressView(value: min(1, eaten.kcal / max(t.kcal, 1))).tint(.green).animation(.smooth, value: eaten.kcal)
-                    Text("Target \(NumFmt.grouped(t.kcal)) kcal").font(.footnote).foregroundStyle(.secondary)
-                } else {
-                    Text("Set up your plan to see what's left.").font(.footnote).foregroundStyle(.secondary)
-                }
-            }
-        }
-    }
-
-}
-
-struct MacrosCard: View {
-    let eaten: Nutrition
-    let target: DailyTarget?
-
-    var body: some View {
-        SummaryCard(title: "Protein, Carbs & Fat", symbol: "chart.pie.fill", tint: .blue, trailing: nil) {
-            VStack(spacing: 12) {
-                row("Protein", eaten.protein, target?.protein, .protein)
-                row("Carbs", eaten.carbs, target?.carbs, .carbs)
-                row("Fat", eaten.fat, target?.fat, .fat)
-            }
-        }
-    }
-
-    /// A name, "eaten / target g", and a plain progress bar in the macro's colour (native, no ring-chart imitation).
-    private func row(_ name: String, _ v: Double, _ t: Double?, _ color: Color) -> some View {
-        VStack(alignment: .leading, spacing: 5) {
-            HStack(alignment: .firstTextBaseline) {
-                Text(name).font(.subheadline.weight(.semibold))
-                Spacer()
-                (Text(t.map { "\(NumFmt.int(v)) / \(NumFmt.int($0))" } ?? NumFmt.int(v)).font(.system(.body, weight: .semibold)).foregroundStyle(color).monospacedDigit()
-                 + Text(" g").font(.caption).foregroundStyle(.secondary)).rolling(v)
-            }
-            ProgressView(value: min(1, max(0, (t ?? 0) > 0 ? v / (t ?? 1) : 0))).tint(color).animation(.smooth, value: v)
-        }
-        .accessibilityElement(children: .combine)
+/// Only the calories route has a matching source view (the whole rings card); the ring-specific routes push normally.
+private struct ZoomIfSource: ViewModifier {
+    let route: SummaryRoute
+    let zoom: Namespace.ID
+    func body(content: Content) -> some View {
+        if route == .calories || route == .weight || route == .energy || route == .activity || route == .bodyFat || route == .leanMass { content.navigationTransition(.zoom(sourceID: route, in: zoom)) }
+        else { content }
     }
 }

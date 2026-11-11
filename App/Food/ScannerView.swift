@@ -198,6 +198,11 @@ private struct LiveCamera: UIViewControllerRepresentable {
                 d.setCameraLensSmudgeDetectionEnabled(true, detectionInterval: CMTime(seconds: 1, preferredTimescale: 1))
                 d.unlockForConfiguration()
             }
+            ScanLog.line("lens smudge after enabling: enabled=\(d.isCameraLensSmudgeDetectionEnabled) status=\(d.cameraLensSmudgeDetectionStatus.rawValue) (0 off, 1 clean, 2 smudged, 3 unsettled)")
+            Task { @MainActor [weak self] in
+                try? await Task.sleep(for: .seconds(3))
+                if let d = self?.device { ScanLog.line("lens smudge 3 s later: enabled=\(d.isCameraLensSmudgeDetectionEnabled) status=\(d.cameraLensSmudgeDetectionStatus.rawValue)"); self?.readSmudge(d.cameraLensSmudgeDetectionStatus.rawValue) }
+            }
             readSmudge(d.cameraLensSmudgeDetectionStatus.rawValue)
             observers.append(d.observe(\.cameraLensSmudgeDetectionStatus, options: [.new]) { [weak self] d, _ in let raw = d.cameraLensSmudgeDetectionStatus.rawValue; Task { @MainActor in self?.readSmudge(raw) } })
         }
@@ -347,6 +352,7 @@ struct ScannerView: View {
         model.start()
         #if DEBUG
         if let code = UserDefaults.standard.string(forKey: "scanBarcode") { try? await Task.sleep(for: .seconds(1)); found(code) }
+        if UserDefaults.standard.bool(forKey: "scanTorch") { try? await Task.sleep(for: .seconds(2)); torch = true }          // `-scanTorch YES`: torch on without a tap, for a phone test
         if let demo = UserDefaults.standard.string(forKey: "scanDemoLabel") { Task { await ScanDemo.run(demo, model: model) } }
         #endif
         while !Task.isCancelled {

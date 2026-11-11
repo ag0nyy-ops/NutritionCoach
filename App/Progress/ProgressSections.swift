@@ -25,8 +25,8 @@ struct InsightsCard: View {
                 .font(.system(.title3, weight: .semibold))
                 .fixedSize(horizontal: false, vertical: true)
             HStack(alignment: .top, spacing: 8) {
-                stat("Last 7 days", "\(c.last7)", of: "/7")
-                stat("Last 30 days", "\(last30)", of: "/30")
+                stat("Days logged, last 7", "\(c.last7)", of: " of 7")
+                stat("Days logged, last 30", "\(last30)", of: " of 30")
             }
         }
         .padding(.vertical, 4)

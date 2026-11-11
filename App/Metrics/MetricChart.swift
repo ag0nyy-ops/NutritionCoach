@@ -223,7 +223,7 @@ struct MetricChart: View {
                         .padding(.horizontal, 7).padding(.vertical, 3)
                         .background(.thinMaterial, in: Capsule())
                         .padding(4)
-                        .frame(width: f.width, height: f.height, alignment: l.goal == .above ? .topTrailing : .bottomTrailing)
+                        .frame(width: f.width, height: f.height, alignment: l.goal == .above ? .topLeading : .bottomLeading)       // the trend runs corner to corner, so this is the empty corner (trailing is where the projection leaves the plot)
                         .offset(x: f.minX, y: f.minY)
                 } else if l.goal == .line, !l.reachesGoal, let rect = goalLabelRect(l, proxy, f, goal) {
                     Text("Goal").font(.caption2.weight(.semibold)).foregroundStyle(tint)

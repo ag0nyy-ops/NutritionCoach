@@ -16,7 +16,7 @@ struct NutritionCoachApp: App {
         WindowGroup {
             if let container {
                 #if DEBUG
-                if DebugLaunch.flag("widgetGallery") { WidgetGallery().modelContainer(container) } else { RootView().modelContainer(container) }
+                if DebugLaunch.flag("widgetGallery") { NavigationStack { WidgetGallery() }.modelContainer(container) } else { RootView().modelContainer(container) }
                 #else
                 RootView().modelContainer(container)
                 #endif
@@ -57,6 +57,7 @@ struct RootView: View {
         .onAppear { if DebugLaunch.flag("openAddFood") { router.presentAdd() }; DebugLaunch.applyPrefs(); DemoSeed.runIfRequested(context); DemoSeed.seedFoodIfRequested(context); DemoSeed.seedExpenditureIfRequested(context); DemoSeed.seedStrategyIfRequested(context); DebugLaunch.applyGoal(context) }
         #endif
         .task(id: scenePhase) {
+            if scenePhase == .background { WidgetSnapshotWriter.write(context: context) }
             if scenePhase == .active {
                 await HealthSync.run(context: context)
                 await PhaseSync.run(context: context)

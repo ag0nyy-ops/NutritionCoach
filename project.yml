@@ -23,6 +23,7 @@ targets:
     sources:
       - App
       - Widgets/TrendWidgetViews.swift     # also compiled into the app for the DEBUG widget gallery
+      - Widgets/NutritionWidgetViews.swift
     dependencies:
       - target: NutritionWidgets
       - package: NutritionCore
@@ -53,6 +54,7 @@ targets:
       - Widgets
       - App/Common/WeightSeries.swift
       - App/Common/Sparkline.swift
+      - App/Summary/ProgressRings.swift
     dependencies:
       - package: NutritionCore
       - package: NutritionKit

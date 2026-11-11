@@ -30,6 +30,10 @@ enum RingMotion {
     static let maxLaps = 3.0
 }
 
+extension Color {
+    init(rgb c: RGB) { self.init(.sRGB, red: c.r, green: c.g, blue: c.b, opacity: 1) }
+}
+
 struct RingSpec: Identifiable {
     let id: String
     var fraction: Double
@@ -59,13 +63,15 @@ struct ConcentricRings: View {
     var onTap: ((String) -> Void)? = nil
     /// Bump to replay the fill from empty (the debug preview uses this).
     var replay = 0
+    /// false = drawn at its final value at once (widgets and anywhere nothing animates).
+    var animated = true
 
     var body: some View {
         let t = size * style.thickness, g = size * style.gap
         ZStack {
             ForEach(Array(rings.enumerated()), id: \.element.id) { index, ring in
                 let d = size - CGFloat(index) * (t + g) * 2           // outer diameter of this ring
-                SingleRing(spec: ring, thickness: t, style: style, glyphs: glyphs, trackOpacity: style.trackOpacity, index: index, replay: replay)
+                SingleRing(spec: ring, thickness: t, style: style, glyphs: glyphs, trackOpacity: style.trackOpacity, index: index, replay: replay, animated: animated)
                     .frame(width: d, height: d)
                     .contentShape(Annulus(thickness: t + g))
                     .onTapGesture { onTap?(ring.id) }
@@ -84,11 +90,17 @@ private struct SingleRing: View {
     let trackOpacity: Double
     let index: Int
     let replay: Int
+    let animated: Bool
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     /// What is drawn right now (laps). Every change goes through `withAnimation`, so the drawn value is always animated from the previous one.
-    @State private var shown = 0.0
+    @State private var shown: Double
     @State private var visible = false
+
+    init(spec: RingSpec, thickness: CGFloat, style: RingStyle, glyphs: RingGlyphs, trackOpacity: Double, index: Int, replay: Int, animated: Bool) {
+        self.spec = spec; self.thickness = thickness; self.style = style; self.glyphs = glyphs; self.trackOpacity = trackOpacity; self.index = index; self.replay = replay; self.animated = animated
+        _shown = State(initialValue: animated ? 0 : (style == .fitnessMatch ? min(max(0, spec.fraction), RingMotion.maxLaps) : min(max(0, spec.fraction), 1)))
+    }
 
     private var target: Double { style == .fitnessMatch ? min(max(0, spec.fraction), RingMotion.maxLaps) : min(max(0, spec.fraction), 1) }
 
@@ -98,7 +110,7 @@ private struct SingleRing: View {
             RingFill(progress: shown, spec: spec, thickness: thickness, style: style, glyphs: glyphs)
         }
         .opacity(reduceMotion && !visible ? 0 : 1)
-        .onAppear { start() }
+        .onAppear { if animated { start() } }
         .onChange(of: replay) { _, _ in start() }
         .onChange(of: target) { _, new in update(new) }
     }

@@ -138,8 +138,8 @@ struct SummaryView: View {
             .sheet(isPresented: $showGoalSetup, onDismiss: { Task { await expenditure.refresh(context) } }) { GoalSetupView() }
             .sheet(isPresented: $showAddWeight) { AddWeightSheet().presentationDetents([.medium]).presentationDragIndicator(.visible) }
             .sheet(isPresented: $showAddBodyFat) { MetricAddSheet(kind: .bodyFat).presentationDetents([.medium]).presentationDragIndicator(.visible) }
-            .task(id: "\(allEntries.count)-\(weights.count)-\(metrics.count)-\(statuses.filter(\.isComplete).count)-\(scenePhase == .active)") {
-                if scenePhase == .active { await expenditure.refresh(context) }
+            .task(id: "\(allEntries.count)-\(targets.count)-\(weights.count)-\(metrics.count)-\(statuses.filter(\.isComplete).count)-\(scenePhase == .active)") {
+                if scenePhase == .active { await expenditure.refresh(context); WidgetSnapshotWriter.write(context: context) }
             }
             .task(id: scenePhase) {
                 guard scenePhase == .active, healthOn else { return }

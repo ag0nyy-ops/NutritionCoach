@@ -60,7 +60,10 @@ struct SettingsView: View {
                     NavigationLink { Form { trendSection }.keyboardDone().navigationTitle("Weight Trend").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Weight Trend", "chart.line.uptrend.xyaxis", .purple) }
                 } header: { Text("Advanced") }
                 #if DEBUG
-                Section("Debug") { NavigationLink { RingsPreviewScreen() } label: { settingsLabel("Ring Preview", "circle.circle", .gray) } }
+                Section("Debug") {
+                    NavigationLink { RingsPreviewScreen() } label: { settingsLabel("Ring Preview", "circle.circle", .gray) }
+                    NavigationLink { WidgetGallery() } label: { settingsLabel("Widget Gallery", "rectangle.grid.2x2", .gray) }
+                }
                 #endif
             }
             .navigationTitle("Settings")

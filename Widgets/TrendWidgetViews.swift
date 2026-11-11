@@ -15,17 +15,12 @@ struct TrendEntry: TimelineEntry, Sendable {
 }
 
 enum TrendLoader {
-    /// Reads the shared App Group store, applying the same trend settings the app uses.
-    static func load(now: Date = .now) -> TrendEntry {
-        let unit = TrendSettings.unit
-        guard let container = try? SharedStore.makeContainer() else {
-            return TrendEntry(date: now, unit: unit, points: [], rateKg: nil, lastWeighIn: nil)
-        }
-        let ctx = ModelContext(container)
-        let entries = (try? ctx.fetch(FetchDescriptor<WeightEntry>(sortBy: [SortDescriptor(\.date)]))) ?? []
-        let all = TrendWeight.compute(entries.map { WeighIn(date: $0.date, kg: $0.kg) }, config: TrendSettings.config(), through: now)
-        return TrendEntry(date: now, unit: unit, points: Array(all.suffix(30)),
-                          rateKg: TrendWeight.weeklyRateKg(all), lastWeighIn: entries.last?.date)
+    /// Reads the snapshot the app wrote into the App Group container (no database, no HealthKit in the extension).
+    static func load(now: Date = .now, snapshot: WidgetSnapshot? = WidgetSnapshotStore.load()) -> TrendEntry {
+        guard let s = snapshot else { return TrendEntry(date: now, unit: TrendSettings.unit, points: [], rateKg: nil, lastWeighIn: nil) }
+        let n = s.weightSeriesKg.count
+        let pts = s.weightSeriesKg.enumerated().map { i, kg in TrendPoint(day: now.addingTimeInterval(-Double(n - 1 - i) * 86400), scaleKg: nil, trendKg: kg) }
+        return TrendEntry(date: now, unit: s.unit, points: pts, rateKg: s.rateKgPerWeek, lastWeighIn: s.lastWeighIn)
     }
 }
 
@@ -55,8 +50,8 @@ struct TrendWidgetView: View {
     private func small(_ p: TrendPoint) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             Label("Trend Weight", systemImage: "scalemass.fill")
-                .font(.caption.weight(.semibold)).foregroundStyle(.purple)
-            BigValue(value: value(p), unit: entry.unit.rawValue, size: 32)
+                .font(.caption.weight(.semibold)).foregroundStyle(.purple).widgetAccentable()
+            BigValue(value: value(p), unit: entry.unit.rawValue, size: 32).privacySensitive()
             if let r = rateText { Text(r).font(.caption).foregroundStyle(.secondary) }
             Spacer(minLength: 0)
             Sparkline(points: entry.points, lineWidth: 2.5)
@@ -69,7 +64,7 @@ struct TrendWidgetView: View {
             VStack(alignment: .leading, spacing: 4) {
                 Label("Trend Weight", systemImage: "scalemass.fill")
                     .font(.subheadline.weight(.semibold)).foregroundStyle(.purple)
-                BigValue(value: value(p), unit: entry.unit.rawValue, size: 38)
+                BigValue(value: value(p), unit: entry.unit.rawValue, size: 38).privacySensitive()
                 if let r = rateText { Text(r).font(.subheadline.weight(.semibold)).foregroundStyle(.purple) }
                 Spacer(minLength: 0)
                 if let w = entry.lastWeighIn {
@@ -84,7 +79,7 @@ struct TrendWidgetView: View {
         HStack(spacing: 8) {
             VStack(alignment: .leading, spacing: 1) {
                 Text("Trend Weight").font(.caption2.weight(.semibold))
-                Text("\(value(p)) \(entry.unit.rawValue)").font(.system(.headline, design: .rounded))
+                Text("\(value(p)) \(entry.unit.rawValue)").font(.system(.headline, design: .rounded)).privacySensitive()
                 if let r = rateText { Text(r).font(.caption2).foregroundStyle(.secondary) }
             }
             Spacer(minLength: 0)
@@ -94,13 +89,13 @@ struct TrendWidgetView: View {
 
     private func inline(_ p: TrendPoint) -> some View {
         let rate = rateText.map { " · \($0)" } ?? ""
-        return Text("\(Image(systemName: "scalemass.fill")) \(value(p)) \(entry.unit.rawValue)\(rate)")
+        return Text("\(Image(systemName: "scalemass.fill")) \(value(p)) \(entry.unit.rawValue)\(rate)").privacySensitive()
     }
 
     private func circular(_ p: TrendPoint) -> some View {
         VStack(spacing: 0) {
             Image(systemName: "scalemass.fill").font(.caption2)
-            Text(value(p)).font(.system(.headline, design: .rounded)).minimumScaleFactor(0.7)
+            Text(value(p)).font(.system(.headline, design: .rounded)).minimumScaleFactor(0.7).privacySensitive()
             Text(entry.unit.rawValue).font(.caption2)
         }
     }

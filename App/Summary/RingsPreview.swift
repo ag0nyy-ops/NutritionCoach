@@ -1,10 +1,6 @@
 import SwiftUI
 import NutritionCore
 
-extension Color {
-    init(rgb c: RGB) { self.init(.sRGB, red: c.r, green: c.g, blue: c.b, opacity: 1) }
-}
-
 #if DEBUG
 /// Debug only (Settings > Debug > Ring Preview, or `-openRoute ringsPreview`): the rings at 0 / 50 / 100 / 150 / 200%, a slider that moves
 /// them live (to check they animate from where they are, never from zero), Replay for the staggered first-appearance fill, the overshoot colour

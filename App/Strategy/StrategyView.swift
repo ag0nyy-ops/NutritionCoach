@@ -20,12 +20,14 @@ struct StrategyView: View {
     @State private var showGoal = false
     @State private var showTweak = false
     @State private var showSettings = false
+    @State private var showDietSetup = false
+    @State private var macrosVersion = 0          // the macro rules live in UserDefaults, which the view doesn't observe: bump this to re-read them
     @State private var rate = 1.0
     @State private var schedule = StrategyStore.schedule
     @State private var weekday = StrategyStore.checkInWeekday
     @State private var phases = StrategyStore.phases
 
-    private var st: StrategyState { StrategyState.make(goal: goals.first, targets: targets, snapshot: model.snapshot) }
+    private var st: StrategyState { _ = macrosVersion; return StrategyState.make(goal: goals.first, targets: targets, snapshot: model.snapshot) }
     private var unit: WeightUnit { st.unit }
     /// Anything that changes the slider's number or the estimate: the unit and the plan (goal rate, active phase) are part of it,
     /// so the slider is rebuilt from the stored kg rate instead of keeping a number typed in the old unit.
@@ -67,6 +69,12 @@ struct StrategyView: View {
                 }
             }
             .sheet(isPresented: $showSettings, onDismiss: { Task { await model.refresh(context) } }) { SettingsView() }
+            .sheet(isPresented: $showDietSetup) {
+                DietSetupView(kcal: st.target?.kcal, weightKg: st.weightKg ?? 80, unit: unit, initialGoal: DietGoal(rawValue: goals.first?.kind.rawValue ?? "") ?? .maintain, existing: StrategyStore.macros.guided) { result in finishDietSetup(result, st) }
+                    .presentationDetents([.large]).presentationDragIndicator(.visible)
+            }
+            .onAppear { offerDietSetupOnce() }
+            .onChange(of: path) { _, p in if p.contains(.phases) || p.contains(.macros) { offerDietSetupOnce() } }
             .navigationDestination(for: StrategyRoute.self) { r in
                 switch r {
                 case .history: CheckInHistoryView()
@@ -320,6 +328,28 @@ struct StrategyView: View {
         rate = max(0.1, (unit.fromKg(abs(p.rateKgPerWeek)) * 10).rounded() / 10)
     }
 
+    /// First time on the Plan tab with no program chosen (or when starting to choose one): offer the guided diet setup as a sheet, once.
+    /// The state is recorded when it is shown, so closing, skipping or finishing all mean it never presents itself again.
+    private func offerDietSetupOnce() {
+        #if DEBUG
+        if DebugLaunch.flag("dietSetupReset") { StrategyStore.dietSetupState = nil; var m = StrategyStore.macros; m.guided = nil; StrategyStore.macros = m; UserDefaults.standard.set(false, forKey: "dietSetupReset") }
+        #endif
+        guard StrategyStore.shouldOfferDietSetup else { return }
+        StrategyStore.dietSetupState = "shown"
+        showDietSetup = true
+    }
+
+    /// Saved: the macro rules become the guided ones and today's target is re-split (calories untouched). Skipped: nothing changes (the balanced default).
+    private func finishDietSetup(_ answers: GuidedAnswers?, _ st: StrategyState) {
+        guard let answers else { return }
+        var m = StrategyStore.macros; m.guided = answers; StrategyStore.macros = m
+        StrategyStore.dietSetupState = "completed"
+        macrosVersion += 1
+        if let t = st.target {
+            TargetWriter.write(kcal: t.kcal, macros: MacroSplit.compute(kcal: t.kcal, weightKg: st.weightKg ?? 80, settings: m), source: t.source, effectiveFrom: .now, context: context)
+        }
+    }
+
     @ViewBuilder private func programSections(_ st: StrategyState) -> some View {
         Section {
             Button { showGoal = true } label: {
@@ -343,6 +373,10 @@ struct StrategyView: View {
                 }
                 Stepper("Extra: +\(Int(schedule.bumpKcal)) kcal", value: Binding(get: { schedule.bumpKcal }, set: { schedule.bumpKcal = $0; StrategyStore.schedule = schedule }), in: 50...600, step: 50)
             }
+            Button { showDietSetup = true } label: {
+                LabeledContent("Redo Diet Setup") { HStack(spacing: 6) { Text(st.macros.guided == nil ? "Balanced" : "Guided"); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary) } }
+            }
+            .foregroundStyle(.primary)
             NavigationLink(value: StrategyRoute.macros) { LabeledContent("Macros", value: "\(st.macros.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g/kg protein") }
             NavigationLink(value: StrategyRoute.phases) { LabeledContent("Diet Phases", value: phaseSummary) }
         }

@@ -25,7 +25,7 @@ All rules are deterministic and unit-tested; the same answers always give the sa
 Order of rules: protein target, then fat share, then **floors and caps**, then carbs = remainder.
 
 ## Floors and caps (always applied, whatever the answers)
-- **Protein floor: 1.6 g/kg body weight** (the point above which extra protein stopped adding lean mass in a pooled analysis of 49 trials). **Protein cap: 2.6 g/kg and 40% of calories** (the cap already in the app).
+- **Protein floor: 1.6 g/kg body weight** (it beats the 40% share cap when the two conflict at low calories: found while building, the original low-calorie example had the cap winning at 1.44 g/kg) (the point above which extra protein stopped adding lean mass in a pooled analysis of 49 trials). **Protein cap: 2.6 g/kg and 40% of calories** (the cap already in the app).
 - **Fat floor: the larger of 0.6 g/kg and 20% of calories.** 20% is the lower end of the national dietary range for fat; 0.6 g/kg keeps a floor for heavier bodies at low calories.
 - **Fat share ceiling 45%**, **fat share minimum 20%** (so "more carbs" never goes below the floor above).
 - **Carbs:** never negative. Under 50 g/day shows a plain note on the summary screen, no block.
@@ -38,7 +38,7 @@ Order of rules: protein target, then fat share, then **floors and caps**, then c
 | Maintenance (75 kg) | 2,500 | maintain, light, no preference, not sure | 120 | 336 | 75 |
 | Bulking | 3,200 | gain, strength, more carbs, fuller on carbs | 160 | 480 | 71 |
 | High-fat preference, cutting | 2,000 | lose, light, more fat, fuller on fat | 176 | 109 | 96 |
-| Low calories (90 kg) | 1,300 | lose, strength, no preference, fuller on protein/fat | 130 | 74 | 54 |
+| Low calories (90 kg) | 1,300 | lose, strength, no preference, fuller on protein/fat | 144 | 60 | 54 |
 
 ## Tests that would ship with it
 Each question's effect in isolation; every floor and cap binding (protein floor and cap, fat g/kg floor, 20% floor, 45% ceiling); the low-calorie squeeze order; skipping gives exactly the balanced default; the five worked examples above; unit independence (the same split for lb and kg users); and the "never auto-shows again" flag (shown once, then not again after skip, close or finish).

@@ -20,6 +20,12 @@ struct MacroSettingsView: View {
 
     var body: some View {
         Form {
+            if s.guided != nil {
+                Section {
+                    Label("Your guided diet setup decides the split.", systemImage: "slider.horizontal.3")
+                    Button("Use the Balanced Default Instead") { s.guided = nil }
+                } footer: { Text("Protein and fat minimums always apply. Redo the setup from the Plan tab.") }
+            }
             Section {
                 Picker("Preset", selection: $s.preset) { ForEach(MacroPreset.allCases, id: \.self) { Text($0.title).tag($0) } }
                 Stepper(value: $s.proteinPerKg, in: 1.2...3.2, step: 0.1) {

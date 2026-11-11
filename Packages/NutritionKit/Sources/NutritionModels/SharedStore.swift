@@ -33,6 +33,7 @@ public enum SettingsKey {
     public static let healthEnabled = "healthEnabled"    // Bool, Health connected
     public static let dailyPick = "dailyPick"            // DailyPick raw value
     public static let dampenOutliers = "dampenOutliers"  // Bool
+    public static let dietSetupState = "dietSetupState"  // "shown" or "completed": the guided diet setup is offered once, never again on its own
     public static let photoCloud = "photoCloud"          // Bool, allow Private Cloud Compute for hard photos (default off)
     public static let profileSex = "profileSex"          // BiologicalSex raw value (seed for the expenditure estimate)
     public static let profileBirth = "profileBirth"      // Double, timeIntervalSince1970 of the birth date; 0 = unset
@@ -97,6 +98,13 @@ public enum StrategyStore {
         get { let v = d.double(forKey: SettingsKey.aggressiveStart); return v == 0 ? nil : Date(timeIntervalSince1970: v) }
         set { d.set(newValue?.timeIntervalSince1970 ?? 0, forKey: SettingsKey.aggressiveStart) }
     }
+    /// nil = never offered. "shown" or "completed" = it has been offered; it never presents itself again (the Plan tab has a row to redo it).
+    public static var dietSetupState: String? {
+        get { d.string(forKey: SettingsKey.dietSetupState) }
+        set { if let newValue { d.set(newValue, forKey: SettingsKey.dietSetupState) } else { d.removeObject(forKey: SettingsKey.dietSetupState) } }
+    }
+    /// First time on the Plan tab with no program chosen: no phases, no guided answers, and it has never been offered.
+    public static var shouldOfferDietSetup: Bool { dietSetupState == nil && macros.guided == nil && phases.isEmpty }
     public static var onboardingDone: Bool { get { d.bool(forKey: SettingsKey.onboardingDone) } set { d.set(newValue, forKey: SettingsKey.onboardingDone) } }
     /// The latest trend weight (kg), remembered so the floor can be derived anywhere without loading the weight history.
     public static var lastTrendKg: Double? {

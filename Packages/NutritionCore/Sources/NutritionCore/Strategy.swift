@@ -149,6 +149,8 @@ public struct MacroSettings: Codable, Sendable, Equatable {
     public var capFat = true
     public var preset = MacroPreset.balanced
     public var customFatPerKg = 1.0
+    /// Set by the guided diet setup; nil = the balanced default above.
+    public var guided: GuidedAnswers? = nil
     public init() {}
 }
 
@@ -167,6 +169,8 @@ public enum MacroSplit {
     /// Protein by body weight first, then fat (floor, or the preset's share), then carbs fill the rest.
     /// `protectProtein` (aggressive mode) keeps protein at its normal g/kg whatever the calories, squeezing fat then carbs instead.
     public static func compute(kcal: Double, weightKg: Double, settings s: MacroSettings, protectProtein: Bool = false) -> MacroTargets {
+        // the guided setup has its own rules, with the protein and fat floors built in (so protein is protected in an aggressive cut too)
+        if let g = s.guided { return DietSetupRules.split(g, kcal: kcal, weightKg: weightKg).targets }
         var protein = s.proteinPerKg * weightKg
         if !protectProtein { protein = min(protein, maxProteinShare * kcal / 4) }
         let floorFat = s.fatFloorPerKg * weightKg
@@ -182,6 +186,13 @@ public enum MacroSplit {
                 if !protectProtein { protein = max(0, (kcal - 9 * fat) / 4) }
                 rest = 0
             }
+        }
+        // the same hard fat floor as the guided setup applies to the balanced default (except in an aggressive cut, which has its own squeeze):
+        // never less than the larger of 0.6 g/kg and 20% of calories
+        if !protectProtein {
+            let floor = max(DietSetupConstants.fatFloorPerKg * weightKg, DietSetupConstants.fatFloorShareOfCalories * kcal / 9)
+            // (only when it fits: in a squeeze the old rule, which keeps the macros adding up to the target, still decides)
+            if fat < floor, 4 * protein + 9 * floor <= kcal { fat = floor; rest = max(0, kcal - 4 * protein - 9 * fat) }
         }
         return MacroTargets(protein: protein.rounded(), carbs: max(0, rest / 4).rounded(), fat: max(0, fat).rounded())
     }

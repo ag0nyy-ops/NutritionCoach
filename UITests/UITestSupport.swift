@@ -11,8 +11,9 @@ class AppTestCase: XCTestCase {
     }
 
     /// Launch with navigation / seed flags (same DEBUG flags the screenshot scripts use).
-    func launch(_ args: [String] = [], large: String = "L", tabBar: Bool = true) {
-        app.launchArguments = args + ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategory\(large)", "-AppleLanguages", "(en)", "-AppleLocale", "en_US"]
+    func launch(_ args: [String] = [], large: String = "L", tabBar: Bool = true, allCards: Bool = true) {
+        // Summary shows every card unless a test is about the layout itself (the shipping default is rings, trend weight, expenditure)
+        app.launchArguments = args + (allCards ? ["-summaryLayoutAll", "YES"] : []) + ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategory\(large)", "-AppleLanguages", "(en)", "-AppleLocale", "en_US"]
         app.launch()
         if tabBar { XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 20), "the app did not show its tab bar") }
         else { XCTAssertTrue(app.navigationBars.firstMatch.waitForExistence(timeout: 20), "the app did not show a navigation bar") }

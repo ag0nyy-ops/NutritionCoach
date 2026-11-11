@@ -21,6 +21,19 @@ struct SummaryView: View {
     @Environment(\.modelContext) private var context
     private var expenditure = ExpenditureModel.shared
     private var ringsActivity = ActivityRingsModel.shared
+    @State private var cards: [SummaryCardConfig] = {
+        #if DEBUG
+        if DebugLaunch.flag("summaryLayoutAll") { return SummaryLayout.allCards() }          // `-summaryLayoutAll YES`: every card, for tests and screenshots (not saved)
+        #endif
+        return StrategyStore.summaryCards
+    }()
+    @State private var editMode: EditMode = {
+        #if DEBUG
+        if DebugLaunch.flag("summaryEdit") { return .active }          // `-summaryEdit YES`: open in edit mode (screenshots)
+        #endif
+        return .inactive
+    }()
+    @State private var showAddCard = false
     private var prefs = TrendPrefs()
     @AppStorage(SettingsKey.healthEnabled, store: SharedStore.defaults) private var healthOn = false
     @State private var activity: DayActivity?
@@ -52,33 +65,42 @@ struct SummaryView: View {
 
     var body: some View {
         NavigationStack(path: $path) {
-            ScrollViewReader { proxy in
-            ScrollView {
-                VStack(alignment: .leading, spacing: 12) {
-                    AggressiveBannerHost()
-                    sectionHeader("Today", trailing: ("Food", { router.tab = .food }))
-                    RingsCard(eaten: ringTotals, target: targets.current(on: today), onOpen: { path.append($0.route) }, onLog: { router.presentAdd() })
-                        .matchedTransitionSource(id: SummaryRoute.calories, in: zoom)
-                    if let a = ringsActivity.summary { ActivityRingsCard(summary: a) }          // only when Health returned a summary: otherwise it isn't in the layout
-                    if activeGoals.isEmpty && !onboardingDone { setupCard }          // below the rings, not the first thing on the screen
-
-                    sectionHeader("Trends")
-                    weightCard
-                    bodyCompositionTiles
-                    energyCard.id("energy")
-                    activityCard
+            Group {
+                if editMode.isEditing { editList.environment(\.editMode, $editMode) } else {
+                    ScrollViewReader { proxy in
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 12) {
+                            AggressiveBannerHost()
+                            sectionHeader("Today", trailing: ("Food", { router.tab = .food }))
+                            let rows = SummaryLayout.rows(visibleCards)
+                            ForEach(Array(rows.enumerated()), id: \.offset) { i, row in
+                                HStack(alignment: .top, spacing: 12) {
+                                    ForEach(row) { c in cardView(c).frame(maxWidth: .infinity) }
+                                    if row.count == 1, row[0].size == .small { Color.clear.frame(maxWidth: .infinity) }          // a lone small card keeps half a row
+                                }
+                                .fixedSize(horizontal: false, vertical: row.count > 1)
+                                if i == 0, activeGoals.isEmpty && !onboardingDone { setupCard }          // below the first card, not the first thing on the screen
+                            }
+                            if rows.isEmpty, activeGoals.isEmpty && !onboardingDone { setupCard }
+                        }
+                        .buttonStyle(.plain)
+                        .padding(.horizontal, 16)
+                    }
+                    #if DEBUG
+                    .task { if DebugLaunch.scrollTo == "energy" { try? await Task.sleep(for: .seconds(1.5)); proxy.scrollTo("energy", anchor: .center) } }
+                    #endif
+                    }
                 }
-                .buttonStyle(.plain)
-                .padding(.horizontal, 16)
-            }
-            #if DEBUG
-            .task { if DebugLaunch.scrollTo == "energy" { try? await Task.sleep(for: .seconds(1.5)); proxy.scrollTo("energy", anchor: .center) } }
-            #endif
             }
             .contentMargins(.bottom, 80, for: .scrollContent)
             .background(Color.page)
             .navigationTitle("Summary")
+            .onChange(of: cards) { _, new in StrategyStore.summaryCards = new }
+            .sheet(isPresented: $showAddCard) { AddSummaryCardSheet(available: SummaryLayout.available(excluding: cards)) { kind in addCard(kind) } }
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button(editMode.isEditing ? "Done" : "Edit") { withAnimation(.smooth) { editMode = editMode.isEditing ? .inactive : .active } }.tint(.primary)
+                }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Add", systemImage: "plus") { showAddChoices = true }.tint(.primary)
                 }
@@ -149,6 +171,107 @@ struct SummaryView: View {
             }
         }
         .padding(.horizontal, 16).padding(.top, 8)          // 16 + the page's 16 = the card text edge (it was 20, 4 pt in from the card text)
+    }
+
+    // MARK: layout
+
+    /// Cards whose data isn't there are not in the layout at all (Activity rings without Health data, Steps without Health).
+    private var visibleCards: [SummaryCardConfig] {
+        cards.filter { c in
+            switch c.kind {
+            case .activityRings: ringsActivity.summary != nil
+            case .stepsAndEnergy: healthOn && (activity.map { !$0.isEmpty } ?? false)
+            default: true
+            }
+        }
+    }
+
+    @ViewBuilder private func cardView(_ c: SummaryCardConfig) -> some View {
+        switch c.kind {
+        case .rings:
+            RingsCard(eaten: ringTotals, target: targets.current(on: today), onOpen: { path.append($0.route) }, onLog: { router.presentAdd() })
+                .matchedTransitionSource(id: SummaryRoute.calories, in: zoom)
+        case .activityRings: if let a = ringsActivity.summary { ActivityRingsCard(summary: a) }
+        case .trendWeight: weightCard
+        case .expenditure: energyCard.id("energy")
+        case .bodyFat: NavigationLink(value: SummaryRoute.bodyFat) { bodyTile(.bodyFat, wide: c.size == .wide) }.matchedTransitionSource(id: SummaryRoute.bodyFat, in: zoom)
+        case .leanMass: NavigationLink(value: SummaryRoute.leanMass) { bodyTile(.leanMass, wide: c.size == .wide) }.matchedTransitionSource(id: SummaryRoute.leanMass, in: zoom)
+        case .stepsAndEnergy: activityCard
+        case .weightAndBody: combinedCard
+        }
+    }
+
+    /// Edit mode: reorder, delete, resize, add.
+    private var editList: some View {
+        List {
+            Section {
+                ForEach($cards) { $c in
+                    HStack(spacing: 12) {
+                        Image(systemName: c.kind.symbol).frame(width: 28).foregroundStyle(.tint)
+                        VStack(alignment: .leading, spacing: 1) { Text(c.kind.title); Text(c.kind.subtitle).font(.footnote).foregroundStyle(.secondary).lineLimit(1) }
+                        Spacer(minLength: 4)
+                        if SummaryLayout.allowedSizes(c.kind).count > 1 {
+                            Picker("Size", selection: $c.size) { ForEach(SummaryLayout.allowedSizes(c.kind), id: \.self) { Text($0.title).tag($0) } }.pickerStyle(.menu).labelsHidden()
+                        }
+                    }
+                    .accessibilityElement(children: .combine)
+                    .swipeActions(edge: .trailing, allowsFullSwipe: true) {
+                        Button(role: .destructive) { cards.removeAll { $0.id == c.id } } label: { Label("Delete", systemImage: "trash") }
+                    }
+                }
+                .onMove { cards.move(fromOffsets: $0, toOffset: $1) }
+                .onDelete { cards.remove(atOffsets: $0) }
+            } footer: { Text("Drag to reorder, swipe or tap the minus to remove. Body Fat and Lean Mass can be small or wide.") }
+            Section {
+                Button("Add Card", systemImage: "plus.circle.fill") { showAddCard = true }.disabled(SummaryLayout.available(excluding: cards).isEmpty)
+                Button("Reset to Default Layout", systemImage: "arrow.counterclockwise") { cards = SummaryLayout.defaultCards() }
+            }
+        }
+    }
+
+    private func addCard(_ kind: SummaryCardKind) {
+        guard !cards.contains(where: { $0.kind == kind }) else { return }
+        if kind == .activityRings { Task { await ringsActivity.requestAccess() } }          // a system sheet, because you asked for this card
+        cards.append(SummaryCardConfig(kind: kind))
+    }
+
+    /// 2 x 2: trend weight with its sparkline, then body fat and lean mass side by side.
+    @ViewBuilder private var combinedCard: some View {
+        let series = MetricSeries(entries: weights, config: prefs.config)
+        NavigationLink(value: SummaryRoute.weight) {
+            VStack(alignment: .leading, spacing: 12) {
+                HStack {
+                    Label { Text("Weight & Body") } icon: { Image(systemName: "square.grid.2x2.fill").frame(width: 26) }.font(.headline).foregroundStyle(.purple)
+                    Spacer(minLength: 8)
+                    Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary)
+                }
+                if let latest = series.latest {
+                    HStack(alignment: .bottom) {
+                        VStack(alignment: .leading, spacing: 2) {
+                            BigValue(value: Fmt.weight(latest.trendKg, prefs.unit), unit: prefs.unit.rawValue, size: 36)
+                            Text(rateText(series, prefs.unit)).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
+                        }
+                        Spacer()
+                        Sparkline(points: Array(series.all.suffix(15))).frame(width: 110, height: 44)
+                    }
+                } else { Text("Log your first weigh-in to start your trend.").font(.footnote).foregroundStyle(.secondary) }
+                HStack(spacing: 12) { combinedStat(.bodyFat); combinedStat(.leanMass) }
+            }
+            .foodCard()
+        }.matchedTransitionSource(id: SummaryRoute.weight, in: zoom)
+    }
+
+    private func combinedStat(_ kind: MetricKind) -> some View {
+        let spec = MetricSpec(kind: kind)
+        let rows = metrics.filter { $0.kind == (kind == .bodyFat ? BodyMetric.bodyFat : .leanMass) }
+        let series = MetricSeries(values: rows.map { ($0.date, $0.value) }, config: spec.trendConfig(prefs.config))
+        return VStack(alignment: .leading, spacing: 2) {
+            Label(spec.title, systemImage: spec.symbol).font(.caption.weight(.semibold)).foregroundStyle(kind == .leanMass ? Color.cyan : spec.tint).lineLimit(1)
+            if let last = series.latest { BigValue(value: spec.format(last.trendKg, prefs.unit), unit: spec.unitLabel(prefs.unit), size: 24) }
+            else { Text("No readings").font(.subheadline).foregroundStyle(.secondary) }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading).padding(12)
+        .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
     }
 
     // MARK: trends
@@ -234,16 +357,7 @@ struct SummaryView: View {
         }
     }
 
-    @ViewBuilder private var bodyCompositionTiles: some View {
-        // always there, so body fat history is one tap from Summary (an empty tile opens a screen that explains and offers to add a reading)
-        HStack(alignment: .top, spacing: 12) {
-            NavigationLink(value: SummaryRoute.bodyFat) { bodyTile(.bodyFat) }.matchedTransitionSource(id: SummaryRoute.bodyFat, in: zoom)
-            NavigationLink(value: SummaryRoute.leanMass) { bodyTile(.leanMass) }.matchedTransitionSource(id: SummaryRoute.leanMass, in: zoom)
-        }
-        .fixedSize(horizontal: false, vertical: true)
-    }
-
-    private func bodyTile(_ kind: MetricKind) -> AnyView {
+    private func bodyTile(_ kind: MetricKind, wide: Bool = false) -> AnyView {
         let spec = MetricSpec(kind: kind)
         let metric: BodyMetric = kind == .bodyFat ? .bodyFat : .leanMass
         let rows = metrics.filter { $0.kind == metric }

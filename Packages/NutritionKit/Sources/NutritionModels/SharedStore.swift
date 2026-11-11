@@ -33,6 +33,7 @@ public enum SettingsKey {
     public static let healthEnabled = "healthEnabled"    // Bool, Health connected
     public static let dailyPick = "dailyPick"            // DailyPick raw value
     public static let dampenOutliers = "dampenOutliers"  // Bool
+    public static let summaryLayout = "summaryLayout"   // JSON [SummaryCardConfig]: which cards the Summary shows, in order and size
     public static let activityCardEnabled = "activityCardEnabled"   // Bool: Activity rings access was asked for; the card may read HealthKit
     public static let dietSetupState = "dietSetupState"  // "shown" or "completed": the guided diet setup is offered once, never again on its own
     public static let photoCloud = "photoCloud"          // Bool, allow Private Cloud Compute for hard photos (default off)
@@ -98,6 +99,11 @@ public enum StrategyStore {
     public static var aggressiveStart: Date? {
         get { let v = d.double(forKey: SettingsKey.aggressiveStart); return v == 0 ? nil : Date(timeIntervalSince1970: v) }
         set { d.set(newValue?.timeIntervalSince1970 ?? 0, forKey: SettingsKey.aggressiveStart) }
+    }
+    /// The Summary layout (card kinds, order, sizes). Unreadable or never set gives the default: rings, trend weight, expenditure.
+    public static var summaryCards: [SummaryCardConfig] {
+        get { SummaryLayout.decode(d.string(forKey: SettingsKey.summaryLayout)) }
+        set { d.set(SummaryLayout.encode(newValue), forKey: SettingsKey.summaryLayout) }
     }
     /// nil = never offered. "shown" or "completed" = it has been offered; it never presents itself again (the Plan tab has a row to redo it).
     public static var dietSetupState: String? {

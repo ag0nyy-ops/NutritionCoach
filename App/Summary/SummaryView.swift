@@ -20,6 +20,7 @@ struct SummaryView: View {
     @Query private var statuses: [DayStatus]
     @Environment(\.modelContext) private var context
     private var expenditure = ExpenditureModel.shared
+    private var ringsActivity = ActivityRingsModel.shared
     private var prefs = TrendPrefs()
     @AppStorage(SettingsKey.healthEnabled, store: SharedStore.defaults) private var healthOn = false
     @State private var activity: DayActivity?
@@ -58,6 +59,7 @@ struct SummaryView: View {
                     sectionHeader("Today", trailing: ("Food", { router.tab = .food }))
                     RingsCard(eaten: ringTotals, target: targets.current(on: today), onOpen: { path.append($0.route) }, onLog: { router.presentAdd() })
                         .matchedTransitionSource(id: SummaryRoute.calories, in: zoom)
+                    if let a = ringsActivity.summary { ActivityRingsCard(summary: a) }          // only when Health returned a summary: otherwise it isn't in the layout
                     if activeGoals.isEmpty && !onboardingDone { setupCard }          // below the rings, not the first thing on the screen
 
                     sectionHeader("Trends")
@@ -103,7 +105,9 @@ struct SummaryView: View {
                 } }
                 .modifier(ZoomIfSource(route: route, zoom: zoom))
             }
-            .sheet(isPresented: $showSettings, onDismiss: { Task { await expenditure.refresh(context) } }) { SettingsView() }
+            .task { ringsActivity.start() }
+            .onDisappear { ringsActivity.stop() }
+            .sheet(isPresented: $showSettings, onDismiss: { Task { await expenditure.refresh(context); ringsActivity.start() } }) { SettingsView() }
             .confirmationDialog("Add", isPresented: $showAddChoices, titleVisibility: .hidden) {
                 Button("Food") { router.presentAdd() }
                 Button("Weight") { showAddWeight = true }

@@ -3,17 +3,17 @@ import NutritionCore
 
 /// How the rings look. Change `RingStyle.current` (one line) to switch the whole app.
 enum RingStyle {
-    /// Thick, round-capped, gradient rings with a shadowed tip, laps over the start past 100%, modelled on the Fitness app's proportions.
-    case fitness
-    /// Thin, flat, butt-ended rings with gaps; a full ring stays full.
-    case flat
+    /// `.fitnessMatch`: thick, round-capped, gradient rings with a shadowed tip, laps over the start past 100%, modelled on the Fitness app's proportions.
+    case fitnessMatch
+    /// `.distinct`: thin, flat, butt-ended rings with gaps; a full ring stays full.
+    case distinct
 
-    static let current = RingStyle.fitness          // the one-line switch: .fitness or .flat
+    static let current = RingStyle.fitnessMatch          // the one-line switch: .fitnessMatch or .distinct
 
     /// Stroke width and gap as a share of the cluster's diameter.
-    fileprivate var thickness: CGFloat { self == .fitness ? 0.094 : 0.076 }
-    fileprivate var gap: CGFloat { self == .fitness ? 0.012 : 0.025 }
-    fileprivate var trackOpacity: Double { self == .fitness ? 0.26 : 0.30 }
+    fileprivate var thickness: CGFloat { self == .fitnessMatch ? 0.094 : 0.076 }
+    fileprivate var gap: CGFloat { self == .fitnessMatch ? 0.012 : 0.025 }
+    fileprivate var trackOpacity: Double { self == .fitnessMatch ? 0.26 : 0.30 }
 }
 
 /// Small symbols that ride on each ring's leading end. Ours, never the Fitness arrows. `.none` hides them.
@@ -90,7 +90,7 @@ private struct SingleRing: View {
     @State private var shown = 0.0
     @State private var visible = false
 
-    private var target: Double { style == .fitness ? min(max(0, spec.fraction), RingMotion.maxLaps) : min(max(0, spec.fraction), 1) }
+    private var target: Double { style == .fitnessMatch ? min(max(0, spec.fraction), RingMotion.maxLaps) : min(max(0, spec.fraction), 1) }
 
     var body: some View {
         ZStack {
@@ -133,10 +133,10 @@ private struct RingFill: View, Animatable {
         ZStack {
             ForEach(0..<Int(RingMotion.maxLaps), id: \.self) { lap in
                 LapArc(progress: progress, lap: lap)
-                    .stroke(gradient(lap == 0 ? spec.color : over), style: StrokeStyle(lineWidth: thickness, lineCap: style == .fitness ? .round : .butt))
+                    .stroke(gradient(lap == 0 ? spec.color : over), style: StrokeStyle(lineWidth: thickness, lineCap: style == .fitnessMatch ? .round : .butt))
                     .padding(thickness / 2)
             }
-            if style == .fitness { RingTip(progress: progress, thickness: thickness, color: progress > 1 ? over : spec.color, glyph: glyphs == .symbols ? spec.glyph : nil) }
+            if style == .fitnessMatch { RingTip(progress: progress, thickness: thickness, color: progress > 1 ? over : spec.color, glyph: glyphs == .symbols ? spec.glyph : nil) }
         }
     }
 

@@ -33,6 +33,7 @@ public enum SettingsKey {
     public static let healthEnabled = "healthEnabled"    // Bool, Health connected
     public static let dailyPick = "dailyPick"            // DailyPick raw value
     public static let dampenOutliers = "dampenOutliers"  // Bool
+    public static let activityCardEnabled = "activityCardEnabled"   // Bool: Activity rings access was asked for; the card may read HealthKit
     public static let dietSetupState = "dietSetupState"  // "shown" or "completed": the guided diet setup is offered once, never again on its own
     public static let photoCloud = "photoCloud"          // Bool, allow Private Cloud Compute for hard photos (default off)
     public static let profileSex = "profileSex"          // BiologicalSex raw value (seed for the expenditure estimate)

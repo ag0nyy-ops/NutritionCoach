@@ -237,9 +237,12 @@ struct SettingsView: View {
                 Button { Task { try? await health.requestAuthorization() } } label: { settingsLabel("Review Health Access", "checklist", .pink) }
                 Button(role: .destructive) { healthOn = false; status = "" } label: { settingsLabel("Disconnect", "heart.slash.fill", .red, destructive: true) }
             }
+            if ActivityRingsModel.shared.isAvailable {
+                Button { Task { await ActivityRingsModel.shared.requestAccess() } } label: { settingsLabel("Show Activity Rings on Summary", "circle.circle", .pink) }
+            }
             if !status.isEmpty { Text(status).font(.footnote).foregroundStyle(.secondary) }
         } header: { Text("Apple Health") } footer: {
-            Text("Reads weight, body composition, steps and past nutrition. Saves your weigh-ins and logged food back to Health. Entries this app wrote are never imported again.")
+            Text("Reads weight, body composition, steps and past nutrition. \"Show Activity Rings\" adds your Fitness rings to Summary (it asks for activity access, and only shows what Health returns). Saves your weigh-ins and logged food back to Health. Entries this app wrote are never imported again.")
         }
     }
 

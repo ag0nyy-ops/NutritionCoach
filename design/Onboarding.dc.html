@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Goal Setup</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0A84FF;text-decoration:none}a:hover{color:#409CFF}
+input::placeholder,textarea::placeholder{color:#8E8E93}
+</style>
+</helmet>
+<div style="width: 390px; height: 1000px; box-sizing: border-box; position: relative; overflow: hidden; background: #000000; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif; padding: 58px 16px 0 16px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 44px">
+  <a href="Settings.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; color: #FFFFFF; flex-shrink: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></a>
+  <span style="font-size: 17px; font-weight: 600">Your Goal</span>
+  <div style="display: flex; gap: 10px; align-items: center; min-width: 44px; justify-content: flex-end"><div style='min-width:44px'></div></div>
+</div>
+<div style="display: flex; gap: 6px; padding: 0 4px"><div style="flex: 1; height: 4px; border-radius: 2px; background: #30D158"></div><div style="flex: 1; height: 4px; border-radius: 2px; background: #30D158"></div><div style="flex: 1; height: 4px; border-radius: 2px; background: #30D158"></div><div style="flex: 1; height: 4px; border-radius: 2px; background: #38383A"></div></div>
+<h1 style="margin: 6px 4px 0; font-size: 30px; font-weight: 700; letter-spacing: 0.3px">What's the plan?</h1>
+<div style="display: flex"><div role="tablist" aria-label="Goal" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 3px; height: 38px; box-sizing: border-box; border-radius: 19px; background: rgba(118,118,128,0.24); flex: 1">
+  <sc-for list="{{goals}}" as="s" hint-placeholder-count="3">
+    <button type="button" role="tab" aria-selected="{{s.sel}}" onClick="{{s.pick}}" style="{{s.style}}">{{s.label}}</button>
+  </sc-for>
+</div></div>
+<div style="background: #1C1C1E; border-radius: 26px; overflow: hidden"><div style="display: flex; align-items: center; gap: 12px; padding-left: 14px"><div style="flex: 1; display: flex; align-items: center; justify-content: space-between; min-height: 52px; padding-right: 14px; border-bottom: 0.5px solid #38383A; gap: 8px"><span style="font-size: 17px; color: #FFFFFF">Goal weight</span><span style="display: flex; align-items: center; gap: 8px; font-size: 17px; color: #98989D">195.0 lb</span></div></div><div style="display: flex; align-items: center; gap: 12px; padding-left: 14px"><div style="flex: 1; display: flex; align-items: center; justify-content: space-between; min-height: 52px; padding-right: 14px;  gap: 8px"><span style="font-size: 17px; color: #FFFFFF">Current (trend)</span><span style="display: flex; align-items: center; gap: 8px; font-size: 17px; color: #98989D">204.2 lb</span></div></div></div>
+<sc-if value="{{showRate}}" hint-placeholder-val="{{true}}">
+<div style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 17px">Rate</span><span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -0.3px; color: #30D158">{{rateTxt}}<span style="font-size: 13px; font-weight: 600; color: #98989D"> lb/wk</span></span></span></div>
+<input type="range" min="2" max="20" value="{{rate}}" onInput="{{onRate}}" aria-label="Weekly rate" style="width: 100%; accent-color: #30D158">
+<span style="font-size: 13px; color: #98989D">{{pct}}% of body weight per week · {{kcal}} kcal/day vs. maintenance</span>
+<sc-if value="{{warn}}" hint-placeholder-val="{{false}}"><span style="font-size: 13px; font-weight: 600; color: #FF9F0A">Aggressive. Expect hunger and muscle loss.</span></sc-if></div>
+</sc-if>
+<div style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 15px; color: #98989D">Estimated arrival</span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 20px; font-weight: 700">{{date}}</span></div></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 6px 4px 0 4px"><h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #AEAEB2">Activity Level</h2></div>
+<div style="background: #1C1C1E; border-radius: 26px; overflow: hidden">
+  <sc-for list="{{actRows}}" as="a" hint-placeholder-count="4">
+    <button type="button" onClick="{{a.pick}}" style="width: 100%; display: flex; align-items: center; gap: 12px; padding: 0 16px; background: none; border: none; color: #FFFFFF; font-family: inherit; text-align: left; cursor: pointer">
+      <span style="flex: 1; display: flex; flex-direction: column; min-height: 58px; justify-content: center; border-bottom: {{a.sep}}"><span style="font-size: 17px">{{a.name}}</span><span style="font-size: 13px; color: #98989D">{{a.sub}}</span></span>
+      <sc-if value="{{a.on}}" hint-placeholder-val="{{false}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#30D158" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></sc-if>
+    </button>
+  </sc-for>
+</div>
+<span style="font-size: 13px; color: #98989D; padding: 0 4px; line-height: 1.35">Only used to seed your first targets. After ~2 weeks of data, expenditure is calculated from what you actually log.</span>
+<a href="Main.dc.html" style="position: absolute; left: 16px; right: 16px; bottom: 30px; height: 54px; border-radius: 27px; background: #30D158; color: #000000; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center">Continue</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 390, "height": 1000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { goal: 0, act: 2, rate: 10 }; }
+  renderVals() {
+    const segStyle = (on) => 'height: 32px; border: none; border-radius: 16px; font-size: 14px; font-family: inherit; cursor: pointer; padding: 0; ' + (on ? 'background: #636366; color: #FFFFFF; font-weight: 600;' : 'background: transparent; color: #FFFFFF; font-weight: 500;');
+    const goals = ['Lose', 'Maintain', 'Gain'].map((l, i) => ({ label: l, sel: this.state.goal === i ? 'true' : 'false', style: segStyle(this.state.goal === i), pick: () => this.setState({ goal: i }) }));
+    const acts = [['Sedentary', 'Desk job, little exercise', '1.2'], ['Light', '1–3 workouts a week', '1.375'], ['Moderate', '3–5 workouts a week', '1.55'], ['Very active', 'Hard training or physical job', '1.725']];
+    const actRows = acts.map((a, i) => { const on = this.state.act === i; return { name: a[0], sub: a[1], on, sep: i < 3 ? '0.5px solid #38383A' : 'none', pick: () => this.setState({ act: i }) }; });
+    const r = this.state.rate / 10; const lose = this.state.goal !== 1;
+    const wk = Math.round((204.2 - 195) / Math.max(r, 0.1));
+    const date = new Date(2026, 10, 9 + wk * 7).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    const kcal = Math.round(r * 500);
+    const pct = (r / 204.2 * 100).toFixed(2);
+    return { goals, actRows, rateTxt: (this.state.goal === 2 ? '+' : this.state.goal === 1 ? '' : '−') + r.toFixed(1), rate: this.state.rate, onRate: (e) => this.setState({ rate: Number(e.target.value) }),
+      date: this.state.goal === 1 ? 'Holding steady' : date, kcal: this.state.goal === 1 ? '0' : (this.state.goal === 2 ? '+' : '−') + kcal, pct, showRate: this.state.goal !== 1,
+      warn: r > 1.5 };
+  }
+}
+</script>
+</body>
+</html>

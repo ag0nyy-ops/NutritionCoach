@@ -1,0 +1,97 @@
+name: NutritionCoach
+options:
+  bundleIdPrefix: com.jay
+  deploymentTarget:
+    iOS: "27.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: 96567B9QK5
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  NutritionCore:
+    path: Packages/NutritionCore
+  NutritionKit:
+    path: Packages/NutritionKit
+targets:
+  NutritionCoach:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Widgets/TrendWidgetViews.swift     # also compiled into the app for the DEBUG widget gallery
+    dependencies:
+      - target: NutritionWidgets
+      - package: NutritionCore
+      - package: NutritionKit
+        product: NutritionModels
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoach
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Nutrition
+        INFOPLIST_KEY_NSHealthShareUsageDescription: Reads your body weight from Apple Health to build your weight trend.
+        INFOPLIST_KEY_NSHealthUpdateUsageDescription: Saves weigh-ins and nutrition you log to Apple Health.
+        INFOPLIST_KEY_NSCameraUsageDescription: Scans barcodes and nutrition labels so you can log food quickly.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: Reads a photo of a nutrition label you choose.
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+    entitlements:
+      path: App/NutritionCoach.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.jay.NutritionCoach]
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+  NutritionWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widgets
+      - App/Common/WeightSeries.swift
+      - App/Common/Sparkline.swift
+    dependencies:
+      - package: NutritionCore
+      - package: NutritionKit
+        product: NutritionModels
+    info:
+      path: Widgets/Info.plist
+      properties:
+        CFBundleDisplayName: Nutrition
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoach.Widgets
+        TARGETED_DEVICE_FAMILY: "1"
+        SKIP_INSTALL: YES
+    entitlements:
+      path: Widgets/NutritionWidgets.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.jay.NutritionCoach]
+  NutritionCoachUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - UITests
+    dependencies:
+      - target: NutritionCoach
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoachUITests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  NutritionCoach:
+    build:
+      targets:
+        NutritionCoach: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - NutritionCoachUITests

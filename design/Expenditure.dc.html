@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Expenditure</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0A84FF;text-decoration:none}a:hover{color:#409CFF}
+input::placeholder,textarea::placeholder{color:#8E8E93}
+</style>
+</helmet>
+<div style="width: 390px; height: 1300px; box-sizing: border-box; position: relative; overflow: hidden; background: #000000; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif; padding: 58px 16px 0 16px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 44px">
+  <a href="CheckIn.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; color: #FFFFFF; flex-shrink: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></a>
+  <span style="font-size: 17px; font-weight: 600">Expenditure</span>
+  <div style="display: flex; gap: 10px; align-items: center; min-width: 44px; justify-content: flex-end"></div>
+</div>
+<div style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex"><div role="tablist" aria-label="Time range" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 3px; height: 38px; box-sizing: border-box; border-radius: 19px; background: rgba(118,118,128,0.24); flex: 1">
+  <sc-for list="{{ranges}}" as="s" hint-placeholder-count="4">
+    <button type="button" role="tab" aria-selected="{{s.sel}}" onClick="{{s.pick}}" style="{{s.style}}">{{s.label}}</button>
+  </sc-for>
+</div></div>
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px">
+  <div style="display: flex; flex-direction: column; gap: 2px">
+    <span style="font-size: 14px; font-weight: 700; color: #98989D; letter-spacing: 0.4px">ESTIMATED EXPENDITURE</span>
+    <span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 42px; font-weight: 700; letter-spacing: -0.3px; color: #FFFFFF">2,750<span style="font-size: 18px; font-weight: 600; color: #98989D"> kcal/day</span></span>
+  </div>
+  <span style="height: 32px; padding: 0 12px; border-radius: 16px; background: rgba(255,159,10,0.22); color: #FF9F0A; font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 17px; font-weight: 700; display: flex; align-items: center; flex-shrink: 0">+30 /wk</span>
+</div>
+<svg width="100%" height="206" viewBox="0 0 326 206" role="img" aria-label="Weekly expenditure rising from 2,620 to 2,750 kcal while weekly intake averages about 2,200">
+  <g stroke="#38383A" stroke-width="1"><line x1="0" y1="36.3" x2="290" y2="36.3"></line><line x1="0" y1="93.0" x2="290" y2="93.0"></line><line x1="0" y1="149.7" x2="290" y2="149.7"></line></g>
+  <rect x="6" y="100.1" width="22" height="77.9" rx="6" fill="#636366" fill-opacity="0.55"></rect><rect x="42" y="110.0" width="22" height="68.0" rx="6" fill="#636366" fill-opacity="0.55"></rect><rect x="78" y="121.3" width="22" height="56.7" rx="6" fill="#636366" fill-opacity="0.55"></rect><rect x="114" y="128.4" width="22" height="49.6" rx="6" fill="#636366" fill-opacity="0.55"></rect><rect x="150" y="124.2" width="22" height="53.8" rx="6" fill="#636366" fill-opacity="0.55"></rect><rect x="186" y="132.7" width="22" height="45.3" rx="6" fill="#636366" fill-opacity="0.55"></rect><rect x="222" y="121.3" width="22" height="56.7" rx="6" fill="#636366" fill-opacity="0.55"></rect><rect x="258" y="124.2" width="22" height="53.8" rx="6" fill="#636366" fill-opacity="0.55"></rect>
+  <polyline points="17,61.8 53,57.6 89,53.3 125,51.9 161,49.1 197,47.7 233,44.8 269,43.4" fill="none" stroke="#FF9F0A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+  <circle cx="17" cy="61.8" r="3.5" fill="#FF9F0A"></circle><circle cx="53" cy="57.6" r="3.5" fill="#FF9F0A"></circle><circle cx="89" cy="53.3" r="3.5" fill="#FF9F0A"></circle><circle cx="125" cy="51.9" r="3.5" fill="#FF9F0A"></circle><circle cx="161" cy="49.1" r="3.5" fill="#FF9F0A"></circle><circle cx="197" cy="47.7" r="3.5" fill="#FF9F0A"></circle><circle cx="233" cy="44.8" r="3.5" fill="#FF9F0A"></circle><circle cx="269" cy="43.4" r="3.5" fill="#FF9F0A"></circle>
+  <g font-size="12" fill="#98989D" font-family="-apple-system, Inter, sans-serif"><text x="294" y="40.3">2.8k</text><text x="294" y="97.0">2.4k</text><text x="294" y="153.7">2.0k</text><text x="17" y="200" text-anchor="middle">Sep 20</text><text x="89" y="200" text-anchor="middle">Oct 4</text><text x="161" y="200" text-anchor="middle">Oct 18</text><text x="233" y="200" text-anchor="middle">Nov 1</text></g>
+</svg>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; color: #98989D">
+  <span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 3px; border-radius: 2px; background: #FF9F0A"></span>Expenditure</span>
+  <span style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 3px; background: #636366"></span>Intake (weekly avg)</span>
+</div></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 6px 4px 0 4px"><h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #AEAEB2">This Week's Math</h2></div>
+<div style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; padding: 4px 16px"><div style="display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: center; min-height: 46px; gap: 10px; border-bottom: 0.5px solid #38383A;"><span style="font-size: 17px">Average intake</span><span style="font-size: 17px; color: #98989D; text-align: right"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; color: #FFFFFF; font-weight: 600">2,180 kcal</span></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; min-height: 46px; gap: 10px; border-bottom: 0.5px solid #38383A;"><span style="font-size: 17px">Trend change</span><span style="font-size: 17px; color: #98989D; text-align: right">−1.4 lb/wk ≈ <span style="color: #FFFFFF; font-weight: 600">+700 kcal/day</span></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; min-height: 46px; gap: 10px; border-bottom: 0.5px solid #38383A;"><span style="font-size: 17px">Raw estimate</span><span style="font-size: 17px; color: #98989D; text-align: right">2,880 kcal</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; min-height: 46px; gap: 10px; "><span style="font-size: 17px">Smoothed estimate</span><span style="font-size: 17px; color: #98989D; text-align: right"><span style="color: #FF9F0A; font-weight: 700">2,750 kcal</span></span></div>
+</div></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 6px 4px 0 4px"><h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #AEAEB2">Confidence</h2></div>
+<div style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex; align-items: center; justify-content: space-between"><span style="font-size: 20px; font-weight: 700; color: #30D158">High</span><span style="font-size: 15px; color: #98989D">28-day window</span></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+  <div style="background: #2C2C2E; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 22px; font-weight: 700">26<span style="color: #98989D; font-size: 15px">/28</span></span><span style="font-size: 13px; color: #98989D">complete days</span></div>
+  <div style="background: #2C2C2E; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 22px; font-weight: 700">22<span style="color: #98989D; font-size: 15px">/28</span></span><span style="font-size: 13px; color: #98989D">weigh-ins</span></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-top: 0.5px solid #38383A; padding-top: 10px"><span style="font-size: 15px; color: #98989D">Apple Watch active + resting</span><span style="font-size: 15px; color: #98989D">3,140 · not used</span></div></div>
+<span style="font-size: 13px; color: #98989D; padding: 0 4px; line-height: 1.4">Expenditure comes from what you ate and how your trend weight moved, not from watch estimates. Incomplete days are left out.</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 390, "height": 1300}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { range: 1 }; }
+  renderVals() {
+    const segStyle = (on) => 'height: 32px; border: none; border-radius: 16px; font-size: 14px; font-family: inherit; cursor: pointer; padding: 0; ' + (on ? 'background: #636366; color: #FFFFFF; font-weight: 600;' : 'background: transparent; color: #FFFFFF; font-weight: 500;');
+    const ranges = ["M", "3M", "6M", "Y"].map((label, i) => ({ label, sel: i === this.state.range ? 'true' : 'false', style: segStyle(i === this.state.range), pick: () => this.setState({ range: i }) }));
+    return { ranges };
+  }
+}
+</script>
+</body>
+</html>

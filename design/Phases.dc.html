@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Diet Phases</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0A84FF;text-decoration:none}a:hover{color:#409CFF}
+input::placeholder,textarea::placeholder{color:#8E8E93}
+</style>
+</helmet>
+<div style="width: 390px; height: 1000px; box-sizing: border-box; position: relative; overflow: hidden; background: #000000; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif; padding: 58px 16px 0 16px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 44px">
+  <a href="Settings.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; color: #FFFFFF; flex-shrink: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></a>
+  <span style="font-size: 17px; font-weight: 600">Diet Phases</span>
+  <div style="display: flex; gap: 10px; align-items: center; min-width: 44px; justify-content: flex-end"><button type="button" aria-label="Add phase" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; color: #FFFFFF; flex-shrink: 0; padding: 0; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button></div>
+</div>
+<div style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 15px; color: #98989D">Oct 2026 – Apr 2027</span><span style="font-size: 13px; color: #98989D">28 weeks</span></div>
+<div style="display: flex; gap: 4px"><sc-for list="{{tl}}" as="t" hint-placeholder-count="3"><button type="button" onClick="{{t.pick}}" style="{{t.style}}">{{t.name}}</button></sc-for></div>
+<div style="position: relative; height: 14px"><div style="position: absolute; left: 17%; top: 0; width: 2px; height: 10px; background: #FFFFFF"></div><span style="position: absolute; left: 17%; top: -2px; transform: translateX(6px); font-size: 11px; font-weight: 700; color: #FFFFFF">today</span></div></div>
+<div style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 24px; font-weight: 700; color: {{color}}">{{name}}</span><span style="font-size: 15px; color: #98989D">{{range}}</span></div>
+<span style="font-size: 15px; color: #98989D; line-height: 1.35">{{info}}</span>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+  <div style="background: #2C2C2E; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 17px; font-weight: 700">{{wk}}</span><span style="font-size: 12px; color: #98989D">length</span></div>
+  <div style="background: #2C2C2E; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 17px; font-weight: 700">{{rate}}</span><span style="font-size: 12px; color: #98989D">rate</span></div>
+  <div style="background: #2C2C2E; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 17px; font-weight: 700">{{goal}}</span><span style="font-size: 12px; color: #98989D">target</span></div>
+</div></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 6px 4px 0 4px"><h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #AEAEB2">Projected Weight</h2></div>
+<div style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><svg viewBox="0 0 340 130" width="100%" height="130" aria-label="Projected weight across phases"><path d="M0 12 L170 78 L240 78 L340 52" fill="none" stroke="#30D158" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="52" cy="34" r="6" fill="#000" stroke="#FFFFFF" stroke-width="3"></circle><line x1="0" y1="78" x2="340" y2="78" stroke="#38383A" stroke-dasharray="3 5"></line></svg>
+<div style="display: flex; justify-content: space-between; font-size: 12px; color: #98989D"><span>204 lb</span><span>195 lb</span><span>198 lb</span></div></div>
+<span style="font-size: 13px; color: #98989D; padding: 0 4px; line-height: 1.4">Targets update automatically at each phase boundary. Weekly check-ins keep adjusting within the phase.</span>
+<nav aria-label="Tabs" style="position: absolute; left: 18px; right: 18px; bottom: 22px; height: 62px; border-radius: 31px; background: rgba(30,30,32,0.72); backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.14), 0 10px 30px rgba(0,0,0,0.6); display: flex; align-items: center; padding: 4px; box-sizing: border-box">
+<a href="Main.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="4.5"></circle></svg><span style="font-size: 10px; font-weight: 600">Summary</span></a><a href="FoodLog.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 1-3 3.5-3 6.5V13h3v8"></path></svg><span style="font-size: 10px; font-weight: 600">Food Log</span></a><a href="CheckIn.dc.html" aria-current="page" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #30D158; background: rgba(0,0,0,0.55)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 17h16"></path><circle cx="9" cy="7" r="2.5" fill="#0E0E10"></circle><circle cx="15" cy="17" r="2.5" fill="#0E0E10"></circle></svg><span style="font-size: 10px; font-weight: 600">Strategy</span></a><a href="Progress.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 15l4-4 3 3 5-6"></path></svg><span style="font-size: 10px; font-weight: 600">Progress</span></a><a href="AddFood.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="font-size: 10px; font-weight: 600">Search</span></a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 390, "height": 1000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { sel: 0 }; }
+  renderVals() {
+    const ph = [
+      { name: 'Cut', range: 'Oct 6 – Dec 28', wk: 12, c: '#FF375F', rate: '−1.0 lb/wk', goal: '195 lb', flex: 12, info: 'Lose about 12 lb. Currently week 5, on track.' },
+      { name: 'Maintain', range: 'Dec 29 – Jan 25', wk: 4, c: '#0A84FF', rate: '0.0 lb/wk', goal: '195 lb', flex: 4, info: 'Hold weight, let hunger and training recover.' },
+      { name: 'Lean Bulk', range: 'Jan 26 – Apr 19', wk: 12, c: '#30D158', rate: '+0.25 lb/wk', goal: '198 lb', flex: 12, info: 'Slow gain to limit fat. Surplus ~125 kcal.' }
+    ];
+    const tl = ph.map((p, i) => ({ name: p.name, style: 'flex: ' + p.flex + '; height: 44px; border-radius: 14px; border: ' + (this.state.sel === i ? '2px solid #FFFFFF' : '2px solid transparent') + '; background: ' + p.c + '; color: #000000; font-size: 14px; font-weight: 700; cursor: pointer; padding: 0; font-family: inherit; opacity: ' + (this.state.sel === i ? 1 : 0.55), pick: () => this.setState({ sel: i }) }));
+    const p = ph[this.state.sel];
+    return { tl, name: p.name, range: p.range, wk: p.wk + ' weeks', rate: p.rate, goal: p.goal, info: p.info, color: p.c };
+  }
+}
+</script>
+</body>
+</html>

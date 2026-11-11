@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Barcode Scanner</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0A84FF;text-decoration:none}a:hover{color:#409CFF}
+input::placeholder,textarea::placeholder{color:#8E8E93}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #000000; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif; padding: 58px 16px 0 16px; display: flex; flex-direction: column; gap: 14px">
+<div style="position: absolute; inset: 0; background: #0B0B0C" aria-hidden="true">
+  <div style="position: absolute; left: 70px; top: 170px; width: 250px; height: 420px; border-radius: 40px 40px 26px 26px; background: #2A2A2E"></div>
+  <div style="position: absolute; left: 105px; top: 130px; width: 180px; height: 60px; border-radius: 16px 16px 6px 6px; background: #3A3A3F"></div>
+  <div style="position: absolute; left: 100px; top: 260px; width: 190px; height: 140px; border-radius: 10px; background: #E5E5EA"></div>
+  <div style="position: absolute; left: 118px; top: 280px; width: 154px; height: 76px; display: flex; gap: 3px"><div style="width: 3px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 2px; background: #111"></div><div style="width: 4px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 3px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 2px; background: #111"></div><div style="width: 2px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 4px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 3px; background: #111"></div><div style="width: 2px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 3px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 2px; background: #111"></div><div style="width: 4px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 2px; background: #111"></div><div style="width: 3px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 2px; background: #111"></div><div style="width: 1px; background: #111"></div><div style="width: 3px; background: #111"></div></div>
+  <div style="position: absolute; left: 118px; top: 362px; width: 154px; text-align: center; font-size: 12px; color: #111; letter-spacing: 2px; font-family: monospace">0 52000 33893 4</div>
+</div>
+<div style="position: absolute; left: 70px; top: 230px; width: 250px; height: 200px" aria-hidden="true">
+  <div style="position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-left: 4px solid #30D158; border-top: 4px solid #30D158; border-top-left-radius: 18px"></div>
+  <div style="position: absolute; right: 0; top: 0; width: 36px; height: 36px; border-right: 4px solid #30D158; border-top: 4px solid #30D158; border-top-right-radius: 18px"></div>
+  <div style="position: absolute; left: 0; bottom: 0; width: 36px; height: 36px; border-left: 4px solid #30D158; border-bottom: 4px solid #30D158; border-bottom-left-radius: 18px"></div>
+  <div style="position: absolute; right: 0; bottom: 0; width: 36px; height: 36px; border-right: 4px solid #30D158; border-bottom: 4px solid #30D158; border-bottom-right-radius: 18px"></div>
+</div>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: center; height: 44px">
+  <a href="AddFood.dc.html" aria-label="Close" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; color: #FFFFFF; flex-shrink: 0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+  <div role="tablist" aria-label="Scan mode" style="display: flex; padding: 3px; border-radius: 20px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5)">
+    <sc-for list="{{modes}}" as="s" hint-placeholder-count="2"><button type="button" role="tab" aria-selected="{{s.sel}}" onClick="{{s.pick}}" style="{{s.style}}">{{s.label}}</button></sc-for>
+  </div>
+  <button type="button" aria-label="Flashlight" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; color: #FFFFFF; flex-shrink: 0; padding: 0; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 6h-6zM9 9h6v12H9z"></path><path d="M12 13v3"></path></svg></button>
+</div>
+<span style="position: relative; align-self: center; margin-top: 380px; padding: 8px 14px; border-radius: 18px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); font-size: 15px; font-weight: 500">{{hint}}</span>
+<div style="position: absolute; left: 12px; right: 12px; bottom: 24px; border-radius: 34px; background: rgba(28,28,30,0.92); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); border: 0.5px solid rgba(255,255,255,0.12); padding: 18px; display: flex; flex-direction: column; gap: 12px">
+  <sc-if value="{{isBarcode}}" hint-placeholder-val="{{true}}">
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #30D158"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#30D158" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Found · Open Food Facts</div>
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 10px">
+        <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-size: 19px; font-weight: 700">Premier Protein Shake</span><span style="font-size: 14px; color: #98989D">Chocolate · 11 fl oz · 30P 4C 3F</span></div>
+        <span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 28px; font-weight: 700; flex-shrink: 0">160<span style="font-size: 14px; color: #98989D"> kcal</span></span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <a href="FoodDetail.dc.html" style="height: 48px; border-radius: 24px; background: rgba(118,118,128,0.24); color: #FFFFFF; font-size: 17px; font-weight: 600; display: flex; align-items: center; justify-content: center">Adjust</a>
+        <a href="FoodLog.dc.html" style="height: 48px; border-radius: 24px; background: #30D158; color: #000000; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center">Add to Dinner</a>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{isLabel}}" hint-placeholder-val="{{false}}">
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <span style="font-size: 17px; font-weight: 700">Reading the label…</span>
+      <span style="font-size: 14px; color: #98989D; line-height: 1.35">Serving size, calories and macros are read on-device and saved as a custom food you can edit.</span>
+      <button type="button" style="height: 48px; border-radius: 24px; border: none; background: #FFFFFF; color: #000000; font-size: 17px; font-weight: 700; font-family: inherit; cursor: pointer">Capture Label</button>
+    </div>
+  </sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 390, "height": 844}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { mode: 0 }; }
+  renderVals() {
+    const m = this.state.mode;
+    const base = 'height: 34px; padding: 0 16px; border: none; border-radius: 17px; font-size: 15px; font-family: inherit; cursor: pointer; ';
+    const modes = ['Barcode','Label'].map((label, i) => ({ label, sel: i === m ? 'true' : 'false', style: base + (i === m ? 'background: #FFFFFF; color: #000000; font-weight: 600;' : 'background: transparent; color: #FFFFFF; font-weight: 500;'), pick: () => this.setState({ mode: i }) }));
+    return { modes, isBarcode: m === 0, isLabel: m === 1, hint: m === 0 ? 'Center the barcode in the frame' : 'Fit the whole Nutrition Facts panel' };
+  }
+}
+</script>
+</body>
+</html>

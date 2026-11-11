@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Add Food</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0A84FF;text-decoration:none}a:hover{color:#409CFF}
+input::placeholder,textarea::placeholder{color:#8E8E93}
+</style>
+</helmet>
+<div style="width: 390px; height: 1000px; box-sizing: border-box; position: relative; overflow: hidden; background: #000000; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif; padding: 58px 16px 0 16px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 44px">
+  <div></div>
+  <div style="display: flex; gap: 10px; align-items: center"><a href="Recipe.dc.html" aria-label="Create food or recipe" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; color: #FFFFFF; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path><rect x="3" y="3" width="18" height="18" rx="5"></rect></svg></a></div>
+</div>
+<h1 style="margin: -6px 0 0 4px; font-size: 34px; font-weight: 700; letter-spacing: 0.3px">Add Food</h1>
+<div style="display: flex; align-items: center; gap: 8px">
+  <span style="font-size: 15px; color: #98989D">Adding to</span>
+  <button type="button" style="height: 32px; padding: 0 12px; border-radius: 16px; border: none; background: rgba(48,209,88,0.18); color: #30D158; font-size: 15px; font-weight: 600; font-family: inherit; display: flex; align-items: center; gap: 4px; cursor: pointer">{{countText}} <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; height: 46px; border-radius: 23px; background: rgba(118,118,128,0.24); padding: 0 14px">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#98989D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+  <label for="search" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search foods</label>
+  <input id="search" type="search" placeholder="Foods, brands, recipes" style="flex: 1; min-width: 0; background: none; border: none; outline: none; color: #FFFFFF; font-size: 17px; font-family: inherit">
+  <button type="button" aria-label="Dictate" style="background: none; border: none; padding: 0; color: #98989D; cursor: pointer; display: flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg></button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px">
+  <a href="Scanner.dc.html" style="height: 84px; border-radius: 22px; background: #1C1C1E; color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#30D158" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M21 7V5a2 2 0 0 0-2-2h-2M3 17v2a2 2 0 0 0 2 2h2M21 17v2a2 2 0 0 1-2 2h-2M7 8v8M10 8v8M13.5 8v8M17 8v8"></path></svg><span style="font-size: 12px; font-weight: 600">Barcode</span></a><a href="Scanner.dc.html" style="height: 84px; border-radius: 22px; background: #1C1C1E; color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"></rect><path d="M8.5 7.5h7M8.5 11h7M8.5 14.5h4"></path></svg><span style="font-size: 12px; font-weight: 600">Label</span></a><a href="Describe.dc.html" style="height: 84px; border-radius: 22px; background: #1C1C1E; color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#BF5AF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"></path><path d="M18.5 15l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"></path></svg><span style="font-size: 12px; font-weight: 600">Describe</span></a><a href="FoodDetail.dc.html" style="height: 84px; border-radius: 22px; background: #1C1C1E; color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF9F0A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6z"></path></svg><span style="font-size: 12px; font-weight: 600">Quick Add</span></a>
+</div>
+<div style="display: flex"><div role="tablist" aria-label="Food sources" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 3px; height: 38px; box-sizing: border-box; border-radius: 19px; background: rgba(118,118,128,0.24); flex: 1">
+  <sc-for list="{{tabs}}" as="s" hint-placeholder-count="4">
+    <button type="button" role="tab" aria-selected="{{s.sel}}" onClick="{{s.pick}}" style="{{s.style}}">{{s.label}}</button>
+  </sc-for>
+</div></div>
+<div style="background: #1C1C1E; border-radius: 26px; overflow: hidden">
+  <sc-for list="{{results}}" as="r" hint-placeholder-count="6">
+    <div style="display: flex; align-items: center; padding-left: 16px; height: 62px">
+      <div style="flex: 1; display: flex; align-items: center; gap: 12px; height: 62px; padding-right: 14px; border-bottom: {{r.sep}}; min-width: 0">
+        <a href="FoodDetail.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; color: #FFFFFF">
+          <span style="font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.name}}</span>
+          <span style="font-size: 13px; color: #98989D; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.sub}}</span>
+        </a>
+        <button type="button" aria-label="{{r.aria}}" aria-pressed="{{r.pressed}}" onClick="{{r.add}}" style="{{r.btn}}">
+          <sc-if value="{{r.added}}" hint-placeholder-val="{{false}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></sc-if>
+          <sc-if value="{{r.notAdded}}" hint-placeholder-val="{{true}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+        </button>
+      </div>
+    </div>
+  </sc-for>
+</div>
+<nav aria-label="Tabs" style="position: absolute; left: 18px; right: 18px; bottom: 22px; height: 62px; border-radius: 31px; background: rgba(30,30,32,0.72); backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.14), 0 10px 30px rgba(0,0,0,0.6); display: flex; align-items: center; padding: 4px; box-sizing: border-box">
+<a href="Main.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="4.5"></circle></svg><span style="font-size: 10px; font-weight: 600">Summary</span></a><a href="FoodLog.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 1-3 3.5-3 6.5V13h3v8"></path></svg><span style="font-size: 10px; font-weight: 600">Food Log</span></a><a href="CheckIn.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 17h16"></path><circle cx="9" cy="7" r="2.5" fill="#232325"></circle><circle cx="15" cy="17" r="2.5" fill="#232325"></circle></svg><span style="font-size: 10px; font-weight: 600">Strategy</span></a><a href="Progress.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 15l4-4 3 3 5-6"></path></svg><span style="font-size: 10px; font-weight: 600">Progress</span></a><a href="AddFood.dc.html" aria-current="page" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #30D158; background: rgba(0,0,0,0.55)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="font-size: 10px; font-weight: 600">Search</span></a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 390, "height": 1000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { tab: 0, added: {} }; }
+  renderVals() {
+    const segStyle = (on) => 'height: 32px; border: none; border-radius: 16px; font-size: 14px; font-family: inherit; cursor: pointer; padding: 0; ' + (on ? 'background: #636366; color: #FFFFFF; font-weight: 600;' : 'background: transparent; color: #FFFFFF; font-weight: 500;');
+    const tabs = ["Recent", "Favorites", "My Foods", "Recipes"].map((label, i) => ({ label, sel: i === this.state.tab ? 'true' : 'false', style: segStyle(i === this.state.tab), pick: () => this.setState({ tab: i }) }));
+    const sets = [
+      [ { name: 'Chicken Breast, raw', sub: 'USDA · 8 oz · 270 kcal · 51g protein' }, { name: 'Jasmine Rice, cooked', sub: 'USDA · 300 g · 390 kcal' }, { name: 'Premier Protein Shake', sub: 'Open Food Facts · 160 kcal · 30g protein' }, { name: '93/7 Ground Beef, raw', sub: 'USDA · 6 oz · 260 kcal · 36g protein' }, { name: 'Shrimp, raw', sub: 'USDA · 6 oz · 150 kcal · 34g protein' }, { name: 'Chicken + Rice Prep', sub: 'Recipe · 1 serving · 650 kcal · 67g protein' } ],
+      [ { name: 'Smash Burger', sub: 'Custom · 690 kcal · 44g protein' }, { name: 'Premier Protein Shake', sub: 'Open Food Facts · 160 kcal · 30g protein' }, { name: 'Slim Jim Giant', sub: 'Open Food Facts · 150 kcal' }, { name: 'Gatorade Protein Bar', sub: 'Open Food Facts · 290 kcal · 20g protein' } ],
+      [ { name: 'Chicken Burrito Bowl', sub: 'Custom · 380 kcal · 28g protein' }, { name: 'Smash Burger', sub: 'Custom · 690 kcal · 44g protein' } ],
+      [ { name: 'Chicken + Rice Prep', sub: '5 servings · 650 kcal each' }, { name: 'Garlic Shrimp Skewers', sub: '4 servings · 240 kcal each' } ]
+    ];
+    const list = sets[this.state.tab];
+    const results = list.map((r, i) => { const key = this.state.tab + '-' + i; const added = !!this.state.added[key];
+      return { ...r, added, notAdded: !added, aria: 'Add ' + r.name, pressed: added ? 'true' : 'false',
+        sep: i < list.length - 1 ? '0.5px solid #38383A' : 'none',
+        btn: 'width: 32px; height: 32px; border-radius: 16px; border: none; display: flex; align-items: center; justify-content: center; flex-shrink: 0; cursor: pointer; padding: 0; ' + (added ? 'background: #30D158; color: #000000;' : 'background: rgba(48,209,88,0.2); color: #30D158;'),
+        add: () => this.setState({ added: { ...this.state.added, [key]: !added } }) }; });
+    const count = Object.values(this.state.added).filter(Boolean).length;
+    return { tabs, results, countText: count ? count + ' selected · Done' : 'Dinner', hasCount: count > 0 };
+  }
+}
+</script>
+</body>
+</html>

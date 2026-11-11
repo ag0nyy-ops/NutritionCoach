@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Summary</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0A84FF;text-decoration:none}a:hover{color:#409CFF}
+input::placeholder,textarea::placeholder{color:#8E8E93}
+</style>
+</helmet>
+<div style="width: 390px; height: 1140px; box-sizing: border-box; position: relative; overflow: hidden; background: #000000; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif; padding: 58px 16px 0 16px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 44px">
+  <div></div>
+  <div style="display: flex; gap: 10px; align-items: center"><a href="AddFood.dc.html" aria-label="Log food" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(44,44,46,0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; color: #FFFFFF; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#30D158" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></a><a href="Settings.dc.html" aria-label="Profile and settings" style="width: 40px; height: 40px; border-radius: 20px; background: linear-gradient(180deg, #8E8E93, #48484A); color: #FFFFFF; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center">A</a></div>
+</div>
+<h1 style="margin: -6px 0 0 4px; font-size: 34px; font-weight: 700; letter-spacing: 0.3px">Summary</h1>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 6px 4px 0 4px"><h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #AEAEB2">Today</h2><a href="FoodLog.dc.html" style="font-size: 17px">Food Log</a></div>
+<a href="FoodLog.dc.html" style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; align-items: center; gap: 18px; color: #FFFFFF">
+  <svg width="132" height="132" viewBox="0 0 120 120" role="img" aria-label="Calories, protein, carbs and fat rings" style="flex-shrink: 0">
+  <g transform="rotate(-90 60 60)" fill="none" stroke-width="11" stroke-linecap="round">
+    <circle cx="60" cy="60" r="53" stroke="#30D158" stroke-opacity="0.22"></circle><circle cx="60" cy="60" r="53" stroke="#30D158" stroke-dasharray="224 333"></circle>
+    <circle cx="60" cy="60" r="40.5" stroke="#0A84FF" stroke-opacity="0.22"></circle><circle cx="60" cy="60" r="40.5" stroke="#0A84FF" stroke-dasharray="186 255"></circle>
+    <circle cx="60" cy="60" r="28" stroke="#FFD60A" stroke-opacity="0.22"></circle><circle cx="60" cy="60" r="28" stroke="#FFD60A" stroke-dasharray="110 176"></circle>
+    <circle cx="60" cy="60" r="15.5" stroke="#FF375F" stroke-opacity="0.22"></circle><circle cx="60" cy="60" r="15.5" stroke="#FF375F" stroke-dasharray="62 98"></circle>
+  </g>
+</svg>
+  <div style="flex: 1; display: flex; flex-direction: column; gap: 6px">
+    <div style="display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Calories</span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 21px; font-weight: 700; color: #30D158">1,480/2,200<span style="font-size: 12px"> KCAL</span></span></div>
+    <div style="display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Protein</span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 18px; font-weight: 700; color: #0A84FF">128/175<span style="font-size: 12px"> G</span></span></div>
+    <div style="display: flex; gap: 16px"><div style="display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Carbs</span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 18px; font-weight: 700; color: #FFD60A">150/240<span style="font-size: 12px"> G</span></span></div><div style="display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Fat</span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 18px; font-weight: 700; color: #FF375F">38/60<span style="font-size: 12px"> G</span></span></div></div>
+  </div>
+</a>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 6px 4px 0 4px"><h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #AEAEB2">Pinned</h2><button type="button" style="background: none; border: none; padding: 0; font-size: 17px; color: #0A84FF; font-family: inherit; cursor: pointer">Edit</button></div>
+<a href="Progress.dc.html" style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex; justify-content: space-between; align-items: center">
+  <span style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; color: #BF5AF2"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#BF5AF2" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"></rect><path d="M8 10a4 4 0 0 1 8 0M12 10l1.5-2"></path></svg>Trend Weight</span>
+  <span style="display: flex; align-items: center; gap: 6px; font-size: 15px; color: #98989D">7:12 AM <svg width="9" height="14" viewBox="0 0 10 16" fill="none" stroke="#5A5A5E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6-6 6"></path></svg></span>
+</div>
+  <div style="display: flex; justify-content: space-between; align-items: flex-end">
+    <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -0.3px; color: #FFFFFF">193.6<span style="font-size: 17px; font-weight: 600; color: #98989D"> lb</span></span><span style="font-size: 14px; color: #98989D">Down 1.4 lb/wk · 14-day rate</span></div>
+    <svg width="120" height="48" viewBox="0 0 120 48" aria-hidden="true"><polyline points="0,6.0 4,6.9 8,7.8 12,8.6 16,9.5 20,10.4 24,11.3 28,12.2 32,13.0 36,13.9 40,14.8 44,15.7 48,16.6 52,17.4 56,18.3 60,19.2 64,20.1 68,21.0 72,21.8 76,22.7 80,23.6 84,24.5 88,25.4 92,26.2 96,27.1 100,28.0 104,28.9 108,29.8 112,30.6 116,31.5 120,32.4" fill="none" stroke="#BF5AF2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></polyline><circle cx="120" cy="32.4" r="4.5" fill="#BF5AF2" stroke="#1C1C1E" stroke-width="2"></circle></svg>
+  </div></a>
+<a href="Expenditure.dc.html" style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex; justify-content: space-between; align-items: center">
+  <span style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; color: #FF9F0A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF9F0A" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 1.5-5 3-6 0 2 1 3.5 2.5 3.5C11 9 10 5 12 2z"></path></svg>Expenditure</span>
+  <span style="display: flex; align-items: center; gap: 6px; font-size: 15px; color: #98989D">Updated 6:00 AM <svg width="9" height="14" viewBox="0 0 10 16" fill="none" stroke="#5A5A5E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6-6 6"></path></svg></span>
+</div>
+  <div style="display: flex; justify-content: space-between; align-items: flex-end">
+    <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -0.3px; color: #FFFFFF">2,750<span style="font-size: 17px; font-weight: 600; color: #98989D"> kcal</span></span><span style="font-size: 14px; color: #98989D">Up 30 this week · high confidence</span></div>
+    <svg width="96" height="46" viewBox="0 0 96 46" aria-hidden="true"><rect x="0" y="22" width="9" height="24" rx="3" fill="#FF9F0A" fill-opacity="0.35"></rect><rect x="14" y="20" width="9" height="26" rx="3" fill="#FF9F0A" fill-opacity="0.35"></rect><rect x="28" y="19" width="9" height="27" rx="3" fill="#FF9F0A" fill-opacity="0.35"></rect><rect x="42" y="17" width="9" height="29" rx="3" fill="#FF9F0A" fill-opacity="0.35"></rect><rect x="56" y="16" width="9" height="30" rx="3" fill="#FF9F0A" fill-opacity="0.35"></rect><rect x="70" y="14" width="9" height="32" rx="3" fill="#FF9F0A" fill-opacity="0.35"></rect><rect x="84" y="11" width="9" height="35" rx="3" fill="#FF9F0A" fill-opacity="1"></rect></svg>
+  </div></a>
+<a href="CheckIn.dc.html" style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; "><div style="display: flex; align-items: center; gap: 12px">
+  <div style="flex: 1; display: flex; flex-direction: column; gap: 3px">
+    <span style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; color: #30D158"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#30D158" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 17h16"></path><circle cx="9" cy="7" r="2.5" fill="#1C1C1E"></circle><circle cx="15" cy="17" r="2.5" fill="#1C1C1E"></circle></svg>Weekly Check-in</span>
+    <span style="font-size: 17px; font-weight: 600">New targets are ready</span>
+    <span style="font-size: 14px; color: #98989D">Calories −50 · goal in ~1 week</span>
+  </div>
+  <span style="height: 36px; padding: 0 16px; border-radius: 18px; background: #30D158; color: #000000; font-size: 15px; font-weight: 600; display: flex; align-items: center">Review</span>
+</div></a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+  <a href="BodyFat.dc.html" style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; gap: 4px; padding: 14px"><span style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #FF375F"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF375F" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="2.5"></circle><circle cx="17" cy="17" r="2.5"></circle><path d="M19 5L5 19"></path></svg>Body Fat</span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -0.3px; color: #FFFFFF">20.8<span style="font-size: 13px; font-weight: 600; color: #98989D"> %</span></span><span style="font-size: 13px; color: #98989D">−3.0 pts · 3 mo</span></a>
+  <a href="BodyFat.dc.html" style="background: #1C1C1E; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF; gap: 4px; padding: 14px"><span style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #64D2FF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64D2FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="2"></circle><path d="M5 9h14M12 9v6M12 15l-3 6M12 15l3 6M3 7v4M21 7v4"></path></svg>Lean Mass</span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -0.3px; color: #FFFFFF">153.3<span style="font-size: 13px; font-weight: 600; color: #98989D"> lb</span></span><span style="font-size: 13px; color: #98989D">−5.0 lb · 3 mo</span></a>
+</div>
+<nav aria-label="Tabs" style="position: absolute; left: 18px; right: 18px; bottom: 22px; height: 62px; border-radius: 31px; background: rgba(30,30,32,0.72); backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); border: 0.5px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 1px rgba(255,255,255,0.14), 0 10px 30px rgba(0,0,0,0.6); display: flex; align-items: center; padding: 4px; box-sizing: border-box">
+<a href="Main.dc.html" aria-current="page" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #30D158; background: rgba(0,0,0,0.55)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="4.5"></circle></svg><span style="font-size: 10px; font-weight: 600">Summary</span></a><a href="FoodLog.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 1-3 3.5-3 6.5V13h3v8"></path></svg><span style="font-size: 10px; font-weight: 600">Food Log</span></a><a href="CheckIn.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 17h16"></path><circle cx="9" cy="7" r="2.5" fill="#232325"></circle><circle cx="15" cy="17" r="2.5" fill="#232325"></circle></svg><span style="font-size: 10px; font-weight: 600">Strategy</span></a><a href="Progress.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 15l4-4 3 3 5-6"></path></svg><span style="font-size: 10px; font-weight: 600">Progress</span></a><a href="AddFood.dc.html" style="flex: 1; height: 54px; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="font-size: 10px; font-weight: 600">Search</span></a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 390, "height": 1140}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

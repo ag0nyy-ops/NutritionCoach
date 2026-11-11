@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Widgets</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0A84FF;text-decoration:none}a:hover{color:#409CFF}
+input::placeholder,textarea::placeholder{color:#8E8E93}
+</style>
+</helmet>
+<div style="width: 390px; height: 1000px; box-sizing: border-box; position: relative; overflow: hidden; background: #000000; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif; padding: 58px 16px 0 16px; display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 24px 4px 0; font-size: 34px; font-weight: 700">Widgets</h1>
+<span style="font-size: 15px; color: #98989D; padding: 0 4px; margin-top: -8px">Home screen and lock screen. Tapping opens the matching tab.</span>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 6px 4px 0 4px"><h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #AEAEB2">Home Screen</h2></div>
+<div style="display: flex; gap: 14px"><div style="width: 158px; height: 158px; border-radius: 28px; background: #1C1C1E; padding: 14px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 8px 24px rgba(0,0,0,0.5); flex-shrink: 0"><div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 13px; font-weight: 700; color: #30D158">Calories</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#30D158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 1-3 3.5-3 6.5V13h3v8"></path></svg></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 38px; font-weight: 700; line-height: 1">620</span><span style="font-size: 13px; color: #98989D">kcal remaining</span></div>
+<div style="height: 8px; border-radius: 4px; background: #2C2C2E"><div style="width: 74%; height: 8px; border-radius: 4px; background: #30D158"></div></div></div><div style="width: 158px; height: 158px; border-radius: 28px; background: #1C1C1E; padding: 14px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 8px 24px rgba(0,0,0,0.5); flex-shrink: 0"><div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 13px; font-weight: 700; color: #0A84FF">Trend</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"></rect><path d="M8 10a4 4 0 0 1 8 0M12 10l1.5-2"></path></svg></div>
+<div style="display: flex; flex-direction: column"><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 34px; font-weight: 700; line-height: 1">203.4 <span style="font-size: 15px; color: #98989D">lb</span></span><span style="font-size: 13px; font-weight: 600; color: #30D158">−1.0 lb / wk</span></div>
+<svg width="130" height="38" viewBox="0 0 102 38" aria-hidden="true"><path d="M2 34 L16 31 L30 33 L44 27 L58 28 L72 22 L86 19 L100 14" fill="none" stroke="#0A84FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div>
+<div style="width: 338px; height: 158px; border-radius: 28px; background: #1C1C1E; padding: 14px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 8px 24px rgba(0,0,0,0.5); flex-shrink: 0"><div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 13px; font-weight: 700; color: #30D158">Today</span><span style="font-size: 13px; color: #98989D">1,780 / 2,400 kcal</span></div>
+<div style="display: flex; justify-content: space-around; align-items: center"><svg style="flex-shrink:0" width="70" height="70" viewBox="0 0 70 70" aria-hidden="true"><circle cx="35.0" cy="35.0" r="30.5" fill="none" stroke="#30D158" stroke-opacity="0.25" stroke-width="9"></circle><circle cx="35.0" cy="35.0" r="30.5" fill="none" stroke="#30D158" stroke-width="9" stroke-linecap="round" stroke-dasharray="141.8 191.6" transform="rotate(-90 35.0 35.0)"></circle></svg><div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26.0" cy="26.0" r="22.5" fill="none" stroke="#FF375F" stroke-opacity="0.25" stroke-width="7"></circle><circle cx="26.0" cy="26.0" r="22.5" fill="none" stroke="#FF375F" stroke-width="7" stroke-linecap="round" stroke-dasharray="101.8 141.4" transform="rotate(-90 26.0 26.0)"></circle></svg><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 16px; font-weight: 700">46<span style="font-size: 11px; color: #98989D">g</span></span><span style="font-size: 11px; color: #98989D">Protein left</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26.0" cy="26.0" r="22.5" fill="none" stroke="#FFD60A" stroke-opacity="0.25" stroke-width="7"></circle><circle cx="26.0" cy="26.0" r="22.5" fill="none" stroke="#FFD60A" stroke-width="7" stroke-linecap="round" stroke-dasharray="84.8 141.4" transform="rotate(-90 26.0 26.0)"></circle></svg><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 16px; font-weight: 700">88<span style="font-size: 11px; color: #98989D">g</span></span><span style="font-size: 11px; color: #98989D">Carbs left</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26.0" cy="26.0" r="22.5" fill="none" stroke="#64D2FF" stroke-opacity="0.25" stroke-width="7"></circle><circle cx="26.0" cy="26.0" r="22.5" fill="none" stroke="#64D2FF" stroke-width="7" stroke-linecap="round" stroke-dasharray="96.1 141.4" transform="rotate(-90 26.0 26.0)"></circle></svg><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 16px; font-weight: 700">21<span style="font-size: 11px; color: #98989D">g</span></span><span style="font-size: 11px; color: #98989D">Fat left</span></div></div></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 6px 4px 0 4px"><h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #AEAEB2">Lock Screen</h2></div>
+<div style="border-radius: 34px; padding: 28px 20px; background: linear-gradient(160deg,#2B3A67,#1B1B2F 60%,#3A1F4D); display: flex; flex-direction: column; align-items: center; gap: 16px">
+  <span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 64px; font-weight: 700; letter-spacing: -1px">9:41</span>
+  <div style="display: flex; gap: 12px; align-items: center"><div style="width: 76px; height: 76px; border-radius: 38px; background: rgba(255,255,255,0.14); backdrop-filter: blur(20px); display: flex; align-items: center; justify-content: center; position: relative"><svg width="70" height="70" viewBox="0 0 70 70" aria-hidden="true"><circle cx="35.0" cy="35.0" r="31.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="7"></circle><circle cx="35.0" cy="35.0" r="31.5" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-dasharray="146.5 197.9" transform="rotate(-90 35.0 35.0)"></circle></svg><span style="position: absolute; font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 17px; font-weight: 700">620</span></div><div style="width: 170px; height: 76px; border-radius: 20px; background: rgba(255,255,255,0.14); padding: 10px 12px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 2px"><span style="font-size: 12px; font-weight: 600; opacity: 0.8">Trend weight</span><span style="font-family: ui-rounded, 'SF Pro Rounded', -apple-system, Inter, sans-serif; font-size: 24px; font-weight: 700">203.4 lb</span><span style="font-size: 12px; opacity: 0.8">−1.0 lb / week</span></div></div>
+</div>
+<span style="font-size: 13px; color: #98989D; padding: 0 4px; line-height: 1.35">Quick-log buttons live in Shortcuts and the Action Button: "Log weight", "Repeat breakfast".</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 390, "height": 1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

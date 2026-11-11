@@ -49,8 +49,13 @@ struct SummaryView: View {
                     AggressiveBannerHost()
                     if activeGoals.isEmpty && !onboardingDone { setupCard }
                     sectionHeader("Today", trailing: ("Food", { router.tab = .food }))
-                    NavigationLink(value: SummaryRoute.calories) { CaloriesCard(eaten: todays.totals, target: targets.current(on: today)) }.matchedTransitionSource(id: SummaryRoute.calories, in: zoom)
-                    NavigationLink(value: SummaryRoute.macros) { MacrosCard(eaten: todays.totals, target: targets.current(on: today)) }.matchedTransitionSource(id: SummaryRoute.macros, in: zoom)
+                    #if DEBUG
+                    if let v = UserDefaults.standard.string(forKey: "summaryRings"), let style = RingStyleMock(rawValue: v) {
+                        RingCardMock(style: style, eaten: todays.totals, target: targets.current(on: today))      // mock for choosing a style
+                    } else { classicTodayCards }
+                    #else
+                    classicTodayCards
+                    #endif
 
                     sectionHeader("Trends")
                     weightCard
@@ -122,6 +127,11 @@ struct SummaryView: View {
             .controlSize(.large)
         }
         .foodCard()
+    }
+
+    @ViewBuilder private var classicTodayCards: some View {
+        NavigationLink(value: SummaryRoute.calories) { CaloriesCard(eaten: todays.totals, target: targets.current(on: today)) }.matchedTransitionSource(id: SummaryRoute.calories, in: zoom)
+        NavigationLink(value: SummaryRoute.macros) { MacrosCard(eaten: todays.totals, target: targets.current(on: today)) }.matchedTransitionSource(id: SummaryRoute.macros, in: zoom)
     }
 
     private func sectionHeader(_ title: String, trailing: (String, () -> Void)? = nil) -> some View {

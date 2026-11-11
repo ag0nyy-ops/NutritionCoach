@@ -5,7 +5,9 @@ final class PhotoSafetyTests: AppTestCase {
     func testThePrivateCloudComputeRowIsNotOfferedWithoutTheEntitlement() {
         launch(["-openSettings", "YES"], tabBar: false)
         wait(app.navigationBars["Settings"], 10)
-        app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Food Logging'")).firstMatch.tap()
+        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Food Logging'")).firstMatch
+        for _ in 0..<4 where !row.exists || !row.isHittable { app.swipeUp() }
+        wait(row, 5).tap()
         XCTAssertTrue(wait(any("Meal Names"), 8).exists, "the Food Logging screen should open")
         XCTAssertFalse(any("Private Cloud Compute").exists, "no toggle for a feature this build isn't entitled to")
     }

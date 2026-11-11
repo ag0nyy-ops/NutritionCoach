@@ -125,7 +125,7 @@ final class FirstLaunchTests: AppTestCase {
         app.buttons["Start Plan"].tap()
         // a plan exists: the Summary now shows a calorie target instead of the setup card
         XCTAssertFalse(app.buttons["Set Up"].waitForExistence(timeout: 6))
-        XCTAssertTrue(wait(any("Target"), 10, "Calories should now show a target").exists)
+        XCTAssertTrue(wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Calories, ' AND label CONTAINS ' left'")).firstMatch, 10, "the rings card should now show a target and what is left").exists)
         shot("first-launch-done")
     }
 }

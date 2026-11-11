@@ -10,8 +10,8 @@ extension Color {
     static let carbs = Color.yellow
     static let protein = Color.blue
     static let fat = Color(red: 1.0, green: 0.40, blue: 0.24)        // red-orange
-    /// Calories past the target: a different colour from every ring, not a celebration.
-    static let caloriesOver = Color(red: 0.90, green: 0.30, blue: 0.75)
+    /// Calories past the target: the second lap and the "over" number turn amber.
+    static let caloriesOver = Color(red: 1.0, green: 0.62, blue: 0.08)         // amber warning tint
     static let calories = Color.green
     /// Cards use the system secondary grouped background (#1C1C1E in dark mode, white in light).
     static let card = Color(.secondarySystemGroupedBackground)

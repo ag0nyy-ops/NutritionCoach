@@ -180,6 +180,6 @@ enum DebugLaunch {
 
 extension SummaryRoute {
     static func debugNamed(_ n: String) -> SummaryRoute? { allDebug[n] }
-    private static var allDebug: [String: SummaryRoute] { ["weight": .weight, "calories": .calories, "macros": .macros, "protein": .protein, "carbs": .carbs, "fat": .fat, "energy": .energy, "activity": .activity, "bodyFat": .bodyFat, "leanMass": .leanMass, "expenditure": .energy, "expenditureDebug": .expenditureDebug] }
+    private static var allDebug: [String: SummaryRoute] { ["weight": .weight, "calories": .calories, "macros": .macros, "protein": .protein, "carbs": .carbs, "fat": .fat, "energy": .energy, "activity": .activity, "bodyFat": .bodyFat, "leanMass": .leanMass, "expenditure": .energy, "expenditureDebug": .expenditureDebug, "ringsPreview": .ringsPreview] }
 }
 #endif

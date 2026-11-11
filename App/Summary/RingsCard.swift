@@ -12,6 +12,8 @@ enum RingMetric: String, CaseIterable, Identifiable, Hashable {
     func value(_ n: Nutrition) -> Double { switch self { case .calories: n.kcal; case .protein: n.protein; case .carbs: n.carbs; case .fat: n.fat } }
     func target(_ t: DailyTarget?) -> Double? { guard let t else { return nil }; return switch self { case .calories: t.kcal; case .protein: t.protein; case .carbs: t.carbs; case .fat: t.fat } }
     init(_ m: RingMacro) { self = RingMetric(rawValue: m.rawValue)! }
+    /// A small symbol at the ring's start (ours, not the Fitness arrows).
+    var glyph: String { switch self { case .calories: "flame.fill"; case .protein: "fish.fill"; case .carbs: "leaf.fill"; case .fat: "drop.fill" } }
     var route: SummaryRoute { switch self { case .calories: .calories; case .protein: .protein; case .carbs: .carbs; case .fat: .fat } }
 }
 
@@ -57,6 +59,7 @@ struct RingsCard: View {
         }
         .contentShape(.rect(cornerRadius: 20))
         .onTapGesture { onOpen?(.calories) }
+        .sensoryFeedback(trigger: order.filter { fraction($0) >= 1 }.count) { old, new in new > old ? .impact(weight: .light) : nil }          // a ring just crossed 100%
         .accessibilityElement(children: .ignore)
         .accessibilityAddTraits(onOpen == nil ? [] : .isButton)
         .accessibilityLabel(accessibility(left: left))
@@ -74,30 +77,21 @@ struct RingsCard: View {
     // MARK: rings
 
     private func rings(over: Bool) -> some View {
-        let size: CGFloat = 158, line: CGFloat = 12, step: CGFloat = 16          // 12 pt stroke + 4 pt gap
-        return ZStack {
-            ForEach(Array(order.enumerated()), id: \.element) { index, m in
-                let d = size - CGFloat(index) * step * 2
-                let color = (m == .calories && over) ? Color.caloriesOver : m.color
-                Ring(fraction: fraction(m), color: color, line: line)
-                    .frame(width: d - line, height: d - line)
-                    .contentShape(Annulus(thickness: step))
-                    .onTapGesture { onOpen?(m) }
-            }
-            Image(systemName: "fork.knife").font(.body.weight(.semibold)).foregroundStyle(.tertiary).allowsHitTesting(false)
+        let specs = order.map { m in
+            RingSpec(id: m.rawValue, fraction: fraction(m), color: m.color, lapColor: m == .calories ? .caloriesOver : nil, glyph: m.glyph)
         }
-        .frame(width: size, height: size)
+        return ConcentricRings(rings: specs, size: 160) { id in if let m = RingMetric(rawValue: id) { onOpen?(m) } }
     }
 
     private func fraction(_ m: RingMetric) -> Double {
         guard let t = m.target(target), t > 0 else { return 0 }
-        return min(1, max(0, m.value(eaten) / t))
+        return max(0, m.value(eaten) / t)
     }
 
     // MARK: stats
 
     private func stat(_ m: RingMetric, over: Bool) -> some View {
-        let color = (m == .calories && over) ? Color.caloriesOver : m.color
+        let color = m.color
         let v = m.value(eaten), t = m.target(target)
         return VStack(alignment: .leading, spacing: 0) {
             Text(m.title).font(.caption.weight(.bold))
@@ -127,33 +121,5 @@ struct RingsCard: View {
         if let left { parts.append(left < 0 ? "\(NumFmt.grouped(-left)) over" : "\(NumFmt.grouped(left)) left") }
         for m in order.dropFirst() { parts.append("\(m.title) \(NumFmt.grouped(m.value(eaten))) of \(m.target(target).map { NumFmt.grouped($0) } ?? "no target") grams") }
         return parts.joined(separator: ", ")
-    }
-}
-
-/// One thin ring: a faint track and a flat-ended arc from 12 o'clock. Stops at a full circle.
-private struct Ring: View {
-    let fraction: Double
-    let color: Color
-    let line: CGFloat
-    var body: some View {
-        ZStack {
-            Circle().stroke(color.opacity(0.30), lineWidth: line)
-            Circle().trim(from: 0, to: fraction).stroke(color, style: StrokeStyle(lineWidth: line, lineCap: .butt)).rotationEffect(.degrees(-90))
-        }
-        .animation(.smooth, value: fraction)
-    }
-}
-
-/// The tappable band of a ring: its stroke plus half the gap either side, so each ring is its own hit area.
-private struct Annulus: Shape {
-    let thickness: CGFloat
-    func path(in r: CGRect) -> Path {
-        var p = Path()
-        let outer = min(r.width, r.height) / 2 + thickness / 2
-        let inner = max(0, min(r.width, r.height) / 2 - thickness / 2)
-        let c = CGPoint(x: r.midX, y: r.midY)
-        p.addArc(center: c, radius: outer, startAngle: .zero, endAngle: .degrees(360), clockwise: false)
-        p.addArc(center: c, radius: inner, startAngle: .zero, endAngle: .degrees(360), clockwise: true)
-        return p
     }
 }

@@ -6,7 +6,7 @@ import NutritionModels
 /// Where a Summary card goes. Every card pushes a detail page (tab bar hidden, like Apple Health); none jumps to a tab.
 enum SummaryRoute: Hashable { case weight, calories, protein, carbs, fat, macros, energy, activity, bodyFat, leanMass
     #if DEBUG
-    case expenditureDebug
+    case expenditureDebug, ringsPreview
     #endif
 }
 
@@ -98,6 +98,7 @@ struct SummaryView: View {
                 case .leanMass: MetricDetailScreen(kind: .leanMass)
                 #if DEBUG
                 case .expenditureDebug: ExpenditureDebugView()
+                case .ringsPreview: RingsPreviewScreen()
                 #endif
                 } }
                 .modifier(ZoomIfSource(route: route, zoom: zoom))

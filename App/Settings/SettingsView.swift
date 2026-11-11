@@ -59,6 +59,9 @@ struct SettingsView: View {
                     NavigationLink { Form { foodSection }.keyboardDone().navigationTitle("Food Logging").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Food Logging", "fork.knife", .orange) }
                     NavigationLink { Form { trendSection }.keyboardDone().navigationTitle("Weight Trend").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Weight Trend", "chart.line.uptrend.xyaxis", .purple) }
                 } header: { Text("Advanced") }
+                #if DEBUG
+                Section("Debug") { NavigationLink { RingsPreviewScreen() } label: { settingsLabel("Ring Preview", "circle.circle", .gray) } }
+                #endif
             }
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)

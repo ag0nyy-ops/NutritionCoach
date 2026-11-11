@@ -153,14 +153,23 @@ enum PhotoAnalysis {
         return false
     }
 
-    /// Private Cloud Compute needs the `com.apple.developer.private-cloud-compute` entitlement, which this app does not have.
-    /// Without it the framework does not throw: it **crashes the app** (`Fatal error: Missing entitlement`, seen on a real iPhone in the photo log).
-    /// So the cloud path stays off until the entitlement is added to the app and this flag is flipped.
-    static let cloudEntitled = false
+    /// Private Cloud Compute needs the `com.apple.developer.private-cloud-compute` entitlement. Without it the framework does not throw:
+    /// it crashes the app (`Fatal error: Missing entitlement`, seen on a real iPhone). iOS has no API to read your own entitlements, so this
+    /// reads them from the embedded provisioning profile (development, ad-hoc and TestFlight builds have one; the simulator and the App Store
+    /// do not, and then PCC stays off). The Settings row and every code path below depend on this.
+    static let cloudEntitled: Bool = {
+        let data = Bundle.main.path(forResource: "embedded", ofType: "mobileprovision").flatMap { try? Data(contentsOf: URL(fileURLWithPath: $0)) }
+        return ProvisioningProfile.has("com.apple.developer.private-cloud-compute", in: data)
+    }()
+
+    #if canImport(FoundationModels) && !targetEnvironment(simulator)
+    /// The ONLY place a Private Cloud Compute model is constructed, and it refuses without the entitlement.
+    private static func cloudModel() -> PrivateCloudComputeLanguageModel? { cloudEntitled ? PrivateCloudComputeLanguageModel() : nil }
+    #endif
 
     static var cloudAvailable: Bool {
         #if canImport(FoundationModels) && !targetEnvironment(simulator)
-        return cloudEntitled && PrivateCloudComputeLanguageModel().isAvailable
+        return cloudModel()?.isAvailable ?? false
         #else
         return false
         #endif
@@ -188,10 +197,10 @@ enum PhotoAnalysis {
                 }
             } catch { PhotoLog.line("on-device model: FAILED \(error)") }
         }
-        if allowCloud, cloudAvailable {
+        if allowCloud, let cloud = cloudModel(), cloud.isAvailable {
             do {
                 PhotoLog.line("private cloud: start")
-                let items = try await run(PrivateCloudComputeLanguageModel(), image, orientation, barcodes: barcodes, lines: lines)
+                let items = try await run(cloud, image, orientation, barcodes: barcodes, lines: lines)
                 PhotoLog.line("private cloud: done, \(items.count) foods")
                 if !items.isEmpty { return PhotoAnalysisResult(items: items, engine: .privateCloud, ocrLines: lines, barcodes: barcodes, note: "This photo was analyzed with Private Cloud Compute.") }
             } catch { PhotoLog.line("private cloud: FAILED \(error)") }

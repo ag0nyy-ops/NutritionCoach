@@ -318,11 +318,11 @@ final class ExpenditureScenarioTests: XCTestCase {
         XCTAssertEqual(at13.smoothed!, at13.seed!, accuracy: 0.001)
     }
 
-    func test_seedBlendRunsFromSevenToTwentyEightDays() {
+    func test_seedBlendIsOneMinusCompleteDaysOver28() {          // CALCULATION CHANGE: was a ramp from 7 to 28 days
         func w(_ completeDays: Int) -> ExpenditureResult { estimate(Sim(logged: { $0 > 60 - completeDays }), end: 60, profile: profile) }
         let r14 = w(14), r21 = w(21), r28 = w(28)
-        XCTAssertEqual(r14.blendWeight, 7.0 / 21, accuracy: 1e-9)
-        XCTAssertEqual(r21.blendWeight, 14.0 / 21, accuracy: 1e-9)
+        XCTAssertEqual(r14.blendWeight, 14.0 / 28, accuracy: 1e-9)
+        XCTAssertEqual(r21.blendWeight, 21.0 / 28, accuracy: 1e-9)
         XCTAssertEqual(r28.blendWeight, 1, accuracy: 1e-9)
         XCTAssertEqual(r14.target!, (1 - r14.blendWeight) * r14.seed! + r14.blendWeight * r14.raw!, accuracy: 1e-6)
         XCTAssertEqual(r28.target!, r28.raw!, accuracy: 1e-6)

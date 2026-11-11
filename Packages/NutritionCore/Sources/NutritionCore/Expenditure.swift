@@ -153,9 +153,6 @@ public struct ExpenditureConfig: Sendable, Equatable {
     public var unit = WeightUnit.lb
     public var windowDays = 28
     public var minCompleteDays = 14
-    /// Seed → data blend: all seed at ≤ `blendFrom` complete days, all data at ≥ `blendTo`.
-    public var blendFrom = 7
-    public var blendTo = 28
     /// EWMA weight of the new estimate against yesterday's smoothed one.
     public var smoothing = 0.3
     /// The smoothed number never moves more than this per day.
@@ -320,6 +317,12 @@ public enum ExpenditureEngine {
         }
     }
 
+    /// Bayesian-style shrinkage of the Mifflin-St Jeor prior: its weight is `max(0, 1 - n_complete / window)`, so the prior fades out linearly
+    /// as complete days accumulate and is gone at a full window. blended = wPrior x prior + (1 - wPrior) x observed.
+    public static func priorWeight(completeDays n: Int, windowDays: Int = 28) -> Double {
+        max(0, 1 - Double(n) / Double(max(1, windowDays)))
+    }
+
     static func estimate(endingOn end: Date, previous: Double?, ctx: Context, config: ExpenditureConfig) -> ExpenditureResult {
         let cal = ctx.calendar
         func shift(_ d: Date, _ n: Int) -> Date { cal.date(byAdding: .day, value: n, to: d)! }
@@ -411,7 +414,7 @@ public enum ExpenditureEngine {
         }
         var w = 0.0
         if raw != nil {
-            w = min(1, max(0, Double(counted.count - config.blendFrom) / Double(config.blendTo - config.blendFrom)))
+            w = 1 - priorWeight(completeDays: counted.count, windowDays: config.windowDays)
         }
         var target: Double?
         switch (raw, seed) {

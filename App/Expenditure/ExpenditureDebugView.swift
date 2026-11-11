@@ -63,7 +63,7 @@ struct ExpenditureDebugView: View {
                     let c = ExpenditureConfig(unit: model.snapshot.unit)
                     row("unit", model.snapshot.unit.rawValue)
                     row("window / min complete", "\(c.windowDays) / \(c.minCompleteDays)")
-                    row("blend", "\(c.blendFrom)→\(c.blendTo) complete days")
+                    row("blend", "prior weight = 1 − complete days / \(c.windowDays)")
                     row("EWMA / max move", "\(c.smoothing) / \(Int(c.maxDailyMove)) kcal/day")
                     row("profile", EnergyProfile.load().map { "\($0.sex) \(f($0.age(on: .now), 1)) y \(f($0.heightCm, 0)) cm \($0.activity)" } ?? "none")
                 }

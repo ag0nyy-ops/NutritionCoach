@@ -196,7 +196,12 @@ struct PhotoMealView: View {
 
         step = .finding
         PhotoLog.line("step: finding foods (limit \(Int(Self.analysisLimit)) s, state \(PhotoAnalysis.modelState))")
-        let allowCloud = photoCloud && PhotoAnalysis.cloudEntitled
+        #if DEBUG
+        let cloudSetting = photoCloud || DebugLaunch.flag("photoCloudOn")          // `-photoCloudOn YES`: the setting forced on, to prove it can't crash without the entitlement
+        #else
+        let cloudSetting = photoCloud
+        #endif
+        let allowCloud = cloudSetting && PhotoAnalysis.cloudEntitled
         let job = TimedJob<PhotoAnalysisResult>(); analysisJob = job
         let outcome = await job.run(seconds: Self.analysisLimit) { await PhotoAnalysis.analyze(cg, orientation: .up, allowCloud: allowCloud) }
         analysisJob = nil

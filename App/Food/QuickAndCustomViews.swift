@@ -112,13 +112,18 @@ struct CustomFoodPrefill {
     var barcode = ""
     var servingGrams: Double?
     var servingText: String?
+    /// The label's numbers (per serving, or per 100 g when `per100g`).
     var perServing: Nutrition?
+    var per100g = false
+    /// Shown at the top of the form (what was read, and what to check).
+    var note: String?
 }
 
 struct CustomFoodForm: View {
     let prefill: CustomFoodPrefill?
     let meal: Meal
     let day: Date
+    var onSaved: (() -> Void)? = nil
 
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
@@ -143,12 +148,12 @@ struct CustomFoodForm: View {
     @State private var favorite = false
     @State private var saved = false
 
-    init(prefill: CustomFoodPrefill?, meal: Meal, day: Date) {
-        self.prefill = prefill; self.meal = meal; self.day = day
+    init(prefill: CustomFoodPrefill?, meal: Meal, day: Date, onSaved: (() -> Void)? = nil) {
+        self.prefill = prefill; self.meal = meal; self.day = day; self.onSaved = onSaved
         _name = State(initialValue: prefill?.name ?? "")
         _brand = State(initialValue: prefill?.brand ?? "")
         _barcode = State(initialValue: prefill?.barcode ?? "")
-        _perServingBasis = State(initialValue: prefill?.perServing != nil)
+        _perServingBasis = State(initialValue: prefill?.perServing != nil && prefill?.per100g != true)
         _servingGrams = State(initialValue: prefill?.servingGrams.map { NumFmt.amount($0) } ?? "")
         _servingLabel = State(initialValue: prefill?.servingText ?? "")
         if let n = prefill?.perServing {
@@ -175,6 +180,9 @@ struct CustomFoodForm: View {
     var body: some View {
         NavigationStack {
             Form {
+                if let note = prefill?.note {
+                    Section { Label(note, systemImage: "text.viewfinder").font(.footnote).foregroundStyle(.secondary) }
+                }
                 Section("Food") {
                     TextField("Name", text: $name)
                     TextField("Brand (optional)", text: $brand)
@@ -250,6 +258,6 @@ struct CustomFoodForm: View {
                                meal: meal, day: day, context: context)
             router.addedCount += 1
         }
-        saved.toggle(); dismiss()
+        saved.toggle(); onSaved?(); dismiss()
     }
 }

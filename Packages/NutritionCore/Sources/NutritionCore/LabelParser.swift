@@ -1,6 +1,10 @@
 import Foundation
 
+/// What the numbers on the label are "per": a serving (US panels) or 100 g / 100 ml (most of the rest of the world).
+public enum LabelBasis: String, Sendable, Equatable { case perServing, per100g }
+
 public struct ParsedLabel: Sendable, Equatable {
+    public var basis = LabelBasis.perServing
     public var servingText: String?          // "2/3 cup (55g)"
     public var servingGrams: Double?
     public var servingsPerContainer: Double?
@@ -34,11 +38,18 @@ public enum LabelParser {
             return nil
         }
         out.kcal = value(#"calories(?!\s*from)"#, excluding: ["from fat"])
+        // "Energy 1046 kJ / 250 kcal": the number before "kcal", never the kJ
+        if let l = lines.first(where: { $0.contains("kcal") && ($0.contains("energy") || $0.contains("energie") || $0.contains("calor")) }) ?? lines.first(where: { $0.contains("kcal") }),
+           let r = l.range(of: #"(\d+(?:\.\d+)?)\s*kcal"#, options: .regularExpression) { out.kcal = firstNumber(in: String(l[r])) }
         out.fat = value(#"total\s*fat|^fat"#)
         out.carbs = value(#"total\s*carb\w*|carbohydrate"#)
         out.fiber = value(#"dietary\s*fib\w*|^fiber"#)
         out.sugar = value(#"total\s*sugars?|^sugars?"#, excluding: ["added"])
         out.protein = value(#"protein"#)
+        // per 100 g / 100 ml (first column on a two-column label) or per serving
+        let text = lines.joined(separator: "\n")
+        let per100 = text.range(of: #"(per|pro|par)\s*100\s*(g|ml)\b"#, options: .regularExpression) != nil
+        out.basis = per100 ? .per100g : .perServing
         out.sodiumMg = value(#"sodium"#)
 
         if let l = lines.first(where: { $0.contains("serving size") }) {

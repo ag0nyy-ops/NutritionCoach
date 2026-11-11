@@ -107,7 +107,7 @@ final class RealDataFlowsTests: AppTestCase {
     func testLabelAndPhotoSheetsOpenWithTheirFallbacks() {
         launch(["-startTab", "food", "-openAddFood", "YES"])
         wait(app.buttons["Scan Label"]).tap()
-        XCTAssertTrue(wait(any("Choose Photo"), 10, "label scanner should offer a photo fallback in the simulator").exists)
+        XCTAssertTrue(wait(any("Choose Label Photo"), 10, "label scanner should offer a photo fallback in the simulator").exists)
         app.buttons["Close"].firstMatch.tap()
         wait(app.buttons["Log from a Photo"]).tap()
         XCTAssertTrue(wait(any("Choose Photo"), 10).exists)

@@ -1,4 +1,5 @@
 import SwiftUI
+import NutritionCore
 
 /// How the rings look. Change `RingStyle.current` (one line) to switch the whole app.
 enum RingStyle {
@@ -32,10 +33,21 @@ enum RingMotion {
 struct RingSpec: Identifiable {
     let id: String
     var fraction: Double
+    /// The base colour (first lap and track).
     var color: Color
-    /// Colour of the second and later laps (a warning tint for calories); nil = same as `color`.
-    var lapColor: Color? = nil
+    /// Which overshoot rule the later laps follow (calories amber to red, fat deeper, carbs warm, protein none); nil = same as `color`.
+    var metric: RingColorMetric? = nil
     var glyph: String?
+    /// Debug preview only: simulate a colour-vision deficiency on the overshoot colours, and pick the fat end colour.
+    var vision = ColorVision.normal
+    var fatEnd = RingOvershoot.defaultFatEnd
+
+    /// The colour of laps past the first, at a given (animated) progress.
+    func overshootColor(_ progress: Double) -> Color {
+        guard let metric else { return color }
+        let c = vision.apply(RingOvershoot.color(for: metric, progress: progress, fatEnd: fatEnd))
+        return Color(.sRGB, red: c.r, green: c.g, blue: c.b, opacity: 1)
+    }
 }
 
 /// Concentric rings, first = outermost. One reusable component: any number of rings, any colours; order changes animate.
@@ -83,26 +95,12 @@ private struct SingleRing: View {
     var body: some View {
         ZStack {
             Circle().stroke(spec.color.opacity(trackOpacity), lineWidth: thickness).padding(thickness / 2)
-            ForEach(0..<Int(RingMotion.maxLaps), id: \.self) { lap in
-                LapArc(progress: shown, lap: lap)
-                    .stroke(gradient(lap), style: StrokeStyle(lineWidth: thickness, lineCap: style == .fitness ? .round : .butt))
-                    .padding(thickness / 2)
-            }
-            if style == .fitness { RingTip(progress: shown, thickness: thickness, color: tipColor, glyph: glyphs == .symbols ? spec.glyph : nil) }
+            RingFill(progress: shown, spec: spec, thickness: thickness, style: style, glyphs: glyphs)
         }
         .opacity(reduceMotion && !visible ? 0 : 1)
         .onAppear { start() }
         .onChange(of: replay) { _, _ in start() }
         .onChange(of: target) { _, new in update(new) }
-    }
-
-    private func lapColor(_ lap: Int) -> Color { lap == 0 ? spec.color : (spec.lapColor ?? spec.color) }
-    private var tipColor: Color { lapColor(max(0, Int(min(shown, RingMotion.maxLaps - 0.001)))) }
-
-    private func gradient(_ lap: Int) -> AngularGradient {
-        let c = lapColor(lap)
-        return AngularGradient(stops: [.init(color: c.opacity(0.58), location: 0), .init(color: c, location: 0.88), .init(color: c, location: 1)],
-                               center: .center, startAngle: .degrees(-90), endAngle: .degrees(270))
     }
 
     /// On every appearance the fill starts from empty, staggered outer to inner. (Reduce Motion: a plain fade, no sweep.)
@@ -117,6 +115,36 @@ private struct SingleRing: View {
     private func update(_ new: Double) {
         if reduceMotion { withAnimation(.easeInOut(duration: 0.25)) { shown = new } }
         else { withAnimation(RingMotion.fill) { shown = new } }
+    }
+}
+
+/// The coloured part of a ring: one arc per lap and the leading tip. It is `Animatable`, so the laps, the tip AND the colour (which depends on
+/// progress past 100%) are all recomputed every frame from the interpolated value and stay in step during a spring.
+private struct RingFill: View, Animatable {
+    var progress: Double
+    let spec: RingSpec
+    let thickness: CGFloat
+    let style: RingStyle
+    let glyphs: RingGlyphs
+    nonisolated var animatableData: Double { get { progress } set { progress = newValue } }
+
+    var body: some View {
+        let over = spec.overshootColor(progress)
+        ZStack {
+            ForEach(0..<Int(RingMotion.maxLaps), id: \.self) { lap in
+                LapArc(progress: progress, lap: lap)
+                    .stroke(gradient(lap == 0 ? spec.color : over), style: StrokeStyle(lineWidth: thickness, lineCap: style == .fitness ? .round : .butt))
+                    .padding(thickness / 2)
+            }
+            if style == .fitness { RingTip(progress: progress, thickness: thickness, color: progress > 1 ? over : spec.color, glyph: glyphs == .symbols ? spec.glyph : nil) }
+        }
+    }
+
+    /// Darker at the start of a lap, brighter toward its end.
+    private func gradient(_ c: Color) -> AngularGradient {
+        // opaque: the start is the colour darkened, never see-through, so a second lap doesn't blend with the first lap under it
+        AngularGradient(stops: [.init(color: c.mix(with: .black, by: 0.32), location: 0), .init(color: c, location: 0.88), .init(color: c, location: 1)],
+                        center: .center, startAngle: .degrees(-90), endAngle: .degrees(270))
     }
 }
 

@@ -35,6 +35,7 @@ struct RingsCard: View {
         [.calories] + MacroRingOrder.order(protein: target?.protein ?? 0, carbs: target?.carbs ?? 0, fat: target?.fat ?? 0).map(RingMetric.init)
     }
 
+    private var calFraction: Double { fraction(.calories) }
     private var isEmpty: Bool { target == nil && eaten.kcal == 0 }
 
     var body: some View {
@@ -78,7 +79,7 @@ struct RingsCard: View {
 
     private func rings(over: Bool) -> some View {
         let specs = order.map { m in
-            RingSpec(id: m.rawValue, fraction: fraction(m), color: m.color, lapColor: m == .calories ? .caloriesOver : nil, glyph: m.glyph)
+            RingSpec(id: m.rawValue, fraction: fraction(m), color: m.color, metric: RingColorMetric(rawValue: m.rawValue), glyph: m.glyph)
         }
         return ConcentricRings(rings: specs, size: 160) { id in if let m = RingMetric(rawValue: id) { onOpen?(m) } }
     }
@@ -109,7 +110,7 @@ struct RingsCard: View {
                 Text(NumFmt.grouped(abs(left))).font(.system(size: 22, weight: .bold)).monospacedDigit().rolling(left)
                 Text(over ? "kcal over" : "kcal left").font(.subheadline.weight(.medium)).foregroundStyle(.secondary)
             }
-            .foregroundStyle(over ? Color.caloriesOver : Color.primary)
+            .foregroundStyle(over ? Color(rgb: RingOvershoot.color(for: .calories, progress: calFraction)) : Color.primary)
             .padding(.top, 2)
         } else {
             Text("Set up your plan to see what's left.").font(.footnote).foregroundStyle(.secondary)

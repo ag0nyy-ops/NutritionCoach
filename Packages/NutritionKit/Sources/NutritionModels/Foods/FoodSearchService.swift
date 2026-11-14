@@ -80,7 +80,7 @@ public actor FoodSearchService {
     static func usdaSearchURL(_ q: String, key: String) -> URL? {
         var c = URLComponents(string: "https://api.nal.usda.gov/fdc/v1/foods/search")
         c?.queryItems = [.init(name: "query", value: q), .init(name: "pageSize", value: "15"),
-                         .init(name: "dataType", value: "Foundation,SR Legacy,Branded"), .init(name: "api_key", value: key.isEmpty ? "DEMO_KEY" : key)]
+                         .init(name: "dataType", value: "Foundation,SR Legacy,Survey (FNDDS),Branded"), .init(name: "api_key", value: key.isEmpty ? "DEMO_KEY" : key)]
         return c?.url
     }
     static func usdaBarcodeURL(_ code: String, key: String) -> URL {

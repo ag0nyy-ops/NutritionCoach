@@ -17,6 +17,8 @@ public struct FoodCandidate: Sendable, Equatable, Identifiable {
     public var cookedYield = 0.0
     /// Per 100 g, only what the source listed (absent = not listed).
     public var micros: NutrientAmounts = [:]
+    /// Other ways to measure it that the source supplies (never the default serving or the 100 g fallback).
+    public var servings: [Serving] = []
     // usage, for ranking
     public var isFavorite = false
     public var useCount = 0
@@ -34,6 +36,12 @@ public struct FoodCandidate: Sendable, Equatable, Identifiable {
     public var canSwitchPrep: Bool { state != .none && cookedYield > 0 }
 
     public var perServing: Nutrition { per100g.forGrams(servingGrams) }
+
+    /// The default serving as a `Serving` (unit and quantity read back from the label).
+    public var serving: Serving { Serving(label: servingLabel, grams: servingGrams) }
+    /// What a first log uses: one serving, or 100 g when the source gave no serving at all.
+    public var defaultPortion: Portion { serving.isPer100g ? Portion(.grams, 100) : Portion(.servings, 1) }
+    public var resolvedServing: ResolvedServing { ResolvedServing(serving: serving, alternates: servings) }
 
     /// Same product regardless of where it came from: the barcode (UPC-A vs EAN-13 differ by a leading zero)
     /// and/or the normalised name + brand. Two foods are duplicates if either key matches.

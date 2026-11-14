@@ -63,7 +63,7 @@ enum NumFmt {
     static func int(_ v: Double) -> String { Int(v.rounded()).formatted(.number.grouping(.never)) }
     static func grouped(_ v: Double) -> String { Int(v.rounded()).formatted() }
     static func g(_ v: Double) -> String { "\(int(v))g" }
-    static func amount(_ v: Double) -> String { v.formatted(.number.precision(.fractionLength(0...1)).grouping(.never)) }
+    static func amount(_ v: Double) -> String { v.formatted(.number.precision(.fractionLength(0...2)).grouping(.never)) }
     static func macros(_ n: Nutrition) -> String { "\(int(n.protein))P \(int(n.carbs))C \(int(n.fat))F" }
 }
 
@@ -128,13 +128,9 @@ extension LogEntry {
         case .grams: return "\(NumFmt.amount(amount > 0 ? amount : grams)) g"
         case .ounces: return "\(NumFmt.amount(amount)) oz"
         case .servings:
-            // "1 bottle", "2 bottles": use the food's own serving noun when it has one ("1 bottle"), else "serving"
-            let label = food?.servingLabel ?? ""
-            if label.hasPrefix("1 "), label != "1 serving" {
-                let noun = String(label.dropFirst(2))
-                return amount == 1 ? label : "\(NumFmt.amount(amount)) \(noun)s"
-            }
-            return "\(NumFmt.amount(amount)) \(amount == 1 ? "serving" : "servings")"
+            // in the food's own words: "2 slices", "10 crackers", "1/2 cup", "6 oz"; plain "servings" when it has none
+            guard let food, food.servingGrams > 0 else { return "\(NumFmt.amount(amount)) \(amount == 1 ? "serving" : "servings")" }
+            return Serving(label: food.servingLabel, grams: food.servingGrams).amountText(grams / food.servingGrams)
         }
     }
     var detailText: String { [isImported ? "Imported · \(sourceName)" : nil, amountText, nutrition.protein >= 1 ? "\(NumFmt.int(nutrition.protein)) g protein" : nil].compactMap { $0 }.joined(separator: " · ") }
@@ -167,9 +163,16 @@ extension LogEntry {
     var errors: [String] = []
     var loading = false
 
+    /// An amount typed in front of the food: "2 eggs", "6 oz chicken breast".
+    var quantity: QuantityQuery? { QuantityQuery.parse(query) }
+    /// What to search for (the query without its amount).
+    var foodQuery: String { quantity?.query ?? query.trimmingCharacters(in: .whitespaces) }
+    /// The typed amount against this food's serving; nil when there is none or it can't apply (a cup of something with no cup weight).
+    func applied(_ c: FoodCandidate) -> AppliedQuantity? { quantity.flatMap { ServingResolver.apply($0, to: c.resolvedServing) } }
+
     /// Debounced by the caller (`.task(id: query)`); cached for 10 minutes per query in the service.
     func fetch() async {
-        let q = query.trimmingCharacters(in: .whitespaces)
+        let q = foodQuery
         guard q.count >= 2 else { remote = []; errors = []; loading = false; return }
         loading = true
         try? await Task.sleep(for: .milliseconds(300))
@@ -180,19 +183,20 @@ extension LogEntry {
     }
 
     func results(local: [FoodCandidate]) -> [FoodCandidate] {
-        FoodSearch.merge(local: local, remote: remote, query: query)
+        FoodSearch.merge(local: local, remote: remote, query: foodQuery)
     }
 }
 
 struct FoodRowText {
     /// "Keystone · 2 oz · USDA": brand (normal casing), the portion the + button logs, and where the data came from.
-    static func subtitle(_ c: FoodCandidate, portion: Portion?) -> String {
-        let p = portion ?? (c.servingGrams == 100 ? Portion(.grams, 100) : Portion(.servings, 1))
+    static func subtitle(_ c: FoodCandidate, portion: Portion?, applied: AppliedQuantity? = nil) -> String {
+        let p = applied.map { Portion($0.unit, $0.amount) } ?? portion ?? c.defaultPortion
+        let serving = applied?.serving ?? c.serving
         let amount: String
         switch p.unit {
-        case .grams: amount = "\(NumFmt.amount(p.amount)) g"
+        case .grams: amount = portion == nil && applied == nil ? "per 100 g" : "\(NumFmt.amount(p.amount)) g"       // no serving from the source: say so
         case .ounces: amount = "\(NumFmt.amount(p.amount)) oz"
-        case .servings: amount = p.amount == 1 ? c.servingLabel : "\(NumFmt.amount(p.amount)) × \(c.servingLabel)"
+        case .servings: amount = p.amount == 1 ? serving.label : "\(serving.amountText(p.amount)) (\(NumFmt.int(p.amount * serving.grams)) g)"
         }
         let brand = c.brand.isEmpty ? [] : [c.brand.capitalized]
         let source = (c.source == .custom || c.source == .recipe) ? [c.source.label] : []          // database foods all come from a database; only mine are worth naming
@@ -200,9 +204,9 @@ struct FoodRowText {
     }
 
     /// The calories for that same portion, shown in a trailing column.
-    static func kcal(_ c: FoodCandidate, portion: Portion?) -> String {
-        let p = portion ?? (c.servingGrams == 100 ? Portion(.grams, 100) : Portion(.servings, 1))
-        return "\(NumFmt.grouped(c.per100g.forGrams(p.grams(servingGrams: c.servingGrams)).kcal)) kcal"
+    static func kcal(_ c: FoodCandidate, portion: Portion?, applied: AppliedQuantity? = nil) -> String {
+        let grams = applied?.grams ?? (portion ?? c.defaultPortion).grams(servingGrams: c.servingGrams)
+        return "\(NumFmt.grouped(c.per100g.forGrams(grams).kcal)) kcal"
     }
 
     /// A readable version of a lookup failure, never a raw HTTP code.

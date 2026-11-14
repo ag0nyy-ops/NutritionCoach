@@ -40,4 +40,30 @@ import NutritionCore
         let e = FoodRepository.logAgain(f, meal: .snacks, context: ctx)
         XCTAssertEqual(e.unit, .servings); XCTAssertEqual(e.amount, 1); XCTAssertEqual(e.grams, 56, accuracy: 1e-9)
     }
+
+    func testLogAgainReusesTheServingYouPickedLastTime() throws {
+        let (c, ctx, f) = try setup(); withExtendedLifetime(c) {}
+        f.servingGrams = 44; f.servingLabel = "1 medium (44 g)"; f.state = .none
+        // you pick "large" in the unit picker and log 2 of them: that becomes the food's serving
+        let large = Serving(quantity: 1, unit: "large", grams: 50)
+        FoodRepository.useServing(large, for: f)
+        FoodRepository.log(food: f, grams: 100, servings: 2, unit: .servings, amount: 2, meal: .breakfast, context: ctx)
+        let again = FoodRepository.logAgain(f, meal: .breakfast, context: ctx)
+        XCTAssertEqual(f.servingLabel, "1 large (50 g)")
+        XCTAssertEqual(again.unit, .servings); XCTAssertEqual(again.amount, 2); XCTAssertEqual(again.grams, 100, accuracy: 1e-9)
+        XCTAssertEqual(FoodRepository.candidate(f).serving, large)
+    }
+
+    func testAnAmountTypedInTheSearchIsLoggedAgainstTheResolvedServing() throws {
+        let (c, ctx, f) = try setup(); withExtendedLifetime(c) {}
+        f.servingGrams = 50; f.servingLabel = "1 egg (50 g)"; f.state = .none
+        let two = try XCTUnwrap(ServingResolver.apply(try XCTUnwrap(QuantityQuery.parse("2 eggs")), to: FoodRepository.candidate(f).resolvedServing))
+        let e = FoodRepository.log(f, quantity: two, meal: .breakfast, context: ctx)
+        XCTAssertEqual(e.unit, .servings); XCTAssertEqual(e.amount, 2); XCTAssertEqual(e.grams, 100, accuracy: 1e-9)
+        XCTAssertEqual(e.nutrition.kcal, 120, accuracy: 1e-9)                                             // 120 kcal per 100 g
+        let oz = try XCTUnwrap(ServingResolver.apply(try XCTUnwrap(QuantityQuery.parse("6 oz chicken breast")), to: FoodRepository.candidate(f).resolvedServing))
+        let e2 = FoodRepository.log(f, quantity: oz, meal: .lunch, context: ctx)
+        XCTAssertEqual(e2.unit, .ounces); XCTAssertEqual(e2.amount, 6); XCTAssertEqual(e2.grams, 6 * Mass.gramsPerOunce, accuracy: 1e-9)
+        XCTAssertEqual(FoodRepository.logAgain(f, meal: .dinner, context: ctx).grams, e2.grams, accuracy: 1e-9)   // and again: the last amount
+    }
 }

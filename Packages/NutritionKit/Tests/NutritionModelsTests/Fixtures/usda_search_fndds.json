@@ -1,0 +1,103 @@
+{
+ "foods": [
+  {
+   "fdcId": 2707152,
+   "description": "Egg, whole, raw",
+   "dataType": "Survey (FNDDS)",
+   "foodCategory": "Eggs and omelets",
+   "foodNutrients": [
+    {
+     "nutrientId": 1003,
+     "value": 12.4,
+     "unitName": "G"
+    },
+    {
+     "nutrientId": 1004,
+     "value": 9.96,
+     "unitName": "G"
+    },
+    {
+     "nutrientId": 1005,
+     "value": 0.96,
+     "unitName": "G"
+    },
+    {
+     "nutrientId": 1008,
+     "value": 143,
+     "unitName": "KCAL"
+    },
+    {
+     "nutrientId": 1093,
+     "value": 129,
+     "unitName": "MG"
+    }
+   ],
+   "foodMeasures": [
+    {
+     "disseminationText": "1 egg",
+     "gramWeight": 50,
+     "id": 297263,
+     "modifier": "60710",
+     "rank": 1,
+     "measureUnitAbbreviation": "undetermined",
+     "measureUnitName": "undetermined",
+     "measureUnitId": 9999
+    },
+    {
+     "disseminationText": "Quantity not specified",
+     "gramWeight": 50,
+     "id": 297265,
+     "modifier": "90000",
+     "rank": 3,
+     "measureUnitAbbreviation": "undetermined",
+     "measureUnitName": "undetermined",
+     "measureUnitId": 9999
+    },
+    {
+     "disseminationText": "1 cup",
+     "gramWeight": 245,
+     "id": 297264,
+     "modifier": "10205",
+     "rank": 2,
+     "measureUnitAbbreviation": "undetermined",
+     "measureUnitName": "undetermined",
+     "measureUnitId": 9999
+    }
+   ]
+  },
+  {
+   "fdcId": 171287,
+   "description": "Egg, whole, raw, fresh",
+   "dataType": "SR Legacy",
+   "foodCategory": "Dairy and Egg Products",
+   "foodNutrients": [
+    {
+     "nutrientId": 1008,
+     "value": 143,
+     "unitName": "KCAL"
+    },
+    {
+     "nutrientId": 1003,
+     "value": 12.6,
+     "unitName": "G"
+    },
+    {
+     "nutrientId": 1093,
+     "value": 142,
+     "unitName": "MG"
+    },
+    {
+     "nutrientId": 1004,
+     "value": 9.51,
+     "unitName": "G"
+    },
+    {
+     "nutrientId": 1005,
+     "value": 0.72,
+     "unitName": "G"
+    }
+   ],
+   "foodMeasures": []
+  }
+ ]
+}

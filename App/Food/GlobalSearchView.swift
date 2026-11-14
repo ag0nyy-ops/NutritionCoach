@@ -124,15 +124,15 @@ struct GlobalSearchView: View {
 
     private func foodRow(_ c: FoodCandidate) -> some View {
         Button {
-            detail = FoodDetailTarget(candidate: c, meal: FoodRepository.defaultMeal(), day: Calendar.current.startOfDay(for: .now))
+            detail = FoodDetailTarget(candidate: c, meal: FoodRepository.defaultMeal(), day: Calendar.current.startOfDay(for: .now), applied: model.applied(c))
         } label: {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(c.name).lineLimit(1)
-                    Text(FoodRowText.subtitle(c, portion: nil)).font(.footnote).foregroundStyle(.secondary).lineLimit(2)
+                    Text(FoodRowText.subtitle(c, portion: nil, applied: model.applied(c))).font(.footnote).foregroundStyle(.secondary).lineLimit(2)
                 }
                 Spacer(minLength: 4)
-                Text(FoodRowText.kcal(c, portion: nil)).font(.subheadline).foregroundStyle(.secondary).monospacedDigit()
+                Text(FoodRowText.kcal(c, portion: nil, applied: model.applied(c))).font(.subheadline).foregroundStyle(.secondary).monospacedDigit()
             }
         }.foregroundStyle(.primary)
     }

@@ -36,7 +36,22 @@ import NutritionCore
     /// The portion to prefill for a food: what you logged last time, else one serving (or 100 g).
     public static func defaultPortion(_ f: FoodItem) -> Portion {
         if f.lastAmount > 0 { return Portion(f.lastUnit, f.lastAmount) }
-        return f.servingGrams == 100 ? Portion(.grams, 100) : Portion(.servings, 1)
+        return candidate(f).defaultPortion
+    }
+
+    /// Makes `s` the food's serving: the one you used last is the one it offers next time (and what "servings" count).
+    public static func useServing(_ s: Serving, for f: FoodItem) {
+        guard !s.isPer100g, s.grams > 0, s.grams != f.servingGrams || s.label != f.servingLabel else { return }
+        f.servingGrams = s.grams; f.servingLabel = s.label
+    }
+
+    /// Logs an amount typed in front of a search ("2 eggs", "6 oz chicken breast") against the serving it resolved to.
+    @discardableResult
+    public static func log(_ item: FoodItem, quantity q: AppliedQuantity, meal: Meal, day: Date = .now, context: ModelContext, calendar: Calendar = .current) -> LogEntry {
+        if q.unit == .servings { useServing(q.serving, for: item) }
+        let prep = item.lastAmount > 0 && item.lastPrep != .none ? item.lastPrep : defaultPrep(item)
+        return log(food: item, grams: q.grams, servings: q.unit == .servings ? q.amount : nil, prep: item.canSwitchPrep ? prep : .none,
+                   unit: q.unit, amount: q.amount, meal: meal, day: day, context: context, calendar: calendar)
     }
 
     /// The prep (raw/cooked) a food should default to: meats raw, otherwise the state its numbers describe.

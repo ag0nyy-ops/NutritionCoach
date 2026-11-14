@@ -14,12 +14,14 @@ struct FoodDetailTarget: Identifiable {
     /// What was logged last time for this food (prefills the amount, so logging again is one tap).
     var lastPortion: Portion?
     var lastPrep: FoodState?
+    /// An amount typed in front of the search ("2 eggs"): wins over the last portion.
+    var applied: AppliedQuantity?
     var onAdded: ((LogEntry) -> Void)?
 
     init(candidate: FoodCandidate, meal: Meal, day: Date, fromSearch: Bool = false, lastPortion: Portion? = nil, lastPrep: FoodState? = nil,
-         onAdded: ((LogEntry) -> Void)? = nil) {
+         applied: AppliedQuantity? = nil, onAdded: ((LogEntry) -> Void)? = nil) {
         self.candidate = candidate; self.meal = meal; self.day = day; self.fromSearch = fromSearch
-        self.lastPortion = lastPortion; self.lastPrep = lastPrep; self.onAdded = onAdded
+        self.lastPortion = lastPortion; self.lastPrep = lastPrep; self.applied = applied; self.onAdded = onAdded
     }
     init(entry: LogEntry) { self.entry = entry; self.meal = entry.meal; self.day = entry.day }
 }
@@ -31,6 +33,10 @@ struct FoodDetailView: View {
     @Environment(AppRouter.self) private var router
 
     private let food: FoodCandidate
+    /// The household servings the unit picker offers (the food's own first, then the source's other portions). Empty for a per-100 g food.
+    private let servings: [Serving]
+    /// The serving that "servings" count right now.
+    @State private var serving: Serving
     @State private var unit: PortionUnit
     @State private var amountText: String
     @State private var prep: FoodState
@@ -44,13 +50,23 @@ struct FoodDetailView: View {
         self.target = target
         var c = target.candidate ?? FoodCandidate(name: "Food", source: .custom, per100g: Nutrition())
         var portion: Portion, prep: FoodState
+        var serving: Serving
         if let e = target.entry, let f = e.food {
-            c = FoodRepository.candidate(f); portion = Portion(e.unit, e.amount > 0 ? e.amount : e.grams); prep = e.prep == .none ? f.state : e.prep
+            c = FoodRepository.candidate(f); serving = c.serving
+            // servings are counted against the food's current serving, so the entry's weight never changes by opening it
+            portion = e.unit == .servings ? Portion(.servings, e.grams / max(serving.grams, 0.01)) : Portion(e.unit, e.amount > 0 ? e.amount : e.grams)
+            prep = e.prep == .none ? f.state : e.prep
         } else {
-            portion = target.lastPortion ?? (c.servingGrams == 100 ? Portion(.grams, 100) : Portion(.servings, 1))
+            serving = c.serving
+            if let a = target.applied { portion = Portion(a.unit, a.amount); if a.unit == .servings { serving = a.serving } }
+            else { portion = target.lastPortion ?? c.defaultPortion }
             prep = target.lastPrep ?? (c.canSwitchPrep && Cooking.defaultsToRaw(c.name) ? .raw : c.state)
         }
+        if serving.isPer100g, portion.unit == .servings { portion = Portion(.grams, portion.amount * 100) }      // no serving from the source: count grams
+        var seen = Set<String>()
+        servings = ([serving, c.serving] + c.servings).filter { !$0.isPer100g && $0.grams > 0 && seen.insert($0.label).inserted }
         food = c
+        _serving = State(initialValue: serving)
         _unit = State(initialValue: portion.unit)
         _amountText = State(initialValue: NumFmt.amount(portion.amount))
         _prep = State(initialValue: prep)
@@ -61,7 +77,7 @@ struct FoodDetailView: View {
     // MARK: derived
 
     private var amount: Double { Double(amountText.replacingOccurrences(of: ",", with: ".")) ?? 0 }
-    private var grams: Double { Portion(unit, amount).grams(servingGrams: food.servingGrams) }
+    private var grams: Double { Portion(unit, amount).grams(servingGrams: serving.grams) }
     private var per100: Nutrition { Cooking.per100g(food.per100g, from: food.state, to: prep, yield: food.cookedYield) }
     private var n: Nutrition { per100.forGrams(grams) }
     /// Listed nutrients for this amount (absent = not listed), following raw/cooked.
@@ -69,7 +85,18 @@ struct FoodDetailView: View {
         NutrientMath.scaled(food.micros, by: grams / 100 * Cooking.massFactor(from: food.state, to: prep, yield: food.cookedYield))
     }
     private var isEdit: Bool { target.entry != nil }
-    private var step: Double { unit == .grams ? 10 : (unit == .ounces ? 1 : 0.5) }
+    private enum UnitChoice: Hashable { case serving(Int), grams, ounces }
+    private var choice: UnitChoice {
+        switch unit { case .grams: .grams; case .ounces: .ounces; case .servings: .serving(servings.firstIndex(of: serving) ?? 0) }
+    }
+    /// What the number counts, next to the field: "slices", "g", or "× 3 oz" when one serving is itself several units.
+    private var unitWord: String {
+        switch unit {
+        case .grams: "g"
+        case .ounces: "oz"
+        case .servings: abs(serving.quantity - 1) < 0.001 ? serving.amountText(amount).drop { $0.isNumber || " ./".contains($0) }.description : "× \(serving.amountText(1))"
+        }
+    }
 
     var body: some View {
         NavigationStack {
@@ -140,18 +167,21 @@ struct FoodDetailView: View {
 
     private var amountSection: some View {
         Section {
-            Stepper(onIncrement: { setAmount(amount + step) }, onDecrement: { setAmount(max(step, amount - step)) }) {
+            Stepper(onIncrement: { setAmount(amount + Portion.step(unit, amount: amount, up: true)) },
+                    onDecrement: { let s = Portion.step(unit, amount: amount, up: false); setAmount(max(s, amount - s)) }) {
                 LabeledContent("Amount") {
                     HStack(spacing: 6) {
                         TextField("0", text: $amountText).keyboardType(.decimalPad).multilineTextAlignment(.trailing).focused($amountFocused).monospacedDigit()
                             .frame(minWidth: 56, maxWidth: 96).padding(.horizontal, 10).padding(.vertical, 6)
                             .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: 8))        // reads as an input, not a label
-                        Text(unit == .grams ? "g" : unit == .ounces ? "oz" : "serving").foregroundStyle(.secondary)
+                        Text(unitWord).foregroundStyle(.secondary).lineLimit(1).accessibilityIdentifier("amountUnit")
                     }
                 }
             }
-            Picker("Unit", selection: Binding(get: { unit }, set: changeUnit)) {
-                Text("Grams").tag(PortionUnit.grams); Text("Ounces").tag(PortionUnit.ounces); Text("Servings").tag(PortionUnit.servings)
+            .accessibilityIdentifier("amountStepper")
+            Picker("Unit", selection: Binding(get: { choice }, set: changeUnit)) {
+                ForEach(servings.indices, id: \.self) { Text(servings[$0].label).tag(UnitChoice.serving($0)) }
+                Text("Grams").tag(UnitChoice.grams); Text("Ounces").tag(UnitChoice.ounces)
             }
             if food.canSwitchPrep {
                 Picker("Weighed", selection: $prep) { Text("Raw").tag(FoodState.raw); Text("Cooked").tag(FoodState.cooked) }
@@ -159,7 +189,8 @@ struct FoodDetailView: View {
             Picker("Meal", selection: $meal) { ForEach(Meal.allCases, id: \.self) { Text($0.name).tag($0) } }
         } footer: {
             VStack(alignment: .leading, spacing: 2) {
-                if unit == .servings { Text("1 serving = \(NumFmt.int(food.servingGrams)) g (\(food.servingLabel))") }
+                if servings.isEmpty { Text("Per 100 g: this food's source lists no serving size.") }
+                else if unit == .servings { Text("\(serving.label): \(NumFmt.amount(grams)) g for this amount. Changing the unit never changes the nutrition per gram.") }
                 if food.canSwitchPrep { Text(prep == .raw ? "Nutrition for the weight before cooking." : "Nutrition for the weight after cooking.") }
             }
         }
@@ -167,14 +198,20 @@ struct FoodDetailView: View {
 
     // MARK: actions
 
-    private func setAmount(_ v: Double) { amountText = NumFmt.amount((v * 10).rounded() / 10) }
+    private func setAmount(_ v: Double) { amountText = NumFmt.amount((v * 100).rounded() / 100) }
 
-    /// Switching units keeps the same weight of food, shown in the new unit.
-    private func changeUnit(_ new: PortionUnit) {
+    /// Switching to grams or ounces keeps the same weight of food; switching between household servings starts at one of the new serving.
+    private func changeUnit(_ new: UnitChoice) {
         let g = grams
-        unit = new
-        let converted = Portion.convert(grams: g, to: new, servingGrams: food.servingGrams)
-        amountText = NumFmt.amount(new == .grams ? converted.rounded() : (converted * 10).rounded() / 10)
+        switch new {
+        case .grams: unit = .grams
+        case .ounces: unit = .ounces
+        case .serving(let i):
+            let wasServings = unit == .servings
+            serving = servings[i]; unit = .servings
+            if wasServings { amountText = "1"; return }
+        }
+        amountText = NumFmt.amount(Portion.snapped(grams: g, to: unit, servingGrams: serving.grams))
     }
 
     private func toggleFavorite() {
@@ -188,11 +225,13 @@ struct FoodDetailView: View {
         amountFocused = false
         let servings = unit == .servings ? amount : nil
         if let e = target.entry {
+            if unit == .servings, let f = e.food { FoodRepository.useServing(serving, for: f) }
             e.grams = grams; e.amount = amount; e.unit = unit; e.servings = servings; e.prep = food.canSwitchPrep ? prep : .none; e.meal = meal
             try? context.save()
             FoodRepository.syncToHealth(e)
         } else {
             let item = FoodRepository.upsert(food, context: context)
+            if unit == .servings { FoodRepository.useServing(serving, for: item) }          // the serving you pick is the one this food offers next time
             let e = FoodRepository.log(food: item, grams: grams, servings: servings, prep: food.canSwitchPrep ? prep : .none,
                                        unit: unit, amount: amount, meal: meal, day: target.day, context: context)
             if target.fromSearch { router.addedCount += 1 }

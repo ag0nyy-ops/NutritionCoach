@@ -94,6 +94,12 @@ struct AddFoodView: View {
                         detail = FoodDetailTarget(candidate: FoodRepository.candidate(f), meal: router.addMeal, day: router.logDay, fromSearch: true,
                                                   lastPortion: Portion(.ounces, 8), lastPrep: .raw)
                     }
+                case "detailServing":       // a food with a household serving and alternates, opened with a typed amount
+                    var c = FoodCandidate(name: "Egg, whole, raw", externalID: "demo-egg", source: .usda, per100g: Nutrition(kcal: 143, protein: 12.6, carbs: 0.7, fat: 9.5),
+                                          servingGrams: 50, servingLabel: "1 egg (50 g)")
+                    c.servings = [Serving(quantity: 1, unit: "cup", grams: 245)]
+                    detail = FoodDetailTarget(candidate: c, meal: router.addMeal, day: router.logDay, fromSearch: true,
+                                              applied: QuantityQuery.parse("2 eggs").flatMap { ServingResolver.apply($0, to: c.resolvedServing) })
                 default: break
                 }
             }
@@ -192,15 +198,16 @@ struct AddFoodView: View {
         let lib = c.localID.flatMap { libraryByID[$0] }
         let last = lib.flatMap { $0.lastAmount > 0 ? Portion($0.lastUnit, $0.lastAmount) : nil }
         let isAdded = added[c.dedupeKey] != nil
+        let applied = model.applied(c)
         return HStack(spacing: 12) {
             Button { open(c, lib) } label: {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(c.name).lineLimit(1)
-                        Text(FoodRowText.subtitle(c, portion: last)).font(.footnote).foregroundStyle(.secondary).lineLimit(2)
+                        Text(FoodRowText.subtitle(c, portion: last, applied: applied)).font(.footnote).foregroundStyle(.secondary).lineLimit(2)
                     }
                     Spacer(minLength: 4)
-                    Text(FoodRowText.kcal(c, portion: last)).font(.subheadline).foregroundStyle(.secondary).monospacedDigit().lineLimit(1)
+                    Text(FoodRowText.kcal(c, portion: last, applied: applied)).font(.subheadline).foregroundStyle(.secondary).monospacedDigit().lineLimit(1)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
             }
@@ -222,7 +229,7 @@ struct AddFoodView: View {
         let last = lib.flatMap { $0.lastAmount > 0 ? Portion($0.lastUnit, $0.lastAmount) : nil }
         detail = FoodDetailTarget(candidate: c, meal: router.addMeal, day: router.logDay, fromSearch: true,
                                   lastPortion: last, lastPrep: lib.flatMap { $0.lastAmount > 0 && $0.lastPrep != .none ? $0.lastPrep : FoodRepository.defaultPrep($0) },
-                                  onAdded: { added[c.dedupeKey] = $0.id })
+                                  applied: model.applied(c), onAdded: { added[c.dedupeKey] = $0.id })
     }
 
     /// One tap: log your last amount (or one serving) to the chosen meal; tap again to undo.
@@ -237,7 +244,8 @@ struct AddFoodView: View {
             return
         }
         let item = FoodRepository.upsert(c, context: context)
-        let e = FoodRepository.logAgain(item, meal: router.addMeal, day: router.logDay, context: context)
+        let e = model.applied(c).map { FoodRepository.log(item, quantity: $0, meal: router.addMeal, day: router.logDay, context: context) }
+            ?? FoodRepository.logAgain(item, meal: router.addMeal, day: router.logDay, context: context)
         added[c.dedupeKey] = e.id; router.addedCount += 1
     }
 }

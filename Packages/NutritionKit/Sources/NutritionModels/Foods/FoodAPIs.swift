@@ -38,12 +38,11 @@ public enum FoodAPI {
         for nutrient in Nutrient.allCases {
             if let key = nutrient.offKey, let v = num(n["\(key)_100g"]), v >= 0 { micros[nutrient.rawValue] = nutrient.unit.convert(v, from: .g) }   // OFF reports grams
         }
-        let serving = num(p["serving_quantity"]).flatMap { $0 > 0 ? $0 : nil }
+        let serving = ServingResolver.resolve(.openFoodFacts(servingSize: p["serving_size"] as? String, servingQuantity: num(p["serving_quantity"])))
         let brand = (p["brands"] as? String)?.split(separator: ",").first.map { $0.trimmingCharacters(in: .whitespaces) } ?? ""
         let code = p["code"] as? String
         return FoodCandidate(name: name, brand: brand, barcode: code, externalID: code, source: .off, state: Cooking.guessState(from: name),
-                             per100g: per100, servingGrams: serving ?? 100,
-                             servingLabel: (p["serving_size"] as? String).flatMap { $0.isEmpty ? nil : $0 } ?? "100 g", micros: micros)
+                             per100g: per100, servingGrams: serving.serving.grams, servingLabel: serving.serving.label, micros: micros)
     }
 
     private static func derivedKcal(_ p: Double?, _ c: Double?, _ f: Double?) -> Double? {
@@ -79,20 +78,20 @@ public enum FoodAPI {
                                fiber: max(0, byID[1079] ?? 0), sugar: max(0, byID[2000] ?? byID[1063] ?? 0), sodiumMg: max(0, byID[1093] ?? 0),
                                satFat: max(0, byID[1258] ?? 0), cholesterolMg: max(0, byID[1253] ?? 0))
         let brand = (f["brandName"] as? String) ?? (f["brandOwner"] as? String) ?? ""
-        var servingGrams = 100.0, label = "100 g"
-        if let size = num(f["servingSize"]), size > 0, let unit = (f["servingSizeUnit"] as? String)?.lowercased(), unit == "g" || unit == "ml" || unit == "grm" || unit == "mlt" {
-            servingGrams = size
-            label = (f["householdServingFullText"] as? String).map { "\(tidyServing($0)) (\(Int(size.rounded())) g)" } ?? "\(Int(size.rounded())) g"
+        // Branded foods carry a label serving; FNDDS search results carry `foodMeasures`; SR Legacy and Foundation results carry neither
+        // (their portions come from the bundled USDA index, joined by fdcId).
+        let measures = ((f["foodMeasures"] as? [[String: Any]]) ?? []).compactMap { m -> FoodPortionInfo? in
+            guard let g = num(m["gramWeight"]), g > 0 else { return nil }
+            return FoodPortionInfo(text: m["disseminationText"] as? String, gramWeight: g, rank: (m["rank"] as? Int) ?? 0)
         }
+        let resolved = ServingResolver.resolve(ServingFacts(labelSize: num(f["servingSize"]), labelUnit: f["servingSizeUnit"] as? String,
+                                                            household: f["householdServingFullText"] as? String, portions: measures, kcalPer100g: kcal))
         let id = (f["fdcId"] as? Int).map(String.init)
-        return FoodCandidate(name: prettify(desc), brand: brand, barcode: (f["gtinUpc"] as? String).flatMap { $0.isEmpty ? nil : $0 },
+        var c = FoodCandidate(name: prettify(desc), brand: brand, barcode: (f["gtinUpc"] as? String).flatMap { $0.isEmpty ? nil : $0 },
                              externalID: id, source: .usda, state: Cooking.guessState(from: desc), per100g: per100,
-                             servingGrams: servingGrams, servingLabel: label, micros: micros)
-    }
-
-    /// USDA household text is shouty and abbreviated: "1 CONTAINER", "5.3 ONZ" -> "1 container", "5.3 oz".
-    static func tidyServing(_ s: String) -> String {
-        s.lowercased().replacingOccurrences(of: " onz", with: " oz").replacingOccurrences(of: "tbsp", with: "tbsp").trimmingCharacters(in: .whitespaces)
+                             servingGrams: resolved.serving.grams, servingLabel: resolved.serving.label, micros: micros)
+        c.servings = resolved.alternates
+        return c
     }
 
     /// "CHICKEN, BREAST, RAW" -> "Chicken, Breast, Raw"; leaves mixed-case names alone.

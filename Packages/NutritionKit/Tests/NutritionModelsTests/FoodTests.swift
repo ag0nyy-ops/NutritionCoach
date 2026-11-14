@@ -55,11 +55,27 @@ final class FoodAPITests: XCTestCase {
     }
 
     func test_usdaServingTextIsTidied() {
-        XCTAssertEqual(FoodAPI.tidyServing("1 CONTAINER"), "1 container")
-        XCTAssertEqual(FoodAPI.tidyServing("5.3 ONZ"), "5.3 oz")
         let json = #"{"foods":[{"fdcId":1,"description":"GREEK YOGURT","dataType":"Branded","brandName":"CHOBANI","gtinUpc":"0818290010001","servingSize":150,"servingSizeUnit":"g","householdServingFullText":"5.3 ONZ","foodNutrients":[{"nutrientId":1008,"value":80},{"nutrientId":1003,"value":8.7}]}]}"#
         let f = FoodAPI.parseUSDASearch(Data(json.utf8)).first
         XCTAssertEqual(f?.name, "Greek Yogurt"); XCTAssertEqual(f?.servingLabel, "5.3 oz (150 g)"); XCTAssertEqual(f?.brand, "CHOBANI"); XCTAssertEqual(f?.servingGrams, 150)
+    }
+
+    /// A food with no barcode must not log as 100 g when the source says what a serving is.
+    func test_usdaSurveyFoodsUseTheirPortionsAndUnknownOnesSayPer100g() throws {
+        let foods = FoodAPI.parseUSDASearch(try fixture("usda_search_fndds"))        // real response: "egg whole raw", FNDDS then SR Legacy
+        let egg = try XCTUnwrap(foods.first)
+        XCTAssertEqual(egg.servingLabel, "1 egg (50 g)"); XCTAssertEqual(egg.servingGrams, 50)
+        XCTAssertEqual(egg.defaultPortion, Portion(.servings, 1))
+        XCTAssertEqual(egg.perServing.kcal, egg.per100g.kcal / 2, accuracy: 1e-9)                      // nutrition stays per gram
+        XCTAssertEqual(egg.servings.map(\.label), ["1 serving (50 g)", "1 cup (245 g)"])
+        // SR Legacy search results carry no portions: the fallback is explicit, not a silent "100 g" serving
+        let sr = try XCTUnwrap(foods.last)
+        XCTAssertEqual(sr.servingLabel, "per 100 g"); XCTAssertEqual(sr.defaultPortion, Portion(.grams, 100)); XCTAssertTrue(sr.serving.isPer100g)
+    }
+
+    func test_openFoodFactsServingLabelCarriesItsWeight() throws {
+        let shake = try XCTUnwrap(FoodAPI.parseOFFSearch(try fixture("off_search")).first)
+        XCTAssertEqual(shake.servingLabel, "1 serving (325 g)"); XCTAssertEqual(shake.defaultPortion, Portion(.servings, 1))
     }
 
     func test_parsersSurviveJunk() {

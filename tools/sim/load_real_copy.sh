@@ -1,9 +1,10 @@
 #!/bin/zsh
 # Loads the READ-ONLY copy of the phone's app-group data (kept outside the repo, never committed) into the SIMULATOR's app group container.
 # Health sync and reminders are switched OFF in the simulator's copy of the preferences so no permission prompts block UI tests.
-# usage: load_real_copy.sh   (the pristine copy is never modified; the simulator copy may be changed freely)
+# usage: load_real_copy.sh <path to the copied Library folder>   (the pristine copy is never modified; the simulator copy may be changed freely)
 D=0501AD80-121D-4BD1-A8A1-BB1C778AF7E6
-SRC=/tmp/phonecopy/Library
+SRC=${1:?usage: load_real_copy.sh <copied Library folder, outside the repo>}
+case "${SRC:A}" in ${0:A:h:h:h}/*) echo "refusing: the copy must stay outside the repo"; exit 1;; esac
 [ -f "$SRC/Preferences/group.com.jay.NutritionCoach.plist" ] || { echo "no copy at $SRC"; exit 1; }
 xcrun simctl terminate $D com.jay.NutritionCoach 2>/dev/null
 xcrun simctl shutdown $D 2>/dev/null; sleep 2

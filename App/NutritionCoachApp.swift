@@ -59,6 +59,7 @@ struct RootView: View {
         .task(id: scenePhase) {
             if scenePhase == .background { WidgetSnapshotWriter.write(context: context) }
             if scenePhase == .active {
+                FoodSearchHub.shared.warmUp()                    // opens the food index off the main thread (first launch loads the bundled foods)
                 await HealthSync.run(context: context)
                 await PhaseSync.run(context: context)
             }

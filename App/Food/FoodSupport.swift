@@ -68,7 +68,7 @@ enum NumFmt {
 }
 
 extension FoodSource {
-    var label: String { switch self { case .off: "Open Food Facts"; case .usda: "USDA"; case .custom: "Custom"; case .recipe: "Recipe" } }
+    var label: String { switch self { case .off: "Open Food Facts"; case .usda: "USDA"; case .custom: "Custom"; case .recipe: "Recipe"; case .restaurant: "Restaurant" } }
     var longLabel: String { switch self { case .usda: "USDA FoodData Central"; default: label } }
 }
 
@@ -159,32 +159,41 @@ extension LogEntry {
 
 @MainActor @Observable final class FoodSearchModel {
     var query = ""
-    var remote: [FoodCandidate] = []
-    var errors: [String] = []
+    /// The latest answer: local results first, then updated as each network source lands.
+    private(set) var results: SearchResults?
+    /// The foods behind the shown hits, grouped (Yours, Restaurants, Foods, Packaged) and flat.
+    private(set) var groups: [(group: ResultGroup, foods: [FoodCandidate])] = []
+    private(set) var foods: [FoodCandidate] = []
     var loading = false
+    /// True when no network source could be reached: results are only what is on this iPhone.
+    var offline: Bool { results?.network == .offline }
+    var errors: [String] { offline ? ["offline"] : [] }
 
     /// An amount typed in front of the food: "2 eggs", "6 oz chicken breast".
     var quantity: QuantityQuery? { QuantityQuery.parse(query) }
-    /// What to search for (the query without its amount).
-    var foodQuery: String { quantity?.query ?? query.trimmingCharacters(in: .whitespaces) }
     /// The typed amount against this food's serving; nil when there is none or it can't apply (a cup of something with no cup weight).
     func applied(_ c: FoodCandidate) -> AppliedQuantity? { quantity.flatMap { ServingResolver.apply($0, to: c.resolvedServing) } }
+    /// A barcode typed or pasted into the search.
+    var barcodeHit: FoodCandidate? { results?.barcodeHit }
 
-    /// Debounced by the caller (`.task(id: query)`); cached for 10 minutes per query in the service.
-    func fetch() async {
-        let q = foodQuery
-        guard q.count >= 2 else { remote = []; errors = []; loading = false; return }
+    /// Run from `.task(id: query)`: a new keystroke cancels this one (and its network requests). The engine debounces the network by 250 ms.
+    func fetch(library: [FoodCandidate] = [], perGroup: Int = 12) async {
+        let q = query.trimmingCharacters(in: .whitespaces)
+        guard q.count >= 2 else { results = nil; groups = []; foods = []; loading = false; return }
         loading = true
-        try? await Task.sleep(for: .milliseconds(300))
-        guard !Task.isCancelled else { return }
-        let r = await FoodSearchService.shared.search(q, usdaKey: SharedStore.defaults.string(forKey: SettingsKey.usdaKey) ?? "")
-        guard !Task.isCancelled else { return }
-        remote = r.candidates; errors = r.errors; loading = false
+        let engine = await FoodSearchHub.shared.engine
+        for await r in engine.results(for: q, library: library, remote: FoodSearchHub.remoteSources) {
+            guard !Task.isCancelled else { return }
+            results = r
+            groups = r.groups.map { g in (g.group, g.hits.prefix(perGroup).compactMap(engine.food(for:))) }
+            foods = r.ranked.prefix(40).compactMap(engine.food(for:))
+            loading = r.network == .loading
+        }
+        if !Task.isCancelled { loading = false }
     }
 
-    func results(local: [FoodCandidate]) -> [FoodCandidate] {
-        FoodSearch.merge(local: local, remote: remote, query: foodQuery)
-    }
+    /// The ranked foods, flat (ingredient and match pickers).
+    func results(local: [FoodCandidate]) -> [FoodCandidate] { foods }
 }
 
 struct FoodRowText {
@@ -198,7 +207,7 @@ struct FoodRowText {
         case .ounces: amount = "\(NumFmt.amount(p.amount)) oz"
         case .servings: amount = p.amount == 1 ? serving.label : "\(serving.amountText(p.amount)) (\(NumFmt.int(p.amount * serving.grams)) g)"
         }
-        let brand = c.brand.isEmpty ? [] : [c.brand.capitalized]
+        let brand = c.brand.isEmpty ? [] : [c.brand == c.brand.uppercased() ? c.brand.capitalized : c.brand]
         let source = (c.source == .custom || c.source == .recipe) ? [c.source.label] : []          // database foods all come from a database; only mine are worth naming
         return (brand + [amount] + source).joined(separator: " · ")
     }
@@ -211,6 +220,6 @@ struct FoodRowText {
 
     /// A readable version of a lookup failure, never a raw HTTP code.
     static func friendly(_ errors: [String]) -> String {
-        errors.isEmpty ? "" : "Can't reach the online food databases. Showing what's on this iPhone and the results that loaded."
+        errors.isEmpty ? "" : "Offline. Showing foods saved on this iPhone."
     }
 }

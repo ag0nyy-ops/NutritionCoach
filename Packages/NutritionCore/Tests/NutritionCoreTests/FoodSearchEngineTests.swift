@@ -1,0 +1,213 @@
+import XCTest
+@testable import NutritionCore
+
+/// A network source for tests: answers with fixed foods, fails like an offline request, or waits (to be cancelled).
+private struct StubSource: FoodSearchSource {
+    enum Mode { case foods([FoodCandidate]), offline, slow(Flag) }
+    final class Flag: @unchecked Sendable { private let lock = NSLock(); private var v = false; var cancelled: Bool { get { lock.withLock { v } } set { lock.withLock { v = newValue } } } }
+    let id: FoodSourceID
+    let isRemote = true
+    let mode: Mode
+    func search(_ q: ParsedQuery, limit: Int) async throws -> [SearchHit] {
+        switch mode {
+        case .foods(let f): return f.map { SearchHit(row: FoodRow(key: $0.id, kind: $0.resolvedKind, name: $0.name, brand: $0.brand), score: 0, group: .packaged, candidate: $0) }
+        case .offline: throw URLError(.notConnectedToInternet)
+        case .slow(let flag):
+            do { try await Task.sleep(for: .seconds(30)) } catch { flag.cancelled = true; throw error }
+            return []
+        }
+    }
+}
+
+final class FoodSearchEngineTests: XCTestCase {
+    private var engine: FoodSearchEngine { FoodSearchEngine(index: SearchFixture.index) }
+    private func food(_ name: String, brand: String = "", kcal: Double = 100, p: Double = 10, c: Double = 10, f: Double = 2.2, source: FoodSource = .usda, id: String? = nil, barcode: String? = nil) -> FoodCandidate {
+        FoodCandidate(name: name, brand: brand, barcode: barcode, externalID: id ?? name, source: source, per100g: Nutrition(kcal: kcal, protein: p, carbs: c, fat: f))
+    }
+
+    // MARK: normalisation and intent
+
+    func test_normalisation() {
+        for (a, b) in [("McDonald's", "mcdonalds"), ("McDonald’s", "mcdonalds"), ("Jalapeño Poppers", "jalapeno poppers"), ("7UP", "7 up"), ("seven up", "7 up"),
+                       ("Mac & Cheese", "mac and cheese"), ("Chick-fil-A", "chick fil a"), ("2% Milk", "2 % milk"), ("  Häagen-Dazs  ", "haagen dazs"), ("M&M's", "m and ms")] {
+            XCTAssertEqual(FoodText.normalize(a), b, a)
+        }
+        // light stemming on both sides: plurals meet
+        XCTAssertEqual(FoodText.words(FoodText.normalize("Strawberries")), FoodText.words(FoodText.normalize("strawberry")))
+        XCTAssertEqual(FoodText.words(FoodText.normalize("mcdonald's")), FoodText.words(FoodText.normalize("McDonalds")))
+    }
+
+    func test_intentDetection() {
+        let e = engine
+        XCTAssertEqual(e.parse("mcdonalds big mac").intent, .restaurant(chain: "McDonald's"))
+        XCTAssertEqual(e.parse("McDonald's big mac").tokens, ["big", "mac"])
+        XCTAssertEqual(e.parse("big mac mcd").intent, .restaurant(chain: "McDonald's"))                  // alias, anywhere in the text
+        XCTAssertEqual(e.parse("bk whopper").intent, .restaurant(chain: "Burger King"))
+        XCTAssertEqual(e.parse("chicken breast").intent, .food)
+        XCTAssertEqual(e.parse("0643843714477").intent, .barcode("0643843714477"))
+        XCTAssertEqual(e.parse("0 64384 37144 77").intent, .barcode("0643843714477"))
+        let q = e.parse("2 eggs")
+        XCTAssertEqual(q.quantity?.quantity, 2); XCTAssertEqual(q.tokens, ["egg"])
+        XCTAssertEqual(e.parse("coke").tokens, ["coca", "cola"])                                         // alias map
+        XCTAssertNil(e.parse("quarter pounder").quantity)
+        XCTAssertEqual(e.parse("quarter pounder").tokens, ["quarter", "pounder"])
+    }
+
+    func test_damerauLevenshtein() {
+        XCTAssertEqual(Fuzzy.distance("chiken", "chicken"), 1); XCTAssertEqual(Fuzzy.distance("brest", "breast"), 1)
+        XCTAssertEqual(Fuzzy.distance("avacado", "avocado"), 1); XCTAssertEqual(Fuzzy.distance("recieve", "receive"), 1)   // a swap is one edit
+        XCTAssertEqual(Fuzzy.distance("strawbery", "strawberry"), 1); XCTAssertEqual(Fuzzy.distance("egg", "egg"), 0)
+        XCTAssertGreaterThan(Fuzzy.distance("rice", "beef"), 2)
+        let e = engine
+        XCTAssertEqual(e.parse("chiken brest").corrections[0]?.first, "chicken")
+        XCTAssertEqual(e.parse("chiken brest").corrections[1]?.first, "breast")
+        XCTAssertTrue(e.parse("chicken breast").corrections.isEmpty, "known words are left alone")
+        XCTAssertTrue(e.parse("chick").corrections.isEmpty, "a word still being typed is not a typo")
+    }
+
+    // MARK: ranking
+
+    func test_featurePenaltiesAndTrust() {
+        let q = QueryParser.parse("protein bar")
+        func row(_ kind: FoodKind, kcal: Double, p: Double, c: Double, f: Double, name: String = "Protein Bar") -> FoodRow {
+            var r = FoodRow(key: UUID().uuidString, kind: kind, name: name); r.kcal = kcal; r.protein = p; r.carbs = c; r.fat = f; r.servingKnown = true; return r
+        }
+        let names = RankWeights.names
+        let good = FoodRanker.features(row(.branded, kcal: 380, p: 30, c: 40, f: 11), query: q)          // 4*30 + 4*40 + 9*11 = 379
+        let offBy40 = FoodRanker.features(row(.branded, kcal: 380, p: 30, c: 40, f: 40), query: q)       // 640 calculated vs 380 listed
+        XCTAssertEqual(good[names.firstIndex(of: "atwater")!], 0)
+        XCTAssertGreaterThan(offBy40[names.firstIndex(of: "atwater")!], 0.5)
+        XCTAssertEqual(FoodRanker.features(row(.branded, kcal: 400, p: 30, c: 40, f: 11), query: q)[names.firstIndex(of: "atwater")!], 0, "within 15% is not penalised")
+        let junk = FoodRanker.features(row(.branded, kcal: 0, p: 30, c: 40, f: 11, name: "PROTEIN BAR 12/1.59 OZ CASE"), query: q)
+        XCTAssertGreaterThan(junk[names.firstIndex(of: "junk")!], 0.5)
+        let w = RankWeights.tuned
+        XCTAssertGreaterThan(FoodRanker.score(good, w), FoodRanker.score(offBy40, w))
+        XCTAssertGreaterThan(FoodRanker.score(good, w), FoodRanker.score(junk, w))
+        // source trust: Foundation / SR Legacy > FNDDS > chain menus > branded > Open Food Facts
+        let t = FoodRanker.trust
+        XCTAssertTrue(t[.foundation]! >= t[.srLegacy]! && t[.srLegacy]! > t[.fndds]! && t[.fndds]! > t[.branded]! && t[.branded]! > t[.openFoodFacts]!)
+    }
+
+    func test_whatYouEatRanksFirstAndRecencyDecays() {
+        let now = Date()
+        var mine = food("Kirkland Greek Yogurt Nonfat", brand: "Kirkland Signature", kcal: 59, p: 10, c: 3.6, f: 0.4, id: "mine")
+        mine.localID = UUID(); mine.useCount = 12; mine.lastUsed = now.addingTimeInterval(-86_400)
+        let r = engine.local("greek yogurt", library: [mine], now: now)
+        XCTAssertEqual(r.ranked.first?.candidate?.localID, mine.localID)
+        XCTAssertEqual(r.groups.first?.group, .yours)
+        // the same food last eaten a year ago no longer outranks the staple entry
+        mine.lastUsed = now.addingTimeInterval(-365 * 86_400); mine.useCount = 1
+        let old = engine.local("greek yogurt", library: [mine], now: now)
+        XCTAssertNotEqual(old.ranked.first?.candidate?.localID, mine.localID)
+        let i = RankWeights.names.firstIndex(of: "personal")!
+        var row = LibrarySource.row(mine); row.useCount = 12; row.lastUsed = now
+        let fresh = FoodRanker.features(row, query: r.query, now: now)[i]
+        row.lastUsed = now.addingTimeInterval(-60 * 86_400)
+        XCTAssertGreaterThan(fresh, FoodRanker.features(row, query: r.query, now: now)[i])
+    }
+
+    func test_duplicatesAcrossSourcesCollapse() {
+        let e = engine
+        let q = e.parse("zzyx protein crisps")
+        func hit(_ id: String, kcal: Double, source: FoodSource) -> SearchHit {
+            let c = food("Zzyx Protein Crisps", brand: "Zzyx", kcal: kcal, p: 40, c: 30, f: 12, source: source, id: id)
+            var row = LibrarySource.row(c); row.key = id
+            return SearchHit(row: row, score: 0, group: .packaged, candidate: c)
+        }
+        // same name and brand, calories within 3%: one result (the more trusted source). 12% apart: a different product.
+        let ranked = e.rank([hit("off", kcal: 392, source: .off), hit("usda", kcal: 388, source: .usda), hit("other", kcal: 440, source: .off)], query: q)
+        XCTAssertEqual(ranked.map(\.row.key), ["usda", "other"])
+    }
+
+    func test_groupsAndOrder() {
+        let e = engine
+        XCTAssertEqual(e.local("mcdonalds cheeseburger").groups.first?.group, .restaurants, "a brand-led query leads with that chain")
+        XCTAssertEqual(e.local("mcdonalds cheeseburger").ranked.first?.row.brand, "McDonald's")
+        XCTAssertEqual(e.local("banana").groups.first?.group, .foods)
+        XCTAssertTrue(e.local("cheerios").groups.contains { $0.group == .packaged })
+        XCTAssertTrue(e.local("mcdonalds").ranked.isEmpty, "just a chain's name: its menu is browsed, not searched")
+    }
+
+    func test_indexFoodsCarryServingsFromTheSource() throws {
+        let e = engine
+        let egg = try XCTUnwrap(e.local("egg whole raw").ranked.first.flatMap(e.food(for:)))
+        XCTAssertFalse(egg.serving.isPer100g, "\(egg.name): \(egg.servingLabel)")
+        let bigMac = try XCTUnwrap(e.local("mcdonalds big mac").ranked.first.flatMap(e.food(for:)))
+        XCTAssertEqual(bigMac.brand, "McDonald's"); XCTAssertEqual(bigMac.servingGrams, 219, accuracy: 1)
+        let cheerios = try XCTUnwrap(e.local("cheerios").ranked.first { $0.group == .packaged }.flatMap(e.food(for:)))
+        XCTAssertFalse(cheerios.serving.isPer100g); XCTAssertNotNil(cheerios.barcode)
+        // and a quantity typed in front applies to it
+        let two = e.local("2 eggs")
+        let first = try XCTUnwrap(two.ranked.first.flatMap(e.food(for:)))
+        XCTAssertNotNil(two.query.quantity.flatMap { ServingResolver.apply($0, to: first.resolvedServing) })
+    }
+
+    func test_localSearchIsFast() {
+        let e = engine
+        _ = e.local("warm up")
+        var times: [Double] = []
+        for g in GoldenQuery.all { let t = Date(); _ = e.local(g.query); times.append(Date().timeIntervalSince(t) * 1000) }
+        times.sort()
+        let median = times[times.count / 2], p95 = times[Int(Double(times.count) * 0.95)]
+        print("EVAL local search latency: median \(String(format: "%.1f", median)) ms, p95 \(String(format: "%.1f", p95)) ms over \(times.count) queries (debug build, \(SearchFixture.rows.count) foods)")
+        XCTAssertLessThan(median, 50)
+    }
+
+    // MARK: network merge, cache, offline
+
+    func test_offlineKeepsLocalResultsAndSaysSo() async {
+        var last: SearchResults?
+        var states: [NetworkState] = []
+        for await r in engine.results(for: "banana", library: [], remote: [StubSource(id: .usda, mode: .offline), StubSource(id: .openFoodFacts, mode: .offline)], debounce: .zero) {
+            last = r; states.append(r.network)
+        }
+        XCTAssertEqual(states.first, .loading, "local results are delivered before the network answers")
+        XCTAssertEqual(last?.network, .offline)
+        XCTAssertFalse(last?.ranked.isEmpty ?? true)
+    }
+
+    func test_networkResultsAreMergedCachedAndFoundOfflineNextTime() async throws {
+        let index = try LocalFoodIndex()
+        let e = FoodSearchEngine(index: index)
+        var bar = food("Glorp Bar Peanut Crunch", brand: "Glorp", kcal: 410, p: 30, c: 40, f: 14, source: .off, id: "0012345678905", barcode: "0012345678905")
+        bar.servingGrams = 60; bar.servingLabel = "1 bar (60 g)"
+        XCTAssertTrue(e.local("glorp bar").ranked.isEmpty)
+        var last: SearchResults?
+        for await r in e.results(for: "glorp bar", library: [], remote: [StubSource(id: .openFoodFacts, mode: .foods([bar])), StubSource(id: .usda, mode: .offline)], debounce: .zero) { last = r }
+        XCTAssertEqual(last?.network, .online, "one source answering is online")
+        XCTAssertEqual(last?.ranked.first?.row.name, "Glorp Bar Peanut Crunch")
+        // offline next time: text search and barcode both find the cached copy, serving intact
+        let again = e.local("glorp peanut")
+        XCTAssertEqual(again.ranked.first.flatMap(e.food(for:))?.servingLabel, "1 bar (60 g)")
+        XCTAssertEqual(e.local("0012345678905").barcodeHit?.name, "Glorp Bar Peanut Crunch")
+        XCTAssertEqual(e.local("12345678905").barcodeHit?.name, "Glorp Bar Peanut Crunch", "leading zeros don't matter")
+    }
+
+    func test_aNetworkResultTheBundleKnowsIsShownWithItsPortions() async throws {
+        let e = engine
+        let bundled = try XCTUnwrap(e.local("egg whole raw fresh").ranked.first { $0.row.kind == .srLegacy })
+        let id = String(bundled.row.key.dropFirst("usda:".count))
+        let bare = food(bundled.row.name, kcal: bundled.row.kcal, id: id)                                 // as the USDA search API returns it: no portions
+        XCTAssertTrue(bare.serving.isPer100g)
+        let merged = e.merge(SearchResults(query: e.parse("egg")), remote: [bare])
+        XCTAssertEqual(merged.ranked.first?.candidate?.serving.isPer100g, false)
+    }
+
+    func test_cancellingTheSearchCancelsTheNetworkWork() async throws {
+        let flag = StubSource.Flag()
+        let stream = engine.results(for: "banana", library: [], remote: [StubSource(id: .usda, mode: .slow(flag))], debounce: .zero)
+        let task = Task { for await _ in stream {} }
+        try await Task.sleep(for: .milliseconds(150))
+        task.cancel()
+        _ = await task.value
+        try await Task.sleep(for: .milliseconds(150))
+        XCTAssertTrue(flag.cancelled, "a stale query's request is cancelled, not left running")
+    }
+
+    func test_bundleLoadsOnceAndKeepsItsAttribution() throws {
+        XCTAssertGreaterThan(SearchFixture.index.count, 10_000)
+        XCTAssertEqual(try SearchFixture.index.loadBundleIfNeeded(), 0, "already at this version")
+        XCTAssertTrue(SearchFixture.index.sources.contains { $0.name.contains("USDA") && $0.license.contains("Public domain") })
+        XCTAssertFalse(SearchFixture.index.sources.contains { $0.name.contains("Open Food Facts") }, "Open Food Facts data is never bundled")
+    }
+}

@@ -1,7 +1,7 @@
 import Foundation
 
 /// A food from anywhere: your own library, Open Food Facts, USDA. Pure data, so search/merge/rank is testable.
-public struct FoodCandidate: Sendable, Equatable, Identifiable {
+public struct FoodCandidate: Sendable, Equatable, Identifiable, Codable {
     public var id: String { localID?.uuidString ?? "\(source.rawValue):\(externalID ?? dedupeKey)" }
     public var localID: UUID?                 // set when it already lives in the library
     public var name: String
@@ -19,6 +19,9 @@ public struct FoodCandidate: Sendable, Equatable, Identifiable {
     public var micros: NutrientAmounts = [:]
     /// Other ways to measure it that the source supplies (never the default serving or the 100 g fallback).
     public var servings: [Serving] = []
+    /// Which database it came from (set by the index and the network parsers; nil for library foods).
+    public var kind: FoodKind?
+    public var category = ""
     // usage, for ranking
     public var isFavorite = false
     public var useCount = 0
@@ -34,6 +37,18 @@ public struct FoodCandidate: Sendable, Equatable, Identifiable {
     }
 
     public var canSwitchPrep: Bool { state != .none && cookedYield > 0 }
+
+    public var resolvedKind: FoodKind {
+        if let kind { return kind }
+        switch source {
+        case .custom, .recipe: return .yours
+        case .off: return .openFoodFacts
+        case .restaurant: return .restaurant
+        case .usda: return (barcode ?? "").isEmpty && brand.isEmpty ? .srLegacy : .branded
+        }
+    }
+    /// A menu item published without a weight: nutrition is per item, so grams and ounces mean nothing for it.
+    public var isWeightless: Bool { resolvedKind == .restaurant && serving.isWeightless }
 
     public var perServing: Nutrition { per100g.forGrams(servingGrams) }
 
@@ -54,6 +69,24 @@ public struct FoodCandidate: Sendable, Equatable, Identifiable {
 }
 
 public enum FoodText {
+    private static let numberWords: [String: String] = ["one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10", "twelve": "12"]
+
+    /// One spelling for search, used for both the indexed text and the query: lower case, no diacritics, no apostrophes ("McDonald's" = "mcdonalds"),
+    /// "&" = "and", digits split from letters ("7up" = "7 up"), number words as digits ("seven up" = "7 up").
+    public static func normalize(_ s: String) -> String {
+        var out = ""
+        var last: Character = " "
+        for ch in s.lowercased().folding(options: .diacriticInsensitive, locale: nil) {
+            if ch == "'" || ch == "’" || ch == "`" { continue }
+            if ch == "&" { out += " and "; last = " "; continue }
+            if ch == "%" { out += " % "; last = " "; continue }
+            guard ch.isLetter || ch.isNumber else { if last != " " { out.append(" "); last = " " }; continue }
+            if last != " ", ch.isNumber != last.isNumber { out.append(" ") }
+            out.append(ch); last = ch
+        }
+        return out.split(separator: " ").map { numberWords[String($0)] ?? String($0) }.joined(separator: " ")
+    }
+
     /// Lowercased words with a light stem (plural s), so "chicken breasts" matches "Chicken breast".
     public static func words(_ s: String) -> [String] {
         s.lowercased().folding(options: .diacriticInsensitive, locale: nil)
@@ -103,7 +136,7 @@ public enum FoodSearch {
             let used = c.isFavorite || c.useCount > 0
             var s = text + (used ? 100 : 0) + (c.isFavorite ? 50 : 0) + min(Double(c.useCount), 20) * 1.5
             if let d = c.lastUsed { s += max(0, 30 * (1 - now.timeIntervalSince(d) / (14 * 86400))) }
-            switch c.source { case .custom, .recipe: s += 5; case .usda: s += 3; case .off: break }
+            switch c.source { case .custom, .recipe: s += 5; case .usda, .restaurant: s += 3; case .off: break }
             return s
         }
         return merged

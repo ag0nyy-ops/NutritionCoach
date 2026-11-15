@@ -17,10 +17,10 @@ import NutritionModels
     // MARK: from a sentence
 
     func row(for item: ParsedFoodItem) async -> DescribedRow {
-        var pool = FoodSearch.merge(local: local, remote: [], query: item.query)
-        if pool.first.map({ $0.useCount > 0 || $0.isFavorite }) != true {
-            let remote = await FoodSearchService.shared.search(item.query, usdaKey: usdaKey).candidates
-            pool = FoodSearch.merge(local: local, remote: remote, query: item.query)
+        // this iPhone first (your foods and the on-device index); the network only when nothing you have eaten before matches
+        var pool = await FoodSearchHub.shared.foods(for: item.query, library: local, online: false)
+        if pool.first.map({ $0.useCount > 0 || $0.isFavorite }) != true, pool.count < 3 {
+            pool = await FoodSearchHub.shared.foods(for: item.query, library: local)
         }
         pool = prefer(pool, for: item)
         guard let best = pool.first else {
@@ -37,7 +37,7 @@ import NutritionModels
         if !ai.barcode.isEmpty {
             let lib = local.first { ($0.barcode ?? "").drop(while: { $0 == "0" }) == ai.barcode.drop(while: { $0 == "0" }) }
             let hit: FoodCandidate?
-            if let lib { hit = lib } else { hit = await FoodSearchService.shared.lookup(barcode: ai.barcode, usdaKey: usdaKey) }
+            if let lib { hit = lib } else { hit = await FoodSearchHub.shared.lookup(barcode: ai.barcode, usdaKey: usdaKey) }
             if let hit {
                 var r = makeRow(parsed, hit, [hit])
                 r.grams = ai.estimatedGrams > 1 ? ai.estimatedGrams : hit.servingGrams; r.estimated = ai.estimatedGrams <= 1 ? false : true

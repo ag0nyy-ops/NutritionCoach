@@ -1,0 +1,216 @@
+# Golden set for food search. query <TAB> type <TAB> accepted results.
+# An accepted result is kinds:nameRegex[@brandRegex], alternatives separated by " ;; ". kinds: g = generic USDA food, r = restaurant item, p = packaged (branded).
+# Regexes are case-insensitive and match the food's name (and brand after @). Written from what a person logging that food would want, before looking at engine output.
+egg	generic	g:^eggs?, (whole|grade a)|^egg, whole
+eggs	generic	g:^eggs?, (whole|grade a)|^egg, whole
+scrambled eggs	generic	g:egg.*scrambled
+hard boiled egg	generic	g:egg.*(hard[- ]boiled|boiled)
+egg white	generic	g:^eggs?,? (white|.*egg white)|^egg white
+chicken breast	generic	g:^(?!.*(tender|lunch|nugget|patty|deli|roll|canned|sandwich|salad)).*chicken.*breast
+grilled chicken breast	generic	g:chicken.*breast.*(grilled|roasted|broiled)
+chicken thigh	generic	g:^(?!.*(nugget|patty|sandwich)).*chicken.*thigh
+ground beef	generic	g:^(beef, ground|ground beef)
+steak	generic	g:^(beef.*steak|steak)
+salmon	generic	g:^(fish, )?salmon
+tuna	generic	g:^(fish, )?tuna
+shrimp	generic	g:^(crustaceans, )?shrimp
+bacon	generic	g:^(pork, cured, )?bacon
+turkey breast	generic	g:turkey.*breast
+banana	generic	g:^bananas?,? ?(raw)?$
+apple	generic	g:^apples?,? ?raw
+orange	generic	g:^oranges?,? ?raw
+strawberries	generic	g:^strawberr(y|ies),? ?raw
+blueberries	generic	g:^blueberr(y|ies),? ?raw
+avocado	generic	g:^avocados?,? ?raw
+grapes	generic	g:^grapes?,? ?.*raw
+watermelon	generic	g:^watermelon,? ?raw
+broccoli	generic	g:^broccoli,? ?(raw|cooked|.*cooked)
+spinach	generic	g:^spinach,? ?(raw|cooked|.*cooked)
+carrots	generic	g:^carrots?,? ?(raw|baby|.*cooked)
+tomato	generic	g:^tomato(es)?,? ?(raw|red, ripe, raw|.*raw)
+potato	generic	g:^potato(es)?,? ?(baked|boiled|raw|flesh|nfs|.*baked)
+sweet potato	generic	g:^sweet potato(es)?
+onion	generic	g:^onions?,? ?(raw|.*raw|cooked)
+cucumber	generic	g:^cucumber
+white rice	generic	g:^rice, white.*cooked
+brown rice	generic	g:^rice, brown.*cooked
+oatmeal	generic	g:^(oatmeal|oats|cereals, oats)
+pasta	generic	g:^pasta,? ?(cooked|.*cooked)
+spaghetti	generic	g:^(spaghetti|pasta.*spaghetti|pasta, cooked)
+bread	generic	g:^bread, (white|whole[- ]wheat|wheat|nfs|multi-?grain)
+whole wheat bread	generic	g:^bread, whole[- ]wheat
+bagel	generic	g:^bagels?
+tortilla	generic	g:^tortillas?
+milk	generic	g:^milk, (whole|nfs|reduced fat|2%|lowfat|nonfat|fat free)
+whole milk	generic	g:^milk, whole
+skim milk	generic	g:^milk, (nonfat|fat free|skim)
+greek yogurt	generic	g:^yogurt, greek
+cottage cheese	generic	g:^(cheese, )?cottage
+cheddar cheese	generic	g:^cheese, cheddar
+mozzarella	generic	g:^cheese, mozzarella
+butter	generic	g:^butter, (salted|stick|nfs|without salt|unsalted)
+olive oil	generic	g:^(oil, olive|olive oil)
+peanut butter	generic	g:^peanut butter
+almonds	generic	g:^(nuts, )?almonds?
+walnuts	generic	g:^(nuts, )?walnuts?
+black beans	generic	g:^(beans, black|black beans)
+lentils	generic	g:^lentils
+tofu	generic	g:^tofu
+hummus	generic	g:^hummus
+honey	generic	g:^honey$
+sugar	generic	g:^sugars?, (granulated|white)
+coffee	generic	g:^(coffee, brewed|beverages, coffee, brewed|coffee, nfs)
+orange juice	generic	g:^orange juice
+beer	generic	g:^(beer|alcoholic beverage, beer)
+pizza	generic	g:^pizza, (cheese|pepperoni|nfs)
+cheeseburger	generic	g:^(cheeseburger|fast foods, cheeseburger)
+french fries	generic	g:french fr(ies|ied)|potato(es)?, french fr ;; r:french fries
+hot dog	generic	g:^(frankfurter|hot dog)
+pancakes	generic	g:^pancakes?
+waffle	generic	g:^waffles?
+protein powder	generic	g:protein (powder|supplement) ;; p:protein powder
+almond milk	generic	g:almond milk ;; p:almond ?milk
+ice cream	generic	g:^ice creams?, (vanilla|nfs|chocolate)
+dark chocolate	generic	g:chocolate, dark|^dark chocolate
+cheerios	branded	p:^cheerios (cereal|breakfast cereal)|^cheerios$@cheerios ;; g:cheerios$|cheerios, (plain|original)
+honey nut cheerios	branded	p:honey nut cheerios ;; g:honey nut cheerios
+oreo	branded	p:oreo.*(sandwich )?cookies|chocolate sandwich cookies@oreo|nabisco ;; g:oreo
+chobani greek yogurt	branded	p:greek.*yogurt|yogurt.*greek@chobani
+chobani vanilla	branded	p:vanilla.*yogurt|yogurt.*vanilla@chobani
+fage 0%	branded	p:0|nonfat@fage
+oikos triple zero	branded	p:triple zero@oikos
+quest protein bar	branded	p:protein bar@quest
+kind bar	branded	p:bars?@^kind$
+clif bar chocolate chip	branded	p:chocolate chip.*bar@clif
+rxbar chocolate sea salt	branded	p:chocolate sea salt@rxbar
+premier protein chocolate	branded	p:chocolate.*shake@premier protein
+fairlife milk	branded	p:milk@fairlife
+core power	branded	p:protein.*shake@core power
+skippy peanut butter	branded	p:peanut butter@skippy
+jif creamy	branded	p:creamy peanut butter@jif
+nutella	branded	p:hazelnut spread@nutella
+doritos nacho cheese	branded	p:nacho cheese@doritos
+lays classic	branded	p:classic potato chips@lay
+cheez it	branded	p:(baked )?snack crackers|cheez-it@cheez-it
+goldfish crackers	branded	p:crackers@goldfish|pepperidge
+ritz crackers	branded	p:crackers@ritz
+pringles original	branded	p:original@pringles
+pop tarts strawberry	branded	p:strawberry.*toaster pastries@pop-tarts
+coca cola	branded	p:cola|coca-cola@coca-cola ;; g:^(cola|soft drink, cola|beverages, carbonated, cola)
+coke zero	branded	p:zero sugar@coca-cola ;; g:cola.*(zero|diet|sugar free)
+diet coke	branded	p:diet@coca-cola ;; g:cola.*diet|diet.*cola
+red bull	branded	p:energy drink@red bull ;; g:red bull
+monster energy	branded	p:energy drink@monster ;; g:monster
+gatorade	branded	p:thirst quencher@gatorade ;; g:gatorade
+starbucks frappuccino	branded	p:frappuccino@starbucks
+quaker oats	branded	p:oats@quaker
+kodiak cakes	branded	p:.@kodiak
+daves killer bread	branded	p:bread@dave
+barilla spaghetti	branded	p:spaghetti@barilla
+raos marinara	branded	p:marinara@rao
+heinz ketchup	branded	p:ketchup@heinz
+hellmanns mayo	branded	p:mayo@hellmann
+philadelphia cream cheese	branded	p:cream cheese@philadelphia
+sargento string cheese	branded	p:string cheese@sargento
+halo top	branded	p:(ice cream|frozen dessert)@halo top
+ben and jerrys half baked	branded	p:half baked@ben
+reeses peanut butter cups	branded	p:peanut butter cups@reese
+snickers	branded	p:.@snickers ;; g:snickers
+m&ms peanut	branded	p:peanut chocolate candies@m&m ;; g:m&m.*peanut
+kit kat	branded	p:wafers|kit kat@kit kat ;; g:kit kat
+jimmy dean breakfast sandwich	branded	p:(sandwich|croissant|biscuit|muffin)@jimmy dean
+digiorno pepperoni pizza	branded	p:pepperoni@digiorno ;; g:digiorno.*pepperoni
+hot pockets pepperoni	branded	p:pepperoni@hot pockets
+kraft mac and cheese	branded	p:macaroni (&|and) cheese@kraft
+annies mac and cheese	branded	p:mac (n|&|and) cheese|macaroni (&|and) cheese@annie
+maruchan ramen	branded	p:ramen@maruchan
+campbells chicken noodle soup	branded	p:chicken noodle@campbell
+starkist tuna	branded	p:tuna@starkist
+slim jim	branded	p:.@slim jim
+jack links beef jerky	branded	p:beef@jack link
+planters peanuts	branded	p:peanuts@planters
+blue diamond almonds	branded	p:almonds@blue diamond
+sabra hummus	branded	p:hummus@sabra
+silk almond milk	branded	p:almond ?milk@silk
+oatly	branded	p:oat ?milk@oatly
+tropicana orange juice	branded	p:orange juice@tropicana
+celsius	branded	p:energy drink@celsius
+mcdonalds big mac	restaurant	r:^big mac$@mcdonald ;; g:^big mac \(mcdonalds\)
+big mac	restaurant	r:^big mac$@mcdonald ;; g:^big mac \(mcdonalds\)
+quarter pounder	restaurant	r:^quarter pounder@mcdonald ;; g:^quarter pounder
+quarter pounder with cheese	restaurant	r:^quarter pounder with cheese@mcdonald ;; g:^quarter pounder with cheese
+mcdonalds cheeseburger	restaurant	r:^cheeseburger@mcdonald ;; g:^cheeseburger \(mcdonalds\)
+mcdonalds fries	restaurant	r:french fries@mcdonald
+mcdonalds french fries	restaurant	r:french fries@mcdonald
+mcnuggets	restaurant	r:mcnuggets@mcdonald ;; g:mcnuggets|chicken nuggets.*mcdonald
+filet o fish	restaurant	r:filet-o-fish@mcdonald
+egg mcmuffin	restaurant	r:egg mcmuffin@mcdonald ;; g:egg mcmuffin
+mcdouble	restaurant	r:mcdouble@mcdonald ;; g:^mcdouble
+whopper	restaurant	r:^whopper@burger king ;; g:^whopper
+burger king whopper with cheese	restaurant	r:^whopper, with cheese@burger king ;; g:^whopper with cheese
+burger king fries	restaurant	r:french fries@burger king
+wendys frosty	restaurant	r:frosty@wendy
+wendys chicken nuggets	restaurant	r:chicken nuggets@wendy
+taco bell bean burrito	restaurant	r:bean burrito@taco bell
+taco bell soft taco	restaurant	r:soft taco@taco bell
+burrito supreme	restaurant	r:burrito supreme@taco bell
+kfc biscuit	restaurant	r:^biscuit@kfc
+kfc coleslaw	restaurant	r:coleslaw@kfc
+kfc original recipe breast	restaurant	r:original recipe, breast@kfc
+popeyes chicken strips	restaurant	r:chicken strips@popeyes
+chick fil a chicken sandwich	restaurant	r:chicken sandwich@chick-fil-a
+chick fil a hash browns	restaurant	r:hash browns@chick-fil-a
+subway tuna	restaurant	r:tuna sub@subway
+subway steak and cheese	restaurant	r:steak & cheese sub@subway
+olive garden lasagna	restaurant	r:lasagna@olive garden
+dennys french fries	restaurant	r:french fries@denny
+applebees chili	restaurant	r:^chili@applebee
+arbys roast beef	restaurant	r:roast beef@arby
+chiken breast	typo	g:^(?!.*(tender|lunch|nugget|patty|deli|roll|canned|sandwich|salad)).*chicken.*breast
+chicken brest	typo	g:^(?!.*(tender|lunch|nugget|patty|deli|roll|canned|sandwich|salad)).*chicken.*breast
+bannana	typo	g:^bananas?,? ?(raw)?$
+avacado	typo	g:^avocados?,? ?raw
+brocoli	typo	g:^broccoli,? ?(raw|cooked|.*cooked)
+brocolli	typo	g:^broccoli,? ?(raw|cooked|.*cooked)
+yoghurt	typo	g:^yogurt
+greek yougurt	typo	g:^yogurt, greek
+strawberies	typo	g:^strawberr(y|ies),? ?raw
+bluberries	typo	g:^blueberr(y|ies),? ?raw
+tomatoe	typo	g:^tomato(es)?,? ?(raw|red, ripe, raw|.*raw)
+potatoe	typo	g:^potato(es)?,? ?(baked|boiled|raw|flesh|nfs|.*baked)
+spagetti	typo	g:^(spaghetti|pasta.*spaghetti|pasta, cooked)
+oatmeel	typo	g:^(oatmeal|oats|cereals, oats)
+penut butter	typo	g:^peanut butter
+peanut buter	typo	g:^peanut butter
+cheesburger	typo	g:^(cheeseburger|fast foods, cheeseburger) ;; r:^cheeseburger
+samon	typo	g:^(fish, )?salmon
+salmn	typo	g:^(fish, )?salmon
+cottage chese	typo	g:^(cheese, )?cottage
+mozarella	typo	g:^cheese, mozzarella
+almods	typo	g:^(nuts, )?almonds?
+mcdonlds big mac	typo	r:^big mac$@mcdonald ;; g:^big mac \(mcdonalds\)
+quater pounder	typo	r:^quarter pounder@mcdonald ;; g:^quarter pounder
+whoper	typo	r:^whopper@burger king ;; g:^whopper
+cherios	typo	p:^cheerios (cereal|breakfast cereal)|^cheerios$@cheerios ;; g:cheerios$|cheerios, (plain|original)
+dorritos	typo	p:.@doritos ;; g:doritos
+chobanni	typo	p:.@chobani ;; g:chobani
+2 eggs	quantity	g:^eggs?, (whole|grade a)|^egg, whole
+3 eggs	quantity	g:^eggs?, (whole|grade a)|^egg, whole
+6 oz chicken breast	quantity	g:^(?!.*(tender|lunch|nugget|patty|deli|roll|canned|sandwich|salad)).*chicken.*breast
+8 oz salmon	quantity	g:^(fish, )?salmon
+200g white rice	quantity	g:^rice, white.*cooked
+1 cup oatmeal	quantity	g:^(oatmeal|oats|cereals, oats)
+half cup cottage cheese	quantity	g:^(cheese, )?cottage
+2 slices bread	quantity	g:^bread, (white|whole[- ]wheat|wheat|nfs|multi-?grain)
+1 banana	quantity	g:^bananas?,? ?(raw)?$
+2 tbsp peanut butter	quantity	g:^peanut butter
+1 tbsp olive oil	quantity	g:^(oil, olive|olive oil)
+1.5 cups milk	quantity	g:^milk, (whole|nfs|reduced fat|2%|lowfat|nonfat|fat free)
+4 oz ground beef	quantity	g:^(beef, ground|ground beef)
+3 slices bacon	quantity	g:^(pork, cured, )?bacon
+10 almonds	quantity	g:^(nuts, )?almonds?
+1 apple	quantity	g:^apples?,? ?raw
+2 big macs	quantity	r:^big mac$@mcdonald ;; g:^big mac \(mcdonalds\)
+2 slices pizza	quantity	g:^pizza, (cheese|pepperoni|nfs)
+12 oz coke	quantity	p:cola|coca-cola@coca-cola ;; g:^(cola|soft drink, cola|beverages, carbonated, cola)
+100 g greek yogurt	quantity	g:^yogurt, greek

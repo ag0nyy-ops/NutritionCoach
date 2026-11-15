@@ -503,7 +503,7 @@ struct ScannerView: View {
             #else
             let offline = false
             #endif
-            if !offline, let c = await FoodSearchService.shared.lookup(barcode: code, usdaKey: key) {
+            if let c = await FoodSearchHub.shared.lookup(barcode: code, usdaKey: key, online: !offline) {
                 var cached = c; cached.barcode = c.barcode ?? code
                 FoodRepository.upsert(cached, context: context)         // cache locally so it works next time
                 try? context.save()

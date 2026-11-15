@@ -174,7 +174,7 @@ private struct IngredientPicker: View {
             let local = library.map(FoodRepository.candidate)
             let items = model.query.count >= 2 ? model.results(local: local) : FoodSearch.recents(local) + local.filter { $0.useCount == 0 && !$0.isFavorite }
             List {
-                if !model.errors.isEmpty { Label(FoodRowText.friendly(model.errors), systemImage: "wifi.exclamationmark").font(.footnote).foregroundStyle(.secondary) }
+                if !model.errors.isEmpty { Label(FoodRowText.friendly(model.errors), systemImage: "wifi.slash").font(.footnote).foregroundStyle(.secondary) }
                 ForEach(items) { c in
                     Button { onPick(c) } label: {
                         VStack(alignment: .leading, spacing: 2) {
@@ -186,7 +186,7 @@ private struct IngredientPicker: View {
                 if items.isEmpty { Text(model.loading ? "Searching…" : "Search for an ingredient.").foregroundStyle(.secondary) }
             }
             .searchable(text: $model.query, prompt: "Chicken breast, rice, olive oil")
-            .task(id: model.query) { await model.fetch() }
+            .task(id: model.query) { await model.fetch(library: library.map(FoodRepository.candidate)) }
             .navigationTitle("Add Ingredient").navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) } }
         }

@@ -16,6 +16,13 @@ public struct Serving: Codable, Hashable, Sendable {
     public static let per100g = Serving(label: "per 100 g", grams: 100, unit: "g", quantity: 100)
     public var isPer100g: Bool { self == .per100g }
 
+    /// A menu item with no published weight ("1 sandwich"): the nutrition is per item, carried on a nominal 100 g so the per-gram math still holds.
+    public static func weightless(_ label: String) -> Serving {
+        let h = HouseholdMeasure.parse(label)
+        return Serving(label: label, grams: 100, unit: h?.unit ?? "serving", quantity: h?.quantity ?? 1)
+    }
+    public var isWeightless: Bool { grams == 100 && !isPer100g && unit != "g" && unit != "oz" && !label.contains("(") }
+
     /// A stored serving (a food's `servingLabel` + `servingGrams`) read back: the unit and quantity come from the label.
     /// The old "100 g" placeholder with 100 g is the per-100 g fallback.
     public init(label: String, grams: Double) {
@@ -421,6 +428,8 @@ public struct QuantityQuery: Sendable, Equatable {
         let startsNumeric = first.first.map { $0.isNumber || "½¼¾".contains($0) } ?? false
         let wordNumbers: Set<Substring> = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "half", "quarter", "couple", "dozen"]
         guard startsNumeric || wordNumbers.contains(first), t.prefixMatch(of: nameNumbers) == nil else { return nil }
+        // "half" and "quarter" are amounts only in front of a measure ("half cup oats"), not in a name ("quarter pounder", "half moon cookie")
+        if first == "half" || first == "quarter", t.prefixMatch(of: /(?:half|quarter)\s+(?:a|an|of|cup|cups|c|lb|lbs|pound|pounds|tsp|tbsp|teaspoon|tablespoon|gallon|pint|dozen|oz|ounce)\b/) == nil { return nil }
         if first.allSatisfy({ $0.isNumber }), first.count >= 6 { return nil }                           // a barcode, not an amount
         let items = DescribeParser.parse(t)
         guard items.count == 1, let item = items.first, item.quantity > 0, item.quantity <= 5000, item.query.contains(where: \.isLetter) else { return nil }

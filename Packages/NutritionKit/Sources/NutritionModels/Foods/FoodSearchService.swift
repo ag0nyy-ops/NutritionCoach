@@ -1,19 +1,13 @@
 import Foundation
 import NutritionCore
 
-public struct FoodSearchResult: Sendable {
-    public var candidates: [FoodCandidate]
-    /// Per-source problems ("Open Food Facts: timed out"), so one slow database doesn't hide the other's results.
-    public var errors: [String]
-}
-
-/// Open Food Facts + USDA FoodData Central, merged. Free, keyless OFF; USDA uses the key from Settings
-/// (DEMO_KEY, which is rate-limited, when none is set).
+/// The network side of food search: Open Food Facts and USDA FoodData Central. Free, keyless OFF; USDA uses the key from Settings
+/// (DEMO_KEY, which is rate-limited, when none is set). Ranking and merging live in `FoodSearchEngine`.
 public actor FoodSearchService {
     public static let shared = FoodSearchService()
 
     private let session: URLSession
-    private var cache: [String: (at: Date, result: FoodSearchResult)] = [:]
+    private var cache: [String: (at: Date, result: [FoodCandidate])] = [:]
     private let ttl: TimeInterval = 600
 
     public init(session: URLSession? = nil) {
@@ -26,18 +20,26 @@ public actor FoodSearchService {
         }
     }
 
-    public func search(_ query: String, usdaKey: String) async -> FoodSearchResult {
-        let q = query.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard q.count >= 2 else { return FoodSearchResult(candidates: [], errors: []) }
-        let key = q.lowercased() + "|" + (usdaKey.isEmpty ? "demo" : "key")
-        if let hit = cache[key], Date().timeIntervalSince(hit.at) < ttl { return hit.result }
+    /// One source's results for a query; throws when the source can't be reached (offline, timed out, rate limited).
+    public func usda(_ query: String, key: String) async throws -> [FoodCandidate] {
+        try await cached("usda|" + query.lowercased() + "|" + (key.isEmpty ? "demo" : "key")) { try await self.get(Self.usdaSearchURL(query, key: key), parse: FoodAPI.parseUSDASearch) }
+    }
+    public func openFoodFacts(_ query: String) async throws -> [FoodCandidate] {
+        try await cached("off|" + query.lowercased()) { try await self.get(Self.offSearchURL(query), parse: FoodAPI.parseOFFSearch) }
+    }
 
-        async let off = fetch(Self.offSearchURL(q), parse: FoodAPI.parseOFFSearch, label: "Open Food Facts")
-        async let usda = fetch(Self.usdaSearchURL(q, key: usdaKey), parse: FoodAPI.parseUSDASearch, label: "USDA")
-        let (o, u) = await (off, usda)
-        let result = FoodSearchResult(candidates: o.0 + u.0, errors: [o.1, u.1].compactMap { $0 })
-        if result.errors.isEmpty || !result.candidates.isEmpty { cache[key] = (Date(), result) }
+    private func cached(_ key: String, _ load: () async throws -> [FoodCandidate]) async throws -> [FoodCandidate] {
+        if let hit = cache[key], Date().timeIntervalSince(hit.at) < ttl { return hit.result }
+        let result = try await load()
+        cache[key] = (Date(), result)
         return result
+    }
+
+    private func get(_ url: URL?, parse: (Data) -> [FoodCandidate]) async throws -> [FoodCandidate] {
+        guard let url else { return [] }
+        let (data, resp) = try await session.data(from: url)
+        if let http = resp as? HTTPURLResponse, !(200..<300).contains(http.statusCode) { throw URLError(.badServerResponse) }
+        return parse(data)
     }
 
     /// Open Food Facts first, then USDA branded, as the spec describes.
@@ -47,21 +49,6 @@ public actor FoodSearchService {
            let data = try? await session.data(from: url).0, let c = FoodAPI.parseOFFProduct(data) { return c }
         let q = FoodAPI.parseUSDASearch((try? await session.data(from: Self.usdaBarcodeURL(code, key: usdaKey)).0) ?? Data())
         return q.first { ($0.barcode ?? "").drop(while: { $0 == "0" }) == code.drop(while: { $0 == "0" }) }
-    }
-
-    private func fetch(_ url: URL?, parse: (Data) -> [FoodCandidate], label: String) async -> ([FoodCandidate], String?) {
-        guard let url else { return ([], nil) }
-        do {
-            let (data, resp) = try await session.data(from: url)
-            if let http = resp as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
-                return ([], "\(label): \(http.statusCode == 429 ? "rate limited" : "error \(http.statusCode)")")
-            }
-            return (parse(data), nil)
-        } catch is CancellationError {
-            return ([], nil)
-        } catch {
-            return ([], "\(label): \((error as? URLError)?.code == .timedOut ? "timed out" : "unavailable")")
-        }
     }
 
     // MARK: URLs

@@ -64,7 +64,7 @@ struct AddFoodView: View {
                 }
             }
             .sensoryFeedback(.success, trigger: router.addedCount)
-            .task(id: model.query) { await model.fetch() }
+            .task(id: model.query) { await model.fetch(library: localCandidates) }
             .sheet(item: $detail) { FoodDetailView(target: $0) }
             .sheet(item: $sheet) { which in
                 switch which {
@@ -166,11 +166,12 @@ struct AddFoodView: View {
     }
 
     @ViewBuilder private var resultsSection: some View {
-        let items = model.results(local: localCandidates)
-        if !model.errors.isEmpty {
-            Section { Label(FoodRowText.friendly(model.errors), systemImage: "wifi.exclamationmark").foregroundStyle(.secondary); Button("Try Again") { Task { await model.fetch() } } }
+        let items = model.foods
+        if model.offline {
+            Section { Label(FoodRowText.friendly(model.errors), systemImage: "wifi.slash").foregroundStyle(.secondary); Button("Try Again") { Task { await model.fetch(library: localCandidates) } } }
         }
-        if items.isEmpty {
+        if let c = model.barcodeHit { Section("Barcode") { row(c) } }
+        if items.isEmpty, model.barcodeHit == nil {
             Section {
                 if model.loading { HStack { ProgressView(); Text("Searching…").foregroundStyle(.secondary) } }
                 else {
@@ -179,7 +180,10 @@ struct AddFoodView: View {
                 }
             }
         } else {
-            Section { ForEach(items) { row($0) } }
+            ForEach(model.groups, id: \.group) { g in
+                Section(g.group.rawValue) { ForEach(g.foods) { row($0) } }
+            }
+            if model.loading { Section { HStack { ProgressView(); Text("Searching online…").foregroundStyle(.secondary) } } }
         }
     }
 

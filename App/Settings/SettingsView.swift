@@ -197,6 +197,7 @@ struct SettingsView: View {
             } header: { Text("USDA FoodData Central Key") } footer: {
                 Text("Free at fdc.nal.usda.gov/api-key-signup. Without one, USDA searches use a shared demo key that can be rate-limited. Open Food Facts needs no key.")
             }
+            FoodDataSourcesSection()
         }
     }
 
@@ -350,5 +351,27 @@ struct SettingsView: View {
             status = n == 0 ? "Up to date." : "Imported \(n) weigh-in\(n == 1 ? "" : "s")."
             refresh()
         } catch { status = error.localizedDescription }
+    }
+}
+
+/// Where the food data comes from: the bundled databases (with their licences) and the online ones.
+private struct FoodDataSourcesSection: View {
+    @State private var sources: [BundledSource] = []
+    var body: some View {
+        Section {
+            ForEach(sources, id: \.name) { s in
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(s.name)
+                    Text("\(s.detail). \(s.license).").font(.footnote).foregroundStyle(.secondary)
+                }
+            }
+            VStack(alignment: .leading, spacing: 2) {
+                Text("Open Food Facts")
+                Text("Looked up online and saved on this iPhone only. © Open Food Facts contributors, Open Database License.").font(.footnote).foregroundStyle(.secondary)
+            }
+        } header: { Text("Food Data") } footer: {
+            Text("Search works offline from the foods on this iPhone: the bundled databases plus every food you have looked up before.")
+        }
+        .task { sources = await FoodSearchHub.shared.engine.index?.sources ?? [] }
     }
 }

@@ -1,6 +1,6 @@
 import Foundation
 
-public enum FoodSource: String, Codable, CaseIterable, Sendable { case off, usda, custom, recipe }
+public enum FoodSource: String, Codable, CaseIterable, Sendable { case off, usda, custom, recipe, restaurant }
 public enum FoodState: String, Codable, CaseIterable, Sendable { case none, raw, cooked }
 
 /// Energy and nutrients for some amount of food (per 100 g, per serving, or a logged total).

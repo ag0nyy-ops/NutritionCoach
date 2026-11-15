@@ -8,7 +8,7 @@ let package = Package(
     platforms: [.iOS(.v26), .macOS(.v26)],
     products: [.library(name: "NutritionCore", targets: ["NutritionCore"])],
     targets: [
-        .target(name: "NutritionCore"),
-        .testTarget(name: "NutritionCoreTests", dependencies: ["NutritionCore"]),
+        .target(name: "NutritionCore", resources: [.copy("Resources/foods.bin")]),
+        .testTarget(name: "NutritionCoreTests", dependencies: ["NutritionCore"], resources: [.copy("Golden")]),
     ]
 )

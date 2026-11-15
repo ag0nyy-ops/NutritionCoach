@@ -36,7 +36,7 @@ struct GlobalSearchView: View {
             }
             .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Foods, weigh-ins, meals, settings")
             .navigationTitle("Search")
-            .task(id: query) { model.query = date == nil ? q : ""; await model.fetch() }    // a date isn't a food: skip the online lookup
+            .task(id: query) { model.query = date == nil ? q : ""; await model.fetch(library: localCandidates) }    // a date isn't a food: skip the online lookup
             .sheet(item: $detail) { FoodDetailView(target: $0) }
             .sheet(isPresented: $showSettings) { SettingsView() }
             .contentMargins(.bottom, 80, for: .scrollContent)
@@ -55,7 +55,7 @@ struct GlobalSearchView: View {
             if model.loading { HStack { ProgressView(); Text("Searching…").foregroundStyle(.secondary) } }
             else { ContentUnavailableView.search(text: q).listRowBackground(Color.clear) }
         }
-        if !model.errors.isEmpty { Section { Label(FoodRowText.friendly(model.errors), systemImage: "wifi.exclamationmark").foregroundStyle(.secondary); Button("Try Again") { Task { await model.fetch() } } } }
+        if model.offline { Section { Label(FoodRowText.friendly(model.errors), systemImage: "wifi.slash").foregroundStyle(.secondary) } }
         if !foods.isEmpty {
             Section("Foods") { ForEach(foods.prefix(8)) { c in foodRow(c) } }
         }

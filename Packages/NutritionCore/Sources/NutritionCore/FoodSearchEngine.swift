@@ -23,7 +23,8 @@ public enum QueryParser {
     /// Short forms people type, as whole phrases of normalised words.
     private static let aliasPairs: [(String, String)] = [
         ("mcd", "mcdonalds"), ("mcdonald", "mcdonalds"), ("mickey ds", "mcdonalds"), ("maccas", "mcdonalds"), ("bk", "burger king"), ("chickfila", "chick fil a"),
-        ("cfa", "chick fil a"), ("chic fil a", "chick fil a"), ("tb", "taco bell"), ("dq", "dairy queen"), ("kentucky fried chicken", "kfc"), ("dunkin donuts", "dunkin"),
+        ("cfa", "chick fil a"), ("chic fil a", "chick fil a"), ("tb", "taco bell"), ("dq", "dairy queen"), ("kentucky fried chicken", "kfc"), ("dunkin", "dunkin donuts"), ("panera", "panera bread"), ("panda", "panda express"), ("sbux", "starbucks"),
+        ("pf changs", "p f changs"), ("711", "7 eleven"), ("jersey mikes", "jersey mikes subs"), ("jack in box", "jack in the box"), ("chilis grill", "chilis"),
         ("in n out", "in n out burger"), ("innout", "in n out burger"), ("pb", "peanut butter"), ("pbj", "peanut butter jelly sandwich"), ("pb and j", "peanut butter jelly sandwich"),
         ("oj", "orange juice"), ("evoo", "olive oil"), ("coke", "coca cola"), ("mt dew", "mountain dew"), ("mtn dew", "mountain dew"), ("mac n cheese", "macaroni and cheese"),
         ("mac and cheese", "macaroni and cheese"), ("yoghurt", "yogurt"), ("qp", "quarter pounder"), ("w", "with"), ("og", "original"), ("bbq", "barbecue"),
@@ -119,6 +120,9 @@ public enum Fuzzy {
 public struct RankWeights: Codable, Sendable, Equatable {
     public var text = 3.0, nameCover = 2.0, exact = 1.5, prefix = 1.0, brand = 1.0, trust = 1.0, complete = 0.5
     public var atwater = 1.0, personal = 3.0, staple = 1.5, junk = 2.0, bm25 = 0.5, intentMatch = 1.5
+    /// Penalty per share of query words a food does not contain at all. Fixed, not tuned: a food missing a typed word must lose to one that has them all,
+    /// whatever its other merits (the index stems "baconator" to "bacon", and partial matches are fetched when nothing has every word).
+    public var missing = 6.0
     public init() {}
     public static let untuned = RankWeights()
     /// Coordinate ascent from `untuned` on the 150-query training split (objective: MRR + top-3 + half of top-1), 2 rounds to convergence.
@@ -131,26 +135,29 @@ public struct RankWeights: Codable, Sendable, Equatable {
         return w
     }()
 
-    public static let names = ["text", "nameCover", "exact", "prefix", "brand", "trust", "complete", "atwater", "personal", "staple", "junk", "bm25", "intentMatch"]
+    public static let names = ["text", "nameCover", "exact", "prefix", "brand", "trust", "complete", "atwater", "personal", "staple", "junk", "bm25", "intentMatch", "missing"]
+    /// The weights the tuner may move (everything but `missing`).
+    public static let tunable = 13
     public subscript(i: Int) -> Double {
-        get { [text, nameCover, exact, prefix, brand, trust, complete, atwater, personal, staple, junk, bm25, intentMatch][i] }
+        get { [text, nameCover, exact, prefix, brand, trust, complete, atwater, personal, staple, junk, bm25, intentMatch, missing][i] }
         set {
             switch i {
             case 0: text = newValue; case 1: nameCover = newValue; case 2: exact = newValue; case 3: prefix = newValue; case 4: brand = newValue; case 5: trust = newValue
             case 6: complete = newValue; case 7: atwater = newValue; case 8: personal = newValue; case 9: staple = newValue; case 10: junk = newValue; case 11: bm25 = newValue
-            default: intentMatch = newValue
+            case 12: intentMatch = newValue
+            default: missing = newValue
             }
         }
     }
 }
 
 public enum FoodRanker {
-    static let trust: [FoodKind: Double] = [.foundation: 1.0, .srLegacy: 0.95, .fndds: 0.85, .restaurant: 0.7, .branded: 0.6, .openFoodFacts: 0.35, .yours: 0.9]
+    static let trust: [FoodKind: Double] = [.foundation: 1.0, .srLegacy: 0.95, .fndds: 0.85, .restaurant: 0.55, .branded: 0.6, .openFoodFacts: 0.35, .yours: 0.9]
 
     /// The feature vector, in `RankWeights.names` order. Penalties (atwater, junk) are positive here and subtracted by `score`.
     public static func features(_ r: FoodRow, query q: ParsedQuery, now: Date = .now) -> [Double] {
         let name = FoodText.words(FoodText.normalize(r.name)), brand = FoodText.words(FoodText.normalize(r.brand))
-        var matched = 0.0, brandHits = 0.0
+        var matched = 0.0, brandHits = 0.0, unmatched = 0.0
         var nameHit = Set<Int>()
         for (i, t) in q.tokens.enumerated() {
             let alts = [t] + (q.corrections[i] ?? [])
@@ -161,6 +168,7 @@ public enum FoodRanker {
                 if s > best { best = s; nameHit.insert(j) }
             }
             if best == 0, brand.contains(where: { $0 == t || $0.hasPrefix(t) }) { best = 0.6; brandHits += 1 }
+            if best == 0 { unmatched += 1 }
             matched += best
         }
         let n = Double(max(q.tokens.count, 1))
@@ -173,7 +181,7 @@ public enum FoodRanker {
         if case .restaurant(let chain) = q.intent {
             intent = r.brand.caseInsensitiveCompare(chain) == .orderedSame ? 1 : (r.kind == .restaurant ? 0 : -0.3)
         } else if r.kind == .restaurant {
-            intent = exact == 1 || prefix == 1 ? 0.3 : -0.5
+            intent = exact == 1 || prefix == 1 ? 0 : -0.5
         }
         var complete = 0.0
         if r.kcal > 0 || r.protein + r.carbs + r.fat > 0 { complete += 0.4 }
@@ -197,12 +205,12 @@ public enum FoodRanker {
         if r.name.unicodeScalars.filter({ $0.properties.isAlphabetic }).count < 3 { junk += 0.8 }
         if r.kind == .branded, r.name.firstMatch(of: /\d\s?(?:z|oz|lb|ct|count|pk|pack|g)\b|\d\/\d|\bbulk\b|\bcase\b|\bCN\b|\[/.ignoresCase()) != nil { junk += 0.4 }   // pack sizes and food-service codes in the name
         let bm = r.bm25Rank >= 0 ? 1 / (1 + Double(r.bm25Rank) / 25) : 0.5
-        return [text, cover, exact, prefix, brandHits / n, trust[r.kind] ?? 0.5, complete, atwater, min(1.3, personal), r.prior, min(1, junk), bm, intent]
+        return [text, cover, exact, prefix, brandHits / n, trust[r.kind] ?? 0.5, complete, atwater, min(1.3, personal), r.prior, min(1, junk), bm, intent, unmatched / n]
     }
 
     public static func score(_ f: [Double], _ w: RankWeights) -> Double {
         var s = 0.0
-        for i in f.indices { s += (i == 7 || i == 10 ? -1 : 1) * w[i] * f[i] }
+        for i in f.indices { s += (i == 7 || i == 10 || i == 13 ? -1 : 1) * w[i] * f[i] }
         return s
     }
 }
@@ -357,9 +365,16 @@ public final class FoodSearchEngine: Sendable {
 
     /// Scores, dedupes and orders hits from any mix of sources.
     public func rank(_ hits: [SearchHit], query: ParsedQuery, now: Date = .now) -> [SearchHit] {
+        // A menu line that many chains carry ("Coca Cola", "Goldfish Crackers") is a resold product, not a restaurant's own item:
+        // unless the query names a chain, it is ranked as the low-value duplicate it is.
+        var sellers: [String: Set<String>] = [:]
+        if query.intent == .food {
+            for h in hits where h.row.kind == .restaurant { sellers[Self.nameKey(h.row.name), default: []].insert(h.row.brand) }
+        }
         var scored = hits.map { h -> SearchHit in
             var h = h
             h.score = FoodRanker.score(FoodRanker.features(h.row, query: query, now: now), weights)
+            if h.row.kind == .restaurant, (sellers[Self.nameKey(h.row.name)]?.count ?? 0) >= 3 { h.score -= weights.junk * 0.75 }
             h.group = .of(h.row)
             return h
         }
@@ -379,6 +394,11 @@ public final class FoodSearchEngine: Sendable {
             clusters[key, default: []].append(kept.count); kept.append(h)
         }
         return kept
+    }
+
+    /// A menu item's name without its size: "Coca Cola, Large" and "Coca Cola" are the same thing.
+    static func nameKey(_ name: String) -> String {
+        FoodText.words(FoodText.normalize(name.split(separator: ",").first.map(String.init) ?? name)).joined(separator: " ")
     }
 
     /// The local answer: library + index, no network. This is the part that must stay fast.

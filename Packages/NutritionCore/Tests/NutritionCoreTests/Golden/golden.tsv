@@ -102,7 +102,7 @@ diet coke	branded	p:diet@coca-cola ;; g:cola.*diet|diet.*cola
 red bull	branded	p:energy drink@red bull ;; g:red bull
 monster energy	branded	p:energy drink@monster ;; g:monster
 gatorade	branded	p:thirst quencher@gatorade ;; g:gatorade
-starbucks frappuccino	branded	p:frappuccino@starbucks
+starbucks frappuccino	branded	p:frappuccino@starbucks ;; r:frappuccino@starbucks
 quaker oats	branded	p:oats@quaker
 kodiak cakes	branded	p:.@kodiak
 daves killer bread	branded	p:bread@dave
@@ -161,7 +161,7 @@ popeyes chicken strips	restaurant	r:chicken strips@popeyes
 chick fil a chicken sandwich	restaurant	r:chicken sandwich@chick-fil-a
 chick fil a hash browns	restaurant	r:hash browns@chick-fil-a
 subway tuna	restaurant	r:tuna sub@subway
-subway steak and cheese	restaurant	r:steak & cheese sub@subway
+subway steak and cheese	restaurant	r:^steak & cheese(,| sub)@subway
 olive garden lasagna	restaurant	r:lasagna@olive garden
 dennys french fries	restaurant	r:french fries@denny
 applebees chili	restaurant	r:^chili@applebee
@@ -214,3 +214,16 @@ half cup cottage cheese	quantity	g:^(cheese, )?cottage
 2 slices pizza	quantity	g:^pizza, (cheese|pepperoni|nfs)
 12 oz coke	quantity	p:cola|coca-cola@coca-cola ;; g:^(cola|soft drink, cola|beverages, carbonated, cola)
 100 g greek yogurt	quantity	g:^yogurt, greek
+starbucks latte	restaurant	r:latte@starbucks
+starbucks chocolate croissant	restaurant	r:chocolate croissant@starbucks
+chipotle chicken	restaurant	r:^chicken@chipotle
+mcdonalds medium fries	restaurant	r:french fries@mcdonald
+dunkin glazed donut	restaurant	r:glazed donut@dunkin
+panera broccoli cheddar soup	restaurant	r:broccoli cheddar soup@panera
+crunchwrap supreme	restaurant	r:crunchwrap supreme@taco bell
+chick fil a nuggets	restaurant	r:nuggets@chick-fil-a
+subway turkey	restaurant	r:turkey@subway
+baconator	restaurant	r:baconator@wendy
+panda express orange chicken	restaurant	r:orange chicken@panda
+in n out double double	restaurant	r:double double@in-n-out
+dominos pepperoni pizza	restaurant	r:pepperoni@domino

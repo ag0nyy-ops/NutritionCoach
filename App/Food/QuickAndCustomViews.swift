@@ -117,6 +117,8 @@ struct CustomFoodPrefill {
     var per100g = false
     /// Shown at the top of the form (what was read, and what to check).
     var note: String?
+    /// A restaurant menu item: the brand is the restaurant, nutrition is per item, and the weight is optional.
+    var restaurantItem = false
 }
 
 struct CustomFoodForm: View {
@@ -153,7 +155,7 @@ struct CustomFoodForm: View {
         _name = State(initialValue: prefill?.name ?? "")
         _brand = State(initialValue: prefill?.brand ?? "")
         _barcode = State(initialValue: prefill?.barcode ?? "")
-        _perServingBasis = State(initialValue: prefill?.perServing != nil && prefill?.per100g != true)
+        _perServingBasis = State(initialValue: (prefill?.perServing != nil && prefill?.per100g != true) || prefill?.restaurantItem == true)
         _servingGrams = State(initialValue: prefill?.servingGrams.map { NumFmt.amount($0) } ?? "")
         _servingLabel = State(initialValue: prefill?.servingText ?? "")
         if let n = prefill?.perServing {
@@ -172,10 +174,11 @@ struct CustomFoodForm: View {
     }
     /// Stored per 100 g. Per-serving entries need the serving weight to convert.
     private var per100g: Nutrition? {
-        if perServingBasis { return serving.map { entered.scaled(by: 100 / $0) } }
+        if perServingBasis { return serving.map { entered.scaled(by: 100 / $0) } ?? (isRestaurantItem ? entered : nil) }      // no weight: per item, on a nominal 100 g
         return entered
     }
-    private var valid: Bool { !name.trimmingCharacters(in: .whitespaces).isEmpty && entered.kcal > 0 && per100g != nil && (perServingBasis ? serving != nil : true) }
+    private var isRestaurantItem: Bool { prefill?.restaurantItem == true }
+    private var valid: Bool { !name.trimmingCharacters(in: .whitespaces).isEmpty && entered.kcal > 0 && per100g != nil && (perServingBasis && !isRestaurantItem ? serving != nil : true) }
 
     var body: some View {
         NavigationStack {
@@ -183,6 +186,16 @@ struct CustomFoodForm: View {
                 if let note = prefill?.note {
                     Section { Label(note, systemImage: "text.viewfinder").font(.footnote).foregroundStyle(.secondary) }
                 }
+                if isRestaurantItem {
+                    Section {
+                        TextField("Item, e.g. Carnitas Burrito", text: $name)
+                        TextField("Restaurant", text: $brand)
+                        TextField("Counted as, e.g. 1 burrito", text: $servingLabel)
+                        NumberRow(label: "Weight (optional)", text: $servingGrams, unit: "g")
+                    } header: { Text("Menu Item") } footer: {
+                        Text("Enter the nutrition for one item as the restaurant lists it. It is saved to My Foods.")
+                    }
+                } else {
                 Section("Food") {
                     TextField("Name", text: $name)
                     TextField("Brand (optional)", text: $brand)
@@ -197,6 +210,7 @@ struct CustomFoodForm: View {
                 } footer: {
                     if perServingBasis, serving == nil { Text("Enter the serving weight in grams so the food can be logged by weight.") }
                 }
+                }
                 Section("Nutrition") {
                     NumberRow(label: "Calories", text: $kcal, unit: "kcal", tint: .calories)
                     NumberRow(label: "Protein", text: $protein, unit: "g", tint: .protein)
@@ -208,21 +222,21 @@ struct CustomFoodForm: View {
                     NumberRow(label: "Saturated fat", text: $satFat, unit: "g")
                     NumberRow(label: "Cholesterol", text: $chol, unit: "mg")
                 }
-                Section {
+                if !isRestaurantItem { Section {
                     Picker("Weighed", selection: $state) { Text("Any").tag(FoodState.none); Text("Raw").tag(FoodState.raw); Text("Cooked").tag(FoodState.cooked) }
                     if state != .none {
                         NumberRow(label: "Cooked weight", text: $yieldPct, unit: "% of raw")
                     }
                 } header: { Text("Raw or cooked") } footer: {
                     Text(state == .none ? "Tag meats as Raw so you can weigh them before cooking." : "Lets you log this food by raw or cooked weight. Chicken is about 75%, rice about 280%.")
-                }
+                } }
                 Section {
                     Toggle("Favorite", isOn: $favorite)
                     Button("Save and Add to \(meal.name)") { save(log: true) }.disabled(!valid)
                 }
             }
             .keyboardDone()
-            .navigationTitle("New Food").navigationBarTitleDisplayMode(.inline)
+            .navigationTitle(isRestaurantItem ? "New Menu Item" : "New Food").navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) }
                 ToolbarItem(placement: .confirmationAction) { Button("Save", systemImage: "checkmark") { save(log: false) }.disabled(!valid) }
@@ -238,8 +252,13 @@ struct CustomFoodForm: View {
     private func save(log: Bool) {
         guard let per100 = per100g else { return }
         let sg = perServingBasis ? (serving ?? 100) : 100
-        let f = FoodItem(name: name.trimmingCharacters(in: .whitespaces), source: .custom, per100g: per100, servingGrams: sg,
-                         servingLabel: perServingBasis ? (servingLabel.isEmpty ? "\(NumFmt.amount(sg)) g" : servingLabel) : "100 g", state: state)
+        var label = perServingBasis ? (servingLabel.isEmpty ? "\(NumFmt.amount(sg)) g" : servingLabel) : "100 g"
+        if isRestaurantItem {
+            // "1 burrito", with its weight when you gave one: "1 burrito (450 g)"
+            let counted = servingLabel.trimmingCharacters(in: .whitespaces).isEmpty ? "1 item" : servingLabel.trimmingCharacters(in: .whitespaces)
+            label = serving.map { "\(counted) (\(NumFmt.amount($0)) g)" } ?? counted
+        }
+        let f = FoodItem(name: name.trimmingCharacters(in: .whitespaces), source: .custom, per100g: per100, servingGrams: sg, servingLabel: label, state: isRestaurantItem ? .none : state)
         // what you typed counts as listed (a typed 0 is a real 0); blank fields stay "not listed"
         let k = perServingBasis ? 100 / sg : 1.0
         for (n, text) in [(Nutrient.fiber, fiber), (.sugar, sugar), (.sodium, sodium), (.saturatedFat, satFat), (.cholesterol, chol)] {

@@ -69,7 +69,7 @@ enum NumFmt {
 
 extension FoodSource {
     var label: String { switch self { case .off: "Open Food Facts"; case .usda: "USDA"; case .custom: "Custom"; case .recipe: "Recipe"; case .restaurant: "Restaurant" } }
-    var longLabel: String { switch self { case .usda: "USDA FoodData Central"; default: label } }
+    var longLabel: String { switch self { case .usda: "USDA FoodData Central"; case .restaurant: "MenuStat 2018"; default: label } }
 }
 
 extension Meal {
@@ -205,7 +205,7 @@ struct FoodRowText {
         switch p.unit {
         case .grams: amount = portion == nil && applied == nil ? "per 100 g" : "\(NumFmt.amount(p.amount)) g"       // no serving from the source: say so
         case .ounces: amount = "\(NumFmt.amount(p.amount)) oz"
-        case .servings: amount = p.amount == 1 ? serving.label : "\(serving.amountText(p.amount)) (\(NumFmt.int(p.amount * serving.grams)) g)"
+        case .servings: amount = p.amount == 1 ? serving.label : serving.isWeightless ? serving.amountText(p.amount) : "\(serving.amountText(p.amount)) (\(NumFmt.int(p.amount * serving.grams)) g)"
         }
         let brand = c.brand.isEmpty ? [] : [c.brand == c.brand.uppercased() ? c.brand.capitalized : c.brand]
         let source = (c.source == .custom || c.source == .recipe) ? [c.source.label] : []          // database foods all come from a database; only mine are worth naming

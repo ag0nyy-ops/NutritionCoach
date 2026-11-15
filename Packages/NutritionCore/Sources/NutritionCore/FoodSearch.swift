@@ -48,7 +48,8 @@ public struct FoodCandidate: Sendable, Equatable, Identifiable, Codable {
         }
     }
     /// A menu item published without a weight: nutrition is per item, so grams and ounces mean nothing for it.
-    public var isWeightless: Bool { resolvedKind == .restaurant && serving.isWeightless }
+    // a custom food with a brand, a real 100 g serving and a label like "1 bar" also reads as weightless (it only hides the g / oz units); store a flag if that ever matters.
+    public var isWeightless: Bool { (resolvedKind == .restaurant || (source == .custom && !brand.isEmpty)) && serving.isWeightless }
 
     public var perServing: Nutrition { per100g.forGrams(servingGrams) }
 

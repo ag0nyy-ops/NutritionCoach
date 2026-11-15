@@ -157,7 +157,7 @@ final class FoodSearchEvalTests: XCTestCase {
         print("TUNE start \(best)")
         for round in 0..<4 {
             var improved = false
-            for i in RankWeights.names.indices {
+            for i in 0..<RankWeights.tunable {
                 for factor in [0.0, 0.25, 0.5, 0.75, 0.9, 1.1, 1.25, 1.5, 2, 3, 4] {
                     var trial = w; trial[i] = max(0, w[i] * factor + (w[i] == 0 && factor > 1 ? 0.5 : 0))
                     let o = objective(trial, train)

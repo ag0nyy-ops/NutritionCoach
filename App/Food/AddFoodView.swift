@@ -4,8 +4,8 @@ import NutritionCore
 import NutritionModels
 
 private enum AddSheet: Identifiable {
-    case quick, describe, newFood, newRecipe, photo
-    var id: Int { switch self { case .quick: 0; case .describe: 1; case .newFood: 2; case .newRecipe: 3; case .photo: 4 } }
+    case quick, describe, newFood, newRecipe, photo, places
+    var id: Int { switch self { case .quick: 0; case .describe: 1; case .newFood: 2; case .newRecipe: 3; case .photo: 4; case .places: 5 } }
 }
 
 /// The Search tab: find a food (library + Open Food Facts + USDA), or scan / describe / quick-add one.
@@ -73,6 +73,10 @@ struct AddFoodView: View {
                 case .newFood: CustomFoodForm(prefill: nil, meal: router.addMeal, day: router.logDay)
                 case .newRecipe: RecipeEditor()
                 case .photo: PhotoMealView(meal: router.addMeal, day: router.logDay) { sheet = $0 == .describe ? .describe : .quick }
+                case .places: RestaurantsView(meal: router.addMeal, day: router.logDay) { next in
+                    // the place isn't listed: hand over to the describe / photo flow once this sheet has closed
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { sheet = next == .describe ? .describe : .photo }
+                }
                 }
             }
             .fullScreenCover(item: $scanner) { ScannerView(mode: $0, meal: router.addMeal, day: router.logDay) }
@@ -87,6 +91,7 @@ struct AddFoodView: View {
                 case "recipe": sheet = .newRecipe
                 case "photo": sheet = .photo
                 case "newFood": sheet = .newFood
+                case "places": sheet = .places
                 case "barcode": scanner = .barcode
                 case "label": scanner = .label
                 case "detail":
@@ -114,6 +119,7 @@ struct AddFoodView: View {
         let tiles = Group {
             addWith("Barcode", "barcode.viewfinder", spoken: "Scan Barcode") { scanner = .barcode }
             addWith("Label", "text.viewfinder", spoken: "Scan Label") { scanner = .label }
+            addWith("Places", "fork.knife", spoken: "Restaurants and Places") { sheet = .places }
             addWith("Photo", "camera", spoken: "Log from a Photo") { sheet = .photo }
             addWith("Describe", "sparkles", spoken: "Describe a Meal") { sheet = .describe }
             addWith("Calories", "bolt", spoken: "Quick Add Calories") { sheet = .quick }

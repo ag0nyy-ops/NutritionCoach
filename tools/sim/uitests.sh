@@ -3,7 +3,7 @@
 # usage: tools/sim/uitests.sh [Class | Class/test ...]   (default: every suite that needs no real-data copy; the two first-launch tests each get their own clean store)
 R=${0:A:h:h:h}; D=0501AD80-121D-4BD1-A8A1-BB1C778AF7E6
 cd $R || exit 1
-SUITES=($@); [ $#SUITES -gt 0 ] || SUITES=(SmokeTests SeededTests FirstLaunchTests/testFirstLaunchIsAQuietCardNotABlockingScreen FirstLaunchTests/testCompletingTheThreeShortSteps DietSetupTests SummaryCustomizeTests LiveScanTests PhotoSafetyTests ServingTests SearchTests)
+SUITES=($@); [ $#SUITES -gt 0 ] || SUITES=(SmokeTests SeededTests FirstLaunchTests/testFirstLaunchIsAQuietCardNotABlockingScreen FirstLaunchTests/testCompletingTheThreeShortSteps DietSetupTests SummaryCustomizeTests LiveScanTests PhotoSafetyTests ServingTests SearchTests PlacesTests)
 xcodebuild -scheme NutritionCoach -destination "id=$D" -derivedDataPath build build-for-testing 2>&1 | grep -E "error:|BUILD|TEST BUILD" | sort -u
 FAIL=0
 for s in $SUITES; do

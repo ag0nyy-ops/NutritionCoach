@@ -165,6 +165,8 @@ def branded(folder):
         rows += [r for _, r in items[: 250 if b in STORE_CAP else 400]]
     return os.path.basename(path), rows
 
+MS_CHAIN = {"Dominos": "Domino's", "Chick-Fil-A": "Chick-fil-A", "7 Eleven": "7-Eleven", "Checker's Drive-In/Rallys": "Checkers / Rally's", "Ci Ci's Pizza": "Cicis Pizza",
+            "Steak 'N Shake": "Steak 'n Shake", "PF Chang's": "P.F. Chang's"}
 MS_NOUN = {"Burgers": "burger", "Sandwiches": "sandwich", "Beverages": "drink", "Salads": "salad", "Pizza": "serving", "Soup": "serving"}
 def menustat(path):
     """MenuStat 2018 (the last public year): chain menu items. Nutrition is per item as the chain published it; most items have no weight."""
@@ -197,9 +199,9 @@ def menustat(path):
         if house and not re.match(r"[\d½¼¾]", house): house = "1 " + house
         if not house and size and unit in ("fl oz", "ml") or (not house and size and unit == "oz" and cat == "Beverages"):
             house = "%s %s" % (r3(size), "fl oz" if unit == "oz" else unit)
-        if not house: house = "1 " + MS_NOUN.get(cat, "serving")
+        if not house: house = "1 meal" if re.search(r"\bMeal\b", r["Item_Name"]) else "1 " + MS_NOUN.get(cat, "serving")
         per100 = [r3(v * 100 / grams) for v in item] if grams else [r3(v) for v in item]
-        out.append([3, "ms" + r["Menu_Item_ID"], base + (", " + variant if variant else ""), r["restaurant"], cat, per100,
+        out.append([3, "ms" + r["Menu_Item_ID"], base + (", " + variant if variant else ""), MS_CHAIN.get(r["restaurant"], r["restaurant"]), cat, per100,
                     [[None, None, None, house, r3(grams) if grams else 0, 0]], None, [base, variant, 1 if r["Kids_Meal"] == "1" else 0]])
     return out
 
@@ -219,7 +221,7 @@ def main():
             cat = cat.get("description") or cat.get("wweiaFoodCategoryDescription") or ""
             name, brand, k = f["description"].strip(), "", kind
             chain = chain_item(name, cat) if kind == 1 else None
-            if chain: brand, name, k = chain[0], chain[1], 3
+            if chain: brand, name, k, cat = chain[0], chain[1], 3, "USDA Lab-Analyzed Items"      # weighed and analysed by USDA, listed apart from the chain's own menu numbers
             foods.append([k, str(f["fdcId"]), name, brand, cat, core, portions(f), micros, None]); n += 1
         print(label, n)
     fname, rows = branded(folder)

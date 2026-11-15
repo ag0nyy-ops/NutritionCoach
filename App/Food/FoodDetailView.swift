@@ -105,7 +105,8 @@ struct FoodDetailView: View {
                 Section {
                     VStack(spacing: 6) {
                         Text(food.name).font(.headline).multilineTextAlignment(.center)
-                        Text("\(food.source.longLabel) · \(NumFmt.int(grams)) g\(prepWord)").font(.subheadline).foregroundStyle(.secondary)
+                        Text(food.isWeightless ? "\(food.brand.isEmpty ? food.source.longLabel : food.brand) · \(serving.amountText(amount))" : "\(food.source.longLabel) · \(NumFmt.int(grams)) g\(prepWord)")
+                            .font(.subheadline).foregroundStyle(.secondary)
                         HStack(alignment: .firstTextBaseline, spacing: 4) {
                             Text(NumFmt.int(n.kcal)).font(.system(.largeTitle, weight: .semibold)).monospacedDigit()
                             Text("kcal").font(.system(.title3, weight: .semibold)).foregroundStyle(.secondary)
@@ -181,7 +182,7 @@ struct FoodDetailView: View {
             .accessibilityIdentifier("amountStepper")
             Picker("Unit", selection: Binding(get: { choice }, set: changeUnit)) {
                 ForEach(servings.indices, id: \.self) { Text(servings[$0].label).tag(UnitChoice.serving($0)) }
-                Text("Grams").tag(UnitChoice.grams); Text("Ounces").tag(UnitChoice.ounces)
+                if !food.isWeightless { Text("Grams").tag(UnitChoice.grams); Text("Ounces").tag(UnitChoice.ounces) }      // no weight was published: the item is the only unit
             }
             if food.canSwitchPrep {
                 Picker("Weighed", selection: $prep) { Text("Raw").tag(FoodState.raw); Text("Cooked").tag(FoodState.cooked) }
@@ -189,7 +190,8 @@ struct FoodDetailView: View {
             Picker("Meal", selection: $meal) { ForEach(Meal.allCases, id: \.self) { Text($0.name).tag($0) } }
         } footer: {
             VStack(alignment: .leading, spacing: 2) {
-                if servings.isEmpty { Text("Per 100 g: this food's source lists no serving size.") }
+                if food.isWeightless { Text("Nutrition is per item as the restaurant published it; no weight was listed.") }
+                else if servings.isEmpty { Text("Per 100 g: this food's source lists no serving size.") }
                 else if unit == .servings { Text("\(serving.label): \(NumFmt.amount(grams)) g for this amount. Changing the unit never changes the nutrition per gram.") }
                 if food.canSwitchPrep { Text(prep == .raw ? "Nutrition for the weight before cooking." : "Nutrition for the weight after cooking.") }
             }

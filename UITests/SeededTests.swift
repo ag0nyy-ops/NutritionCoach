@@ -6,13 +6,40 @@ final class SeededTests: AppTestCase {
 
     func testCheckInAcceptThenUndoRestoresTheTarget() {
         launch(seeds + ["-startTab", "plan"])
+        XCTAssertTrue(waitForTargetCalories("2,500"), "the Plan tab leads with the daily target")
+        // the check-in is one level down: Plan > Next Check-in
+        let row = wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 15)
+        XCTAssertTrue(row.label.contains("Ready now"), row.label)
+        row.tap()
         let accept = wait(app.buttons["Accept New Targets"], 15, "the seeded check-in should propose new targets")
         accept.tap()
         XCTAssertTrue(wait(any("Targets updated"), 8).exists)
-        XCTAssertTrue(waitForTargetCalories("2,350"), "Daily Targets should show the accepted 2,350")
-        app.buttons["Undo"].tap()
-        XCTAssertTrue(waitForTargetCalories("2,500"), "Undo should restore the 2,500 target")
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(waitForTargetCalories("2,350"), "the daily target should show the accepted 2,350")
+        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 8).tap()
+        wait(app.buttons["Undo"], 8).tap()
         XCTAssertTrue(wait(app.buttons["Accept New Targets"], 8).exists, "the proposal should be pending again")
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(waitForTargetCalories("2,500"), "Undo should restore the 2,500 target")
+    }
+
+    func testPlanFirstScreenIsSixRowsAndAdvancedHoldsTheRest() {
+        launch(seeds + ["-startTab", "plan"])
+        wait(app.navigationBars["Plan"], 15)
+        for label in ["Lose", "Maintain", "Gain"] { XCTAssertTrue(app.buttons[label].exists, label) }
+        XCTAssertTrue(any("Rate").exists); XCTAssertTrue(any("Daily target").exists)
+        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Diet Style'")).firstMatch.exists)
+        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Diet Phases'")).firstMatch.exists, "phases are not on the first screen")
+        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Schedule'")).firstMatch.exists)
+        XCTAssertLessThanOrEqual(app.cells.count, 7, "goal, rate, daily target, diet style, next check-in, Advanced (the list reports its footer as one more cell)")
+        shot("plan-first-screen")
+        app.buttons["Advanced"].tap()
+        wait(app.navigationBars["Advanced"], 8)
+        for label in ["Diet Phases", "Macro Split", "Schedule"] { XCTAssertTrue(any(label).exists, label) }
+        for _ in 0..<2 { app.swipeUp() }
+        XCTAssertTrue(wait(any("Coach Floor"), 5).exists); XCTAssertTrue(any("900 kcal").exists, "the manual floor is stated")
+        XCTAssertTrue(any("1.0% of body weight a week").exists); XCTAssertTrue(any("0.5% of body weight a week").exists)
+        shot("plan-advanced")
     }
 
     func testRingsCardOpensTheDetailScreenWithDayAndWeek() {
@@ -29,19 +56,9 @@ final class SeededTests: AppTestCase {
         XCTAssertTrue(wait(app.navigationBars["Protein"], 5).exists)
     }
 
-    /// The Daily Targets "Calories" row (scrolling to it if needed) contains `value`.
+    /// The Plan tab's big daily target reads `value`.
     func waitForTargetCalories(_ value: String) -> Bool {
-        let row = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'Calories'")).firstMatch
-        for _ in 0..<5 {
-            if row.exists, row.isHittable { break }
-            app.swipeUp()
-        }
-        let deadline = Date().addingTimeInterval(6)
-        while Date() < deadline {
-            if app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@ AND label CONTAINS 'kcal'", value)).count > 0 { return true }
-            usleep(400_000)
-        }
-        return false
+        app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", "Daily target, \(value) kcal")).firstMatch.waitForExistence(timeout: 10)
     }
 
     func testRateSliderKeepsItsRealValueAfterSwitchingUnits() {

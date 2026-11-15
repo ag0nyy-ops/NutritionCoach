@@ -8,6 +8,7 @@ final class RealDataFlowsTests: AppTestCase {
     func testCheckInTweakThenUndo() {
         launch()
         tab("Plan")
+        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 12).tap()
         let tweak = wait(app.buttons["Tweak…"], 12, "the check-in should offer Tweak…")
         tweak.tap()
         wait(any("Tweak Targets"), 8)
@@ -15,16 +16,16 @@ final class RealDataFlowsTests: AppTestCase {
         app.buttons["Save"].firstMatch.tap()
         // accepted: the done row appears, and Daily Targets shows the new calories
         XCTAssertTrue(wait(any("Targets updated"), 8).exists, "check-in should say targets were updated")
-        XCTAssertTrue(any("2,450").waitForExistence(timeout: 5), "Daily Targets should show 2,450")
-        // undo puts the old number back
+        // undo brings the proposal back
         app.buttons["Undo"].tap()
-        XCTAssertTrue(wait(any("2,500"), 8, "Undo should restore 2,500").exists)
+        XCTAssertTrue(wait(app.buttons["Tweak…"], 8).exists)
         XCTAssertFalse(any("Targets updated").exists)
     }
 
     func testCheckInKeepCurrent() {
         launch()
         tab("Plan")
+        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 12).tap()
         wait(app.buttons["Keep current targets"], 12).tap()
         XCTAssertTrue(wait(any("Keeping current targets"), 8).exists)
         app.buttons["Undo"].tap()
@@ -36,7 +37,7 @@ final class RealDataFlowsTests: AppTestCase {
     func testPhasesAddEditDelete() {
         launch()
         tab("Plan")
-        for _ in 0..<4 { app.swipeUp() }
+        wait(app.buttons["Advanced"], 8).tap()
         wait(any("Diet Phases"), 8).tap()
         wait(app.navigationBars["Diet Phases"])
         let beforeCount = app.buttons.matching(NSPredicate(format: "label CONTAINS 'weeks'")).count

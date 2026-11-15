@@ -12,6 +12,9 @@ struct GoalSetupView: View {
     @Query(filter: #Predicate<Goal> { $0.isActive }, sort: \Goal.startDate, order: .reverse) private var goals: [Goal]
     private var prefs = TrendPrefs()
     private var model = ExpenditureModel.shared
+    /// Opened from the Plan tab's Lose / Maintain / Gain row: start on the goal step with that choice.
+    private let startKind: GoalKind?
+    init(startKind: GoalKind? = nil) { self.startKind = startKind }
 
     @State private var kind = GoalKind.lose
     @State private var goalText = ""
@@ -260,6 +263,10 @@ struct GoalSetupView: View {
             // The pickers show 5 ft 9 in (170 cm in kg mode) until you change them: make that shown value the real one, or Continue
             // stays disabled for someone who accepts it.
             heightCm = unit == .lb ? 69 * 2.54 : 170
+        }
+        if let startKind {
+            kind = startKind
+            if profile != nil, currentKg != nil { step = 1 }
         }
         clampRate()
     }

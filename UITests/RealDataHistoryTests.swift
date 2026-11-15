@@ -48,7 +48,7 @@ final class RealDataHistoryTests: AppTestCase {
             wait(app.navigationBars["Body Fat"]); app.buttons["All"].firstMatch.tap(); wait(any("Over all time"), 10)
             app.navigationBars.buttons.firstMatch.tap()
         }
-        time("plan tab") { tab("Plan"); wait(any("Weekly Check-in"), 12) }
+        time("plan tab") { tab("Plan"); wait(any("Daily target"), 12) }
         time("search 'milk'") { tab("Search"); let f = wait(app.searchFields.firstMatch); f.tap(); f.typeText("milk"); wait(any("milk"), 10) }
         XCTAssertTrue(slow.isEmpty, "slow screens: \(slow)")
     }

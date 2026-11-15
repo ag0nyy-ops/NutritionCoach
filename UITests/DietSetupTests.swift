@@ -9,13 +9,13 @@ final class DietSetupTests: AppTestCase {
         app.buttons["Skip"].tap()
         XCTAssertFalse(any("What's your goal?").waitForExistence(timeout: 3), "skip closes the sheet")
         // the balanced default is in effect: 2.2 g/kg protein
-        XCTAssertTrue(wait(any("2.2 g/kg protein"), 8, "skipping leaves the balanced default split").exists)
+        XCTAssertTrue(wait(any("Balanced"), 8, "skipping leaves the balanced default split").exists)
         app.terminate()
         launch(["-startTab", "plan"])
         wait(app.navigationBars["Plan"], 10)
         XCTAssertFalse(any("What's your goal?").waitForExistence(timeout: 4), "it never presents itself again")
         // the row to redo it is there and works
-        let redo = wait(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Redo Diet Setup'")).firstMatch, 8, "Plan should have a Redo Diet Setup row")
+        let redo = wait(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Diet Style'")).firstMatch, 8, "Plan should have a Diet Style row that reopens the setup")
         redo.tap()
         XCTAssertTrue(wait(any("What's your goal?"), 8).exists)
         app.buttons["Skip"].tap()

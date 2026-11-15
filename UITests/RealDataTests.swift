@@ -32,7 +32,8 @@ final class RealDataTests: AppTestCase {
 
         // Plan: the check-in's "new" expenditure equals it, and Daily Targets show the same calories as Summary
         tab("Plan")
-        let checkIn = wait(any("→"), 10, "no check-in row on Plan").label
+        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 12).tap()
+        let checkIn = wait(any("→"), 10, "no check-in row on Plan > Next Check-in").label
         XCTAssertTrue(checkIn.contains(expenditure!), "check-in '\(checkIn)' should end at \(expenditure!)")
         let nowOnPlan = texts.first { $0.contains(weight!) }
         // Goal progress shows "Now 185.0" when a lose/gain goal exists; a maintain goal has no such row (real data): not an error

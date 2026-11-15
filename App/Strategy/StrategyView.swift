@@ -3,9 +3,10 @@ import SwiftData
 import NutritionCore
 import NutritionModels
 
-enum StrategyRoute: Hashable { case history, phases, macros, expenditure, trainingDays }
+enum StrategyRoute: Hashable { case history, phases, macros, expenditure, trainingDays, checkIn, advanced }
 
-/// The Strategy tab: this week's check-in, today's targets, and the program (goal, rate, schedule, phases).
+/// The Plan tab. First screen: goal, rate, daily target, diet style, next check-in, Advanced. The weekly check-in and everything adjustable less often
+/// (phases, macro split, calorie schedule, safety limits) are one level down. UI only: the numbers come from `StrategyState` / `PlanResolver` as before.
 struct StrategyView: View {
     @Environment(\.modelContext) private var context
     @Environment(\.scenePhase) private var scenePhase
@@ -18,6 +19,7 @@ struct StrategyView: View {
     private var model = ExpenditureModel.shared
     @State private var path: [StrategyRoute] = []
     @State private var showGoal = false
+    @State private var goalPick: GoalKind?          // the goal type tapped on the first screen, handed to the goal sheet
     @State private var showTweak = false
     @State private var showSettings = false
     @State private var showDietSetup = false
@@ -43,16 +45,22 @@ struct StrategyView: View {
             ScrollViewReader { proxy in
             List {
                 if st.aggressive.isOn { Section { AggressiveBanner(status: st.aggressive, floor: st.coachFloor) }.listRowBackground(Color.clear).listRowInsets(EdgeInsets()) }
-                if st.target == nil && st.expenditure == nil { setupSection } else {
-                    goalProgress(st)
-                    checkInSections(st)
-                    targetsSection(st)
-                }
-                programSections(st).id("program")
-                Section {
-                    NavigationLink(value: StrategyRoute.expenditure) { Label("How Expenditure Works", systemImage: "flame") }
-                } footer: {
-                    Text("Targets stay at or above \(NumFmt.grouped(st.coachFloor)) kcal unless you type a lower number yourself. 900 is the lowest allowed.")
+                if st.target == nil && st.expenditure == nil {
+                    setupSection
+                    Section { dietStyleRow(st); NavigationLink(value: StrategyRoute.advanced) { Text("Advanced") } }
+                } else {
+                    // The whole plan in six rows; everything else is one level down.
+                    Section {
+                        goalRow(st)
+                        rateRow(st)
+                        dailyTargetRow(st)
+                        dietStyleRow(st)
+                        NavigationLink(value: StrategyRoute.checkIn) { LabeledContent("Next Check-in", value: checkInSummary) }
+                        NavigationLink(value: StrategyRoute.advanced) { Text("Advanced") }
+                    } footer: {
+                        Text("Advanced has diet phases, the macro split, the calorie schedule and the safety limits.")
+                    }
+                    .id("program")
                 }
             }
             #if DEBUG
@@ -61,9 +69,6 @@ struct StrategyView: View {
             .contentMargins(.bottom, 80, for: .scrollContent)
             .navigationTitle("Plan")
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button("Check-in History", systemImage: "clock.arrow.circlepath") { path.append(.history) }.tint(.primary)
-                }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Profile and Settings", systemImage: "person.crop.circle") { showSettings = true }.tint(.primary)
                 }
@@ -82,9 +87,11 @@ struct StrategyView: View {
                 case .macros: MacroSettingsView()
                 case .expenditure: ExpenditureScreen()
                 case .trainingDays: TrainingDaysView(schedule: $schedule)
+                case .checkIn: checkInScreen(self.st)
+                case .advanced: advancedScreen(self.st)
                 }
             }
-            .sheet(isPresented: $showGoal, onDismiss: { Task { await model.refresh(context) } }) { GoalSetupView() }
+            .sheet(isPresented: $showGoal, onDismiss: { goalPick = nil; Task { await model.refresh(context) } }) { GoalSetupView(startKind: goalPick) }
             .sheet(isPresented: $showTweak) { tweakSheet(st) }
             .sensoryFeedback(.success, trigger: thisWeek?.accepted)
             .task(id: key) {
@@ -98,7 +105,7 @@ struct StrategyView: View {
             .task {
                 if let r = UserDefaults.standard.string(forKey: "strategyRoute") {
                     try? await Task.sleep(for: .seconds(1))
-                    switch r { case "phases": path = [.phases]; case "macros": path = [.macros]; case "history": path = [.history]; case "goal": showGoal = true; case "tweak": showTweak = true; default: break }
+                    switch r { case "phases": path = [.phases]; case "macros": path = [.macros]; case "history": path = [.history]; case "goal": showGoal = true; case "tweak": showTweak = true; case "checkin": path = [.checkIn]; case "advanced": path = [.advanced]; default: break }
                 }
             }
             #endif
@@ -350,36 +357,120 @@ struct StrategyView: View {
         }
     }
 
-    @ViewBuilder private func programSections(_ st: StrategyState) -> some View {
-        Section {
-            Button { showGoal = true } label: {
-                LabeledContent("Goal") {
-                    HStack(spacing: 6) { Text(goalText(st)); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary) }
-                }
-            }
-            .foregroundStyle(.primary)
-            rateRow(st)
-            Picker("Check-In Day", selection: $weekday) { ForEach(1...7, id: \.self) { Text(Calendar.current.weekdaySymbols[$0 - 1]).tag($0) } }
-                .onChange(of: weekday) { _, v in StrategyStore.checkInWeekday = v }
-        } header: { Text("Goal") }
-        Section("Calories") {
-            Picker("Schedule", selection: Binding(get: { schedule.kind }, set: { schedule.kind = $0; StrategyStore.schedule = schedule })) {
-                Text("Same Every Day").tag(CalorieSchedule.Kind.even)
-                Text("Higher on Training Days").tag(CalorieSchedule.Kind.training)
-            }
-            if schedule.kind == .training {
-                NavigationLink(value: StrategyRoute.trainingDays) {
-                    LabeledContent("Training Days", value: schedule.trainingWeekdays.sorted().map { Calendar.current.shortWeekdaySymbols[$0 - 1] }.joined(separator: " "))
-                }
-                Stepper("Extra: +\(Int(schedule.bumpKcal)) kcal", value: Binding(get: { schedule.bumpKcal }, set: { schedule.bumpKcal = $0; StrategyStore.schedule = schedule }), in: 50...600, step: 50)
-            }
-            Button { showDietSetup = true } label: {
-                LabeledContent("Redo Diet Setup") { HStack(spacing: 6) { Text(st.macros.guided == nil ? "Balanced" : "Guided"); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary) } }
-            }
-            .foregroundStyle(.primary)
-            NavigationLink(value: StrategyRoute.macros) { LabeledContent("Macros", value: "\(st.macros.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g/kg protein") }
-            NavigationLink(value: StrategyRoute.phases) { LabeledContent("Diet Phases", value: phaseSummary) }
+    // MARK: first screen rows
+
+    /// Opens the guided diet setup (the five questions that decide the macro split).
+    private func dietStyleRow(_ st: StrategyState) -> some View {
+        Button { showDietSetup = true } label: {
+            LabeledContent("Diet Style") { HStack(spacing: 6) { Text(st.macros.guided == nil ? "Balanced" : "Guided"); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary) } }
         }
+        .foregroundStyle(.primary)
+    }
+
+    /// Lose / Maintain / Gain. Picking another one opens the goal sheet on that choice (it needs a goal weight and shows the new target before saving).
+    private func goalRow(_ st: StrategyState) -> some View {
+        let current = goals.first?.kind ?? .maintain
+        return VStack(alignment: .leading, spacing: 8) {
+            Picker("Goal", selection: Binding(get: { current }, set: { k in if k != current || goals.isEmpty { goalPick = k; showGoal = true } })) {
+                Text("Lose").tag(GoalKind.lose); Text("Maintain").tag(GoalKind.maintain); Text("Gain").tag(GoalKind.gain)
+            }
+            .pickerStyle(.segmented)
+            Text(goalCaption(st)).font(.footnote).foregroundStyle(.secondary)
+        }
+        .accessibilityElement(children: .contain)
+    }
+
+    private func goalCaption(_ st: StrategyState) -> String {
+        guard let g = goals.first else { return "No goal set yet." }
+        guard g.kind != .maintain, let w = st.weightKg else { return "Holding your weight." }
+        let span = abs(g.startKg - g.goalKg), moved = g.kind == .lose ? g.startKg - w : w - g.startKg
+        let pct = span > 0 ? Int((min(1, max(0, moved / span)) * 100).rounded()) : 0
+        return "\(pct)% of the way from \(Fmt.weight(g.startKg, unit)) to \(Fmt.weight(g.goalKg, unit)) \(unit.rawValue). Now \(Fmt.weight(w, unit))."
+    }
+
+    /// The target in force today: the big number, with the macros under it.
+    private func dailyTargetRow(_ st: StrategyState) -> some View {
+        let t = st.target
+        return VStack(alignment: .leading, spacing: 2) {
+            Text("Daily Target").font(.subheadline).foregroundStyle(.secondary)
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text(t.map { NumFmt.grouped($0.kcal) } ?? "—").font(.system(.largeTitle, design: .rounded, weight: .semibold)).monospacedDigit().foregroundStyle(Color.calories)
+                    .rolling(t?.kcal ?? 0)
+                Text("kcal").font(.title3.weight(.semibold)).foregroundStyle(.secondary)
+            }
+            if let t { Text("Protein \(NumFmt.int(t.protein)) g · Carbs \(NumFmt.int(t.carbs)) g · Fat \(NumFmt.int(t.fat)) g").font(.footnote).foregroundStyle(.secondary) }
+        }
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("Daily target, \(t.map { NumFmt.grouped($0.kcal) } ?? "not set") kcal")
+    }
+
+    /// "Ready now" while this week's check-in waits for an answer; otherwise when the next one comes.
+    private var checkInSummary: String {
+        if let c = thisWeek, proposal != nil {
+            if c.accepted == nil { return "Ready now" }
+            let next = Calendar.current.date(byAdding: .day, value: 7, to: latestDay) ?? latestDay
+            return "Done · next \(next.formatted(.dateTime.weekday(.abbreviated).month(.abbreviated).day()))"
+        }
+        let next = Calendar.current.date(byAdding: .day, value: 7, to: latestDay) ?? latestDay
+        return next.formatted(.dateTime.weekday(.abbreviated).month(.abbreviated).day())
+    }
+
+    // MARK: one level down
+
+    /// This week's check-in (what changed, the proposal, accept / keep / tweak), goal progress, the check-in day and the history.
+    private func checkInScreen(_ st: StrategyState) -> some View {
+        List {
+            if st.aggressive.isOn { Section { AggressiveBanner(status: st.aggressive, floor: st.coachFloor) }.listRowBackground(Color.clear).listRowInsets(EdgeInsets()) }
+            checkInSections(st)
+            goalProgress(st)
+            Section {
+                Picker("Check-In Day", selection: $weekday) { ForEach(1...7, id: \.self) { Text(Calendar.current.weekdaySymbols[$0 - 1]).tag($0) } }
+                    .onChange(of: weekday) { _, v in StrategyStore.checkInWeekday = v }
+                NavigationLink(value: StrategyRoute.history) { Text("Check-in History") }
+            }
+        }
+        .navigationTitle("Check-in").navigationBarTitleDisplayMode(.inline)
+        .toolbar(.hidden, for: .tabBar)
+    }
+
+    /// Everything adjusted less often: the target's macros, goal weight and profile, the calorie schedule, the macro split, diet phases, and the limits the coach keeps.
+    private func advancedScreen(_ st: StrategyState) -> some View {
+        List {
+            targetsSection(st)
+            Section {
+                Button { goalPick = nil; showGoal = true } label: {
+                    LabeledContent("Goal Weight and Profile") { HStack(spacing: 6) { Text(goalText(st)); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary) } }
+                }
+                .foregroundStyle(.primary)
+                NavigationLink(value: StrategyRoute.phases) { LabeledContent("Diet Phases", value: phaseSummary) }
+                NavigationLink(value: StrategyRoute.macros) { LabeledContent("Macro Split", value: "\(st.macros.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g/kg protein") }
+            }
+            Section("Calorie Schedule") {
+                Picker("Schedule", selection: Binding(get: { schedule.kind }, set: { schedule.kind = $0; StrategyStore.schedule = schedule })) {
+                    Text("Same Every Day").tag(CalorieSchedule.Kind.even)
+                    Text("Higher on Training Days").tag(CalorieSchedule.Kind.training)
+                }
+                if schedule.kind == .training {
+                    NavigationLink(value: StrategyRoute.trainingDays) {
+                        LabeledContent("Training Days", value: schedule.trainingWeekdays.sorted().map { Calendar.current.shortWeekdaySymbols[$0 - 1] }.joined(separator: " "))
+                    }
+                    Stepper("Extra: +\(Int(schedule.bumpKcal)) kcal", value: Binding(get: { schedule.bumpKcal }, set: { schedule.bumpKcal = $0; StrategyStore.schedule = schedule }), in: 50...600, step: 50)
+                }
+            }
+            Section {
+                LabeledContent("Coach Floor", value: "\(NumFmt.grouped(st.coachFloor)) kcal")
+                LabeledContent("Lowest Manual Target", value: "900 kcal")
+                LabeledContent("Fastest Loss", value: "1.0% of body weight a week")
+                LabeledContent("Fastest Gain", value: "0.5% of body weight a week")
+                LabeledContent("Check-in Step", value: "150 kcal at most")
+                if st.aggressive.isOn { AggressiveBanner(status: st.aggressive, floor: st.coachFloor).listRowBackground(Color.clear).listRowInsets(EdgeInsets()) }
+            } header: { Text("Safety Limits") } footer: {
+                Text("Targets stay at or above the coach floor unless you type a lower number yourself; that starts an aggressive cut of \(StrategyLimits.aggressiveMaxDays) days at most. A check-in moves calories by 75 at most when confidence is low or fewer than 21 days are complete.")
+            }
+            Section { NavigationLink(value: StrategyRoute.expenditure) { Label("How Expenditure Works", systemImage: "flame") } }
+        }
+        .navigationTitle("Advanced").navigationBarTitleDisplayMode(.inline)
+        .toolbar(.hidden, for: .tabBar)
     }
 
     private var phaseSummary: String {
@@ -401,18 +492,44 @@ struct StrategyView: View {
     @ViewBuilder private func rateRow(_ st: StrategyState) -> some View {
         if let p = st.plan, p.kind != .maintain {
             if let phase = p.phase {
-                LabeledContent("Rate", value: "\(Fmt.rate(phase.rateKgPerWeek, unit)) · \(phase.kind.title)")
+                VStack(alignment: .leading, spacing: 4) {
+                    LabeledContent("Rate", value: "\(paceWord(p.kind, kgPerWeek: abs(phase.rateKgPerWeek), st)) · \(Fmt.rate(phase.rateKgPerWeek, unit))")
+                    Text("Set by your \(phase.kind.title) phase.\(arrivalText(st, kgPerWeek: abs(phase.rateKgPerWeek)))").font(.footnote).foregroundStyle(.secondary)
+                }
             } else {
                 let upper = max(unit.fromKg(StrategyLimits.maxRateKgPerWeek(for: p.kind, weightKg: st.weightKg ?? 80)), 0.2)
                 VStack(alignment: .leading, spacing: 6) {
-                    LabeledContent("Rate", value: "\(p.kind == .lose ? "−" : "+")\(rate.formatted(.number.precision(.fractionLength(1)))) \(unit.rawValue)/wk\(pctText(st))")
-                    Slider(value: $rate, in: 0.1...upper, step: 0.1) { editing in if !editing { commitRate(st) } }.tint(.green)
+                    LabeledContent("Rate", value: "\(paceWord(p.kind, kgPerWeek: unit.toKg(rate), st)) · \(p.kind == .lose ? "−" : "+")\(rate.formatted(.number.precision(.fractionLength(1)))) \(unit.rawValue)/wk")
+                    Slider(value: $rate, in: 0.1...upper, step: 0.1) { Text("Rate") } minimumValueLabel: { Text("Gentle").font(.caption2) } maximumValueLabel: { Text("Fast").font(.caption2) }
+                        onEditingChanged: { editing in if !editing { commitRate(st) } }
+                        .tint(.green)
+                    Text("Safe range for you: 0.1 to \(upper.formatted(.number.precision(.fractionLength(1)))) \(unit.rawValue) a week.\(arrivalText(st, kgPerWeek: unit.toKg(rate)))").font(.footnote).foregroundStyle(.secondary)
                     rateNote(st)
                 }
             }
         } else {
             LabeledContent("Rate", value: st.plan == nil ? "Set a goal first" : "Holding weight")
         }
+    }
+
+    /// The rate in a word, by share of body weight per week.
+    private func paceWord(_ kind: GoalKind, kgPerWeek: Double, _ st: StrategyState) -> String {
+        guard let w = st.weightKg, w > 0 else { return kind == .lose ? "Losing" : "Gaining" }
+        let pct = kgPerWeek / w * 100
+        if kind == .lose { return pct < 0.3 ? "Gentle" : pct < 0.6 ? "Steady" : pct < 0.85 ? "Brisk" : "Fast" }
+        return pct < 0.2 ? "Lean" : pct < 0.4 ? "Steady" : "Fast"
+    }
+
+    /// " Goal around Mar 14." at the rate the floors and caps actually allow; empty when it can't be worked out.
+    private func arrivalText(_ st: StrategyState, kgPerWeek: Double) -> String {
+        guard let p = st.plan, p.kind != .maintain, let goal = p.goalKg, let w = st.weightKg, kgPerWeek > 0.01 else { return "" }
+        var effective = kgPerWeek
+        if let e = st.expenditure { effective = abs(TargetPlanner.plan(expenditure: e, kind: p.kind, requestedRateKgPerWeek: kgPerWeek, weightKg: w, coachFloor: st.coachFloor).effectiveRateKgPerWeek) }
+        guard effective > 0.01, p.kind == .lose ? goal < w : goal > w,
+              let date = Calendar.current.date(byAdding: .day, value: Int((abs(goal - w) / effective * 7).rounded(.up)), to: .now) else { return "" }
+        let sameYear = Calendar.current.isDate(date, equalTo: .now, toGranularity: .year)
+        let when = sameYear ? date.formatted(.dateTime.month(.abbreviated).day()) : date.formatted(.dateTime.month(.abbreviated).day().year())
+        return " Goal around \(when)."
     }
 
     private func pctText(_ st: StrategyState) -> String {
@@ -432,7 +549,7 @@ struct StrategyView: View {
                         let m = MacroSplit.compute(kcal: o.kcal, weightKg: w, settings: st.macros)
                         TargetWriter.write(kcal: o.kcal, macros: m, source: "plan", effectiveFrom: .now, context: context)
                     }.font(.footnote.weight(.semibold)).tint(.green)
-                    Text("Check-ins move calories toward this by at most 150 a week; Apply jumps there now.").font(.caption).foregroundStyle(.secondary)
+                    Text("Check-ins move calories toward this by at most 150 a week; Apply jumps there now.").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
             }
         }

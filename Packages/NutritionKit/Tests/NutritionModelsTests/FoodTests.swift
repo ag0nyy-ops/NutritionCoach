@@ -92,8 +92,9 @@ final class FoodAPITests: XCTestCase {
         XCTAssertEqual(FoodSearchService.offSearchURL("greek yogurt")?.host, "world.openfoodfacts.org")
         XCTAssertTrue(FoodSearchService.offSearchURL("a b&c")!.absoluteString.contains("a%20b%26c"))
         XCTAssertNil(FoodSearchService.offProductURL("12ab"))
-        XCTAssertTrue(FoodSearchService.usdaSearchURL("rice", key: "")!.absoluteString.contains("DEMO_KEY"))
-        XCTAssertTrue(FoodSearchService.usdaSearchURL("rice", key: "abc123")!.absoluteString.contains("api_key=abc123"))
+        XCTAssertEqual(FoodSearchService.usdaHeaders(""), ["X-Api-Key": "DEMO_KEY"])
+        XCTAssertEqual(FoodSearchService.usdaHeaders("abc123"), ["X-Api-Key": "abc123"])
+        XCTAssertFalse(FoodSearchService.usdaSearchURL("rice")!.absoluteString.contains("key"), "the key is never part of a URL")
     }
 }
 

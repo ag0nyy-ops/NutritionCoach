@@ -55,7 +55,7 @@ public final class FoodSearchHub: Sendable {
                 for suffix in ["", "-wal", "-shm"] { try? FileManager.default.removeItem(atPath: old.path + suffix) }
             }
             let engine = FoodSearchEngine(index: index)
-            print("food index: \(index?.count ?? 0) foods ready in \(Int(Date().timeIntervalSince(started) * 1000)) ms\(base == nil ? " (no prebuilt index in this bundle)" : "")")
+            print("food index: \(index?.count ?? 0) foods ready in \(Int(Date().timeIntervalSince(started) * 1000)) ms\(base == nil ? " (no prebuilt index in this bundle)" : ""); USDA key: \(SharedStore.usdaKeySource)")
             return engine
         }
     }

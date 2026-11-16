@@ -63,7 +63,7 @@ public actor FoodSearchService {
 
     /// One source's results for a query; throws when the source can't be reached (offline, timed out, rate limited).
     public func usda(_ query: String, key: String) async throws -> [FoodCandidate] {
-        try await cached("usda|" + query.lowercased() + "|" + (key.isEmpty ? "demo" : "key")) { try await self.get(Self.usdaSearchURL(query, key: key), parse: FoodAPI.parseUSDASearch) }
+        try await cached("usda|" + query.lowercased() + "|" + (key.isEmpty ? "demo" : "key")) { try await self.get(Self.usdaSearchURL(query), headers: Self.usdaHeaders(key), parse: FoodAPI.parseUSDASearch) }
     }
     public func openFoodFacts(_ query: String) async throws -> [FoodCandidate] {
         try await cached("off|" + query.lowercased()) {
@@ -81,19 +81,20 @@ public actor FoodSearchService {
         return result
     }
 
-    private func get(_ url: URL?, parse: (Data) -> [FoodCandidate]) async throws -> [FoodCandidate] {
+    private func get(_ url: URL?, headers: [String: String] = [:], parse: (Data) -> [FoodCandidate]) async throws -> [FoodCandidate] {
         guard let url else { return [] }
-        return parse(try await fetch(url))
+        return parse(try await fetch(url, headers: headers))
     }
 
     /// One GET with the timeout, retry and breaker rules above. Cancelling the calling task cancels the request or the backoff wait.
-    func fetch(_ url: URL) async throws -> Data {
+    func fetch(_ url: URL, headers: [String: String] = [:]) async throws -> Data {
         let host = (url.host ?? "") + "/" + (url.pathComponents.dropFirst().first ?? "")      // one breaker per service: OFF's search failing must not block its barcode lookups
         var attempt = 0
         while true {
             guard breakers[host, default: .init()].allows(.now) else { throw FoodNetworkError.circuitOpen }
             var request = URLRequest(url: url)
             request.timeoutInterval = Self.timeout
+            for (k, v) in headers { request.setValue(v, forHTTPHeaderField: k) }
             let data: Data, response: URLResponse
             do { (data, response) = try await session.data(for: request) }
             catch let e as URLError where e.code == .timedOut {
@@ -129,7 +130,7 @@ public actor FoodSearchService {
     public func lookup(barcode: String, usdaKey: String) async -> FoodCandidate? {
         let code = barcode.trimmingCharacters(in: .whitespaces)
         if let url = Self.offProductURL(code), let data = try? await fetch(url), let c = FoodAPI.parseOFFProduct(data) { return c }
-        guard !Task.isCancelled, let data = try? await fetch(Self.usdaBarcodeURL(code, key: usdaKey)) else { return nil }
+        guard !Task.isCancelled, let data = try? await fetch(Self.usdaBarcodeURL(code), headers: Self.usdaHeaders(usdaKey)) else { return nil }
         return FoodAPI.parseUSDASearch(data).first { ($0.barcode ?? "").drop(while: { $0 == "0" }) == code.drop(while: { $0 == "0" }) }
     }
 
@@ -151,17 +152,18 @@ public actor FoodSearchService {
         guard !code.isEmpty, code.allSatisfy(\.isNumber) else { return nil }
         return URL(string: "https://world.openfoodfacts.org/api/v2/product/\(code).json?fields=code,product_name,brands,nutriments,serving_quantity,serving_size")
     }
-    static func usdaSearchURL(_ q: String, key: String) -> URL? {
+    /// The key travels in a header, never in the URL: URLs end up in the on-disk URL cache, logs and error messages.
+    static func usdaHeaders(_ key: String) -> [String: String] { ["X-Api-Key": key.isEmpty ? "DEMO_KEY" : key] }
+    static func usdaSearchURL(_ q: String) -> URL? {
         var c = URLComponents(string: "https://api.nal.usda.gov/fdc/v1/foods/search")
         // No dataType filter: listing "Foundation,SR Legacy,Survey (FNDDS),Branded" in a GET makes the server answer 400 Bad Request
         // (seen 2026-11-16), and those four are everything the search returns anyway (same hit count).
-        c?.queryItems = [.init(name: "query", value: q), .init(name: "pageSize", value: "15"), .init(name: "api_key", value: key.isEmpty ? "DEMO_KEY" : key)]
+        c?.queryItems = [.init(name: "query", value: q), .init(name: "pageSize", value: "15")]
         return c?.url
     }
-    static func usdaBarcodeURL(_ code: String, key: String) -> URL {
+    static func usdaBarcodeURL(_ code: String) -> URL {
         var c = URLComponents(string: "https://api.nal.usda.gov/fdc/v1/foods/search")!
-        c.queryItems = [.init(name: "query", value: code), .init(name: "pageSize", value: "5"), .init(name: "dataType", value: "Branded"),
-                        .init(name: "api_key", value: key.isEmpty ? "DEMO_KEY" : key)]
+        c.queryItems = [.init(name: "query", value: code), .init(name: "pageSize", value: "5"), .init(name: "dataType", value: "Branded")]
         return c.url!
     }
 }

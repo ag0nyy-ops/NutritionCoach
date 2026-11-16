@@ -27,6 +27,11 @@ public enum SharedStore {
         return typed.isEmpty ? (Bundle.main.object(forInfoDictionaryKey: "USDAFDCAPIKey") as? String ?? "").trimmingCharacters(in: .whitespaces) : typed
     }
 
+    /// Where the key comes from, for the launch log. Never the key itself.
+    public static var usdaKeySource: String {
+        !(defaults.string(forKey: SettingsKey.usdaKey) ?? "").trimmingCharacters(in: .whitespaces).isEmpty ? "Settings" : usdaKey.isEmpty ? "none (DEMO_KEY)" : "build setting"
+    }
+
     /// Where the store lives (for diagnostics).
     public static var containerURL: URL? {
         FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: appGroup)

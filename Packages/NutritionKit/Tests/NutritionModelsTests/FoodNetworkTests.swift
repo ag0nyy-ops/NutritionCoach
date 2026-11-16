@@ -107,6 +107,20 @@ final class FoodNetworkTests: XCTestCase {
         XCTAssertEqual(found?.name, "Nutella", "the search being down does not block the product lookup on the same host")
     }
 
+    func test_usdaKeyIsSentInAHeaderNeverInTheURL() async throws {
+        let session = StubProtocol.session { _ in (200, [:], Data(#"{"foods":[]}"#.utf8)) }
+        let service = FoodSearchService(session: session, backoff: 0.01)
+        _ = try await service.usda("rice", key: "abc123")
+        _ = await service.lookup(barcode: "0012345678905", usdaKey: "abc123")
+        let usda = StubProtocol.requests.filter { $0.url?.host == "api.nal.usda.gov" }
+        XCTAssertEqual(usda.count, 2)
+        for r in usda {
+            XCTAssertEqual(r.value(forHTTPHeaderField: "X-Api-Key"), "abc123")
+            XCTAssertFalse(r.url!.absoluteString.contains("abc123"))
+        }
+        XCTAssertTrue(StubProtocol.requests.filter { $0.url?.host != "api.nal.usda.gov" }.allSatisfy { $0.value(forHTTPHeaderField: "X-Api-Key") == nil }, "the key goes to USDA only")
+    }
+
     func test_aMissingProductIsNotAHostFailure() async {
         let session = StubProtocol.session { _ in (404, [:], Data()) }
         let service = FoodSearchService(session: session, backoff: 0.01)
@@ -152,6 +166,33 @@ final class LiveEndpointTests: XCTestCase {
         let nutella = try XCTUnwrap(foods.first { $0.name.localizedCaseInsensitiveContains("nutella") }, "\(foods.map(\.name))")
         XCTAssertEqual(nutella.source, .off)
         XCTAssertEqual(nutella.per100g.kcal, 539, accuracy: 40)
+    }
+
+    /// The whole path the app uses: the shipped index, the USDA source, the engine's merge and ranking.
+    func test_usdaResultsRankThroughTheEngine() async throws {
+        let repo = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+        let index = try LocalFoodIndex(base: LocalFoodIndex(readOnly: repo.appending(path: "App/Resources/foods.sqlite").path))
+        let engine = FoodSearchEngine(index: index)
+        for (query, word) in [("cheddar cheese", "cheddar"), ("chiken breast", "chicken"), ("fairlife chocolate milk", "fairlife")] {
+            let before = index.count
+            var last: SearchResults?
+            for await r in engine.results(for: query, library: [], remote: [USDASource(key: key)], debounce: .zero) { last = r }
+            let results = try XCTUnwrap(last)
+            XCTAssertEqual(results.network, .online, query)
+            let top = results.ranked.prefix(5).map { "\($0.row.name) [\($0.row.brand)] \($0.row.key)" }
+            print("LIVE \(query): cached \(index.count - before) new; top: \(top)")
+            XCTAssertTrue((results.ranked.first.map { ($0.row.name + " " + $0.row.brand).localizedCaseInsensitiveContains(word) }) ?? false, "\(query): \(top)")
+            XCTAssertTrue(results.ranked.prefix(40).contains { $0.row.key.hasPrefix("usda:") }, query)
+            XCTAssertEqual(Set(results.ranked.map(\.row.key)).count, results.ranked.count, "no duplicate rows after the merge")
+        }
+    }
+
+    /// The real URLSession gives up on a host that never answers at the 9 s timeout, and that counts against its breaker.
+    func test_timeoutFiresAtNineSeconds() async {
+        let started = Date()
+        do { _ = try await service.fetch(URL(string: "https://10.255.255.1/fdc")!); XCTFail("should time out") }
+        catch { XCTAssertEqual((error as? URLError)?.code, .timedOut, "\(error)") }
+        XCTAssertEqual(Date().timeIntervalSince(started), 9, accuracy: 2)
     }
 
     func test_barcodeLookup() async throws {

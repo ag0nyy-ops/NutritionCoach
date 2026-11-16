@@ -21,6 +21,8 @@ struct StrategyView: View {
     @State private var showGoal = false
     @State private var goalPick: GoalKind?          // the goal type tapped on the first screen, handed to the goal sheet
     @State private var showTweak = false
+    /// This week's check-in was answered from the Plan screen in this visit: keep its Undo in sight.
+    @State private var answeredHere = false
     @State private var showSettings = false
     @State private var showDietSetup = false
     @State private var macrosVersion = 0          // the macro rules live in UserDefaults, which the view doesn't observe: bump this to re-read them
@@ -56,6 +58,9 @@ struct StrategyView: View {
                         dailyTargetRow(st)
                         dietStyleRow(st)
                         NavigationLink(value: StrategyRoute.checkIn) { LabeledContent("Next Check-in", value: checkInSummary) }
+                        if let c = thisWeek, let p = proposal {
+                            if c.accepted == nil { checkInInline(c, p, st) } else if answeredHere { doneRow(c, p) }
+                        }
                         NavigationLink(value: StrategyRoute.advanced) { Text("Advanced") }
                     } footer: {
                         Text("Advanced has diet phases, the macro split, the calorie schedule and the safety limits.")
@@ -213,6 +218,26 @@ struct StrategyView: View {
             }
             secondaryRow(c, tweak: false)
         }
+    }
+
+    /// A waiting check-in answered on the Plan screen itself: Accept (or Keep, or Return) is one tap, Tweak is two (open, Save).
+    /// The numbers behind it, the diet-break option and the history stay one level down in Next Check-in.
+    private func checkInInline(_ c: CheckIn, _ p: CheckInProposal, _ st: StrategyState) -> some View {
+        let title = p.action == .adjust ? "Accept" : p.action == .keep ? "Keep Current" : "Return to \(NumFmt.grouped(p.newKcal)) kcal"
+        let answer = Button { answeredHere = true; if p.action == .keep { keep(c) } else { accept(c, p, st) } } label: { Text(title).font(.headline).frame(maxWidth: .infinity) }
+            .buttonStyle(.glassProminent).tint(p.action == .adjust ? Color.actionGreen : p.action == .keep ? Color.gray : Color.actionOrange)
+            .accessibilityIdentifier("checkin-inline-answer")
+        let tweak = Button { answeredHere = true; showTweak = true } label: { Text("Tweak…").frame(maxWidth: .infinity) }
+            .buttonStyle(.bordered).tint(.primary).accessibilityIdentifier("checkin-inline-tweak")
+        return VStack(alignment: .leading, spacing: 10) {
+            Text(p.headline).font(.subheadline)
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 10) { answer; tweak }
+                VStack(spacing: 10) { answer; tweak }
+            }
+            .controlSize(.large)
+        }
+        .padding(.vertical, 4)
     }
 
     /// The one prominent action of the check-in.

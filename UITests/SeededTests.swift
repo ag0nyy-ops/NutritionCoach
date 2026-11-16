@@ -23,6 +23,22 @@ final class SeededTests: AppTestCase {
         XCTAssertTrue(waitForTargetCalories("2,500"), "Undo should restore the 2,500 target")
     }
 
+    func testCheckInIsAcceptedInOneTapFromPlanAndTweakedInTwo() {
+        launch(seeds + ["-startTab", "plan"])
+        XCTAssertTrue(waitForTargetCalories("2,500"))
+        wait(app.buttons["checkin-inline-answer"], 15, "a waiting check-in is answered on the Plan screen").tap()          // tap 1: accepted
+        XCTAssertTrue(waitForTargetCalories("2,350"), "one tap applies the proposed 2,350")
+        XCTAssertFalse(app.buttons["checkin-inline-answer"].exists)
+        wait(app.buttons["Undo"], 8, "Undo stays in sight after a one-tap answer").tap()
+        XCTAssertTrue(waitForTargetCalories("2,500"))
+        wait(app.buttons["checkin-inline-tweak"], 8).tap()                                                                  // tap 1: the sheet
+        wait(any("Tweak Targets"), 8)
+        app.buttons["Save"].tap()                                                                                           // tap 2: saved
+        XCTAssertTrue(waitForTargetCalories("2,350"), "saving the untouched sheet applies the proposal")
+        wait(app.buttons["Undo"], 8).tap()
+        XCTAssertTrue(waitForTargetCalories("2,500"))
+    }
+
     func testPlanFirstScreenIsSixRowsAndAdvancedHoldsTheRest() {
         launch(seeds + ["-startTab", "plan"])
         wait(app.navigationBars["Plan"], 15)
@@ -31,7 +47,7 @@ final class SeededTests: AppTestCase {
         XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Diet Style'")).firstMatch.exists)
         XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Diet Phases'")).firstMatch.exists, "phases are not on the first screen")
         XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Schedule'")).firstMatch.exists)
-        XCTAssertLessThanOrEqual(app.cells.count, 7, "goal, rate, daily target, diet style, next check-in, Advanced (the list reports its footer as one more cell)")
+        XCTAssertLessThanOrEqual(app.cells.count, 8, "goal, rate, daily target, diet style, next check-in, its answer row while a check-in waits, Advanced (the list reports its footer as one more cell)")
         shot("plan-first-screen")
         app.buttons["Advanced"].tap()
         wait(app.navigationBars["Advanced"], 8)

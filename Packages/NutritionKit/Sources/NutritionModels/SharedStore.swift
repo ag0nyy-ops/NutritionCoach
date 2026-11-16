@@ -20,6 +20,13 @@ public enum SharedStore {
         return try ModelContainer(for: schema, configurations: [config])
     }
 
+    /// The FoodData Central key: the one typed in Settings, else the `USDA_FDC_API_KEY` build setting (Config/Secrets.xcconfig, which is
+    /// git-ignored, through the app's Info.plist). Never written in source. Empty means USDA's shared, rate-limited DEMO_KEY.
+    public static var usdaKey: String {
+        let typed = (defaults.string(forKey: SettingsKey.usdaKey) ?? "").trimmingCharacters(in: .whitespaces)
+        return typed.isEmpty ? (Bundle.main.object(forInfoDictionaryKey: "USDAFDCAPIKey") as? String ?? "").trimmingCharacters(in: .whitespaces) : typed
+    }
+
     /// Where the store lives (for diagnostics).
     public static var containerURL: URL? {
         FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: appGroup)

@@ -20,7 +20,7 @@ public struct OpenFoodFactsSource: FoodSearchSource {
     public init() {}
     public func search(_ q: ParsedQuery, limit: Int) async throws -> [SearchHit] {
         if case .barcode(let code) = q.intent {
-            return await FoodSearchService.shared.lookup(barcode: code, usdaKey: SharedStore.defaults.string(forKey: SettingsKey.usdaKey) ?? "").map { [SearchHit($0)] } ?? []
+            return await FoodSearchService.shared.lookup(barcode: code, usdaKey: SharedStore.usdaKey).map { [SearchHit($0)] } ?? []
         }
         return try await FoodSearchService.shared.openFoodFacts(q.remoteText).map { SearchHit($0) }
     }
@@ -55,7 +55,7 @@ public final class FoodSearchHub: Sendable {
     public func warmUp() { _ = engineTask }
 
     public static var remoteSources: [any FoodSearchSource] {
-        [USDASource(key: SharedStore.defaults.string(forKey: SettingsKey.usdaKey) ?? ""), OpenFoodFactsSource()]
+        [USDASource(key: SharedStore.usdaKey), OpenFoodFactsSource()]
     }
 
     /// Local results first, then an update per network source. `online: false` never touches the network.

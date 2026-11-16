@@ -14,7 +14,7 @@ public enum FoodAPI {
 
     public static func parseOFFSearch(_ data: Data) -> [FoodCandidate] {
         guard let root = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
-              let products = root["products"] as? [[String: Any]] else { return [] }
+              let products = (root["products"] ?? root["hits"]) as? [[String: Any]] else { return [] }      // "hits": search.openfoodfacts.org
         return products.compactMap(offCandidate)
     }
 
@@ -39,7 +39,7 @@ public enum FoodAPI {
             if let key = nutrient.offKey, let v = num(n["\(key)_100g"]), v >= 0 { micros[nutrient.rawValue] = nutrient.unit.convert(v, from: .g) }   // OFF reports grams
         }
         let serving = ServingResolver.resolve(.openFoodFacts(servingSize: p["serving_size"] as? String, servingQuantity: num(p["serving_quantity"])))
-        let brand = (p["brands"] as? String)?.split(separator: ",").first.map { $0.trimmingCharacters(in: .whitespaces) } ?? ""
+        let brand = ((p["brands"] as? [String])?.first ?? (p["brands"] as? String)?.split(separator: ",").first.map(String.init) ?? "").trimmingCharacters(in: .whitespaces)
         let code = p["code"] as? String
         return FoodCandidate(name: name, brand: brand, barcode: code, externalID: code, source: .off, state: Cooking.guessState(from: name),
                              per100g: per100, servingGrams: serving.serving.grams, servingLabel: serving.serving.label, micros: micros)

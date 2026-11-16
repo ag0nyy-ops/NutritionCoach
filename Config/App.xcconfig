@@ -1,0 +1,5 @@
+// Build settings for the app target.
+// USDA FoodData Central API key: never written in source. Put yours in Config/Secrets.xcconfig (git-ignored; copy
+// Secrets.example.xcconfig). It reaches the app as the Info.plist key USDAFDCAPIKey. Empty = USDA's shared DEMO_KEY.
+USDA_FDC_API_KEY =
+#include? "Secrets.xcconfig"

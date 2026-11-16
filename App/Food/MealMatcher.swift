@@ -11,7 +11,7 @@ import NutritionModels
 
     init(library: [FoodItem]) {
         local = library.map(FoodRepository.candidate)
-        usdaKey = SharedStore.defaults.string(forKey: SettingsKey.usdaKey) ?? ""
+        usdaKey = SharedStore.usdaKey
     }
 
     // MARK: from a sentence

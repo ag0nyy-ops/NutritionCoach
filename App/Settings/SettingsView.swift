@@ -195,7 +195,7 @@ struct SettingsView: View {
             Section {
                 TextField("Optional", text: $usdaKey).textInputAutocapitalization(.never).autocorrectionDisabled().font(.body.monospaced())
             } header: { Text("USDA FoodData Central Key") } footer: {
-                Text("Free at fdc.nal.usda.gov/api-key-signup. Without one, USDA searches use a shared demo key that can be rate-limited. Open Food Facts needs no key.")
+                Text(SharedStore.usdaKey.isEmpty ? "Free at api.data.gov/signup. Without one, USDA searches use a shared demo key that is rate-limited. Open Food Facts needs no key." : usdaKey.isEmpty ? "Using the key this build was made with. Type one here to use it instead." : "Using this key.")
             }
             FoodDataSourcesSection()
         }

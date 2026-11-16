@@ -494,7 +494,7 @@ struct ScannerView: View {
         ScanLog.line("barcode \(code)")
         phase = .looking(code)
         Task {
-            let key = SharedStore.defaults.string(forKey: SettingsKey.usdaKey) ?? ""
+            let key = SharedStore.usdaKey
             // Already in your library (a food saved from an earlier scan)? Then it works with no signal too.
             let local = (try? context.fetch(FetchDescriptor<FoodItem>()))?.first { $0.barcode?.drop(while: { $0 == "0" }) == code.drop(while: { $0 == "0" }) }
             if let local { ScanLog.line("barcode found in library"); food = FoodRepository.candidate(local); phase = .found(code); return }

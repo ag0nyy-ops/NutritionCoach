@@ -220,6 +220,6 @@ struct FoodRowText {
 
     /// A readable version of a lookup failure, never a raw HTTP code.
     static func friendly(_ errors: [String]) -> String {
-        errors.isEmpty ? "" : "Offline. Showing foods saved on this iPhone."
+        errors.isEmpty ? "" : "Can't reach the food databases. Showing foods saved on this iPhone."
     }
 }

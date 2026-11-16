@@ -24,6 +24,13 @@ targets:
       - App
       - Widgets/TrendWidgetViews.swift     # also compiled into the app for the DEBUG widget gallery
       - Widgets/NutritionWidgetViews.swift
+    configFiles:                           # USDA_FDC_API_KEY comes from Config/Secrets.xcconfig (git-ignored)
+      Debug: Config/App.xcconfig
+      Release: Config/App.xcconfig
+    info:
+      path: App/Info.plist
+      properties:
+        USDAFDCAPIKey: $(USDA_FDC_API_KEY)
     dependencies:
       - target: NutritionWidgets
       - package: NutritionCore

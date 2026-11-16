@@ -6,6 +6,7 @@ public enum FoodNetworkError: Error, Equatable {
     case rateLimited                 // 429, retries used up or the wait asked for is too long to sit through
     case circuitOpen                 // the host has been failing; not asked again until its cool-down ends
     case http(Int)
+    case badResponse                 // a 200 that is not JSON (a captive portal, an error page)
 }
 
 /// Stops calling a host that keeps failing. `threshold` failures in a row, or one rate-limit answer, open it for a cool-down that doubles
@@ -19,7 +20,14 @@ struct CircuitBreaker {
     private(set) var trips = 0
     private(set) var openUntil: Date?
 
-    func allows(_ now: Date) -> Bool { openUntil.map { now >= $0 } ?? true }
+    /// True when a request may go out. After the cool-down it lets one probe through, then holds the rest for `probe` seconds until that one reports back.
+    var probe: TimeInterval = 10
+    mutating func allows(_ now: Date) -> Bool {
+        guard let until = openUntil else { return true }
+        guard now >= until else { return false }
+        openUntil = now.addingTimeInterval(probe)
+        return true
+    }
     mutating func success() { failures = 0; trips = 0; openUntil = nil }
     /// `retryAfter` non-nil = the server said it is rate limiting (0 when it gave no time).
     mutating func failure(_ now: Date, retryAfter: TimeInterval? = nil) {
@@ -69,21 +77,25 @@ public actor FoodSearchService {
         try await cached("off|" + query.lowercased()) {
             // The classic search carries label servings but is often switched off under load (503); the newer search service answers
             // then, without servings (those foods say "per 100 g"). Once the classic one's breaker is open this costs no time.
+            // Only the server saying no (5xx, rate limit, open breaker) is a reason to ask the other one: a timeout or no connection would just fail twice.
             do { return try await self.get(Self.offSearchURL(query), parse: FoodAPI.parseOFFSearch) }
-            catch where !Task.isCancelled { return try await self.get(Self.offSearchFallbackURL(query), parse: FoodAPI.parseOFFSearch) }
+            catch is FoodNetworkError { return try await self.get(Self.offSearchFallbackURL(query), parse: FoodAPI.parseOFFSearch) }
         }
     }
 
     private func cached(_ key: String, _ load: () async throws -> [FoodCandidate]) async throws -> [FoodCandidate] {
         if let hit = cache[key], Date().timeIntervalSince(hit.at) < ttl { return hit.result }
         let result = try await load()
+        if cache.count >= 200 { cache = cache.filter { Date().timeIntervalSince($0.value.at) < ttl }; if cache.count >= 200 { cache.removeAll() } }
         cache[key] = (Date(), result)
         return result
     }
 
     private func get(_ url: URL?, headers: [String: String] = [:], parse: (Data) -> [FoodCandidate]) async throws -> [FoodCandidate] {
         guard let url else { return [] }
-        return parse(try await fetch(url, headers: headers))
+        let data = try await fetch(url, headers: headers)
+        guard (try? JSONSerialization.jsonObject(with: data)) != nil else { throw FoodNetworkError.badResponse }       // not cached, not shown as "online, no results"
+        return parse(data)
     }
 
     /// One GET with the timeout, retry and breaker rules above. Cancelling the calling task cancels the request or the backoff wait.
@@ -106,13 +118,13 @@ public actor FoodSearchService {
             if (200..<300).contains(code) { breakers[host, default: .init()].success(); return data }
             guard code == 429 || code >= 500 else { throw FoodNetworkError.http(code) }       // a 404 and the like: the host is fine
             let asked = http.flatMap(Self.retryAfter)
-            let wait = asked ?? backoff * pow(2, Double(attempt)) * Double.random(in: 0.8...1.2)
+            let wait = max(asked ?? 0, backoff * pow(2, Double(attempt)) * Double.random(in: 0.8...1.2))       // never sooner than our own backoff, even for "Retry-After: 0"
             if attempt < Self.maxRetries, wait <= Self.maxWait {
                 attempt += 1
                 try await Task.sleep(for: .seconds(wait))
                 continue
             }
-            breakers[host, default: .init()].failure(.now, retryAfter: code == 429 ? (asked ?? 0) : nil)
+            breakers[host, default: .init()].failure(.now, retryAfter: code == 429 ? (asked ?? 0) : asked)        // a 503 that names a wait is honoured too
             throw code == 429 ? FoodNetworkError.rateLimited : FoodNetworkError.http(code)
         }
     }
@@ -126,12 +138,26 @@ public actor FoodSearchService {
         return f.date(from: v).map { max(0, $0.timeIntervalSinceNow) }
     }
 
-    /// Open Food Facts first, then USDA branded, as the spec describes.
-    public func lookup(barcode: String, usdaKey: String) async -> FoodCandidate? {
+    /// Open Food Facts first, then USDA branded, as the spec describes. nil = neither knows the product.
+    public func lookup(barcode: String, usdaKey: String) async -> FoodCandidate? { try? await find(barcode: barcode, usdaKey: usdaKey) }
+
+    /// The same lookup, but throws when no source could be asked at all (so search can say it is offline instead of "no results").
+    public func find(barcode: String, usdaKey: String) async throws -> FoodCandidate? {
         let code = barcode.trimmingCharacters(in: .whitespaces)
-        if let url = Self.offProductURL(code), let data = try? await fetch(url), let c = FoodAPI.parseOFFProduct(data) { return c }
-        guard !Task.isCancelled, let data = try? await fetch(Self.usdaBarcodeURL(code), headers: Self.usdaHeaders(usdaKey)) else { return nil }
-        return FoodAPI.parseUSDASearch(data).first { ($0.barcode ?? "").drop(while: { $0 == "0" }) == code.drop(while: { $0 == "0" }) }
+        var asked = 0, unreachable = 0
+        var requests: [(URL, [String: String])] = [(Self.usdaBarcodeURL(code), Self.usdaHeaders(usdaKey))]
+        if let url = Self.offProductURL(code) { requests.insert((url, [:]), at: 0) }
+        for (url, headers) in requests {
+            asked += 1
+            do {
+                let data = try await fetch(url, headers: headers)
+                if let c = FoodAPI.parseOFFProduct(data) ?? FoodAPI.parseUSDASearch(data).first(where: { ($0.barcode ?? "").drop(while: { $0 == "0" }) == code.drop(while: { $0 == "0" }) }) { return c }
+            }
+            catch FoodNetworkError.http(let status) where status < 500 {}          // 404: the source answered, it has no such product
+            catch { try Task.checkCancellation(); unreachable += 1 }
+        }
+        if unreachable == asked { throw URLError(.cannotConnectToHost) }
+        return nil
     }
 
     // MARK: URLs

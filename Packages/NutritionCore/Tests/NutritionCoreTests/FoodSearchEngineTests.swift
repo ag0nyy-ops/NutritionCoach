@@ -235,6 +235,18 @@ final class FoodSearchEngineTests: XCTestCase {
         XCTAssertFalse(index.chains.isEmpty); XCTAssertNotNil(index.vocab["glorp"]); XCTAssertNotNil(index.vocab["chicken"])
     }
 
+    func test_aCachedFoodKeepsItsServingWhenRefetchedWithoutOne() throws {
+        let index = try LocalFoodIndex()
+        var bar = food("Glorp Bar", brand: "Glorp", source: .off, id: "0012345678905", barcode: "0012345678905")
+        bar.servingGrams = 60; bar.servingLabel = "1 bar (60 g)"
+        index.cache([bar])
+        index.cache([food("Glorp Bar", brand: "Glorp", source: .off, id: "0012345678905", barcode: "0012345678905")])      // the fallback search: no serving
+        XCTAssertEqual(index.food(barcode: "0012345678905")?.servingLabel, "1 bar (60 g)")
+        bar.servingLabel = "1 bar (62 g)"; bar.servingGrams = 62
+        index.cache([bar])
+        XCTAssertEqual(index.food(barcode: "0012345678905")?.servingLabel, "1 bar (62 g)", "a copy with a serving still replaces it")
+    }
+
     /// Makes the index the app ships from the data file. Run after `tools/data/build_foods.py`:
     /// `BUILD_INDEX=1 swift test --filter test_buildBundledIndex`
     func test_buildBundledIndex() throws {

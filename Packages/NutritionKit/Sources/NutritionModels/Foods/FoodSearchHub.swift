@@ -20,7 +20,7 @@ public struct OpenFoodFactsSource: FoodSearchSource {
     public init() {}
     public func search(_ q: ParsedQuery, limit: Int) async throws -> [SearchHit] {
         if case .barcode(let code) = q.intent {
-            return await FoodSearchService.shared.lookup(barcode: code, usdaKey: SharedStore.usdaKey).map { [SearchHit($0)] } ?? []
+            return try await FoodSearchService.shared.find(barcode: code, usdaKey: SharedStore.usdaKey).map { [SearchHit($0)] } ?? []
         }
         return try await FoodSearchService.shared.openFoodFacts(q.remoteText).map { SearchHit($0) }
     }

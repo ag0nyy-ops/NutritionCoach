@@ -40,6 +40,7 @@ final class FoodNetworkTests: XCTestCase {
         b.failure(t)
         XCTAssertFalse(b.allows(t.addingTimeInterval(29)), "three in a row: open for 30 s")
         XCTAssertTrue(b.allows(t.addingTimeInterval(30)), "then one request is let through")
+        XCTAssertFalse(b.allows(t.addingTimeInterval(31)), "one probe, not everything that was waiting")
         b.failure(t.addingTimeInterval(30))
         XCTAssertFalse(b.allows(t.addingTimeInterval(30 + 59)), "that one failing re-opens it at once, for twice as long")
         XCTAssertTrue(b.allows(t.addingTimeInterval(30 + 60)))
@@ -119,6 +120,24 @@ final class FoodNetworkTests: XCTestCase {
             XCTAssertFalse(r.url!.absoluteString.contains("abc123"))
         }
         XCTAssertTrue(StubProtocol.requests.filter { $0.url?.host != "api.nal.usda.gov" }.allSatisfy { $0.value(forHTTPHeaderField: "X-Api-Key") == nil }, "the key goes to USDA only")
+    }
+
+    func test_barcodeLookupTellsUnreachableFromUnknownAndJunkIsNotAnAnswer() async throws {
+        let unknown = FoodSearchService(session: StubProtocol.session { r in r.url!.host == "api.nal.usda.gov" ? (200, [:], Data(#"{"foods":[]}"#.utf8)) : (404, [:], Data()) }, backoff: 0.01)
+        let none = try await unknown.find(barcode: "0012345678905", usdaKey: "")
+        XCTAssertNil(none, "both sources answered: no such product")
+        let down = FoodSearchService(session: StubProtocol.session { _ in (503, [:], Data()) }, backoff: 0.01)
+        do { _ = try await down.find(barcode: "0012345678905", usdaKey: ""); XCTFail("should throw") } catch {}
+        let portal = FoodSearchService(session: StubProtocol.session { _ in (200, [:], Data("<html>Sign in to Wi-Fi</html>".utf8)) }, backoff: 0.01)
+        do { _ = try await portal.usda("rice", key: ""); XCTFail("should throw") } catch { XCTAssertEqual(error as? FoodNetworkError, .badResponse) }
+    }
+
+    func test_fallbackSearchIsNotTriedWhenTheNetworkItselfIsDown() async {
+        let session = StubProtocol.session { _ in nil }
+        let service = FoodSearchService(session: session, backoff: 0.01)
+        let task = Task { try await service.openFoodFacts("rice") }
+        try? await Task.sleep(for: .milliseconds(200)); task.cancel(); _ = try? await task.value
+        XCTAssertEqual(StubProtocol.count, 1, "a request that got no answer is not repeated against the other search")
     }
 
     func test_aMissingProductIsNotAHostFailure() async {

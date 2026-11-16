@@ -183,7 +183,8 @@ extension LogEntry {
         loading = true
         let engine = await FoodSearchHub.shared.engine
         for await r in engine.results(for: q, library: library, remote: FoodSearchHub.remoteSources) {
-            guard !Task.isCancelled else { return }
+            // also dropped when the text has moved on: "Try Again" runs outside the .task(id:) that cancels stale work
+            guard !Task.isCancelled, q == query.trimmingCharacters(in: .whitespaces) else { return }
             results = r
             groups = r.groups.map { g in (g.group, g.hits.prefix(perGroup).compactMap(engine.food(for:))) }
             foods = r.ranked.prefix(40).compactMap(engine.food(for:))

@@ -11,13 +11,13 @@ import FoundationModels
 /// so a stall shows up as the last stage that printed.
 enum PhotoLog {
     private static let logger = Logger(subsystem: "com.jay.NutritionCoach", category: "photo")
-    nonisolated(unsafe) private static var t0 = Date()
+    // written by the analysis off the main actor (also after a timeout abandons it) and read on the main actor: one lock for both
+    private static let state = OSAllocatedUnfairLock(initialState: (t0: Date(), lastStage: ""))
     /// The last stage that started: what a timeout reports as "where it stalled".
-    nonisolated(unsafe) private(set) static var lastStage = ""
-    static func begin() { t0 = Date(); lastStage = "" }
+    static var lastStage: String { state.withLock { $0.lastStage } }
+    static func begin() { state.withLock { $0 = (Date(), "") } }
     static func line(_ stage: String) {
-        lastStage = stage
-        let ms = Int(Date().timeIntervalSince(t0) * 1000)
+        let ms = state.withLock { s in s.lastStage = stage; return Int(Date().timeIntervalSince(s.t0) * 1000) }
         logger.notice("photo +\(ms)ms \(stage, privacy: .public)")
         #if DEBUG
         print("[photo] +\(ms)ms \(stage)")

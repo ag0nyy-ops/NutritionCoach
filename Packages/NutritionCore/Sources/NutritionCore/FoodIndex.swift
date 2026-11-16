@@ -274,7 +274,7 @@ public final class LocalFoodIndex: @unchecked Sendable {
         guard !foods.isEmpty else { return }
         lock.lock(); defer { lock.unlock() }
         try exec("BEGIN")
-        let find = try prepare("SELECT id, bundled FROM food WHERE key = ?")
+        let find = try prepare("SELECT id, bundled, serving FROM food WHERE key = ?")
         let add = try prepare("INSERT INTO food(key, kind, name, brand, category, barcode, kcal, p, c, f, serving, micros, prior, grp, variant, bundled, format, payload, fetched) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)")
         let addText = try prepare("INSERT INTO fts(rowid, name, brand) VALUES (?, ?, ?)")
         let drop = try prepare("DELETE FROM food WHERE id = ?"), dropText = try prepare("DELETE FROM fts WHERE rowid = ?")
@@ -286,6 +286,7 @@ public final class LocalFoodIndex: @unchecked Sendable {
                 sqlite3_reset(find); bind(find, [f.row.key])
                 if sqlite3_step(find) == SQLITE_ROW {
                     if sqlite3_column_int64(find, 1) == 1 { continue }
+                    if sqlite3_column_int64(find, 2) == 1, !f.row.servingKnown { continue }   // a copy without a serving (Open Food Facts' fallback search) never replaces one that has it
                     let id = sqlite3_column_int64(find, 0)
                     for s in [drop, dropText] { sqlite3_reset(s); bind(s, [id]); sqlite3_step(s) }
                 }

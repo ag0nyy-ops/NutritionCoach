@@ -45,6 +45,9 @@ struct FoodDetailView: View {
     @State private var saved = false
     @FocusState private var amountFocused: Bool
     @State private var confirmRemove = false
+    /// The menu year of the bundled chain menus, for a chain's own menu item.
+    @State private var menuYear: Int?
+    @State private var editAsCustom = false
 
     init(target: FoodDetailTarget) {
         self.target = target
@@ -116,6 +119,14 @@ struct FoodDetailView: View {
                     .frame(maxWidth: .infinity)
                 }
                 amountSection
+                if food.source == .restaurant {                                   // a chain's published menu numbers (MenuStat), which are a snapshot of one year
+                    Section {
+                        if !isEdit { Button("Edit Values as My Food", systemImage: "square.and.pencil") { editAsCustom = true } }
+                    } footer: {
+                        Text((menuYear.map { "Menu data from \(String($0)), may differ. " } ?? "Menu data may differ from today's menu. ")
+                             + (isEdit ? "" : "If the restaurant lists different numbers now, edit them and the item is saved to My Foods."))
+                    }
+                }
                 Section {
                     NutrientPanelView(macros: n, amounts: panelAmounts, showMacros: false).id("panel")
                         .listRowBackground(Color.clear).listRowInsets(EdgeInsets())
@@ -147,6 +158,15 @@ struct FoodDetailView: View {
                 .padding(.horizontal, 16).padding(.bottom, 8)
             }
             .sensoryFeedback(.success, trigger: saved)
+            .task { if food.source == .restaurant { menuYear = await FoodSearchHub.shared.engine.index?.menuDataYear } }
+            .sheet(isPresented: $editAsCustom) {
+                // the item as the chain published it, ready to correct; saving makes a custom food under the same restaurant and closes this sheet
+                let s = food.serving
+                CustomFoodForm(prefill: CustomFoodPrefill(name: food.name, brand: food.brand, servingGrams: s.isWeightless ? nil : s.grams,
+                                                          servingText: s.label.split(separator: "(").first.map { $0.trimmingCharacters(in: .whitespaces) },
+                                                          perServing: food.per100g.forGrams(s.grams), restaurantItem: true),
+                               meal: meal, day: target.day, onSaved: { dismiss() })
+            }
             .confirmationDialog("Remove this entry?", isPresented: $confirmRemove, titleVisibility: .visible) {
                 Button("Remove from Log", role: .destructive) { remove() }
             }

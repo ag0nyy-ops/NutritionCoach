@@ -11,7 +11,7 @@ final class PlacesTests: AppTestCase {
         openPlaces()
         let field = app.searchFields["Restaurant"]
         field.tap(); field.typeText("mcdon")
-        wait(app.buttons["McDonald's"], 20).tap()
+        wait(app.buttons["McDonald's"].firstMatch, 20).tap()
         wait(app.navigationBars["McDonald's"], 8)
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Burgers'")).firstMatch.tap()
         let item = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Quarter Pounder w/ Cheese' AND label CONTAINS '530 kcal'")).firstMatch
@@ -31,11 +31,33 @@ final class PlacesTests: AppTestCase {
         shot("places-item")
     }
 
+    func testMenuItemShowsItsDataYearAndCanBeEditedIntoMyFoods() {
+        openPlaces()
+        let field = app.searchFields["Restaurant"]
+        field.tap(); field.typeText("mcdon")
+        wait(app.buttons["McDonald's"].firstMatch, 20).tap()
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Burgers'")).firstMatch.tap()
+        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Big Mac'")).firstMatch, 10).tap()
+        XCTAssertTrue(wait(any("Menu data from 2018, may differ"), 10).exists)
+        app.buttons["Edit Values as My Food"].tap()
+        wait(app.navigationBars["New Menu Item"], 8)
+        XCTAssertEqual(app.textFields.matching(NSPredicate(format: "placeholderValue BEGINSWITH 'Item'")).firstMatch.value as? String, "Big Mac")
+        XCTAssertEqual(app.textFields.matching(NSPredicate(format: "placeholderValue == 'Restaurant'")).firstMatch.value as? String, "McDonald's")
+        let kcal = app.cells.containing(.staticText, identifier: "Calories").textFields.firstMatch
+        XCTAssertEqual(kcal.value as? String, "540", "the published numbers are filled in")
+        kcal.tap(); kcal.typeText("1")                                              // 1540 or 5401, wherever the caret lands: no longer the published 540
+        app.navigationBars["New Menu Item"].buttons["Save"].tap()
+        // both sheets close; back on the chain's page the edited item is one of My Items
+        wait(app.navigationBars["Burgers"], 8).buttons.firstMatch.tap()
+        let mine = wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Big Mac' AND label CONTAINS 'kcal'")).firstMatch, 10, "the edited item is saved under McDonald's")
+        XCTAssertTrue((mine.label.contains("1,540 kcal") || mine.label.contains("5,401 kcal")) && mine.label.contains("1 burger"), mine.label)
+    }
+
     func testSizesAreTogetherAndACustomItemIsSavedUnderItsPlace() {
         openPlaces()
         let field = app.searchFields["Restaurant"]
         field.tap(); field.typeText("mcdon")
-        wait(app.buttons["McDonald's"], 20).tap()
+        wait(app.buttons["McDonald's"].firstMatch, 20).tap()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Fried Potatoes'")).firstMatch.tap()
         wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'French Fries'")).firstMatch, 10).tap()      // one row; its sizes open under it
         for size in ["Small", "Medium", "Large"] { XCTAssertTrue(wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", size)).firstMatch, 5).exists, size) }

@@ -163,6 +163,7 @@ struct CustomFoodForm: View {
             _carbs = State(initialValue: NumFmt.amount(n.carbs)); _fat = State(initialValue: NumFmt.amount(n.fat))
             _fiber = State(initialValue: n.fiber > 0 ? NumFmt.amount(n.fiber) : ""); _sugar = State(initialValue: n.sugar > 0 ? NumFmt.amount(n.sugar) : "")
             _sodium = State(initialValue: n.sodiumMg > 0 ? NumFmt.amount(n.sodiumMg) : "")
+            _satFat = State(initialValue: n.satFat > 0 ? NumFmt.amount(n.satFat) : ""); _chol = State(initialValue: n.cholesterolMg > 0 ? NumFmt.amount(n.cholesterolMg) : "")
         }
     }
 

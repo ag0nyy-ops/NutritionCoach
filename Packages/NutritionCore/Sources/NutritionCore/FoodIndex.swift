@@ -43,17 +43,19 @@ public struct IndexedFood: Sendable {
     public var format: Int
 }
 
-public struct BundledSource: Codable, Sendable, Equatable { public var name: String; public var detail: String; public var license: String; public var url: String }
+public struct BundledSource: Codable, Sendable, Equatable {
+    public var name: String; public var detail: String; public var license: String; public var url: String
+    /// The year the data describes, when the source is a snapshot of one year (chain menus).
+    public var year: Int?
+}
 
 /// The bundled food data file: public-domain USDA FoodData Central (Foundation, SR Legacy, FNDDS, selected Branded) and, when present, chain menus.
-/// Raw-deflate JSON lines: a header, then one food per line. Built by `tools/data/build_foods.py`.
+/// Raw-deflate JSON lines: a header, then one food per line. Built by `tools/data/build_foods.py` into `tools/data/foods.bin`; the app ships
+/// the index made from it (`App/Resources/foods.sqlite`), not this file.
 public enum BundledFoods {
     public struct Header: Codable, Sendable { public var version: Int; public var micros: [String]; public var sources: [BundledSource]; public var count: Int }
 
-    public static var url: URL? { Bundle.module.url(forResource: "foods", withExtension: "bin") }
-
-    public static func lines() throws -> (header: Header, rows: [Substring]) {
-        guard let url else { throw CocoaError(.fileNoSuchFile) }
+    public static func lines(_ url: URL) throws -> (header: Header, rows: [Substring]) {
         let data = try (try Data(contentsOf: url) as NSData).decompressed(using: .zlib) as Data
         let text = String(decoding: data, as: UTF8.self)
         var rows = text.split(separator: "\n", omittingEmptySubsequences: true)
@@ -132,9 +134,12 @@ public enum StaplePrior {
     }
 }
 
-/// The on-device food index: SQLite with an FTS5 table (SwiftData has no full-text search). Holds the bundled data and every food fetched from a network source.
+/// The on-device food index: SQLite with an FTS5 table (SwiftData has no full-text search). In the app it is two files: the prebuilt
+/// index shipped in the bundle (`init(readOnly:)`, never written) and, layered over it as `base`, a small writable one that holds the
+/// foods fetched from a network source. Reads answer from both.
 public final class LocalFoodIndex: @unchecked Sendable {
     private var db: OpaquePointer?
+    private let base: LocalFoodIndex?
     private let lock = NSLock()
     private var microNames: [String] = []
     private var vocabulary: [String: Int]?
@@ -142,8 +147,9 @@ public final class LocalFoodIndex: @unchecked Sendable {
     public private(set) var sources: [BundledSource] = []
     private static let transient = unsafeBitCast(-1, to: sqlite3_destructor_type.self)
 
-    /// `path` nil = in memory (tests).
-    public init(path: String? = nil) throws {
+    /// A writable index; `path` nil = in memory (tests). `base` is the prebuilt index it adds to.
+    public init(path: String? = nil, base: LocalFoodIndex? = nil) throws {
+        self.base = base
         guard sqlite3_open_v2(path ?? ":memory:", &db, SQLITE_OPEN_READWRITE | SQLITE_OPEN_CREATE | SQLITE_OPEN_FULLMUTEX, nil) == SQLITE_OK else { throw IndexError.open }
         try exec("""
             PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL;
@@ -155,8 +161,20 @@ public final class LocalFoodIndex: @unchecked Sendable {
             CREATE VIRTUAL TABLE IF NOT EXISTS fts USING fts5(name, brand, tokenize='porter unicode61 remove_diacritics 2');
             CREATE TABLE IF NOT EXISTS word(term TEXT PRIMARY KEY, docs INT) WITHOUT ROWID;
             """)
+        readMeta()
+    }
+
+    /// The prebuilt index in the app bundle: read-only and immutable (no journal, no locks, nothing is ever written beside it).
+    public init(readOnly path: String) throws {
+        base = nil
+        guard sqlite3_open_v2(URL(fileURLWithPath: path).absoluteString + "?immutable=1", &db, SQLITE_OPEN_READONLY | SQLITE_OPEN_URI | SQLITE_OPEN_FULLMUTEX, nil) == SQLITE_OK,
+              bundleVersion > 0 else { throw IndexError.open }                    // opening is lazy: reading the version proves it is the index
+        readMeta()
+    }
+
+    private func readMeta() {
         microNames = (meta("micros") ?? "").split(separator: ",").map(String.init)
-        sources = (meta("sources").flatMap { try? JSONDecoder().decode([BundledSource].self, from: Data($0.utf8)) }) ?? []
+        sources = base?.sources ?? (meta("sources").flatMap { try? JSONDecoder().decode([BundledSource].self, from: Data($0.utf8)) }) ?? []
     }
     deinit { sqlite3_close_v2(db) }
 
@@ -200,18 +218,17 @@ public final class LocalFoodIndex: @unchecked Sendable {
 
     // MARK: writing
 
-    public var count: Int { query("SELECT count(*) FROM food") { Int(sqlite3_column_int64($0, 0)) }.first ?? 0 }
-    public var bundleVersion: Int { Int(meta("bundle") ?? "") ?? 0 }
+    public var count: Int { (query("SELECT count(*) FROM food") { Int(sqlite3_column_int64($0, 0)) }.first ?? 0) + (base?.count ?? 0) }
+    /// The version of the data file the prebuilt index was made from.
+    public var bundleVersion: Int { base?.bundleVersion ?? Int(meta("bundle") ?? "") ?? 0 }
+    /// The menu year of the bundled chain menus ("menu data from 2018").
+    public var menuDataYear: Int? { sources.lazy.compactMap(\.year).first }
 
-    /// Loads the bundled data file unless this index already holds that version. Returns the number of foods indexed (0 when up to date).
+    /// Indexes the data file into this (new, empty) index: how the prebuilt index is made, see `test_buildBundledIndex`.
     @discardableResult
-    public func loadBundleIfNeeded() throws -> Int {
-        let (header, rows) = try BundledFoods.lines()
-        guard header.version != bundleVersion || count == 0 else { return 0 }
+    public func loadBundle(from url: URL) throws -> Int {
+        let (header, rows) = try BundledFoods.lines(url)
         let foods = rows.compactMap(BundledFoods.indexed)
-        lock.lock()
-        try? exec("DELETE FROM fts WHERE rowid IN (SELECT id FROM food WHERE bundled = 1); DELETE FROM food WHERE bundled = 1; DELETE FROM word;")
-        lock.unlock()
         try insert(foods, bundled: true)
         lock.lock(); defer { lock.unlock() }
         microNames = header.micros; sources = header.sources
@@ -224,12 +241,26 @@ public final class LocalFoodIndex: @unchecked Sendable {
         return foods.count
     }
 
+    /// Makes the file fit to ship read-only: one segment per FTS index, no write-ahead log, no free pages.
+    public func compact() throws {
+        lock.lock(); defer { lock.unlock() }
+        try exec("INSERT INTO fts(fts) VALUES('optimize'); PRAGMA journal_mode=DELETE; VACUUM;")
+    }
+
+    private func has(key: String) -> Bool { !query("SELECT 1 FROM food WHERE key = ?", [key]) { _ in 1 }.isEmpty }
+
+    /// Every food cached from the network (moving an older index's cache into a new one).
+    public func cachedFoods() -> [FoodCandidate] {
+        query("SELECT payload FROM food WHERE bundled = 0 AND format = 1") { try? JSONDecoder().decode(FoodCandidate.self, from: Data(self.text($0, 0).utf8)) }.compactMap { $0 }
+    }
+
     /// Caches foods fetched from a network source so they are found offline next time. Bundled rows are never replaced (they carry the portions).
     public func cache(_ candidates: [FoodCandidate], now: Date = .now) {
         let foods = candidates.compactMap { c -> IndexedFood? in
             guard c.localID == nil, c.source == .usda || c.source == .off, let id = c.externalID ?? c.barcode,
                   let data = try? JSONEncoder().encode(c) else { return nil }
             let kind = c.resolvedKind
+            guard base?.has(key: "\(c.source.rawValue):\(id)") != true else { return nil }
             var row = FoodRow(key: "\(c.source.rawValue):\(id)", kind: kind, name: c.name, brand: c.brand)
             row.category = c.category; row.kcal = c.per100g.kcal; row.protein = c.per100g.protein; row.carbs = c.per100g.carbs; row.fat = c.per100g.fat
             row.servingKnown = !c.serving.isPer100g; row.hasMicros = c.micros.count > 6
@@ -287,22 +318,31 @@ public final class LocalFoodIndex: @unchecked Sendable {
 
     /// Candidates for an FTS5 `match` expression, best BM25 first (name weighted over brand), optionally limited to some kinds or one brand.
     public func candidates(match: String, kinds: [FoodKind]? = nil, brand: String? = nil, limit: Int) -> [FoodRow] {
-        var sql = "SELECT \(Self.columns) FROM fts JOIN food ON food.id = fts.rowid WHERE fts MATCH ?"
-        var values: [Any?] = [match]
-        if let kinds { sql += " AND kind IN (\(kinds.map { String($0.rawValue) }.joined(separator: ",")))" }
-        if let brand { sql += " AND food.brand = ? COLLATE NOCASE"; values.append(brand) }
-        sql += " ORDER BY bm25(fts, 10.0, 4.0) LIMIT \(limit)"
-        var out = query(sql, values) { self.row($0) }
+        // the two files' BM25 scores are compared as they are, though each is computed over its own (very different size) corpus.
+        // Fine while the cache is a few hundred foods; if cached foods rank oddly, score both against the base's term statistics.
+        var scored = self.scored(match: match, kinds: kinds, brand: brand, limit: limit)
+        if let base { scored = Array((scored + base.scored(match: match, kinds: kinds, brand: brand, limit: limit)).sorted { $0.score < $1.score }.prefix(limit)) }
+        var out = scored.map(\.row)
         for i in out.indices { out[i].bm25Rank = i }
         return out
     }
 
+    private func scored(match: String, kinds: [FoodKind]?, brand: String?, limit: Int) -> [(row: FoodRow, score: Double)] {
+        var sql = "SELECT \(Self.columns), bm25(fts, 10.0, 4.0) FROM fts JOIN food ON food.id = fts.rowid WHERE fts MATCH ?"
+        var values: [Any?] = [match]
+        if let kinds { sql += " AND kind IN (\(kinds.map { String($0.rawValue) }.joined(separator: ",")))" }
+        if let brand { sql += " AND food.brand = ? COLLATE NOCASE"; values.append(brand) }
+        sql += " ORDER BY bm25(fts, 10.0, 4.0) LIMIT \(limit)"
+        return query(sql, values) { (self.row($0), sqlite3_column_double($0, 13)) }
+    }
+
     /// Every indexed row (tests and the eval harness; the app never needs them all).
-    public func allRows() -> [FoodRow] { query("SELECT \(Self.columns) FROM food") { self.row($0) } }
+    public func allRows() -> [FoodRow] { (base?.allRows() ?? []) + query("SELECT \(Self.columns) FROM food") { self.row($0) } }
 
     /// The full food for a row key.
     public func food(key: String) -> FoodCandidate? {
-        query("SELECT format, payload, kind, category FROM food WHERE key = ?", [key]) { s -> FoodCandidate? in
+        if let hit = base?.food(key: key) { return hit }
+        return query("SELECT format, payload, kind, category FROM food WHERE key = ?", [key]) { s -> FoodCandidate? in
             let payload = self.text(s, 1)
             if sqlite3_column_int64(s, 0) == 0 { return BundledFoods.candidate(payload, micros: self.microNames) }
             guard var c = try? JSONDecoder().decode(FoodCandidate.self, from: Data(payload.utf8)) else { return nil }
@@ -314,6 +354,7 @@ public final class LocalFoodIndex: @unchecked Sendable {
     public func food(barcode: String) -> FoodCandidate? {
         let trimmed = String(barcode.drop { $0 == "0" })
         guard !trimmed.isEmpty else { return nil }
+        if let hit = base?.food(barcode: barcode) { return hit }
         let keys = query("SELECT key FROM food WHERE barcode != '' AND ltrim(barcode, '0') = ? LIMIT 1", [trimmed]) { self.text($0, 0) }
         return keys.first.flatMap(food(key:))
     }
@@ -322,6 +363,7 @@ public final class LocalFoodIndex: @unchecked Sendable {
     public var vocab: [String: Int] {
         if let v = (lock.withLock { vocabulary }) { return v }
         let v = Dictionary(query("SELECT term, docs FROM word") { (self.text($0, 0), Int(sqlite3_column_int64($0, 1))) }, uniquingKeysWith: +)
+            .merging(base?.vocab ?? [:], uniquingKeysWith: +)
         lock.withLock { vocabulary = v }
         return v
     }
@@ -330,18 +372,21 @@ public final class LocalFoodIndex: @unchecked Sendable {
 
     /// Chains with menu items, most items first.
     public var chains: [String] {
+        if let base { return base.chains }                                        // chain menus are only in the prebuilt index
         if let c = (lock.withLock { chainNames }) { return c }
         let c = query("SELECT brand FROM food WHERE kind = 3 AND brand != '' GROUP BY brand ORDER BY count(*) DESC") { self.text($0, 0) }
         lock.withLock { chainNames = c }
         return c
     }
     public func menuCategories(chain: String) -> [(name: String, count: Int)] {
-        query("SELECT category, count(DISTINCT CASE WHEN grp = '' THEN name ELSE grp END) FROM food WHERE kind = 3 AND brand = ? GROUP BY category ORDER BY category", [chain]) {
+        if let base { return base.menuCategories(chain: chain) }
+        return query("SELECT category, count(DISTINCT CASE WHEN grp = '' THEN name ELSE grp END) FROM food WHERE kind = 3 AND brand = ? GROUP BY category ORDER BY category", [chain]) {
             (self.text($0, 0), Int(sqlite3_column_int64($0, 1)))
         }
     }
     /// A chain's items in one category; sizes of the same item share a `group`.
     public func menuItems(chain: String, category: String) -> [MenuItem] {
+        if let base { return base.menuItems(chain: chain, category: category) }
         let rows = query("SELECT key, name, grp, variant, kcal, serving FROM food WHERE kind = 3 AND brand = ? AND category = ? ORDER BY name", [chain, category]) {
             (key: self.text($0, 0), name: self.text($0, 1), group: self.text($0, 2), variant: self.text($0, 3))
         }

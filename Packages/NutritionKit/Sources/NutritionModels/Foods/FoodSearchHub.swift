@@ -34,19 +34,29 @@ extension ParsedQuery {
         return w.joined(separator: " ")
     }
 }
-/// The app's one search engine: the on-device index (bundled USDA foods + everything fetched before) and the network sources.
+/// The app's one search engine: the prebuilt index in the app bundle (read-only), a small writable index for what the network returned, and the network sources.
 public final class FoodSearchHub: Sendable {
     public static let shared = FoodSearchHub()
     private let engineTask: Task<FoodSearchEngine, Never>
 
-    /// `path` nil keeps the index in Application Support. Opening it (and loading the bundled foods the first time) happens off the main thread.
-    public init(path: String? = nil, inMemory: Bool = false) {
+    /// Opens both index files off the main thread. Nothing is built at launch: the bundled foods arrive already indexed (`foods.sqlite`
+    /// in the app, made by `test_buildBundledIndex`), so the first search has the whole index. `folder` nil = Application Support.
+    public init(bundled: URL? = Bundle.main.url(forResource: "foods", withExtension: "sqlite"), folder: URL? = nil) {
         engineTask = Task.detached(priority: .userInitiated) {
-            let file = path ?? URL.applicationSupportDirectory.appending(path: "foodindex.sqlite").path
-            try? FileManager.default.createDirectory(at: URL(fileURLWithPath: file).deletingLastPathComponent(), withIntermediateDirectories: true)
-            let index = try? LocalFoodIndex(path: inMemory ? nil : file)
-            _ = try? index?.loadBundleIfNeeded()
-            return FoodSearchEngine(index: index)
+            let started = Date()
+            let base = bundled.flatMap { try? LocalFoodIndex(readOnly: $0.path) }
+            let folder = folder ?? URL.applicationSupportDirectory
+            try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+            let index = (try? LocalFoodIndex(path: folder.appending(path: "foodcache.sqlite").path, base: base)) ?? base
+            // Older builds used one file that held the bundled foods (indexed at first launch, about 50 MB) and the cache. Keep its cached foods, drop the file.
+            let old = folder.appending(path: "foodindex.sqlite")
+            if FileManager.default.fileExists(atPath: old.path) {
+                if let cached = (try? LocalFoodIndex(path: old.path))?.cachedFoods() { index?.cache(cached) }
+                for suffix in ["", "-wal", "-shm"] { try? FileManager.default.removeItem(atPath: old.path + suffix) }
+            }
+            let engine = FoodSearchEngine(index: index)
+            print("food index: \(index?.count ?? 0) foods ready in \(Int(Date().timeIntervalSince(started) * 1000)) ms\(base == nil ? " (no prebuilt index in this bundle)" : "")")
+            return engine
         }
     }
 

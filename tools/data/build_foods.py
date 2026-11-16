@@ -12,7 +12,7 @@ usage: build_foods.py <downloads folder> [--menustat <menustat.csv>]
 import sys, os, json, zlib, zipfile, io, glob, re, csv, datetime, collections, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-OUT = os.path.join(ROOT, "Packages/NutritionCore/Sources/NutritionCore/Resources/foods.bin")
+OUT = os.path.join(ROOT, "tools/data/foods.bin")   # then: (cd Packages/NutritionCore && BUILD_INDEX=1 swift test --filter test_buildBundledIndex) makes App/Resources/foods.sqlite
 CORE = [1008, 1003, 1005, 1004, 1079, 2000, 1093, 1258, 1253]          # kcal protein carbs fat fiber sugar sodium(mg) satfat chol(mg)
 MICROS = [("fiber", 1079, "g"), ("sugar", 2000, "g"), ("addedSugar", 1235, "g"), ("saturatedFat", 1258, "g"), ("monounsaturatedFat", 1292, "g"),
           ("polyunsaturatedFat", 1293, "g"), ("transFat", 1257, "g"), ("cholesterol", 1253, "mg"), ("sodium", 1093, "mg"), ("potassium", 1092, "mg"),
@@ -233,7 +233,7 @@ def main():
         foods += ms; print("menustat", len(ms))
         attribution.append({"name": "MenuStat, NYC Department of Health and Mental Hygiene",
                             "detail": "DOHMH MenuStat (Historical), 2018 menu year, NYC Open Data dataset qgc5-ecnb. Modified: items without calories dropped, sizes grouped under one item, values scaled to per 100 g where the chain gave a weight.",
-                            "license": "NYC Open Data (public data set, no license stated)", "url": "https://data.cityofnewyork.us/d/qgc5-ecnb"})
+                            "license": "NYC Open Data (public data set, no license stated)", "url": "https://data.cityofnewyork.us/d/qgc5-ecnb", "year": 2018})
     # one JSON value per line: a header, then one food per line (so the app can read a row without parsing the rest)
     head = {"version": int(datetime.datetime.now().timestamp()),   # any rebuild is a new version, so the app re-indexes
              "micros": [m[0] for m in MICROS], "sources": attribution, "count": len(foods)}

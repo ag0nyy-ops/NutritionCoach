@@ -204,10 +204,54 @@ final class FoodSearchEngineTests: XCTestCase {
         XCTAssertTrue(flag.cancelled, "a stale query's request is cancelled, not left running")
     }
 
-    func test_bundleLoadsOnceAndKeepsItsAttribution() throws {
+    func test_shippedIndexIsCurrentReadOnlyAndKeepsItsAttribution() throws {
         XCTAssertGreaterThan(SearchFixture.index.count, 10_000)
-        XCTAssertEqual(try SearchFixture.index.loadBundleIfNeeded(), 0, "already at this version")
+        XCTAssertEqual(SearchFixture.index.bundleVersion, try BundledFoods.lines(SearchFixture.dataFile).header.version,
+                       "App/Resources/foods.sqlite is older than tools/data/foods.bin: BUILD_INDEX=1 swift test --filter test_buildBundledIndex")
         XCTAssertTrue(SearchFixture.index.sources.contains { $0.name.contains("USDA") && $0.license.contains("Public domain") })
         XCTAssertFalse(SearchFixture.index.sources.contains { $0.name.contains("Open Food Facts") }, "Open Food Facts data is never bundled")
+        XCTAssertEqual(SearchFixture.index.menuDataYear, 2018)
+        // the shipped file is never written: caching into it directly changes nothing, and nothing appears beside it
+        let shipped = try LocalFoodIndex(readOnly: SearchFixture.shipped.path)
+        let before = shipped.count
+        shipped.cache([food("Glorp Bar", brand: "Glorp", source: .off, id: "0012345678905")])
+        XCTAssertEqual(shipped.count, before)
+        for suffix in ["-wal", "-shm", "-journal"] { XCTAssertFalse(FileManager.default.fileExists(atPath: SearchFixture.shipped.path + suffix)) }
+    }
+
+    func test_cacheLayersOverTheShippedIndex() throws {
+        let index = try LocalFoodIndex(base: LocalFoodIndex(readOnly: SearchFixture.shipped.path))
+        let e = FoodSearchEngine(index: index)
+        let before = index.count
+        var bar = food("Glorp Bar Peanut Crunch", brand: "Glorp", kcal: 410, p: 30, c: 40, f: 14, source: .off, id: "0012345678905", barcode: "0012345678905")
+        bar.servingGrams = 60; bar.servingLabel = "1 bar (60 g)"
+        let egg = try XCTUnwrap(e.local("egg whole raw fresh").ranked.first { $0.row.kind == .srLegacy })
+        index.cache([bar, food(egg.row.name, id: String(egg.row.key.dropFirst("usda:".count)))])
+        XCTAssertEqual(index.count, before + 1, "the cached food is added; a food the shipped index has is not duplicated")
+        XCTAssertEqual(e.local("glorp peanut").ranked.first.flatMap(e.food(for:))?.servingLabel, "1 bar (60 g)")
+        XCTAssertEqual(e.local("0012345678905").barcodeHit?.name, "Glorp Bar Peanut Crunch")
+        XCTAssertEqual(index.cachedFoods().map(\.name), ["Glorp Bar Peanut Crunch"])
+        XCTAssertEqual(e.local("egg whole raw fresh").ranked.first?.row.key, FoodSearchEngine(index: SearchFixture.index).local("egg whole raw fresh").ranked.first?.row.key)
+        XCTAssertFalse(index.chains.isEmpty); XCTAssertNotNil(index.vocab["glorp"]); XCTAssertNotNil(index.vocab["chicken"])
+    }
+
+    /// Makes the index the app ships from the data file. Run after `tools/data/build_foods.py`:
+    /// `BUILD_INDEX=1 swift test --filter test_buildBundledIndex`
+    func test_buildBundledIndex() throws {
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["BUILD_INDEX"] == "1", "set BUILD_INDEX=1 to rebuild App/Resources/foods.sqlite")
+        let out = SearchFixture.shipped
+        try FileManager.default.createDirectory(at: out.deletingLastPathComponent(), withIntermediateDirectories: true)
+        for suffix in ["", "-wal", "-shm"] { try? FileManager.default.removeItem(atPath: out.path + suffix) }
+        let started = Date()
+        do {
+            let index = try LocalFoodIndex(path: out.path)
+            let n = try index.loadBundle(from: SearchFixture.dataFile)
+            try index.compact()
+            print("BUILD indexed \(n) foods in \(String(format: "%.1f", Date().timeIntervalSince(started))) s")
+        }
+        for suffix in ["-wal", "-shm"] { try? FileManager.default.removeItem(atPath: out.path + suffix) }       // SQLite can leave an empty -shm behind after leaving WAL mode
+        let size = (try FileManager.default.attributesOfItem(atPath: out.path)[.size] as? Int) ?? 0
+        print("BUILD \(out.path): \(size / 1_000_000) MB")
+        XCTAssertGreaterThan(try LocalFoodIndex(readOnly: out.path).count, 10_000)
     }
 }

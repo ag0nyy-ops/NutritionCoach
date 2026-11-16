@@ -1,13 +1,12 @@
 import XCTest
 @testable import NutritionCore
 
-/// The bundled index, loaded once for every search test.
+/// The index the app ships (`App/Resources/foods.sqlite`), opened read-only under an empty in-memory cache, as in the app. Loaded once for every search test.
 enum SearchFixture {
-    static let index: LocalFoodIndex = {
-        let i = try! LocalFoodIndex()
-        try! i.loadBundleIfNeeded()
-        return i
-    }()
+    static let repo = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+    static let dataFile = repo.appending(path: "tools/data/foods.bin")
+    static let shipped = repo.appending(path: "App/Resources/foods.sqlite")
+    static let index: LocalFoodIndex = try! LocalFoodIndex(base: LocalFoodIndex(readOnly: shipped.path))
     static let rows: [FoodRow] = index.allRows()
 }
 

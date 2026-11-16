@@ -3,7 +3,7 @@ import XCTest
 
 /// Chain-first logging from the bundled menus: chain, category, item, sizes together; items with no published weight are counted per item.
 final class RestaurantTests: XCTestCase {
-    private let index = SearchFixture.index
+    private var index: LocalFoodIndex { SearchFixture.index }
     private var engine: FoodSearchEngine { FoodSearchEngine(index: index) }
 
     func test_chainsCategoriesAndItems() throws {

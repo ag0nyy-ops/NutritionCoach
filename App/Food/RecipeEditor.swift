@@ -15,10 +15,13 @@ struct RecipeEditor: View {
     @State private var cooked = ""
     @State private var servings = "1"
     @State private var showPicker = false
-    @State private var pending: FoodCandidate?
-    @State private var editing: Ingredient?
-    @State private var gramsText = ""
+    /// The food just picked; the weight sheet opens when the picker has finished closing (see `onDismiss`).
+    @State private var picked: FoodCandidate?
+    @State private var weighing: WeightTarget?
     @State private var saved = false
+
+    /// An ingredient being given (or changed) a weight. `id` is set when an existing ingredient is edited.
+    struct WeightTarget: Identifiable { let id = UUID(); var food: FoodCandidate; var existing: UUID?; var grams: Double? }
 
     #if DEBUG
     init() {
@@ -53,34 +56,20 @@ struct RecipeEditor: View {
                 ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) }
                 ToolbarItem(placement: .confirmationAction) { Button("Save recipe", systemImage: "checkmark") { save() }.disabled(!valid).tint(.green) }
             }
-            .sheet(isPresented: $showPicker) {
-                IngredientPicker { food in pending = food; gramsText = ""; showPicker = false }
+            // the weight is typed in a sheet, not an alert: a sheet is a real screen (decimal pad, focus, VoiceOver) and an alert is a popup
+            .sheet(isPresented: $showPicker, onDismiss: {
+                if let food = picked { picked = nil; weighing = WeightTarget(food: food, existing: nil, grams: nil) }
+            }) {
+                IngredientPicker { food in picked = food; showPicker = false }
             }
-            .alert("Ingredient weight", isPresented: pendingBinding) { pendingAlert } message: { Text("Grams of \(pending?.name ?? "this ingredient"), as weighed before cooking.") }
-            .alert("Ingredient weight", isPresented: editingBinding) { editingAlert }
+            .sheet(item: $weighing) { target in
+                IngredientWeightSheet(target: target) { grams in
+                    if let id = target.existing, let i = ingredients.firstIndex(where: { $0.id == id }) { ingredients[i].grams = grams }
+                    else { ingredients.append(Ingredient(food: target.food, grams: grams)) }
+                }
+            }
             .sensoryFeedback(.success, trigger: saved)
         }
-    }
-
-    private var pendingBinding: Binding<Bool> { Binding(get: { pending != nil }, set: { if !$0 { pending = nil } }) }
-    private var editingBinding: Binding<Bool> { Binding(get: { editing != nil }, set: { if !$0 { editing = nil } }) }
-
-    @ViewBuilder private var pendingAlert: some View {
-        TextField("grams", text: $gramsText).keyboardType(.decimalPad)
-        Button("Add") {
-            if let f = pending, let g = parseNumber(gramsText), g > 0 { ingredients.append(Ingredient(food: f, grams: g)) }
-            pending = nil
-        }
-        Button("Cancel", role: .cancel) { pending = nil }
-    }
-
-    @ViewBuilder private var editingAlert: some View {
-        TextField("grams", text: $gramsText).keyboardType(.decimalPad)
-        Button("Save") {
-            if let e = editing, let g = parseNumber(gramsText), g > 0, let i = ingredients.firstIndex(where: { $0.id == e.id }) { ingredients[i].grams = g }
-            editing = nil
-        }
-        Button("Cancel", role: .cancel) { editing = nil }
     }
 
     private var ingredientsSection: some View {
@@ -96,7 +85,7 @@ struct RecipeEditor: View {
 
     private func ingredientRow(_ i: Ingredient) -> some View {
         let kcal = NumFmt.grouped(i.food.per100g.forGrams(i.grams).kcal)
-        return Button { editing = i; gramsText = NumFmt.amount(i.grams) } label: {
+        return Button { weighing = WeightTarget(food: i.food, existing: i.id, grams: i.grams) } label: {
             HStack {
                 VStack(alignment: .leading, spacing: 1) {
                     Text(i.food.name).lineLimit(1)
@@ -159,6 +148,47 @@ struct RecipeEditor: View {
         context.insert(r)
         FoodRepository.saveRecipe(r, context: context)
         saved.toggle(); dismiss()
+    }
+}
+
+/// The weight of one ingredient, as weighed before cooking. A small sheet with the decimal pad up.
+private struct IngredientWeightSheet: View {
+    let target: RecipeEditor.WeightTarget
+    let onSave: (Double) -> Void
+    @Environment(\.dismiss) private var dismiss
+    @State private var text: String
+    @FocusState private var focused: Bool
+
+    init(target: RecipeEditor.WeightTarget, onSave: @escaping (Double) -> Void) {
+        self.target = target; self.onSave = onSave
+        _text = State(initialValue: target.grams.map { NumFmt.amount($0) } ?? "")
+    }
+
+    private var grams: Double? { parseNumber(text).flatMap { $0 > 0 ? $0 : nil } }
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section {
+                    LabeledContent("Weight") {
+                        HStack(spacing: 4) {
+                            TextField("0", text: $text).keyboardType(.decimalPad).multilineTextAlignment(.trailing).focused($focused)
+                                .accessibilityLabel("Weight in grams").accessibilityIdentifier("ingredient-grams")
+                            Text("g").foregroundStyle(.secondary)
+                        }
+                    }
+                } header: { Text(target.food.name).textCase(nil) } footer: { Text("Grams as weighed before cooking.") }
+            }
+            .navigationTitle(target.existing == nil ? "Ingredient Weight" : "Edit Weight").navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button(target.existing == nil ? "Add" : "Save", systemImage: "checkmark") { if let g = grams { onSave(g); dismiss() } }.disabled(grams == nil)
+                }
+            }
+            .onAppear { focused = true }
+        }
+        .presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
     }
 }
 

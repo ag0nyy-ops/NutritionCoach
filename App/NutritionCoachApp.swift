@@ -49,7 +49,7 @@ struct RootView: View {
             // search bubble nor a field, so the field itself could not be found; this form shows it everywhere.
             Tab("Search", systemImage: "magnifyingglass", value: AppTab.search) { GlobalSearchView() }
         }
-        .tint(.green)
+        .tint(.actionGreen)
         .sensoryFeedback(.selection, trigger: router.tab)
         .environment(router)
         .sheet(isPresented: $router.showAddFood) { AddFoodView().environment(router) }

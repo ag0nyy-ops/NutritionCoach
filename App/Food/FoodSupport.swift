@@ -50,7 +50,7 @@ extension View {
     }
 
     /// The ONE prominent button in the app's toolbars: Food's "Log +", the screen whose job is logging. Every other toolbar button, "+" included, is neutral glass (`.tint(.primary)`), so toolbars group and read the same on every screen.
-    func primaryToolbarAction() -> some View { buttonStyle(.glassProminent).tint(.green) }
+    func primaryToolbarAction() -> some View { buttonStyle(.glassProminent).tint(.actionGreen) }
 
     /// The rounded card used all over the food screens.
     func foodCard(padding: CGFloat = 16, fillHeight: Bool = false) -> some View {

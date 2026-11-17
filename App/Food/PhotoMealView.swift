@@ -113,10 +113,10 @@ struct PhotoMealView: View {
             VStack(spacing: 10) {
                 if UIImagePickerController.isSourceTypeAvailable(.camera) {
                     Button { showCamera = true } label: { Label("Take Photo", systemImage: "camera.fill").frame(maxWidth: .infinity) }
-                        .buttonStyle(.glassProminent).tint(.pink).controlSize(.large)
+                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
                 }
                 PhotosPicker(selection: $picked, matching: .images) { Label("Choose Photo", systemImage: "photo").frame(maxWidth: .infinity) }
-                    .buttonStyle(.glass).controlSize(.large)
+                    .buttonStyle(.bordered).controlSize(.large)
                 if state != .ready { fallbackButtons }
             }
             .padding(.top, 8)
@@ -144,7 +144,7 @@ struct PhotoMealView: View {
                     .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
             Button("Cancel", role: .cancel) { stop(); phase = .failed(title: "Cancelled", detail: "Nothing was logged.") }
-                .buttonStyle(.glass).controlSize(.large)
+                .buttonStyle(.bordered).controlSize(.large)
         }
     }
 
@@ -156,10 +156,10 @@ struct PhotoMealView: View {
             VStack(spacing: 10) {
                 if lastImage != nil {
                     Button { if let i = lastImage { Task { await process(i) } } } label: { Label("Try Again", systemImage: "arrow.clockwise").frame(maxWidth: .infinity) }
-                        .buttonStyle(.glassProminent).tint(.pink).controlSize(.large)
+                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
                 } else {
                     Button { phase = .idle } label: { Label("Choose Another Photo", systemImage: "photo").frame(maxWidth: .infinity) }
-                        .buttonStyle(.glassProminent).tint(.pink).controlSize(.large)
+                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
                 }
                 fallbackButtons
             }
@@ -170,9 +170,9 @@ struct PhotoMealView: View {
     private var fallbackButtons: some View {
         Group {
             Button { stop(); onFallback(.describe) } label: { Label("Describe It Instead", systemImage: "text.bubble").frame(maxWidth: .infinity) }
-                .buttonStyle(.glass).controlSize(.large)
+                .buttonStyle(.bordered).controlSize(.large)
             Button { stop(); onFallback(.manual) } label: { Label("Log Manually", systemImage: "square.and.pencil").frame(maxWidth: .infinity) }
-                .buttonStyle(.glass).controlSize(.large)
+                .buttonStyle(.bordered).controlSize(.large)
         }
     }
 

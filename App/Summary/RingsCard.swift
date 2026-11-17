@@ -71,7 +71,7 @@ struct RingsCard: View {
         VStack(alignment: .leading, spacing: 8) {
             Text("Nothing logged yet").font(.headline)
             Text("Log a meal and the rings fill in. Targets appear once your plan is set.").font(.footnote).foregroundStyle(.secondary)
-            if let onLog { Button("Log Food", action: onLog).buttonStyle(.glassProminent).tint(.actionGreen).controlSize(.regular).padding(.top, 2) }
+            if let onLog { Button("Log Food", action: onLog).buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.regular).padding(.top, 2) }
         }
     }
 

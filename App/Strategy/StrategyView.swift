@@ -142,7 +142,7 @@ struct StrategyView: View {
             } description: {
                 Text("Choose a goal and a weekly rate. Calories follow from your expenditure.")
             } actions: {
-                Button("Get Started") { showGoal = true }.buttonStyle(.glassProminent).tint(.green)
+                Button("Get Started") { showGoal = true }.buttonStyle(.borderedProminent).tint(.actionGreen)
             }
             .listRowBackground(Color.clear)
         }
@@ -161,7 +161,7 @@ struct StrategyView: View {
                         Text("\(Int((frac * 100).rounded()))%").font(.system(.largeTitle, weight: .semibold))
                         Text("to \(Fmt.weight(g.goalKg, unit)) \(unit.rawValue)").foregroundStyle(.secondary)
                     }
-                    ProgressView(value: frac).tint(.green)
+                    ProgressView(value: frac).tint(.actionGreen)
                     HStack { Text("Start \(Fmt.weight(g.startKg, unit))"); Spacer(); Text("Now \(Fmt.weight(w, unit))"); Spacer(); Text("Goal \(Fmt.weight(g.goalKg, unit))") }
                         .font(.footnote).foregroundStyle(.secondary)
                 }
@@ -229,7 +229,7 @@ struct StrategyView: View {
     private func checkInInline(_ c: CheckIn, _ p: CheckInProposal, _ st: StrategyState) -> some View {
         let title = p.action == .adjust ? "Accept" : p.action == .keep ? "Keep Current" : "Return to \(NumFmt.grouped(p.newKcal)) kcal"
         let answer = Button { answeredHere = true; if p.action == .keep { keep(c) } else { accept(c, p, st) } } label: { Text(title).font(.headline).frame(maxWidth: .infinity) }
-            .buttonStyle(.glassProminent).tint(p.action == .adjust ? Color.actionGreen : p.action == .keep ? Color.gray : Color.actionOrange)
+            .buttonStyle(.borderedProminent).tint(p.action == .adjust ? Color.actionGreen : p.action == .keep ? Color.gray : Color.actionOrange)
             .accessibilityIdentifier("checkin-inline-answer")
         let tweak = Button { answeredHere = true; showTweak = true } label: { Text("Tweak…").frame(maxWidth: .infinity) }
             .buttonStyle(.bordered).tint(.primary).accessibilityIdentifier("checkin-inline-tweak")
@@ -247,7 +247,7 @@ struct StrategyView: View {
     /// The one prominent action of the check-in.
     private func primaryAction(_ title: String, tint: Color, action: @escaping () -> Void) -> some View {
         Button(action: action) { Text(title).font(.headline).frame(maxWidth: .infinity, minHeight: 44) }
-            .buttonStyle(.glassProminent).tint(tint).controlSize(.large)
+            .buttonStyle(.borderedProminent).tint(tint).controlSize(.large)
     }
 
     /// "Keep" and "Tweak…" as real bordered buttons (not bare green words in a list), side by side, stacked at large text sizes.
@@ -586,7 +586,7 @@ struct StrategyView: View {
                     LabeledContent("Rate", value: "\(paceWord(p.kind, kgPerWeek: unit.toKg(rate), st)) · \(p.kind == .lose ? "−" : "+")\(rate.formatted(.number.precision(.fractionLength(1)))) \(unit.rawValue)/wk")
                     Slider(value: $rate, in: 0.1...upper, step: 0.1) { Text("Rate") } minimumValueLabel: { Text("Gentle").font(.caption2) } maximumValueLabel: { Text("Fast").font(.caption2) }
                         onEditingChanged: { editing in if !editing { commitRate(st) } }
-                        .tint(.green)
+                        .tint(.actionGreen)
                     Text("Safe range for you: 0.1 to \(upper.formatted(.number.precision(.fractionLength(1)))) \(unit.rawValue) a week.\(arrivalText(st, kgPerWeek: unit.toKg(rate)))").font(.footnote).foregroundStyle(.secondary)
                     rateNote(st)
                 }
@@ -632,7 +632,7 @@ struct StrategyView: View {
                     Button("Apply \(NumFmt.grouped(o.kcal)) kcal now") {
                         let m = MacroSplit.compute(kcal: o.kcal, weightKg: w, settings: st.macros)
                         TargetWriter.write(kcal: o.kcal, macros: m, source: "plan", effectiveFrom: .now, context: context)
-                    }.font(.footnote.weight(.semibold)).tint(.green)
+                    }.font(.footnote.weight(.semibold)).tint(.actionGreen)
                     Text("Check-ins move calories toward this by at most 150 a week; Apply jumps there now.").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
             }
@@ -760,7 +760,7 @@ struct TweakTargetsSheet: View {
                     Button("Save", systemImage: "checkmark") {
                         guard let k = parseNumber(kcal), k > 0 else { return }
                         onSave(k, MacroTargets(protein: parseNumber(protein) ?? 0, carbs: parseNumber(carbs) ?? 0, fat: parseNumber(fat) ?? 0)); dismiss()
-                    }.tint(.green)
+                    }.tint(.actionGreen)
                 }
             }
             .onChange(of: kcal) { _, v in

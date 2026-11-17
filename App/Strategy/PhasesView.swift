@@ -47,7 +47,7 @@ struct PhasesView: View {
                     } description: {
                         Text("Chain a cut, a maintenance break and a lean bulk. Targets switch when each phase starts.")
                     } actions: {
-                        Button("Add a Phase") { adding = true }.buttonStyle(.glassProminent).tint(.green)
+                        Button("Add a Phase") { adding = true }.buttonStyle(.borderedProminent).tint(.actionGreen)
                     }
                     .listRowBackground(Color.clear)
                 }
@@ -191,7 +191,7 @@ struct PhaseEditor: View {
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) }
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("Save", systemImage: "checkmark") { var p = built; if let id = phase?.id { p.id = id }; onSave(p); dismiss() }.tint(.green).disabled(!issues.isEmpty)
+                    Button("Save", systemImage: "checkmark") { var p = built; if let id = phase?.id { p.id = id }; onSave(p); dismiss() }.tint(.actionGreen).disabled(!issues.isEmpty)
                 }
             }
             .onAppear(perform: load)

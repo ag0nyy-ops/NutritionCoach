@@ -431,13 +431,13 @@ struct ScannerView: View {
         VStack(alignment: .leading, spacing: 10) {
             if model.panelFound {
                 Label("Reading the label", systemImage: "text.viewfinder").font(.headline)
-                ProgressView(value: model.progress).tint(.green)
+                ProgressView(value: model.progress).tint(.actionGreen)
                 Text("Hold steady. It's accepted once several frames agree.").font(.footnote).foregroundStyle(.secondary)
             } else {
                 Text(mode == .barcode ? "Point at a barcode or the Nutrition Facts" : "Point at the Nutrition Facts panel").font(.headline)
                 Text("Barcodes and labels are read live, nothing to capture.").font(.footnote).foregroundStyle(.secondary)
                 manualEntry
-                if !cameraOK { PhotosPicker(selection: $photo, matching: .images) { Text("Choose Label Photo").frame(maxWidth: .infinity) }.buttonStyle(.glass).controlSize(.large) }
+                if !cameraOK { PhotosPicker(selection: $photo, matching: .images) { Text("Choose Label Photo").frame(maxWidth: .infinity) }.buttonStyle(.bordered).controlSize(.large) }
             }
         }
     }
@@ -446,7 +446,7 @@ struct ScannerView: View {
         HStack {
             TextField("Or type the barcode", text: $manualCode).keyboardType(.numberPad)
                 .padding(.horizontal, 14).frame(minHeight: 44).background(Color(.tertiarySystemFill), in: Capsule())
-            Button("Look Up") { found(manualCode) }.buttonStyle(.glassProminent).tint(.actionGreen).disabled(manualCode.count < 6)
+            Button("Look Up") { found(manualCode) }.buttonStyle(.borderedProminent).tint(.actionGreen).disabled(manualCode.count < 6)
         }
     }
 
@@ -468,9 +468,9 @@ struct ScannerView: View {
                 }
                 HStack(spacing: 10) {
                     Button("Adjust") { detail = FoodDetailTarget(candidate: f, meal: meal, day: day, fromSearch: true) }
-                        .buttonStyle(.glass).controlSize(.large).frame(maxWidth: .infinity)
+                        .buttonStyle(.bordered).controlSize(.large).frame(maxWidth: .infinity)
                     Button { addFound(f) } label: { Text("Add to \(meal.name)").frame(maxWidth: .infinity) }
-                        .buttonStyle(.glassProminent).tint(.actionGreen).controlSize(.large)
+                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
                 }
             }
         }
@@ -481,8 +481,8 @@ struct ScannerView: View {
             Label("Scan the label", systemImage: "text.viewfinder").font(.headline)
             Text("\(code) couldn't be looked up (not in the food databases, or you're offline). Hold the Nutrition Facts panel in view and it's saved under this barcode, so it works offline next time.")
                 .font(.subheadline).foregroundStyle(.secondary)
-            if model.panelFound { ProgressView(value: model.progress).tint(.green) }
-            Button("Scan Another Barcode") { phase = .scanning; model.barcodeForLabel = "" }.buttonStyle(.glass).controlSize(.large).frame(maxWidth: .infinity)
+            if model.panelFound { ProgressView(value: model.progress).tint(.actionGreen) }
+            Button("Scan Another Barcode") { phase = .scanning; model.barcodeForLabel = "" }.buttonStyle(.bordered).controlSize(.large).frame(maxWidth: .infinity)
         }
     }
 

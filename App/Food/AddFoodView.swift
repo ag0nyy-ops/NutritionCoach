@@ -54,7 +54,7 @@ struct AddFoodView: View {
                 ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { router.showAddFood = false }.tint(.primary) }
                 ToolbarItem(placement: .topBarTrailing) {
                     if router.addedCount > 0 {
-                        Button("Done") { router.addedCount = 0; added = [:]; router.showAddFood = false }.buttonStyle(.glassProminent).tint(.green)
+                        Button("Done") { router.addedCount = 0; added = [:]; router.showAddFood = false }.buttonStyle(.glassProminent).tint(.actionGreen)
                     } else {
                         Menu {
                             Button("New Food", systemImage: "fork.knife") { sheet = .newFood }
@@ -110,7 +110,7 @@ struct AddFoodView: View {
             }
             #endif
         }
-        .tint(.green)
+        .tint(.actionGreen)
         .presentationDetents([.large])
     }
 

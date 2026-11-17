@@ -153,7 +153,7 @@ struct FoodDetailView: View {
                 Button(action: save) {
                     Text(isEdit ? "Save" : "Add to \(meal.name)").frame(maxWidth: .infinity)
                 }
-                .buttonStyle(.glassProminent).tint(.actionGreen).controlSize(.extraLarge)
+                .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.extraLarge)
                 .disabled(amount <= 0)
                 .padding(.horizontal, 16).padding(.bottom, 8)
             }

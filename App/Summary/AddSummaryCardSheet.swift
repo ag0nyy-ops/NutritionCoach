@@ -32,6 +32,6 @@ struct AddSummaryCardSheet: View {
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } }
         }
         .presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
-        .tint(.green)
+        .tint(.actionGreen)
     }
 }

@@ -176,7 +176,7 @@ struct ExpenditureScreen: View {
             } description: {
                 Text("Add your height, age and sex. After 14 complete days of logging and weigh-ins, this uses your own data.")
             } actions: {
-                Button("Set Up Profile") { showSettings = true }.buttonStyle(.glassProminent).tint(.orange)
+                Button("Set Up Profile") { showSettings = true }.buttonStyle(.borderedProminent).tint(.actionGreen)
             }
             .listRowBackground(Color.clear)
         }

@@ -179,7 +179,7 @@ private struct DayLog: View {
                     Button("Edit", systemImage: "pencil") { openEntry(e) }.tint(.blue)
                 }
                 .swipeActions(edge: .leading) {
-                    Button("Log Again", systemImage: "plus.circle") { FoodRepository.copy([e], to: day, meal: meal, context: context) }.tint(.green)
+                    Button("Log Again", systemImage: "plus.circle") { FoodRepository.copy([e], to: day, meal: meal, context: context) }.tint(.actionGreen)
                 }
                 .contextMenu {
                     Button("Edit", systemImage: "pencil") { openEntry(e) }

@@ -146,7 +146,7 @@ struct DescribeView: View {
                 Button(action: addAll) {
                     Text(included.isEmpty ? "Add to \(meal.name)" : "Add \(included.count) \(included.count == 1 ? "Item" : "Items") to \(meal.name)").font(.headline).frame(maxWidth: .infinity)
                 }
-                .buttonStyle(.glassProminent).tint(.actionGreen).controlSize(.extraLarge).disabled(included.isEmpty)
+                .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.extraLarge).disabled(included.isEmpty)
                 .padding(.horizontal, 16).padding(.bottom, 8)
             }
             .task(id: text) { if !isPhoto { await analyze() } }

@@ -69,7 +69,7 @@ struct RestaurantsView: View {
                 index = engine.index; chains = (engine.index?.chains ?? []).sorted { $0.localizedCaseInsensitiveCompare($1) == .orderedAscending }; loaded = true
             }
         }
-        .tint(.green)
+        .tint(.actionGreen)
     }
 
     // MARK: a place: its menu categories and your own items there

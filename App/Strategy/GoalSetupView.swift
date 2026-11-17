@@ -108,7 +108,7 @@ struct GoalSetupView: View {
                 VStack(spacing: 6) {
                     if !canAdvance, !blockedReason(forStep: step).isEmpty { Text(blockedReason(forStep: step)).font(.footnote).foregroundStyle(.orange) }
                     Button { if step < 2 { focus = nil; step += 1 } else { save() } } label: { Text(step < 2 ? "Continue" : "Start Plan").frame(maxWidth: .infinity) }
-                        .buttonStyle(.glassProminent).tint(.green).controlSize(.large).disabled(!canAdvance)
+                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large).disabled(!canAdvance)
                     Text("Step \(step + 1) of 3").font(.caption).foregroundStyle(.secondary)
                 }
                 .padding(.horizontal).padding(.bottom, 8)
@@ -177,7 +177,7 @@ struct GoalSetupView: View {
         let capped = unit.toKg(rate) > maxKg + 1e-9
         VStack(alignment: .leading, spacing: 6) {
             LabeledContent("Rate", value: "\(kind == .lose ? "−" : "+")\(rate.formatted(.number.precision(.fractionLength(1)))) \(unit.rawValue)/wk")
-            Slider(value: $rate, in: 0.1...upper, step: 0.1).tint(.green)
+            Slider(value: $rate, in: 0.1...upper, step: 0.1).tint(.actionGreen)
             if let w = currentKg {
                 let pct = unit.toKg(rate) / w * 100
                 let kcal = Int(StrategyLimits.offsetKcal(rateKgPerWeek: unit.toKg(rate)).rounded())

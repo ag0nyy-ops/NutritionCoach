@@ -39,7 +39,7 @@ struct DietSetupView: View {
             }
         }
         .interactiveDismissDisabled(false)
-        .tint(.green)
+        .tint(.actionGreen)
     }
 
     private var progress: some View {
@@ -161,13 +161,13 @@ struct DietSetupView: View {
 
     private var bottomBar: some View {
         HStack(spacing: 12) {
-            if step > 0 { Button("Back") { withAnimation(.smooth) { step -= 1 } }.buttonStyle(.glass).controlSize(.large) }
+            if step > 0 { Button("Back") { withAnimation(.smooth) { step -= 1 } }.buttonStyle(.bordered).controlSize(.large) }
             if step < questions {
                 Button { withAnimation(.smooth) { step += 1 } } label: { Text(step == questions - 1 ? "See My Split" : "Next").frame(maxWidth: .infinity) }
-                    .buttonStyle(.glassProminent).tint(.actionGreen).controlSize(.large)
+                    .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
             } else {
                 Button { onDone(answers); dismiss() } label: { Text("Save").frame(maxWidth: .infinity) }
-                    .buttonStyle(.glassProminent).tint(.actionGreen).controlSize(.large)
+                    .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
             }
         }
         .padding(.horizontal, 20).padding(.vertical, 12)

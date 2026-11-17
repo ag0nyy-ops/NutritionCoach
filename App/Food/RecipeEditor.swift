@@ -54,7 +54,7 @@ struct RecipeEditor: View {
             .navigationTitle("New Recipe").navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) }
-                ToolbarItem(placement: .confirmationAction) { Button("Save recipe", systemImage: "checkmark") { save() }.disabled(!valid).tint(.green) }
+                ToolbarItem(placement: .confirmationAction) { Button("Save recipe", systemImage: "checkmark") { save() }.disabled(!valid).tint(.actionGreen) }
             }
             // the weight is typed in a sheet, not an alert: a sheet is a real screen (decimal pad, focus, VoiceOver) and an alert is a popup
             .sheet(isPresented: $showPicker, onDismiss: {

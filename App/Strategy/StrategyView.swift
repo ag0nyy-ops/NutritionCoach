@@ -24,6 +24,10 @@ struct StrategyView: View {
     /// This week's check-in was answered from the Plan screen in this visit: keep its Undo in sight.
     @State private var answeredHere = false
     @State private var showSettings = false
+    /// A goal type picked on the first screen that still needs a goal weight (Lose or Gain from a goal with none on that side of your weight).
+    @State private var pendingKind: GoalKind?
+    @State private var goalWeightText = ""
+    @FocusState private var goalWeightFocused: Bool
     @State private var showDietSetup = false
     @State private var macrosVersion = 0          // the macro rules live in UserDefaults, which the view doesn't observe: bump this to re-read them
     @State private var rate = 1.0
@@ -36,7 +40,7 @@ struct StrategyView: View {
     /// Anything that changes the slider's number or the estimate: the unit and the plan (goal rate, active phase) are part of it,
     /// so the slider is rebuilt from the stored kg rate instead of keeping a number typed in the old unit.
     private var key: String {
-        "\(entries.count)-\(weights.count)-\(statuses.filter(\.isComplete).count)-\(targets.count)-\(goals.first?.rateKgPerWeek ?? 0)-\(TrendSettings.unit.rawValue)-\(PhasePlan.active(phases, on: .now)?.id.uuidString ?? "")"
+        "\(entries.count)-\(weights.count)-\(statuses.filter(\.isComplete).count)-\(targets.count)-\(goals.first?.rateKgPerWeek ?? 0)-\(goals.first?.kind.rawValue ?? "")-\(TrendSettings.unit.rawValue)-\(PhasePlan.active(phases, on: .now)?.id.uuidString ?? "")"
     }
     private var latestDay: Date { StrategyStore.latestCheckInDay(today: .now) }
     private var thisWeek: CheckIn? { checkIns.first { $0.date >= latestDay } }
@@ -63,7 +67,7 @@ struct StrategyView: View {
                         }
                         NavigationLink(value: StrategyRoute.advanced) { Text("Advanced") }
                     } footer: {
-                        Text("Advanced has diet phases, the macro split, the calorie schedule and the safety limits.")
+                        Text("Calories follow a changed goal or rate at your next check-in. Advanced has diet phases, the macro split, the calorie schedule and the safety limits.")
                     }
                     .id("program")
                 }
@@ -392,17 +396,72 @@ struct StrategyView: View {
         .foregroundStyle(.primary)
     }
 
-    /// Lose / Maintain / Gain. Picking another one opens the goal sheet on that choice (it needs a goal weight and shows the new target before saving).
+    /// Lose / Maintain / Gain. A segmented control changes the goal in place. Maintain needs nothing more; Lose or Gain keep the goal weight you
+    /// already have when it is on the right side of your weight, otherwise a goal weight is asked for right here. Only the goal changes: calories
+    /// follow at the next check-in, with the usual step limits, exactly as when the rate slider moves.
     private func goalRow(_ st: StrategyState) -> some View {
         let current = goals.first?.kind ?? .maintain
+        let shown = pendingKind ?? current
         return VStack(alignment: .leading, spacing: 8) {
-            Picker("Goal", selection: Binding(get: { current }, set: { k in if k != current || goals.isEmpty { goalPick = k; showGoal = true } })) {
+            Picker("Goal", selection: Binding(get: { shown }, set: { selectGoal($0, st) })) {
                 Text("Lose").tag(GoalKind.lose); Text("Maintain").tag(GoalKind.maintain); Text("Gain").tag(GoalKind.gain)
             }
             .pickerStyle(.segmented)
-            Text(goalCaption(st)).font(.footnote).foregroundStyle(.secondary)
+            if let k = pendingKind, let w = st.weightKg {
+                let valid = goalWeightValid(k, w)
+                LabeledContent("Goal Weight") {
+                    HStack(spacing: 4) {
+                        TextField("0.0", text: $goalWeightText).keyboardType(.decimalPad).multilineTextAlignment(.trailing).focused($goalWeightFocused)
+                            .accessibilityLabel("Goal weight").accessibilityIdentifier("goal-weight-field")
+                        Text(unit.rawValue).foregroundStyle(.secondary)
+                    }
+                }
+                Text(valid || goalWeightText.isEmpty ? "Your trend weight is \(Fmt.weight(w, unit)) \(unit.rawValue)." : "A goal to \(k == .lose ? "lose" : "gain") must be \(k == .lose ? "below" : "above") \(Fmt.weight(w, unit)) \(unit.rawValue).")
+                    .font(.footnote).foregroundStyle(valid || goalWeightText.isEmpty ? Color.secondary : Color.orange)
+                Button("Switch to \(k.rawValue.capitalized)") { commitPendingGoal(k, w) }
+                    .buttonStyle(.borderedProminent).tint(.actionGreen).disabled(!valid)
+            } else {
+                Text(goalCaption(st)).font(.footnote).foregroundStyle(.secondary)
+            }
         }
         .accessibilityElement(children: .contain)
+    }
+
+    private func goalWeightValid(_ k: GoalKind, _ weightKg: Double) -> Bool {
+        guard let g = parseNumber(goalWeightText).map({ unit.toKg($0) }), (20...400).contains(g) else { return false }
+        return k == .lose ? g < weightKg : g > weightKg
+    }
+
+    private func selectGoal(_ k: GoalKind, _ st: StrategyState) {
+        let current = goals.first?.kind ?? .maintain
+        guard k != current || pendingKind != nil else { return }
+        if k == current { pendingKind = nil; goalWeightFocused = false; return }              // back to what it was: nothing to change
+        guard let w = st.weightKg else { goalPick = k; showGoal = true; return }              // no weight yet: the setup sheet asks for it
+        if k == .maintain { applyGoal(.maintain, goalKg: w, weightKg: w); return }
+        if let g = goals.first, g.kind != .maintain, (k == .lose ? g.goalKg < w : g.goalKg > w), (20...400).contains(g.goalKg) {
+            applyGoal(k, goalKg: g.goalKg, weightKg: w); return                               // the goal weight you already had still makes sense
+        }
+        goalWeightText = ""; pendingKind = k; goalWeightFocused = true
+    }
+
+    private func commitPendingGoal(_ k: GoalKind, _ w: Double) {
+        guard let g = parseNumber(goalWeightText).map({ unit.toKg($0) }), goalWeightValid(k, w) else { return }
+        goalWeightFocused = false
+        applyGoal(k, goalKg: g, weightKg: w)
+    }
+
+    /// Writes the goal: a new start (today's trend weight), the goal weight, and a rate that keeps the one you had (or the gentle ~0.5% a week
+    /// the setup flow proposes), under the same weekly cap the slider uses.
+    private func applyGoal(_ k: GoalKind, goalKg: Double, weightKg w: Double) {
+        let had = abs(goals.first?.rateKgPerWeek ?? 0)
+        let wanted = had > 0 ? had : unit.toKg((unit.fromKg(min(0.45, w * 0.005)) * 10).rounded() / 10)
+        let capped = min(wanted, StrategyLimits.maxRateKgPerWeek(for: k, weightKg: w))
+        let signed = k == .maintain ? 0 : (k == .lose ? -1 : 1) * max(unit.toKg(0.1), capped)
+        if let g = goals.first { g.kind = k; g.startKg = w; g.goalKg = goalKg; g.rateKgPerWeek = signed; g.isActive = true }
+        else { context.insert(Goal(kind: k, startKg: w, goalKg: goalKg, rateKgPerWeek: signed)) }
+        try? context.save()
+        pendingKind = nil; goalWeightText = ""
+        loadRate()
     }
 
     private func goalCaption(_ st: StrategyState) -> String {

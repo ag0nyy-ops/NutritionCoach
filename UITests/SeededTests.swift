@@ -39,6 +39,34 @@ final class SeededTests: AppTestCase {
         XCTAssertTrue(waitForTargetCalories("2,500"))
     }
 
+    func testGoalSegmentChangesTheGoalInPlaceWithoutASheet() {
+        launch(seeds + ["-startTab", "plan"])
+        wait(app.navigationBars["Plan"], 15)
+        XCTAssertTrue(wait(any("of the way from 196.0 to 168.0 lb"), 15).exists, "the seeded goal is Lose to 168")
+        app.buttons["Maintain"].tap()
+        XCTAssertTrue(wait(any("Holding your weight"), 8).exists, "Maintain applies at once")
+        XCTAssertTrue(app.navigationBars["Plan"].exists, "and without a sheet")
+        XCTAssertFalse(app.navigationBars["About You"].exists || app.navigationBars["Your Goal"].exists)
+        app.buttons["Lose"].tap()
+        let field = wait(app.textFields["goal-weight-field"], 8, "Lose needs a goal weight, asked for right there")
+        XCTAssertTrue(app.navigationBars["Plan"].exists)
+        field.typeText("190")
+        XCTAssertTrue(wait(any("must be below"), 5).exists, "a goal above your weight is refused with a reason")
+        XCTAssertFalse(app.buttons["Switch to Lose"].isEnabled)
+        for _ in 0..<3 { field.typeText(XCUIKeyboardKey.delete.rawValue) }
+        field.typeText("170")
+        app.buttons["Switch to Lose"].tap()
+        XCTAssertTrue(wait(any("170.0 lb"), 8, "the new goal weight shows in the goal caption").exists)
+        XCTAssertFalse(app.textFields["goal-weight-field"].exists)
+        // picking Gain asks again; going back to the current segment cancels without changing anything
+        app.buttons["Gain"].tap()
+        wait(app.textFields["goal-weight-field"], 8)
+        app.buttons["Lose"].tap()
+        XCTAssertFalse(app.textFields["goal-weight-field"].exists)
+        XCTAssertTrue(any("170.0 lb").exists, "still the Lose goal")
+        shot("plan-goal-inline")
+    }
+
     func testPlanFirstScreenIsSixRowsAndAdvancedHoldsTheRest() {
         launch(seeds + ["-startTab", "plan"])
         wait(app.navigationBars["Plan"], 15)

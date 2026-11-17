@@ -25,7 +25,8 @@ public struct ParsedLabel: Sendable, Equatable {
 /// Turns OCR text from a "Nutrition Facts" panel into numbers. Pure: Vision does the reading elsewhere.
 public enum LabelParser {
     public static func parse(lines rawLines: [String]) -> ParsedLabel {
-        let lines = rawLines.map { $0.lowercased().replacingOccurrences(of: ",", with: ".").trimmingCharacters(in: .whitespaces) }
+        // "1,200 mg" is a thousands comma (dropped); "10,8 g" is a decimal comma
+        let lines = rawLines.map { $0.lowercased().replacingOccurrences(of: #"(?<=\d),(?=\d{3}(?!\d))"#, with: "", options: .regularExpression).replacingOccurrences(of: ",", with: ".").trimmingCharacters(in: .whitespaces) }
         var out = ParsedLabel()
 
         // first number after `key` on its line, else the first number on the next line. `unit` lets us skip "%DV" columns.

@@ -172,7 +172,10 @@ extension LogEntry {
     /// An amount typed in front of the food: "2 eggs", "6 oz chicken breast".
     var quantity: QuantityQuery? { QuantityQuery.parse(query) }
     /// The typed amount against this food's serving; nil when there is none or it can't apply (a cup of something with no cup weight).
-    func applied(_ c: FoodCandidate) -> AppliedQuantity? { quantity.flatMap { ServingResolver.apply($0, to: c.resolvedServing) } }
+    func applied(_ c: FoodCandidate) -> AppliedQuantity? {
+        // a menu item with no published weight is counted, never weighed: "6 oz big mac" must not become 1.7 Big Macs
+        quantity.flatMap { ServingResolver.apply($0, to: c.resolvedServing) }.flatMap { c.isWeightless && $0.unit != .servings ? nil : $0 }
+    }
     /// A barcode typed or pasted into the search.
     var barcodeHit: FoodCandidate? { results?.barcodeHit }
 

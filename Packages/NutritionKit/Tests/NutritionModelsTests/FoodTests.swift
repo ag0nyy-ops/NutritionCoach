@@ -115,6 +115,23 @@ final class FoodAPITests: XCTestCase {
         withExtendedLifetime(c) {}
     }
 
+    func test_twoDatabaseFoodsWithOneNameStayTwoLibraryFoods() throws {
+        let c = try container(), ctx = c.mainContext
+        // the Big Mac as USDA weighed it and as McDonald's publishes it (per item, no weight)
+        let lab = FoodCandidate(name: "Big Mac", brand: "McDonald's", externalID: "170720", source: .usda, per100g: Nutrition(kcal: 257, protein: 11.8, carbs: 20.1, fat: 15), servingGrams: 219, servingLabel: "1 item (219 g)")
+        let menu = FoodCandidate(name: "Big Mac", brand: "McDonald's", externalID: "ms180", source: .restaurant, per100g: Nutrition(kcal: 540, protein: 25, carbs: 46, fat: 28), servingGrams: 100, servingLabel: "1 burger")
+        let a = FoodRepository.upsert(lab, context: ctx), b = FoodRepository.upsert(menu, context: ctx)
+        XCTAssertFalse(a === b, "logging the menu item must not reuse the lab item's numbers")
+        XCTAssertEqual(b.per100g.kcal, 540); XCTAssertEqual(a.per100g.kcal, 257)
+        XCTAssertTrue(a === FoodRepository.upsert(lab, context: ctx)); XCTAssertTrue(b === FoodRepository.upsert(menu, context: ctx))
+        // the same barcode is still the same product, whatever the source
+        var off = FoodCandidate(name: "Glorp Bar", brand: "Glorp", barcode: "0012345678905", externalID: "0012345678905", source: .off, per100g: Nutrition(kcal: 400, protein: 30, carbs: 40, fat: 12))
+        let x = FoodRepository.upsert(off, context: ctx)
+        off.source = .usda; off.externalID = "999"; off.barcode = "12345678905"
+        XCTAssertTrue(x === FoodRepository.upsert(off, context: ctx))
+        withExtendedLifetime(c) {}
+    }
+
     func test_rawCookedLogEntryNutrition() throws {
         let c = try container(), ctx = c.mainContext
         let chicken = FoodItem(name: "Chicken Breast, raw", source: .usda, per100g: Nutrition(kcal: 120, protein: 22.5, carbs: 0, fat: 2.6), state: .raw)
@@ -128,6 +145,12 @@ final class FoodAPITests: XCTestCase {
         XCTAssertEqual(cooked.nutrition.kcal, 363.2, accuracy: 0.1)                     // 227 g cooked is more meat than 227 g raw
         let rice = FoodItem(name: "Jasmine Rice, cooked", source: .usda, per100g: Nutrition(kcal: 130, protein: 2.7, carbs: 28, fat: 0.3), state: .cooked)
         XCTAssertEqual(FoodRepository.defaultPrep(rice), .cooked)
+        // a meat whose numbers and serving are for the cooked food is logged as cooked: one 8.1 g slice is 44 kcal, not 8.1 g of raw bacon (15 kcal)
+        let bacon = FoodItem(name: "Pork, cured, bacon, cooked, baked", source: .usda, per100g: Nutrition(kcal: 548, protein: 36, carbs: 1.4, fat: 43), servingGrams: 8.1, servingLabel: "1 slice (8.1 g)", state: .cooked)
+        bacon.cookedYield = 0.35
+        ctx.insert(bacon)
+        XCTAssertEqual(FoodRepository.defaultPrep(bacon), .cooked)
+        XCTAssertEqual(FoodRepository.log(food: bacon, grams: 8.1, prep: FoodRepository.defaultPrep(bacon), meal: .breakfast, context: ctx).nutrition.kcal, 44.4, accuracy: 0.1)
         withExtendedLifetime(c) {}
     }
 

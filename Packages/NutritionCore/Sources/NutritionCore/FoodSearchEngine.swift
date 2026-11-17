@@ -200,7 +200,7 @@ public enum FoodRanker {
         var junk = 0.0
         if name.count > 11 || r.name.count > 80 { junk += 0.4 }
         if r.kcal == 0, calc > 20 { junk += 0.6 }
-        if r.kcal > 905 || r.protein + r.carbs + r.fat > 102 { junk += 0.8 }
+        if r.kind != .restaurant, r.kcal > 905 || r.protein + r.carbs + r.fat > 102 { junk += 0.8 }      // a menu item with no weight carries per-item numbers on a nominal 100 g
         if r.kcal == 0, calc == 0, !name.contains(where: { ["water", "tea", "coffee", "diet", "zero", "salt", "seltzer", "sparkling"].contains($0) }) { junk += 0.5 }
         if r.name.unicodeScalars.filter({ $0.properties.isAlphabetic }).count < 3 { junk += 0.8 }
         if r.kind == .branded, r.name.firstMatch(of: /\d\s?(?:z|oz|lb|ct|count|pk|pack|g)\b|\d\/\d|\bbulk\b|\bcase\b|\bCN\b|\[/.ignoresCase()) != nil { junk += 0.4 }   // pack sizes and food-service codes in the name
@@ -313,12 +313,13 @@ public struct IndexSource: FoodSearchSource {
             let alts = (q.corrections[i] ?? []).map { "\"\($0)\"*" }
             let term = "\"\(w.replacingOccurrences(of: "\"", with: ""))\"*"
             return alts.isEmpty ? term : "(" + ([term] + alts).joined(separator: " OR ") + ")"
-        }.joined(separator: any ? " OR " : " ")
+        }.joined(separator: any ? " OR " : " AND ")          // AND must be written out: FTS5 rejects an implicit AND next to a parenthesised group
     }
 
     public func search(_ q: ParsedQuery, limit: Int) async throws -> [SearchHit] { searchNow(q, limit: limit) }
 
-    func searchNow(_ q: ParsedQuery, limit: Int) -> [SearchHit] {
+    /// `partial`: when nothing here has every word, also return rows that have some of them.
+    func searchNow(_ q: ParsedQuery, limit: Int, partial: Bool = true) -> [SearchHit] {
         var rows: [FoodRow] = []
         var chain: String?
         if case .restaurant(let c) = q.intent { chain = c }
@@ -331,7 +332,7 @@ public struct IndexSource: FoodSearchSource {
             rows = index.candidates(match: Self.match(q), kinds: [.foundation, .srLegacy, .fndds], limit: limit)
                 + index.candidates(match: Self.match(q), kinds: [.branded, .openFoodFacts], limit: limit)
         }
-        if rows.count < 5, q.words.count > 1 { rows += index.candidates(match: Self.match(q, any: true), kinds: kinds, limit: 60) }   // partial matches when nothing has every word
+        if partial, rows.count < 5, q.words.count > 1 { rows += index.candidates(match: Self.match(q, any: true), kinds: kinds, limit: 60) }   // partial matches when nothing has every word
         var seen = Set<String>()
         return rows.filter { seen.insert($0.key).inserted }.map { SearchHit(row: $0, score: 0, group: .of($0), candidate: nil) }
     }
@@ -388,7 +389,8 @@ public final class FoodSearchEngine: Sendable {
                 let o = kept[i].row
                 let near = abs(o.kcal - h.row.kcal) <= 0.03 * max(o.kcal, h.row.kcal, 1)
                 let sameServing = o.servingGrams == 0 || h.row.servingGrams == 0 || abs(o.servingGrams - h.row.servingGrams) <= 0.03 * max(o.servingGrams, h.row.servingGrams)
-                return near && sameServing
+                let sameProtein = abs(o.protein - h.row.protein) <= max(0.5, 0.03 * max(o.protein, h.row.protein))       // same calories, different recipe
+                return near && sameServing && sameProtein
             }
             if twin != nil, h.group != .yours { continue }
             clusters[key, default: []].append(kept.count); kept.append(h)
@@ -418,8 +420,11 @@ public final class FoodSearchEngine: Sendable {
     func candidates(_ q: ParsedQuery, library: [FoodCandidate] = [], limit: Int = 150) -> [SearchHit] {
         var hits = LibrarySource(recents: library).hits(q) + LibrarySource(customFoods: library).hits(q)
         if let index {
-            hits += IndexSource(index: index).searchNow(q, limit: limit)
-            hits += IndexSource(index: index, restaurants: true).searchNow(q, limit: limit)
+            // partial matches only when the whole index has almost nothing with every word: "big mac" has one generic food and eight
+            // menu items, and must not be padded with every "big" and every "mac"
+            let full = IndexSource(index: index).searchNow(q, limit: limit, partial: false) + IndexSource(index: index, restaurants: true).searchNow(q, limit: limit, partial: false)
+            hits += hits.count + full.count >= 5 ? full
+                : IndexSource(index: index).searchNow(q, limit: limit) + IndexSource(index: index, restaurants: true).searchNow(q, limit: limit)
         }
         return hits
     }

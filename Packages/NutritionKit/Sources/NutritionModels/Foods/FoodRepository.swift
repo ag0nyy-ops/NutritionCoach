@@ -18,7 +18,13 @@ import NutritionCore
         let all = (try? context.fetch(FetchDescriptor<FoodItem>())) ?? []
         if let id = c.localID, let hit = all.first(where: { $0.id == id }) { return hit }
         let keys = Set(c.dedupeKeys)
-        if let hit = all.first(where: { !keys.isDisjoint(with: candidate($0).dedupeKeys) }) { return hit }
+        // Two database entries with different ids are different foods even under one name ("Big Mac" as McDonald's publishes it and as
+        // USDA weighed it): only a shared barcode makes them the same. Merging them logged one food's numbers under the other's serving.
+        if let hit = all.first(where: { f in
+            let other = candidate(f)
+            let distinct = c.externalID != nil && other.externalID != nil && (c.externalID != other.externalID || c.source != other.source)
+            return !keys.filter { !distinct || $0.hasPrefix("bc:") }.isDisjoint(with: other.dedupeKeys)
+        }) { return hit }
         let f = FoodItem(name: c.name, source: c.source, per100g: c.per100g, servingGrams: c.servingGrams, servingLabel: c.servingLabel, state: c.state)
         f.brand = c.brand; f.barcode = c.barcode; f.externalID = c.externalID
         f.cookedYield = c.cookedYield; f.micros = c.micros
@@ -54,10 +60,9 @@ import NutritionCore
                    unit: q.unit, amount: q.amount, meal: meal, day: day, context: context, calendar: calendar)
     }
 
-    /// The prep (raw/cooked) a food should default to: meats raw, otherwise the state its numbers describe.
-    public static func defaultPrep(_ f: FoodItem) -> FoodState {
-        f.canSwitchPrep && Cooking.defaultsToRaw(f.name) ? .raw : f.state
-    }
+    /// The prep (raw/cooked) a food defaults to: the state its numbers and its serving describe. ("Bacon, cooked", 1 slice 8 g, used to
+    /// default to raw because it is a meat, which logged the cooked slice as raw weight: 15 kcal instead of 44.)
+    public static func defaultPrep(_ f: FoodItem) -> FoodState { f.state }
 
     @discardableResult
     public static func log(food: FoodItem, grams: Double, servings: Double? = nil, prep: FoodState = .none,

@@ -322,7 +322,8 @@ public final class LocalFoodIndex: @unchecked Sendable {
         // the two files' BM25 scores are compared as they are, though each is computed over its own (very different size) corpus.
         // Fine while the cache is a few hundred foods; if cached foods rank oddly, score both against the base's term statistics.
         var scored = self.scored(match: match, kinds: kinds, brand: brand, limit: limit)
-        if let base { scored = Array((scored + base.scored(match: match, kinds: kinds, brand: brand, limit: limit)).sorted { $0.score < $1.score }.prefix(limit)) }
+        // Cached rows always stay in (a tiny corpus scores near zero and would be cut behind the bundle's 150 matches, losing a food found online yesterday).
+        if let base { scored = (scored.prefix(25) + base.scored(match: match, kinds: kinds, brand: brand, limit: limit)).sorted { $0.score < $1.score } }
         var out = scored.map(\.row)
         for i in out.indices { out[i].bm25Rank = i }
         return out

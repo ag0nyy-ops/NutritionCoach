@@ -268,7 +268,7 @@ private struct DescribeMatchEditor: View {
                     ForEach(choices) { c in
                         Button {
                             draft.match = c; draft.confidence = "\(c.source.label) · your pick"
-                            draft.prep = c.canSwitchPrep ? (Cooking.defaultsToRaw(c.name) ? .raw : c.state) : .none
+                            draft.prep = c.canSwitchPrep ? c.state : .none
                             draft.estimated = false
                         } label: {
                             HStack {

@@ -172,7 +172,8 @@ private struct IngredientPicker: View {
     var body: some View {
         NavigationStack {
             let local = library.map(FoodRepository.candidate)
-            let items = model.query.count >= 2 ? model.results(local: local) : FoodSearch.recents(local) + local.filter { $0.useCount == 0 && !$0.isFavorite }
+            // ingredients are weighed, so a menu item that has no weight cannot be one
+            let items = (model.query.count >= 2 ? model.results(local: local) : FoodSearch.recents(local) + local.filter { $0.useCount == 0 && !$0.isFavorite }).filter { !$0.isWeightless }
             List {
                 if !model.errors.isEmpty { Label(FoodRowText.friendly(model.errors), systemImage: "wifi.slash").font(.footnote).foregroundStyle(.secondary) }
                 ForEach(items) { c in

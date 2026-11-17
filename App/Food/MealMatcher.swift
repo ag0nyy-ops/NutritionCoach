@@ -81,7 +81,7 @@ import NutritionModels
         let (g, est) = DescribeResolver.grams(for: item, matched: food)
         let words = Set(FoodText.words(item.query))
         let wantsCooked = !words.isDisjoint(with: ["cooked", "grilled", "roasted", "boiled", "baked"])
-        let prep: FoodState = food.canSwitchPrep ? (wantsCooked ? .cooked : (Cooking.defaultsToRaw(food.name) ? .raw : food.state)) : .none
+        let prep: FoodState = food.canSwitchPrep ? (wantsCooked ? .cooked : food.state) : .none
         let score = FoodSearch.textScore(food, query: item.query)
         let conf: String
         if food.isFavorite { conf = "Your favorites" } else if food.useCount > 0 { conf = "Your foods" }

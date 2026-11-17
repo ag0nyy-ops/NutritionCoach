@@ -63,7 +63,7 @@ struct FoodDetailView: View {
             serving = c.serving
             if let a = target.applied { portion = Portion(a.unit, a.amount); if a.unit == .servings { serving = a.serving } }
             else { portion = target.lastPortion ?? c.defaultPortion }
-            prep = target.lastPrep ?? (c.canSwitchPrep && Cooking.defaultsToRaw(c.name) ? .raw : c.state)
+            prep = target.lastPrep ?? c.state            // the state the food's own numbers and serving describe
         }
         if serving.isPer100g, portion.unit == .servings { portion = Portion(.grams, portion.amount * 100) }      // no serving from the source: count grams
         var seen = Set<String>()

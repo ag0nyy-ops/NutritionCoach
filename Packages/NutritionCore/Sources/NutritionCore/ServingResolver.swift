@@ -156,7 +156,7 @@ public struct HouseholdMeasure: Equatable, Sendable {
         } else if let m = rest.prefixMatch(of: /([a-z]+)\b/), let v = numberWords[String(m.1)], rest.count > m.0.count {
             qty = v; rest = rest[m.range.upperBound...]
         }
-        var unitText = rest.trimmingCharacters(in: .whitespaces.union(.init(charactersIn: "-x×")))
+        var unitText = String(rest.trimmingCharacters(in: .whitespaces).drop { "-x× ".contains($0) })       // "2 x 30 g"; only in front, or "1 box" loses its x
         if unitText.hasPrefix("of ") { unitText.removeFirst(3) }
         if let m = unitText.prefixMatch(of: /serving\s+(?:\d+\s+)?(?=[a-z])/) { unitText.removeSubrange(m.range) }      // SR Legacy "serving packet", "serving 1 cube"
         // a weight glued on after the unit: "bar 1.4 oz", "slice 28 g", "tbsp 32g"
@@ -262,8 +262,11 @@ public enum ServingResolver {
     public static func resolve(_ facts: ServingFacts, lastUsed: Serving? = nil) -> ResolvedServing {
         var ranked: [Serving] = []
         if let s = labeled(facts) { ranked.append(s) }
+        // FNDDS marks its own default with a "Quantity not specified" row: a portion of that same weight is the one USDA means
+        // ("1 Big Mac (205 g)", not "1 Mac Jr (135 g)"; "1 steak", not "1 slice, any size (30 g)")
+        let nominal = facts.portions.first { ($0.text ?? "").lowercased().contains("quantity not specified") }?.gramWeight
         ranked += facts.portions
-            .compactMap { p in serving(p).map { (s: $0.0, score: score($0.1, grams: p.gramWeight, kcalPer100g: facts.kcalPer100g), rank: p.rank) } }
+            .compactMap { p in serving(p).map { (s: $0.0, score: score($0.1, grams: p.gramWeight, kcalPer100g: facts.kcalPer100g) + (nominal.map { abs($0 - p.gramWeight) < 0.5 } == true ? 3 : 0), rank: p.rank) } }
             .sorted { ($0.score, -$0.rank) > ($1.score, -$1.rank) }.map(\.s)
         if let lastUsed, lastUsed.grams > 0 { ranked.insert(lastUsed, at: 0) }
         var seen = Set<String>()
@@ -280,7 +283,7 @@ public enum ServingResolver {
         var basis = "g"
         switch f.labelUnit?.lowercased() {
         case "ml", "mlt": basis = "ml"
-        case "mg": size = size.map { $0 / 1000 }
+        case "mg": size = size.map { $0 >= 500 ? $0 / 1000 : $0 }                  // "28000 MG" is 28 g; "198 MG" on a tray is a mislabelled 198 g
         case "oz", "onz": size = size.map { $0 * Mass.gramsPerOunce }
         case "kg": size = size.map { $0 * 1000 }
         default: break
@@ -308,9 +311,10 @@ public enum ServingResolver {
         let unit = p.unit.flatMap { ["undetermined", ""].contains($0.lowercased()) ? nil : $0 }
         let modifier = p.modifier.flatMap { $0.allSatisfy(\.isNumber) ? nil : $0.trimmingCharacters(in: .whitespaces) } ?? ""      // FNDDS modifiers are numeric codes
         var text: String
+        let amount = p.amount.flatMap { $0 > 0 ? $0 : nil } ?? 1                                         // a few SR Legacy rows say 0.0 cup
         if let t = p.text, !t.isEmpty { text = t }                                                       // FNDDS: "1 cup, diced"
-        else if let unit { text = "\(p.amount ?? 1) \(unit)" + (modifier.isEmpty ? "" : ", \(modifier)") } // Foundation: cup + "slices"
-        else { text = "\(p.amount ?? 1) \(modifier)" }                                                   // SR Legacy: 3 + "oz", 1 + "slice (1 oz)"
+        else if let unit { text = "\(amount) \(unit)" + (modifier.isEmpty ? "" : ", \(modifier)") } // Foundation: cup + "slices"
+        else { text = "\(amount) \(modifier)" }                                                   // SR Legacy: 3 + "oz", 1 + "slice (1 oz)"
         if text.lowercased().contains("quantity not specified") { text = "1 serving" }
         guard var h = HouseholdMeasure.parse(text), h.unit != "g", h.unit != "ml" else { return nil }
         // SR Legacy says "1 large", "1 medium (7\" long)": the size is the unit

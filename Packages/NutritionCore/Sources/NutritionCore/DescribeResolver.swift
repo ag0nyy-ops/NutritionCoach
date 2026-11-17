@@ -26,6 +26,8 @@ public enum DescribeResolver {
     public static func grams(for item: ParsedFoodItem, matched: FoodCandidate) -> (grams: Double, estimated: Bool) {
         let q = item.quantity
         let names = item.query + " " + matched.name
+        // a menu item with no published weight: its numbers are per item (on a nominal 100 g), so a count is that many items and a weight is one item
+        if matched.isWeightless { return item.unit == nil || item.unit == .serving ? (q * 100, false) : (100, true) }
         if let unit = item.unit {
             if let g = unit.gramsPerUnit { return (q * g, false) }
             if let ml = unit.millilitersPerUnit {

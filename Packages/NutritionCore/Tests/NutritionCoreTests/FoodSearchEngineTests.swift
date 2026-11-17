@@ -235,6 +235,57 @@ final class FoodSearchEngineTests: XCTestCase {
         XCTAssertFalse(index.chains.isEmpty); XCTAssertNotNil(index.vocab["glorp"]); XCTAssertNotNil(index.vocab["chicken"])
     }
 
+    // MARK: fixes from the 2026-11-16 review
+
+    func test_typoInAMultiWordQueryStillMatchesEveryWord() {
+        let e = engine
+        let q = e.parse("grek yogurt")
+        XCTAssertEqual(q.corrections[0]?.first, "greek")
+        // the corrected query is valid FTS5 (it was a syntax error, hidden by the partial-match fallback): hundreds of full matches, not 60 partial ones
+        XCTAssertGreaterThan(SearchFixture.index.candidates(match: IndexSource.match(q), kinds: [.branded], limit: 150).count, 100)
+        XCTAssertTrue(e.local("chiken breast").ranked.prefix(10).allSatisfy { $0.row.name.localizedCaseInsensitiveContains("chicken") })
+    }
+
+    func test_fullMatchesAreNotPaddedWithPartialOnes() {
+        let names = engine.local("big mac").ranked.map { $0.row.name + " | " + $0.row.brand }          // a word may match in the brand ("Big Boy" macaroni)
+        XCTAssertFalse(names.isEmpty)
+        XCTAssertTrue(names.allSatisfy { $0.localizedCaseInsensitiveContains("mac") && $0.localizedCaseInsensitiveContains("big") }, "\(names.prefix(12))")
+    }
+
+    func test_defaultServingsFromTheReview() throws {
+        let e = engine
+        // USDA's own default portion wins over a smaller named item on the same food
+        let bigMac = try XCTUnwrap(e.index?.food(key: "usda:2706916"))
+        XCTAssertEqual(bigMac.servingGrams, 205, accuracy: 1, bigMac.servingLabel)
+        let egg = try XCTUnwrap(e.local("2 eggs").ranked.first.flatMap(e.food(for:)))
+        XCTAssertEqual(egg.servingLabel, "1 egg (50 g)")
+        // a label serving entered as "MG" with a gram-sized number is grams; real milligram amounts still convert
+        XCTAssertEqual(ServingResolver.resolve(.usdaBranded(servingSize: 68, servingSizeUnit: "MG", householdServingFullText: "1 BAR")).serving.grams, 68)
+        XCTAssertEqual(ServingResolver.resolve(.usdaBranded(servingSize: 28000, servingSizeUnit: "MG", householdServingFullText: nil)).serving.grams, 28)
+        XCTAssertEqual(HouseholdMeasure.parse("1 box")?.unit, "box")
+        // a menu item with no weight: a count is that many items, a typed weight is one item, never a multiple of the nominal 100 g
+        let menu = try XCTUnwrap(e.index?.food(key: "menustat:ms180"))
+        XCTAssertTrue(menu.isWeightless)
+        XCTAssertEqual(DescribeResolver.grams(for: ParsedFoodItem(query: "big mac", quantity: 2), matched: menu).grams, 200)
+        XCTAssertEqual(DescribeResolver.grams(for: ParsedFoodItem(query: "big mac", quantity: 215, unit: .gram), matched: menu).grams, 100)
+        // a large per-item menu food is not ranked as junk
+        let i = RankWeights.names.firstIndex(of: "junk")!
+        var row = FoodRow(key: "x", kind: .restaurant, name: "Double Quarter Pounder w/ Cheese", brand: "McDonald's"); row.kcal = 770; row.protein = 48; row.carbs = 43; row.fat = 45
+        XCTAssertEqual(FoodRanker.features(row, query: e.parse("quarter pounder"))[i], 0)
+    }
+
+    func test_labelThousandsComma() {
+        let l = LabelParser.parse(lines: ["Nutrition Facts", "Serving size 1 meal (400g)", "Calories 1,010", "Total Fat 40g", "Sodium 1,200mg", "Total Carbohydrate 10,5g", "Protein 30g"])
+        XCTAssertEqual(l.kcal, 1010); XCTAssertEqual(l.sodiumMg, 1200); XCTAssertEqual(l.carbs, 10.5)
+    }
+
+    func test_cachedFoodsSurviveACrowdedQuery() throws {
+        let index = try LocalFoodIndex(base: LocalFoodIndex(readOnly: SearchFixture.shipped.path))
+        index.cache([food("Glorp Greek Yogurt Vanilla", brand: "Glorp", kcal: 90, source: .off, id: "0012345678912", barcode: "0012345678912")])
+        let rows = index.candidates(match: "\"greek\"* AND \"yogurt\"*", kinds: [.branded, .openFoodFacts], limit: 150)
+        XCTAssertTrue(rows.contains { $0.brand == "Glorp" }, "a food found online is still found offline when the bundle has 150 better-scored matches")
+    }
+
     func test_aCachedFoodKeepsItsServingWhenRefetchedWithoutOne() throws {
         let index = try LocalFoodIndex()
         var bar = food("Glorp Bar", brand: "Glorp", source: .off, id: "0012345678905", barcode: "0012345678905")

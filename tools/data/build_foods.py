@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the bundled food data (Packages/NutritionCore/Sources/NutritionCore/Resources/foods.bin).
+"""Builds the food data file (tools/data/foods.bin).
 
 Inputs are bulk downloads kept OUTSIDE the repo (pass the folder that holds them):
   USDA FoodData Central JSON zips from https://fdc.nal.usda.gov/download-datasets (public domain, CC0):
@@ -7,7 +7,7 @@ Inputs are bulk downloads kept OUTSIDE the repo (pass the folder that holds them
   optional: menustat.csv (NYC Open Data qgc5-ecnb), only with --menustat
 
 Output: raw-deflate JSON (NSData.decompressed(using: .zlib) reads it). No Open Food Facts data is ever bundled (ODbL share-alike).
-usage: build_foods.py <downloads folder> [--menustat <menustat.csv>]
+usage: build_foods.py <downloads folder> [--menustat <menustat.csv>]   |   build_foods.py --clean-existing
 """
 import sys, os, json, zlib, zipfile, io, glob, re, csv, datetime, collections, html
 
@@ -205,7 +205,34 @@ def menustat(path):
                     [[None, None, None, house, r3(grams) if grams else 0, 0]], None, [base, variant, 1 if r["Kids_Meal"] == "1" else 0]])
     return out
 
+def clean(foods):
+    """Rows whose source weight is plainly wrong (a 170 g yogurt entered as 0.67 g is 22,400 kcal per 100 g). Per-serving numbers were right,
+    but anything logged by weight was not. Branded: dropped. MenuStat: kept as a per-item food with no weight; drinks published in "g" too (fl oz mislabelled)."""
+    out, dropped, unweighed = [], 0, 0
+    for f in foods:
+        core = f[5]
+        bad = core[0] > 902 or core[1] + core[2] + core[3] > 101
+        if f[0] == 4 and bad: dropped += 1; continue
+        if f[0] == 3 and f[1].startswith("ms") and f[6] and f[6][0][4] and (bad or f[4] == "Beverages"):
+            g = f[6][0][4]
+            f[5] = [r3(v * g / 100) for v in core]; f[6][0][4] = 0; unweighed += 1
+        out.append(f)
+    print("clean: dropped", dropped, "branded rows; made", unweighed, "menu items per-item")
+    return out
+
+def write(head, foods):
+    head["count"] = len(foods)
+    raw = "\n".join(json.dumps(x, separators=(",", ":"), ensure_ascii=False) for x in [head] + foods).encode("utf8")
+    c = zlib.compressobj(9, zlib.DEFLATED, -15)
+    data = c.compress(raw) + c.flush()
+    open(OUT, "wb").write(data)
+    print("foods", len(foods), "raw", len(raw), "compressed", len(data), "->", OUT)
+
 def main():
+    if sys.argv[1] == "--clean-existing":          # apply clean() to the data file already here (no downloads needed)
+        lines = zlib.decompress(open(OUT, "rb").read(), -15).decode("utf8").split("\n")
+        head = json.loads(lines[0]); head["version"] = int(datetime.datetime.now().timestamp())
+        return write(head, clean([json.loads(l) for l in lines[1:] if l]))
     folder = sys.argv[1]
     foods, sources = [], []
     for kind, pattern, key, label in [(0, "FoodData_Central_foundation_food_json_*.zip", "FoundationFoods", "Foundation Foods"),
@@ -237,10 +264,6 @@ def main():
     # one JSON value per line: a header, then one food per line (so the app can read a row without parsing the rest)
     head = {"version": int(datetime.datetime.now().timestamp()),   # any rebuild is a new version, so the app re-indexes
              "micros": [m[0] for m in MICROS], "sources": attribution, "count": len(foods)}
-    raw = "\n".join(json.dumps(x, separators=(",", ":"), ensure_ascii=False) for x in [head] + foods).encode("utf8")
-    c = zlib.compressobj(9, zlib.DEFLATED, -15)
-    data = c.compress(raw) + c.flush()
-    open(OUT, "wb").write(data)
-    print("foods", len(foods), "raw", len(raw), "compressed", len(data), "->", OUT)
+    write(head, clean(foods))
 
 if __name__ == "__main__": main()

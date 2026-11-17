@@ -70,7 +70,6 @@ struct RingsPreviewScreen: View {
         .task { if let t = UserDefaults.standard.string(forKey: "ringsPreviewScroll") { try? await Task.sleep(for: .seconds(1.6)); proxy.scrollTo(t, anchor: .top) } }          // `-ringsPreviewScroll dark|light|fat`
         }
         .navigationTitle("Ring Preview").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
     }
 
     /// One row per ring, one column per level.

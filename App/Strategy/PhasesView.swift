@@ -82,7 +82,6 @@ struct PhasesView: View {
         }
         .contentMargins(.bottom, 24, for: .scrollContent)
         .navigationTitle("Diet Phases").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Add Phase", systemImage: "plus") { adding = true }.tint(.primary) } }
         .sheet(isPresented: $adding) { PhaseEditor(phase: nil, existing: sorted, unit: unit) { save($0) }.presentationDetents([.medium, .large]).presentationDragIndicator(.visible) }
         .sheet(item: $editing) { p in PhaseEditor(phase: p, existing: sorted.filter { $0.id != p.id }, unit: unit) { save($0) }.presentationDetents([.medium, .large]).presentationDragIndicator(.visible) }

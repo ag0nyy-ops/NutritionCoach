@@ -42,7 +42,6 @@ struct NutritionRingsDetailScreen: View {
         }
         .animation(.smooth, value: metric)
         .navigationTitle(metric.title).navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .tint(metric.color)
     }
 

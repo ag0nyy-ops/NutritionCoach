@@ -514,7 +514,6 @@ struct StrategyView: View {
             }
         }
         .navigationTitle("Check-in").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
     }
 
     /// Everything adjusted less often: the target's macros, goal weight and profile, the calorie schedule, the macro split, diet phases, and the limits the coach keeps.
@@ -554,7 +553,6 @@ struct StrategyView: View {
             Section { NavigationLink(value: StrategyRoute.expenditure) { Label("How Expenditure Works", systemImage: "flame") } }
         }
         .navigationTitle("Advanced").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
     }
 
     private var phaseSummary: String {
@@ -661,7 +659,6 @@ struct TrainingDaysView: View {
             }
         }
         .navigationTitle("Training Days").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
     }
 }
 
@@ -803,7 +800,6 @@ struct CheckInHistoryView: View {
             }
         }
         .navigationTitle("Check-ins").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
     }
 
     private func proposal(_ c: CheckIn) -> CheckInProposal? {

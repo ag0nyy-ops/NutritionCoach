@@ -27,7 +27,6 @@ struct WeightDetailScreen: View {
             }
         }
         .navigationTitle("Trend Weight").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         #if DEBUG
         .onAppear { if let r = DebugLaunch.range { range = r } }
         #endif

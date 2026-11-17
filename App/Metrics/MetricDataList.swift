@@ -44,7 +44,6 @@ struct MetricRecordsList: View {
         }
         .navigationTitle("All \(spec.title) Data")
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Add \(spec.title)", systemImage: "plus") { showAdd = true }.tint(.primary) } }
         .sheet(isPresented: $showAdd) { addSheet }
     }
@@ -174,7 +173,6 @@ struct MetricDetailScreen: View {
         }
         .navigationTitle(spec.title)
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         #if DEBUG
         .onAppear { if let r = DebugLaunch.range { range = r } }
         #endif

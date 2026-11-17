@@ -4,9 +4,16 @@ import XCTest
 final class SeededTests: AppTestCase {
     let seeds = ["-seedDemoWeights", "YES", "-seedDemoFood", "YES", "-seedDemoExpenditure", "YES", "-seedDemoStrategy", "YES"]
 
+    /// The calories the waiting check-in proposes ("2,350"). The seeded history moves a little from day to day, so a test reads it instead of assuming it.
+    func proposedKcal() -> String {
+        let label = wait(any("plan call for"), 15).label
+        return label.components(separatedBy: "call for ")[1].components(separatedBy: " kcal")[0]
+    }
+
     func testCheckInAcceptThenUndoRestoresTheTarget() {
         launch(seeds + ["-startTab", "plan"])
         XCTAssertTrue(waitForTargetCalories("2,500"), "the Plan tab leads with the daily target")
+        let proposed = proposedKcal()
         // the check-in is one level down: Plan > Next Check-in
         let row = wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 15)
         XCTAssertTrue(row.label.contains("Ready now"), row.label)
@@ -15,7 +22,7 @@ final class SeededTests: AppTestCase {
         accept.tap()
         XCTAssertTrue(wait(any("Targets updated"), 8).exists)
         app.navigationBars.buttons.firstMatch.tap()
-        XCTAssertTrue(waitForTargetCalories("2,350"), "the daily target should show the accepted 2,350")
+        XCTAssertTrue(waitForTargetCalories(proposed), "the daily target should show the accepted \(proposed)")
         wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 8).tap()
         wait(app.buttons["Undo"], 8).tap()
         XCTAssertTrue(wait(app.buttons["Accept New Targets"], 8).exists, "the proposal should be pending again")
@@ -26,15 +33,16 @@ final class SeededTests: AppTestCase {
     func testCheckInIsAcceptedInOneTapFromPlanAndTweakedInTwo() {
         launch(seeds + ["-startTab", "plan"])
         XCTAssertTrue(waitForTargetCalories("2,500"))
+        let proposed = proposedKcal()
         wait(app.buttons["checkin-inline-answer"], 15, "a waiting check-in is answered on the Plan screen").tap()          // tap 1: accepted
-        XCTAssertTrue(waitForTargetCalories("2,350"), "one tap applies the proposed 2,350")
+        XCTAssertTrue(waitForTargetCalories(proposed), "one tap applies the proposed \(proposed)")
         XCTAssertFalse(app.buttons["checkin-inline-answer"].exists)
         wait(app.buttons["Undo"], 8, "Undo stays in sight after a one-tap answer").tap()
         XCTAssertTrue(waitForTargetCalories("2,500"))
         wait(app.buttons["checkin-inline-tweak"], 8).tap()                                                                  // tap 1: the sheet
         wait(any("Tweak Targets"), 8)
         app.buttons["Save"].tap()                                                                                           // tap 2: saved
-        XCTAssertTrue(waitForTargetCalories("2,350"), "saving the untouched sheet applies the proposal")
+        XCTAssertTrue(waitForTargetCalories(proposed), "saving the untouched sheet applies the proposal")
         wait(app.buttons["Undo"], 8).tap()
         XCTAssertTrue(waitForTargetCalories("2,500"))
     }

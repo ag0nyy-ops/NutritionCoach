@@ -40,7 +40,6 @@ struct ActivityDetailScreen: View {
             }
         }
         .navigationTitle(kind == .steps ? "Steps & Active Energy" : "Energy Balance").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .task { days = await HealthWeightStore().activity(days: 14); loaded = true }
     }
 

@@ -58,7 +58,6 @@ struct CaloriesDetailScreen: View {
             }
         }
         .navigationTitle("Calories").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
     }
 
     private var chart: some View {
@@ -85,7 +84,6 @@ struct CalorieRecordsView: View {
             }
         }
         .navigationTitle("All Calorie Data").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .overlay { if days.isEmpty { ContentUnavailableView("No data", systemImage: "fork.knife") } }
     }
 }

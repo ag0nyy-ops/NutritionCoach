@@ -40,6 +40,5 @@ struct NutritionDayScreen: View {
             } header: { Text("Nutrition") }
         }
         .navigationTitle(day.formatted(.dateTime.weekday(.wide).month().day())).navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
     }
 }

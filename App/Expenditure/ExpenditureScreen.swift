@@ -43,7 +43,6 @@ struct ExpenditureScreen: View {
         }
         .contentMargins(.bottom, 24, for: .scrollContent)
         .navigationTitle("Expenditure").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .sheet(isPresented: $showSettings, onDismiss: { Task { await model.refresh(context) } }) { SettingsView() }
         .task(id: refreshKey) { await model.refresh(context) }
         .task { if healthOn { watch = await HealthWeightStore().activity(on: Calendar.current.date(byAdding: .day, value: -1, to: .now) ?? .now) } }
@@ -242,7 +241,6 @@ struct ExpenditureRecordsView: View {
             }
         }
         .navigationTitle("All Expenditure Data").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .overlay { if model.snapshot.series.isEmpty { ContentUnavailableView("No data yet", systemImage: "flame") } }
     }
 }

@@ -60,7 +60,6 @@ struct MacroSettingsView: View {
             }
         }
         .navigationTitle("Macros").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .onChange(of: s) { _, v in StrategyStore.macros = v }
     }
 }

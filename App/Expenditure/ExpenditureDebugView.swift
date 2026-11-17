@@ -77,7 +77,6 @@ struct ExpenditureDebugView: View {
             }
         }
         .navigationTitle("Expenditure inputs").navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
         .task { await model.refresh(context) }
     }
 

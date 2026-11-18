@@ -113,7 +113,7 @@ final class RealDataTests: AppTestCase {
     func testLoggingFromSummaryTakesThreeTaps() {
         launch()
         app.buttons["Add"].tap()                                               // tap 1
-        wait(app.sheets.buttons["Food"]).tap()                                 // tap 2 (the action sheet's Food, not the tab or the section link)
+        wait(app.buttons["Food"]).tap()                                        // tap 2 (the menu's Food, first in the tree; real-data suite, not runnable without a copy)
         wait(app.buttons.matching(identifier: "plus.circle.fill").firstMatch, 8).tap()   // tap 3: logged
         wait(app.buttons["Done"], 5)
     }

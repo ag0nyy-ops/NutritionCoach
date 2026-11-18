@@ -49,7 +49,6 @@ struct SummaryView: View {
     @State private var showGoalSetup = false
     @Namespace private var zoom
     @State private var showAddWeight = false
-    @State private var showAddChoices = false
     @State private var showAddBodyFat = false
 
     private var today: Date { Calendar.current.startOfDay(for: .now) }
@@ -102,7 +101,12 @@ struct SummaryView: View {
                     Button(editMode.isEditing ? "Done" : "Edit") { withAnimation(.smooth) { editMode = editMode.isEditing ? .inactive : .active } }.tint(.primary)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button("Add", systemImage: "plus") { showAddChoices = true }.tint(.primary)
+                    // a pull-down menu: the system's pattern for a "+" that offers a few things to add
+                    Menu {
+                        Button("Food", systemImage: "fork.knife") { router.presentAdd() }
+                        Button("Weight", systemImage: "scalemass") { showAddWeight = true }
+                        Button("Body Fat", systemImage: "percent") { showAddBodyFat = true }
+                    } label: { Label("Add", systemImage: "plus") }.tint(.primary)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Profile and Settings", systemImage: "person.crop.circle") { showSettings = true }.tint(.primary)
@@ -130,11 +134,6 @@ struct SummaryView: View {
             .task { ringsActivity.start() }
             .onDisappear { ringsActivity.stop() }
             .sheet(isPresented: $showSettings, onDismiss: { Task { await expenditure.refresh(context); ringsActivity.start() } }) { SettingsView() }
-            .confirmationDialog("Add", isPresented: $showAddChoices, titleVisibility: .hidden) {
-                Button("Food") { router.presentAdd() }
-                Button("Weight") { showAddWeight = true }
-                Button("Body Fat") { showAddBodyFat = true }
-            }
             .sheet(isPresented: $showGoalSetup, onDismiss: { Task { await expenditure.refresh(context) } }) { GoalSetupView() }
             .sheet(isPresented: $showAddWeight) { AddWeightSheet().presentationDetents([.medium]).presentationDragIndicator(.visible) }
             .sheet(isPresented: $showAddBodyFat) { MetricAddSheet(kind: .bodyFat).presentationDetents([.medium]).presentationDragIndicator(.visible) }

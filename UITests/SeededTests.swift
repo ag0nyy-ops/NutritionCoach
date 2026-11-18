@@ -75,6 +75,15 @@ final class SeededTests: AppTestCase {
         shot("plan-goal-inline")
     }
 
+    func testSummaryAddIsAPullDownMenu() {
+        launch(seeds)
+        wait(app.buttons["Add"], 15).tap()
+        wait(app.buttons["Body Fat"], 5)
+        XCTAssertEqual(app.sheets.count, 0, "a pull-down menu, not an action sheet")
+        app.buttons["Weight"].tap()
+        XCTAssertTrue(wait(app.buttons["Save"], 8, "Weight opens the weigh-in sheet").exists)
+    }
+
     func testPlanFirstScreenIsSixRowsAndAdvancedHoldsTheRest() {
         launch(seeds + ["-startTab", "plan"])
         wait(app.navigationBars["Plan"], 15)

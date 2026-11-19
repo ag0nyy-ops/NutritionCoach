@@ -150,7 +150,7 @@ struct SummaryView: View {
     /// First launch: a quiet card, never a blocking screen. Dismissable, and the same setup is always in Plan and Settings.
     private var setupCard: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Label("Set Up Your Plan", systemImage: "target").font(.headline).foregroundStyle(.green)
+            Label("Set Up Your Plan", systemImage: "target").font(.headline).foregroundStyle(Color.actionGreen)
             Text("Three short steps give you a calorie target and a starting estimate. You can skip this and log food right away.").font(.subheadline).foregroundStyle(.secondary)
             HStack(spacing: 10) {
                 Button { showGoalSetup = true } label: { Text("Set Up").frame(maxWidth: .infinity) }.buttonStyle(.borderedProminent).tint(.actionGreen)

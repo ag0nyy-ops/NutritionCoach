@@ -167,7 +167,7 @@ struct GoalSetupView: View {
                     }
                 }
                 rateControl
-                LabeledContent("Estimated Arrival") { Text(arrival.map { $0.formatted(.dateTime.month(.abbreviated).day().year()) } ?? "—").foregroundStyle(.green) }
+                LabeledContent("Estimated Arrival") { Text(arrival.map { $0.formatted(.dateTime.month(.abbreviated).day().year()) } ?? "—").foregroundStyle(Color.actionGreen) }
             } footer: { if let o = outcome { previewNote(o) } }
         }
     }

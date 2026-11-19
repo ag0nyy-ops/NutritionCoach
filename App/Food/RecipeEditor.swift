@@ -77,7 +77,7 @@ struct RecipeEditor: View {
         Section {
             ForEach(ingredients) { i in ingredientRow(i) }
             Button { showPicker = true } label: {
-                Label("Add Ingredient", systemImage: "plus.circle.fill").font(.body.weight(.semibold)).foregroundStyle(.green)
+                Label("Add Ingredient", systemImage: "plus.circle.fill").font(.body.weight(.semibold)).foregroundStyle(Color.actionGreen)
             }
         } header: {
             HStack { Text("Ingredients"); Spacer(); Text("weighed raw").textCase(nil) }

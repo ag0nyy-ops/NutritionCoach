@@ -35,6 +35,14 @@ struct AddFoodView: View {
                         }
                         .pickerStyle(.menu)
                     }
+                    if typeSize.isAccessibilitySize {
+                        // the tile bar cannot hold six labels at this size ("Bar…", "La…"): the same six ways in are plain rows
+                        Section("Add With") {
+                            ForEach(addWithItems, id: \.spoken) { item in
+                                Button(action: item.action) { Label(item.spoken, systemImage: item.symbol) }.tint(.primary)
+                            }
+                        }
+                    }
                     Section {
                         Picker("Show", selection: $tab) { ForEach(tabs.indices, id: \.self) { Text(tabs[$0]).tag($0) } }
                             .pickerStyle(.segmented)
@@ -43,7 +51,7 @@ struct AddFoodView: View {
                     listSection(tabItems, empty: emptyText)
                 }
             }
-            .safeAreaInset(edge: .bottom) { if !searching { addWithBar } }
+            .safeAreaInset(edge: .bottom) { if !searching, !typeSize.isAccessibilitySize { addWithBar } }
             .listSectionSpacing(.compact)
             .contentMargins(.top, 0, for: .scrollContent)
             .searchable(text: $model.query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Foods, brands, recipes")
@@ -116,15 +124,17 @@ struct AddFoodView: View {
     }
 
     /// Every way of adding food, as one row of identical labelled tiles pinned under the Recents (one tap away, always visible).
+    private var addWithItems: [(title: String, symbol: String, spoken: String, action: () -> Void)] {
+        [("Barcode", "barcode.viewfinder", "Scan Barcode", { scanner = .barcode }),
+         ("Label", "text.viewfinder", "Scan Label", { scanner = .label }),
+         ("Places", "fork.knife", "Restaurants and Places", { path.append(AddRoute.places) }),
+         ("Photo", "camera", "Log from a Photo", { path.append(AddRoute.photo) }),
+         ("Describe", "sparkles", "Describe a Meal", { path.append(AddRoute.describe) }),
+         ("Calories", "bolt", "Quick Add Calories", { path.append(AddRoute.quick) })]
+    }
+
     private var addWithBar: some View {
-        let tiles = Group {
-            addWith("Barcode", "barcode.viewfinder", spoken: "Scan Barcode") { scanner = .barcode }
-            addWith("Label", "text.viewfinder", spoken: "Scan Label") { scanner = .label }
-            addWith("Places", "fork.knife", spoken: "Restaurants and Places") { path.append(AddRoute.places) }
-            addWith("Photo", "camera", spoken: "Log from a Photo") { path.append(AddRoute.photo) }
-            addWith("Describe", "sparkles", spoken: "Describe a Meal") { path.append(AddRoute.describe) }
-            addWith("Calories", "bolt", spoken: "Quick Add Calories") { path.append(AddRoute.quick) }
-        }
+        let tiles = ForEach(addWithItems, id: \.spoken) { addWith($0.title, $0.symbol, spoken: $0.spoken, action: $0.action) }
         return Group {
             if typeSize >= .xLarge { ScrollView(.horizontal, showsIndicators: false) { HStack(spacing: 8) { tiles }.padding(.horizontal, 16) } }
             else { HStack(spacing: 8) { tiles }.padding(.horizontal, 16) }
@@ -212,13 +222,15 @@ struct AddFoodView: View {
         let applied = model.applied(c)
         return HStack(spacing: 12) {
             Button { open(c, lib) } label: {
-                HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(c.name).oneLineUnlessLargeText()
-                        Text(FoodRowText.subtitle(c, portion: last, applied: applied)).font(.footnote).foregroundStyle(.secondary).lineLimit(2)
-                    }
-                    Spacer(minLength: 4)
-                    Text(FoodRowText.kcal(c, portion: last, applied: applied)).font(.subheadline).foregroundStyle(.secondary).monospacedDigit().lineLimit(1)
+                // at accessibility sizes the calories go under the name instead of squeezing it into a column of a few letters
+                let names = VStack(alignment: .leading, spacing: 2) {
+                    Text(c.name).oneLineUnlessLargeText()
+                    Text(FoodRowText.subtitle(c, portion: last, applied: applied)).font(.footnote).foregroundStyle(.secondary).lineLimit(typeSize.isAccessibilitySize ? nil : 2)
+                }
+                let kcal = Text(FoodRowText.kcal(c, portion: last, applied: applied)).font(.subheadline).foregroundStyle(.secondary).monospacedDigit()
+                Group {
+                    if typeSize.isAccessibilitySize { VStack(alignment: .leading, spacing: 4) { names; kcal } }
+                    else { HStack(alignment: .firstTextBaseline, spacing: 8) { names; Spacer(minLength: 4); kcal.lineLimit(1) } }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
             }

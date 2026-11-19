@@ -163,14 +163,19 @@ private struct DayLog: View {
         return Section {
             ForEach(rows) { e in
                 Button { openEntry(e) } label: {
-                    HStack(spacing: 10) {
-                        VStack(alignment: .leading, spacing: 1) {
-                            Text(e.displayName).font(.body).oneLineUnlessLargeText()
-                            Text(e.detailText).font(.footnote).foregroundStyle(.secondary).oneLineUnlessLargeText()
-                        }
-                        Spacer(minLength: 8)
-                        Text(NumFmt.int(e.nutrition.kcal)).monospacedDigit()
+                    // at accessibility sizes the calories go under the name: beside it they left the name a column too narrow to read
+                    let names = VStack(alignment: .leading, spacing: 1) {
+                        Text(e.displayName).font(.body).oneLineUnlessLargeText()
+                        Text(e.detailText).font(.footnote).foregroundStyle(.secondary).oneLineUnlessLargeText()
                     }
+                    Group {
+                        if typeSize.isAccessibilitySize {
+                            VStack(alignment: .leading, spacing: 4) { names; Text("\(NumFmt.int(e.nutrition.kcal)) kcal").monospacedDigit().foregroundStyle(.secondary) }
+                        } else {
+                            HStack(spacing: 10) { names; Spacer(minLength: 8); Text(NumFmt.int(e.nutrition.kcal)).monospacedDigit() }
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
@@ -191,7 +196,7 @@ private struct DayLog: View {
                 Button {
                     router.presentAdd(meal: meal)
                 } label: {
-                    Label("Add Food", systemImage: "plus.circle.fill").foregroundStyle(.green)
+                    Label("Add Food", systemImage: "plus.circle.fill").foregroundStyle(Color.actionGreen)
                 }
             }
         } header: {

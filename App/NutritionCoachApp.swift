@@ -52,7 +52,7 @@ struct RootView: View {
         .tint(.actionGreen)
         .sensoryFeedback(.selection, trigger: router.tab)
         .environment(router)
-        .sheet(isPresented: $router.showAddFood) { AddFoodView().environment(router) }
+        .sheet(isPresented: $router.showAddFood) { AddFoodView().environment(router).tallSheet() }
         #if DEBUG
         .onAppear { if DebugLaunch.flag("openAddFood") { router.presentAdd() }; DebugLaunch.applyPrefs(); DemoSeed.runIfRequested(context); DemoSeed.seedFoodIfRequested(context); DemoSeed.seedExpenditureIfRequested(context); DemoSeed.seedStrategyIfRequested(context); DebugLaunch.applyGoal(context) }
         #endif

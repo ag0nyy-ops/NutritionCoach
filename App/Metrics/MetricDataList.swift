@@ -130,7 +130,7 @@ struct MetricAddSheet: View {
             .sensoryFeedback(.success, trigger: saved)
             .onAppear { focused = true }
         }
-        .presentationDetents([.medium]).presentationDragIndicator(.visible)
+        .shortSheet()
     }
 
     private func save() {
@@ -177,7 +177,7 @@ struct MetricDetailScreen: View {
         .onAppear { if let r = DebugLaunch.range { range = r } }
         #endif
         .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Add \(spec.title)", systemImage: "plus") { showAdd = true }.tint(.primary) } }
-        .sheet(isPresented: $showAdd) { MetricAddSheet(kind: kind).presentationDetents([.medium]).presentationDragIndicator(.visible) }
+        .sheet(isPresented: $showAdd) { MetricAddSheet(kind: kind).shortSheet() }
     }
 }
 

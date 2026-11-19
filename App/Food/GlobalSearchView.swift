@@ -37,8 +37,8 @@ struct GlobalSearchView: View {
             .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Foods, weigh-ins, meals, settings")
             .navigationTitle("Search")
             .task(id: query) { model.query = date == nil ? q : ""; await model.fetch(library: localCandidates) }    // a date isn't a food: skip the online lookup
-            .sheet(item: $detail) { FoodDetailView(target: $0) }
-            .sheet(isPresented: $showSettings) { SettingsView() }
+            .sheet(item: $detail) { FoodDetailView(target: $0).tallSheet() }
+            .sheet(isPresented: $showSettings) { SettingsView().tallSheet() }
             .contentMargins(.bottom, 80, for: .scrollContent)
             #if DEBUG
             .onAppear { if let g = UserDefaults.standard.string(forKey: "globalQuery") { query = g } }
@@ -72,7 +72,7 @@ struct GlobalSearchView: View {
                             Image(systemName: "fork.knife").foregroundStyle(.green).frame(width: 24)
                             VStack(alignment: .leading, spacing: 1) {
                                 Text("\(m.meal.name) · \(m.day.formatted(.dateTime.weekday(.abbreviated).month().day()))")
-                                Text(m.summary).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
+                                Text(m.summary).font(.footnote).foregroundStyle(.secondary).oneLineUnlessLargeText()
                             }
                             Spacer()
                             Text("\(NumFmt.grouped(m.kcal)) kcal").foregroundStyle(.secondary).monospacedDigit().font(.subheadline)
@@ -128,7 +128,7 @@ struct GlobalSearchView: View {
         } label: {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(c.name).lineLimit(1)
+                    Text(c.name).oneLineUnlessLargeText()
                     Text(FoodRowText.subtitle(c, portion: nil, applied: model.applied(c))).font(.footnote).foregroundStyle(.secondary).lineLimit(2)
                 }
                 Spacer(minLength: 4)

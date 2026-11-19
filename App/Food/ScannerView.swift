@@ -333,9 +333,9 @@ struct ScannerView: View {
             .animation(.smooth, value: model.hint)
         }
         .preferredColorScheme(.dark)
-        .sheet(item: $detail) { FoodDetailView(target: $0) }
+        .sheet(item: $detail) { FoodDetailView(target: $0).tallSheet() }
         .sheet(isPresented: $showConfirm, onDismiss: { if saved { dismiss() } else { model.resume(); if case .needsLabel = phase {} else { phase = .scanning } } }) {
-            if let c = model.confirm { CustomFoodForm(prefill: c, meal: meal, day: day, onSaved: { saved = true }) }
+            if let c = model.confirm { CustomFoodForm(prefill: c, meal: meal, day: day, onSaved: { saved = true }).tallSheet() }
         }
         .onChange(of: model.confirm != nil) { _, on in showConfirm = on }
         .onChange(of: photo) { _, item in if let item { Task { await readLabelPhoto(item) } } }

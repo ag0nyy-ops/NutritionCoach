@@ -33,9 +33,9 @@ struct FoodLogView: View {
                             .primaryToolbarAction()
                     }
                 }
-                .sheet(item: $detail) { FoodDetailView(target: $0) }
-                .sheet(item: $copy) { CopySheet(request: $0, destination: router.logDay) }
-                .sheet(item: $quickEdit) { QuickAddSheet(meal: $0.meal, day: $0.day, editing: $0).presentationDetents([.medium, .large]).presentationDragIndicator(.visible) }
+                .sheet(item: $detail) { FoodDetailView(target: $0).tallSheet() }
+                .sheet(item: $copy) { CopySheet(request: $0, destination: router.logDay).tallSheet() }
+                .sheet(item: $quickEdit) { QuickAddSheet(meal: $0.meal, day: $0.day, editing: $0).shortSheet() }
         }
     }
 
@@ -165,8 +165,8 @@ private struct DayLog: View {
                 Button { openEntry(e) } label: {
                     HStack(spacing: 10) {
                         VStack(alignment: .leading, spacing: 1) {
-                            Text(e.displayName).font(.body).lineLimit(1)
-                            Text(e.detailText).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
+                            Text(e.displayName).font(.body).oneLineUnlessLargeText()
+                            Text(e.detailText).font(.footnote).foregroundStyle(.secondary).oneLineUnlessLargeText()
                         }
                         Spacer(minLength: 8)
                         Text(NumFmt.int(e.nutrition.kcal)).monospacedDigit()
@@ -242,7 +242,6 @@ struct CopySheet: View {
                 ToolbarItem(placement: .confirmationAction) { Button("Copy", systemImage: "checkmark") { run() } }
             }
         }
-        .presentationDetents([.large])
     }
 
     private var title: String { if case .meal = request.kind { "Copy to" } else { "Copy from" } }

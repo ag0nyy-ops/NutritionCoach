@@ -36,6 +36,21 @@ extension View {
     func startsOwnStack() -> some View { environment(\.embeddedInStack, false) }
 }
 
+// MARK: sheets and large text
+
+extension View {
+    /// The one rule for a short form in a sheet (add a weight, quick add, a phase): it opens at medium, grows to large, and shows the grabber.
+    func shortSheet() -> some View { presentationDetents([.medium, .large]).presentationDragIndicator(.visible) }
+    /// A sheet that is a whole screen of its own (Add Food, settings, setup, a food's page): full height, with the grabber.
+    func tallSheet() -> some View { presentationDragIndicator(.visible) }
+    /// One line for a name in a list, but the whole name once the text is at an accessibility size (it was cut to "Chicken Bre…").
+    func oneLineUnlessLargeText() -> some View { modifier(OneLineUnlessLargeText()) }
+}
+private struct OneLineUnlessLargeText: ViewModifier {
+    @Environment(\.dynamicTypeSize) private var size
+    func body(content: Content) -> some View { content.lineLimit(size.isAccessibilitySize ? nil : 1) }
+}
+
 /// A screen's NavigationStack when it is presented on its own, nothing when it is already pushed inside one.
 struct StackIfNeeded<Content: View>: View {
     @Environment(\.embeddedInStack) private var embedded

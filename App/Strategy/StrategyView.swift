@@ -84,10 +84,10 @@ struct StrategyView: View {
                     Button("Profile and Settings", systemImage: "person.crop.circle") { showSettings = true }.tint(.primary)
                 }
             }
-            .sheet(isPresented: $showSettings, onDismiss: { Task { await model.refresh(context) } }) { SettingsView() }
+            .sheet(isPresented: $showSettings, onDismiss: { Task { await model.refresh(context) } }) { SettingsView().tallSheet() }
             .sheet(isPresented: $showDietSetup) {
                 DietSetupView(kcal: st.target?.kcal, weightKg: st.weightKg ?? 80, unit: unit, initialGoal: DietGoal(rawValue: goals.first?.kind.rawValue ?? "") ?? .maintain, existing: StrategyStore.macros.guided) { result in finishDietSetup(result, st) }
-                    .presentationDetents([.large]).presentationDragIndicator(.visible)
+                    .tallSheet()
             }
             .onAppear { offerDietSetupOnce() }
             .onChange(of: path) { _, p in if p.contains(.phases) || p.contains(.macros) { offerDietSetupOnce() } }
@@ -102,7 +102,7 @@ struct StrategyView: View {
                 case .advanced: advancedScreen(self.st)
                 }
             }
-            .sheet(isPresented: $showGoal, onDismiss: { goalPick = nil; Task { await model.refresh(context) } }) { GoalSetupView(startKind: goalPick) }
+            .sheet(isPresented: $showGoal, onDismiss: { goalPick = nil; Task { await model.refresh(context) } }) { GoalSetupView(startKind: goalPick).tallSheet() }
             .sheet(isPresented: $showTweak) { tweakSheet(st) }
             .sensoryFeedback(.success, trigger: thisWeek?.accepted)
             .task(id: key) {
@@ -319,8 +319,7 @@ struct StrategyView: View {
             TweakTargetsSheet(kcal: p.newKcal, macros: p.macros, weightKg: st.weightKg ?? 80, settings: st.macros, coachFloor: st.coachFloor, aggressive: st.aggressive.isOn) { kcal, m in
                 applyTarget(c, kcal: kcal, macros: m, source: "manual", typed: true)
             }
-            .presentationDetents([.height(440), .large]).presentationDragIndicator(.visible)
-            .presentationBackground(Color.page)          // opaque: the glass sheet let the green Accept button blur through behind the macro rows
+            .shortSheet()
         }
     }
 

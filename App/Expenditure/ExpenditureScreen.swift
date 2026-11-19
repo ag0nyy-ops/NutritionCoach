@@ -43,7 +43,7 @@ struct ExpenditureScreen: View {
         }
         .contentMargins(.bottom, 24, for: .scrollContent)
         .navigationTitle("Expenditure").navigationBarTitleDisplayMode(.inline)
-        .sheet(isPresented: $showSettings, onDismiss: { Task { await model.refresh(context) } }) { SettingsView() }
+        .sheet(isPresented: $showSettings, onDismiss: { Task { await model.refresh(context) } }) { SettingsView().tallSheet() }
         .task(id: refreshKey) { await model.refresh(context) }
         .task { if healthOn { watch = await HealthWeightStore().activity(on: Calendar.current.date(byAdding: .day, value: -1, to: .now) ?? .now) } }
     }

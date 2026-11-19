@@ -133,10 +133,10 @@ struct SummaryView: View {
             }
             .task { ringsActivity.start() }
             .onDisappear { ringsActivity.stop() }
-            .sheet(isPresented: $showSettings, onDismiss: { Task { await expenditure.refresh(context); ringsActivity.start() } }) { SettingsView() }
-            .sheet(isPresented: $showGoalSetup, onDismiss: { Task { await expenditure.refresh(context) } }) { GoalSetupView() }
-            .sheet(isPresented: $showAddWeight) { AddWeightSheet().presentationDetents([.medium]).presentationDragIndicator(.visible) }
-            .sheet(isPresented: $showAddBodyFat) { MetricAddSheet(kind: .bodyFat).presentationDetents([.medium]).presentationDragIndicator(.visible) }
+            .sheet(isPresented: $showSettings, onDismiss: { Task { await expenditure.refresh(context); ringsActivity.start() } }) { SettingsView().tallSheet() }
+            .sheet(isPresented: $showGoalSetup, onDismiss: { Task { await expenditure.refresh(context) } }) { GoalSetupView().tallSheet() }
+            .sheet(isPresented: $showAddWeight) { AddWeightSheet().shortSheet() }
+            .sheet(isPresented: $showAddBodyFat) { MetricAddSheet(kind: .bodyFat).shortSheet() }
             .task(id: "\(allEntries.count)-\(targets.count)-\(weights.count)-\(metrics.count)-\(statuses.filter(\.isComplete).count)-\(scenePhase == .active)") {
                 if scenePhase == .active { await expenditure.refresh(context); WidgetSnapshotWriter.write(context: context) }
             }

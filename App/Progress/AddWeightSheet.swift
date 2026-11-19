@@ -48,7 +48,7 @@ struct AddWeightSheet: View {
                 focused = true
             }
         }
-        .presentationDetents([.medium]).presentationDragIndicator(.visible)
+        .shortSheet()
     }
 
     private func save() {

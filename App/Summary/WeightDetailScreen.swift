@@ -31,6 +31,6 @@ struct WeightDetailScreen: View {
         .onAppear { if let r = DebugLaunch.range { range = r } }
         #endif
         .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Log weight", systemImage: "plus") { showAdd = true }.tint(.primary) } }
-        .sheet(isPresented: $showAdd) { AddWeightSheet().presentationDetents([.medium]).presentationDragIndicator(.visible) }
+        .sheet(isPresented: $showAdd) { AddWeightSheet().shortSheet() }
     }
 }

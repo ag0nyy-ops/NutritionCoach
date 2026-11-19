@@ -61,7 +61,7 @@ struct RecipeEditor: View {
             .sheet(isPresented: $showPicker, onDismiss: {
                 if let food = picked { picked = nil; weighing = WeightTarget(food: food, existing: nil, grams: nil) }
             }) {
-                IngredientPicker { food in picked = food; showPicker = false }
+                IngredientPicker { food in picked = food; showPicker = false }.tallSheet()
             }
             .sheet(item: $weighing) { target in
                 IngredientWeightSheet(target: target) { grams in
@@ -89,7 +89,7 @@ struct RecipeEditor: View {
         return Button { weighing = WeightTarget(food: i.food, existing: i.id, grams: i.grams) } label: {
             HStack {
                 VStack(alignment: .leading, spacing: 1) {
-                    Text(i.food.name).lineLimit(1)
+                    Text(i.food.name).oneLineUnlessLargeText()
                     Text("\(NumFmt.grouped(i.grams)) g").font(.footnote).foregroundStyle(.secondary)
                 }
                 Spacer()
@@ -189,7 +189,7 @@ private struct IngredientWeightSheet: View {
             }
             .onAppear { focused = true }
         }
-        .presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
+        .shortSheet()
     }
 }
 
@@ -210,7 +210,7 @@ private struct IngredientPicker: View {
                 ForEach(items) { c in
                     Button { onPick(c) } label: {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(c.name).lineLimit(1)
+                            Text(c.name).oneLineUnlessLargeText()
                             Text("\(c.source.label) · \(NumFmt.int(c.per100g.kcal)) kcal / 100 g · \(NumFmt.int(c.per100g.protein))g protein").font(.footnote).foregroundStyle(.secondary).lineLimit(1)
                         }
                     }.foregroundStyle(.primary)

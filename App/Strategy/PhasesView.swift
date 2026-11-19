@@ -83,8 +83,8 @@ struct PhasesView: View {
         .contentMargins(.bottom, 24, for: .scrollContent)
         .navigationTitle("Diet Phases").navigationBarTitleDisplayMode(.inline)
         .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Add Phase", systemImage: "plus") { adding = true }.tint(.primary) } }
-        .sheet(isPresented: $adding) { PhaseEditor(phase: nil, existing: sorted, unit: unit) { save($0) }.presentationDetents([.medium, .large]).presentationDragIndicator(.visible) }
-        .sheet(item: $editing) { p in PhaseEditor(phase: p, existing: sorted.filter { $0.id != p.id }, unit: unit) { save($0) }.presentationDetents([.medium, .large]).presentationDragIndicator(.visible) }
+        .sheet(isPresented: $adding) { PhaseEditor(phase: nil, existing: sorted, unit: unit) { save($0) }.shortSheet() }
+        .sheet(item: $editing) { p in PhaseEditor(phase: p, existing: sorted.filter { $0.id != p.id }, unit: unit) { save($0) }.shortSheet() }
         .confirmationDialog("Delete this phase?", isPresented: $confirmDelete, titleVisibility: .visible) {
             Button("Delete Phase", role: .destructive) { if let p = current { phases.removeAll { $0.id == p.id }; StrategyStore.phases = phases; selected = nil; Task { await PhaseSync.run(context: context) } } }
         }

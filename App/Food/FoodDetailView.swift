@@ -170,7 +170,7 @@ struct FoodDetailView: View {
                                                           servingText: s.label.split(separator: "(").first.map { $0.trimmingCharacters(in: .whitespaces) },
                                                           perServing: food.per100g.forGrams(s.grams), restaurantItem: true),
                                meal: meal, day: target.day, onSaved: { dismiss() })
-                .startsOwnStack()
+                .startsOwnStack().tallSheet()
             }
             .confirmationDialog("Remove this entry?", isPresented: $confirmRemove, titleVisibility: .visible) {
                 Button("Remove from Log", role: .destructive) { remove() }

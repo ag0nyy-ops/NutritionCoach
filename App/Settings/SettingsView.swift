@@ -69,7 +69,7 @@ struct SettingsView: View {
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { commitGoal(); commitTargets(); dismiss() } } }
-            .sheet(isPresented: $showGoalSetup, onDismiss: { loadGoal(); loadTargets() }) { GoalSetupView() }
+            .sheet(isPresented: $showGoalSetup, onDismiss: { loadGoal(); loadTargets() }) { GoalSetupView().tallSheet() }
             .onAppear { loadGoal(); loadTargets() }
             .onChange(of: prefs.alpha) { _, _ in refresh() }
             .onChange(of: prefs.pick) { _, _ in refresh() }

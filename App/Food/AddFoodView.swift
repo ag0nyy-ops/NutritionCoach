@@ -214,7 +214,7 @@ struct AddFoodView: View {
             Button { open(c, lib) } label: {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(c.name).lineLimit(1)
+                        Text(c.name).oneLineUnlessLargeText()
                         Text(FoodRowText.subtitle(c, portion: last, applied: applied)).font(.footnote).foregroundStyle(.secondary).lineLimit(2)
                     }
                     Spacer(minLength: 4)

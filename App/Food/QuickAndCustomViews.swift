@@ -90,7 +90,7 @@ struct QuickAddSheet: View {
             }
             .sensoryFeedback(.success, trigger: saved)
         }
-        .presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
+        .shortSheet()
     }
 
     private func save() {

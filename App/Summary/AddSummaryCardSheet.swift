@@ -31,7 +31,7 @@ struct AddSummaryCardSheet: View {
             .navigationTitle("Add Card").navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } }
         }
-        .presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
+        .shortSheet()
         .tint(.actionGreen)
     }
 }

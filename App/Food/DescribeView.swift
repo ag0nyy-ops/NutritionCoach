@@ -174,7 +174,7 @@ struct DescribeView: View {
             Button { editing = r } label: {
                 HStack(spacing: 10) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(r.match?.name ?? (r.isAI ? r.item.query.capitalized : "No match for “\(r.item.query)”")).font(.body).lineLimit(1)
+                        Text(r.match?.name ?? (r.isAI ? r.item.query.capitalized : "No match for “\(r.item.query)”")).font(.body).oneLineUnlessLargeText()
                         Text(amountText(r)).font(.footnote).foregroundStyle(.secondary)
                         HStack(spacing: 5) {
                             if isPhoto { Circle().fill(r.dot).frame(width: 8, height: 8).accessibilityHidden(true) }
@@ -294,6 +294,6 @@ private struct DescribeMatchEditor: View {
                 }
             }
         }
-        .presentationDetents([.large])
+        .tallSheet()
     }
 }

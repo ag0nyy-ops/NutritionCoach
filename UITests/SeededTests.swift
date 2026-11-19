@@ -53,6 +53,8 @@ final class SeededTests: AppTestCase {
         XCTAssertTrue(wait(any("of the way from 196.0 to 168.0 lb"), 15).exists, "the seeded goal is Lose to 168")
         app.buttons["Maintain"].tap()
         XCTAssertTrue(wait(any("Holding your weight"), 8).exists, "Maintain applies at once")
+        XCTAssertFalse(app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Daily target, 2,500 kcal'")).firstMatch.waitForExistence(timeout: 3),
+                       "and today's target moves to maintenance immediately, not at the next check-in")
         XCTAssertTrue(app.navigationBars["Plan"].exists, "and without a sheet")
         XCTAssertFalse(app.navigationBars["About You"].exists || app.navigationBars["Your Goal"].exists)
         app.buttons["Lose"].tap()

@@ -27,6 +27,8 @@ struct StrategyView: View {
     /// A goal type picked on the first screen that still needs a goal weight (Lose or Gain from a goal with none on that side of your weight).
     @State private var pendingKind: GoalKind?
     @State private var goalWeightText = ""
+    /// Set when the goal was just changed here: the check-in refresh that follows may update this week's waiting check-in but never creates one.
+    @State private var goalJustChanged = false
     @FocusState private var goalWeightFocused: Bool
     @State private var showDietSetup = false
     @State private var macrosVersion = 0          // the macro rules live in UserDefaults, which the view doesn't observe: bump this to re-read them
@@ -67,7 +69,7 @@ struct StrategyView: View {
                         }
                         NavigationLink(value: StrategyRoute.advanced) { Text("Advanced") }
                     } footer: {
-                        Text("Calories follow a changed goal or rate at your next check-in. Advanced has diet phases, the macro split, the calorie schedule and the safety limits.")
+                        Text("Changing your goal updates today's calories; a changed rate follows at your next check-in. Advanced has diet phases, the macro split, the calorie schedule and the safety limits.")
                     }
                     .id("program")
                 }
@@ -104,7 +106,7 @@ struct StrategyView: View {
             .sheet(isPresented: $showTweak) { tweakSheet(st) }
             .sensoryFeedback(.success, trigger: thisWeek?.accepted)
             .task(id: key) {
-                await model.refresh(context); ensureCheckIn(); loadRate()
+                await model.refresh(context); ensureCheckIn(create: !goalJustChanged); goalJustChanged = false; loadRate()
                 #if DEBUG
                 if DebugLaunch.flag("printStrategy") { print(debugSummary()) }
                 #endif
@@ -273,7 +275,7 @@ struct StrategyView: View {
 
     // MARK: check-in plumbing
 
-    private func ensureCheckIn() {
+    private func ensureCheckIn(create: Bool = true) {
         let st = st
         guard let input = st.checkInInput(snapshot: model.snapshot) else { return }
         let p = CheckInEngine.propose(input)
@@ -282,7 +284,7 @@ struct StrategyView: View {
             guard c.accepted == nil else { return }
             c.oldExpenditure = input.previousExpenditure ?? input.expenditure; c.newExpenditure = input.expenditure
             c.oldKcal = input.currentKcal; c.newKcal = p.newKcal; c.trendKg = input.weightKg; c.proposalJSON = json
-        } else if model.loaded {
+        } else if model.loaded, create {
             let c = CheckIn(date: latestDay, oldExpenditure: input.previousExpenditure ?? input.expenditure, newExpenditure: input.expenditure,
                             oldKcal: input.currentKcal, newKcal: p.newKcal, trendKg: input.weightKg)
             c.proposalJSON = json
@@ -397,8 +399,8 @@ struct StrategyView: View {
     }
 
     /// Lose / Maintain / Gain. A segmented control changes the goal in place. Maintain needs nothing more; Lose or Gain keep the goal weight you
-    /// already have when it is on the right side of your weight, otherwise a goal weight is asked for right here. Only the goal changes: calories
-    /// follow at the next check-in, with the usual step limits, exactly as when the rate slider moves.
+    /// already have when it is on the right side of your weight, otherwise a goal weight is asked for right here. The new goal sets today's target
+    /// at once, through the same planner and writer the goal setup used (rate cap and coach floor apply); weekly check-ins stay for adjustments.
     private func goalRow(_ st: StrategyState) -> some View {
         let current = goals.first?.kind ?? .maintain
         let shown = pendingKind ?? current
@@ -460,6 +462,17 @@ struct StrategyView: View {
         if let g = goals.first { g.kind = k; g.startKg = w; g.goalKg = goalKg; g.rateKgPerWeek = signed; g.isActive = true }
         else { context.insert(Goal(kind: k, startKg: w, goalKg: goalKg, rateKgPerWeek: signed)) }
         try? context.save()
+        // the new plan's target, exactly as the goal setup wrote it: the planner applies the rate cap and the coach floor, macros are split by body weight
+        goalJustChanged = true
+        let fresh = StrategyState.make(goal: goals.first, targets: targets, snapshot: model.snapshot)
+        let expenditure = fresh.expenditure ?? fresh.profile.map { ExpenditureSeed.kcal($0, weightKg: w, on: .now) }
+        if let e = expenditure {
+            let o = fresh.outcome ?? TargetPlanner.plan(expenditure: e, kind: k, requestedRateKgPerWeek: abs(signed), weightKg: w, coachFloor: fresh.coachFloor)
+            let macros = MacroSplit.compute(kcal: o.kcal, weightKg: w, settings: StrategyStore.macros)
+            TargetWriter.write(kcal: o.kcal, macros: macros, source: "plan", effectiveFrom: .now, context: context)
+            StrategyStore.aggressiveStart = nil
+            StrategyStore.lastTrendKg = w
+        }
         pendingKind = nil; goalWeightText = ""
         loadRate()
     }

@@ -40,6 +40,7 @@ struct QuickAddSheet: View {
 
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.embeddedInStack) private var embedded
     @Environment(AppRouter.self) private var router
     @State private var kcal: String
     @State private var protein: String
@@ -66,7 +67,7 @@ struct QuickAddSheet: View {
     private var valid: Bool { effectiveKcal > 0 }
 
     var body: some View {
-        NavigationStack {
+        StackIfNeeded {
             Form {
                 Section {
                     NumberRow(label: "Calories", text: $kcal, unit: "kcal", tint: .calories)
@@ -81,7 +82,7 @@ struct QuickAddSheet: View {
             .keyboardDone()
             .navigationTitle(editing == nil ? "Quick Add" : "Edit Quick Add").navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) }
+                if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) } }
                 ToolbarItem(placement: .confirmationAction) { Button("Add", systemImage: "checkmark") { save() }.disabled(!valid) }
                 if let e = editing {
                     ToolbarItem(placement: .bottomBar) { Button("Remove from Log", role: .destructive) { FoodRepository.removeFromHealth(e); context.delete(e); try? context.save(); dismiss() } }
@@ -129,6 +130,7 @@ struct CustomFoodForm: View {
 
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.embeddedInStack) private var embedded
     @Environment(AppRouter.self) private var router
     @State private var name: String
     @State private var brand: String
@@ -182,7 +184,7 @@ struct CustomFoodForm: View {
     private var valid: Bool { !name.trimmingCharacters(in: .whitespaces).isEmpty && entered.kcal > 0 && per100g != nil && (perServingBasis && !isRestaurantItem ? serving != nil : true) }
 
     var body: some View {
-        NavigationStack {
+        StackIfNeeded {
             Form {
                 if let note = prefill?.note {
                     Section { Label(note, systemImage: "text.viewfinder").font(.footnote).foregroundStyle(.secondary) }
@@ -239,7 +241,7 @@ struct CustomFoodForm: View {
             .keyboardDone()
             .navigationTitle(isRestaurantItem ? "New Menu Item" : "New Food").navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) }
+                if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) } }
                 ToolbarItem(placement: .confirmationAction) { Button("Save", systemImage: "checkmark") { save(log: false) }.disabled(!valid) }
             }
             .onChange(of: state) { _, s in

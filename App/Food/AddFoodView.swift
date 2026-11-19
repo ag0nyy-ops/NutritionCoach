@@ -3,9 +3,9 @@ import SwiftData
 import NutritionCore
 import NutritionModels
 
-private enum AddSheet: Identifiable {
-    case quick, describe, newFood, newRecipe, photo, places
-    var id: Int { switch self { case .quick: 0; case .describe: 1; case .newFood: 2; case .newRecipe: 3; case .photo: 4; case .places: 5 } }
+/// Everything Add Food opens is pushed inside its one sheet (a back button, no sheets on sheets, nothing timed).
+private enum AddRoute: Hashable {
+    case detail(FoodDetailTarget), quick, describe, newFood, newRecipe, photo, places, menuItem(place: String)
 }
 
 /// The Search tab: find a food (library + Open Food Facts + USDA), or scan / describe / quick-add one.
@@ -17,15 +17,14 @@ struct AddFoodView: View {
     @State private var model = FoodSearchModel()
     @State private var tab = 0
     @State private var added: [String: UUID] = [:]          // dedupe key -> the log entry the + button created
-    @State private var detail: FoodDetailTarget?
-    @State private var sheet: AddSheet?
+    @State private var path = NavigationPath()          // untyped: Places pushes its own chain and category pages onto the same stack
     @State private var scanner: ScanMode?
     @FocusState private var searchFocused: Bool
 
     private let tabs = ["Recent", "Favorites", "My Foods", "Recipes"]
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $path) {
             List {
                 if searching {
                     resultsSection
@@ -57,61 +56,63 @@ struct AddFoodView: View {
                         Button("Done") { router.addedCount = 0; added = [:]; router.showAddFood = false }.buttonStyle(.glassProminent).tint(.actionGreen)
                     } else {
                         Menu {
-                            Button("New Food", systemImage: "fork.knife") { sheet = .newFood }
-                            Button("New Recipe", systemImage: "list.bullet.rectangle") { sheet = .newRecipe }
+                            Button("New Food", systemImage: "fork.knife") { path.append(AddRoute.newFood) }
+                            Button("New Recipe", systemImage: "list.bullet.rectangle") { path.append(AddRoute.newRecipe) }
                         } label: { Label("Create", systemImage: "plus") }.tint(.primary)
                     }
                 }
             }
             .sensoryFeedback(.success, trigger: router.addedCount)
             .task(id: model.query) { await model.fetch(library: localCandidates) }
-            .sheet(item: $detail) { FoodDetailView(target: $0) }
-            .sheet(item: $sheet) { which in
-                switch which {
-                case .quick: QuickAddSheet(meal: router.addMeal, day: router.logDay, countsAsAdded: true).presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
-                case .describe: DescribeView(meal: router.addMeal, day: router.logDay)
-                case .newFood: CustomFoodForm(prefill: nil, meal: router.addMeal, day: router.logDay)
-                case .newRecipe: RecipeEditor()
-                case .photo: PhotoMealView(meal: router.addMeal, day: router.logDay) { sheet = $0 == .describe ? .describe : .quick }
-                case .places: RestaurantsView(meal: router.addMeal, day: router.logDay) { next in
-                    // the place isn't listed: hand over to the describe / photo flow once this sheet has closed
-                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { sheet = next == .describe ? .describe : .photo }
-                }
-                }
-            }
+            .navigationDestination(for: AddRoute.self) { destination($0).pushedInStack() }
             .fullScreenCover(item: $scanner) { ScannerView(mode: $0, meal: router.addMeal, day: router.logDay) }
-            .onDisappear { added = [:]; router.addedCount = 0 }
             #if DEBUG
             .task {
                 if let q = DebugLaunch.searchQuery { model.query = q }
                 try? await Task.sleep(for: .seconds(1.2))
                 switch DebugLaunch.sheet {
-                case "describe": sheet = .describe
-                case "quick": sheet = .quick
-                case "recipe": sheet = .newRecipe
-                case "photo": sheet = .photo
-                case "newFood": sheet = .newFood
-                case "places": sheet = .places
+                case "describe": path = NavigationPath([AddRoute.describe])
+                case "quick": path = NavigationPath([AddRoute.quick])
+                case "recipe": path = NavigationPath([AddRoute.newRecipe])
+                case "photo": path = NavigationPath([AddRoute.photo])
+                case "newFood": path = NavigationPath([AddRoute.newFood])
+                case "places": path = NavigationPath([AddRoute.places])
                 case "barcode": scanner = .barcode
                 case "label": scanner = .label
                 case "detail":
                     if let f = library.first(where: { $0.canSwitchPrep }) {
-                        detail = FoodDetailTarget(candidate: FoodRepository.candidate(f), meal: router.addMeal, day: router.logDay, fromSearch: true,
-                                                  lastPortion: Portion(.ounces, 8), lastPrep: .raw)
+                        path = NavigationPath([AddRoute.detail(FoodDetailTarget(candidate: FoodRepository.candidate(f), meal: router.addMeal, day: router.logDay, fromSearch: true,
+                                                         lastPortion: Portion(.ounces, 8), lastPrep: .raw))])
                     }
                 case "detailServing":       // a food with a household serving and alternates, opened with a typed amount
                     var c = FoodCandidate(name: "Egg, whole, raw", externalID: "demo-egg", source: .usda, per100g: Nutrition(kcal: 143, protein: 12.6, carbs: 0.7, fat: 9.5),
                                           servingGrams: 50, servingLabel: "1 egg (50 g)")
                     c.servings = [Serving(quantity: 1, unit: "cup", grams: 245)]
-                    detail = FoodDetailTarget(candidate: c, meal: router.addMeal, day: router.logDay, fromSearch: true,
-                                              applied: QuantityQuery.parse("2 eggs").flatMap { ServingResolver.apply($0, to: c.resolvedServing) })
+                    path = NavigationPath([AddRoute.detail(FoodDetailTarget(candidate: c, meal: router.addMeal, day: router.logDay, fromSearch: true,
+                                                     applied: QuantityQuery.parse("2 eggs").flatMap { ServingResolver.apply($0, to: c.resolvedServing) }))])
                 default: break
                 }
             }
             #endif
         }
         .tint(.actionGreen)
-        .presentationDetents([.large])
+        .onDisappear { added = [:]; router.addedCount = 0 }            // on the sheet itself: the root list also "disappears" whenever a page is pushed
+    }
+
+    @ViewBuilder private func destination(_ route: AddRoute) -> some View {
+        switch route {
+        case .detail(let target): FoodDetailView(target: target)
+        case .quick: QuickAddSheet(meal: router.addMeal, day: router.logDay, countsAsAdded: true)
+        case .describe: DescribeView(meal: router.addMeal, day: router.logDay)
+        case .newFood: CustomFoodForm(prefill: nil, meal: router.addMeal, day: router.logDay)
+        case .newRecipe: RecipeEditor()
+        case .photo: PhotoMealView(meal: router.addMeal, day: router.logDay) { path = NavigationPath([$0 == .describe ? AddRoute.describe : AddRoute.quick]) }
+        case .places:
+            RestaurantsView(meal: router.addMeal, day: router.logDay,
+                            onFallback: { next in path = NavigationPath([next == .describe ? AddRoute.describe : AddRoute.photo]) },
+                            onOpen: { path.append(AddRoute.detail($0)) }, onNewItem: { path.append(AddRoute.menuItem(place: $0)) })
+        case .menuItem(let place): CustomFoodForm(prefill: CustomFoodPrefill(brand: place, restaurantItem: true), meal: router.addMeal, day: router.logDay)
+        }
     }
 
     /// Every way of adding food, as one row of identical labelled tiles pinned under the Recents (one tap away, always visible).
@@ -119,10 +120,10 @@ struct AddFoodView: View {
         let tiles = Group {
             addWith("Barcode", "barcode.viewfinder", spoken: "Scan Barcode") { scanner = .barcode }
             addWith("Label", "text.viewfinder", spoken: "Scan Label") { scanner = .label }
-            addWith("Places", "fork.knife", spoken: "Restaurants and Places") { sheet = .places }
-            addWith("Photo", "camera", spoken: "Log from a Photo") { sheet = .photo }
-            addWith("Describe", "sparkles", spoken: "Describe a Meal") { sheet = .describe }
-            addWith("Calories", "bolt", spoken: "Quick Add Calories") { sheet = .quick }
+            addWith("Places", "fork.knife", spoken: "Restaurants and Places") { path.append(AddRoute.places) }
+            addWith("Photo", "camera", spoken: "Log from a Photo") { path.append(AddRoute.photo) }
+            addWith("Describe", "sparkles", spoken: "Describe a Meal") { path.append(AddRoute.describe) }
+            addWith("Calories", "bolt", spoken: "Quick Add Calories") { path.append(AddRoute.quick) }
         }
         return Group {
             if typeSize >= .xLarge { ScrollView(.horizontal, showsIndicators: false) { HStack(spacing: 8) { tiles }.padding(.horizontal, 16) } }
@@ -182,7 +183,7 @@ struct AddFoodView: View {
                 if model.loading { HStack { ProgressView(); Text("Searching…").foregroundStyle(.secondary) } }
                 else {
                     ContentUnavailableView.search(text: model.query).listRowBackground(Color.clear)
-                    Button("Create “\(model.query)”", systemImage: "plus") { sheet = .newFood }
+                    Button("Create “\(model.query)”", systemImage: "plus") { path.append(AddRoute.newFood) }
                 }
             }
         } else {
@@ -237,9 +238,9 @@ struct AddFoodView: View {
 
     private func open(_ c: FoodCandidate, _ lib: FoodItem?) {
         let last = lib.flatMap { $0.lastAmount > 0 ? Portion($0.lastUnit, $0.lastAmount) : nil }
-        detail = FoodDetailTarget(candidate: c, meal: router.addMeal, day: router.logDay, fromSearch: true,
-                                  lastPortion: last, lastPrep: lib.flatMap { $0.lastAmount > 0 && $0.lastPrep != .none ? $0.lastPrep : FoodRepository.defaultPrep($0) },
-                                  applied: model.applied(c), onAdded: { added[c.dedupeKey] = $0.id })
+        path.append(AddRoute.detail(FoodDetailTarget(candidate: c, meal: router.addMeal, day: router.logDay, fromSearch: true,
+                                             lastPortion: last, lastPrep: lib.flatMap { $0.lastAmount > 0 && $0.lastPrep != .none ? $0.lastPrep : FoodRepository.defaultPrep($0) },
+                                             applied: model.applied(c), onAdded: { added[c.dedupeKey] = $0.id })))
     }
 
     /// One tap: log your last amount (or one serving) to the chosen meal; tap again to undo.

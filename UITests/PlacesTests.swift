@@ -69,6 +69,7 @@ final class PlacesTests: AppTestCase {
         let name = app.textFields.matching(NSPredicate(format: "placeholderValue BEGINSWITH 'Item'")).firstMatch
         name.tap(); name.typeText("Test McWrap")
         XCTAssertEqual(app.textFields.matching(NSPredicate(format: "placeholderValue == 'Restaurant'")).firstMatch.value as? String, "McDonald's", "the place is filled in")
+        app.keyboards.buttons["return"].tap()                                          // the form is a pushed page: put the name field's keyboard away before the next field
         let kcal = app.cells.containing(.staticText, identifier: "Calories").textFields.firstMatch
         kcal.tap(); kcal.typeText("410")
         XCTAssertEqual(kcal.value as? String, "410")

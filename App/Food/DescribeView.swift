@@ -77,6 +77,7 @@ struct DescribeView: View {
     var note: String?
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.embeddedInStack) private var embedded
     @Environment(AppRouter.self) private var router
     @Query(sort: \FoodItem.name) private var library: [FoodItem]
     #if DEBUG
@@ -96,7 +97,7 @@ struct DescribeView: View {
     private var total: Double { included.reduce(0) { $0 + $1.nutrition.kcal } }
 
     var body: some View {
-        NavigationStack {
+        StackIfNeeded {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     if let note { Label(note, systemImage: "info.circle").font(.footnote).foregroundStyle(.secondary).padding(.horizontal, 4) }
@@ -141,7 +142,7 @@ struct DescribeView: View {
             .background(Color.page)
             .scrollDismissesKeyboard(.interactively)
             .navigationTitle(isPhoto ? "Review Photo" : "Describe Food").navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } }
+            .toolbar { if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } } }
             .safeAreaInset(edge: .bottom) {
                 Button(action: addAll) {
                     Text(included.isEmpty ? "Add to \(meal.name)" : "Add \(included.count) \(included.count == 1 ? "Item" : "Items") to \(meal.name)").font(.headline).frame(maxWidth: .infinity)

@@ -120,7 +120,7 @@ final class RealDataFlowsTests: AppTestCase {
         wait(app.buttons["New Recipe"]).tap()
         let name = wait(app.textFields.firstMatch, 8); name.tap(); name.typeText("Test bowl")
         XCTAssertTrue(wait(app.buttons["Add Ingredient"], 5).exists)
-        app.buttons["Close"].firstMatch.tap()
+        app.navigationBars.buttons.firstMatch.tap()              // the recipe is a pushed page now: Back, then Close
     }
 
     // MARK: text sizes

@@ -7,6 +7,7 @@ import NutritionModels
 struct RecipeEditor: View {
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.embeddedInStack) private var embedded
 
     struct Ingredient: Identifiable { let id = UUID(); var food: FoodCandidate; var grams: Double }
 
@@ -44,7 +45,7 @@ struct RecipeEditor: View {
     private var valid: Bool { !name.trimmingCharacters(in: .whitespaces).isEmpty && !ingredients.isEmpty && cookedGrams > 0 }
 
     var body: some View {
-        NavigationStack {
+        StackIfNeeded {
             List {
                 Section("Name") { TextField("Recipe name", text: $name).font(.title3.weight(.semibold)) }
                 ingredientsSection
@@ -53,7 +54,7 @@ struct RecipeEditor: View {
             }
             .navigationTitle("New Recipe").navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) }
+                if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Cancel", systemImage: "xmark") { dismiss() }.tint(.primary) } }
                 ToolbarItem(placement: .confirmationAction) { Button("Save recipe", systemImage: "checkmark") { save() }.disabled(!valid).tint(.actionGreen) }
             }
             // the weight is typed in a sheet, not an alert: a sheet is a real screen (decimal pad, focus, VoiceOver) and an alert is a popup

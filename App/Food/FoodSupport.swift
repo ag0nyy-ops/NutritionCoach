@@ -22,6 +22,28 @@ extension Color {
     static let actionOrange = Color(red: 0.80, green: 0.40, blue: 0.02)
 }
 
+// MARK: pushed or presented
+
+private struct EmbeddedInStackKey: EnvironmentKey { static let defaultValue = false }
+extension EnvironmentValues {
+    /// True for a screen that is pushed inside another NavigationStack (the Add Food sheet pushes its screens instead of stacking sheets).
+    var embeddedInStack: Bool { get { self[EmbeddedInStackKey.self] } set { self[EmbeddedInStackKey.self] = newValue } }
+}
+extension View {
+    /// Marks a navigation destination: its content must not open a NavigationStack of its own, and drops its Close button (the back button does that).
+    func pushedInStack() -> some View { environment(\.embeddedInStack, true) }
+    /// A sheet opened from a pushed screen starts over: it needs its own stack.
+    func startsOwnStack() -> some View { environment(\.embeddedInStack, false) }
+}
+
+/// A screen's NavigationStack when it is presented on its own, nothing when it is already pushed inside one.
+struct StackIfNeeded<Content: View>: View {
+    @Environment(\.embeddedInStack) private var embedded
+    private let content: Content
+    init(@ViewBuilder content: () -> Content) { self.content = content() }
+    var body: some View { if embedded { content } else { NavigationStack { content } } }
+}
+
 enum Macro: CaseIterable {
     case calories, protein, carbs, fat
     var color: Color { switch self { case .calories: .calories; case .protein: .protein; case .carbs: .carbs; case .fat: .fat } }

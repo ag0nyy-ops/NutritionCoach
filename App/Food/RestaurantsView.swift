@@ -10,17 +10,18 @@ struct RestaurantsView: View {
     let meal: Meal
     let day: Date
     let onFallback: (Fallback) -> Void
+    /// Open a food's detail page / the new-menu-item form: pushed by the Add Food stack this page lives in, so one path holds every page.
+    let onOpen: (FoodDetailTarget) -> Void
+    let onNewItem: (String) -> Void
 
     private enum Route: Hashable { case place(String), category(place: String, category: String) }
-    private struct NewItem: Identifiable { let id = UUID(); let place: String }
 
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.embeddedInStack) private var embedded
     @Query(sort: \FoodItem.name) private var library: [FoodItem]
     @State private var index: LocalFoodIndex?
     @State private var chains: [String] = []
     @State private var query = ""
-    @State private var detail: FoodDetailTarget?
-    @State private var newItem: NewItem?
     @State private var loaded = false
 
     /// Places you added items for yourself (custom foods with a restaurant name).
@@ -28,7 +29,7 @@ struct RestaurantsView: View {
     private func matches(_ name: String) -> Bool { query.trimmingCharacters(in: .whitespaces).isEmpty || FoodText.normalize(name).contains(FoodText.normalize(query)) }
 
     var body: some View {
-        NavigationStack {
+        StackIfNeeded {
             List {
                 let mine = myPlaces.filter(matches), listed = chains.filter(matches)
                 if !mine.isEmpty { Section("My Places") { ForEach(mine, id: \.self) { p in NavigationLink(p, value: Route.place(p)) } } }
@@ -40,9 +41,9 @@ struct RestaurantsView: View {
                     Section { HStack { ProgressView(); Text("Loading menus…").foregroundStyle(.secondary) } }
                 }
                 Section {
-                    Button("Add a Custom Item", systemImage: "plus") { newItem = NewItem(place: query.trimmingCharacters(in: .whitespaces)) }
-                    Button("Describe the Meal", systemImage: "sparkles") { dismiss(); onFallback(.describe) }
-                    Button("Log from a Photo", systemImage: "camera") { dismiss(); onFallback(.photo) }
+                    Button("Add a Custom Item", systemImage: "plus") { onNewItem(query.trimmingCharacters(in: .whitespaces)) }
+                    Button("Describe the Meal", systemImage: "sparkles") { onFallback(.describe) }          // the one sheet's stack swaps this page for that one
+                    Button("Log from a Photo", systemImage: "camera") { onFallback(.photo) }
                 } header: { Text("Place Not Listed") } footer: {
                     Text("A description or photo is estimated on this iPhone and labeled “AI estimate”. A custom item is saved to My Foods.")
                 }
@@ -53,16 +54,12 @@ struct RestaurantsView: View {
             .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Restaurant")
             .autocorrectionDisabled()
             .navigationTitle("Places").navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } }
+            .toolbar { if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } } }
             .navigationDestination(for: Route.self) { route in
                 switch route {
                 case .place(let p): placeScreen(p)
                 case .category(let p, let c): categoryScreen(p, c)
                 }
-            }
-            .sheet(item: $detail) { FoodDetailView(target: $0) }
-            .sheet(item: $newItem) { n in
-                CustomFoodForm(prefill: CustomFoodPrefill(brand: n.place, restaurantItem: true), meal: meal, day: day)
             }
             .task {
                 let engine = await FoodSearchHub.shared.engine
@@ -86,7 +83,7 @@ struct RestaurantsView: View {
                     }
                 }
             }
-            Section { Button("Add a Custom Item", systemImage: "plus") { newItem = NewItem(place: place) } } footer: {
+            Section { Button("Add a Custom Item", systemImage: "plus") { onNewItem(place) } } footer: {
                 Text("For an item that isn't listed, or whose numbers have changed.")
             }
         }
@@ -115,7 +112,7 @@ struct RestaurantsView: View {
 
     private func itemRow(_ c: FoodCandidate, title: String) -> some View {
         Button {
-            detail = FoodDetailTarget(candidate: c, meal: meal, day: day, fromSearch: true)
+            onOpen(FoodDetailTarget(candidate: c, meal: meal, day: day, fromSearch: true))
         } label: {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 VStack(alignment: .leading, spacing: 2) {

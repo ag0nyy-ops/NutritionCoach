@@ -16,6 +16,7 @@ struct PhotoMealView: View {
     let day: Date
     var onFallback: (PhotoFallback) -> Void = { _ in }
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.embeddedInStack) private var embedded
     @Query(sort: \FoodItem.name) private var library: [FoodItem]
     @AppStorage(SettingsKey.photoCloud, store: SharedStore.defaults) private var photoCloud = false
     @State private var picked: PhotosPickerItem?
@@ -46,7 +47,7 @@ struct PhotoMealView: View {
         if let rows {
             DescribeView(meal: meal, day: day, preloaded: rows, note: note)
         } else {
-            NavigationStack {
+            StackIfNeeded {
                 VStack(spacing: 18) {
                     Spacer(minLength: 0)
                     switch phase {
@@ -59,7 +60,7 @@ struct PhotoMealView: View {
                 .padding(24)
                 .background(Color.page)
                 .navigationTitle("Photo").navigationBarTitleDisplayMode(.inline)
-                .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { stop(); dismiss() }.tint(.primary) } }
+                .toolbar { if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { stop(); dismiss() }.tint(.primary) } } }
                 .onChange(of: picked) { _, item in
                     guard let item else { return }
                     phase = .working; step = .reading

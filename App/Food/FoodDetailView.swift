@@ -4,7 +4,9 @@ import NutritionCore
 import NutritionModels
 
 /// What the detail sheet is for: adding a food to a meal, or editing a logged entry.
-struct FoodDetailTarget: Identifiable {
+struct FoodDetailTarget: Identifiable, Hashable {
+    static func == (a: Self, b: Self) -> Bool { a.id == b.id }
+    func hash(into hasher: inout Hasher) { hasher.combine(id) }
     let id = UUID()
     var candidate: FoodCandidate?
     var entry: LogEntry?
@@ -30,6 +32,7 @@ struct FoodDetailView: View {
     let target: FoodDetailTarget
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.embeddedInStack) private var embedded
     @Environment(AppRouter.self) private var router
 
     private let food: FoodCandidate
@@ -102,7 +105,7 @@ struct FoodDetailView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        StackIfNeeded {
             ScrollViewReader { proxy in
             List {
                 Section {
@@ -143,7 +146,7 @@ struct FoodDetailView: View {
             .keyboardDone()
             .navigationTitle(isEdit ? "Edit Entry" : "Add Food").navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) }
+                if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } }
                 ToolbarItem(placement: .primaryAction) {
                     Button(favorite ? "Remove from favorites" : "Add to favorites", systemImage: favorite ? "star.fill" : "star") { toggleFavorite() }
                         .tint(.yellow)
@@ -166,6 +169,7 @@ struct FoodDetailView: View {
                                                           servingText: s.label.split(separator: "(").first.map { $0.trimmingCharacters(in: .whitespaces) },
                                                           perServing: food.per100g.forGrams(s.grams), restaurantItem: true),
                                meal: meal, day: target.day, onSaved: { dismiss() })
+                .startsOwnStack()
             }
             .confirmationDialog("Remove this entry?", isPresented: $confirmRemove, titleVisibility: .visible) {
                 Button("Remove from Log", role: .destructive) { remove() }

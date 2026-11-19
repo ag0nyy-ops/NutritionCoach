@@ -274,6 +274,13 @@ final class FoodSearchEngineTests: XCTestCase {
         XCTAssertEqual(FoodRanker.features(row, query: e.parse("quarter pounder"))[i], 0)
     }
 
+    func test_noGarbledNamesAndApostropheSIsKept() {
+        XCTAssertFalse(SearchFixture.rows.contains { $0.name.contains("\u{FFFD}") || $0.brand.contains("\u{FFFD}") || $0.category.contains("\u{FFFD}") }, "the 31° Below names were repaired")
+        XCTAssertTrue(SearchFixture.rows.contains { $0.name == "Oreo 31° Below, Small" })
+        let mac = ServingResolver.resolve(ServingFacts(portions: [FoodPortionInfo(amount: nil, unit: nil, modifier: nil, text: "1 MCDonald's Mac Jr", gramWeight: 135, rank: 1)]))
+        XCTAssertTrue(mac.serving.label.localizedCaseInsensitiveContains("mcdonald's mac jr"), mac.serving.label)
+    }
+
     func test_labelThousandsComma() {
         let l = LabelParser.parse(lines: ["Nutrition Facts", "Serving size 1 meal (400g)", "Calories 1,010", "Total Fat 40g", "Sodium 1,200mg", "Total Carbohydrate 10,5g", "Protein 30g"])
         XCTAssertEqual(l.kcal, 1010); XCTAssertEqual(l.sodiumMg, 1200); XCTAssertEqual(l.carbs, 10.5)

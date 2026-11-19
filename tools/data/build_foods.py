@@ -209,7 +209,12 @@ def clean(foods):
     """Rows whose source weight is plainly wrong (a 170 g yogurt entered as 0.67 g is 22,400 kcal per 100 g). Per-serving numbers were right,
     but anything logged by weight was not. Branded: dropped. MenuStat: kept as a per-item food with no weight; drinks published in "g" too (fl oz mislabelled)."""
     out, dropped, unweighed = [], 0, 0
+    fixed = 0
     for f in foods:
+        # Baskin-Robbins "31° Below": the degree sign arrived as a replacement character (the source file is not UTF-8 there)
+        for i in (2, 3, 4):
+            if "\ufffd" in f[i]: f[i] = f[i].replace("31\ufffd", "31\u00b0").replace("\ufffd", ""); fixed += 1
+        if f[0] == 3 and isinstance(f[8], list) and f[8] and isinstance(f[8][0], str) and "\ufffd" in f[8][0]: f[8][0] = f[8][0].replace("31\ufffd", "31\u00b0").replace("\ufffd", "")
         core = f[5]
         bad = core[0] > 902 or core[1] + core[2] + core[3] > 101
         if f[0] == 4 and bad: dropped += 1; continue
@@ -217,7 +222,7 @@ def clean(foods):
             g = f[6][0][4]
             f[5] = [r3(v * g / 100) for v in core]; f[6][0][4] = 0; unweighed += 1
         out.append(f)
-    print("clean: dropped", dropped, "branded rows; made", unweighed, "menu items per-item")
+    print("clean: dropped", dropped, "branded rows; made", unweighed, "menu items per-item; repaired", fixed, "names")
     return out
 
 def write(head, foods):

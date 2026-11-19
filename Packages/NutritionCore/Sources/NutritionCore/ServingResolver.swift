@@ -197,6 +197,7 @@ public struct HouseholdMeasure: Equatable, Sendable {
 
     /// "crisps" -> "crisp", "cookies" -> "cookie", "sandwiches" -> "sandwich"; multi-word units keep their words ("grilled link").
     static func singular(_ s: String) -> String {
+        if s.hasSuffix("'s") || s.hasSuffix("\u{2019}s") { return s }                     // "McDonald's" is a name, not a plural: it was cut to "mcdonald'"
         var words = s.split(separator: " ").map(String.init)
         if words.count > 1 { words[0] = singular(words[0]) }
         guard var w = words.last else { return "" }

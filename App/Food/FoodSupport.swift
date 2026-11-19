@@ -6,8 +6,9 @@ import NutritionModels
 // MARK: theme (system colours; carbs are yellow, not orange)
 
 extension Color {
-    /// System yellow (#FFD60A in dark mode).
-    static let carbs = Color.yellow
+    /// Yellow. System yellow (#FFD60A) in dark mode; on a light page it is a deeper golden yellow, because the system one is 1.6:1 against white
+    /// and the carbs numbers are text.
+    static let carbs = Color(UIColor { $0.userInterfaceStyle == .dark ? .systemYellow : UIColor(red: 0.69, green: 0.52, blue: 0.0, alpha: 1) })
     static let protein = Color.blue
     static let fat = Color(red: 1.0, green: 0.40, blue: 0.24)        // red-orange
     /// Calories past the target: the second lap and the "over" number turn amber.

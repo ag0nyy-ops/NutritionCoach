@@ -80,7 +80,9 @@ struct NutrientPanelView: View {
         }
         .opacity(v == nil ? 0.8 : 1)
         .accessibilityElement(children: .combine)
-        .accessibilityLabel(v == nil ? "\(n.displayName), not listed" : "")
+        // VoiceOver read nothing for a listed nutrient: the label was the empty string. Say the name, the amount and the share of the daily value.
+        .accessibilityLabel(v == nil ? "\(n.displayName), not listed"
+                            : "\(n.displayName), \(format(v ?? 0, n))\(partial.contains(n.rawValue) ? " or more" : "")" + (pct.map { ", \(Int($0.rounded())) percent of daily value" } ?? ""))
     }
 
     private func bar(_ p: Double, _ color: Color) -> some View { ProgressView(value: p).tint(color) }

@@ -163,7 +163,7 @@ struct StrategyView: View {
                         Text("\(Int((frac * 100).rounded()))%").font(.system(.largeTitle, weight: .semibold))
                         Text("to \(Fmt.weight(g.goalKg, unit)) \(unit.rawValue)").foregroundStyle(.secondary)
                     }
-                    ProgressView(value: frac).tint(.actionGreen)
+                    ProgressView(value: frac).tint(.actionGreen).accessibilityHidden(true)          // a 4 pt bar: the percentage beside it says the same
                     HStack { Text("Start \(Fmt.weight(g.startKg, unit))"); Spacer(); Text("Now \(Fmt.weight(w, unit))"); Spacer(); Text("Goal \(Fmt.weight(g.goalKg, unit))") }
                         .font(.footnote).foregroundStyle(.secondary)
                 }

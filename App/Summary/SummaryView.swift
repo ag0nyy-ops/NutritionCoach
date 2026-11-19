@@ -166,7 +166,7 @@ struct SummaryView: View {
             Text(title).font(.title3.weight(.semibold)).foregroundStyle(.secondary)
             Spacer()
             if let (label, action) = trailing {
-                Button(action: action) { HStack(spacing: 4) { Text(label); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)) } }.font(.subheadline).foregroundStyle(.tint).frame(minHeight: 44)
+                Button(action: action) { HStack(spacing: 4) { Text(label); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)) }.frame(minWidth: 44, minHeight: 44).contentShape(Rectangle()) }.font(.subheadline).foregroundStyle(.tint)
             }
         }
         .padding(.horizontal, 16).padding(.top, 8)          // 16 + the page's 16 = the card text edge (it was 20, 4 pt in from the card text)

@@ -121,6 +121,7 @@ struct FoodDetailView: View {
                         HStack(spacing: 8) { macro("Protein", n.protein, .protein); macro("Carbs", n.carbs, .carbs); macro("Fat", n.fat, .fat) }
                     }
                     .frame(maxWidth: .infinity)
+                    .accessibilityElement(children: .combine)
                 }
                 amountSection
                 if food.source == .restaurant {                                   // a chain's published menu numbers (MenuStat), which are a snapshot of one year

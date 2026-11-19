@@ -1,4 +1,5 @@
 import Foundation
+import os
 import NutritionCore
 
 /// USDA FoodData Central over the network. A barcode query looks the product up; anything else is a text search.
@@ -38,10 +39,13 @@ extension ParsedQuery {
 public final class FoodSearchHub: Sendable {
     public static let shared = FoodSearchHub()
     private let engineTask: Task<FoodSearchEngine, Never>
+    /// The opened index, once it is open, for the few places that need one answer without waiting (a food's other servings).
+    private let opened = OSAllocatedUnfairLock<LocalFoodIndex?>(initialState: nil)
 
     /// Opens both index files off the main thread. Nothing is built at launch: the bundled foods arrive already indexed (`foods.sqlite`
     /// in the app, made by `test_buildBundledIndex`), so the first search has the whole index. `folder` nil = Application Support.
     public init(bundled: URL? = Bundle.main.url(forResource: "foods", withExtension: "sqlite"), folder: URL? = nil) {
+        let opened = self.opened
         engineTask = Task.detached(priority: .userInitiated) {
             let started = Date()
             let base = bundled.flatMap { try? LocalFoodIndex(readOnly: $0.path) }
@@ -55,12 +59,23 @@ public final class FoodSearchHub: Sendable {
                 for suffix in ["", "-wal", "-shm"] { try? FileManager.default.removeItem(atPath: old.path + suffix) }
             }
             let engine = FoodSearchEngine(index: index)
+            opened.withLock { $0 = index }
             print("food index: \(index?.count ?? 0) foods ready in \(Int(Date().timeIntervalSince(started) * 1000)) ms\(base == nil ? " (no prebuilt index in this bundle)" : ""); USDA key: \(SharedStore.usdaKeySource)")
             return engine
         }
     }
 
     public var engine: FoodSearchEngine { get async { await engineTask.value } }
+
+    /// The other household servings the index holds for a food that was saved to the library (the library keeps one serving per food, so
+    /// "1 cup" and "1 Grand Mac" were gone once a food was logged). Looked up by the food's source id; empty when it is not in the index.
+    public func alternateServings(for c: FoodCandidate) -> [Serving] {
+        guard let id = c.externalID, !id.isEmpty, let index = opened.withLock({ $0 }) else { return [] }
+        for key in ["\(c.source.rawValue):\(id)", "usda:\(id)", "menustat:\(id)"] {
+            if let hit = index.food(key: key) { return hit.servings + [hit.serving] }
+        }
+        return []
+    }
     /// Starts opening the index (call at launch so the first search doesn't wait for it).
     public func warmUp() { _ = engineTask }
 

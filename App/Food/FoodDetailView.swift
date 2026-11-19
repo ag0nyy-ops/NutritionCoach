@@ -69,6 +69,7 @@ struct FoodDetailView: View {
             prep = target.lastPrep ?? c.state            // the state the food's own numbers and serving describe
         }
         if serving.isPer100g, portion.unit == .servings { portion = Portion(.grams, portion.amount * 100) }      // no serving from the source: count grams
+        if c.servings.isEmpty, c.localID != nil { c.servings = FoodSearchHub.shared.alternateServings(for: c) }      // a saved food keeps only one serving: ask the index for the rest
         var seen = Set<String>()
         servings = ([serving, c.serving] + c.servings).filter { !$0.isPer100g && $0.grams > 0 && seen.insert($0.label).inserted }
         food = c

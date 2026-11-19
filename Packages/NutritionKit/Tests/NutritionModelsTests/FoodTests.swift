@@ -132,6 +132,26 @@ final class FoodAPITests: XCTestCase {
         withExtendedLifetime(c) {}
     }
 
+    /// A food saved to the library keeps one serving; its other household servings come back from the bundled index.
+    func test_savedFoodGetsItsAlternateServingsBackFromTheIndex() async throws {
+        let repo = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+        let folder = FileManager.default.temporaryDirectory.appending(path: "hub-\(UUID().uuidString)")
+        let hub = FoodSearchHub(bundled: repo.appending(path: "App/Resources/foods.sqlite"), folder: folder)
+        _ = await hub.engine
+        let c = try container(), ctx = c.mainContext
+        let saved = FoodItem(name: "Big Mac (McDonalds)", source: .usda, per100g: Nutrition(kcal: 257, protein: 11.8, carbs: 20.1, fat: 15), servingGrams: 205, servingLabel: "1 McDonald's Big Mac")
+        saved.externalID = "2706916"
+        ctx.insert(saved)
+        let candidate = FoodRepository.candidate(saved)
+        XCTAssertTrue(candidate.servings.isEmpty, "the library keeps one serving")
+        let labels = hub.alternateServings(for: candidate).map(\.label)
+        XCTAssertTrue(labels.contains { $0.localizedCaseInsensitiveContains("Grand Mac") } && labels.contains { $0.localizedCaseInsensitiveContains("Mac Jr") }, "\(labels)")
+        XCTAssertTrue(labels.contains { $0.localizedCaseInsensitiveContains("mcdonald's") }, "the apostrophe-s is not cut: \(labels)")
+        XCTAssertTrue(hub.alternateServings(for: FoodCandidate(name: "Mine", source: .custom, per100g: Nutrition())).isEmpty)
+        try? FileManager.default.removeItem(at: folder)
+        withExtendedLifetime(c) {}
+    }
+
     func test_rawCookedLogEntryNutrition() throws {
         let c = try container(), ctx = c.mainContext
         let chicken = FoodItem(name: "Chicken Breast, raw", source: .usda, per100g: Nutrition(kcal: 120, protein: 22.5, carbs: 0, fat: 2.6), state: .raw)

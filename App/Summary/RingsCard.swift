@@ -31,6 +31,15 @@ struct RingsCard: View {
     /// The empty-state button (no target and nothing logged yet).
     var onLog: (() -> Void)? = nil
 
+    @Environment(\.dynamicTypeSize) private var typeSize
+    // The numbers and the rings grow with the text size (they were fixed point sizes, so only the labels grew), and at accessibility sizes the
+    // stats go under the rings instead of squeezing beside them.
+    @ScaledMetric(relativeTo: .title) private var numberSize: CGFloat = 25
+    @ScaledMetric(relativeTo: .subheadline) private var targetSize: CGFloat = 15
+    @ScaledMetric(relativeTo: .caption2) private var unitSize: CGFloat = 10
+    @ScaledMetric(relativeTo: .title3) private var leftSize: CGFloat = 22
+    @ScaledMetric(relativeTo: .largeTitle) private var ringSize: CGFloat = 160
+
     private var order: [RingMetric] {
         [.calories] + MacroRingOrder.order(protein: target?.protein ?? 0, carbs: target?.carbs ?? 0, fat: target?.fat ?? 0).map(RingMetric.init)
     }
@@ -41,7 +50,9 @@ struct RingsCard: View {
     var body: some View {
         let left = target.map { $0.kcal - eaten.kcal }
         let over = (left ?? 0) < 0
-        HStack(alignment: .center, spacing: 16) {
+        let stacked = typeSize.isAccessibilitySize
+        let layout = stacked ? AnyLayout(VStackLayout(alignment: .center, spacing: 16)) : AnyLayout(HStackLayout(alignment: .center, spacing: 16))
+        layout {
             rings(over: over)
             Group {
                 if isEmpty { emptyColumn } else {
@@ -81,7 +92,7 @@ struct RingsCard: View {
         let specs = order.map { m in
             RingSpec(id: m.rawValue, fraction: fraction(m), color: m.color, metric: RingColorMetric(rawValue: m.rawValue), glyph: m.glyph)
         }
-        return ConcentricRings(rings: specs, size: 160) { id in if let m = RingMetric(rawValue: id) { onOpen?(m) } }
+        return ConcentricRings(rings: specs, size: typeSize.isAccessibilitySize ? min(ringSize, 220) : min(ringSize, 200)) { id in if let m = RingMetric(rawValue: id) { onOpen?(m) } }
     }
 
     private func fraction(_ m: RingMetric) -> Double {
@@ -96,10 +107,10 @@ struct RingsCard: View {
         let v = m.value(eaten), t = m.target(target)
         return VStack(alignment: .leading, spacing: 0) {
             Text(m.title).font(.caption.weight(.bold))
-            (Text(NumFmt.grouped(v)).font(.system(size: 25, weight: .bold)).monospacedDigit()
-             + Text(t.map { " / \(NumFmt.grouped($0))" } ?? "").font(.system(size: 15, weight: .semibold)).monospacedDigit()
-             + Text(" \(m.unit.uppercased())").font(.system(size: 10, weight: .bold))).rolling(v)
-                .lineLimit(1).minimumScaleFactor(0.55)
+            (Text(NumFmt.grouped(v)).font(.system(size: numberSize, weight: .bold)).monospacedDigit()
+             + Text(t.map { " / \(NumFmt.grouped($0))" } ?? "").font(.system(size: targetSize, weight: .semibold)).monospacedDigit()
+             + Text(" \(m.unit.uppercased())").font(.system(size: unitSize, weight: .bold))).rolling(v)
+                .lineLimit(typeSize.isAccessibilitySize ? 3 : 1).minimumScaleFactor(0.55)
         }
         .foregroundStyle(color)
     }
@@ -107,7 +118,7 @@ struct RingsCard: View {
     @ViewBuilder private func footer(left: Double?, over: Bool) -> some View {
         if let left {
             HStack(alignment: .firstTextBaseline, spacing: 5) {
-                Text(NumFmt.grouped(abs(left))).font(.system(size: 22, weight: .bold)).monospacedDigit().rolling(left)
+                Text(NumFmt.grouped(abs(left))).font(.system(size: leftSize, weight: .bold)).monospacedDigit().rolling(left)
                 Text(over ? "kcal over" : "kcal left").font(.subheadline.weight(.medium)).foregroundStyle(.secondary)
             }
             .foregroundStyle(over ? Color(rgb: RingOvershoot.color(for: .calories, progress: calFraction)) : Color.primary)

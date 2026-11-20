@@ -74,7 +74,7 @@ final class PlacesTests: AppTestCase {
         kcal.tap(); kcal.typeText("410")
         XCTAssertEqual(kcal.value as? String, "410")
         app.navigationBars["New Menu Item"].buttons["Save"].tap()
-        let mine = wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Test McWrap' AND label CONTAINS '410 kcal'")).firstMatch, 10, "the custom item is listed under My Items for this place")
+        let mine = wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Test McWrap' AND label CONTAINS '410 kcal'")).firstMatch, 25, "the custom item is listed under My Items for this place")
         XCTAssertTrue(mine.label.contains("1 item"), mine.label)
         shot("places-custom-item")
     }

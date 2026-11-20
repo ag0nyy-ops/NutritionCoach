@@ -4,77 +4,75 @@ import XCTest
 final class SeededTests: AppTestCase {
     let seeds = ["-seedDemoWeights", "YES", "-seedDemoFood", "YES", "-seedDemoExpenditure", "YES", "-seedDemoStrategy", "YES"]
 
-    /// The calories the waiting check-in proposes ("2,350"). The seeded history moves a little from day to day, so a test reads it instead of assuming it.
-    func proposedKcal() -> String {
-        let label = wait(any("plan call for"), 15).label
-        return label.components(separatedBy: "call for ")[1].components(separatedBy: " kcal")[0]
+    /// The calories the waiting check-in suggests ("2,350" from "Suggested: 2,350 kcal (−150)"). The seeded history moves a little from day to day,
+    /// so a test reads it instead of assuming it.
+    func suggestedKcal() -> String {
+        let label = wait(app.staticTexts["plan-checkin-suggestion"], 15).label
+        return label.components(separatedBy: "Suggested: ")[1].components(separatedBy: " kcal")[0]
     }
 
     func testCheckInAcceptThenUndoRestoresTheTarget() {
         launch(seeds + ["-startTab", "plan"])
         XCTAssertTrue(waitForTargetCalories("2,500"), "the Plan tab leads with the daily target")
-        let proposed = proposedKcal()
-        // the check-in is one level down: Plan > Next Check-in
-        let row = wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 15)
-        XCTAssertTrue(row.label.contains("Ready now"), row.label)
-        row.tap()
-        let accept = wait(app.buttons["Accept New Targets"], 15, "the seeded check-in should propose new targets")
-        accept.tap()
+        let suggested = suggestedKcal()
+        wait(app.buttons["plan-checkin-accept"], 15).tap()                                  // one tap
+        XCTAssertTrue(waitForTargetCalories(suggested), "the daily target should show the accepted \(suggested)")
         XCTAssertTrue(wait(any("Targets updated"), 8).exists)
-        app.navigationBars.buttons.firstMatch.tap()
-        XCTAssertTrue(waitForTargetCalories(proposed), "the daily target should show the accepted \(proposed)")
-        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 8).tap()
-        wait(app.buttons["Undo"], 8).tap()
-        XCTAssertTrue(wait(app.buttons["Accept New Targets"], 8).exists, "the proposal should be pending again")
-        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertFalse(app.buttons["plan-checkin-accept"].exists)
+        wait(app.buttons["plan-checkin-undo"], 8, "Undo is shown after Accept").tap()
         XCTAssertTrue(waitForTargetCalories("2,500"), "Undo should restore the 2,500 target")
+        XCTAssertTrue(wait(app.buttons["plan-checkin-accept"], 8).exists, "the suggestion is waiting again")
     }
 
-    func testCheckInIsAcceptedInOneTapFromPlanAndTweakedInTwo() {
+    func testCheckInIsAdjustedInTwoTaps() {
         launch(seeds + ["-startTab", "plan"])
         XCTAssertTrue(waitForTargetCalories("2,500"))
-        let proposed = proposedKcal()
-        wait(app.buttons["checkin-inline-answer"], 15, "a waiting check-in is answered on the Plan screen").tap()          // tap 1: accepted
-        XCTAssertTrue(waitForTargetCalories(proposed), "one tap applies the proposed \(proposed)")
-        XCTAssertFalse(app.buttons["checkin-inline-answer"].exists)
-        wait(app.buttons["Undo"], 8, "Undo stays in sight after a one-tap answer").tap()
-        XCTAssertTrue(waitForTargetCalories("2,500"))
-        wait(app.buttons["checkin-inline-tweak"], 8).tap()                                                                  // tap 1: the sheet
+        let suggested = suggestedKcal()
+        wait(app.buttons["plan-checkin-adjust"], 15).tap()                                  // tap 1: the sheet
         wait(any("Tweak Targets"), 8)
-        app.buttons["Save"].tap()                                                                                           // tap 2: saved
-        XCTAssertTrue(waitForTargetCalories(proposed), "saving the untouched sheet applies the proposal")
-        wait(app.buttons["Undo"], 8).tap()
+        app.buttons["Save"].tap()                                                           // tap 2: saved
+        XCTAssertTrue(waitForTargetCalories(suggested), "saving the untouched sheet applies the suggestion")
+        wait(app.buttons["plan-checkin-undo"], 8).tap()
         XCTAssertTrue(waitForTargetCalories("2,500"))
+    }
+
+    func testCheckInDetailsAreInMore() {
+        launch(seeds + ["-startTab", "plan"])
+        wait(app.buttons["plan-more"], 15).tap()
+        wait(app.buttons["plan-more-checkin"], 8).tap()
+        XCTAssertTrue(wait(app.buttons["Accept New Targets"], 8, "the full check-in (numbers, diet break, history) is one level down in More").exists)
     }
 
     func testGoalSegmentChangesTheGoalInPlaceWithoutASheet() {
         launch(seeds + ["-startTab", "plan"])
         wait(app.navigationBars["Plan"], 15)
         XCTAssertTrue(wait(any("of the way from 196.0 to 168.0 lb"), 15).exists, "the seeded goal is Lose to 168")
+        wait(app.segmentedControls["plan-goal-picker"], 8)
         app.buttons["Maintain"].tap()
         XCTAssertTrue(wait(any("Holding your weight"), 8).exists, "Maintain applies at once")
         XCTAssertFalse(app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Daily target, 2,500 kcal'")).firstMatch.waitForExistence(timeout: 3),
                        "and today's target moves to maintenance immediately, not at the next check-in")
         XCTAssertTrue(app.navigationBars["Plan"].exists, "and without a sheet")
         XCTAssertFalse(app.navigationBars["About You"].exists || app.navigationBars["Your Goal"].exists)
+        // Lose needs a goal weight: the rate screen is pushed (not a sheet) and asks for it
         app.buttons["Lose"].tap()
-        let field = wait(app.textFields["goal-weight-field"], 8, "Lose needs a goal weight, asked for right there")
-        XCTAssertTrue(app.navigationBars["Plan"].exists)
-        field.typeText("190")
+        let field = wait(app.textFields["plan-goal-weight-field"], 8, "Lose needs a goal weight, asked for on the rate screen")
+        XCTAssertTrue(app.navigationBars["Rate"].exists)
+        field.tap(); field.typeText("190")
         XCTAssertTrue(wait(any("must be below"), 5).exists, "a goal above your weight is refused with a reason")
-        XCTAssertFalse(app.buttons["Switch to Lose"].isEnabled)
+        XCTAssertFalse(app.buttons["plan-goal-weight-save"].isEnabled)
         for _ in 0..<3 { field.typeText(XCUIKeyboardKey.delete.rawValue) }
         field.typeText("170")
-        app.buttons["Switch to Lose"].tap()
-        XCTAssertTrue(wait(any("170.0 lb"), 8, "the new goal weight shows in the goal caption").exists)
-        XCTAssertFalse(app.textFields["goal-weight-field"].exists)
-        // picking Gain asks again; going back to the current segment cancels without changing anything
+        app.buttons["plan-goal-weight-save"].tap()
+        XCTAssertTrue(wait(app.navigationBars["Plan"], 8).exists, "switching goes back to the Plan screen")
+        XCTAssertTrue(wait(any("170.0 lb"), 8, "the new goal weight shows under the picker").exists)
+        // Gain asks again; backing out changes nothing
         app.buttons["Gain"].tap()
-        wait(app.textFields["goal-weight-field"], 8)
-        app.buttons["Lose"].tap()
-        XCTAssertFalse(app.textFields["goal-weight-field"].exists)
+        wait(app.textFields["plan-goal-weight-field"], 8)
+        app.navigationBars.buttons.firstMatch.tap()
+        wait(app.navigationBars["Plan"], 8)
         XCTAssertTrue(any("170.0 lb").exists, "still the Lose goal")
-        shot("plan-goal-inline")
+        shot("plan-goal-rate-screen")
     }
 
     func testSummaryAddIsAPullDownMenu() {
@@ -86,23 +84,43 @@ final class SeededTests: AppTestCase {
         XCTAssertTrue(wait(app.buttons["Save"], 8, "Weight opens the weigh-in sheet").exists)
     }
 
-    func testPlanFirstScreenIsSixRowsAndAdvancedHoldsTheRest() {
+    func testPlanRootIsThreeSectionsAndMoreHoldsTheRest() {
         launch(seeds + ["-startTab", "plan"])
         wait(app.navigationBars["Plan"], 15)
+        for header in ["Today", "Goal", "Weekly check-in"] { XCTAssertTrue(app.staticTexts[header].exists, header) }
+        XCTAssertTrue(app.staticTexts["plan-daily-target"].exists); XCTAssertTrue(app.staticTexts["plan-macros"].exists || app.otherElements["plan-macros"].exists || any("Protein").exists)
         for label in ["Lose", "Maintain", "Gain"] { XCTAssertTrue(app.buttons[label].exists, label) }
-        XCTAssertTrue(any("Rate").exists); XCTAssertTrue(any("Daily target").exists)
-        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Diet Style'")).firstMatch.exists)
-        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Diet Phases'")).firstMatch.exists, "phases are not on the first screen")
-        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Schedule'")).firstMatch.exists)
-        XCTAssertLessThanOrEqual(app.cells.count, 8, "goal, rate, daily target, diet style, next check-in, its answer row while a check-in waits, Advanced (the list reports its footer as one more cell)")
-        shot("plan-first-screen")
-        app.buttons["Advanced"].tap()
+        XCTAssertTrue(app.buttons["plan-rate-row"].exists); XCTAssertTrue(app.buttons["plan-more"].exists)
+        XCTAssertTrue(app.buttons["plan-checkin-accept"].exists && app.buttons["plan-checkin-adjust"].exists)
+        let accept = app.buttons["plan-checkin-accept"].frame, adjust = app.buttons["plan-checkin-adjust"].frame
+        XCTAssertEqual(accept.height, adjust.height, accuracy: 1, "Accept and Adjust are the same height")
+        XCTAssertEqual(accept.width, adjust.width, accuracy: 1, "and the same width")
+        // none of the rest is on the root
+        for label in ["Redo diet setup", "Diet Style", "Diet phases", "Advanced", "Coach floor"] {
+            XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label CONTAINS %@", label)).firstMatch.exists, "\(label) is under More, not on the Plan screen")
+        }
+        XCTAssertLessThanOrEqual(app.cells.count, 12, "target, macros, goal, rate, suggestion, buttons, More (the list reports each section's header and footer as cells too)")
+        shot("plan-root")
+        app.buttons["plan-more"].tap()
+        wait(app.navigationBars["More"], 8)
+        for id in ["plan-more-diet-setup", "plan-more-phases", "plan-more-checkin", "plan-more-advanced"] { XCTAssertTrue(app.buttons[id].exists, id) }
+        XCTAssertTrue(any("Coach floor").exists); XCTAssertTrue(any("900 kcal").exists, "the manual floor is stated")
+        XCTAssertTrue(any("1.0% of body weight a week").exists); XCTAssertTrue(any("0.5% of body weight a week").exists)
+        app.buttons["plan-more-advanced"].tap()
         wait(app.navigationBars["Advanced"], 8)
         for label in ["Diet Phases", "Macro Split", "Schedule"] { XCTAssertTrue(any(label).exists, label) }
-        for _ in 0..<2 { app.swipeUp() }
-        XCTAssertTrue(wait(any("Coach Floor"), 5).exists); XCTAssertTrue(any("900 kcal").exists, "the manual floor is stated")
-        XCTAssertTrue(any("1.0% of body weight a week").exists); XCTAssertTrue(any("0.5% of body weight a week").exists)
         shot("plan-advanced")
+    }
+
+    func testPlanReflowsAtAX5AndTheCheckInButtonsStack() {
+        launch(seeds + ["-startTab", "plan"], large: "AccessibilityXXXL")
+        let accept = app.buttons["plan-checkin-accept"], adjust = app.buttons["plan-checkin-adjust"]
+        for _ in 0..<8 where !(accept.exists && adjust.exists && accept.isHittable && adjust.isHittable) { app.swipeUp() }
+        XCTAssertTrue(accept.exists && adjust.exists, "both buttons are reachable by scrolling")
+        XCTAssertGreaterThanOrEqual(adjust.frame.minY, accept.frame.maxY, "at AX5 Accept and Adjust are stacked, not side by side")
+        XCTAssertEqual(accept.frame.width, adjust.frame.width, accuracy: 1, "equal widths")
+        XCTAssertEqual(accept.frame.height, adjust.frame.height, accuracy: 1, "equal heights")
+        shot("plan-ax5-checkin")
     }
 
     func testRingsCardOpensTheDetailScreenWithDayAndWeek() {
@@ -124,28 +142,27 @@ final class SeededTests: AppTestCase {
         app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", "Daily target, \(value) kcal")).firstMatch.waitForExistence(timeout: 10)
     }
 
-    func testRateSliderKeepsItsRealValueAfterSwitchingUnits() {
+    func testRateScreenKeepsItsRealValueAfterSwitchingUnits() {
         launch(seeds + ["-startTab", "plan"])
-        for _ in 0..<3 { app.swipeUp() }
-        let before = wait(any("Rate"), 8)
-        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'lb/wk'")).count > 0, "rate should read in lb first")
+        wait(app.buttons["plan-rate-row"], 10).tap()
+        wait(app.navigationBars["Rate"], 8)
+        XCTAssertTrue(wait(app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'lb/wk'")).firstMatch, 8).exists, "rate should read in lb first")
+        app.navigationBars.buttons.firstMatch.tap()
         // Settings > Units > kg
-        app.swipeDown(); app.swipeDown(); app.swipeDown()
-        app.buttons["Profile and Settings"].tap()
+        app.buttons["plan-settings"].tap()
         wait(app.navigationBars["Settings"], 8)
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Weight'")).firstMatch.tap()
         wait(app.buttons["kg"], 5).tap()
         app.buttons["Done"].firstMatch.tap()
-        for _ in 0..<3 { app.swipeUp() }
+        wait(app.buttons["plan-rate-row"], 10).tap()
         let kgRates = app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'kg/wk'"))
         XCTAssertTrue(kgRates.firstMatch.waitForExistence(timeout: 10), "rate should now read in kg")
         let text = kgRates.allElementsBoundByIndex.map { $0.label }.joined(separator: " | ")
         XCTAssertFalse(text.contains("1.0 kg/wk"), "the lb number must not be reinterpreted as kg (it would be 2.2x too fast): \(text)")
-        _ = before
         shot("rate-after-kg")
         // put the unit back so later tests start in lb
-        for _ in 0..<3 { app.swipeDown() }
-        app.buttons["Profile and Settings"].tap()
+        app.navigationBars.buttons.firstMatch.tap()
+        app.buttons["plan-settings"].tap()
         wait(app.navigationBars["Settings"], 8)
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Weight'")).firstMatch.tap()
         wait(app.buttons["lb"], 5).tap()
@@ -157,7 +174,7 @@ final class SeededTests: AppTestCase {
         XCTAssertTrue(wait(any("Aggressive cut"), 12).exists)
         XCTAssertTrue(any("day 3 of max 7").exists)
         tab("Food"); XCTAssertTrue(wait(any("Aggressive cut"), 8).exists)
-        tab("Plan"); XCTAssertTrue(wait(any("Aggressive cut"), 8).exists)
+        tab("Plan"); XCTAssertTrue(wait(any("Below your"), 8).exists, "the Plan screen says it in a plain footer line")
     }
 
     func testEnergyScreenOpensWithSeededHistory() {

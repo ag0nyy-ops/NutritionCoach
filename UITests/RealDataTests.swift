@@ -32,7 +32,7 @@ final class RealDataTests: AppTestCase {
 
         // Plan: the check-in's "new" expenditure equals it, and Daily Targets show the same calories as Summary
         tab("Plan")
-        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 12).tap()
+        wait(app.buttons["plan-more"], 12).tap(); wait(app.buttons["plan-more-checkin"], 8).tap()           // Plan > More > Check-in and history
         let checkIn = wait(any("→"), 10, "no check-in row on Plan > Next Check-in").label
         XCTAssertTrue(checkIn.contains(expenditure!), "check-in '\(checkIn)' should end at \(expenditure!)")
         let nowOnPlan = texts.first { $0.contains(weight!) }

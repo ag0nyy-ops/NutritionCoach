@@ -8,7 +8,7 @@ final class RealDataFlowsTests: AppTestCase {
     func testCheckInTweakThenUndo() {
         launch()
         tab("Plan")
-        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 12).tap()
+        wait(app.buttons["plan-more"], 12).tap(); wait(app.buttons["plan-more-checkin"], 8).tap()           // Plan > More > Check-in and history
         let tweak = wait(app.buttons["Tweak…"], 12, "the check-in should offer Tweak…")
         tweak.tap()
         wait(any("Tweak Targets"), 8)
@@ -25,7 +25,7 @@ final class RealDataFlowsTests: AppTestCase {
     func testCheckInKeepCurrent() {
         launch()
         tab("Plan")
-        wait(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Next Check-in'")).firstMatch, 12).tap()
+        wait(app.buttons["plan-more"], 12).tap(); wait(app.buttons["plan-more-checkin"], 8).tap()           // Plan > More > Check-in and history
         wait(app.buttons["Keep current targets"], 12).tap()
         XCTAssertTrue(wait(any("Keeping current targets"), 8).exists)
         app.buttons["Undo"].tap()
@@ -37,8 +37,8 @@ final class RealDataFlowsTests: AppTestCase {
     func testPhasesAddEditDelete() {
         launch()
         tab("Plan")
-        wait(app.buttons["Advanced"], 8).tap()
-        wait(any("Diet Phases"), 8).tap()
+        wait(app.buttons["plan-more"], 8).tap()
+        wait(app.buttons["plan-more-phases"], 8).tap()
         wait(app.navigationBars["Diet Phases"])
         let beforeCount = app.buttons.matching(NSPredicate(format: "label CONTAINS 'weeks'")).count
         app.buttons["Add Phase"].tap()

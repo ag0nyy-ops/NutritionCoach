@@ -7,7 +7,7 @@ final class AccessibilityAuditTests: AppTestCase {
     private let screens: [(name: String, args: [String])] = [
         ("summary", []), ("food", ["-startTab", "food"]), ("add-food", ["-startTab", "food", "-openAddFood", "YES"]),
         ("food-detail", ["-startTab", "food", "-openAddFood", "YES", "-openSheet", "detail"]), ("plan", ["-startTab", "plan"]),
-        ("check-in", ["-startTab", "plan", "-strategyRoute", "checkin"]), ("search", ["-startTab", "search", "-globalQuery", "chicken"]),
+        ("check-in", ["-startTab", "plan", "-strategyRoute", "checkin"]), ("rate", ["-startTab", "plan", "-strategyRoute", "rate"]), ("more", ["-startTab", "plan", "-strategyRoute", "more"]), ("search", ["-startTab", "search", "-globalQuery", "chicken"]),
         ("settings", ["-openSettings", "YES"]),
     ]
     /// Collects the issues from the audit's handler (which may not capture the test case itself under Swift 6).

@@ -3,10 +3,11 @@ import SwiftData
 import NutritionCore
 import NutritionModels
 
-enum StrategyRoute: Hashable { case history, phases, macros, expenditure, trainingDays, checkIn, advanced }
+enum StrategyRoute: Hashable { case history, phases, macros, expenditure, trainingDays, checkIn, advanced, rate, more }
 
-/// The Plan tab. First screen: goal, rate, daily target, diet style, next check-in, Advanced. The weekly check-in and everything adjustable less often
-/// (phases, macro split, calorie schedule, safety limits) are one level down. UI only: the numbers come from `StrategyState` / `PlanResolver` as before.
+/// The Plan tab: one List, three sections and one row. Today (the target, read-only), Goal (Lose / Maintain / Gain and the rate screen), Weekly check-in
+/// (Accept and Adjust, or when the next one is), and More (everything else, one level down). UI only: the numbers come from `StrategyState` /
+/// `PlanResolver`, and a goal change writes the target through the same planner and `TargetWriter` as before.
 struct StrategyView: View {
     @Environment(\.modelContext) private var context
     @Environment(\.scenePhase) private var scenePhase
@@ -50,38 +51,23 @@ struct StrategyView: View {
     var body: some View {
         NavigationStack(path: $path) {
             let st = st
-            ScrollViewReader { proxy in
             List {
-                if st.aggressive.isOn { Section { AggressiveBanner(status: st.aggressive, floor: st.coachFloor) }.listRowBackground(Color.clear).listRowInsets(EdgeInsets()) }
                 if st.target == nil && st.expenditure == nil {
                     setupSection
-                    Section { dietStyleRow(st); NavigationLink(value: StrategyRoute.advanced) { Text("Advanced") } }
                 } else {
-                    // The whole plan in six rows; everything else is one level down.
-                    Section {
-                        goalRow(st)
-                        rateRow(st)
-                        dailyTargetRow(st)
-                        dietStyleRow(st)
-                        NavigationLink(value: StrategyRoute.checkIn) { LabeledContent("Next Check-in", value: checkInSummary) }
-                        if let c = thisWeek, let p = proposal {
-                            if c.accepted == nil { checkInInline(c, p, st) } else if answeredHere { doneRow(c, p) }
-                        }
-                        NavigationLink(value: StrategyRoute.advanced) { Text("Advanced") }
-                    } footer: {
-                        Text("Changing your goal updates today's calories; a changed rate follows at your next check-in. Advanced has diet phases, the macro split, the calorie schedule and the safety limits.")
-                    }
-                    .id("program")
+                    todaySection(st)
+                    goalSection(st)
+                    checkInSection(st)
+                }
+                Section {
+                    NavigationLink(value: StrategyRoute.more) { Label("More", systemImage: "ellipsis.circle") }.accessibilityIdentifier("plan-more")
                 }
             }
-            #if DEBUG
-            .task { if UserDefaults.standard.string(forKey: "strategyRoute") == "program" { try? await Task.sleep(for: .seconds(1.5)); proxy.scrollTo("program", anchor: .top) } }
-            #endif
-            .contentMargins(.bottom, 80, for: .scrollContent)
+            .listStyle(.insetGrouped)
             .navigationTitle("Plan")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button("Profile and Settings", systemImage: "person.crop.circle") { showSettings = true }.tint(.primary)
+                    Button("Profile and settings", systemImage: "person.crop.circle") { showSettings = true }.tint(.primary).accessibilityIdentifier("plan-settings")
                 }
             }
             .sheet(isPresented: $showSettings, onDismiss: { Task { await model.refresh(context) } }) { SettingsView().tallSheet() }
@@ -100,6 +86,8 @@ struct StrategyView: View {
                 case .trainingDays: TrainingDaysView(schedule: $schedule)
                 case .checkIn: checkInScreen(self.st)
                 case .advanced: advancedScreen(self.st)
+                case .rate: rateScreen(self.st)
+                case .more: moreScreen(self.st)
                 }
             }
             .sheet(isPresented: $showGoal, onDismiss: { goalPick = nil; Task { await model.refresh(context) } }) { GoalSetupView(startKind: goalPick).tallSheet() }
@@ -116,11 +104,10 @@ struct StrategyView: View {
             .task {
                 if let r = UserDefaults.standard.string(forKey: "strategyRoute") {
                     try? await Task.sleep(for: .seconds(1))
-                    switch r { case "phases": path = [.phases]; case "macros": path = [.macros]; case "history": path = [.history]; case "goal": showGoal = true; case "tweak": showTweak = true; case "checkin": path = [.checkIn]; case "advanced": path = [.advanced]; default: break }
+                    switch r { case "phases": path = [.phases]; case "macros": path = [.macros]; case "history": path = [.history]; case "goal": showGoal = true; case "tweak": showTweak = true; case "checkin": path = [.checkIn]; case "advanced": path = [.advanced]; case "rate": path = [.rate]; case "more": path = [.more]; default: break }
                 }
             }
             #endif
-            }
         }
     }
 
@@ -140,11 +127,11 @@ struct StrategyView: View {
     private var setupSection: some View {
         Section {
             ContentUnavailableView {
-                Label("Set Up Your Plan", systemImage: "target")
+                Label("Set up your plan", systemImage: "target")
             } description: {
-                Text("Choose a goal and a weekly rate. Calories follow from your expenditure.")
+                Text("Choose a goal and a weekly rate. Your calories follow from how much you burn.")
             } actions: {
-                Button("Get Started") { showGoal = true }.buttonStyle(.borderedProminent).tint(.actionGreen)
+                Button("Get started") { showGoal = true }.buttonStyle(.borderedProminent).controlSize(.large).accessibilityIdentifier("plan-get-started")
             }
             .listRowBackground(Color.clear)
         }
@@ -226,26 +213,6 @@ struct StrategyView: View {
         }
     }
 
-    /// A waiting check-in answered on the Plan screen itself: Accept (or Keep, or Return) is one tap, Tweak is two (open, Save).
-    /// The numbers behind it, the diet-break option and the history stay one level down in Next Check-in.
-    private func checkInInline(_ c: CheckIn, _ p: CheckInProposal, _ st: StrategyState) -> some View {
-        let title = p.action == .adjust ? "Accept" : p.action == .keep ? "Keep Current" : "Return to \(NumFmt.grouped(p.newKcal)) kcal"
-        let answer = Button { answeredHere = true; if p.action == .keep { keep(c) } else { accept(c, p, st) } } label: { Text(title).font(.headline).frame(maxWidth: .infinity) }
-            .buttonStyle(.borderedProminent).tint(p.action == .adjust ? Color.actionGreen : p.action == .keep ? Color.gray : Color.actionOrange)
-            .accessibilityIdentifier("checkin-inline-answer")
-        let tweak = Button { answeredHere = true; showTweak = true } label: { Text("Tweak…").frame(maxWidth: .infinity) }
-            .buttonStyle(.bordered).tint(.primary).accessibilityIdentifier("checkin-inline-tweak")
-        return VStack(alignment: .leading, spacing: 10) {
-            Text(p.headline).font(.subheadline)
-            ViewThatFits(in: .horizontal) {
-                HStack(spacing: 10) { answer; tweak }
-                VStack(spacing: 10) { answer; tweak }
-            }
-            .controlSize(.large)
-        }
-        .padding(.vertical, 4)
-    }
-
     /// The one prominent action of the check-in.
     private func primaryAction(_ title: String, tint: Color, action: @escaping () -> Void) -> some View {
         Button(action: action) { Text(title).font(.headline).frame(maxWidth: .infinity, minHeight: 44) }
@@ -264,12 +231,12 @@ struct StrategyView: View {
     }
 
     private func doneRow(_ c: CheckIn, _ p: CheckInProposal) -> some View {
-        HStack {
+        VStack(alignment: .leading, spacing: 12) {
             Label(c.accepted == true ? "Targets updated" : "Keeping current targets", systemImage: c.accepted == true ? "checkmark.circle.fill" : "minus.circle.fill")
                 .symbolEffect(.bounce, value: c.accepted)
                 .foregroundStyle(c.accepted == true ? .green : .secondary)
-            Spacer()
-            Button("Undo") { undo(c) }.buttonStyle(.borderless)
+            Button { undo(c) } label: { Text("Undo").frame(maxWidth: .infinity) }
+                .buttonStyle(.bordered).controlSize(.large).accessibilityIdentifier("plan-checkin-undo")
         }
     }
 
@@ -387,45 +354,81 @@ struct StrategyView: View {
         }
     }
 
-    // MARK: first screen rows
+    // MARK: the Plan screen
 
-    /// Opens the guided diet setup (the five questions that decide the macro split).
-    private func dietStyleRow(_ st: StrategyState) -> some View {
-        Button { showDietSetup = true } label: {
-            LabeledContent("Diet Style") { HStack(spacing: 6) { Text(st.macros.guided == nil ? "Balanced" : "Guided"); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary) } }
-        }
-        .foregroundStyle(.primary)
+    /// Today: the target in force, read-only (the stored target, which the goal and the check-ins write; nothing is edited here).
+    @ViewBuilder private func todaySection(_ st: StrategyState) -> some View {
+        let t = st.target
+        Section {
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text(t.map { NumFmt.grouped($0.kcal) } ?? "—").font(.system(.largeTitle, design: .rounded, weight: .semibold)).monospacedDigit().foregroundStyle(Color.actionGreen)
+                    .rolling(t?.kcal ?? 0)
+                Text("kcal").font(.title3.weight(.semibold)).foregroundStyle(.secondary)
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityLabel("Daily target, \(t.map { NumFmt.grouped($0.kcal) } ?? "not set") kcal")
+            .accessibilityIdentifier("plan-daily-target")
+            if let t {
+                ViewThatFits(in: .horizontal) {
+                    HStack(alignment: .top, spacing: 24) {
+                        macroColumn("Protein", t.protein, .protein); macroColumn("Carbs", t.carbs, .carbs); macroColumn("Fat", t.fat, .fat)
+                    }
+                    VStack(alignment: .leading, spacing: 8) {
+                        macroRow("Protein", t.protein, .protein); macroRow("Carbs", t.carbs, .carbs); macroRow("Fat", t.fat, .fat)
+                    }
+                }
+                .accessibilityIdentifier("plan-macros")
+            }
+        } header: { Text("Today") } footer: { aggressiveNote(st) }
     }
 
-    /// Lose / Maintain / Gain. A segmented control changes the goal in place. Maintain needs nothing more; Lose or Gain keep the goal weight you
-    /// already have when it is on the right side of your weight, otherwise a goal weight is asked for right here. The new goal sets today's target
-    /// at once, through the same planner and writer the goal setup used (rate cap and coach floor apply); weekly check-ins stay for adjustments.
-    private func goalRow(_ st: StrategyState) -> some View {
+    private func macroColumn(_ name: String, _ grams: Double, _ color: Color) -> some View {
+        VStack(spacing: 2) {
+            Text("\(NumFmt.int(grams)) g").font(.system(.title3, design: .rounded, weight: .semibold)).monospacedDigit().foregroundStyle(color).lineLimit(1)
+            Text(name).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+        }
+        .fixedSize(horizontal: true, vertical: false)          // a column that cannot stay on one line does not fit: the rows below take over
+        .frame(maxWidth: .infinity)
+        .accessibilityElement(children: .combine)
+    }
+
+    private func macroRow(_ name: String, _ grams: Double, _ color: Color) -> some View {
+        LabeledContent(name) { Text("\(NumFmt.int(grams)) g").font(.system(.body, design: .rounded, weight: .semibold)).monospacedDigit().foregroundStyle(color) }
+    }
+
+    /// The below-the-floor notice, as plain footer text (it is a safety message, so it stays on this screen).
+    @ViewBuilder private func aggressiveNote(_ st: StrategyState) -> some View {
+        switch st.aggressive {
+        case .off: EmptyView()
+        case .active(let day):
+            Label("Below your \(NumFmt.grouped(st.coachFloor)) kcal floor, day \(day) of \(StrategyLimits.aggressiveMaxDays) at most. Short-term only.", systemImage: "flame").foregroundStyle(.orange)
+        case .expired(let day):
+            Label("Day \(day), past the \(StrategyLimits.aggressiveMaxDays)-day limit. Return to \(NumFmt.grouped(st.coachFloor)) kcal or take a diet break.", systemImage: "exclamationmark.triangle.fill").foregroundStyle(.orange)
+        }
+    }
+
+    /// Goal: Lose / Maintain / Gain, and the rate. A segmented control changes the goal in place and writes today's target at once, through the same
+    /// planner and writer the goal setup used (the rate cap and coach floor apply). Maintain needs nothing more; Lose or Gain keep the goal weight you
+    /// already have when it is on the right side of your weight, otherwise the rate screen asks for one (a goal that makes no sense would tell the
+    /// check-in your goal is already reached). Weekly check-ins stay for adjustments.
+    @ViewBuilder private func goalSection(_ st: StrategyState) -> some View {
         let current = goals.first?.kind ?? .maintain
-        let shown = pendingKind ?? current
-        return VStack(alignment: .leading, spacing: 8) {
-            Picker("Goal", selection: Binding(get: { shown }, set: { selectGoal($0, st) })) {
+        Section {
+            Picker("Goal", selection: Binding(get: { current }, set: { selectGoal($0, st) })) {
                 Text("Lose").tag(GoalKind.lose); Text("Maintain").tag(GoalKind.maintain); Text("Gain").tag(GoalKind.gain)
             }
             .pickerStyle(.segmented)
-            if let k = pendingKind, let w = st.weightKg {
-                let valid = goalWeightValid(k, w)
-                LabeledContent("Goal Weight") {
-                    HStack(spacing: 4) {
-                        TextField("0.0", text: $goalWeightText).keyboardType(.decimalPad).multilineTextAlignment(.trailing).focused($goalWeightFocused)
-                            .accessibilityLabel("Goal weight").accessibilityIdentifier("goal-weight-field")
-                        Text(unit.rawValue).foregroundStyle(.secondary)
-                    }
-                }
-                Text(valid || goalWeightText.isEmpty ? "Your trend weight is \(Fmt.weight(w, unit)) \(unit.rawValue)." : "A goal to \(k == .lose ? "lose" : "gain") must be \(k == .lose ? "below" : "above") \(Fmt.weight(w, unit)) \(unit.rawValue).")
-                    .font(.footnote).foregroundStyle(valid || goalWeightText.isEmpty ? Color.secondary : Color.orange)
-                Button("Switch to \(k.rawValue.capitalized)") { commitPendingGoal(k, w) }
-                    .buttonStyle(.borderedProminent).tint(.actionGreen).disabled(!valid)
-            } else {
-                Text(goalCaption(st)).font(.footnote).foregroundStyle(.secondary)
-            }
-        }
-        .accessibilityElement(children: .contain)
+            .accessibilityIdentifier("plan-goal-picker")
+            NavigationLink(value: StrategyRoute.rate) { LabeledContent("Rate", value: rateValue(st)) }.accessibilityIdentifier("plan-rate-row")
+        } header: { Text("Goal") } footer: { Text(goalCaption(st)) }
+    }
+
+    /// The rate as a share of body weight, "0.5% / wk".
+    private func rateValue(_ st: StrategyState) -> String {
+        guard let p = st.plan else { return "Not set" }
+        if p.kind == .maintain { return "Holding" }
+        guard let w = st.weightKg, w > 0 else { return Fmt.rate(p.rateKgPerWeek, unit) }
+        return "\((abs(p.rateKgPerWeek) / w * 100).formatted(.number.precision(.fractionLength(1))))% / wk"
     }
 
     private func goalWeightValid(_ k: GoalKind, _ weightKg: Double) -> Bool {
@@ -435,20 +438,19 @@ struct StrategyView: View {
 
     private func selectGoal(_ k: GoalKind, _ st: StrategyState) {
         let current = goals.first?.kind ?? .maintain
-        guard k != current || pendingKind != nil else { return }
-        if k == current { pendingKind = nil; goalWeightFocused = false; return }              // back to what it was: nothing to change
+        guard k != current else { return }
         guard let w = st.weightKg else { goalPick = k; showGoal = true; return }              // no weight yet: the setup sheet asks for it
         if k == .maintain { applyGoal(.maintain, goalKg: w, weightKg: w); return }
         if let g = goals.first, g.kind != .maintain, (k == .lose ? g.goalKg < w : g.goalKg > w), (20...400).contains(g.goalKg) {
             applyGoal(k, goalKg: g.goalKg, weightKg: w); return                               // the goal weight you already had still makes sense
         }
-        goalWeightText = ""; pendingKind = k; goalWeightFocused = true
+        goalWeightText = ""; pendingKind = k; path.append(.rate)                              // needs a goal weight: the rate screen asks
     }
 
     private func commitPendingGoal(_ k: GoalKind, _ w: Double) {
         guard let g = parseNumber(goalWeightText).map({ unit.toKg($0) }), goalWeightValid(k, w) else { return }
-        goalWeightFocused = false
         applyGoal(k, goalKg: g, weightKg: w)
+        if path.last == .rate { path.removeLast() }
     }
 
     /// Writes the goal: a new start (today's trend weight), the goal weight, and a rate that keeps the one you had (or the gentle ~0.5% a week
@@ -484,31 +486,47 @@ struct StrategyView: View {
         return "\(pct)% of the way from \(Fmt.weight(g.startKg, unit)) to \(Fmt.weight(g.goalKg, unit)) \(unit.rawValue). Now \(Fmt.weight(w, unit))."
     }
 
-    /// The target in force today: the big number, with the macros under it.
-    private func dailyTargetRow(_ st: StrategyState) -> some View {
-        let t = st.target
-        return VStack(alignment: .leading, spacing: 2) {
-            Text("Daily Target").font(.subheadline).foregroundStyle(.secondary)
-            HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text(t.map { NumFmt.grouped($0.kcal) } ?? "—").font(.system(.largeTitle, design: .rounded, weight: .semibold)).monospacedDigit().foregroundStyle(Color.calories)
-                    .rolling(t?.kcal ?? 0)
-                Text("kcal").font(.title3.weight(.semibold)).foregroundStyle(.secondary)
+    /// Weekly check-in: what is suggested and Accept / Adjust while one waits; otherwise when the next one is. The numbers behind it, the diet-break
+    /// option and the history are in More > Check-in.
+    @ViewBuilder private func checkInSection(_ st: StrategyState) -> some View {
+        Section {
+            if let c = thisWeek, let p = proposal, c.accepted == nil {
+                Text(suggestion(p)).accessibilityIdentifier("plan-checkin-suggestion")
+                checkInButtons(c, p, st)
+            } else {
+                if let c = thisWeek, let p = proposal, c.accepted != nil, answeredHere { doneRow(c, p) }
+                Text("Next check-in: \(nextCheckInDay)").foregroundStyle(.secondary).accessibilityIdentifier("plan-checkin-next")
             }
-            if let t { Text("Protein \(NumFmt.int(t.protein)) g · Carbs \(NumFmt.int(t.carbs)) g · Fat \(NumFmt.int(t.fat)) g").font(.footnote).foregroundStyle(.secondary) }
-        }
-        .accessibilityElement(children: .combine)
-        .accessibilityLabel("Daily target, \(t.map { NumFmt.grouped($0.kcal) } ?? "not set") kcal")
+        } header: { Text("Weekly check-in") }
     }
 
-    /// "Ready now" while this week's check-in waits for an answer; otherwise when the next one comes.
-    private var checkInSummary: String {
-        if let c = thisWeek, proposal != nil {
-            if c.accepted == nil { return "Ready now" }
-            let next = Calendar.current.date(byAdding: .day, value: 7, to: latestDay) ?? latestDay
-            return "Done · next \(next.formatted(.dateTime.weekday(.abbreviated).month(.abbreviated).day()))"
+    private func suggestion(_ p: CheckInProposal) -> String {
+        let delta = Int(p.deltaKcal.rounded())
+        let change = delta == 0 ? "" : " (\(delta > 0 ? "+" : "−")\(abs(delta)))"
+        switch p.action {
+        case .keep: return "Suggested: keep \(NumFmt.grouped(p.newKcal)) kcal"
+        case .adjust: return "Suggested: \(NumFmt.grouped(p.newKcal)) kcal\(change)"
+        case .returnToFloor, .dietBreak: return "Suggested: return to \(NumFmt.grouped(p.newKcal)) kcal\(change)"
         }
+    }
+
+    /// Accept (prominent) and Adjust (bordered): same size, equal widths, side by side, stacked at accessibility text sizes.
+    private func checkInButtons(_ c: CheckIn, _ p: CheckInProposal, _ st: StrategyState) -> some View {
+        let accept = Button { answeredHere = true; if p.action == .keep { keep(c) } else { accept(c, p, st) } } label: { Text("Accept").frame(maxWidth: .infinity) }
+            .buttonStyle(.borderedProminent).accessibilityIdentifier("plan-checkin-accept")
+        let adjust = Button { answeredHere = true; showTweak = true } label: { Text("Adjust").frame(maxWidth: .infinity) }
+            .buttonStyle(.bordered).accessibilityIdentifier("plan-checkin-adjust")
+        return ViewThatFits(in: .horizontal) {
+            HStack(spacing: 12) { accept; adjust }
+            VStack(spacing: 12) { accept; adjust }
+        }
+        .controlSize(.large)
+    }
+
+    /// The weekday of the next check-in ("Mon").
+    private var nextCheckInDay: String {
         let next = Calendar.current.date(byAdding: .day, value: 7, to: latestDay) ?? latestDay
-        return next.formatted(.dateTime.weekday(.abbreviated).month(.abbreviated).day())
+        return next.formatted(.dateTime.weekday(.abbreviated))
     }
 
     // MARK: one level down
@@ -526,6 +544,78 @@ struct StrategyView: View {
             }
         }
         .navigationTitle("Check-in").navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// The rate screen: the goal weight (when there is a goal to reach) and the pace. Switching to Lose or Gain from a goal with no usable goal
+    /// weight lands here with the new type waiting (`pendingKind`) until a goal weight is entered.
+    private func rateScreen(_ st: StrategyState) -> some View {
+        let kind = pendingKind ?? goals.first?.kind ?? .maintain
+        let w = st.weightKg
+        return List {
+            if kind != .maintain, let w {
+                let typed = parseNumber(goalWeightText).map { unit.toKg($0) }
+                let valid = goalWeightValid(kind, w)
+                let changed = pendingKind != nil || abs((typed ?? 0) - (goals.first?.goalKg ?? 0)) > 0.05
+                Section {
+                    LabeledContent("Goal weight") {
+                        HStack(spacing: 4) {
+                            TextField("0.0", text: $goalWeightText).keyboardType(.decimalPad).multilineTextAlignment(.trailing).focused($goalWeightFocused)
+                                .accessibilityLabel("Goal weight").accessibilityIdentifier("plan-goal-weight-field")
+                            Text(unit.rawValue).foregroundStyle(.secondary)
+                        }
+                    }
+                    Button {
+                        goalWeightFocused = false
+                        if let k = pendingKind { commitPendingGoal(k, w) } else if let typed, let g = goals.first { g.goalKg = typed; try? context.save() }
+                    } label: { Text(pendingKind.map { "Switch to \($0.rawValue)" } ?? "Save goal weight").frame(maxWidth: .infinity) }
+                        .buttonStyle(.borderedProminent).controlSize(.large).disabled(!valid || !changed)
+                        .accessibilityIdentifier("plan-goal-weight-save")
+                } footer: {
+                    if !goalWeightText.isEmpty, !valid {
+                        Text("A goal to \(kind == .lose ? "lose" : "gain") must be \(kind == .lose ? "below" : "above") your trend weight, \(Fmt.weight(w, unit)) \(unit.rawValue).").foregroundStyle(.orange)
+                    } else {
+                        Text("Your trend weight is \(Fmt.weight(w, unit)) \(unit.rawValue).")
+                    }
+                }
+            }
+            if pendingKind == nil {
+                Section {
+                    rateRow(st)
+                } footer: {
+                    Text(kind == .maintain ? "You are holding your weight. Choose Lose or Gain on the Plan screen to set a rate."
+                                           : "A changed rate follows at your next check-in. Changing your goal updates today's calories.")
+                }
+            }
+        }
+        .scrollDismissesKeyboard(.interactively)
+        .navigationTitle("Rate").navigationBarTitleDisplayMode(.inline)
+        .onAppear {
+            if pendingKind == nil, let g = goals.first, g.kind != .maintain { goalWeightText = unit.fromKg(g.goalKg).formatted(.number.precision(.fractionLength(1)).grouping(.never)) }
+            else if pendingKind != nil { goalWeightFocused = true }                      // switching: the one thing to type
+        }
+        .onDisappear { pendingKind = nil; goalWeightText = "" }
+    }
+
+    /// More: everything that is not the target, the goal or the check-in.
+    private func moreScreen(_ st: StrategyState) -> some View {
+        List {
+            Section {
+                Button { showDietSetup = true } label: { LabeledContent("Redo diet setup", value: st.macros.guided == nil ? "Balanced" : "Guided") }
+                    .foregroundStyle(.primary).accessibilityIdentifier("plan-more-diet-setup")
+                NavigationLink(value: StrategyRoute.phases) { LabeledContent("Diet phases", value: phaseSummary) }.accessibilityIdentifier("plan-more-phases")
+                NavigationLink(value: StrategyRoute.checkIn) { Text("Check-in and history") }.accessibilityIdentifier("plan-more-checkin")
+            }
+            Section {
+                LabeledContent("Coach floor", value: "\(NumFmt.grouped(st.coachFloor)) kcal")
+                LabeledContent("Lowest manual target", value: "900 kcal")
+                LabeledContent("Fastest loss", value: "1.0% of body weight a week")
+                LabeledContent("Fastest gain", value: "0.5% of body weight a week")
+            } header: { Text("Floors and caps") } footer: {
+                Text("Targets stay at or above the coach floor unless you type a lower number yourself; that starts an aggressive cut of \(StrategyLimits.aggressiveMaxDays) days at most.")
+            }
+            Section { NavigationLink(value: StrategyRoute.advanced) { Text("Advanced") }.accessibilityIdentifier("plan-more-advanced") }
+        }
+        .navigationTitle("More").navigationBarTitleDisplayMode(.inline)
     }
 
     /// Everything adjusted less often: the target's macros, goal weight and profile, the calorie schedule, the macro split, diet phases, and the limits the coach keeps.
@@ -642,7 +732,7 @@ struct StrategyView: View {
                     Button("Apply \(NumFmt.grouped(o.kcal)) kcal now") {
                         let m = MacroSplit.compute(kcal: o.kcal, weightKg: w, settings: st.macros)
                         TargetWriter.write(kcal: o.kcal, macros: m, source: "plan", effectiveFrom: .now, context: context)
-                    }.font(.footnote.weight(.semibold)).tint(.actionGreen)
+                    }.buttonStyle(.bordered).controlSize(.large).accessibilityIdentifier("plan-rate-apply-now")
                     Text("Check-ins move calories toward this by at most 150 a week; Apply jumps there now.").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
             }

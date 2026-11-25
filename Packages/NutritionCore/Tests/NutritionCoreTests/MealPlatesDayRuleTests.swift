@@ -60,4 +60,38 @@ final class MealPlatesDayRuleTests: XCTestCase {
         let shown = rule.day(showing: at(23, 15, 42), lastActive: at(24, 9, 0), now: at(24, 9, 10), calendar: cal)
         XCTAssertEqual(shown, day(23))
     }
+
+    // Every add path (the food log, Summary's +, the Add Food sheet, Search) asks the same question right before it logs.
+    // Simulated here as the sequence AppRouter.freshLogDay / touchLogDay goes through.
+    private struct Router {
+        var logDay: Date
+        var lastActive: Date?
+        let cal: Calendar
+        mutating func fresh(_ now: Date) -> Date {
+            logDay = MealPlatesDayRule().day(showing: logDay, lastActive: lastActive, now: now, calendar: cal)
+            lastActive = now
+            return logDay
+        }
+        mutating func pick(_ day: Date, _ now: Date) { logDay = cal.startOfDay(for: day); lastActive = now }
+    }
+
+    func test_summaryPlusNextMorningLogsToday() {
+        // food log left on Nov 24 at night; next morning Summary's + opens Add Food
+        var r = Router(logDay: day(24), lastActive: at(24, 21, 30), cal: cal)
+        XCTAssertEqual(r.fresh(at(25, 7, 45)), day(25))
+    }
+
+    func test_pickedPastDayStaysForAQuickAdd() {
+        // a past meal picked from Search, then + a few minutes later: still the picked day, on purpose
+        var r = Router(logDay: day(25), lastActive: at(25, 12, 0), cal: cal)
+        r.pick(day(23), at(25, 12, 1))
+        XCTAssertEqual(r.fresh(at(25, 12, 6)), day(23))
+        XCTAssertEqual(r.fresh(at(25, 12, 20)), day(23))          // each add counts as use
+    }
+
+    func test_pickedPastDayExpiresAfterThirtyIdleMinutes() {
+        var r = Router(logDay: day(25), lastActive: at(25, 12, 0), cal: cal)
+        r.pick(day(23), at(25, 12, 1))
+        XCTAssertEqual(r.fresh(at(25, 12, 31)), day(25))
+    }
 }

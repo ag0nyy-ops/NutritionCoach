@@ -186,7 +186,30 @@ extension LogEntry {
     /// Add Food is a sheet opened from the + buttons on Food Log and Summary.
     var showAddFood = false
 
+    /// When `logDay` was last used (a log, a day picked, the app left). With `MealPlatesDayRule` this puts logging back on today after
+    /// 30 idle minutes or a new calendar day, so a log left on yesterday never adds to yesterday.
+    var logDayLastActive: Date?
+
+    /// The day to log into right now: today when the log has gone stale, else the day picked. Counts as use.
+    @discardableResult
+    func freshLogDay(now: Date = .now, calendar: Calendar = .current) -> Date {
+        let d = MealPlatesDayRule().day(showing: logDay, lastActive: logDayLastActive, now: now, calendar: calendar)
+        if d != logDay { logDay = d }
+        logDayLastActive = now
+        return d
+    }
+
+    /// Marks the log as used (a day picked on purpose, the app or the food page left).
+    func touchLogDay(_ now: Date = .now) { logDayLastActive = now }
+
+    /// Picks a day on purpose (a past meal from Search, a day stepper).
+    func pickLogDay(_ day: Date, calendar: Calendar = .current) {
+        logDay = calendar.startOfDay(for: day)
+        touchLogDay()
+    }
+
     func presentAdd(meal: Meal? = nil) {
+        freshLogDay()                                    // Summary's + and every Add Food sheet log into today unless a day was picked just now
         addMeal = meal ?? FoodRepository.defaultMeal()
         addedCount = 0
         showAddFood = true

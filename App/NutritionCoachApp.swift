@@ -57,8 +57,9 @@ struct RootView: View {
         .onAppear { if DebugLaunch.flag("openAddFood") { router.presentAdd() }; DebugLaunch.applyPrefs(); DemoSeed.runIfRequested(context); DemoSeed.seedFoodIfRequested(context); DemoSeed.seedExpenditureIfRequested(context); DemoSeed.seedStrategyIfRequested(context); DebugLaunch.applyGoal(context) }
         #endif
         .task(id: scenePhase) {
-            if scenePhase == .background { WidgetSnapshotWriter.write(context: context) }
+            if scenePhase == .background { WidgetSnapshotWriter.write(context: context); router.touchLogDay() }
             if scenePhase == .active {
+                router.freshLogDay()                     // back after 30 idle minutes or on a new day: every add path logs into today
                 #if DEBUG
                 print("accessibility: reduceMotion=\(UIAccessibility.isReduceMotionEnabled) reduceTransparency=\(UIAccessibility.isReduceTransparencyEnabled)")      // for checking the simulator settings took
                 #endif

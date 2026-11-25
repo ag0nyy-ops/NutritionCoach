@@ -18,6 +18,8 @@ packages:
     path: Packages/NutritionKit
   HealthDesign:                            # the shared look for the health apps (HEALTH_APPS.md)
     path: Packages/HealthDesign
+  MacroBudgetLogic:                        # the Food tab's budget, "fits your budget" ranking and stale-day rule
+    path: Packages/MacroBudgetLogic
 targets:
   NutritionCoach:
     type: application
@@ -39,6 +41,7 @@ targets:
       - package: NutritionKit
         product: NutritionModels
       - package: HealthDesign
+      - package: MacroBudgetLogic
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoach

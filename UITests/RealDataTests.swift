@@ -98,16 +98,20 @@ final class RealDataTests: AppTestCase {
         tab("Summary")
         let cal = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Calories'")).firstMatch.label
         XCTAssertFalse(cal.hasPrefix("Calories, 0,"), cal)
-        // edit: open the entry, change nothing but Save
+        // edit: open the entry in the day's feed (Jasmine Rice is also on "Fits your budget"), change nothing but Save
         tab("Food")
-        any("Jasmine Rice").tap()
+        func entry() -> XCUIElement {
+            app.descendants(matching: .any).matching(identifier: "foodlog.entry").matching(NSPredicate(format: "label CONTAINS[c] %@", "Jasmine Rice")).firstMatch
+        }
+        wait(entry(), 8, "logged entry missing from the feed").tap()
         wait(app.buttons["Save"], 8, "entry detail should offer Save")
         app.buttons["Save"].tap()
-        // delete by swipe
-        let row = any("Jasmine Rice")
-        wait(row); row.swipeLeft()
+        // delete by swipe: no confirm, an Undo bar instead
+        let row = wait(entry())
+        row.swipeLeft()
         wait(app.buttons["Delete"], 5, "swipe should reveal Delete").tap()
-        XCTAssertFalse(any("Jasmine Rice").waitForExistence(timeout: 3), "entry should be gone")
+        XCTAssertTrue(wait(app.buttons["foodlog.undo"], 5, "deleting should offer Undo").exists)
+        XCTAssertFalse(entry().waitForExistence(timeout: 3), "entry should be gone")
     }
 
     func testLoggingFromSummaryTakesThreeTaps() {

@@ -67,7 +67,7 @@ struct GlobalSearchView: View {
             Section("Past Meals") {
                 ForEach(meals.prefix(10), id: \.id) { m in
                     Button {
-                        router.logDay = m.day; router.tab = .food
+                        router.pickLogDay(m.day); router.tab = .food
                     } label: {
                         HStack {
                             Image(systemName: "fork.knife").foregroundStyle(.green).frame(width: 24)

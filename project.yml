@@ -18,12 +18,16 @@ packages:
     path: Packages/NutritionKit
   HealthDesign:                            # the shared look for the health apps (HEALTH_APPS.md)
     path: Packages/HealthDesign
+  MacroBudgetLogic:                        # food log design 4: its own logic + tests, kept out of the app sources below
+    path: App/FoodLogDesigns/MacroBudget/Logic
 targets:
   NutritionCoach:
     type: application
     platform: iOS
     sources:
-      - App
+      - path: App
+        excludes:
+          - "FoodLogDesigns/MacroBudget/Logic/**"
       - Widgets/TrendWidgetViews.swift     # also compiled into the app for the DEBUG widget gallery
       - Widgets/NutritionWidgetViews.swift
     configFiles:                           # USDA_FDC_API_KEY comes from Config/Secrets.xcconfig (git-ignored)
@@ -39,6 +43,7 @@ targets:
       - package: NutritionKit
         product: NutritionModels
       - package: HealthDesign
+      - package: MacroBudgetLogic
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoach

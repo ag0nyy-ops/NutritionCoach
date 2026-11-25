@@ -1,5 +1,6 @@
 import SwiftUI
 import NutritionCore
+import HealthDesign
 
 /// The cards that aren't on Summary yet.
 struct AddSummaryCardSheet: View {
@@ -32,6 +33,6 @@ struct AddSummaryCardSheet: View {
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } }
         }
         .shortSheet()
-        .tint(.actionGreen)
+        .healthAccent(.nutrition)
     }
 }

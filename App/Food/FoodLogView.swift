@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 struct FoodLogView: View {
     @Environment(AppRouter.self) private var router
@@ -147,7 +148,7 @@ private struct DayLog: View {
         let over = (left ?? 0) < 0
         return VStack(alignment: .leading, spacing: 1) {
             Text(unit.isEmpty ? NumFmt.grouped(abs(v)) : "\(NumFmt.int(abs(v)))\(unit)")
-                .font(.system(.title2, weight: .semibold)).monospacedDigit()
+                .font(Theme.Typography.metric).monospacedDigit()
                 .foregroundStyle(over ? Color.red : m.color).lineLimit(1).minimumScaleFactor(0.6).rolling(v)
             Text(left == nil ? label : "\(label) \(over ? "over" : "left")")
                 .font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7)

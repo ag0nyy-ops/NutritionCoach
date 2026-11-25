@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// The Search tab: one box that finds foods, recipes, weigh-ins, body composition, settings and past meals,
 /// grouped by type like Spotlight. (Adding food is the + button on Food Log and Summary.)
@@ -87,7 +88,7 @@ struct GlobalSearchView: View {
                     NavigationLink { WeightDetailScreen() } label: {
                         HStack {
                             Image(systemName: "scalemass.fill").foregroundStyle(.purple).frame(width: 24)
-                            Text("\(Fmt.weight(e.kg, prefs.unit)) \(prefs.unit.rawValue)").font(.system(.body, weight: .semibold)).monospacedDigit()
+                            Text("\(Fmt.weight(e.kg, prefs.unit)) \(prefs.unit.rawValue)").font(Theme.Typography.metricSmall).monospacedDigit()
                             Spacer()
                             Text(e.date.formatted(date: .abbreviated, time: .shortened)).foregroundStyle(.secondary).font(.subheadline)
                         }

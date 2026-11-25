@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 enum StrategyRoute: Hashable { case history, phases, macros, expenditure, trainingDays, checkIn, advanced, rate, more }
 
@@ -147,7 +148,7 @@ struct StrategyView: View {
             Section("Goal Progress") {
                 VStack(alignment: .leading, spacing: 8) {
                     HStack(alignment: .firstTextBaseline) {
-                        Text("\(Int((frac * 100).rounded()))%").font(.system(.largeTitle, weight: .semibold))
+                        Text("\(Int((frac * 100).rounded()))%").font(Theme.Typography.metricHero)
                         Text("to \(Fmt.weight(g.goalKg, unit)) \(unit.rawValue)").foregroundStyle(.secondary)
                     }
                     ProgressView(value: frac).tint(.actionGreen).accessibilityHidden(true)          // a 4 pt bar: the percentage beside it says the same
@@ -361,7 +362,7 @@ struct StrategyView: View {
         let t = st.target
         Section {
             HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text(t.map { NumFmt.grouped($0.kcal) } ?? "—").font(.system(.largeTitle, design: .rounded, weight: .semibold)).monospacedDigit().foregroundStyle(Color.actionGreen)
+                Text(t.map { NumFmt.grouped($0.kcal) } ?? "—").font(Theme.Typography.metricHero).monospacedDigit().foregroundStyle(Color.actionGreen)
                     .rolling(t?.kcal ?? 0)
                 Text("kcal").font(.title3.weight(.semibold)).foregroundStyle(.secondary)
             }
@@ -384,7 +385,7 @@ struct StrategyView: View {
 
     private func macroColumn(_ name: String, _ grams: Double, _ color: Color) -> some View {
         VStack(spacing: 2) {
-            Text("\(NumFmt.int(grams)) g").font(.system(.title3, design: .rounded, weight: .semibold)).monospacedDigit().foregroundStyle(color).lineLimit(1)
+            Text("\(NumFmt.int(grams)) g").font(Theme.Typography.metricMedium).monospacedDigit().foregroundStyle(color).lineLimit(1)
             Text(name).font(.caption).foregroundStyle(.secondary).lineLimit(1)
         }
         .fixedSize(horizontal: true, vertical: false)          // a column that cannot stay on one line does not fit: the rows below take over
@@ -393,7 +394,7 @@ struct StrategyView: View {
     }
 
     private func macroRow(_ name: String, _ grams: Double, _ color: Color) -> some View {
-        LabeledContent(name) { Text("\(NumFmt.int(grams)) g").font(.system(.body, design: .rounded, weight: .semibold)).monospacedDigit().foregroundStyle(color) }
+        LabeledContent(name) { Text("\(NumFmt.int(grams)) g").font(Theme.Typography.metricSmall).monospacedDigit().foregroundStyle(color) }
     }
 
     /// The below-the-floor notice, as plain footer text (it is a safety message, so it stays on this screen).
@@ -793,8 +794,8 @@ struct AggressiveBanner: View {
             Spacer(minLength: 0)
         }
         .padding(14).frame(maxWidth: .infinity, alignment: .leading)
-        .background(color.opacity(0.16), in: RoundedRectangle(cornerRadius: 20))
-        .overlay(RoundedRectangle(cornerRadius: 20).stroke(color.opacity(0.5), lineWidth: 1))
+        .background(color.opacity(0.16), in: RoundedRectangle(cornerRadius: Theme.Radius.card))
+        .overlay(RoundedRectangle(cornerRadius: Theme.Radius.card).stroke(color.opacity(0.5), lineWidth: 1))
         .accessibilityElement(children: .combine)
     }
 }

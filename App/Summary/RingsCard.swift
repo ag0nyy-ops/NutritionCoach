@@ -1,6 +1,7 @@
 import SwiftUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// What a Summary ring (and the detail screen behind it) shows.
 enum RingMetric: String, CaseIterable, Identifiable, Hashable {
@@ -69,7 +70,7 @@ struct RingsCard: View {
         .overlay(alignment: .topTrailing) {
             if onOpen != nil { Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary).padding(14) }
         }
-        .contentShape(.rect(cornerRadius: 20))
+        .contentShape(.rect(cornerRadius: Theme.Radius.card))
         .onTapGesture { onOpen?(.calories) }
         .sensoryFeedback(trigger: order.filter { fraction($0) >= 1 }.count) { old, new in new > old ? .impact(weight: .light) : nil }          // a ring just crossed 100%
         .accessibilityElement(children: .ignore)

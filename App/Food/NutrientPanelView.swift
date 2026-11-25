@@ -1,5 +1,6 @@
 import SwiftUI
 import NutritionCore
+import HealthDesign
 
 /// The full nutrition panel, like Apple's nutrition view: macros, then carbohydrates, fats, minerals, vitamins and other,
 /// each with % daily value bars. A nutrient the food doesn't list says "not listed", never 0.
@@ -36,7 +37,7 @@ struct NutrientPanelView: View {
                     }
                 }
             }
-            .tint(.secondary).padding(.horizontal, 16).padding(.vertical, 12).background(Color.card, in: .rect(cornerRadius: 20))
+            .tint(.secondary).padding(.horizontal, 16).padding(.vertical, 12).background(Color.card, in: .rect(cornerRadius: Theme.Radius.card))
             if !partial.isEmpty {
                 Text("A “+” means some foods you logged don't list that nutrient, so the real total is higher.")
                     .font(.footnote).foregroundStyle(.secondary).frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 4)
@@ -96,6 +97,6 @@ struct NutrientPanelView: View {
 private extension View {
     func panelCard() -> some View {
         self.padding(.horizontal, 16).padding(.bottom, 4).frame(maxWidth: .infinity)
-            .background(Color.card, in: .rect(cornerRadius: 20))
+            .background(Color.card, in: .rect(cornerRadius: Theme.Radius.card))
     }
 }

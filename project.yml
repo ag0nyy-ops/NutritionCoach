@@ -16,6 +16,8 @@ packages:
     path: Packages/NutritionCore
   NutritionKit:
     path: Packages/NutritionKit
+  HealthDesign:                            # the shared look for the health apps (HEALTH_APPS.md)
+    path: Packages/HealthDesign
 targets:
   NutritionCoach:
     type: application
@@ -36,6 +38,7 @@ targets:
       - package: NutritionCore
       - package: NutritionKit
         product: NutritionModels
+      - package: HealthDesign
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoach

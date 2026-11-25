@@ -1,6 +1,7 @@
 import SwiftUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// The end of the feed, where the next food goes: one field matched against the food database as you type ("2 eggs" logs two eggs),
 /// barcode and label scanning beside it, and your recent foods as one-tap chips while it's empty. Confirmations are inline, never a popup.
@@ -19,6 +20,7 @@ struct TimelineComposer: View {
     let onUndo: () -> Void
 
     @FocusState private var focused: Bool
+    @Environment(\.healthAccent) private var accent
 
     init(search: FoodSearchModel, meal: Meal, mealOverride: Binding<Meal?>, recents: [FoodItem], lastAdded: LogEntry?,
          portion: @escaping (FoodCandidate) -> Portion?, onLog: @escaping (FoodCandidate) -> Void, onLogAgain: @escaping (FoodItem) -> Void,
@@ -37,7 +39,7 @@ struct TimelineComposer: View {
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
             if let e = lastAdded { addedStrip(e) }
             field
             if typing { results } else if !recents.isEmpty { recentChips }
@@ -47,24 +49,24 @@ struct TimelineComposer: View {
                         ForEach(Meal.allCases, id: \.self) { Text($0.name).tag($0) }
                     }
                 } label: {
-                    Label("Adds to \(meal.name)", systemImage: "fork.knife").font(.caption.weight(.medium))
+                    Label("Adds to \(meal.name)", systemImage: "fork.knife").font(Theme.Typography.footnote.weight(.medium))
                 }
                 .tint(.secondary)
                 .accessibilityIdentifier("timeline.meal")
                 Spacer()
                 Button("More ways to add", action: onMore)
-                    .font(.caption.weight(.medium))
+                    .font(Theme.Typography.footnote.weight(.medium))
                     .tint(.secondary)
                     .accessibilityIdentifier("timeline.more")
             }
             .buttonStyle(.borderless)
         }
-        .animation(.snappy, value: typing)
-        .animation(.snappy, value: lastAdded?.id)
+        .animation(Theme.Motion.snappy, value: typing)
+        .animation(Theme.Motion.snappy, value: lastAdded?.id)
     }
 
     private var field: some View {
-        HStack(spacing: 10) {
+        HStack(spacing: Theme.Spacing.sm) {
             Image(systemName: "magnifyingglass").foregroundStyle(.secondary).accessibilityHidden(true)
             TextField("Log a food: \"2 eggs\", \"oatmeal\"", text: $search.query)
                 .focused($focused)
@@ -86,71 +88,73 @@ struct TimelineComposer: View {
         }
         .buttonStyle(.borderless)
         .tint(.primary)
-        .padding(.horizontal, 14)
-        .padding(.vertical, 11)
-        .background(Color.card, in: .capsule)
+        .padding(.horizontal, Theme.Spacing.md)
+        .padding(.vertical, Theme.Spacing.xs)
+        .frame(minHeight: Theme.Spacing.rowMinHeight)
+        .background(Theme.Surface.card, in: Theme.Shapes.control)
     }
 
     @ViewBuilder private var results: some View {
         VStack(alignment: .leading, spacing: 0) {
             ForEach(hits) { c in
                 resultRow(c)
-                if c.id != hits.last?.id { Divider().padding(.leading, 12) }
+                if c.id != hits.last?.id { Divider().padding(.leading, Theme.Spacing.md) }
             }
             if hits.isEmpty {
-                HStack(spacing: 8) {
+                HStack(spacing: Theme.Spacing.xs) {
                     if search.loading { ProgressView().controlSize(.small); Text("Searching…") } else { Text("No match. Try fewer words, or scan it.") }
                 }
-                .font(.subheadline).foregroundStyle(.secondary)
-                .padding(12)
+                .font(Theme.Typography.detail).foregroundStyle(.secondary)
+                .padding(Theme.Spacing.md)
             }
             if search.offline {
-                Text(FoodRowText.friendly(search.errors)).font(.caption).foregroundStyle(.secondary).padding(12)
+                Text(FoodRowText.friendly(search.errors)).font(Theme.Typography.footnote).foregroundStyle(.secondary).padding(Theme.Spacing.md)
             }
         }
-        .background(Color.card, in: .rect(cornerRadius: 16))
+        .background(Theme.Surface.card, in: Theme.Shapes.card)
     }
 
     private func resultRow(_ c: FoodCandidate) -> some View {
         let applied = search.applied(c), last = portion(c)
-        return HStack(spacing: 10) {
+        return HStack(spacing: Theme.Spacing.sm) {
             Button { onDetail(c) } label: {
-                HStack(spacing: 8) {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(c.name).font(.subheadline).oneLineUnlessLargeText()
+                HStack(spacing: Theme.Spacing.xs) {
+                    VStack(alignment: .leading, spacing: Theme.Spacing.hairline) {
+                        Text(c.name).font(Theme.Typography.rowLabel).oneLineUnlessLargeText()
                         Text(FoodRowText.subtitle(c, portion: last, applied: applied))
-                            .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                            .font(Theme.Typography.footnote).foregroundStyle(.secondary).lineLimit(1)
                     }
-                    Spacer(minLength: 6)
+                    Spacer(minLength: Theme.Spacing.xs)
                     Text(FoodRowText.kcal(c, portion: last, applied: applied))
-                        .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                        .font(Theme.Typography.unit).monospacedDigit().foregroundStyle(.secondary)
                 }
+                .frame(minHeight: Theme.Spacing.rowMinHeight)
                 .contentShape(Rectangle())
             }
             .accessibilityHint("Opens it to change the amount")
             Button { onLog(c) } label: { Image(systemName: "plus.circle.fill").font(.title2) }
-                .foregroundStyle(Color.actionGreen)
+                .foregroundStyle(accent.color)
                 .accessibilityLabel("Log \(c.name)")
         }
         .buttonStyle(.borderless)
         .tint(.primary)
-        .padding(.horizontal, 12)
-        .padding(.vertical, 9)
+        .padding(.horizontal, Theme.Spacing.md)
+        .padding(.vertical, Theme.Spacing.xxs)
     }
 
     private var recentChips: some View {
         ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: 8) {
+            HStack(spacing: Theme.Spacing.xs) {
                 ForEach(recents) { f in
                     Button { onLogAgain(f) } label: {
-                        HStack(spacing: 5) {
-                            Image(systemName: "plus").font(.caption.weight(.bold)).foregroundStyle(Color.actionGreen)
+                        HStack(spacing: Theme.Spacing.xxs) {
+                            Image(systemName: "plus").font(Theme.Typography.caption.weight(.bold)).foregroundStyle(accent.color)
                             Text(f.name).lineLimit(1)
                         }
-                        .font(.subheadline)
-                        .padding(.horizontal, 12)
-                        .padding(.vertical, 7)
-                        .background(Color.card, in: .capsule)
+                        .font(Theme.Typography.detail)
+                        .padding(.horizontal, Theme.Spacing.sm)
+                        .padding(.vertical, Theme.Spacing.xs)
+                        .background(Theme.Surface.card, in: Capsule())
                     }
                     .buttonStyle(.borderless)
                     .tint(.primary)
@@ -162,18 +166,23 @@ struct TimelineComposer: View {
     }
 
     private func addedStrip(_ e: LogEntry) -> some View {
-        HStack(spacing: 8) {
-            Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.actionGreen)
+        HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xs) {
+            Image(systemName: "checkmark.circle.fill").foregroundStyle(accent.color)
             Text("Added \(e.displayName)").lineLimit(1)
-            Text("\(NumFmt.grouped(e.nutrition.kcal)) kcal").foregroundStyle(.secondary).monospacedDigit()
-            Spacer(minLength: 6)
-            Button("Undo", action: onUndo).fontWeight(.semibold).buttonStyle(.borderless).tint(.actionGreen)
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.hairline) {
+                Text(NumFmt.grouped(e.nutrition.kcal)).metricValue(Theme.Typography.metricSmall)
+                Text("kcal").font(Theme.Typography.unit).foregroundStyle(.secondary)
+            }
+            .layoutPriority(1)
+            Spacer(minLength: Theme.Spacing.xs)
+            Button("Undo", action: onUndo).fontWeight(.semibold).buttonStyle(.borderless).tint(accent.color)
                 .accessibilityIdentifier("timeline.undo")
         }
-        .font(.subheadline)
-        .padding(.horizontal, 12)
-        .padding(.vertical, 9)
-        .background(Color.actionGreen.opacity(0.12), in: .rect(cornerRadius: 14))
+        .font(Theme.Typography.detail)
+        .padding(.horizontal, Theme.Spacing.sm)
+        .padding(.vertical, Theme.Spacing.xs)
+        .frame(minHeight: Theme.Spacing.rowMinHeight)
+        .background(accent.color.opacity(0.12), in: Theme.Shapes.tile)
         .transition(.move(edge: .top).combined(with: .opacity))
     }
 }

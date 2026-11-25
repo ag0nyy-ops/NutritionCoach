@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Opens under the chips when one is tapped: change the amount, move it to another plate, or take it off. Changes save as you make them.
 struct PlateEntryEditor: View {
@@ -9,6 +10,7 @@ struct PlateEntryEditor: View {
     @Environment(PlatesBoard.self) private var board
     @State private var text = ""
     @State private var unit = PortionUnit.servings
+    @State private var nudges = 0
     @FocusState private var typing: Bool
 
     private var food: FoodItem? { entry.food }
@@ -22,31 +24,35 @@ struct PlateEntryEditor: View {
     private var amount: Double { Double(text.replacingOccurrences(of: ",", with: ".")) ?? 0 }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            HStack(alignment: .firstTextBaseline) {
-                Text(entry.displayName).font(.subheadline.weight(.semibold)).lineLimit(2)
-                Spacer(minLength: 8)
-                Text("\(NumFmt.int(entry.nutrition.kcal)) kcal").font(.subheadline.monospacedDigit()).rolling(entry.nutrition.kcal)
+        VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xxs) {
+                Text(entry.displayName).font(Theme.Typography.cardTitle).lineLimit(2)
+                Spacer(minLength: Theme.Spacing.xs)
+                Text(NumFmt.int(entry.nutrition.kcal)).metricValue(Theme.Typography.metricSmall)
+                    .animation(Theme.Motion.snappy, value: entry.nutrition.kcal)
+                Text("kcal").font(Theme.Typography.unit).foregroundStyle(.secondary)
             }
             Text(NumFmt.macros(entry.nutrition) + (entry.isImported ? " · from \(entry.sourceName)" : ""))
-                .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                .font(Theme.Typography.footnote).monospacedDigit().foregroundStyle(.secondary)
 
             if food != nil, !entry.isImported { amountRow }
             moveRow
             HStack {
                 if !entry.isImported {
-                    Button(role: .destructive) { withAnimation(.snappy) { board.remove(entry) } } label: {
-                        Label("Remove", systemImage: "trash").font(.footnote.weight(.semibold)).frame(minHeight: 44)
+                    Button(role: .destructive) { withAnimation(Theme.Motion.snappy) { board.remove(entry) } } label: {
+                        Label("Remove", systemImage: "trash").font(Theme.Typography.footnote.weight(.semibold))
+                            .frame(minHeight: Theme.Spacing.rowMinHeight)
                     }
                     .buttonStyle(.borderless)
                 }
                 Spacer()
-                Button("Done") { commit(); withAnimation(.snappy) { board.selected = nil } }
-                    .font(.footnote.weight(.semibold)).buttonStyle(.borderless).frame(minHeight: 44)
+                Button("Done") { commit(); withAnimation(Theme.Motion.snappy) { board.selected = nil } }
+                    .font(Theme.Typography.footnote.weight(.semibold)).buttonStyle(.borderless)
+                    .frame(minHeight: Theme.Spacing.rowMinHeight)
             }
         }
-        .padding(12)
-        .background(Color(.tertiarySystemFill).opacity(0.6), in: .rect(cornerRadius: 16))
+        .padding(Theme.Spacing.sm)
+        .background(Theme.Surface.inset, in: Theme.Shapes.tile)
         .transition(.opacity.combined(with: .scale(scale: 0.97, anchor: .top)))
         .onAppear(perform: load)
         .onChange(of: entry.id) { _, _ in load() }
@@ -54,12 +60,12 @@ struct PlateEntryEditor: View {
     }
 
     private var amountRow: some View {
-        HStack(spacing: 8) {
+        HStack(spacing: Theme.Spacing.xs) {
             stepButton("minus", "Less") { nudge(-step) }
             TextField("Amount", text: $text)
                 .keyboardType(.decimalPad).focused($typing)
-                .multilineTextAlignment(.center).font(.body.monospacedDigit())
-                .frame(width: 72, height: 40).background(Color.card, in: .rect(cornerRadius: 10))
+                .multilineTextAlignment(.center).font(Theme.Typography.metricSmall.monospacedDigit())
+                .frame(width: 72, height: 40).background(Theme.Surface.fill, in: Theme.Shapes.control)
                 .accessibilityLabel("Amount in \(unitName(unit))")
             stepButton("plus", "More") { nudge(step) }
             if units.count > 1 {
@@ -68,17 +74,18 @@ struct PlateEntryEditor: View {
                 }
                 .pickerStyle(.segmented)
             } else {
-                Text(unitName(unit)).font(.subheadline).foregroundStyle(.secondary)
+                Text(unitName(unit)).font(Theme.Typography.unit).foregroundStyle(.secondary)
             }
         }
+        .sensoryFeedback(.impact(weight: .light), trigger: nudges)
     }
 
     private var moveRow: some View {
-        HStack(spacing: 6) {
-            Text("Move to").font(.caption).foregroundStyle(.secondary)
+        HStack(spacing: Theme.Spacing.xs) {
+            Text("Move to").font(Theme.Typography.caption).foregroundStyle(.secondary)
             ForEach(Meal.allCases.filter { $0 != entry.meal }, id: \.self) { m in
-                Button(m.name) { withAnimation(.snappy) { board.move(entry, to: m) } }
-                    .font(.caption.weight(.semibold)).buttonStyle(.bordered).controlSize(.small).lineLimit(1)
+                Button(m.name) { withAnimation(Theme.Motion.snappy) { board.move(entry, to: m) } }
+                    .font(Theme.Typography.caption.weight(.semibold)).buttonStyle(.bordered).controlSize(.small).lineLimit(1)
             }
         }
     }
@@ -112,6 +119,7 @@ struct PlateEntryEditor: View {
 
     private func nudge(_ d: Double) {
         let next = max(step, ((amount + d) / step).rounded() * step)
+        nudges += 1
         text = NumFmt.amount(next)
         commit()
     }

@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Food log, design 2: a one-line command bar.
 ///
@@ -15,6 +16,7 @@ struct FoodLogDesign2CommandBar: View {
     @Environment(\.modelContext) private var context
     @Environment(\.scenePhase) private var scenePhase
     @Environment(AppRouter.self) private var router
+    @Environment(\.healthAccent) private var accent
     @Query private var library: [FoodItem]
 
     @State private var model = CommandBarModel()
@@ -33,7 +35,7 @@ struct FoodLogDesign2CommandBar: View {
         NavigationStack {
             CommandBarDayList(day: router.logDay, meal: meal, model: model, onUse: touch)
                 .id(router.logDay)
-                .background(Color.page)
+                .background(Theme.Surface.page)
                 .navigationBarTitleDisplayMode(.inline)
                 .toolbar { ToolbarItem(placement: .principal) { dayPicker } }
                 .safeAreaInset(edge: .bottom, spacing: 0) { bottom }
@@ -56,24 +58,24 @@ struct FoodLogDesign2CommandBar: View {
                 if let lastActive, CommandBarLogDay.isStale(lastActive: lastActive, now: .now) { refreshDay() }
             }
         }
-        .sensoryFeedback(.success, trigger: model.logCount)
+        .loggedFeedback(trigger: model.logCount)
     }
 
     // MARK: day
 
     private var dayPicker: some View {
-        HStack(spacing: 4) {
+        HStack(spacing: Theme.Spacing.xxs) {
             Button { shiftDay(-1) } label: { Image(systemName: "chevron.left").frame(width: 32, height: 32) }
                 .accessibilityLabel("Previous day")
             Button { router.logDay = Calendar.current.startOfDay(for: .now); touch() } label: {
-                Text(Self.dayTitle(router.logDay)).font(.headline).frame(minWidth: 110)
+                Text(Self.dayTitle(router.logDay)).font(Theme.Typography.cardTitle).frame(minWidth: 110)
             }
-            .tint(.primary)
             .accessibilityHint("Goes back to today")
             Button { shiftDay(1) } label: { Image(systemName: "chevron.right").frame(width: 32, height: 32) }
                 .disabled(Calendar.current.isDateInToday(router.logDay))
                 .accessibilityLabel("Next day")
         }
+        .tint(.primary)
     }
 
     static func dayTitle(_ d: Date) -> String {
@@ -97,7 +99,7 @@ struct FoodLogDesign2CommandBar: View {
         if day != router.logDay {
             let wasUsed = lastActive != nil
             router.logDay = day
-            if wasUsed { withAnimation(.snappy) { dayNote = "Back on today, so new food goes on today." } }
+            if wasUsed { withAnimation(Theme.Motion.snappy) { dayNote = "Back on today, so new food goes on today." } }
         }
         lastActive = now
     }
@@ -105,10 +107,10 @@ struct FoodLogDesign2CommandBar: View {
     // MARK: bar
 
     private var bottom: some View {
-        VStack(spacing: 8) {
+        VStack(spacing: Theme.Spacing.xs) {
             if let dayNote {
-                CommandBarNote(text: dayNote, symbol: "calendar", action: nil) { withAnimation(.snappy) { self.dayNote = nil } }
-                    .task { try? await Task.sleep(for: .seconds(6)); withAnimation(.snappy) { self.dayNote = nil } }
+                CommandBarNote(text: dayNote, symbol: "calendar", action: nil) { withAnimation(Theme.Motion.snappy) { self.dayNote = nil } }
+                    .task { try? await Task.sleep(for: .seconds(6)); withAnimation(Theme.Motion.snappy) { self.dayNote = nil } }
             }
             if let logged = model.lastLoggedSummary, !model.hasLine {
                 CommandBarNote(text: "Logged \(logged)", symbol: "checkmark.circle.fill", action: ("Undo", { model.undoLast(context: context) })) {
@@ -126,18 +128,19 @@ struct FoodLogDesign2CommandBar: View {
             }
             bar
         }
-        .padding(.horizontal, 12)
-        .padding(.bottom, 8)
-        .animation(.snappy, value: model.hasLine)
-        .animation(.snappy, value: typing)
+        .padding(.horizontal, Theme.Spacing.sm)
+        .padding(.bottom, Theme.Spacing.xs)
+        .animation(Theme.Motion.snappy, value: model.hasLine)
+        .animation(Theme.Motion.snappy, value: typing)
     }
 
     private var bar: some View {
-        HStack(spacing: 6) {
+        HStack(spacing: Theme.Spacing.xs) {
             Button { cycleMeal() } label: {
-                Text(meal.name).font(.subheadline.weight(.semibold)).lineLimit(1)
-                    .padding(.horizontal, 10).frame(height: 34)
-                    .background(model.mealHint == nil ? Color.secondary.opacity(0.16) : Color.actionGreen.opacity(0.25), in: Capsule())
+                Text(meal.name).font(Theme.Typography.category).lineLimit(1)
+                    .foregroundStyle(model.mealHint == nil ? Color.primary : accent.color)
+                    .padding(.horizontal, Theme.Spacing.sm).frame(height: 34)
+                    .background(model.mealHint == nil ? Theme.Surface.fill : accent.color.opacity(0.15), in: Capsule())
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Meal: \(meal.name)")
@@ -160,7 +163,7 @@ struct FoodLogDesign2CommandBar: View {
                 scanButton("text.viewfinder", "Scan a nutrition label", .label)
             }
         }
-        .padding(.leading, 6).padding(.trailing, 4).padding(.vertical, 5)
+        .padding(.leading, Theme.Spacing.xs).padding(.trailing, Theme.Spacing.xxs).padding(.vertical, Theme.Spacing.xxs)
         .glassEffect(.regular.interactive(), in: Capsule())
     }
 
@@ -211,6 +214,7 @@ private struct CommandBarDayList: View {
     @Query private var entries: [LogEntry]
     @Query(sort: \DailyTarget.effectiveFrom) private var targets: [DailyTarget]
     @State private var open: LogEntry.ID?
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     init(day: Date, meal: Meal, model: CommandBarModel, onUse: @escaping () -> Void) {
         self.day = day; self.meal = meal; self.model = model; self.onUse = onUse
@@ -219,15 +223,20 @@ private struct CommandBarDayList: View {
 
     var body: some View {
         List {
-            Section { totalsLine.listRowBackground(Color.clear).listRowInsets(EdgeInsets(top: 4, leading: 16, bottom: 4, trailing: 16)) }
+            Section {
+                totalsLine
+                    .listRowBackground(Color.clear)
+                    .listRowInsets(EdgeInsets(top: Theme.Spacing.xxs, leading: Theme.Spacing.screenMargin,
+                                              bottom: Theme.Spacing.xxs, trailing: Theme.Spacing.screenMargin))
+            }
             if entries.isEmpty {
                 Section {
-                    VStack(alignment: .leading, spacing: 6) {
-                        Text("Nothing logged \(Calendar.current.isDateInToday(day) ? "today" : "on this day") yet.").font(.headline)
+                    VStack(alignment: .leading, spacing: Theme.Spacing.xxs) {
+                        Text("Nothing logged \(Calendar.current.isDateInToday(day) ? "today" : "on this day") yet").font(Theme.Typography.cardTitle)
                         Text("Type what you ate in the bar below. Try \"2 eggs and toast\", \"chipotle bowl 1.5\", \"lunch: turkey sandwich\" or \"500 kcal 30p\".")
-                            .font(.subheadline).foregroundStyle(.secondary)
+                            .font(Theme.Typography.detail).foregroundStyle(.secondary)
                     }
-                    .padding(.vertical, 6)
+                    .padding(.vertical, Theme.Spacing.xs)
                 }
             }
             ForEach(Meal.allCases, id: \.self) { m in
@@ -236,17 +245,17 @@ private struct CommandBarDayList: View {
                     Section {
                         ForEach(rows) { e in
                             CommandBarEntryRow(entry: e, isOpen: open == e.id,
-                                               onTap: { withAnimation(.snappy) { open = open == e.id ? nil : e.id }; onUse() },
+                                               onTap: { withAnimation(Theme.Motion.snappy) { open = open == e.id ? nil : e.id }; onUse() },
                                                onStep: { step(e, by: $0) }, onAgain: { again(e) }, onDelete: { delete(e) })
                         }
                         .onDelete { idx in for i in idx { delete(rows[i]) } }
                     } header: {
-                        HStack {
+                        HStack(alignment: .firstTextBaseline) {
                             Text(m.name)
                             Spacer()
                             Text("\(NumFmt.grouped(rows.totals.kcal)) kcal").monospacedDigit()
                         }
-                        .font(.footnote.weight(.semibold))
+                        .font(Theme.Typography.footnote.weight(.semibold))
                     }
                 }
             }
@@ -256,20 +265,37 @@ private struct CommandBarDayList: View {
         .scrollDismissesKeyboard(.interactively)
     }
 
+    /// One line: eaten over target, then P / C / F. Stacks at accessibility sizes.
     private var totalsLine: some View {
         let eaten = entries.totals, target = targets.current(on: day)
-        return HStack(alignment: .firstTextBaseline) {
-            Text(NumFmt.grouped(eaten.kcal)).font(.title3.weight(.semibold)).monospacedDigit().rolling(eaten.kcal)
-            Text(target.map { "/ \(NumFmt.grouped($0.kcal)) kcal" } ?? "kcal").font(.subheadline).foregroundStyle(.secondary)
-            Spacer()
-            HStack(spacing: 8) {
-                Text("\(NumFmt.int(eaten.protein))P").foregroundStyle(Color.protein)
-                Text("\(NumFmt.int(eaten.carbs))C").foregroundStyle(Color.carbs)
-                Text("\(NumFmt.int(eaten.fat))F").foregroundStyle(Color.fat)
+        let large = typeSize.isAccessibilitySize
+        let layout = large
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: Theme.Spacing.xxs))
+            : AnyLayout(HStackLayout(alignment: .firstTextBaseline, spacing: Theme.Spacing.xs))
+        return layout {
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xxs) {
+                Text(NumFmt.grouped(eaten.kcal)).metricValue(Theme.Typography.metricMedium)
+                    .foregroundStyle(target.map { eaten.kcal > $0.kcal } == true ? Theme.Palette.caloriesOver : Color.primary)
+                    .animation(Theme.Motion.snappy, value: eaten.kcal)
+                Text(target.map { "/ \(NumFmt.grouped($0.kcal)) kcal" } ?? "kcal").font(Theme.Typography.unit).foregroundStyle(.secondary)
             }
-            .font(.subheadline.weight(.semibold)).monospacedDigit()
+            if !large { Spacer(minLength: Theme.Spacing.xs) }
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.sm) {
+                macro(eaten.protein, "P", Theme.Palette.protein)
+                macro(eaten.carbs, "C", Theme.Palette.carbs)
+                macro(eaten.fat, "F", Theme.Palette.fat)
+            }
         }
         .accessibilityElement(children: .combine)
+    }
+
+    private func macro(_ grams: Double, _ letter: String, _ tint: Color) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.hairline) {
+            Text(NumFmt.int(grams)).metricValue(Theme.Typography.metricSmall)
+            Text(letter).font(Theme.Typography.unit)
+        }
+        .foregroundStyle(tint)
+        .animation(Theme.Motion.snappy, value: grams)
     }
 
     /// − / + on an open entry: half a serving, 1 oz or 25 g at a time.
@@ -311,22 +337,23 @@ private struct CommandBarEntryRow: View {
     let onDelete: () -> Void
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: Theme.Spacing.xs) {
             Button(action: onTap) {
-                HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text(entry.displayName).oneLineUnlessLargeText()
-                    if let a = entry.amountText { Text(a).font(.footnote).foregroundStyle(.secondary).lineLimit(1) }
-                    Spacer(minLength: 8)
-                    Text(NumFmt.grouped(entry.nutrition.kcal)).monospacedDigit().foregroundStyle(.secondary)
+                HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xs) {
+                    Text(entry.displayName).font(Theme.Typography.rowLabel).oneLineUnlessLargeText()
+                    if let a = entry.amountText { Text(a).font(Theme.Typography.footnote).foregroundStyle(.secondary).lineLimit(1) }
+                    Spacer(minLength: Theme.Spacing.xs)
+                    Text(NumFmt.grouped(entry.nutrition.kcal)).metricValue(Theme.Typography.metricSmall).foregroundStyle(.secondary)
                 }
+                .frame(minHeight: Theme.Spacing.rowMinHeight)
                 .contentShape(.rect)
             }
             .buttonStyle(.plain)
             .accessibilityHint(isOpen ? "Closes the controls" : "Shows amount controls")
 
             if isOpen {
-                HStack(spacing: 10) {
-                    Text(NumFmt.macros(entry.nutrition)).font(.footnote).foregroundStyle(.secondary).monospacedDigit()
+                HStack(spacing: Theme.Spacing.sm) {
+                    Text(NumFmt.macros(entry.nutrition)).font(Theme.Typography.footnote).foregroundStyle(.secondary).monospacedDigit()
                     Spacer()
                     if entry.food != nil, !entry.isImported {
                         Button { onStep(-1) } label: { Image(systemName: "minus") }.accessibilityLabel("Less")

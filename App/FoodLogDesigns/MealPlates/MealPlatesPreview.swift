@@ -3,6 +3,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Xcode canvas for the meal plates log: an in-memory store with a target, a few foods today and yesterday.
 @MainActor enum MealPlatesPreview {
@@ -47,6 +48,7 @@ import NutritionModels
 #Preview("Meal plates") {
     FoodLogDesign3MealPlates()
         .environment(AppRouter())
+        .healthAccent(.nutrition)
         .modelContainer(MealPlatesPreview.container())
 }
 #endif

@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// One day of plates: a slim "table" strip with the day's totals, then a plate per meal.
 struct PlatesDayView: View {
@@ -52,7 +53,7 @@ struct PlatesDayView: View {
 
     var body: some View {
         ScrollView {
-            VStack(spacing: 14) {
+            VStack(spacing: Theme.Spacing.cardGap) {
                 PlatesTableStrip(entries: entries, target: target)
                 ForEach(Meal.allCases, id: \.self) { m in
                     PlateCard(meal: m, entries: onPlate(m), allEntries: entries, isNow: m == nowMeal,
@@ -60,12 +61,12 @@ struct PlatesDayView: View {
                 }
                 dayDone
             }
-            .padding(.horizontal, 16)
-            .padding(.top, 8)
-            .padding(.bottom, 32)
-            .animation(.snappy, value: entries.map(\.id))
-            .animation(.snappy, value: board.openTray)
-            .animation(.snappy, value: board.selected)
+            .padding(.horizontal, Theme.Spacing.screenMargin)
+            .padding(.top, Theme.Spacing.xs)
+            .padding(.bottom, Theme.Spacing.xxl)
+            .animation(Theme.Motion.snappy, value: entries.map(\.id))
+            .animation(Theme.Motion.snappy, value: board.openTray)
+            .animation(Theme.Motion.snappy, value: board.selected)
         }
         .scrollDismissesKeyboard(.interactively)
         .environment(board)
@@ -78,7 +79,7 @@ struct PlatesDayView: View {
         .task(id: board.flash?.id) {
             guard let id = board.flash?.id else { return }
             try? await Task.sleep(for: .seconds(4))
-            if board.flash?.id == id { withAnimation(.snappy) { board.flash = nil } }
+            if board.flash?.id == id { withAnimation(Theme.Motion.snappy) { board.flash = nil } }
         }
         .sensoryFeedback(.success, trigger: board.flash?.id) { _, new in new != nil }
         .fullScreenCover(item: $board.scan) { s in
@@ -91,13 +92,10 @@ struct PlatesDayView: View {
             board.setComplete(!isComplete, day: day)
         } label: {
             Label(isComplete ? "Day complete" : "Mark day complete", systemImage: isComplete ? "checkmark.seal.fill" : "checkmark.seal")
-                .font(.subheadline.weight(.semibold))
-                .frame(maxWidth: .infinity, minHeight: 44)
         }
-        .buttonStyle(.bordered)
-        .tint(isComplete ? .actionGreen : .secondary)
+        .buttonStyle(.healthSecondary)
         .accessibilityHint("Complete days count toward your expenditure estimate.")
-        .padding(.top, 4)
+        .padding(.top, Theme.Spacing.xxs)
     }
 }
 
@@ -109,47 +107,52 @@ struct PlatesTableStrip: View {
     private var total: Nutrition { entries.totals }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(alignment: .firstTextBaseline) {
-                Text(NumFmt.grouped(total.kcal)).font(.title2.weight(.bold)).rolling(total.kcal)
-                Text(target.map { "of \(NumFmt.grouped($0.kcal)) kcal" } ?? "kcal").font(.subheadline).foregroundStyle(.secondary)
-                Spacer()
-                macro("P", total.protein, target?.protein, .protein)
-                macro("C", total.carbs, target?.carbs, .carbs)
-                macro("F", total.fat, target?.fat, .fat)
+        VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
+            Label("Calories", systemImage: Theme.Symbol.calories)
+                .font(Theme.Typography.category).foregroundStyle(over ? Theme.Palette.caloriesOver : Theme.Palette.calories)
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xxs) {
+                Text(NumFmt.grouped(total.kcal))
+                    .metricValue(Theme.Typography.metricLarge)
+                    .foregroundStyle(over ? Theme.Palette.caloriesOver : Color.primary)
+                    .animation(Theme.Motion.snappy, value: total.kcal)
+                Text(target.map { "of \(NumFmt.grouped($0.kcal)) kcal" } ?? "kcal")
+                    .font(Theme.Typography.unit).foregroundStyle(.secondary)
             }
             mealBar
+            FlowLayout(spacing: Theme.Spacing.xs, lineSpacing: Theme.Spacing.xs) {
+                macro("P", total.protein, target?.protein, Theme.Palette.protein)
+                macro("C", total.carbs, target?.carbs, Theme.Palette.carbs)
+                macro("F", total.fat, target?.fat, Theme.Palette.fat)
+            }
         }
-        .foodCard(padding: 14)
+        .healthCard()
         .accessibilityElement(children: .combine)
     }
 
+    private var over: Bool { target.map { total.kcal > $0.kcal } ?? false }
+
     private func macro(_ letter: String, _ value: Double, _ goal: Double?, _ color: Color) -> some View {
-        HStack(spacing: 3) {
-            Circle().fill(color).frame(width: 7, height: 7)
-            Text("\(NumFmt.int(value))\(goal.map { "/\(NumFmt.int($0))" } ?? "")\(letter)")
-                .font(.caption.weight(.semibold).monospacedDigit())
-        }
+        MetricPill(value: "\(NumFmt.int(value))\(goal.map { "/\(NumFmt.int($0))" } ?? "")", unit: "g", label: letter, tint: color)
     }
 
     /// Each meal's calories as a stretch of one bar, shaded by plate; the track is the day's target.
     private var mealBar: some View {
         GeometryReader { geo in
             let scale = max(target?.kcal ?? 0, total.kcal, 1)
-            HStack(spacing: 2) {
+            HStack(spacing: Theme.Spacing.hairline) {
                 ForEach(Meal.allCases, id: \.self) { m in
                     let kcal = entries.filter { $0.meal == m }.reduce(0) { $0 + $1.nutrition.kcal }
                     if kcal > 0 {
-                        RoundedRectangle(cornerRadius: 3)
-                            .fill(Color.calories.opacity(PlatesStyle.shade(m)))
+                        Capsule()
+                            .fill((over ? Theme.Palette.caloriesOver : Theme.Palette.calories).opacity(PlatesStyle.shade(m)))
                             .frame(width: max(4, geo.size.width * kcal / scale))
                     }
                 }
                 Spacer(minLength: 0)
             }
-            .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: 4))
+            .background(Theme.Surface.fill, in: Capsule())
         }
-        .frame(height: 8)
+        .frame(height: Theme.Spacing.xs)
         .accessibilityHidden(true)
     }
 }
@@ -159,5 +162,5 @@ enum PlatesStyle {
     static func shade(_ m: Meal) -> Double {
         switch m { case .breakfast: 0.45; case .lunch: 0.65; case .dinner: 0.85; case .snacks: 1.0 }
     }
-    static let plateRadius: CGFloat = 24
+    static let plateRadius: CGFloat = Theme.Radius.card
 }

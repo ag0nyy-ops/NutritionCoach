@@ -1,6 +1,7 @@
 import SwiftUI
 import NutritionCore
 import MacroBudgetLogic
+import HealthDesign
 
 /// The top of the page: what's left today, big. Each bar is the budget itself and drains from the right as you eat,
 /// so a full bar means untouched and an empty one means spent. Past the target the bar turns amber and grows with the overage.
@@ -12,46 +13,51 @@ struct MacroBudgetPanel: View {
     @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
+        VStack(alignment: .leading, spacing: Theme.Spacing.md) {
             if budget.hasTarget {
                 hero
-                BudgetBar(line: budget.calories, color: .calories, height: 18)
-                VStack(spacing: 14) {
-                    MacroBudgetRow(name: "Protein", line: budget.protein, color: .protein)
-                    MacroBudgetRow(name: "Carbs", line: budget.carbs, color: .carbs)
-                    MacroBudgetRow(name: "Fat", line: budget.fat, color: .fat)
+                BudgetBar(line: budget.calories, color: Theme.Palette.calories, height: 18)
+                VStack(spacing: Theme.Spacing.sm) {
+                    MacroBudgetRow(name: "Protein", symbol: Theme.Symbol.protein, line: budget.protein, color: Theme.Palette.protein)
+                    MacroBudgetRow(name: "Carbs", symbol: Theme.Symbol.carbs, line: budget.carbs, color: Theme.Palette.carbs)
+                    MacroBudgetRow(name: "Fat", symbol: Theme.Symbol.fat, line: budget.fat, color: Theme.Palette.fat)
                 }
             } else {
                 noTarget
             }
         }
-        .foodCard(padding: 18)
+        .healthCard(padding: Theme.Spacing.lg)
+    }
+
+    /// The screen's one hero number: a fixed size, bigger than `metricHero`, in the kit's rounded bold.
+    private var heroFont: Font {
+        .system(size: typeSize.isAccessibilitySize ? 44 : 58, weight: .bold, design: .rounded)
     }
 
     private var hero: some View {
         let cal = budget.calories
-        let number = HStack(alignment: .firstTextBaseline, spacing: 6) {
+        let number = HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xxs) {
             Text(NumFmt.grouped(abs(cal.left)))
-                .font(.system(size: typeSize.isAccessibilitySize ? 44 : 58, weight: .bold, design: .rounded))
-                .monospacedDigit()
-                .foregroundStyle(cal.isOver ? Color.caloriesOver : .primary)
-                .rolling(cal.left)
+                .metricValue(heroFont)
+                .foregroundStyle(cal.isOver ? Theme.Palette.caloriesOver : Color.primary)
+                .animation(Theme.Motion.snappy, value: cal.left)
                 .minimumScaleFactor(0.6).lineLimit(1)
-            Text("kcal").font(.title3.weight(.semibold)).foregroundStyle(.secondary)
+            Text("kcal").font(Theme.Typography.unit).foregroundStyle(.secondary)
         }
-        let eaten = VStack(alignment: typeSize.isAccessibilitySize ? .leading : .trailing, spacing: 2) {
-            Text("\(NumFmt.grouped(cal.eaten)) eaten").monospacedDigit()
-            Text("of \(NumFmt.grouped(cal.target))").monospacedDigit()
+        let eaten = VStack(alignment: typeSize.isAccessibilitySize ? .leading : .trailing, spacing: Theme.Spacing.hairline) {
+            Text("\(NumFmt.grouped(cal.eaten)) kcal eaten").monospacedDigit()
+            Text("of \(NumFmt.grouped(cal.target)) kcal").monospacedDigit()
         }
-        .font(.footnote).foregroundStyle(.secondary)
+        .font(Theme.Typography.footnote).foregroundStyle(.secondary)
 
-        return VStack(alignment: .leading, spacing: 2) {
-            Text(cal.isOver ? "Over today's budget by" : (isToday ? "Left today" : "Left that day"))
-                .font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
+        return VStack(alignment: .leading, spacing: Theme.Spacing.hairline) {
+            Label(cal.isOver ? "Over today's budget by" : (isToday ? "Left today" : "Left that day"), systemImage: Theme.Symbol.calories)
+                .font(Theme.Typography.category)
+                .foregroundStyle(cal.isOver ? Theme.Palette.caloriesOver : Theme.Palette.calories)
             if typeSize.isAccessibilitySize {
-                VStack(alignment: .leading, spacing: 4) { number; eaten }
+                VStack(alignment: .leading, spacing: Theme.Spacing.xxs) { number; eaten }
             } else {
-                HStack(alignment: .lastTextBaseline) { number; Spacer(minLength: 8); eaten }
+                HStack(alignment: .lastTextBaseline) { number; Spacer(minLength: Theme.Spacing.xs); eaten }
             }
         }
         .accessibilityElement(children: .ignore)
@@ -60,42 +66,44 @@ struct MacroBudgetPanel: View {
     }
 
     private var eatenItems: [(label: String, value: Double, color: Color)] {
-        [(label: "kcal", value: budget.calories.eaten, color: Color.calories), (label: "P", value: budget.protein.eaten, color: Color.protein),
-         (label: "C", value: budget.carbs.eaten, color: Color.carbs), (label: "F", value: budget.fat.eaten, color: Color.fat)]
+        [(label: "kcal", value: budget.calories.eaten, color: Theme.Palette.calories), (label: "P", value: budget.protein.eaten, color: Theme.Palette.protein),
+         (label: "C", value: budget.carbs.eaten, color: Theme.Palette.carbs), (label: "F", value: budget.fat.eaten, color: Theme.Palette.fat)]
     }
 
     private var noTarget: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text("No budget yet").font(.title3.weight(.bold))
-            Text("Set your targets in Plan and this shows what's left every day.").font(.subheadline).foregroundStyle(.secondary)
-            HStack(spacing: 16) {
+        VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
+            Text("No budget yet").font(Theme.Typography.cardTitle)
+            Text("Set your targets in Plan and this shows what's left every day.").font(Theme.Typography.detail).foregroundStyle(.secondary)
+            HStack(spacing: Theme.Spacing.md) {
                 ForEach(eatenItems, id: \.label) { item in
                     VStack(alignment: .leading, spacing: 0) {
-                        Text(NumFmt.int(item.value)).font(.headline).monospacedDigit().foregroundStyle(item.color)
-                        Text("\(item.label) eaten").font(.caption).foregroundStyle(.secondary)
+                        Text(NumFmt.int(item.value)).metricValue(Theme.Typography.metricMedium).foregroundStyle(item.color)
+                        Text("\(item.label) eaten").font(Theme.Typography.caption).foregroundStyle(.secondary)
                     }
                 }
             }
-            Button("Open Plan", action: onOpenPlan).buttonStyle(.bordered).tint(.primary)
+            Button("Open Plan", action: onOpenPlan).buttonStyle(.healthSecondary)
         }
     }
 }
 
 private struct MacroBudgetRow: View {
     let name: String
+    let symbol: String
     let line: BudgetLine
     let color: Color
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text(name).font(.subheadline.weight(.semibold))
-                Spacer(minLength: 4)
-                Text(line.isOver ? "\(NumFmt.int(-line.left)) g over" : "\(NumFmt.int(line.left)) g left")
-                    .font(.subheadline.weight(.bold)).monospacedDigit()
-                    .foregroundStyle(line.isOver ? Color.caloriesOver : color)
-                    .rolling(line.left)
-                Text("of \(NumFmt.int(line.target))").font(.footnote).foregroundStyle(.secondary).monospacedDigit()
+        VStack(alignment: .leading, spacing: Theme.Spacing.xs) {
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xxs) {
+                Label(name, systemImage: symbol).font(Theme.Typography.category).foregroundStyle(color)
+                Spacer(minLength: Theme.Spacing.xxs)
+                Text(NumFmt.int(line.isOver ? -line.left : line.left))
+                    .metricValue(Theme.Typography.metricSmall)
+                    .foregroundStyle(line.isOver ? Theme.Palette.caloriesOver : Color.primary)
+                    .animation(Theme.Motion.snappy, value: line.left)
+                Text(line.isOver ? "g over" : "g left").font(Theme.Typography.unit).foregroundStyle(.secondary)
+                Text("of \(NumFmt.int(line.target)) g").font(Theme.Typography.footnote).foregroundStyle(.secondary).monospacedDigit()
             }
             BudgetBar(line: line, color: color, height: 10)
         }
@@ -116,16 +124,16 @@ struct BudgetBar: View {
         GeometryReader { g in
             let w = g.size.width
             ZStack(alignment: .leading) {
-                Capsule().fill(Color(.tertiarySystemFill))
+                Capsule().fill(Theme.Surface.fill)
                 if line.isOver {
-                    Capsule().fill(Color.caloriesOver).frame(width: max(height, w * line.overFraction))
+                    Capsule().fill(Theme.Palette.caloriesOver).frame(width: max(height, w * line.overFraction))
                 } else if line.left > 0 {
                     Capsule().fill(color.gradient).frame(width: max(height, w * (1 - line.usedFraction)))
                 }
             }
         }
         .frame(height: height)
-        .animation(.snappy, value: line)
+        .animation(Theme.Motion.snappy, value: line)
         .accessibilityHidden(true)
     }
 }

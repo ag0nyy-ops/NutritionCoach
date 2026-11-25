@@ -3,6 +3,7 @@ import SwiftData
 import NutritionCore
 import NutritionModels
 import MacroBudgetLogic
+import HealthDesign
 
 /// One day of design 4: budget, what fits it, adding, and the day's entries (in that order, top to bottom).
 struct MacroBudgetPage: View {
@@ -14,6 +15,7 @@ struct MacroBudgetPage: View {
     @Environment(AppRouter.self) var router
     @Environment(\.modelContext) var context
     @Environment(\.dynamicTypeSize) var typeSize
+    @Environment(\.healthAccent) var accent
     @Query var entries: [LogEntry]
     @Query(sort: \DailyTarget.effectiveFrom) var targets: [DailyTarget]
     @Query(sort: \FoodItem.name) var library: [FoodItem]
@@ -34,7 +36,7 @@ struct MacroBudgetPage: View {
     var body: some View {
         ScrollViewReader { proxy in
             ScrollView {
-                VStack(spacing: 14) {
+                VStack(spacing: Theme.Spacing.cardGap) {
                     dayHeader
                     if let reset { resetBanner(reset) }
                     MacroBudgetPanel(budget: budget, isToday: isToday, onOpenPlan: { router.tab = .plan })
@@ -43,23 +45,23 @@ struct MacroBudgetPage: View {
                     addCard.id("mb4.add")
                     entriesCard
                 }
-                .padding(.horizontal, 16)
-                .padding(.bottom, 28)
+                .padding(.horizontal, Theme.Spacing.screenMargin)
+                .padding(.bottom, Theme.Spacing.xxl)
             }
-            .background(Color.page)
+            .healthPage()
             .scrollDismissesKeyboard(.interactively)
             .onChange(of: searchFocused) { _, focused in
-                if focused { withAnimation(.snappy) { proxy.scrollTo("mb4.add", anchor: .top) } }
+                if focused { withAnimation(Theme.Motion.snappy) { proxy.scrollTo("mb4.add", anchor: .top) } }
             }
         }
         .navigationTitle("Food")
-        .navigationBarTitleDisplayMode(.inline)
+        .navigationBarTitleDisplayMode(.large)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 Button("Log", systemImage: "plus") { actions.moreWays() }.primaryToolbarAction()
             }
         }
-        .sensoryFeedback(.success, trigger: logCount)
+        .loggedFeedback(trigger: logCount)
         .task(id: search.query) { await search.fetch(library: localCandidates, perGroup: 6) }
         .onChange(of: search.query) { _, _ in actions.touch() }
     }
@@ -78,44 +80,44 @@ struct MacroBudgetPage: View {
     // MARK: header
 
     private var dayHeader: some View {
-        HStack(spacing: 4) {
+        HStack(spacing: Theme.Spacing.xxs) {
             Button { actions.step(-1) } label: {
-                Image(systemName: "chevron.left").font(.body.weight(.semibold)).frame(width: 44, height: 44).contentShape(Rectangle())
+                Image(systemName: "chevron.left").font(.body.weight(.semibold)).frame(width: Theme.Spacing.rowMinHeight, height: Theme.Spacing.rowMinHeight).contentShape(Rectangle())
             }
             .accessibilityLabel("Previous day")
             Spacer(minLength: 0)
             Button { if !isToday { actions.goToday() } } label: {
                 VStack(spacing: 0) {
-                    Text(MB4Day.title(day)).font(.headline)
-                    if !isToday { Text("Tap for today").font(.caption2).foregroundStyle(.secondary) }
+                    Text(MB4Day.title(day)).font(Theme.Typography.cardTitle)
+                    if !isToday { Text("Tap for today").font(Theme.Typography.caption).foregroundStyle(.secondary) }
                 }
             }
             .buttonStyle(.plain)
             .accessibilityHint(isToday ? "" : "Goes back to today")
             Spacer(minLength: 0)
             Button { actions.step(1) } label: {
-                Image(systemName: "chevron.right").font(.body.weight(.semibold)).frame(width: 44, height: 44).contentShape(Rectangle())
+                Image(systemName: "chevron.right").font(.body.weight(.semibold)).frame(width: Theme.Spacing.rowMinHeight, height: Theme.Spacing.rowMinHeight).contentShape(Rectangle())
             }
             .disabled(isToday)
             .accessibilityLabel("Next day")
         }
         .tint(.primary)
-        .padding(.top, 4)
+        .padding(.top, Theme.Spacing.xxs)
     }
 
     private func resetBanner(_ r: MB4Reset) -> some View {
-        HStack(alignment: .top, spacing: 10) {
-            Image(systemName: r.reason == .newDay ? "sunrise" : "clock.arrow.circlepath").foregroundStyle(Color.actionGreen).padding(.top, 2)
-            VStack(alignment: .leading, spacing: 6) {
+        HStack(alignment: .top, spacing: Theme.Spacing.sm) {
+            Image(systemName: r.reason == .newDay ? "sunrise.fill" : "clock.arrow.circlepath").foregroundStyle(accent.color).padding(.top, Theme.Spacing.hairline)
+            VStack(alignment: .leading, spacing: Theme.Spacing.xs) {
                 Text(r.reason == .newDay ? "New day, so you're on today." : "You were away a while, so you're back on today.")
-                    .font(.subheadline.weight(.semibold))
-                Button("Back to \(MB4Day.title(r.from))") { actions.undoReset() }.font(.subheadline)
+                    .font(Theme.Typography.detail.weight(.semibold))
+                Button("Back to \(MB4Day.title(r.from))") { actions.undoReset() }.font(Theme.Typography.detail)
             }
             Spacer(minLength: 0)
-            Button { actions.dismissReset() } label: { Image(systemName: "xmark").font(.footnote.weight(.bold)).frame(width: 32, height: 32) }
+            Button { actions.dismissReset() } label: { Image(systemName: "xmark").font(.footnote.weight(.bold)).frame(width: Theme.Spacing.xxl, height: Theme.Spacing.xxl) }
                 .buttonStyle(.plain).foregroundStyle(.secondary).accessibilityLabel("Dismiss")
         }
-        .foodCard(padding: 14)
+        .healthCard()
         .transition(.move(edge: .top).combined(with: .opacity))
     }
 

@@ -1,93 +1,104 @@
 import SwiftUI
 import NutritionCore
+import HealthDesign
 
-/// The dossier palette and type for the ledger food log (Jay's style sheet: pure black and white, greys mixed from the two,
-/// mono labels, hairlines, square corners). Self-contained so this design can live next to the others without sharing a theme.
+/// The ledger's colours, column widths and grid type, pointed at the shared health kit so it follows light and dark mode.
 enum LedgerTheme {
-    static let bg = Color(red: 6 / 255, green: 6 / 255, blue: 6 / 255)
-    static let fg = Color(red: 236 / 255, green: 236 / 255, blue: 236 / 255)
-    /// `fg` p% over `bg` (a straight sRGB mix; close enough to the oklab mix at these two ends of the scale).
-    static func mix(_ p: Double) -> Color {
-        let v = (6 + (236 - 6) * p) / 255
-        return Color(red: v, green: v, blue: v)
-    }
-    static let panel = mix(0.04)
-    static let muted = mix(0.74)
-    static let placeholder = mix(0.56)
-    static let line = mix(0.13)
-    static let lineStrong = mix(0.32)
+    static let bg = Theme.Surface.page
+    static let fg = Color.primary
+    /// Rows and the open editor sit on the card colour, like a grouped list.
+    static let panel = Theme.Surface.card
+    static let muted = Color(uiColor: .secondaryLabel)
+    static let placeholder = Color(uiColor: .tertiaryLabel)
+    static let line = Theme.Surface.separator
+    static let lineStrong = Theme.Surface.separator
 
     // Column widths of the ledger grid (points, scaled with Dynamic Type by the caller).
     static let qtyWidth: CGFloat = 66
-    static let kcalWidth: CGFloat = 46
-    static let macroWidth: CGFloat = 32
+    static let kcalWidth: CGFloat = 50
+    static let macroWidth: CGFloat = 36
 
-    static func mono(_ style: Font.TextStyle, _ weight: Font.Weight = .regular) -> Font {
-        .system(style, design: .monospaced, weight: weight)
-    }
+    /// Numbers in the grid: the kit's small rounded size, dense enough for six columns.
+    static var cell: Font { Theme.Typography.unit }
+
+    /// The colour of each number column, the same as everywhere else in the app.
+    static let kcalColor = Theme.Palette.calories
+    static let proteinColor = Theme.Palette.protein
+    static let carbsColor = Theme.Palette.carbs
+    static let fatColor = Theme.Palette.fat
 }
 
-/// Small uppercase mono label with the "■" marker: "■ FILE 02 / INTAKE LEDGER".
+/// A small sentence-case label. `marker` makes it an eyebrow (category weight); otherwise it is a plain footnote.
 struct LedgerLabel: View {
     let text: String
     var marker = true
+    var tint: Color? = nil
     var body: some View {
-        Text((marker ? "■ " : "") + text.uppercased())
-            .font(LedgerTheme.mono(.caption2))
-            .tracking(2)
-            .foregroundStyle(LedgerTheme.muted)
+        Text(text)
+            .font(marker ? Theme.Typography.category : Theme.Typography.footnote)
+            .foregroundStyle(tint ?? LedgerTheme.muted)
             .lineLimit(1)
     }
 }
 
-/// A rubber stamp: boxed uppercase mono, tilted. Solid = settled, dashed = in progress, inverted = a problem.
+/// A status badge: a tinted capsule with a coloured label. Solid = settled (accent), dashed = in progress (neutral),
+/// inverted = a problem (over / offline / voided).
 struct LedgerStamp: View {
     enum Kind { case solid, dashed, inverted }
     let text: String
     var kind = Kind.solid
+    @Environment(\.healthAccent) private var accent
+
+    private var tint: Color {
+        switch kind {
+        case .solid: accent.color
+        case .dashed: LedgerTheme.muted
+        case .inverted: Theme.Palette.caloriesOver
+        }
+    }
+
     var body: some View {
-        Text(text.uppercased())
-            .font(LedgerTheme.mono(.caption2, .semibold))
-            .tracking(1.6)
-            .padding(.horizontal, 6).padding(.vertical, 3)
-            .foregroundStyle(kind == .inverted ? LedgerTheme.bg : LedgerTheme.fg)
-            .background(kind == .inverted ? LedgerTheme.fg : .clear)
-            .overlay(Rectangle().strokeBorder(LedgerTheme.fg, style: StrokeStyle(lineWidth: 1, dash: kind == .dashed ? [3, 2] : [])))
-            .rotationEffect(.degrees(-4))
+        Text(text)
+            .font(Theme.Typography.caption.weight(.semibold))
+            .foregroundStyle(tint)
+            .lineLimit(1)
+            .padding(.horizontal, Theme.Spacing.xs).padding(.vertical, Theme.Spacing.hairline)
+            .background(kind == .dashed ? Theme.Surface.fill : tint.opacity(0.15), in: Capsule())
             .accessibilityLabel(text)
     }
 }
 
-/// Outlined square button in mono caps; `filled` inverts it.
+/// A compact rounded button on the fill colour; `filled` puts it on the accent with a white label (selected, or the one jump back).
 struct LedgerButtonStyle: ButtonStyle {
     var filled = false
+    @Environment(\.healthAccent) private var accent
+
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(LedgerTheme.mono(.caption, .semibold))
-            .tracking(1.4)
-            .textCase(.uppercase)
-            .padding(.horizontal, 10)
-            .frame(minHeight: 44)
-            .foregroundStyle(filled != configuration.isPressed ? LedgerTheme.bg : LedgerTheme.fg)
-            .background(filled != configuration.isPressed ? LedgerTheme.fg : LedgerTheme.bg)
-            .overlay(Rectangle().strokeBorder(LedgerTheme.fg, lineWidth: 1))
+            .font(Theme.Typography.detail.weight(.semibold))
+            .padding(.horizontal, Theme.Spacing.sm)
+            .frame(minHeight: 36)
+            .foregroundStyle(filled ? Color.white : LedgerTheme.fg)
+            .background(filled ? accent.color : Theme.Surface.fill, in: Theme.Shapes.control)
+            .opacity(configuration.isPressed ? 0.7 : 1)
+            .frame(minHeight: Theme.Spacing.rowMinHeight)
             .contentShape(Rectangle())
+            .animation(Theme.Motion.snappy, value: configuration.isPressed)
     }
 }
 
-/// A 1px rule.
+/// A separator. `strong` is a full point (section and grid edges), the default a hairline; `dashed` is a quieter hairline
+/// between rows of the same meal.
 struct LedgerRule: View {
     var strong = false
     var dashed = false
+    @Environment(\.displayScale) private var scale
+
     var body: some View {
-        if dashed {
-            Line().stroke(strong ? LedgerTheme.lineStrong : LedgerTheme.line, style: StrokeStyle(lineWidth: 1, dash: [2, 3])).frame(height: 1)
-        } else {
-            Rectangle().fill(strong ? LedgerTheme.lineStrong : LedgerTheme.line).frame(height: 1)
-        }
-    }
-    private struct Line: Shape {
-        func path(in r: CGRect) -> Path { Path { p in p.move(to: CGPoint(x: 0, y: r.midY)); p.addLine(to: CGPoint(x: r.maxX, y: r.midY)) } }
+        Rectangle()
+            .fill(strong ? LedgerTheme.lineStrong : LedgerTheme.line)
+            .opacity(dashed ? 0.6 : 1)
+            .frame(height: strong ? 1 : 1 / max(scale, 1))
     }
 }
 

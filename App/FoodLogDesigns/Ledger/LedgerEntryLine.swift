@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// A food the entry line can log, with the amount it would log and that amount's numbers, so the result row reads like a ledger row.
 struct LedgerHit: Identifiable {
@@ -40,10 +41,11 @@ struct LedgerEntryLine: View {
     @State private var hits: [LedgerHit] = []
     @State private var network = NetworkState.localOnly
     @State private var searched = false
-    /// The name of what was just logged, for the inline LOGGED stamp.
+    /// The name of what was just logged, for the inline Logged badge.
     @State private var logged: String?
     @State private var loggedCount = 0
-    @ScaledMetric(relativeTo: .footnote) private var k: CGFloat = 1
+    @ScaledMetric(relativeTo: .subheadline) private var k: CGFloat = 1
+    @Environment(\.healthAccent) private var accent
 
     private var trimmed: String { text.trimmingCharacters(in: .whitespacesAndNewlines) }
 
@@ -56,45 +58,48 @@ struct LedgerEntryLine: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            HStack(spacing: 8) {
-                Text("+").font(LedgerTheme.mono(.body, .semibold)).foregroundStyle(focused ? LedgerTheme.fg : LedgerTheme.muted)
-                    .frame(width: 24 * k - 8, alignment: .leading)
-                TextField("", text: $text, prompt: Text("Log \(meal.rawValue): 2 eggs, 150 g rice").foregroundStyle(LedgerTheme.placeholder))
-                    .font(LedgerTheme.mono(.footnote))
+            HStack(spacing: Theme.Spacing.xs) {
+                Image(systemName: "plus.circle.fill").font(Theme.Typography.body)
+                    .foregroundStyle(focused ? accent.color : LedgerTheme.muted)
+                    .frame(width: 24 * k - Theme.Spacing.xs, alignment: .leading)
+                    .accessibilityHidden(true)
+                TextField("", text: $text, prompt: Text("Add food: 2 eggs, 150 g rice").foregroundStyle(LedgerTheme.placeholder))
+                    .font(Theme.Typography.detail)
                     .foregroundStyle(LedgerTheme.fg)
                     .focused($focused)
                     .submitLabel(.done)
                     .autocorrectionDisabled()
                     .textInputAutocapitalization(.never)
-                    .frame(minHeight: 44)
+                    .frame(minHeight: Theme.Spacing.rowMinHeight)
                     .onSubmit { if let first = hits.first, !trimmed.isEmpty { log(first) } }
-                    .accessibilityLabel("Log a food to \(meal.rawValue)")
+                    .accessibilityLabel("Log a food to \(meal.name)")
                 if focused && !trimmed.isEmpty {
-                    Button { text = "" } label: { Image(systemName: "xmark").font(.caption.weight(.bold)).frame(width: 32, height: 44) }
-                        .foregroundStyle(LedgerTheme.muted).accessibilityLabel("Clear")
+                    Button { text = "" } label: { Image(systemName: "xmark.circle.fill").font(Theme.Typography.body).frame(width: Theme.Spacing.xxl, height: Theme.Spacing.rowMinHeight) }
+                        .buttonStyle(.plain)
+                        .foregroundStyle(LedgerTheme.placeholder).accessibilityLabel("Clear")
                 }
                 scanButton("barcode.viewfinder", "Scan a barcode") { onScan(.barcode) }
                 scanButton("text.viewfinder", "Scan a nutrition label") { onScan(.label) }
             }
-            .padding(.leading, 16).padding(.trailing, 12).padding(.vertical, 2)
-            .overlay(alignment: .bottom) { if focused { Rectangle().fill(LedgerTheme.fg).frame(height: 1) } }
+            .padding(.leading, Theme.Spacing.screenMargin).padding(.trailing, Theme.Spacing.sm).padding(.vertical, Theme.Spacing.hairline)
+            .overlay(alignment: .bottom) { if focused { LedgerRule() } }
 
             if let logged {
-                HStack(spacing: 10) {
+                HStack(spacing: Theme.Spacing.xs) {
                     LedgerStamp(text: "Logged")
-                    Text(logged).font(LedgerTheme.mono(.caption)).foregroundStyle(LedgerTheme.muted).lineLimit(1)
+                    Text(logged).font(Theme.Typography.footnote).foregroundStyle(LedgerTheme.muted).lineLimit(1)
                     Spacer()
                 }
-                .padding(.leading, 16 + 24 * k).padding(.vertical, 8)
+                .padding(.leading, Theme.Spacing.screenMargin + 24 * k).padding(.vertical, Theme.Spacing.xs)
                 .transition(.opacity)
             }
 
             if focused || !trimmed.isEmpty { results }
         }
-        .background(focused ? LedgerTheme.panel : LedgerTheme.bg)
-        .animation(.snappy(duration: 0.2), value: focused)
-        .animation(.snappy(duration: 0.2), value: logged)
-        .sensoryFeedback(.success, trigger: loggedCount)
+        .background(focused ? Theme.Surface.inset : LedgerTheme.panel)
+        .animation(Theme.Motion.snappy, value: focused)
+        .animation(Theme.Motion.snappy, value: logged)
+        .loggedFeedback(trigger: loggedCount)
         .onChange(of: text) { _, _ in session.touch() }
         .onChange(of: focused) { _, f in if f { session.touch() } }
         .task(id: trimmed) { await search() }
@@ -115,12 +120,12 @@ struct LedgerEntryLine: View {
                 Spacer()
                 if !trimmed.isEmpty { networkStamp }
             }
-            .padding(.leading, 16 + 24 * k).padding(.trailing, 16).padding(.vertical, 6)
+            .padding(.leading, Theme.Spacing.screenMargin + 24 * k).padding(.trailing, Theme.Spacing.screenMargin).padding(.vertical, Theme.Spacing.xs)
             if list.isEmpty {
                 Text(trimmed.isEmpty ? "Nothing logged yet. Type a food above." : (searched && network != .loading ? "No match. Try fewer words, or scan it." : "Searching…"))
-                    .font(.footnote).foregroundStyle(LedgerTheme.muted)
+                    .font(Theme.Typography.footnote).foregroundStyle(LedgerTheme.muted)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.leading, 16 + 24 * k).padding(.bottom, 10)
+                    .padding(.leading, Theme.Spacing.screenMargin + 24 * k).padding(.bottom, Theme.Spacing.sm)
             }
             ForEach(list) { h in
                 Button { log(h) } label: { hitRow(h) }.buttonStyle(.plain)
@@ -130,34 +135,34 @@ struct LedgerEntryLine: View {
 
     private func hitRow(_ h: LedgerHit) -> some View {
         HStack(spacing: 0) {
-            VStack(alignment: .leading, spacing: 1) {
-                Text(h.candidate.name).font(LedgerTheme.mono(.footnote)).foregroundStyle(LedgerTheme.fg).lineLimit(1)
-                Text(source(h.candidate)).font(.caption2).foregroundStyle(LedgerTheme.muted).lineLimit(1)
+            VStack(alignment: .leading, spacing: Theme.Spacing.hairline) {
+                Text(h.candidate.name).font(Theme.Typography.detail).foregroundStyle(LedgerTheme.fg).lineLimit(1)
+                Text(source(h.candidate)).font(Theme.Typography.caption).foregroundStyle(LedgerTheme.muted).lineLimit(1)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             Text(h.qty)
-                .font(LedgerTheme.mono(.caption)).foregroundStyle(LedgerTheme.muted)
+                .font(Theme.Typography.caption).monospacedDigit().foregroundStyle(LedgerTheme.muted)
                 .lineLimit(1).minimumScaleFactor(0.6)
                 .frame(width: LedgerTheme.qtyWidth * k, alignment: .trailing)
             LedgerNumbers(n: h.nutrition, dim: true)
         }
-        .padding(.leading, 16 + 24 * k).padding(.trailing, 16).padding(.vertical, 8)
-        .frame(minHeight: 44)
+        .padding(.leading, Theme.Spacing.screenMargin + 24 * k).padding(.trailing, Theme.Spacing.screenMargin).padding(.vertical, Theme.Spacing.xs)
+        .frame(minHeight: Theme.Spacing.rowMinHeight)
         .overlay(alignment: .top) { LedgerRule(dashed: true) }
         .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
-        .accessibilityHint("Logs \(h.qty) to \(meal.rawValue)")
+        .accessibilityHint("Logs \(h.qty) to \(meal.name)")
     }
 
     private func source(_ c: FoodCandidate) -> String {
         let kind: String
-        if c.localID != nil, c.useCount > 0 { kind = "LOGGED \(c.useCount)×" }
+        if c.localID != nil, c.useCount > 0 { kind = "Logged \(c.useCount)×" }
         else {
             switch c.resolvedKind {
-            case .yours: kind = "CUSTOM"
-            case .restaurant: kind = "RESTAURANT"
-            case .openFoodFacts, .branded: kind = "PACKAGED"
-            case .foundation, .srLegacy, .fndds: kind = "DATABASE"
+            case .yours: kind = "Custom"
+            case .restaurant: kind = "Restaurant"
+            case .openFoodFacts, .branded: kind = "Packaged"
+            case .foundation, .srLegacy, .fndds: kind = "Database"
             }
         }
         return c.brand.isEmpty ? kind : "\(kind) · \(c.brand)"
@@ -174,13 +179,13 @@ struct LedgerEntryLine: View {
 
     private func scanButton(_ symbol: String, _ label: String, action: @escaping () -> Void) -> some View {
         Button(action: { session.touch(); action() }) {
-            Image(systemName: symbol).font(.body).frame(width: 40, height: 40)
-                .overlay(Rectangle().strokeBorder(LedgerTheme.lineStrong, lineWidth: 1))
-                .frame(width: 44, height: 44)
+            Image(systemName: symbol).font(Theme.Typography.body).frame(width: 36, height: 36)
+                .background(Theme.Surface.fill, in: Theme.Shapes.control)
+                .frame(width: Theme.Spacing.rowMinHeight, height: Theme.Spacing.rowMinHeight)
                 .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .foregroundStyle(LedgerTheme.fg)
+        .foregroundStyle(accent.color)
         .accessibilityLabel(label)
     }
 

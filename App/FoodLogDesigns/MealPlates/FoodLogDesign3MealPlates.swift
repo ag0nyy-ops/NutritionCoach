@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Food log design 3: meal plates. Each meal is a plate (a card) with a macro ring; foods sit on it as chips you can drag to another plate,
 /// and each plate's + opens an inline tray to type a food (matched against the food database), scan a barcode or scan a label.
@@ -21,7 +22,7 @@ struct FoodLogDesign3MealPlates: View {
         NavigationStack {
             PlatesDayView(day: day, logDay: { fresh() }, touch: { router.touchLogDay() })
                 .id(day)
-                .background(Color.page)
+                .healthPage()
                 .safeAreaInset(edge: .top, spacing: 0) { if !isToday { pastDayBanner } }
                 .navigationTitle(title)
                 .navigationBarTitleDisplayMode(.inline)
@@ -37,15 +38,15 @@ struct FoodLogDesign3MealPlates: View {
 
     /// Applies the 30 min / new day rule and returns the day to log into.
     @discardableResult private func fresh() -> Date {
-        withAnimation(.snappy) { router.freshLogDay() }
+        withAnimation(Theme.Motion.snappy) { router.freshLogDay() }
     }
 
     private func go(_ delta: Int) {
         guard let d = calendar.date(byAdding: .day, value: delta, to: day) else { return }
-        withAnimation(.snappy) { router.pickLogDay(d) }
+        withAnimation(Theme.Motion.snappy) { router.pickLogDay(d) }
     }
 
-    private func goToday() { withAnimation(.snappy) { router.pickLogDay(.now) } }
+    private func goToday() { withAnimation(Theme.Motion.snappy) { router.pickLogDay(.now) } }
 
     private var title: String {
         if calendar.isDateInToday(day) { return "Today" }
@@ -56,15 +57,18 @@ struct FoodLogDesign3MealPlates: View {
 
     /// A day other than today is always labeled, so nothing is added to it by accident.
     private var pastDayBanner: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "calendar.badge.clock").foregroundStyle(Color.actionOrange)
+        HStack(spacing: Theme.Spacing.xs) {
+            Image(systemName: "calendar.badge.clock").foregroundStyle(Theme.Palette.caloriesOver)
             Text("Adding to \(day.formatted(.dateTime.weekday(.wide).month(.abbreviated).day()))")
-                .font(.footnote.weight(.semibold))
-            Spacer(minLength: 4)
-            Button("Back to Today", action: goToday).font(.footnote.weight(.semibold)).buttonStyle(.borderless).frame(minHeight: 44)
+                .font(Theme.Typography.footnote.weight(.semibold))
+            Spacer(minLength: Theme.Spacing.xxs)
+            Button("Back to today", action: goToday)
+                .font(Theme.Typography.footnote.weight(.semibold)).buttonStyle(.borderless)
+                .frame(minHeight: Theme.Spacing.rowMinHeight)
         }
-        .padding(.horizontal, 16)
-        .background(Color.actionOrange.opacity(0.14))
+        .padding(.horizontal, Theme.Spacing.screenMargin)
+        .background(Theme.Palette.caloriesOver.opacity(0.15))
+        .background(.regularMaterial)
         .accessibilityElement(children: .combine)
     }
 

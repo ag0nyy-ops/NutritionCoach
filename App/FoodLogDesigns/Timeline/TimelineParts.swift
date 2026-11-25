@@ -1,6 +1,7 @@
 import SwiftUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 // MARK: what the feed is made of
 
@@ -104,16 +105,16 @@ struct TimelineRail: View {
                 .stroke(Color.secondary.opacity(0.45), style: StrokeStyle(lineWidth: 1.5, lineCap: .round, dash: [2, 5]))
                 .frame(width: 1.5)
         } else {
-            Rectangle().fill(Color.secondary.opacity(0.3)).frame(width: 1.5)
+            Rectangle().fill(Theme.Surface.separator).frame(width: 1.5)
         }
     }
 
     @ViewBuilder private var nodeView: some View {
         switch node {
-        case .entry: Circle().fill(Color.calories)
+        case .entry: Circle().fill(Theme.Palette.calories)
         case .imported, .open: Circle().strokeBorder(Color.secondary, lineWidth: 1.5)
-        case .now: Circle().fill(Color.actionGreen).overlay(Circle().stroke(Color.actionGreen.opacity(0.3), lineWidth: 4))
-        case .add: Image(systemName: "plus.circle.fill").resizable().foregroundStyle(Color.actionGreen)
+        case .now: Circle().fill(.tint).overlay(Circle().stroke(.tint, lineWidth: 4).opacity(0.3))
+        case .add: Image(systemName: "plus.circle.fill").resizable().foregroundStyle(.tint)
         case .none: Color.clear
         }
     }
@@ -143,9 +144,9 @@ struct TimelineRow<Content: View>: View {
     }
 
     var body: some View {
-        HStack(alignment: .top, spacing: 8) {
+        HStack(alignment: .top, spacing: Theme.Spacing.xs) {
             timeLabel
-                .font(.caption.monospacedDigit())
+                .font(Theme.Typography.caption.monospacedDigit())
                 .foregroundStyle(timeColor)
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
@@ -154,11 +155,11 @@ struct TimelineRow<Content: View>: View {
             Color.clear.frame(width: TimelineRail.width)
             content
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.vertical, 8)
+                .padding(.vertical, Theme.Spacing.xs)
         }
-        .padding(.trailing, 16)
+        .padding(.trailing, Theme.Spacing.screenMargin)
         .background(alignment: .topLeading) {
-            rail.frame(maxHeight: .infinity).padding(.leading, timeWidth + 8)
+            rail.frame(maxHeight: .infinity).padding(.leading, timeWidth + Theme.Spacing.xs)
         }
         .contentShape(Rectangle())
     }
@@ -175,19 +176,23 @@ struct TimelineEntryContent: View {
 
     var body: some View {
         let n = entry.nutrition
-        VStack(alignment: .leading, spacing: 3) {
-            HStack(alignment: .firstTextBaseline, spacing: 8) {
-                Text(entry.displayName).font(.body).oneLineUnlessLargeText()
-                Spacer(minLength: 6)
-                Text(NumFmt.grouped(n.kcal)).font(.body.weight(.semibold).monospacedDigit())
-                    .accessibilityLabel("\(NumFmt.grouped(n.kcal)) calories")
+        VStack(alignment: .leading, spacing: Theme.Spacing.hairline) {
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xs) {
+                Text(entry.displayName).font(Theme.Typography.rowLabel).oneLineUnlessLargeText()
+                Spacer(minLength: Theme.Spacing.xs)
+                HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.hairline) {
+                    Text(NumFmt.grouped(n.kcal)).metricValue(Theme.Typography.metricSmall)
+                    Text("kcal").font(Theme.Typography.unit).foregroundStyle(.secondary)
+                }
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("\(NumFmt.grouped(n.kcal)) calories")
             }
-            HStack(spacing: 8) {
+            HStack(spacing: Theme.Spacing.xs) {
                 if let amount = entry.amountText { Text(amount).foregroundStyle(.secondary) }
                 TimelineMacroText(n)
                 if entry.isImported { Text("Health").foregroundStyle(.tertiary) }
             }
-            .font(.caption)
+            .font(Theme.Typography.footnote)
         }
     }
 }
@@ -197,10 +202,10 @@ struct TimelineMacroText: View {
     let n: Nutrition
     init(_ n: Nutrition) { self.n = n }
     var body: some View {
-        HStack(spacing: 6) {
-            Text("\(NumFmt.int(n.protein))P").foregroundStyle(Color.protein)
-            Text("\(NumFmt.int(n.carbs))C").foregroundStyle(Color.carbs)
-            Text("\(NumFmt.int(n.fat))F").foregroundStyle(Color.fat)
+        HStack(spacing: Theme.Spacing.xs) {
+            Text("\(NumFmt.int(n.protein))P").foregroundStyle(Theme.Palette.protein)
+            Text("\(NumFmt.int(n.carbs))C").foregroundStyle(Theme.Palette.carbs)
+            Text("\(NumFmt.int(n.fat))F").foregroundStyle(Theme.Palette.fat)
         }
         .monospacedDigit()
         .accessibilityElement(children: .ignore)
@@ -216,47 +221,54 @@ struct TimelineSummaryBar: View {
     let target: DailyTarget?
 
     var body: some View {
-        VStack(spacing: 8) {
-            HStack(alignment: .firstTextBaseline, spacing: 6) {
+        VStack(spacing: Theme.Spacing.xs) {
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xxs) {
                 Text(NumFmt.grouped(eaten.kcal))
-                    .font(.title2.weight(.bold).monospacedDigit())
-                    .rolling(eaten.kcal)
+                    .metricValue(Theme.Typography.metric)
+                    .animation(Theme.Motion.snappy, value: eaten.kcal)
                 Text(target.map { "of \(NumFmt.grouped($0.kcal)) kcal" } ?? "kcal")
-                    .font(.subheadline).foregroundStyle(.secondary)
-                Spacer(minLength: 8)
+                    .font(Theme.Typography.unit).foregroundStyle(.secondary)
+                Spacer(minLength: Theme.Spacing.xs)
                 if let t = target {
                     let left = t.kcal - eaten.kcal
-                    Text(left >= 0 ? "\(NumFmt.grouped(left)) left" : "\(NumFmt.grouped(-left)) over")
-                        .font(.subheadline.weight(.semibold).monospacedDigit())
-                        .foregroundStyle(left >= 0 ? Color.primary : Color.caloriesOver)
-                        .rolling(left)
+                    HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xxs) {
+                        Text(NumFmt.grouped(abs(left)))
+                            .metricValue(Theme.Typography.metricSmall)
+                            .foregroundStyle(left >= 0 ? Color.primary : Theme.Palette.caloriesOver)
+                        Text(left >= 0 ? "left" : "over")
+                            .font(Theme.Typography.unit)
+                            .foregroundStyle(left >= 0 ? Color.secondary : Theme.Palette.caloriesOver)
+                    }
+                    .animation(Theme.Motion.snappy, value: left)
                 }
             }
             if let t = target {
-                TimelineMeter(value: eaten.kcal, target: t.kcal, color: eaten.kcal > t.kcal ? .caloriesOver : .calories)
+                TimelineMeter(value: eaten.kcal, target: t.kcal, color: eaten.kcal > t.kcal ? Theme.Palette.caloriesOver : Theme.Palette.calories)
             }
-            HStack(spacing: 14) {
-                macro("P", eaten.protein, target?.protein, .protein)
-                macro("C", eaten.carbs, target?.carbs, .carbs)
-                macro("F", eaten.fat, target?.fat, .fat)
+            HStack(spacing: Theme.Spacing.md) {
+                macro("P", eaten.protein, target?.protein, Theme.Palette.protein)
+                macro("C", eaten.carbs, target?.carbs, Theme.Palette.carbs)
+                macro("F", eaten.fat, target?.fat, Theme.Palette.fat)
             }
         }
-        .padding(.horizontal, 16)
-        .padding(.top, 6)
-        .padding(.bottom, 10)
+        .padding(.horizontal, Theme.Spacing.screenMargin)
+        .padding(.top, Theme.Spacing.xs)
+        .padding(.bottom, Theme.Spacing.sm)
         .background(.bar)
         .overlay(alignment: .bottom) { Divider() }
         .accessibilityElement(children: .combine)
     }
 
     private func macro(_ letter: String, _ value: Double, _ target: Double?, _ color: Color) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
-            HStack(spacing: 3) {
-                Text(letter).fontWeight(.bold).foregroundStyle(color)
-                Text(target.map { "\(NumFmt.int(value))/\(NumFmt.int($0))g" } ?? "\(NumFmt.int(value))g")
+        VStack(alignment: .leading, spacing: Theme.Spacing.xxs) {
+            HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.hairline) {
+                Text(letter).font(Theme.Typography.caption.weight(.bold)).foregroundStyle(color)
+                Text(target.map { "\(NumFmt.int(value))/\(NumFmt.int($0)) g" } ?? "\(NumFmt.int(value)) g")
+                    .font(Theme.Typography.caption.monospacedDigit())
                     .foregroundStyle(.secondary)
+                    .contentTransition(.numericText())
+                    .animation(Theme.Motion.snappy, value: value)
             }
-            .font(.caption.monospacedDigit())
             .lineLimit(1).minimumScaleFactor(0.8)
             if let target { TimelineMeter(value: value, target: target, color: color, height: 3) }
         }
@@ -272,13 +284,13 @@ struct TimelineMeter: View {
     var height: CGFloat = 4
 
     var body: some View {
-        Capsule().fill(Color.secondary.opacity(0.18))
+        Capsule().fill(color.opacity(0.22))
             .frame(height: height)
             .overlay(alignment: .leading) {
                 GeometryReader { g in
                     Capsule().fill(color)
                         .frame(width: g.size.width * min(1, max(0, target > 0 ? value / target : 0)))
-                        .animation(.snappy, value: value)
+                        .animation(Theme.Motion.snappy, value: value)
                 }
             }
             .accessibilityHidden(true)

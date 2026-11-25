@@ -3,6 +3,7 @@ import SwiftData
 import NutritionCore
 import NutritionModels
 import MacroBudgetLogic
+import HealthDesign
 
 /// "Fits your budget": foods you log often that still fit what's left, ranked by MacroBudgetLogic.
 extension MacroBudgetPage {
@@ -26,25 +27,25 @@ extension MacroBudgetPage {
 
     @ViewBuilder var suggestionsCard: some View {
         let rows = suggestionRows
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
             HStack(alignment: .firstTextBaseline) {
-                Text(budget.hasTarget ? "Fits your budget" : "Your usual foods").font(.headline)
+                Text(budget.hasTarget ? "Fits your budget" : "Your usual foods").font(Theme.Typography.cardTitle)
                 Spacer()
-                Text("Logging to \(meal.name)").font(.footnote).foregroundStyle(.secondary)
+                Text("Logging to \(meal.name)").font(Theme.Typography.footnote).foregroundStyle(.secondary)
             }
             if rows.isEmpty {
-                Text(emptySuggestionText).font(.subheadline).foregroundStyle(.secondary)
-                    .frame(maxWidth: .infinity, alignment: .leading).padding(.vertical, 4)
+                Text(emptySuggestionText).font(Theme.Typography.detail).foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity, alignment: .leading).padding(.vertical, Theme.Spacing.xxs)
             } else {
                 VStack(spacing: 0) {
                     ForEach(rows) { row in
                         suggestionRow(row)
-                        if row.id != rows.last?.id { Divider().padding(.leading, 4) }
+                        if row.id != rows.last?.id { Divider().padding(.leading, Theme.Spacing.xxs) }
                     }
                 }
             }
         }
-        .foodCard(padding: 16)
+        .healthCard()
         .accessibilityIdentifier("mb4.suggestions")
     }
 
@@ -61,34 +62,34 @@ extension MacroBudgetPage {
         let n = MB4Text.relogNutrition(f)
         let candidate = FoodRepository.candidate(f)
         let portion = FoodRowText.subtitle(candidate, portion: FoodRepository.defaultPortion(f))
-        return HStack(spacing: 10) {
+        return HStack(spacing: Theme.Spacing.sm) {
             Button { openDetail(f) } label: {
-                VStack(alignment: .leading, spacing: 3) {
-                    HStack(spacing: 6) {
-                        Text(f.name).font(.body.weight(.medium)).oneLineUnlessLargeText()
+                VStack(alignment: .leading, spacing: Theme.Spacing.hairline) {
+                    HStack(spacing: Theme.Spacing.xs) {
+                        Text(f.name).font(Theme.Typography.rowLabel.weight(.medium)).oneLineUnlessLargeText()
                         if let why = row.suggestion?.why, let tag = whyTag(why) {
                             Text(tag.text).font(.caption2.weight(.semibold)).foregroundStyle(tag.color)
-                                .padding(.horizontal, 6).padding(.vertical, 2)
-                                .background(tag.color.opacity(0.14), in: .capsule)
+                                .padding(.horizontal, Theme.Spacing.xs).padding(.vertical, Theme.Spacing.hairline)
+                                .background(tag.color.opacity(0.15), in: Capsule())
                         }
                     }
-                    Text(portion).font(.footnote).foregroundStyle(.secondary).lineLimit(typeSize.isAccessibilitySize ? nil : 1)
-                    Text(costLine(n, logged: isLogged)).font(.footnote.weight(.medium)).foregroundStyle(isLogged ? Color.actionGreen : .secondary).monospacedDigit()
+                    Text(portion).font(Theme.Typography.footnote).foregroundStyle(.secondary).lineLimit(typeSize.isAccessibilitySize ? nil : 1)
+                    Text(costLine(n, logged: isLogged)).font(Theme.Typography.footnote.weight(.medium)).foregroundStyle(isLogged ? accent.color : Color.secondary).monospacedDigit()
                 }
                 .frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            Button { withAnimation(.snappy) { relog(f) } } label: {
+            Button { withAnimation(Theme.Motion.snappy) { relog(f) } } label: {
                 Image(systemName: isLogged ? "checkmark.circle.fill" : "plus.circle.fill")
-                    .font(.title).symbolRenderingMode(.palette).foregroundStyle(.white, Color.actionGreen)
-                    .frame(width: 44, height: 44).contentShape(Rectangle())
+                    .font(.title).symbolRenderingMode(.palette).foregroundStyle(.white, accent.color)
+                    .frame(width: Theme.Spacing.rowMinHeight, height: Theme.Spacing.rowMinHeight).contentShape(Rectangle())
                     .contentTransition(.symbolEffect(.replace))
             }
             .buttonStyle(.borderless)
             .accessibilityLabel(isLogged ? "Take \(f.name) back off" : "Log \(f.name)")
             .accessibilityAddTraits(isLogged ? .isSelected : [])
         }
-        .padding(.vertical, 8)
+        .padding(.vertical, Theme.Spacing.xs)
     }
 
     /// "320 kcal · 32 P · leaves 880", or once logged, "Logged · tap ✓ to undo".
@@ -101,9 +102,9 @@ extension MacroBudgetPage {
 
     private func whyTag(_ why: BudgetSuggestion.Why) -> (text: String, color: Color)? {
         switch why {
-        case .protein: (text: "Protein", color: Color.protein)
+        case .protein: (text: "Protein", color: Theme.Palette.protein)
         case .usual: (text: "Usual", color: Color.secondary)
-        case .light: (text: "Light", color: Color.calories)
+        case .light: (text: "Light", color: Theme.Palette.calories)
         case .fits: nil
         }
     }

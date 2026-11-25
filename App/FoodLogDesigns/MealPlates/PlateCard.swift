@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// One meal as a plate: its macro ring, its foods as chips, and a + that opens the add tray right on the plate.
 struct PlateCard: View {
@@ -14,6 +15,7 @@ struct PlateCard: View {
     let yesterday: [LogEntry]
 
     @Environment(PlatesBoard.self) private var board
+    @Environment(\.healthAccent) private var accent
 
     private var total: Nutrition { entries.totals }
     private var trayOpen: Bool { board.openTray == meal }
@@ -21,12 +23,12 @@ struct PlateCard: View {
     private var picked: LogEntry? { entries.first { $0.id == board.selected } }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
             header
             if entries.isEmpty {
                 if !trayOpen { emptyHint }
             } else {
-                FlowLayout(spacing: 8, lineSpacing: 8) {
+                FlowLayout(spacing: Theme.Spacing.xs, lineSpacing: Theme.Spacing.xs) {
                     ForEach(entries) { e in PlateChip(entry: e, isPicked: board.selected == e.id) }
                 }
             }
@@ -34,15 +36,13 @@ struct PlateCard: View {
             if trayOpen { PlateAddTray(meal: meal, usual: usual, yesterday: entries.isEmpty ? yesterday : []) }
             if let f = board.flash, f.meal == meal { flashLine(f) }
         }
-        .padding(16)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color.card, in: .rect(cornerRadius: PlatesStyle.plateRadius))
+        .healthCard()
         .overlay {
-            RoundedRectangle(cornerRadius: PlatesStyle.plateRadius)
-                .strokeBorder(hovering ? Color.actionGreen : (isNow ? Color.primary.opacity(0.12) : .clear), lineWidth: hovering ? 2.5 : 1)
+            Theme.Shapes.card
+                .strokeBorder(hovering ? accent.color : (isNow ? Theme.Surface.separator : .clear), lineWidth: hovering ? 2.5 : 1)
         }
         .scaleEffect(hovering ? 1.015 : 1)
-        .animation(.snappy, value: hovering)
+        .animation(Theme.Motion.snappy, value: hovering)
         .dropDestination(for: String.self) { ids, _ in
             board.hovering = nil
             return ids.contains { board.move(id: $0, to: meal, among: allEntries) }
@@ -55,49 +55,66 @@ struct PlateCard: View {
     }
 
     private var header: some View {
-        HStack(spacing: 14) {
+        HStack(spacing: Theme.Spacing.sm) {
             PlateRing(nutrition: total).frame(width: 58, height: 58)
-            VStack(alignment: .leading, spacing: 3) {
-                HStack(spacing: 6) {
-                    Text(meal.name).font(.headline)
+            VStack(alignment: .leading, spacing: Theme.Spacing.hairline) {
+                HStack(spacing: Theme.Spacing.xs) {
+                    Text(meal.name).font(Theme.Typography.cardTitle)
                     if isNow {
-                        Text("Now").font(.caption2.weight(.bold)).padding(.horizontal, 7).padding(.vertical, 2)
-                            .background(Color.actionGreen.opacity(0.18), in: Capsule()).foregroundStyle(Color.actionGreen)
+                        Text("Now").font(Theme.Typography.caption.weight(.semibold))
+                            .padding(.horizontal, Theme.Spacing.xs).padding(.vertical, Theme.Spacing.hairline)
+                            .background(accent.color.opacity(0.15), in: Capsule()).foregroundStyle(accent.color)
                     }
                 }
-                Text(entries.isEmpty ? "Nothing yet" : "\(NumFmt.int(total.protein))P  \(NumFmt.int(total.carbs))C  \(NumFmt.int(total.fat))F")
-                    .font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
+                if entries.isEmpty {
+                    Text("Nothing yet").font(Theme.Typography.detail).foregroundStyle(.secondary)
+                } else {
+                    HStack(spacing: Theme.Spacing.xs) {
+                        macro(total.protein, "P", Theme.Palette.protein)
+                        macro(total.carbs, "C", Theme.Palette.carbs)
+                        macro(total.fat, "F", Theme.Palette.fat)
+                    }
+                }
             }
-            Spacer(minLength: 8)
+            Spacer(minLength: Theme.Spacing.xs)
             Button { board.toggleTray(meal) } label: {
                 Image(systemName: "plus").font(.title3.weight(.semibold))
                     .rotationEffect(.degrees(trayOpen ? 45 : 0))
-                    .frame(width: 44, height: 44)
+                    .frame(width: Theme.Spacing.rowMinHeight, height: Theme.Spacing.rowMinHeight)
             }
             .buttonStyle(.glass)
-            .tint(trayOpen ? .primary : .actionGreen)
+            .tint(trayOpen ? .primary : accent.color)
             .accessibilityLabel(trayOpen ? "Close add for \(meal.name)" : "Add to \(meal.name)")
+        }
+    }
+
+    /// A macro under the meal name: grams, then its letter in the macro color.
+    private func macro(_ grams: Double, _ letter: String, _ color: Color) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.hairline) {
+            Text(NumFmt.int(grams)).font(Theme.Typography.unit).monospacedDigit().contentTransition(.numericText()).foregroundStyle(.secondary)
+            Text(letter).font(Theme.Typography.caption.weight(.semibold)).foregroundStyle(color)
         }
     }
 
     private var emptyHint: some View {
         Text("Empty plate. Tap + to add, or drag a food here.")
-            .font(.footnote).foregroundStyle(.tertiary)
+            .font(Theme.Typography.footnote).foregroundStyle(.secondary)
             .frame(maxWidth: .infinity, minHeight: 36, alignment: .leading)
     }
 
     private func flashLine(_ f: PlatesFlash) -> some View {
-        HStack(spacing: 8) {
-            Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.actionGreen)
-            Text(f.text).font(.footnote.weight(.medium)).lineLimit(2)
-            Spacer(minLength: 4)
+        HStack(spacing: Theme.Spacing.xs) {
+            Image(systemName: "checkmark.circle.fill").foregroundStyle(accent.color)
+            Text(f.text).font(Theme.Typography.footnote.weight(.medium)).lineLimit(2)
+            Spacer(minLength: Theme.Spacing.xxs)
             if f.canUndo {
-                Button("Undo") { withAnimation(.snappy) { board.undo() } }
-                    .font(.footnote.weight(.semibold)).buttonStyle(.borderless).frame(minHeight: 44)
+                Button("Undo") { withAnimation(Theme.Motion.snappy) { board.undo() } }
+                    .font(Theme.Typography.footnote.weight(.semibold)).buttonStyle(.borderless)
+                    .frame(minHeight: Theme.Spacing.rowMinHeight)
             }
         }
-        .padding(.horizontal, 12)
-        .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: 12))
+        .padding(.horizontal, Theme.Spacing.sm)
+        .background(Theme.Surface.fill, in: Theme.Shapes.control)
         .transition(.opacity.combined(with: .move(edge: .bottom)))
     }
 }
@@ -110,7 +127,7 @@ struct PlateRing: View {
         let p = nutrition.protein * 4, c = nutrition.carbs * 4, f = nutrition.fat * 9
         let sum = p + c + f
         guard sum > 0 else { return [] }
-        return [(p / sum, .protein), (c / sum, .carbs), (f / sum, .fat)]
+        return [(p / sum, Theme.Palette.protein), (c / sum, Theme.Palette.carbs), (f / sum, Theme.Palette.fat)]
     }
 
     var body: some View {
@@ -118,7 +135,7 @@ struct PlateRing: View {
             if parts.isEmpty {
                 Circle().strokeBorder(Color.secondary.opacity(0.4), style: StrokeStyle(lineWidth: 2, dash: [4, 4]))
             } else {
-                Circle().stroke(Color(.tertiarySystemFill), lineWidth: 7)
+                Circle().strokeBorder(Theme.Surface.fill, lineWidth: 7)
                 ForEach(Array(arcs.enumerated()), id: \.offset) { _, a in
                     Circle().trim(from: a.from, to: a.to)
                         .stroke(a.color, style: StrokeStyle(lineWidth: 7, lineCap: .butt))
@@ -127,13 +144,13 @@ struct PlateRing: View {
                 .padding(3.5)
             }
             VStack(spacing: -2) {
-                Text(NumFmt.int(nutrition.kcal)).font(.system(.subheadline, design: .rounded, weight: .bold)).monospacedDigit()
+                Text(NumFmt.int(nutrition.kcal)).metricValue(.system(.subheadline, design: .rounded, weight: .bold))
                     .minimumScaleFactor(0.6).lineLimit(1)
                 Text("kcal").font(.system(size: 9, weight: .medium)).foregroundStyle(.secondary)
             }
             .padding(10)
         }
-        .animation(.snappy, value: nutrition)
+        .animation(Theme.Motion.snappy, value: nutrition)
         .accessibilityHidden(true)
     }
 
@@ -155,34 +172,35 @@ struct PlateChip: View {
     let entry: LogEntry
     let isPicked: Bool
     @Environment(PlatesBoard.self) private var board
+    @Environment(\.healthAccent) private var accent
 
     /// The macro that brings most of this food's calories, shown as its dot.
     private var lead: Color {
         let n = entry.nutrition
         let p = n.protein * 4, c = n.carbs * 4, f = n.fat * 9
         if p == 0, c == 0, f == 0 { return .secondary }
-        return p >= c && p >= f ? .protein : (c >= f ? .carbs : .fat)
+        return p >= c && p >= f ? Theme.Palette.protein : (c >= f ? Theme.Palette.carbs : Theme.Palette.fat)
     }
 
     var body: some View {
         Button { board.pick(entry) } label: { label }
             .buttonStyle(.plain)
-            .draggable(entry.id.uuidString) { label.background(Color.card, in: Capsule()) }
+            .draggable(entry.id.uuidString) { label.background(Theme.Surface.card, in: Capsule()) }
             .accessibilityLabel("\(entry.displayName), \(NumFmt.int(entry.nutrition.kcal)) kcal")
             .accessibilityHint("Edit, or drag to another meal")
     }
 
     private var label: some View {
-        HStack(spacing: 6) {
+        HStack(spacing: Theme.Spacing.xs) {
             if entry.isImported { Image(systemName: "heart.fill").font(.caption2).foregroundStyle(.pink) }
             else { Circle().fill(lead).frame(width: 7, height: 7) }
-            Text(entry.displayName).font(.subheadline.weight(.medium)).lineLimit(1).frame(maxWidth: 170, alignment: .leading)
-            Text(NumFmt.int(entry.nutrition.kcal)).font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+            Text(entry.displayName).font(Theme.Typography.detail.weight(.medium)).lineLimit(1).frame(maxWidth: 170, alignment: .leading)
+            Text(NumFmt.int(entry.nutrition.kcal)).font(Theme.Typography.caption).monospacedDigit().foregroundStyle(.secondary)
         }
-        .padding(.horizontal, 12)
+        .padding(.horizontal, Theme.Spacing.sm)
         .frame(minHeight: 36)
-        .background(isPicked ? Color.actionGreen.opacity(0.22) : Color(.tertiarySystemFill), in: Capsule())
-        .overlay { if isPicked { Capsule().strokeBorder(Color.actionGreen, lineWidth: 1.5) } }
+        .background(isPicked ? accent.color.opacity(0.15) : Theme.Surface.fill, in: Capsule())
+        .overlay { if isPicked { Capsule().strokeBorder(accent.color, lineWidth: 1.5) } }
         .contentShape(Capsule())
     }
 }

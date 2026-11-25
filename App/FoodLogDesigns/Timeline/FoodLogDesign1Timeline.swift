@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Food log, design 1: the timeline.
 ///
@@ -45,11 +46,11 @@ struct FoodLogDesign1Timeline: View {
 
     @ToolbarContentBuilder private var dayToolbar: some ToolbarContent {
         ToolbarItem(placement: .principal) {
-            HStack(spacing: 18) {
+            HStack(spacing: Theme.Spacing.lg) {
                 Button { shift(-1) } label: { Image(systemName: "chevron.left") }
                     .accessibilityLabel("Previous day")
                 Text(TimelineDayTitle.title(router.logDay))
-                    .font(.headline)
+                    .font(Theme.Typography.cardTitle)
                     .contentTransition(.numericText())
                     .frame(minWidth: 96)
                     .accessibilityAddTraits(.isHeader)
@@ -72,7 +73,7 @@ struct FoodLogDesign1Timeline: View {
     }
 
     private func go(to date: Date) {
-        withAnimation(.snappy) { router.logDay = calendar.startOfDay(for: date) }
+        withAnimation(Theme.Motion.snappy) { router.logDay = calendar.startOfDay(for: date) }
         session.touch(router)
     }
 }

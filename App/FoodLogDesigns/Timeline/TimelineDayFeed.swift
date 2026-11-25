@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// One day of the timeline: the pinned summary, the feed, and the composer at its end.
 struct TimelineDayFeed: View {
@@ -10,6 +11,7 @@ struct TimelineDayFeed: View {
 
     @Environment(\.modelContext) private var context
     @Environment(AppRouter.self) private var router
+    @Environment(\.healthAccent) private var accent
     @Query private var entries: [LogEntry]
     @Query private var statuses: [DayStatus]
     @Query(sort: \DailyTarget.effectiveFrom) private var targets: [DailyTarget]
@@ -56,7 +58,7 @@ struct TimelineDayFeed: View {
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            .background(Color.page)
+            .healthPage()
             .environment(\.defaultMinListRowHeight, 0)
             .defaultScrollAnchor(.bottom)
             .scrollDismissesKeyboard(.interactively)
@@ -64,7 +66,7 @@ struct TimelineDayFeed: View {
                 TimelineSummaryBar(eaten: entries.totals, target: targets.current(on: day))
             }
             .onChange(of: entries.count) { _, _ in
-                withAnimation(.snappy) { proxy.scrollTo(TimelineItem.composerID, anchor: .bottom) }
+                withAnimation(Theme.Motion.snappy) { proxy.scrollTo(TimelineItem.composerID, anchor: .bottom) }
             }
             .onChange(of: session.resets) { _, _ in
                 // the log went stale: start the session over on today, at the end of the feed
@@ -76,10 +78,10 @@ struct TimelineDayFeed: View {
         .task(id: lastAdded?.id) {
             guard lastAdded != nil else { return }
             try? await Task.sleep(for: .seconds(6))
-            if !Task.isCancelled { withAnimation { lastAdded = nil } }
+            if !Task.isCancelled { withAnimation(Theme.Motion.snappy) { lastAdded = nil } }
         }
         .onChange(of: search.query) { _, _ in session.touch(router) }
-        .sensoryFeedback(.success, trigger: logPulse)
+        .loggedFeedback(trigger: logPulse)
         .sheet(item: $editing) { FoodDetailView(target: $0).tallSheet() }
         .sheet(item: $editingQuick) { QuickAddSheet(meal: $0.meal, day: $0.day, editing: $0).shortSheet() }
         .fullScreenCover(item: $scanner) { ScannerView(mode: $0, meal: meal(for: router.logDay), day: router.logDay) }
@@ -91,19 +93,19 @@ struct TimelineDayFeed: View {
         switch item {
         case .meal(let meal, let kcal, _):
             TimelineRow(rail: TimelineRail(node: .none, startsHere: first)) {
-                HStack(spacing: 6) {
-                    Text(meal.name.uppercased()).font(.caption.weight(.semibold)).tracking(0.8)
-                    Text("· \(NumFmt.grouped(kcal)) kcal").font(.caption.monospacedDigit())
+                HStack(alignment: .firstTextBaseline, spacing: Theme.Spacing.xs) {
+                    Text(meal.name).font(Theme.Typography.category).foregroundStyle(Theme.Palette.calories)
+                    Text("\(NumFmt.grouped(kcal)) kcal").font(Theme.Typography.unit).monospacedDigit().foregroundStyle(.secondary)
                 }
-                .foregroundStyle(.secondary)
-                .padding(.top, 8)
+                .padding(.top, Theme.Spacing.xs)
+                .accessibilityElement(children: .combine)
                 .accessibilityAddTraits(.isHeader)
             }
         case .gap(let minutes, _):
             TimelineRow(rail: TimelineRail(node: .none, startsHere: first, dashed: true)) {
                 Text("\(TimelineFormat.gap(minutes)) between")
-                    .font(.caption2).foregroundStyle(.tertiary)
-                    .padding(.vertical, 6)
+                    .font(Theme.Typography.caption).foregroundStyle(.tertiary)
+                    .padding(.vertical, Theme.Spacing.xxs)
             }
         case .entry(let e, let showTime):
             TimelineRow(time: showTime ? e.timestamp : nil, rail: TimelineRail(node: e.isImported ? .imported : .entry, startsHere: first)) {
@@ -118,19 +120,19 @@ struct TimelineDayFeed: View {
             }
             .swipeActions(edge: .leading, allowsFullSwipe: true) {
                 if canRepeat(e) {
-                    Button { again(e) } label: { Label("Again", systemImage: "arrow.clockwise") }.tint(.actionGreen)
+                    Button { again(e) } label: { Label("Again", systemImage: "arrow.clockwise") }.tint(accent.color)
                 }
             }
             .contextMenu { menu(for: e) }
         case .empty(let today):
             TimelineRow(rail: TimelineRail(node: .open, startsHere: first)) {
                 Text(today ? "Nothing logged yet today." : "Nothing logged on this day.")
-                    .font(.subheadline).foregroundStyle(.secondary)
+                    .font(Theme.Typography.detail).foregroundStyle(.secondary)
             }
         case .now:
             TimelineView(.everyMinute) { ctx in
-                TimelineRow(time: ctx.date, timeColor: .actionGreen, rail: TimelineRail(node: .now, startsHere: first)) {
-                    Text("Now").font(.caption.weight(.semibold)).foregroundStyle(Color.actionGreen)
+                TimelineRow(time: ctx.date, timeColor: accent.color, rail: TimelineRail(node: .now, startsHere: first)) {
+                    Text("Now").font(Theme.Typography.caption.weight(.semibold)).foregroundStyle(accent.color)
                 }
             }
             .id("now")
@@ -148,26 +150,29 @@ struct TimelineDayFeed: View {
 
     @ViewBuilder private var footer: some View {
         if !entries.isEmpty {
-            Button {
-                FoodRepository.setComplete(!isComplete, day: day, context: context)
-                session.touch(router)
-            } label: {
-                VStack(spacing: 4) {
+            VStack(spacing: Theme.Spacing.xs) {
+                Button {
+                    FoodRepository.setComplete(!isComplete, day: day, context: context)
+                    session.touch(router)
+                } label: {
                     Label(isComplete ? "Day marked complete" : "Mark day complete",
                           systemImage: isComplete ? "checkmark.circle.fill" : "circle")
-                        .font(.subheadline.weight(.medium))
-                        .foregroundStyle(isComplete ? Color.actionGreen : Color.secondary)
-                    if !isComplete {
-                        Text("Complete days count toward your expenditure.").font(.caption2).foregroundStyle(.tertiary)
-                    }
                 }
-                .frame(maxWidth: .infinity)
-                .padding(.vertical, 18)
+                .buttonStyle(.healthSecondary)
+                .accessibilityIdentifier("timeline.complete")
+                if !isComplete {
+                    Text("Complete days count toward your expenditure.")
+                        .font(Theme.Typography.footnote).foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
+                }
             }
-            .buttonStyle(.plain)
-            .accessibilityIdentifier("timeline.complete")
+            .frame(maxWidth: .infinity)
+            .padding(.horizontal, Theme.Spacing.screenMargin)
+            .padding(.top, Theme.Spacing.sm)
+            .padding(.bottom, Theme.Spacing.xl)
+            .animation(Theme.Motion.snappy, value: isComplete)
         } else {
-            Color.clear.frame(height: 24)
+            Color.clear.frame(height: Theme.Spacing.xl)
         }
     }
 
@@ -199,7 +204,7 @@ struct TimelineDayFeed: View {
     }
 
     private func added(_ e: LogEntry) {
-        withAnimation(.snappy) { lastAdded = e }
+        withAnimation(Theme.Motion.snappy) { lastAdded = e }
         search.query = ""
         logPulse += 1
     }
@@ -240,7 +245,7 @@ struct TimelineDayFeed: View {
     private func delete(_ e: LogEntry) {
         if lastAdded?.id == e.id { lastAdded = nil }
         FoodRepository.removeFromHealth(e)
-        withAnimation(.snappy) { context.delete(e) }
+        withAnimation(Theme.Motion.snappy) { context.delete(e) }
         try? context.save()
         session.touch(router)
     }

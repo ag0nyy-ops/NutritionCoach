@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// The add tray that opens on a plate: type a food (matched live against your foods and the food database, "2 eggs" works),
 /// scan a barcode or a label, or tap something you usually have at this meal. Each add lands on this plate and the tray stays open for the next.
@@ -11,6 +12,7 @@ struct PlateAddTray: View {
     let yesterday: [LogEntry]
 
     @Environment(PlatesBoard.self) private var board
+    @Environment(\.healthAccent) private var accent
     @Query(sort: \FoodItem.useCount, order: .reverse) private var library: [FoodItem]
     @State private var model = FoodSearchModel()
     @FocusState private var focused: Bool
@@ -23,20 +25,20 @@ struct PlateAddTray: View {
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
             entryRow
             if typed { results } else { shortcuts }
         }
-        .padding(12)
-        .background(Color(.tertiarySystemFill).opacity(0.6), in: .rect(cornerRadius: 16))
+        .padding(Theme.Spacing.sm)
+        .background(Theme.Surface.inset, in: Theme.Shapes.tile)
         .transition(.opacity.combined(with: .scale(scale: 0.97, anchor: .top)))
         .task(id: model.query) { await model.fetch(library: library.map { FoodRepository.candidate($0) }) }
         .onAppear { focused = usual.isEmpty && yesterday.isEmpty }
     }
 
     private var entryRow: some View {
-        HStack(spacing: 8) {
-            HStack(spacing: 6) {
+        HStack(spacing: Theme.Spacing.xs) {
+            HStack(spacing: Theme.Spacing.xs) {
                 Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
                 TextField("Add to \(meal.name), like 2 eggs", text: $model.query)
                     .focused($focused)
@@ -48,8 +50,8 @@ struct PlateAddTray: View {
                         .buttonStyle(.plain).accessibilityLabel("Clear")
                 }
             }
-            .padding(.horizontal, 12).frame(minHeight: 44)
-            .background(Color.card, in: Capsule())
+            .padding(.horizontal, Theme.Spacing.sm).frame(minHeight: Theme.Spacing.rowMinHeight)
+            .background(Theme.Surface.fill, in: Capsule())
 
             scanButton("barcode.viewfinder", "Scan a barcode", .barcode)
             scanButton("text.viewfinder", "Scan a nutrition label", .label)
@@ -58,9 +60,11 @@ struct PlateAddTray: View {
 
     private func scanButton(_ symbol: String, _ label: String, _ mode: ScanMode) -> some View {
         Button { focused = false; board.openScanner(mode, meal: meal) } label: {
-            Image(systemName: symbol).font(.body.weight(.semibold)).frame(width: 44, height: 44)
+            Image(systemName: symbol).font(.body.weight(.semibold))
+                .frame(width: Theme.Spacing.rowMinHeight, height: Theme.Spacing.rowMinHeight)
         }
         .buttonStyle(.glass)
+        .tint(.primary)
         .accessibilityLabel(label)
     }
 
@@ -68,36 +72,36 @@ struct PlateAddTray: View {
 
     @ViewBuilder private var results: some View {
         if hits.isEmpty {
-            HStack(spacing: 8) {
+            HStack(spacing: Theme.Spacing.xs) {
                 if model.loading { ProgressView().controlSize(.small) }
                 Text(model.loading ? "Looking…" : "No match for \"\(model.query)\". Try fewer words, or scan it.")
-                    .font(.footnote).foregroundStyle(.secondary)
+                    .font(Theme.Typography.footnote).foregroundStyle(.secondary)
             }
             .frame(minHeight: 36)
         } else {
             VStack(spacing: 0) {
                 ForEach(hits) { c in
                     resultRow(c)
-                    if c.id != hits.last?.id { Divider().padding(.leading, 4) }
+                    if c.id != hits.last?.id { Divider().padding(.leading, Theme.Spacing.xxs) }
                 }
             }
-            if model.offline { Text(FoodRowText.friendly(model.errors)).font(.caption).foregroundStyle(.secondary) }
+            if model.offline { Text(FoodRowText.friendly(model.errors)).font(Theme.Typography.caption).foregroundStyle(.secondary) }
         }
     }
 
     private func resultRow(_ c: FoodCandidate) -> some View {
         let applied = model.applied(c)
         return Button { add(c) } label: {
-            HStack(spacing: 10) {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(c.name).font(.subheadline.weight(.medium)).oneLineUnlessLargeText()
+            HStack(spacing: Theme.Spacing.sm) {
+                VStack(alignment: .leading, spacing: Theme.Spacing.hairline) {
+                    Text(c.name).font(Theme.Typography.detail.weight(.medium)).oneLineUnlessLargeText()
                     Text(FoodRowText.subtitle(c, portion: c.localID.flatMap(portion(for:)), applied: applied))
-                        .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                        .font(Theme.Typography.caption).foregroundStyle(.secondary).lineLimit(1)
                 }
-                Spacer(minLength: 8)
+                Spacer(minLength: Theme.Spacing.xs)
                 Text(FoodRowText.kcal(c, portion: c.localID.flatMap(portion(for:)), applied: applied))
-                    .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
-                Image(systemName: "plus.circle.fill").font(.title3).foregroundStyle(Color.actionGreen)
+                    .font(Theme.Typography.footnote).monospacedDigit().foregroundStyle(.secondary)
+                Image(systemName: "plus.circle.fill").font(.title3).foregroundStyle(accent.color)
             }
             .frame(minHeight: 48)
             .contentShape(Rectangle())
@@ -115,23 +119,24 @@ struct PlateAddTray: View {
 
     @ViewBuilder private var shortcuts: some View {
         if !yesterday.isEmpty {
-            Button { withAnimation(.snappy) { board.copy(yesterday, to: meal) } } label: {
+            Button { withAnimation(Theme.Motion.snappy) { board.copy(yesterday, to: meal) } } label: {
                 Label("Same as yesterday · \(yesterday.count) \(yesterday.count == 1 ? "food" : "foods"), \(NumFmt.grouped(yesterday.totals.kcal)) kcal",
                       systemImage: "arrow.uturn.backward")
-                    .font(.footnote.weight(.semibold)).frame(maxWidth: .infinity, minHeight: 40, alignment: .leading)
+                    .font(Theme.Typography.footnote.weight(.semibold))
+                    .frame(maxWidth: .infinity, minHeight: Theme.Spacing.rowMinHeight, alignment: .leading)
             }
             .buttonStyle(.borderless)
         }
         if !usual.isEmpty {
-            Text("Usual for \(meal.name)").font(.caption).foregroundStyle(.secondary)
-            FlowLayout(spacing: 8, lineSpacing: 8) {
+            Text("Usual for \(meal.name)").font(Theme.Typography.footnote.weight(.semibold)).foregroundStyle(.secondary)
+            FlowLayout(spacing: Theme.Spacing.xs, lineSpacing: Theme.Spacing.xs) {
                 ForEach(usual) { f in
-                    Button { withAnimation(.snappy) { board.logAgain(f, meal: meal) } } label: {
-                        HStack(spacing: 5) {
-                            Image(systemName: "plus").font(.caption2.weight(.bold))
-                            Text(f.name).font(.subheadline).lineLimit(1).frame(maxWidth: 160, alignment: .leading)
+                    Button { withAnimation(Theme.Motion.snappy) { board.logAgain(f, meal: meal) } } label: {
+                        HStack(spacing: Theme.Spacing.xxs) {
+                            Image(systemName: "plus").font(.caption2.weight(.bold)).foregroundStyle(accent.color)
+                            Text(f.name).font(Theme.Typography.detail).lineLimit(1).frame(maxWidth: 160, alignment: .leading)
                         }
-                        .padding(.horizontal, 12).frame(minHeight: 36)
+                        .padding(.horizontal, Theme.Spacing.sm).frame(minHeight: 36)
                         .overlay { Capsule().strokeBorder(Color.secondary.opacity(0.5), style: StrokeStyle(lineWidth: 1, dash: [4, 3])) }
                         .contentShape(Capsule())
                     }
@@ -141,12 +146,12 @@ struct PlateAddTray: View {
             }
         }
         if usual.isEmpty, yesterday.isEmpty {
-            Text("Type a food, or scan its barcode or label.").font(.footnote).foregroundStyle(.secondary)
+            Text("Type a food, or scan its barcode or label.").font(Theme.Typography.footnote).foregroundStyle(.secondary)
         }
     }
 
     private func add(_ c: FoodCandidate) {
-        withAnimation(.snappy) { board.log(c, applied: model.applied(c), meal: meal) }
+        withAnimation(Theme.Motion.snappy) { board.log(c, applied: model.applied(c), meal: meal) }
         model.query = ""
         focused = true
     }

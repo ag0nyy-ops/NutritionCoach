@@ -4,6 +4,7 @@ import SwiftData
 import NutritionCore
 import NutritionModels
 import MacroBudgetLogic
+import HealthDesign
 
 /// Food log design 4: macro budget first.
 ///
@@ -45,7 +46,7 @@ struct FoodLogDesign4MacroBudget: View {
             prepareToLog: { checkStale() },
             step: step,
             goToday: { reset = nil; day = Calendar.current.startOfDay(for: .now); touch() },
-            dismissReset: { withAnimation(.snappy) { reset = nil } },
+            dismissReset: { withAnimation(Theme.Motion.snappy) { reset = nil } },
             undoReset: { if let r = reset { reset = nil; day = r.from; touch() } },
             open: { touch(); path.append($0) },
             scan: { mode in let d = checkStale(); scan = MB4Scan(mode: mode, meal: meal, day: d) },
@@ -71,7 +72,7 @@ struct FoodLogDesign4MacroBudget: View {
             meal = FoodRepository.defaultMeal(at: now)          // a fresh session picks the meal for the time of day
         }
         if r.day != day {
-            withAnimation(.snappy) {
+            withAnimation(Theme.Motion.snappy) {
                 if let reason = r.reason, reason != .firstOpen { reset = MB4Reset(from: day, reason: reason) }
                 day = r.day
             }

@@ -2,10 +2,11 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
-/// Food log design 5: the dossier ledger.
+/// Food log design 5: the ledger.
 ///
-/// The day reads like a page of a case file: one dense grid (item, qty, kcal, P, C, F) in monospace, a numbered section per meal with
+/// The day reads like a ledger page: one dense grid (item, qty, kcal, P, C, F) with aligned number columns, a numbered section per meal with
 /// its own running subtotal, and a pinned footer with the day's total, target and what's left. Quantities are edited right in the row
 /// (type a number, step it, switch g / oz / servings); removing a row voids it inline with a few seconds to restore it. Every meal ends
 /// in an entry line: type "2 eggs" or "150 g rice" and it matches the food database as you type, or scan a barcode or a label.
@@ -24,9 +25,7 @@ struct FoodLogDesign5Ledger: View {
         LedgerSheet(day: session.day, session: session, scan: $scan)
             .id(session.day)                                            // a new day gets a fresh query
             .safeAreaInset(edge: .top, spacing: 0) { LedgerDayBar(session: session) }
-            .background(LedgerTheme.bg.ignoresSafeArea())
-            .environment(\.colorScheme, .dark)
-            .tint(LedgerTheme.fg)
+            .healthPage()
             .onChange(of: scenePhase) { _, phase in session.scenePhaseChanged(to: phase) }
             .onChange(of: session.day, initial: true) { _, day in router.logDay = day }      // Search adds to the day shown here
             .task {
@@ -92,7 +91,7 @@ struct LedgerSheet: View {
                                        onVoid: { void(e) }, onRestore: { voided[e.id] = nil; session.touch() })
                             .ledgerRow()
                             .swipeActions(edge: .trailing, allowsFullSwipe: true) {
-                                if voided[e.id] == nil { Button("Void") { void(e) }.tint(LedgerTheme.fg) }
+                                if voided[e.id] == nil { Button("Void") { void(e) }.tint(.red) }
                             }
                     }
                     LedgerEntryLine(meal: meal, session: session, library: library) { mode in
@@ -124,7 +123,7 @@ struct LedgerSheet: View {
     private func toggleEdit(_ e: LogEntry) {
         session.touch()
         guard voided[e.id] == nil, e.food != nil, !e.isImported else { return }
-        withAnimation(.snappy(duration: 0.22)) { editing = editing == e.id ? nil : e.id }
+        withAnimation(Theme.Motion.snappy) { editing = editing == e.id ? nil : e.id }
     }
 
     /// Live change while the row is open; saved (and sent to Health) once when the row closes.
@@ -166,7 +165,7 @@ struct LedgerSheet: View {
 }
 
 extension View {
-    /// A ledger row: edge to edge, no system separators, the page's own background.
+    /// A ledger row: edge to edge, no system separators; the row draws its own card background over the page.
     func ledgerRow() -> some View {
         listRowInsets(EdgeInsets())
             .listRowSeparator(.hidden)

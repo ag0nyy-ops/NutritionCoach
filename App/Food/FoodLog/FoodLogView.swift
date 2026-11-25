@@ -222,7 +222,7 @@ enum FoodLogDay {
     }
 }
 
-enum FoodLogMeal {
+@MainActor enum FoodLogMeal {
     /// The meal a new entry goes to when none is picked: the time of day on today, else dinner-ish for a past day's catch-up.
     static func suggested(for day: Date, lastLogged: Meal? = nil, calendar: Calendar = .current) -> Meal {
         if calendar.isDateInToday(day) { return FoodRepository.defaultMeal() }

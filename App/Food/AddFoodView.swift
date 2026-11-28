@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Everything Add Food opens is pushed inside its one sheet (a back button, no sheets on sheets, nothing timed).
 private enum AddRoute: Hashable {
@@ -103,7 +104,7 @@ struct AddFoodView: View {
             }
             #endif
         }
-        .tint(.actionGreen)
+        .healthAccent(.nutrition)
         .onDisappear { added = [:]; router.addedCount = 0 }            // on the sheet itself: the root list also "disappears" whenever a page is pushed
     }
 
@@ -153,7 +154,7 @@ struct AddFoodView: View {
             .frame(maxWidth: .infinity, minHeight: 62)
             .frame(width: typeSize >= .xLarge ? 84 : nil)
         }
-        .buttonStyle(.plain).background(Color(.tertiarySystemFill), in: .rect(cornerRadius: 12))        // plain, so the label gets the whole tile width
+        .buttonStyle(.plain).background(Color(.tertiarySystemFill), in: .rect(cornerRadius: Theme.Radius.control))        // plain, so the label gets the whole tile width
         .accessibilityLabel(spoken)
     }
 

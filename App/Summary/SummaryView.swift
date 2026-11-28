@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Where a Summary card goes. Every card pushes a detail page (tab bar hidden, like Apple Health); none jumps to a tab.
 enum SummaryRoute: Hashable { case weight, calories, protein, carbs, fat, macros, energy, activity, bodyFat, leanMass
@@ -68,12 +69,12 @@ struct SummaryView: View {
                 if editMode.isEditing { editList.environment(\.editMode, $editMode) } else {
                     ScrollViewReader { proxy in
                     ScrollView {
-                        VStack(alignment: .leading, spacing: 12) {
+                        VStack(alignment: .leading, spacing: Theme.Spacing.cardGap) {
                             AggressiveBannerHost()
                             sectionHeader("Today", trailing: ("Food", { router.tab = .food }))
                             let rows = SummaryLayout.rows(visibleCards)
                             ForEach(Array(rows.enumerated()), id: \.offset) { i, row in
-                                HStack(alignment: .top, spacing: 12) {
+                                HStack(alignment: .top, spacing: Theme.Spacing.cardGap) {
                                     ForEach(row) { c in cardView(c).frame(maxWidth: .infinity) }
                                     if row.count == 1, row[0].size == .small { Color.clear.frame(maxWidth: .infinity) }          // a lone small card keeps half a row
                                 }
@@ -83,7 +84,7 @@ struct SummaryView: View {
                             if rows.isEmpty, activeGoals.isEmpty && !onboardingDone { setupCard }
                         }
                         .buttonStyle(.plain)
-                        .padding(.horizontal, 16)
+                        .padding(.horizontal, Theme.Spacing.screenMargin)
                     }
                     #if DEBUG
                     .task { if DebugLaunch.scrollTo == "energy" { try? await Task.sleep(for: .seconds(1.5)); proxy.scrollTo("energy", anchor: .center) } }
@@ -92,7 +93,7 @@ struct SummaryView: View {
                 }
             }
             .contentMargins(.bottom, 80, for: .scrollContent)
-            .background(Color.page)
+            .healthPage()
             .navigationTitle("Summary")
             .onChange(of: cards) { _, new in StrategyStore.summaryCards = new }
             .sheet(isPresented: $showAddCard) { AddSummaryCardSheet(available: SummaryLayout.available(excluding: cards)) { kind in addCard(kind) } }
@@ -153,8 +154,8 @@ struct SummaryView: View {
             Label("Set Up Your Plan", systemImage: "target").font(.headline).foregroundStyle(Color.actionGreen)
             Text("Three short steps give you a calorie target and a starting estimate. You can skip this and log food right away.").font(.subheadline).foregroundStyle(.secondary)
             HStack(spacing: 10) {
-                Button { showGoalSetup = true } label: { Text("Set Up").frame(maxWidth: .infinity) }.buttonStyle(.borderedProminent).tint(.actionGreen)
-                Button { onboardingDone = true } label: { Text("Not Now").frame(maxWidth: .infinity) }.buttonStyle(.bordered).tint(.primary)
+                Button { showGoalSetup = true } label: { Text("Set Up").frame(maxWidth: .infinity) }.buttonStyle(.healthPrimary)
+                Button { onboardingDone = true } label: { Text("Not Now").frame(maxWidth: .infinity) }.buttonStyle(.healthSecondary)
             }
             .controlSize(.large)
         }
@@ -163,13 +164,13 @@ struct SummaryView: View {
 
     private func sectionHeader(_ title: String, trailing: (String, () -> Void)? = nil) -> some View {
         HStack(alignment: .firstTextBaseline) {
-            Text(title).font(.title3.weight(.semibold)).foregroundStyle(.secondary)
+            Text(title).font(Theme.Typography.sectionTitle).accessibilityAddTraits(.isHeader)
             Spacer()
             if let (label, action) = trailing {
-                Button(action: action) { HStack(spacing: 4) { Text(label); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)) }.frame(minWidth: 44, minHeight: 44).contentShape(Rectangle()) }.font(.subheadline).foregroundStyle(.tint)
+                Button(action: action) { HStack(spacing: Theme.Spacing.xxs) { Text(label); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)) }.frame(minWidth: Theme.Spacing.rowMinHeight, minHeight: Theme.Spacing.rowMinHeight).contentShape(Rectangle()) }.font(.subheadline).foregroundStyle(.tint)
             }
         }
-        .padding(.horizontal, 16).padding(.top, 8)          // 16 + the page's 16 = the card text edge (it was 20, 4 pt in from the card text)
+        .padding(.horizontal, Theme.Spacing.md).padding(.top, Theme.Spacing.xs)          // 16 + the page's 16 = the card text edge (it was 20, 4 pt in from the card text)
     }
 
     // MARK: layout
@@ -270,7 +271,7 @@ struct SummaryView: View {
             else { Text("No readings").font(.subheadline).foregroundStyle(.secondary) }
         }
         .frame(maxWidth: .infinity, alignment: .leading).padding(12)
-        .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+        .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: Theme.Radius.tile, style: .continuous))
     }
 
     // MARK: trends
@@ -337,7 +338,7 @@ struct SummaryView: View {
     private func balance(_ v: Double) -> some View { BigValue(value: Fmt.signed(v, digits: 0).replacingOccurrences(of: "+", with: ""), unit: "kcal", size: 34) }
     private func expenditureValue(_ e: Double) -> some View {
         VStack(alignment: .trailing, spacing: 0) {
-            Text(NumFmt.grouped(e)).font(.system(.title3, weight: .semibold)).foregroundStyle(.orange)
+            Text(NumFmt.grouped(e)).font(Theme.Typography.metricMedium).foregroundStyle(.orange)
             Text("expenditure").font(.caption).foregroundStyle(.secondary)
         }
     }

@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// What the detail sheet is for: adding a food to a meal, or editing a logged entry.
 struct FoodDetailTarget: Identifiable, Hashable {
@@ -115,8 +116,8 @@ struct FoodDetailView: View {
                         Text(food.isWeightless ? "\(food.brand.isEmpty ? food.source.longLabel : food.brand) · \(serving.amountText(amount))" : "\(food.source.longLabel) · \(NumFmt.int(grams)) g\(prepWord)")
                             .font(.subheadline).foregroundStyle(.secondary)
                         HStack(alignment: .firstTextBaseline, spacing: 4) {
-                            Text(NumFmt.int(n.kcal)).font(.system(.largeTitle, weight: .semibold)).monospacedDigit()
-                            Text("kcal").font(.system(.title3, weight: .semibold)).foregroundStyle(.secondary)
+                            Text(NumFmt.int(n.kcal)).font(Theme.Typography.metricHero).monospacedDigit()
+                            Text("kcal").font(Theme.Typography.metricMedium).foregroundStyle(.secondary)
                         }
                         HStack(spacing: 8) { macro("Protein", n.protein, .protein); macro("Carbs", n.carbs, .carbs); macro("Fat", n.fat, .fat) }
                     }
@@ -158,7 +159,7 @@ struct FoodDetailView: View {
                 Button(action: save) {
                     Text(isEdit ? "Save" : "Add to \(meal.name)").frame(maxWidth: .infinity)
                 }
-                .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.extraLarge)
+                .buttonStyle(.healthPrimary)
                 .disabled(amount <= 0)
                 .padding(.horizontal, 16).padding(.bottom, 8)
             }
@@ -185,7 +186,7 @@ struct FoodDetailView: View {
 
     private func macro(_ name: String, _ v: Double, _ color: Color) -> some View {
         VStack(spacing: 1) {
-            Text(NumFmt.g(v)).font(.system(.title2, weight: .semibold)).monospacedDigit().foregroundStyle(color)
+            Text(NumFmt.g(v)).font(Theme.Typography.metric).monospacedDigit().foregroundStyle(color)
                 .lineLimit(1).minimumScaleFactor(0.6)
             Text(name).font(.footnote).foregroundStyle(.secondary)
         }
@@ -200,7 +201,7 @@ struct FoodDetailView: View {
                     HStack(spacing: 6) {
                         TextField("0", text: $amountText).keyboardType(.decimalPad).multilineTextAlignment(.trailing).focused($amountFocused).monospacedDigit()
                             .frame(minWidth: 56, maxWidth: 96).padding(.horizontal, 10).padding(.vertical, 6)
-                            .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: 8))        // reads as an input, not a label
+                            .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: Theme.Radius.chip))        // reads as an input, not a label
                         Text(unitWord).foregroundStyle(.secondary).lineLimit(1).accessibilityIdentifier("amountUnit")
                     }
                 }

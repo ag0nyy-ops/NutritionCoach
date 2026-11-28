@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// The goal setup flow: lose / maintain / gain, goal weight, a weekly rate with live arrival date and calories, and activity level.
 /// Reachable from Settings and Strategy, and shown once on a fresh install.
@@ -108,7 +109,7 @@ struct GoalSetupView: View {
                 VStack(spacing: 6) {
                     if !canAdvance, !blockedReason(forStep: step).isEmpty { Text(blockedReason(forStep: step)).font(.footnote).foregroundStyle(.orange) }
                     Button { if step < 2 { focus = nil; step += 1 } else { save() } } label: { Text(step < 2 ? "Continue" : "Start Plan").frame(maxWidth: .infinity) }
-                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large).disabled(!canAdvance)
+                        .buttonStyle(.healthPrimary).disabled(!canAdvance)
                     Text("Step \(step + 1) of 3").font(.caption).foregroundStyle(.secondary)
                 }
                 .padding(.horizontal).padding(.bottom, 8)

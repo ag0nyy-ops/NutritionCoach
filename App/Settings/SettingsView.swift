@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
@@ -91,7 +92,7 @@ struct SettingsView: View {
             Text(title).foregroundStyle(destructive ? Color.red : Color.primary)
         } icon: {
             Image(systemName: symbol).font(.callout.weight(.semibold)).foregroundStyle(.white)
-                .frame(width: 30, height: 30).background(tint, in: .rect(cornerRadius: 7))
+                .frame(width: 30, height: 30).background(tint, in: .rect(cornerRadius: Theme.Radius.icon))
         }
     }
 

@@ -3,6 +3,7 @@ import HealthKit
 import HealthKitUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Apple's own Activity rings, drawn by `HKActivityRingView` (colours untouched), fed by `HKActivitySummaryQuery`. Display only: nothing here
 /// touches the coach or the expenditure. Health is only read after you allow it (the Settings row or Add Card), never on its own, and with no data
@@ -98,8 +99,8 @@ struct ActivityRingsCard: View {
             .frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(16)
-        .background(Color.black, in: .rect(cornerRadius: 20))
-        .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(Color.white.opacity(0.08)))
+        .background(Color.black, in: .rect(cornerRadius: Theme.Radius.card))
+        .overlay(RoundedRectangle(cornerRadius: Theme.Radius.card).strokeBorder(Color.white.opacity(0.08)))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(rows.map { "\($0.1) \($0.2.lowercased())" }.joined(separator: ", "))
     }

@@ -57,6 +57,11 @@ struct SettingsView: View {
                 healthSection
                 reminderSection
                 Section {
+                    NavigationLink { BackupView() } label: { settingsLabel("Backup & Export", "externaldrive.fill", .blue) }
+                } header: { Text("Your Data") } footer: {
+                    Text("Your log is stored only on this iPhone. Save a backup so deleting the app doesn't lose it.")
+                }
+                Section {
                     NavigationLink { Form { foodSection }.keyboardDone().navigationTitle("Food Logging").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Food Logging", "fork.knife", .orange) }
                     NavigationLink { Form { trendSection }.keyboardDone().navigationTitle("Weight Trend").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Weight Trend", "chart.line.uptrend.xyaxis", .purple) }
                 } header: { Text("Advanced") }

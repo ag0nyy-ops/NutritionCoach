@@ -203,7 +203,8 @@ private struct LiveCamera: UIViewControllerRepresentable {
         private weak var vc: DataScannerViewController?
         private var device: AVCaptureDevice?
         private var observers: [NSKeyValueObservation] = []
-        private var sessionTokens: [any NSObjectProtocol] = []
+        // read in the nonisolated deinit; only ever written on the main actor in attach()
+        nonisolated(unsafe) private var sessionTokens: [any NSObjectProtocol] = []
         private var torch = TorchSync()
         private var lastRestart = Date.distantPast
         private var closed = false

@@ -305,5 +305,36 @@ final class HealthMappingTests: XCTestCase {
         XCTAssertTrue(ids.contains("HKQuantityTypeIdentifierDietaryEnergyConsumed")); XCTAssertTrue(ids.contains("HKQuantityTypeIdentifierDietarySodium"))
         XCTAssertFalse(ids.contains("HKQuantityTypeIdentifierDietaryZinc"), "a 0 isn't written")
         XCTAssertEqual(samples.count, 5)    // energy, protein, carbs, fat, sodium (trans fat has no Health type)
+        XCTAssertTrue(samples.allSatisfy { ($0.metadata?[HealthNutrition.syncAppKey] as? String) == "nutrition" })
+        XCTAssertTrue(samples.allSatisfy { ($0.metadata?[HealthNutrition.syncEntryKey] as? String) == id.uuidString })
+    }
+
+    func test_foodWaterIsWrittenInMillilitres() {
+        let n = Nutrition(kcal: 95, protein: 0.5, carbs: 25, fat: 0.3)
+        let water = HealthNutrition.estimatedWaterML(grams: 182, nutrition: n)      // one apple: about 156 g of water measured
+        XCTAssertEqual(water, 182 * 0.985 - 25.8, accuracy: 0.001)
+        XCTAssertEqual(HealthNutrition.estimatedWaterML(grams: 0, nutrition: n), 0)
+        XCTAssertEqual(HealthNutrition.estimatedWaterML(grams: 30, nutrition: Nutrition(kcal: 160, protein: 2, carbs: 15, fat: 10)), 2.55, accuracy: 0.001)
+        let e = HealthFoodEntry(id: UUID(), name: "Apple", date: .now, nutrition: n, panel: [:], waterML: water)
+        let w = HealthNutrition.samples(for: e).first { $0.quantityType.identifier == "HKQuantityTypeIdentifierDietaryWater" }
+        XCTAssertEqual(w?.quantity.doubleValue(for: .literUnit(with: .milli)) ?? 0, water, accuracy: 0.001)
+    }
+
+    func test_linkedAppDrinksGroupByIdAndCountWithoutCalories() throws {
+        let t = Date(timeIntervalSince1970: 1_800_000_000)
+        func s(_ id: String, _ v: Double, entry: String, food: String? = "Diet cola") -> HealthNutrition.RawSample {
+            .init(start: t, bundle: "com.jay.Liquid", source: "Liquid", typeID: id, value: v, foodType: food, entryID: entry)
+        }
+        let raw = [s("HKQuantityTypeIdentifierDietaryCaffeine", 46, entry: "A"), s("HKQuantityTypeIdentifierDietarySodium", 40, entry: "A"),
+                   s("HKQuantityTypeIdentifierDietaryWater", 352, entry: "A"),
+                   s("HKQuantityTypeIdentifierDietaryWater", 500, entry: "B", food: "Water")]                // same moment, another pour
+        let groups = HealthNutrition.group(raw)
+        XCTAssertEqual(groups.count, 2)
+        let cola = try XCTUnwrap(HealthNutrition.entry(from: groups["com.jay.Liquid|id:A"]!))
+        XCTAssertEqual(cola.nutrition.kcal, 0)
+        XCTAssertEqual(cola.panel[Nutrient.caffeine.rawValue], 46)
+        XCTAssertEqual(cola.key, "com.jay.Liquid|id:A")
+        XCTAssertEqual(cola.legacyKey, "com.jay.Liquid|\(Int(t.timeIntervalSince1970))")
+        XCTAssertNil(HealthNutrition.entry(from: groups["com.jay.Liquid|id:B"]!), "plain water isn't food")
     }
 }

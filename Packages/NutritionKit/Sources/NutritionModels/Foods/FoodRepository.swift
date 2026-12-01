@@ -119,7 +119,10 @@ import NutritionCore
     // MARK: Apple Health
 
     private static func healthEntry(_ e: LogEntry) -> HealthFoodEntry {
-        HealthFoodEntry(id: e.id, name: e.displayName, date: e.timestamp, nutrition: e.nutrition, panel: e.panel)
+        let n = e.nutrition
+        // Weighed foods (not Quick Add, not recipes' raw totals) carry their water so Liquid can count it.
+        let water = e.food == nil ? 0 : HealthNutrition.estimatedWaterML(grams: e.grams, nutrition: n)
+        return HealthFoodEntry(id: e.id, name: e.displayName, date: e.timestamp, nutrition: n, panel: e.panel, waterML: water)
     }
 
     /// Writes (or rewrites) an entry to Health when Health is connected. Imported entries came from Health; they never go back.

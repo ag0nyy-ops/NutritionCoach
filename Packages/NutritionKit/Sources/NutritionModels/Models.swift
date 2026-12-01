@@ -101,7 +101,8 @@ public enum BodyMetric: String, Codable, CaseIterable, Sendable { case bodyFat, 
     /// What an imported entry is called, and which app wrote it.
     public var title = ""
     public var sourceName = ""
-    /// Set on entries imported from Apple Health: "bundleID|timestamp", so they're never imported twice.
+    /// Set on entries imported from Apple Health, so they're never imported twice: "bundleID|id:<entry id>" for entries a linked app
+    /// tags (Liquid's drinks, which follow edits and deletes there), else "bundleID|timestamp".
     public var healthKey: String?
     public var meal = Meal.snacks
     public var timestamp = Date()

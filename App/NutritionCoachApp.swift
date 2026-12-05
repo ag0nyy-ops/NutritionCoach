@@ -29,7 +29,7 @@ struct NutritionCoachApp: App {
     }
 }
 
-enum AppTab: Hashable { case summary, food, plan, search }
+enum AppTab: Hashable { case summary, food, plan }
 
 struct RootView: View {
     @Environment(\.modelContext) private var context
@@ -46,9 +46,7 @@ struct RootView: View {
             Tab("Summary", systemImage: "square.grid.2x2", value: AppTab.summary) { SummaryView() }
             Tab("Food", systemImage: "fork.knife", value: AppTab.food) { FoodLogView() }
             Tab("Plan", systemImage: "list.bullet.clipboard", value: AppTab.plan) { StrategyView() }
-            // A plain tab with an always-visible search field. On iOS 27.3 (tested on the phone) `Tab(role: .search)` drew neither the detached
-            // search bubble nor a field, so the field itself could not be found; this form shows it everywhere.
-            Tab("Search", systemImage: "magnifyingglass", value: AppTab.search) { GlobalSearchView() }
+            // No Search tab: finding a food lives in Add Food (the + / Log buttons), where you'd log it anyway.
         }
         .healthAccent(.nutrition)
         .sensoryFeedback(.selection, trigger: router.tab)

@@ -128,7 +128,7 @@ final class RealDataFlowsTests: AppTestCase {
     func testEveryTabSurvivesXLAndXXLText() {
         for size in ["XL", "XXL"] {
             launch(large: size)
-            for t in ["Summary", "Food", "Plan", "Search"] { tab(t); XCTAssertTrue(app.navigationBars.firstMatch.waitForExistence(timeout: 5)) }
+            for t in ["Summary", "Food", "Plan"] { tab(t); XCTAssertTrue(app.navigationBars.firstMatch.waitForExistence(timeout: 5)) }
             shot("tabs-\(size)")
         }
     }

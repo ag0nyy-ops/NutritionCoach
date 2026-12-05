@@ -315,6 +315,8 @@ final class PhaseTests: XCTestCase {
 
 final class CheckInTests: XCTestCase {
     private let planCut = -0.45                       // kg/wk, ≈ −1 lb
+    /// The floor is 75% of BMR rounded up to 5, so a BMR of 2,532 (75% = 1,899) puts it at 1,900.
+    private let floor1900BMR = 2532.0
 
     private func input(_ sim: Sim, end: Int = 69, currentKcal: Double, planRate: Double = -0.45, kind: GoalKind = .lose, goalKg: Double? = nil,
                        bmr: Double? = nil, aggressive: AggressiveStatus = .off) -> CheckInInput {
@@ -397,8 +399,8 @@ final class CheckInTests: XCTestCase {
     }
 
     func test_neverProposesBelowTheCoachFloor() {
-        // BMR 1,900 makes the floor 1,900; expenditure ~2,300 and a hard cut would want far less
-        let i = input(Sim(tdee: 2300, startKg: 90, length: 70, intake: { _ in 2300 }, weighNoise: 0.4), currentKcal: 1950, bmr: 1900)
+        // BMR 2,532 makes the floor 1,900 (75%, rounded up to 5); expenditure ~2,300 and a hard cut would want far less
+        let i = input(Sim(tdee: 2300, startKg: 90, length: 70, intake: { _ in 2300 }, weighNoise: 0.4), currentKcal: 1950, bmr: floor1900BMR)
         let p = CheckInEngine.propose(i)
         XCTAssertGreaterThanOrEqual(p.newKcal, 1900)
         XCTAssertTrue(p.flags.contains(.floorApplied))
@@ -406,7 +408,7 @@ final class CheckInTests: XCTestCase {
     }
 
     func test_aGoalRateTheFloorForbidsReportsTheRealRate() {
-        var i = input(Sim(tdee: 2300, startKg: 90, length: 70, intake: { _ in 2300 }, weighNoise: 0.4), currentKcal: 1900, planRate: -0.9, bmr: 1900)
+        var i = input(Sim(tdee: 2300, startKg: 90, length: 70, intake: { _ in 2300 }, weighNoise: 0.4), currentKcal: 1900, planRate: -0.9, bmr: floor1900BMR)
         i.actualRateKgPerWeek = -0.1
         let p = CheckInEngine.propose(i)
         XCTAssertTrue(p.flags.contains(.floorApplied))
@@ -429,7 +431,7 @@ final class CheckInTests: XCTestCase {
     }
 
     func test_aggressiveCutIsNeverAdjustedWhileActive() {
-        var i = input(Sim(tdee: 2800, startKg: 90, length: 70, intake: { _ in 1500 }), currentKcal: 1500, bmr: 1900, aggressive: .active(day: 3))
+        var i = input(Sim(tdee: 2800, startKg: 90, length: 70, intake: { _ in 1500 }), currentKcal: 1500, bmr: floor1900BMR, aggressive: .active(day: 3))
         i.macroSettings = MacroSettings()
         let p = CheckInEngine.propose(i)
         XCTAssertEqual(p.action, .keep)
@@ -439,20 +441,21 @@ final class CheckInTests: XCTestCase {
         XCTAssertEqual(p.macros.protein, (2.2 * i.weightKg).rounded(), "protein stays at the normal g/kg")
     }
 
-    func test_expiredAggressiveCutRecommendsTheFloorOrADietBreak() {
-        let i = input(Sim(tdee: 2800, startKg: 90, length: 70, intake: { _ in 1500 }), currentKcal: 1500, bmr: 1900, aggressive: .expired(day: 9))
+    func test_expiredAggressiveCutRecommendsTheFloorOrADietBreak() throws {
+        let i = input(Sim(tdee: 2800, startKg: 90, length: 70, intake: { _ in 1500 }), currentKcal: 1500, bmr: floor1900BMR, aggressive: .expired(day: 9))
         let p = CheckInEngine.propose(i)
         XCTAssertEqual(p.action, .returnToFloor)
         XCTAssertEqual(p.newKcal, 1900)
         XCTAssertTrue(p.flags.contains(.aggressiveExpired))
         XCTAssertEqual(p.dietBreakDays, 3)
-        XCTAssertEqual(p.dietBreakKcal!, 2800, accuracy: 120)          // maintenance
+        // XCTUnwrap, not `!`: a nil here used to trap and take down the whole test run instead of failing this one test
+        XCTAssertEqual(try XCTUnwrap(p.dietBreakKcal), 2800, accuracy: 120)          // maintenance
         XCTAssertTrue(p.reasons.joined().contains("past the 7-day limit"))
     }
 
     func test_aggressiveStaysAggressiveUntilYouChangeIt() {
         // even on day 20 the engine just recommends; it never returns .keep silently or extends
-        let i = input(Sim(tdee: 2800, startKg: 90, length: 70, intake: { _ in 1500 }), currentKcal: 1500, bmr: 1900, aggressive: .expired(day: 20))
+        let i = input(Sim(tdee: 2800, startKg: 90, length: 70, intake: { _ in 1500 }), currentKcal: 1500, bmr: floor1900BMR, aggressive: .expired(day: 20))
         XCTAssertEqual(CheckInEngine.propose(i).action, .returnToFloor)
     }
 

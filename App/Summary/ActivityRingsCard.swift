@@ -85,14 +85,24 @@ struct ActivityRingsCard: View {
         }
     }
 
+    /// The colours HKActivityRingView draws its rings in.
+    private func ringColor(_ m: ActivityRows.Metric) -> Color {
+        switch m {
+        case .move: Color(.sRGB, red: 0.98, green: 0.07, blue: 0.31)
+        case .exercise: Color(.sRGB, red: 0.57, green: 0.91, blue: 0.16)
+        case .stand: Color(.sRGB, red: 0.12, green: 0.92, blue: 0.94)
+        }
+    }
+
     var body: some View {
         HStack(spacing: 20) {
             ActivityRingView(summary: summary).frame(width: 118, height: 118)
             VStack(alignment: .leading, spacing: 8) {
-                ForEach(rows, id: \.0) { _, title, value in
+                ForEach(rows, id: \.0) { m, title, value in
+                    // Fitness's layout: the ring's name in white, its numbers in the ring's own colour, rounded
                     VStack(alignment: .leading, spacing: 0) {
-                        Text(title).font(.caption.weight(.semibold)).foregroundStyle(.white.opacity(0.7))
-                        Text(value).font(.system(size: 19, weight: .bold)).foregroundStyle(.white).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                        Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(.white)
+                        Text(value).font(.system(.title3, design: .rounded, weight: .semibold)).foregroundStyle(ringColor(m)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
                     }
                 }
             }

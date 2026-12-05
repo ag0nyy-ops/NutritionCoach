@@ -41,7 +41,7 @@ import NutritionCore
     func testFloorIsDerivedFromProfileAndWeightWithoutOpeningThePlan() {
         setProfile(); StrategyStore.lastTrendKg = WeightUnit.lb.toKg(200)
         let f = StrategyStore.coachFloor
-        XCTAssertEqual(f, floor(forLb: 200)); XCTAssertGreaterThan(f, 1850); XCTAssertLessThan(f, 1950)    // ~1,910
+        XCTAssertEqual(f, floor(forLb: 200)); XCTAssertGreaterThan(f, 1400); XCTAssertLessThan(f, 1460)    // 75% of a ~1,905 BMR, ~1,430
     }
 
     func testFloorFollowsWeightLossAndProfileEdits() {

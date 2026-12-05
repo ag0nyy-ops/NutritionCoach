@@ -97,13 +97,14 @@ private struct DayLog: View {
                 }
             }
             Section { statsRow }
+            ForEach(Meal.allCases, id: \.self) { meal in mealSection(meal) }
+            // after the meals: you mark the day complete once you've logged them, so it reads in that order
             Section {
-                Toggle("Day complete", isOn: Binding(
+                Toggle("Day Complete", isOn: Binding(
                     get: { status.first?.isComplete ?? false },
                     set: { FoodRepository.setComplete($0, day: day, context: context) }))
                     .sensoryFeedback(.selection, trigger: status.first?.isComplete)
             } footer: { completeFooter }
-            ForEach(Meal.allCases, id: \.self) { meal in mealSection(meal) }
         }
         .listStyle(.insetGrouped)
         .listSectionSpacing(.compact)
@@ -118,10 +119,10 @@ private struct DayLog: View {
         let target = targets.current(on: day)
         return VStack(alignment: .leading, spacing: 10) {
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8, alignment: .leading), count: typeSize >= .xLarge ? 2 : 4), alignment: .leading, spacing: 10) {
-                stat(.calories, left: target.map { $0.kcal - eaten.kcal }, eaten: eaten.kcal, unit: "", label: "kcal")
-                stat(.protein, left: target.map { $0.protein - eaten.protein }, eaten: eaten.protein, unit: "g", label: "protein")
-                stat(.carbs, left: target.map { $0.carbs - eaten.carbs }, eaten: eaten.carbs, unit: "g", label: "carbs")
-                stat(.fat, left: target.map { $0.fat - eaten.fat }, eaten: eaten.fat, unit: "g", label: "fat")
+                stat(.calories, left: target.map { $0.kcal - eaten.kcal }, eaten: eaten.kcal, target: target?.kcal, unit: "", label: "kcal")
+                stat(.protein, left: target.map { $0.protein - eaten.protein }, eaten: eaten.protein, target: target?.protein, unit: "g", label: "protein")
+                stat(.carbs, left: target.map { $0.carbs - eaten.carbs }, eaten: eaten.carbs, target: target?.carbs, unit: "g", label: "carbs")
+                stat(.fat, left: target.map { $0.fat - eaten.fat }, eaten: eaten.fat, target: target?.fat, unit: "g", label: "fat")
             }
             if target == nil {
                 Text("Set up your plan to see what's left.").font(.footnote).foregroundStyle(.secondary)
@@ -142,16 +143,22 @@ private struct DayLog: View {
         }
     }
 
-    /// With a target: what's left (or "over"). Without: what you've eaten.
-    private func stat(_ m: Macro, left: Double?, eaten: Double, unit: String, label: String) -> some View {
+    /// With a target: what's left (or "over") and a bar of how far along the day is, like the Health app's progress cards. Without: what you've eaten.
+    private func stat(_ m: Macro, left: Double?, eaten: Double, target: Double?, unit: String, label: String) -> some View {
         let v = left ?? eaten
         let over = (left ?? 0) < 0
-        return VStack(alignment: .leading, spacing: 1) {
-            Text(unit.isEmpty ? NumFmt.grouped(abs(v)) : "\(NumFmt.int(abs(v)))\(unit)")
+        return VStack(alignment: .leading, spacing: 3) {
+            // one Text so VoiceOver reads "40g" as one value; the unit is drawn smaller, like Health
+            Text(unit.isEmpty ? "\(Text(NumFmt.grouped(abs(v))))" : "\(Text(NumFmt.int(abs(v))))\(Text(unit).font(Theme.Typography.unit))")
                 .font(Theme.Typography.metric).monospacedDigit()
-                .foregroundStyle(over ? Color.red : m.color).lineLimit(1).minimumScaleFactor(0.6).rolling(v)
+                .foregroundStyle(over ? Color.caloriesOver : m.color).lineLimit(1).minimumScaleFactor(0.6).rolling(v)
             Text(left == nil ? label : "\(label) \(over ? "over" : "left")")
                 .font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7)
+            if let target, target > 0 {
+                ProgressView(value: min(1, max(0, eaten / target)))
+                    .tint(over ? Color.caloriesOver : m.color)
+                    .accessibilityHidden(true)          // the number above already says how much is left
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
@@ -173,7 +180,7 @@ private struct DayLog: View {
                         if typeSize.isAccessibilitySize {
                             VStack(alignment: .leading, spacing: 4) { names; Text("\(NumFmt.int(e.nutrition.kcal)) kcal").monospacedDigit().foregroundStyle(.secondary) }
                         } else {
-                            HStack(spacing: 10) { names; Spacer(minLength: 8); Text(NumFmt.int(e.nutrition.kcal)).monospacedDigit() }
+                            HStack(spacing: 10) { names; Spacer(minLength: 8); Text(NumFmt.int(e.nutrition.kcal)).font(.system(.body, design: .rounded)).monospacedDigit().foregroundStyle(.secondary) }
                         }
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -204,7 +211,7 @@ private struct DayLog: View {
             HStack(alignment: .firstTextBaseline) {
                 Text(meal.name).font(.headline).foregroundStyle(.primary)
                 Spacer()
-                Text(rows.isEmpty ? "" : "\(NumFmt.int(total)) kcal").font(.subheadline).foregroundStyle(.secondary)
+                Text(rows.isEmpty ? "" : "\(NumFmt.int(total)) kcal").font(.system(.subheadline, design: .rounded, weight: .medium)).monospacedDigit().foregroundStyle(.secondary)
             }
             .textCase(nil)
             .contextMenu {

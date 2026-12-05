@@ -180,7 +180,7 @@ struct PhaseEditor: View {
                     }
                 } footer: {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text("Ends \(built.end().formatted(.dateTime.month(.abbreviated).day().year())). The rate is still capped at 1.0% (cut) or 0.5% (bulk) of body weight per week and never takes calories under your coach floor.")
+                        Text("Ends \(built.end().formatted(.dateTime.month(.abbreviated).day().year())). The rate is still capped at 1.5% (cut) or 0.5% (bulk) of body weight per week and never takes calories under your coach floor.")
                         ForEach(issues, id: \.self) { Text($0).foregroundStyle(.orange) }
                     }
                 }

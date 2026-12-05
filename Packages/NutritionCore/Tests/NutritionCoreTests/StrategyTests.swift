@@ -23,12 +23,22 @@ final class TargetPlannerTests: XCTestCase {
         XCTAssertEqual(c.effectiveRateKgPerWeek, 0)
     }
 
-    func test_cutRateIsCappedAtOnePercentOfBodyWeight() {
+    func test_cutRateIsCappedAtOneAndAHalfPercentOfBodyWeight() {
         let t = TargetPlanner.plan(expenditure: 3200, kind: .lose, requestedRateKgPerWeek: -2.0, weightKg: 80, coachFloor: 1500)
         XCTAssertTrue(t.rateCapped)
-        XCTAssertEqual(t.effectiveRateKgPerWeek, -0.8, accuracy: 1e-9)
-        XCTAssertEqual(t.maxRateKgPerWeek, 0.8, accuracy: 1e-9)
-        XCTAssertEqual(t.kcal, 3200 - 0.8 * 1100, accuracy: 5)
+        XCTAssertEqual(t.effectiveRateKgPerWeek, -1.2, accuracy: 1e-9)
+        XCTAssertEqual(t.maxRateKgPerWeek, 1.2, accuracy: 1e-9)
+        XCTAssertEqual(t.kcal, 3200 - 1.2 * 1100, accuracy: 5)
+    }
+
+    func test_aOneKiloAWeekCutIsAllowedForAnEightyKiloPerson() {
+        // 2.2 lb a week at 80 kg is 1.25%: no cap, flagged as fast
+        let t = TargetPlanner.plan(expenditure: 2800, kind: .lose, requestedRateKgPerWeek: -1.0, weightKg: 80, coachFloor: StrategyLimits.coachFloor(bmr: 1800))
+        XCTAssertFalse(t.rateCapped); XCTAssertFalse(t.floorLimited)
+        XCTAssertEqual(t.effectiveRateKgPerWeek, -1.0, accuracy: 1e-9)
+        XCTAssertTrue(StrategyLimits.isFastCut(kind: .lose, kgPerWeek: 1.0, weightKg: 80))
+        XCTAssertFalse(StrategyLimits.isFastCut(kind: .lose, kgPerWeek: 0.8, weightKg: 80))
+        XCTAssertFalse(StrategyLimits.isFastCut(kind: .gain, kgPerWeek: 1.0, weightKg: 80))
     }
 
     func test_bulkRateIsCappedAtHalfAPercent() {
@@ -38,7 +48,7 @@ final class TargetPlannerTests: XCTestCase {
     }
 
     func test_exactlyAtTheCapIsNotCapped() {
-        XCTAssertFalse(TargetPlanner.plan(expenditure: 3200, kind: .lose, requestedRateKgPerWeek: -0.8, weightKg: 80, coachFloor: 1500).rateCapped)
+        XCTAssertFalse(TargetPlanner.plan(expenditure: 3200, kind: .lose, requestedRateKgPerWeek: -1.2, weightKg: 80, coachFloor: 1500).rateCapped)
     }
 
     func test_floorCapsTheRateInsteadOfTheCalories() {
@@ -50,11 +60,11 @@ final class TargetPlannerTests: XCTestCase {
         XCTAssertGreaterThan(t.effectiveRateKgPerWeek, -0.8)
     }
 
-    func test_coachFloorIsTheHigherOf1200AndBMR() {
+    func test_coachFloorIsTheHigherOf1200AndThreeQuartersOfBMR() {
         XCTAssertEqual(StrategyLimits.coachFloor(bmr: nil), 1200)
-        XCTAssertEqual(StrategyLimits.coachFloor(bmr: 1100), 1200)
-        XCTAssertEqual(StrategyLimits.coachFloor(bmr: 1780), 1780)
-        XCTAssertEqual(StrategyLimits.coachFloor(bmr: 1779.3), 1780)        // rounded up, never down
+        XCTAssertEqual(StrategyLimits.coachFloor(bmr: 1500), 1200)
+        XCTAssertEqual(StrategyLimits.coachFloor(bmr: 2400), 1800)
+        XCTAssertEqual(StrategyLimits.coachFloor(bmr: 2373.3), 1780)        // 1,779.98: rounded up, never down
     }
 
     func test_nothingEverComesOutBelowTheFloor() {

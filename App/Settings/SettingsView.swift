@@ -297,7 +297,7 @@ struct SettingsView: View {
         case .ok: return nil
         case .raisedToMinimum: return ("900 kcal is the lowest this app allows. It will be saved as 900.", .red)
         case .belowCoachFloor:
-            return ("Below the \(NumFmt.grouped(StrategyStore.coachFloor)) kcal coach floor (the higher of 1,200 and your estimated BMR). Allowed as a short-term aggressive cut: a 7-day counter starts, and check-ins won't extend it.", .orange)
+            return ("Below the \(NumFmt.grouped(StrategyStore.coachFloor)) kcal coach floor (the higher of 1,200 and 75% of your estimated BMR). Allowed as a short-term aggressive cut: a 7-day counter starts, and check-ins won't extend it.", .orange)
         }
     }
 

@@ -71,7 +71,8 @@ struct SummaryView: View {
                     ScrollView {
                         VStack(alignment: .leading, spacing: Theme.Spacing.cardGap) {
                             AggressiveBannerHost()
-                            sectionHeader("Today", trailing: ("Food", { router.tab = .food }))
+                            // Health's Summary: "Pinned" with a plain Edit beside it, instead of an Edit button up in the toolbar
+                            pinnedHeader
                             let rows = SummaryLayout.rows(visibleCards)
                             ForEach(Array(rows.enumerated()), id: \.offset) { i, row in
                                 HStack(alignment: .top, spacing: Theme.Spacing.cardGap) {
@@ -82,6 +83,7 @@ struct SummaryView: View {
                                 if i == 0, activeGoals.isEmpty && !onboardingDone { setupCard }          // below the first card, not the first thing on the screen
                             }
                             if rows.isEmpty, activeGoals.isEmpty && !onboardingDone { setupCard }
+                            SummaryHighlights(entries: allEntries, targets: targets)
                         }
                         .buttonStyle(.plain)
                         .padding(.horizontal, Theme.Spacing.screenMargin)
@@ -98,8 +100,10 @@ struct SummaryView: View {
             .onChange(of: cards) { _, new in StrategyStore.summaryCards = new }
             .sheet(isPresented: $showAddCard) { AddSummaryCardSheet(available: SummaryLayout.available(excluding: cards)) { kind in addCard(kind) } }
             .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
-                    Button(editMode.isEditing ? "Done" : "Edit") { withAnimation(.smooth) { editMode = editMode.isEditing ? .inactive : .active } }.tint(.primary)
+                if editMode.isEditing {
+                    ToolbarItem(placement: .confirmationAction) {
+                        Button("Done") { withAnimation(.smooth) { editMode = .inactive } }.fontWeight(.semibold)
+                    }
                 }
                 ToolbarItem(placement: .topBarTrailing) {
                     // a pull-down menu: the system's pattern for a "+" that offers a few things to add
@@ -162,15 +166,15 @@ struct SummaryView: View {
         .foodCard()
     }
 
-    private func sectionHeader(_ title: String, trailing: (String, () -> Void)? = nil) -> some View {
+    private var pinnedHeader: some View {
         HStack(alignment: .firstTextBaseline) {
-            Text(title).font(Theme.Typography.sectionTitle).accessibilityAddTraits(.isHeader)
+            Text("Pinned").font(Theme.Typography.sectionTitle).accessibilityAddTraits(.isHeader)
             Spacer()
-            if let (label, action) = trailing {
-                Button(action: action) { HStack(spacing: Theme.Spacing.xxs) { Text(label); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)) }.frame(minWidth: Theme.Spacing.rowMinHeight, minHeight: Theme.Spacing.rowMinHeight).contentShape(Rectangle()) }.font(.subheadline).foregroundStyle(.tint)
-            }
+            Button("Edit") { withAnimation(.smooth) { editMode = .active } }
+                .font(.body).foregroundStyle(.tint)
+                .frame(minWidth: Theme.Spacing.rowMinHeight, minHeight: Theme.Spacing.rowMinHeight).contentShape(Rectangle())
         }
-        .padding(.horizontal, Theme.Spacing.md).padding(.top, Theme.Spacing.xs)          // 16 + the page's 16 = the card text edge (it was 20, 4 pt in from the card text)
+        .padding(.horizontal, Theme.Spacing.md).padding(.top, Theme.Spacing.xs)          // 16 + the page's 16 = the card text edge
     }
 
     // MARK: layout
@@ -313,7 +317,7 @@ struct SummaryView: View {
         let eaten = todays.totals.kcal
         if let r = expenditure.latest, let e = r.smoothed {
             NavigationLink(value: SummaryRoute.energy) {
-                SummaryCard(title: "Energy Balance", symbol: "flame.fill", tint: .orange, trailing: r.state == .adaptive ? "\(r.confidence.level.title) confidence" : "Starting estimate") {
+                SummaryCard(title: "Energy Balance", symbol: "flame.fill", tint: Theme.Palette.activity, trailing: r.state == .adaptive ? "\(r.confidence.level.title) confidence" : "Starting estimate") {
                     ViewThatFits(in: .horizontal) {
                         HStack(alignment: .firstTextBaseline) { balanceOrDash(eaten, e); Spacer(minLength: 8); expenditureValue(e) }
                         VStack(alignment: .leading, spacing: 6) { balanceOrDash(eaten, e); expenditureValue(e) }
@@ -323,7 +327,7 @@ struct SummaryView: View {
             }.matchedTransitionSource(id: SummaryRoute.energy, in: zoom)
         } else {
             Button { if expenditure.loaded { path.append(.energy) } } label: {
-                SummaryCard(title: "Energy Balance", symbol: "flame.fill", tint: .orange, trailing: nil, chevron: expenditure.loaded) {
+                SummaryCard(title: "Energy Balance", symbol: "flame.fill", tint: Theme.Palette.activity, trailing: nil, chevron: expenditure.loaded) {
                     Text(expenditure.loaded ? "Add your height, age and sex to start your expenditure estimate." : "Working out your expenditure…")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
@@ -338,7 +342,7 @@ struct SummaryView: View {
     private func balance(_ v: Double) -> some View { BigValue(value: Fmt.signed(v, digits: 0).replacingOccurrences(of: "+", with: ""), unit: "kcal", size: 34) }
     private func expenditureValue(_ e: Double) -> some View {
         VStack(alignment: .trailing, spacing: 0) {
-            Text(NumFmt.grouped(e)).font(Theme.Typography.metricMedium).foregroundStyle(.orange)
+            Text(NumFmt.grouped(e)).font(Theme.Typography.metricMedium).foregroundStyle(Theme.Palette.activity)
             Text("expenditure").font(.caption).foregroundStyle(.secondary)
         }
     }
@@ -346,7 +350,7 @@ struct SummaryView: View {
     @ViewBuilder private var activityCard: some View {
         if healthOn, let a = activity, !a.isEmpty {
             NavigationLink(value: SummaryRoute.activity) {
-                SummaryCard(title: "Steps & Active Energy", symbol: "figure.walk", tint: .red, trailing: "Today") {
+                SummaryCard(title: "Steps & Active Energy", symbol: "figure.walk", tint: Theme.Palette.activity, trailing: "Today") {
                     HStack(alignment: .firstTextBaseline, spacing: 24) {
                         BigValue(value: NumFmt.grouped(a.steps), unit: "steps", size: 30)
                         BigValue(value: NumFmt.grouped(a.activeKcal), unit: "kcal", size: 30)

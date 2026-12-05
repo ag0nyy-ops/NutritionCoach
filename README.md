@@ -55,7 +55,7 @@ The code is split into:
 
 | Folder | What's in it |
 |---|---|
-| `App/` | The SwiftUI app: Summary, Food, Plan and Search tabs, settings, scanning |
+| `App/` | The SwiftUI app: Summary, Food and Plan tabs, settings, scanning |
 | `Widgets/` | The WidgetKit extension |
 | `Packages/NutritionCore` | Pure Swift with no Apple framework dependencies: trend weight, expenditure, targets, check-ins, food search ranking, serving parsing. Unit tested |
 | `Packages/NutritionKit` | SwiftData models, the HealthKit bridge, food APIs, label OCR, backup |

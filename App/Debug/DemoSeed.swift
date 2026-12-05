@@ -138,7 +138,6 @@ enum DebugLaunch {
         case "foodLog", "food": .food
         case "strategy", "plan": .plan
         case "progress": .summary
-        case "search": .search
         default: nil
         }
     }

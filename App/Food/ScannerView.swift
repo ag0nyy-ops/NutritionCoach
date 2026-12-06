@@ -135,9 +135,41 @@ struct ScanSnapshot {
 
 // MARK: - Camera
 
+/// The capture device the scanner streams from. Not `AVCaptureDevice.default(for: .video)`: that's the plain wide
+/// camera, while DataScannerViewController runs a virtual (triple or dual wide) device, and turning on the wide
+/// camera's torch under a running scanner froze the feed. See `ScanCameraPick` for the order.
+enum ScanCamera {
+    static func device() -> AVCaptureDevice? {
+        let types: [AVCaptureDevice.DeviceType] = [.builtInTripleCamera, .builtInDualWideCamera, .builtInDualCamera, .builtInWideAngleCamera]
+        let discovered = AVCaptureDevice.DiscoverySession(deviceTypes: types, mediaType: .video, position: .back).devices
+        var byID: [String: AVCaptureDevice] = [:]
+        func candidate(_ d: AVCaptureDevice?) -> ScanCameraPick.Candidate? {
+            guard let d else { return nil }
+            byID[d.uniqueID] = d
+            return ScanCameraPick.Candidate(id: d.uniqueID, lens: lens(d.deviceType), isBack: d.position == .back, hasTorch: d.hasTorch)
+        }
+        let user = candidate(AVCaptureDevice.userPreferredCamera), system = candidate(AVCaptureDevice.systemPreferredCamera)
+        let all = discovered.compactMap { candidate($0) }
+        let pick = ScanCameraPick.pick(userPreferred: user, systemPreferred: system, discovered: all)
+        return pick.flatMap { byID[$0.id] } ?? AVCaptureDevice.default(for: .video)
+    }
+
+    private static func lens(_ t: AVCaptureDevice.DeviceType) -> ScanCameraPick.Lens {
+        switch t {
+        case .builtInTripleCamera: return .triple
+        case .builtInDualWideCamera: return .dualWide
+        case .builtInDualCamera: return .dual
+        case .builtInWideAngleCamera: return .wide
+        default: return .other
+        }
+    }
+}
+
 private struct LiveCamera: UIViewControllerRepresentable {
     let source: ScanSource
     let model: LiveScanModel
+    let device: AVCaptureDevice?
+    let torch: Bool
     let onBarcode: (String) -> Void
 
     func makeUIViewController(context: Context) -> DataScannerViewController {
@@ -149,10 +181,18 @@ private struct LiveCamera: UIViewControllerRepresentable {
         context.coordinator.attach(vc)
         try? vc.startScanning()
         ScanLog.line("camera started")
+        context.coordinator.setTorch(torch)
         return vc
     }
-    func updateUIViewController(_ vc: DataScannerViewController, context: Context) { context.coordinator.onBarcode = onBarcode; context.coordinator.progress = model.progress; context.coordinator.panel = model.panelFound }
-    func makeCoordinator() -> Coordinator { Coordinator(source: source, onBarcode: onBarcode) }
+    func updateUIViewController(_ vc: DataScannerViewController, context: Context) {
+        context.coordinator.onBarcode = onBarcode; context.coordinator.progress = model.progress; context.coordinator.panel = model.panelFound
+        context.coordinator.setTorch(torch)
+    }
+    func makeCoordinator() -> Coordinator { Coordinator(source: source, device: device, onBarcode: onBarcode) }
+    static func dismantleUIViewController(_ vc: DataScannerViewController, coordinator: Coordinator) {
+        coordinator.close()
+        vc.stopScanning()
+    }
 
     @MainActor final class Coordinator: NSObject, DataScannerViewControllerDelegate {
         let source: ScanSource
@@ -163,13 +203,18 @@ private struct LiveCamera: UIViewControllerRepresentable {
         private weak var vc: DataScannerViewController?
         private var device: AVCaptureDevice?
         private var observers: [NSKeyValueObservation] = []
+        // read in the nonisolated deinit; only ever written on the main actor in attach()
+        nonisolated(unsafe) private var sessionTokens: [any NSObjectProtocol] = []
+        private var torch = TorchSync()
+        private var lastRestart = Date.distantPast
+        private var closed = false
         private var smudge = ScanSignals.Smudge.unsupported
         private var adjusting = false
         private let highlight = CAShapeLayer()
         private let ring = CAShapeLayer()
         private var lastBarcode = ""
 
-        init(source: ScanSource, onBarcode: @escaping (String) -> Void) { self.source = source; self.onBarcode = onBarcode }
+        init(source: ScanSource, device: AVCaptureDevice?, onBarcode: @escaping (String) -> Void) { self.source = source; self.device = device; self.onBarcode = onBarcode }
 
         func attach(_ vc: DataScannerViewController) {
             self.vc = vc
@@ -182,10 +227,72 @@ private struct LiveCamera: UIViewControllerRepresentable {
             let tap = UITapGestureRecognizer(target: self, action: #selector(tapped(_:)))
             vc.view.addGestureRecognizer(tap)
             // the same capture device the scanner uses: Apple's lens-smudge signal (iOS 26+), focus state, torch and tap to focus
-            if let d = AVCaptureDevice.default(for: .video) {
-                device = d
+            if let d = device {
+                ScanLog.line("scanner camera \(d.deviceType.rawValue) torch=\(d.hasTorch)")
                 observers.append(d.observe(\.isAdjustingFocus, options: [.new]) { [weak self] d, _ in let v = d.isAdjustingFocus; Task { @MainActor in self?.adjusting = v } })
                 Task { @MainActor [weak self] in try? await Task.sleep(for: .seconds(1)); self?.enableSmudgeDetection() }
+            }
+            watchSession()
+        }
+
+        // MARK: torch
+
+        /// Called on every view update with the screen's torch state. Touches the device only when it disagrees.
+        func setTorch(_ on: Bool) {
+            let changed = torch.wanted != on
+            torch.wanted = on
+            syncTorch()
+            if changed { checkFeedAfterTorch() }
+        }
+
+        /// The screen is going away: torch off, and no more restarts.
+        func close() { setTorch(false); closed = true }
+
+        private func syncTorch() {
+            guard let d = device, d.hasTorch,
+                  let on = torch.change(deviceIsOn: d.torchMode == .on, available: d.isTorchAvailable),
+                  (try? d.lockForConfiguration()) != nil else { return }
+            if on, d.isTorchModeSupported(.on) { try? d.setTorchModeOn(level: AVCaptureDevice.maxAvailableTorchLevel) }
+            else if !on { d.torchMode = .off }
+            d.unlockForConfiguration()
+            ScanLog.line("torch \(on ? "on" : "off")")
+        }
+
+        /// If the scanner stopped anyway after a torch change, start it again (and put the torch back the way the screen wants it).
+        private func checkFeedAfterTorch() {
+            Task { @MainActor [weak self] in
+                try? await Task.sleep(for: .milliseconds(600))
+                guard let self, let vc = self.vc, !vc.isScanning else { return }
+                ScanLog.line("scanner stopped after a torch change, restarting")
+                self.restartScanning()
+            }
+        }
+
+        private func restartScanning() {
+            guard !closed, let vc, Date().timeIntervalSince(lastRestart) > 2 else { return }       // never a restart loop
+            lastRestart = Date()
+            vc.stopScanning()
+            do { try vc.startScanning() } catch { ScanLog.line("scanner restart failed: \(error.localizedDescription)"); return }
+            Task { @MainActor [weak self] in try? await Task.sleep(for: .milliseconds(400)); self?.syncTorch() }
+        }
+
+        /// The scanner's capture session runs in-process, so its interruption and error notifications reach us:
+        /// log them, and bring the feed (and the torch) back when the session comes back or fails.
+        private func watchSession() {
+            let names = [AVCaptureSession.wasInterruptedNotification, AVCaptureSession.interruptionEndedNotification, AVCaptureSession.runtimeErrorNotification]
+            for name in names {
+                sessionTokens.append(NotificationCenter.default.addObserver(forName: name, object: nil, queue: .main) { [weak self] n in
+                    let event = n.name, reason = (n.userInfo?[AVCaptureSessionInterruptionReasonKey] as? Int) ?? -1
+                    MainActor.assumeIsolated { self?.sessionEvent(event, reason: reason) }
+                })
+            }
+        }
+
+        private func sessionEvent(_ name: Notification.Name, reason: Int) {
+            ScanLog.line("capture session \(name.rawValue) reason=\(reason)")
+            if name == AVCaptureSession.runtimeErrorNotification { restartScanning() }
+            else if name == AVCaptureSession.interruptionEndedNotification {
+                if let vc, !vc.isScanning { restartScanning() } else { syncTorch() }
             }
         }
 
@@ -286,7 +393,10 @@ private struct LiveCamera: UIViewControllerRepresentable {
             }
         }
 
-        deinit { observers.forEach { $0.invalidate() } }
+        deinit {
+            observers.forEach { $0.invalidate() }
+            sessionTokens.forEach { NotificationCenter.default.removeObserver($0) }
+        }
     }
 }
 
@@ -307,6 +417,7 @@ struct ScannerView: View {
     @State private var manualCode = ""
     @State private var photo: PhotosPickerItem?
     @State private var torch = false
+    @State private var camera = ScanCamera.device()
     @State private var model = LiveScanModel()
     @State private var source = ScanSource()
     @State private var detail: FoodDetailTarget?
@@ -316,12 +427,12 @@ struct ScannerView: View {
     init(mode: ScanMode, meal: Meal, day: Date) { _mode = State(initialValue: mode); self.meal = meal; self.day = day }
 
     private var cameraOK: Bool { DataScannerViewController.isSupported && DataScannerViewController.isAvailable }
-    private var torchAvailable: Bool { AVCaptureDevice.default(for: .video).map { $0.hasTorch } ?? false }
+    private var torchAvailable: Bool { camera?.hasTorch ?? false }
 
     var body: some View {
         ZStack {
             Color.black.ignoresSafeArea()
-            if cameraOK { LiveCamera(source: source, model: model, onBarcode: found).ignoresSafeArea() } else { noCamera }
+            if cameraOK { LiveCamera(source: source, model: model, device: camera, torch: torch, onBarcode: found).ignoresSafeArea() } else { noCamera }
             if cameraOK { viewfinder }
             VStack(spacing: 10) {
                 topBar
@@ -339,9 +450,8 @@ struct ScannerView: View {
         }
         .onChange(of: model.confirm != nil) { _, on in showConfirm = on }
         .onChange(of: photo) { _, item in if let item { Task { await readLabelPhoto(item) } } }
-        .onChange(of: torch) { _, on in setTorch(on) }
         .onChange(of: phase) { _, p in model.acceptsLabel = p == .scanning || { if case .needsLabel = p { return true } else { return false } }() }
-        .onDisappear { setTorch(false) }
+        .onDisappear { torch = false }
         .task { await run() }
         .sensoryFeedback(.success, trigger: model.accepted)
         .sensoryFeedback(.success, trigger: saved)
@@ -538,12 +648,6 @@ struct ScannerView: View {
         p.per100g = label.basis == .per100g
         p.note = "Read from the photo. Check the numbers before saving."
         model.confirm = p
-    }
-
-    private func setTorch(_ on: Bool) {
-        guard let d = AVCaptureDevice.default(for: .video), d.hasTorch, (try? d.lockForConfiguration()) != nil else { return }
-        d.torchMode = on ? .on : .off; d.unlockForConfiguration()
-        ScanLog.line("torch \(on ? "on" : "off")")
     }
 }
 

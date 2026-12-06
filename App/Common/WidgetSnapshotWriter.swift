@@ -38,5 +38,6 @@ import NutritionModels
 
         WidgetSnapshotStore.save(s)
         for kind in WidgetKinds.all { WidgetCenter.shared.reloadTimelines(ofKind: kind) }
+        for kind in ControlKinds.withValues { ControlCenter.shared.reloadControls(ofKind: kind) }
     }
 }

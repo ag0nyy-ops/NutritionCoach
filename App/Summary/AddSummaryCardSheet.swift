@@ -26,7 +26,7 @@ struct AddSummaryCardSheet: View {
                             }
                             .accessibilityLabel("Add \(k.title)")
                         }
-                    } footer: { Text("Activity Rings asks for activity access in Health, and only appears if Health returns data.") }
+                    } footer: { Text("Activity Rings asks for activity access in Health, and only appears if Health returns data. Water & Caffeine and Steps need Health connected.") }
                 }
             }
             .navigationTitle("Add Card").navigationBarTitleDisplayMode(.inline)

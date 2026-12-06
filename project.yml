@@ -26,6 +26,7 @@ targets:
       - App
       - Widgets/TrendWidgetViews.swift     # also compiled into the app for the DEBUG widget gallery
       - Widgets/NutritionWidgetViews.swift
+      - Widgets/AppOpenIntents.swift       # the controls' and widget buttons' open-app intents run in the app
     configFiles:                           # USDA_FDC_API_KEY comes from Config/Secrets.xcconfig (git-ignored)
       Debug: Config/App.xcconfig
       Release: Config/App.xcconfig

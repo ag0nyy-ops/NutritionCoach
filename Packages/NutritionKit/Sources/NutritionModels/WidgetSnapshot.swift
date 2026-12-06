@@ -45,7 +45,33 @@ public enum WidgetKinds {
     public static let expenditure = "NutritionExpenditure"
     public static let bodyComposition = "NutritionBody"
     public static let weightAndBody = "NutritionWeightBody"
-    public static let all = [rings, trendWeight, expenditure, bodyComposition, weightAndBody]
+    /// The quick-log widget: calories left with Log Food and Log Weight buttons.
+    public static let quickLog = "NutritionQuickLog"
+    public static let all = [rings, trendWeight, expenditure, bodyComposition, weightAndBody, quickLog]
+}
+
+/// Control Center (and Lock Screen / Action button) controls. The calories-left control shows a value, so it's reloaded with the widgets.
+public enum ControlKinds {
+    public static let logFood = "com.jay.NutritionCoach.LogFood"
+    public static let logWeight = "com.jay.NutritionCoach.LogWeight"
+    public static let caloriesLeft = "com.jay.NutritionCoach.CaloriesLeft"
+    public static let withValues = [caloriesLeft]
+}
+
+extension WidgetSnapshot {
+    /// The snapshot as it reads on `date`: today's eaten totals only describe the day they were written, so on a later day (past midnight,
+    /// before the app has run) nothing has been eaten yet. Everything else (weight, targets, expenditure) carries over.
+    public func asOf(_ date: Date, calendar: Calendar = .current) -> WidgetSnapshot {
+        guard !calendar.isDate(updated, inSameDayAs: date) else { return self }
+        var s = self
+        s.eatenKcal = 0; s.eatenProtein = 0; s.eatenCarbs = 0; s.eatenFat = 0
+        return s
+    }
+    /// Calories left of today's target (negative = over), or nil with no target.
+    public func kcalLeft(on date: Date = .now, calendar: Calendar = .current) -> Double? {
+        let s = asOf(date, calendar: calendar)
+        return s.targetKcal.map { $0 - s.eatenKcal }
+    }
 }
 
 public enum WidgetSnapshotStore {

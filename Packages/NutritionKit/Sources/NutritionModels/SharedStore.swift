@@ -46,6 +46,8 @@ public enum SettingsKey {
     public static let dailyPick = "dailyPick"            // DailyPick raw value
     public static let dampenOutliers = "dampenOutliers"  // Bool
     public static let summaryLayout = "summaryLayout"   // JSON [SummaryCardConfig]: which cards the Summary shows, in order and size
+    public static let showHighlights = "summaryShowHighlights"   // Bool, default true: the Highlights section under the Summary cards
+    public static let pendingAction = "pendingAction"    // String: a screen a Shortcut, control or widget asked the app to open ("addFood", "addWeight")
     public static let activityCardEnabled = "activityCardEnabled"   // Bool: Activity rings access was asked for; the card may read HealthKit
     public static let dietSetupState = "dietSetupState"  // "shown" or "completed": the guided diet setup is offered once, never again on its own
     public static let photoCloud = "photoCloud"          // Bool, allow Private Cloud Compute for hard photos (default off)

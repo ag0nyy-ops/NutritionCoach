@@ -77,11 +77,25 @@ public enum HealthNutrition {
         add(energyType, e.nutrition.kcal, .kilocalorie())
         add(proteinType, e.nutrition.protein, .gram()); add(carbsType, e.nutrition.carbs, .gram()); add(fatType, e.nutrition.fat, .gram())
         add(waterType, e.waterML, .literUnit(with: .milli))
+        let panel = healthPanel(for: e)
         for n in Nutrient.allCases {
-            guard let t = type(for: n), let v = e.panel[n.rawValue] else { continue }       // only what is actually listed
+            guard let t = type(for: n), let v = panel[n.rawValue] else { continue }       // only what is actually listed
             add(t, v, unit(for: n))
         }
         return out
+    }
+
+    /// The listed nutrients as Health gets them. Health has no "added sugars" type, so a label that lists only added sugars
+    /// still counts as sugar (added sugars are part of total sugars). Totals kept on the entry's nutrition (fiber, sugar, sodium,
+    /// saturated fat, cholesterol) fill in when the panel doesn't list them, so no logged sugar or sodium stays out of Health.
+    static func healthPanel(for e: HealthFoodEntry) -> NutrientAmounts {
+        var p = e.panel
+        let sugar = max(p[Nutrient.sugar.rawValue] ?? 0, p[Nutrient.addedSugar.rawValue] ?? 0, e.nutrition.sugar)
+        if sugar > 0 { p[Nutrient.sugar.rawValue] = sugar }
+        let totals = [(Nutrient.fiber, e.nutrition.fiber), (.sodium, e.nutrition.sodiumMg),
+                      (.saturatedFat, e.nutrition.satFat), (.cholesterol, e.nutrition.cholesterolMg)]
+        for (n, v) in totals where p[n.rawValue] == nil && v > 0 { p[n.rawValue] = v }
+        return p
     }
 
     /// Saves (or re-saves) one entry to Health. Safe to call repeatedly: it removes the previous copy first.

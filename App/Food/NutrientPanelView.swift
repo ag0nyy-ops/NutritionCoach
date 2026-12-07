@@ -1,9 +1,12 @@
 import SwiftUI
 import NutritionCore
+import HealthDesign
 
 /// The full nutrition panel, like Apple's nutrition view: macros, then carbohydrates, fats, minerals, vitamins and other,
 /// each with % daily value bars. A nutrient the food doesn't list says "not listed", never 0.
 struct NutrientPanelView: View {
+    /// The %DV column grows with the text so "100%" never clips at bigger sizes.
+    @ScaledMetric(relativeTo: .body) private var pctWidth: CGFloat = 48
     let macros: Nutrition
     let amounts: NutrientAmounts
     /// Nutrients that only some of the summed foods list (the total is then a lower bound).
@@ -36,7 +39,7 @@ struct NutrientPanelView: View {
                     }
                 }
             }
-            .tint(.secondary).padding(.horizontal, 16).padding(.vertical, 12).background(Color.card, in: .rect(cornerRadius: 20))
+            .tint(.secondary).padding(.horizontal, 16).padding(.vertical, 12).background(Color.card, in: .rect(cornerRadius: Theme.Radius.card))
             if !partial.isEmpty {
                 Text("A “+” means some foods you logged don't list that nutrient, so the real total is higher.")
                     .font(.footnote).foregroundStyle(.secondary).frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 4)
@@ -67,7 +70,7 @@ struct NutrientPanelView: View {
                     Spacer()
                     if let v {
                         Text(format(v, n) + (partial.contains(n.rawValue) ? "+" : "")).foregroundStyle(.primary).monospacedDigit()
-                        if let pct { Text("\(Int(pct.rounded()))%").foregroundStyle(.secondary).monospacedDigit().frame(width: 48, alignment: .trailing) }
+                        if let pct { Text("\(Int(pct.rounded()))%").foregroundStyle(.secondary).monospacedDigit().frame(minWidth: pctWidth, alignment: .trailing).fixedSize() }
                     } else {
                         Text("not listed").foregroundStyle(.tertiary).italic()
                     }
@@ -96,6 +99,6 @@ struct NutrientPanelView: View {
 private extension View {
     func panelCard() -> some View {
         self.padding(.horizontal, 16).padding(.bottom, 4).frame(maxWidth: .infinity)
-            .background(Color.card, in: .rect(cornerRadius: 20))
+            .background(Color.card, in: .rect(cornerRadius: Theme.Radius.card))
     }
 }

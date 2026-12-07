@@ -38,6 +38,10 @@ Coming soon.
 
 Your data stays on the phone. It's stored with SwiftData in an App Group container shared with the widgets, with no iCloud sync and no account.
 
+## Design
+
+NutritionCoach shares one look with the other health apps (workout, liquid tracker, smart alarm). The tokens and components live in the local package `Packages/HealthDesign`, and the rules behind them are in [Packages/HealthDesign/HEALTH_APPS.md](Packages/HealthDesign/HEALTH_APPS.md). The app sets its accent once at the root with `.healthAccent(.nutrition)`.
+
 ## Tech stack
 
 - **UI:** SwiftUI, Swift Charts, WidgetKit (with App Intents for configurable widgets)
@@ -51,7 +55,7 @@ The code is split into:
 
 | Folder | What's in it |
 |---|---|
-| `App/` | The SwiftUI app: Summary, Food, Plan and Search tabs, settings, scanning |
+| `App/` | The SwiftUI app: Summary, Food and Plan tabs, settings, scanning |
 | `Widgets/` | The WidgetKit extension |
 | `Packages/NutritionCore` | Pure Swift with no Apple framework dependencies: trend weight, expenditure, targets, check-ins, food search ranking, serving parsing. Unit tested |
 | `Packages/NutritionKit` | SwiftData models, the HealthKit bridge, food APIs, label OCR, backup |

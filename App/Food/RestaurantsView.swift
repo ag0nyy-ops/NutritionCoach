@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// "Places": log a restaurant item that has no barcode. Chain, then menu category, then item (sizes together), from the bundled menus.
 /// Anything not listed: add your own item (saved to My Foods), or describe / photograph the meal for an on-device estimate labeled "AI estimate".
@@ -66,7 +67,7 @@ struct RestaurantsView: View {
                 index = engine.index; chains = (engine.index?.chains ?? []).sorted { $0.localizedCaseInsensitiveCompare($1) == .orderedAscending }; loaded = true
             }
         }
-        .tint(.actionGreen)
+        .healthAccent(.nutrition)
     }
 
     // MARK: a place: its menu categories and your own items there

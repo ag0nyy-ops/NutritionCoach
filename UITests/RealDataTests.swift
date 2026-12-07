@@ -66,13 +66,14 @@ final class RealDataTests: AppTestCase {
         wait(app.navigationBars.firstMatch)
     }
 
-    // MARK: Search tab
+    // MARK: food search (in Add Food; there's no Search tab)
 
     func testSearchFieldIsVisibleAndFindsFoods() {
         launch()
-        tab("Search")
+        tab("Food")
+        app.buttons["Log"].firstMatch.tap()
         let field = app.searchFields.firstMatch
-        wait(field, 8, "the Search tab must show a search field")
+        wait(field, 8, "Add Food must show a search field")
         field.tap(); field.typeText("rice")
         XCTAssertTrue(wait(any("Jasmine Rice"), 10, "searching 'rice' should find a logged food").exists)
         shot("search-rice")

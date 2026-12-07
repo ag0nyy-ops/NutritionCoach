@@ -7,6 +7,7 @@ import Vision
 import os
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Which prompt the scanner opens with. Both tiles open the same live scanner: it reads barcodes and Nutrition Facts panels at the same time.
 enum ScanMode: Int, Identifiable { case barcode, label; var id: Int { rawValue } }
@@ -321,7 +322,7 @@ struct ScannerView: View {
     var body: some View {
         ZStack {
             Color.black.ignoresSafeArea()
-            if cameraOK { LiveCamera(source: source, model: model, onBarcode: found).ignoresSafeArea() } else { noCamera }
+            if cameraOK { LiveCamera(source: source, model: model, onBarcode: found).ignoresSafeArea().accessibilityIgnoresInvertColors() } else { noCamera }
             if cameraOK { viewfinder }
             VStack(spacing: 10) {
                 topBar
@@ -462,15 +463,15 @@ struct ScannerView: View {
                     }
                     Spacer(minLength: 8)
                     HStack(alignment: .firstTextBaseline, spacing: 2) {
-                        Text(NumFmt.int(f.perServing.kcal)).font(.system(.title, weight: .semibold))
-                        Text("kcal").font(.footnote).foregroundStyle(.secondary)
+                        Text(NumFmt.int(f.perServing.kcal)).font(.system(.title, weight: .semibold)).lineLimit(1).minimumScaleFactor(0.6)
+                        Text("kcal").font(.footnote).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                     }
                 }
                 HStack(spacing: 10) {
                     Button("Adjust") { detail = FoodDetailTarget(candidate: f, meal: meal, day: day, fromSearch: true) }
-                        .buttonStyle(.bordered).controlSize(.large).frame(maxWidth: .infinity)
+                        .buttonStyle(.healthSecondary)
                     Button { addFound(f) } label: { Text("Add to \(meal.name)").frame(maxWidth: .infinity) }
-                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
+                        .buttonStyle(.healthPrimary)
                 }
             }
         }

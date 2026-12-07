@@ -2,8 +2,10 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 struct SettingsView: View {
+    @ScaledMetric(relativeTo: .body) private var goalFieldWidth: CGFloat = 90          // grows with the text so the weight isn't cut off
     @Environment(\.dismiss) private var dismiss
     @Environment(\.modelContext) private var context
     @Query(sort: \WeightEntry.date) private var weights: [WeightEntry]
@@ -91,7 +93,7 @@ struct SettingsView: View {
             Text(title).foregroundStyle(destructive ? Color.red : Color.primary)
         } icon: {
             Image(systemName: symbol).font(.callout.weight(.semibold)).foregroundStyle(.white)
-                .frame(width: 30, height: 30).background(tint, in: .rect(cornerRadius: 7))
+                .frame(width: 30, height: 30).background(tint, in: .rect(cornerRadius: Theme.Radius.icon))
         }
     }
 
@@ -110,7 +112,7 @@ struct SettingsView: View {
                     Text("Goal weight")
                     Spacer()
                     TextField("0.0", text: $goalText).keyboardType(.decimalPad).multilineTextAlignment(.trailing)
-                        .focused($goalFocused).frame(width: 90).onSubmit(commitGoal)
+                        .focused($goalFocused).frame(width: goalFieldWidth).onSubmit(commitGoal)
                     Text(prefs.unit.rawValue).foregroundStyle(.secondary)
                 }
             }
@@ -296,7 +298,7 @@ struct SettingsView: View {
         case .ok: return nil
         case .raisedToMinimum: return ("900 kcal is the lowest this app allows. It will be saved as 900.", .red)
         case .belowCoachFloor:
-            return ("Below the \(NumFmt.grouped(StrategyStore.coachFloor)) kcal coach floor (the higher of 1,200 and your estimated BMR). Allowed as a short-term aggressive cut: a 7-day counter starts, and check-ins won't extend it.", .orange)
+            return ("Below the \(NumFmt.grouped(StrategyStore.coachFloor)) kcal coach floor (the higher of 1,200 and 75% of your estimated BMR). Allowed as a short-term aggressive cut: a 7-day counter starts, and check-ins won't extend it.", .orange)
         }
     }
 

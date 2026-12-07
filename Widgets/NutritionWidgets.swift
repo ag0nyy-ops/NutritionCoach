@@ -15,7 +15,15 @@ struct SnapshotProvider: TimelineProvider {
     }
     func getTimeline(in context: Context, completion: @escaping @Sendable (Timeline<SnapshotEntry>) -> Void) {
         // The app reloads timelines whenever food, weigh-ins or targets change; this hourly refresh is the backstop.
-        completion(Timeline(entries: [SnapshotEntry(date: .now, snap: WidgetSnapshotStore.load())], policy: .after(.now.addingTimeInterval(3600))))
+        completion(Timeline(entries: SnapshotEntry.todayAndMidnight(WidgetSnapshotStore.load()), policy: .after(.now.addingTimeInterval(3600))))
+    }
+}
+
+extension SnapshotEntry {
+    /// Now, plus an entry at midnight with the eaten totals cleared, so a widget doesn't show yesterday's food until the app next runs.
+    static func todayAndMidnight(_ snap: WidgetSnapshot?, now: Date = .now) -> [SnapshotEntry] {
+        let midnight = Calendar.current.startOfDay(for: now.addingTimeInterval(86_400))
+        return [SnapshotEntry(date: now, snap: snap?.asOf(now)), SnapshotEntry(date: midnight, snap: snap?.asOf(midnight))]
     }
 }
 
@@ -98,6 +106,17 @@ struct WeightAndBodyWidget: Widget {
     }
 }
 
+struct QuickLogWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: WidgetKinds.quickLog, provider: SnapshotProvider()) { entry in
+            QuickLogWidgetView(snap: entry.snap).containerBackground(for: .widget) { Color(.systemBackground) }
+        }
+        .configurationDisplayName("Quick Log")
+        .description("Calories left today, with buttons to log food or your weight.")
+        .supportedFamilies([.systemSmall, .systemMedium])
+    }
+}
+
 @main struct NutritionWidgetBundle: WidgetBundle {
     var body: some Widget {
         RingsWidget()
@@ -105,5 +124,9 @@ struct WeightAndBodyWidget: Widget {
         ExpenditureWidget()
         BodyCompositionWidget()
         WeightAndBodyWidget()
+        QuickLogWidget()
+        LogFoodControl()
+        LogWeightControl()
+        CaloriesLeftControl()
     }
 }

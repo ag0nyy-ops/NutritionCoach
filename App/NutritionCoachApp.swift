@@ -9,8 +9,10 @@ struct NutritionCoachApp: App {
     private let loadError: String?
 
     init() {
-        do { container = try SharedStore.makeContainer(); loadError = nil }
-        catch { container = nil; loadError = error.localizedDescription }
+        switch AppData.container {
+        case .success(let c): container = c; loadError = nil
+        case .failure(let e): container = nil; loadError = e.localizedDescription
+        }
     }
 
     var body: some Scene {
@@ -52,12 +54,15 @@ struct RootView: View {
         .sensoryFeedback(.selection, trigger: router.tab)
         .environment(router)
         .sheet(isPresented: $router.showAddFood) { AddFoodView().environment(router).tallSheet() }
+        .sheet(isPresented: $router.showAddWeight) { AddWeightSheet().shortSheet() }
+        .onReceive(NotificationCenter.default.publisher(for: PendingAction.requested)) { _ in openPending() }      // a Shortcut run while the app is open
         #if DEBUG
         .onAppear { if DebugLaunch.flag("openAddFood") { router.presentAdd() }; DebugLaunch.applyPrefs(); DemoSeed.runIfRequested(context); DemoSeed.seedFoodIfRequested(context); DemoSeed.seedExpenditureIfRequested(context); DemoSeed.seedStrategyIfRequested(context); DebugLaunch.applyGoal(context) }
         #endif
         .task(id: scenePhase) {
             if scenePhase == .background { WidgetSnapshotWriter.write(context: context) }
             if scenePhase == .active {
+                openPending()
                 #if DEBUG
                 print("accessibility: reduceMotion=\(UIAccessibility.isReduceMotionEnabled) reduceTransparency=\(UIAccessibility.isReduceTransparencyEnabled)")      // for checking the simulator settings took
                 #endif
@@ -65,6 +70,15 @@ struct RootView: View {
                 await HealthSync.run(context: context)
                 await PhaseSync.run(context: context)
             }
+        }
+    }
+
+    /// A Shortcut, control or widget button asked for a screen (see `PendingAction`): show it once.
+    private func openPending() {
+        guard let a = PendingAction.take() else { return }
+        switch a {
+        case .addFood: router.showAddWeight = false; router.presentAdd()
+        case .addWeight: router.showAddFood = false; router.showAddWeight = true
         }
     }
 }

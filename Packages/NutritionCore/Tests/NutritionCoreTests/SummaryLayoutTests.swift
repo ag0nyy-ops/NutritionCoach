@@ -46,4 +46,28 @@ final class SummaryLayoutTests: XCTestCase {
         let fixed = SummaryLayout.decode(SummaryLayout.encode(dupes))
         XCTAssertEqual(fixed.count, 1); XCTAssertEqual(fixed[0].size, .wide)
     }
+
+    func test_singleNumberCardsStartSmallAndPairUp() {
+        for k in [SummaryCardKind.caloriesLeft, .protein, .carbs, .fat, .waterCaffeine] {
+            XCTAssertEqual(SummaryCardConfig(kind: k).size, .small, "\(k)")
+            XCTAssertEqual(SummaryLayout.allowedSizes(k), [.small, .wide], "\(k)")
+        }
+        let cards = [SummaryCardConfig(kind: .caloriesLeft), .init(kind: .protein), .init(kind: .mealsToday), .init(kind: .carbs), .init(kind: .fat)]
+        XCTAssertEqual(SummaryLayout.rows(cards).map { $0.map(\.kind) }, [[.caloriesLeft, .protein], [.mealsToday], [.carbs, .fat]])
+    }
+
+    func test_mealListIsWideOnly_andOldWideCardsCanNowBeSmall() {
+        XCTAssertEqual(SummaryLayout.allowedSizes(.mealsToday), [.wide])
+        XCTAssertEqual(SummaryCardConfig(kind: .mealsToday, size: .small).size, .wide)
+        for k in [SummaryCardKind.trendWeight, .expenditure, .stepsAndEnergy] {
+            XCTAssertEqual(SummaryLayout.allowedSizes(k), [.small, .wide], "\(k)")
+            XCTAssertEqual(SummaryCardConfig(kind: k).size, .wide, "\(k)")
+            XCTAssertEqual(SummaryCardConfig(kind: k, size: .small).size, .small, "\(k)")
+        }
+    }
+
+    func test_everyKindHasCopy_andAllCardsCoversEveryKind() {
+        for k in SummaryCardKind.allCases { XCTAssertFalse(k.title.isEmpty); XCTAssertFalse(k.subtitle.isEmpty); XCTAssertFalse(k.symbol.isEmpty) }
+        XCTAssertEqual(Set(SummaryLayout.allCards().map(\.kind)), Set(SummaryCardKind.allCases))
+    }
 }

@@ -3,6 +3,10 @@ import Foundation
 /// The Summary screen as data: which cards, in what order, at what size. Persisted as JSON; the packing into rows is pure so it can be tested.
 public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
     case rings, activityRings, trendWeight, expenditure, bodyFat, leanMass, stepsAndEnergy, weightAndBody
+    /// Single numbers that pair up two to a row: calories left today, one macro each, water and caffeine from Health.
+    case caloriesLeft, protein, carbs, fat, waterCaffeine
+    /// Today's meals with their calories, each with its own add button.
+    case mealsToday
 
     public var title: String {
         switch self {
@@ -14,6 +18,12 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .leanMass: "Lean Mass"
         case .stepsAndEnergy: "Steps & Active Energy"
         case .weightAndBody: "Weight & Body"
+        case .caloriesLeft: "Calories Left"
+        case .protein: "Protein"
+        case .carbs: "Carbs"
+        case .fat: "Fat"
+        case .waterCaffeine: "Water & Caffeine"
+        case .mealsToday: "Meals Today"
         }
     }
     public var subtitle: String {
@@ -26,6 +36,12 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .leanMass: "Lean mass trend"
         case .stepsAndEnergy: "Steps and active energy from Health"
         case .weightAndBody: "Trend weight, body fat and lean mass together"
+        case .caloriesLeft: "What's left of today's calorie target"
+        case .protein: "Protein eaten against your target"
+        case .carbs: "Carbs eaten against your target"
+        case .fat: "Fat eaten against your target"
+        case .waterCaffeine: "Today's water and caffeine from Health"
+        case .mealsToday: "Calories per meal, with quick add buttons"
         }
     }
     public var symbol: String {
@@ -38,6 +54,12 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .leanMass: "figure.strengthtraining.traditional"
         case .stepsAndEnergy: "figure.walk"
         case .weightAndBody: "square.grid.2x2.fill"
+        case .caloriesLeft: "flame.fill"
+        case .protein: "fish.fill"
+        case .carbs: "leaf.fill"
+        case .fat: "drop.fill"
+        case .waterCaffeine: "waterbottle.fill"
+        case .mealsToday: "fork.knife"
         }
     }
 }
@@ -63,17 +85,31 @@ public struct SummaryCardConfig: Codable, Equatable, Identifiable, Sendable {
 }
 
 public enum SummaryLayout {
-    /// Body fat and lean mass can be small or wide; the combined card is large; everything else is one wide card.
+    /// The rings, the activity rings and the meal list need the full width; the combined card is large; every other card can be a half-width
+    /// tile or a full-width card.
     public static func allowedSizes(_ k: SummaryCardKind) -> [SummaryCardSize] {
-        switch k { case .bodyFat, .leanMass: [.small, .wide]; case .weightAndBody: [.large]; default: [.wide] }
+        switch k {
+        case .rings, .activityRings, .mealsToday: [.wide]
+        case .weightAndBody: [.large]
+        case .trendWeight, .expenditure, .stepsAndEnergy, .bodyFat, .leanMass, .caloriesLeft, .protein, .carbs, .fat, .waterCaffeine: [.small, .wide]
+        }
     }
-    public static func defaultSize(_ k: SummaryCardKind) -> SummaryCardSize { k == .weightAndBody ? .large : (k == .bodyFat || k == .leanMass ? .small : .wide) }
+    /// The single-number cards start small so they pair up; the cards that were always wide stay wide by default.
+    public static func defaultSize(_ k: SummaryCardKind) -> SummaryCardSize {
+        switch k {
+        case .weightAndBody: .large
+        case .bodyFat, .leanMass, .caloriesLeft, .protein, .carbs, .fat, .waterCaffeine: .small
+        default: .wide
+        }
+    }
 
     /// What a new install shows: the ring card, trend weight and expenditure.
     public static func defaultCards() -> [SummaryCardConfig] { [.init(kind: .rings), .init(kind: .trendWeight), .init(kind: .expenditure)] }
     /// Everything, for tests and screenshots (`-summaryLayoutAll`).
     public static func allCards() -> [SummaryCardConfig] {
-        [.init(kind: .rings), .init(kind: .activityRings), .init(kind: .trendWeight), .init(kind: .bodyFat), .init(kind: .leanMass), .init(kind: .expenditure), .init(kind: .stepsAndEnergy), .init(kind: .weightAndBody)]
+        [.init(kind: .rings), .init(kind: .caloriesLeft), .init(kind: .protein), .init(kind: .mealsToday), .init(kind: .activityRings), .init(kind: .trendWeight),
+         .init(kind: .bodyFat), .init(kind: .leanMass), .init(kind: .expenditure), .init(kind: .stepsAndEnergy), .init(kind: .waterCaffeine),
+         .init(kind: .carbs), .init(kind: .fat), .init(kind: .weightAndBody)]
     }
 
     /// Cards the Add Card sheet can offer: every kind not already on the screen.

@@ -185,6 +185,8 @@ extension LogEntry {
     var addedCount = 0
     /// Add Food is a sheet opened from the + buttons on Food Log and Summary.
     var showAddFood = false
+    /// Log Weight opened from a Shortcut, control or widget button.
+    var showAddWeight = false
 
     func presentAdd(meal: Meal? = nil) {
         addMeal = meal ?? FoodRepository.defaultMeal()

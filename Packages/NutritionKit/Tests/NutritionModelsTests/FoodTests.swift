@@ -309,6 +309,27 @@ final class HealthMappingTests: XCTestCase {
         XCTAssertTrue(samples.allSatisfy { ($0.metadata?[HealthNutrition.syncEntryKey] as? String) == id.uuidString })
     }
 
+    func test_addedSugarAndNutritionTotalsReachHealth() {
+        func grams(_ e: HealthFoodEntry, _ id: String) -> Double? {
+            HealthNutrition.samples(for: e).first { $0.quantityType.identifier == "HKQuantityTypeIdentifier" + id }?
+                .quantity.doubleValue(for: .gram())
+        }
+        // A label that lists only added sugars still writes sugar (Health has no added-sugar type).
+        let soda = HealthFoodEntry(id: UUID(), name: "Soda", date: .now, nutrition: Nutrition(kcal: 150, protein: 0, carbs: 39, fat: 0),
+                                   panel: [Nutrient.addedSugar.rawValue: 39])
+        XCTAssertEqual(grams(soda, "DietarySugar") ?? 0, 39, accuracy: 0.001)
+        // Total sugars win over added sugars when both are listed.
+        let yogurt = HealthFoodEntry(id: UUID(), name: "Yogurt", date: .now, nutrition: Nutrition(kcal: 150, protein: 6, carbs: 20, fat: 4),
+                                     panel: [Nutrient.sugar.rawValue: 18, Nutrient.addedSugar.rawValue: 10])
+        XCTAssertEqual(grams(yogurt, "DietarySugar") ?? 0, 18, accuracy: 0.001)
+        // Totals kept only on the nutrition (older custom foods, Quick Add) are written too.
+        var n = Nutrition(kcal: 200, protein: 3, carbs: 30, fat: 8); n.sugar = 22; n.fiber = 2; n.sodiumMg = 140
+        let bar = HealthFoodEntry(id: UUID(), name: "Bar", date: .now, nutrition: n, panel: [:])
+        XCTAssertEqual(grams(bar, "DietarySugar") ?? 0, 22, accuracy: 0.001)
+        XCTAssertEqual(grams(bar, "DietaryFiber") ?? 0, 2, accuracy: 0.001)
+        XCTAssertEqual(grams(bar, "DietarySodium") ?? 0, 0.14, accuracy: 0.0001)
+    }
+
     func test_foodWaterIsWrittenInMillilitres() {
         let n = Nutrition(kcal: 95, protein: 0.5, carbs: 25, fat: 0.3)
         let water = HealthNutrition.estimatedWaterML(grams: 182, nutrition: n)      // one apple: about 156 g of water measured

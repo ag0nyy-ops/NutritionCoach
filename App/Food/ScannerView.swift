@@ -322,7 +322,7 @@ struct ScannerView: View {
     var body: some View {
         ZStack {
             Color.black.ignoresSafeArea()
-            if cameraOK { LiveCamera(source: source, model: model, onBarcode: found).ignoresSafeArea() } else { noCamera }
+            if cameraOK { LiveCamera(source: source, model: model, onBarcode: found).ignoresSafeArea().accessibilityIgnoresInvertColors() } else { noCamera }
             if cameraOK { viewfinder }
             VStack(spacing: 10) {
                 topBar
@@ -463,8 +463,8 @@ struct ScannerView: View {
                     }
                     Spacer(minLength: 8)
                     HStack(alignment: .firstTextBaseline, spacing: 2) {
-                        Text(NumFmt.int(f.perServing.kcal)).font(.system(.title, weight: .semibold))
-                        Text("kcal").font(.footnote).foregroundStyle(.secondary)
+                        Text(NumFmt.int(f.perServing.kcal)).font(.system(.title, weight: .semibold)).lineLimit(1).minimumScaleFactor(0.6)
+                        Text("kcal").font(.footnote).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                     }
                 }
                 HStack(spacing: 10) {

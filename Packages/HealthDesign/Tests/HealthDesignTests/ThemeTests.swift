@@ -15,6 +15,16 @@ final class ThemeTests: XCTestCase {
         }
     }
 
+    /// Increase Contrast makes every metric colour stand out more against its background than the standard value does.
+    func test_increaseContrastRaisesContrast() {
+        for (name, pair) in Theme.Swatch.all {
+            XCTAssertGreaterThan(pair.resolved(dark: false, highContrast: true).contrast(with: .white), pair.light.contrast(with: .white), "\(name) light")
+            XCTAssertGreaterThan(pair.resolved(dark: true, highContrast: true).contrast(with: .darkCard), pair.dark.contrast(with: .darkCard), "\(name) dark")
+            XCTAssertEqual(pair.resolved(dark: false), pair.light)
+            XCTAssertEqual(pair.resolved(dark: true), pair.dark)
+        }
+    }
+
     /// Accents are used as tints in both modes and under white labels.
     func test_accentsWorkAsTintAndUnderWhiteLabels() {
         for a in HealthAccent.all {

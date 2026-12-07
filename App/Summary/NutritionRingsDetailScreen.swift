@@ -100,7 +100,7 @@ struct NutritionRingsDetailScreen: View {
             Text(caption).font(.footnote.weight(.semibold)).foregroundStyle(.secondary)
             HStack(alignment: .firstTextBaseline, spacing: 4) {
                 Text(NumFmt.grouped(value)).metricValue(Theme.Typography.metricHero)
-                Text(metric.unit).font(.system(.title3, design: .rounded, weight: .semibold)).foregroundStyle(.secondary)
+                Text(metric.unit).font(.system(.title3, design: .rounded, weight: .semibold)).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
             }
             Text(date).font(.subheadline).foregroundStyle(.secondary)
         }

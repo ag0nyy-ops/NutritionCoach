@@ -113,22 +113,31 @@ private struct DayLog: View {
 
     // MARK: summary
 
-    /// What's left (four equal columns, or 2 x 2 at large text) in a row of its own.
+    /// What's left in a row of its own: four columns when every number fits at full size, else 2 x 2, else one per line
+    /// (bigger text, Bold Text and Display Zoom all push it down a step instead of shrinking the numbers).
     private var statsRow: some View {
         let eaten = entries.totals
         let target = targets.current(on: day)
+        let stats = [
+            stat(.calories, left: target.map { $0.kcal - eaten.kcal }, eaten: eaten.kcal, target: target?.kcal, unit: "", label: "kcal"),
+            stat(.protein, left: target.map { $0.protein - eaten.protein }, eaten: eaten.protein, target: target?.protein, unit: "g", label: "protein"),
+            stat(.carbs, left: target.map { $0.carbs - eaten.carbs }, eaten: eaten.carbs, target: target?.carbs, unit: "g", label: "carbs"),
+            stat(.fat, left: target.map { $0.fat - eaten.fat }, eaten: eaten.fat, target: target?.fat, unit: "g", label: "fat"),
+        ]
         return VStack(alignment: .leading, spacing: 10) {
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8, alignment: .leading), count: typeSize >= .xLarge ? 2 : 4), alignment: .leading, spacing: 10) {
-                stat(.calories, left: target.map { $0.kcal - eaten.kcal }, eaten: eaten.kcal, target: target?.kcal, unit: "", label: "kcal")
-                stat(.protein, left: target.map { $0.protein - eaten.protein }, eaten: eaten.protein, target: target?.protein, unit: "g", label: "protein")
-                stat(.carbs, left: target.map { $0.carbs - eaten.carbs }, eaten: eaten.carbs, target: target?.carbs, unit: "g", label: "carbs")
-                stat(.fat, left: target.map { $0.fat - eaten.fat }, eaten: eaten.fat, target: target?.fat, unit: "g", label: "fat")
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .top, spacing: 12) { ForEach(0..<4, id: \.self) { stats[$0] } }
+                Grid(alignment: .leading, horizontalSpacing: 16, verticalSpacing: 12) {
+                    GridRow { stats[0]; stats[1] }
+                    GridRow { stats[2]; stats[3] }
+                }
+                VStack(alignment: .leading, spacing: 12) { ForEach(0..<4, id: \.self) { stats[$0] } }
             }
             if target == nil {
                 Text("Set up your plan to see what's left.").font(.footnote).foregroundStyle(.secondary)
             }
         }
-        .padding(.vertical, 4)
+        .padding(.vertical, 8)
         .accessibilityElement(children: .combine)
     }
 
@@ -151,16 +160,17 @@ private struct DayLog: View {
             // one Text so VoiceOver reads "40g" as one value; the unit is drawn smaller, like Health
             Text(unit.isEmpty ? "\(Text(NumFmt.grouped(abs(v))))" : "\(Text(NumFmt.int(abs(v))))\(Text(unit).font(Theme.Typography.unit))")
                 .font(Theme.Typography.metric).monospacedDigit()
-                .foregroundStyle(over ? Color.caloriesOver : m.color).lineLimit(1).minimumScaleFactor(0.6).rolling(v)
+                .foregroundStyle(over ? Color.caloriesOver : m.color).lineLimit(1).minimumScaleFactor(0.8).rolling(v)
             Text(left == nil ? label : "\(label) \(over ? "over" : "left")")
-                .font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7)
+                .font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
             if let target, target > 0 {
                 ProgressView(value: min(1, max(0, eaten / target)))
                     .tint(over ? Color.caloriesOver : m.color)
+                    .frame(minWidth: 0, idealWidth: 0, maxWidth: .infinity)          // no width of its own, so only the text decides how many columns fit
                     .accessibilityHidden(true)          // the number above already says how much is left
             }
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
     }
 
     // MARK: meals

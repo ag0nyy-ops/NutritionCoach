@@ -250,13 +250,9 @@ struct SummaryView: View {
                     Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary)
                 }
                 if let latest = series.latest {
-                    HStack(alignment: .bottom) {
-                        VStack(alignment: .leading, spacing: 2) {
-                            BigValue(value: Fmt.weight(latest.trendKg, prefs.unit), unit: prefs.unit.rawValue, size: 36)
-                            Text(rateText(series, prefs.unit)).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
-                        }
-                        Spacer()
-                        Sparkline(points: Array(series.all.suffix(15))).frame(width: 110, height: 44)
+                    valueAndSparkline(series) {
+                        BigValue(value: Fmt.weight(latest.trendKg, prefs.unit), unit: prefs.unit.rawValue, size: 36)
+                        Text(rateText(series, prefs.unit)).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
                     }
                 } else { Text("Log your first weigh-in to start your trend.").font(.footnote).foregroundStyle(.secondary) }
                 HStack(spacing: 12) { combinedStat(.bodyFat); combinedStat(.leanMass) }
@@ -287,13 +283,9 @@ struct SummaryView: View {
             NavigationLink(value: SummaryRoute.weight) {
                 SummaryCard(title: "Trend Weight", symbol: "scalemass.fill", tint: .purple,
                             trailing: weights.last?.date.formatted(date: .omitted, time: .shortened)) {
-                    HStack(alignment: .bottom) {
-                        VStack(alignment: .leading, spacing: 2) {
-                            BigValue(value: Fmt.weight(latest.trendKg, unit), unit: unit.rawValue, size: 38)
-                            Text(rateText(series, unit)).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
-                        }
-                        Spacer()
-                        Sparkline(points: Array(series.all.suffix(15))).frame(width: 110, height: 44)
+                    valueAndSparkline(series) {
+                        BigValue(value: Fmt.weight(latest.trendKg, unit), unit: unit.rawValue, size: 38)
+                        Text(rateText(series, unit)).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
                     }
                 }
             }.matchedTransitionSource(id: SummaryRoute.weight, in: zoom)
@@ -303,6 +295,17 @@ struct SummaryView: View {
                     Text("Log your first weigh-in to start your trend.").font(.footnote).foregroundStyle(.secondary)
                 }
             }
+        }
+    }
+
+    /// The weight and its rate with the sparkline beside them, or the sparkline full width underneath when the weight and the rate wouldn't fit
+    /// beside it at full size (bigger text, Bold Text, Display Zoom).
+    private func valueAndSparkline<V: View>(_ series: MetricSeries, @ViewBuilder value: () -> V) -> some View {
+        let value = VStack(alignment: .leading, spacing: 2) { value() }
+        let spark = Sparkline(points: Array(series.all.suffix(15)))
+        return ViewThatFits(in: .horizontal) {
+            HStack(alignment: .bottom, spacing: 12) { value.fixedSize(horizontal: true, vertical: false); Spacer(minLength: 0); spark.frame(width: 110, height: 44) }
+            VStack(alignment: .leading, spacing: 10) { value; spark.frame(height: 44).frame(maxWidth: .infinity) }
         }
     }
 
@@ -351,11 +354,16 @@ struct SummaryView: View {
         if healthOn, let a = activity, !a.isEmpty {
             NavigationLink(value: SummaryRoute.activity) {
                 SummaryCard(title: "Steps & Active Energy", symbol: "figure.walk", tint: Theme.Palette.activity, trailing: "Today") {
-                    HStack(alignment: .firstTextBaseline, spacing: 24) {
-                        BigValue(value: NumFmt.grouped(a.steps), unit: "steps", size: 30)
-                        BigValue(value: NumFmt.grouped(a.activeKcal), unit: "kcal", size: 30)
+                    ViewThatFits(in: .horizontal) {
+                        HStack(alignment: .firstTextBaseline, spacing: 24) {
+                            BigValue(value: NumFmt.grouped(a.steps), unit: "steps", size: 30).fixedSize()
+                            BigValue(value: NumFmt.grouped(a.activeKcal), unit: "kcal", size: 30).fixedSize()
+                        }
+                        VStack(alignment: .leading, spacing: 6) {
+                            BigValue(value: NumFmt.grouped(a.steps), unit: "steps", size: 30)
+                            BigValue(value: NumFmt.grouped(a.activeKcal), unit: "kcal", size: 30)
+                        }
                     }
-                    .lineLimit(1)
                 }
             }.matchedTransitionSource(id: SummaryRoute.activity, in: zoom)
         }

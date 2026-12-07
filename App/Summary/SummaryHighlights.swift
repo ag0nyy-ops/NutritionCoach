@@ -78,7 +78,7 @@ struct SummaryHighlights: View {
         VStack(alignment: .leading, spacing: 4) {
             HStack(alignment: .firstTextBaseline, spacing: 3) {
                 Text(NumFmt.grouped(value)).metricValue(Theme.Typography.metricSmall)
-                Text("kcal/day").font(Theme.Typography.unit).foregroundStyle(.secondary)
+                Text("kcal/day").font(Theme.Typography.unit).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
             }
             GeometryReader { geo in
                 Capsule().fill(tint).frame(width: top > 0 ? max(10, geo.size.width * value / top) : 0)

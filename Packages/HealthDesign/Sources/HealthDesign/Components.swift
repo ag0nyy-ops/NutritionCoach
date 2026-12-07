@@ -18,8 +18,10 @@ extension View {
     }
 
     /// A number: rounded type, monospaced digits, digits roll when the value changes.
+    /// Never wraps: at large text sizes it shrinks a little instead of splitting across lines.
     public func metricValue(_ font: Font = Theme.Typography.metric) -> some View {
         self.font(font).monospacedDigit().contentTransition(.numericText())
+            .lineLimit(1).minimumScaleFactor(0.6)
     }
 
     /// The success haptic for "something was logged or saved".

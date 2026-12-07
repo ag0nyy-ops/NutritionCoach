@@ -5,6 +5,8 @@ import HealthDesign
 /// The full nutrition panel, like Apple's nutrition view: macros, then carbohydrates, fats, minerals, vitamins and other,
 /// each with % daily value bars. A nutrient the food doesn't list says "not listed", never 0.
 struct NutrientPanelView: View {
+    /// The %DV column grows with the text so "100%" never clips at bigger sizes.
+    @ScaledMetric(relativeTo: .body) private var pctWidth: CGFloat = 48
     let macros: Nutrition
     let amounts: NutrientAmounts
     /// Nutrients that only some of the summed foods list (the total is then a lower bound).
@@ -68,7 +70,7 @@ struct NutrientPanelView: View {
                     Spacer()
                     if let v {
                         Text(format(v, n) + (partial.contains(n.rawValue) ? "+" : "")).foregroundStyle(.primary).monospacedDigit()
-                        if let pct { Text("\(Int(pct.rounded()))%").foregroundStyle(.secondary).monospacedDigit().frame(width: 48, alignment: .trailing) }
+                        if let pct { Text("\(Int(pct.rounded()))%").foregroundStyle(.secondary).monospacedDigit().frame(minWidth: pctWidth, alignment: .trailing).fixedSize() }
                     } else {
                         Text("not listed").foregroundStyle(.tertiary).italic()
                     }

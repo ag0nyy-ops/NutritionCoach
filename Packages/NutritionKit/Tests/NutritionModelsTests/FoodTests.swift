@@ -305,5 +305,57 @@ final class HealthMappingTests: XCTestCase {
         XCTAssertTrue(ids.contains("HKQuantityTypeIdentifierDietaryEnergyConsumed")); XCTAssertTrue(ids.contains("HKQuantityTypeIdentifierDietarySodium"))
         XCTAssertFalse(ids.contains("HKQuantityTypeIdentifierDietaryZinc"), "a 0 isn't written")
         XCTAssertEqual(samples.count, 5)    // energy, protein, carbs, fat, sodium (trans fat has no Health type)
+        XCTAssertTrue(samples.allSatisfy { ($0.metadata?[HealthNutrition.syncAppKey] as? String) == "nutrition" })
+        XCTAssertTrue(samples.allSatisfy { ($0.metadata?[HealthNutrition.syncEntryKey] as? String) == id.uuidString })
+    }
+
+    func test_addedSugarAndNutritionTotalsReachHealth() {
+        func grams(_ e: HealthFoodEntry, _ id: String) -> Double? {
+            HealthNutrition.samples(for: e).first { $0.quantityType.identifier == "HKQuantityTypeIdentifier" + id }?
+                .quantity.doubleValue(for: .gram())
+        }
+        // A label that lists only added sugars still writes sugar (Health has no added-sugar type).
+        let soda = HealthFoodEntry(id: UUID(), name: "Soda", date: .now, nutrition: Nutrition(kcal: 150, protein: 0, carbs: 39, fat: 0),
+                                   panel: [Nutrient.addedSugar.rawValue: 39])
+        XCTAssertEqual(grams(soda, "DietarySugar") ?? 0, 39, accuracy: 0.001)
+        // Total sugars win over added sugars when both are listed.
+        let yogurt = HealthFoodEntry(id: UUID(), name: "Yogurt", date: .now, nutrition: Nutrition(kcal: 150, protein: 6, carbs: 20, fat: 4),
+                                     panel: [Nutrient.sugar.rawValue: 18, Nutrient.addedSugar.rawValue: 10])
+        XCTAssertEqual(grams(yogurt, "DietarySugar") ?? 0, 18, accuracy: 0.001)
+        // Totals kept only on the nutrition (older custom foods, Quick Add) are written too.
+        var n = Nutrition(kcal: 200, protein: 3, carbs: 30, fat: 8); n.sugar = 22; n.fiber = 2; n.sodiumMg = 140
+        let bar = HealthFoodEntry(id: UUID(), name: "Bar", date: .now, nutrition: n, panel: [:])
+        XCTAssertEqual(grams(bar, "DietarySugar") ?? 0, 22, accuracy: 0.001)
+        XCTAssertEqual(grams(bar, "DietaryFiber") ?? 0, 2, accuracy: 0.001)
+        XCTAssertEqual(grams(bar, "DietarySodium") ?? 0, 0.14, accuracy: 0.0001)
+    }
+
+    func test_foodWaterIsWrittenInMillilitres() {
+        let n = Nutrition(kcal: 95, protein: 0.5, carbs: 25, fat: 0.3)
+        let water = HealthNutrition.estimatedWaterML(grams: 182, nutrition: n)      // one apple: about 156 g of water measured
+        XCTAssertEqual(water, 182 * 0.985 - 25.8, accuracy: 0.001)
+        XCTAssertEqual(HealthNutrition.estimatedWaterML(grams: 0, nutrition: n), 0)
+        XCTAssertEqual(HealthNutrition.estimatedWaterML(grams: 30, nutrition: Nutrition(kcal: 160, protein: 2, carbs: 15, fat: 10)), 2.55, accuracy: 0.001)
+        let e = HealthFoodEntry(id: UUID(), name: "Apple", date: .now, nutrition: n, panel: [:], waterML: water)
+        let w = HealthNutrition.samples(for: e).first { $0.quantityType.identifier == "HKQuantityTypeIdentifierDietaryWater" }
+        XCTAssertEqual(w?.quantity.doubleValue(for: .literUnit(with: .milli)) ?? 0, water, accuracy: 0.001)
+    }
+
+    func test_linkedAppDrinksGroupByIdAndCountWithoutCalories() throws {
+        let t = Date(timeIntervalSince1970: 1_800_000_000)
+        func s(_ id: String, _ v: Double, entry: String, food: String? = "Diet cola") -> HealthNutrition.RawSample {
+            .init(start: t, bundle: "com.jay.Liquid", source: "Liquid", typeID: id, value: v, foodType: food, entryID: entry)
+        }
+        let raw = [s("HKQuantityTypeIdentifierDietaryCaffeine", 46, entry: "A"), s("HKQuantityTypeIdentifierDietarySodium", 40, entry: "A"),
+                   s("HKQuantityTypeIdentifierDietaryWater", 352, entry: "A"),
+                   s("HKQuantityTypeIdentifierDietaryWater", 500, entry: "B", food: "Water")]                // same moment, another pour
+        let groups = HealthNutrition.group(raw)
+        XCTAssertEqual(groups.count, 2)
+        let cola = try XCTUnwrap(HealthNutrition.entry(from: groups["com.jay.Liquid|id:A"]!))
+        XCTAssertEqual(cola.nutrition.kcal, 0)
+        XCTAssertEqual(cola.panel[Nutrient.caffeine.rawValue], 46)
+        XCTAssertEqual(cola.key, "com.jay.Liquid|id:A")
+        XCTAssertEqual(cola.legacyKey, "com.jay.Liquid|\(Int(t.timeIntervalSince1970))")
+        XCTAssertNil(HealthNutrition.entry(from: groups["com.jay.Liquid|id:B"]!), "plain water isn't food")
     }
 }

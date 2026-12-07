@@ -43,8 +43,8 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_CFBundleDisplayName: Nutrition
-        INFOPLIST_KEY_NSHealthShareUsageDescription: Reads your body weight from Apple Health to build your weight trend.
-        INFOPLIST_KEY_NSHealthUpdateUsageDescription: Saves weigh-ins and nutrition you log to Apple Health.
+        INFOPLIST_KEY_NSHealthShareUsageDescription: Reads your body weight to build your weight trend, and food and drinks other apps log (like Liquid) so your totals include them.
+        INFOPLIST_KEY_NSHealthUpdateUsageDescription: Saves weigh-ins and the nutrition and water in food you log to Apple Health.
         INFOPLIST_KEY_NSCameraUsageDescription: Scans barcodes and nutrition labels so you can log food quickly.
         INFOPLIST_KEY_NSPhotoLibraryUsageDescription: Reads a photo of a nutrition label you choose.
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait

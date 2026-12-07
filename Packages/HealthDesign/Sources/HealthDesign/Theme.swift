@@ -26,7 +26,13 @@ public struct ThemeRGB: Sendable, Equatable, Hashable {
         return (max(a, b) + 0.05) / (min(a, b) + 0.05)
     }
 
+    /// This colour moved `amount` (0...1) of the way toward `other`.
+    public func mixed(with other: ThemeRGB, by amount: Double) -> ThemeRGB {
+        ThemeRGB(r + (other.r - r) * amount, g + (other.g - g) * amount, b + (other.b - b) * amount)
+    }
+
     public static let white = ThemeRGB(1, 1, 1)
+    public static let black = ThemeRGB(0, 0, 0)
     /// The system dark-mode card colour (#1C1C1E).
     public static let darkCard = ThemeRGB(28.0 / 255, 28.0 / 255, 30.0 / 255)
 }
@@ -37,6 +43,13 @@ public struct ThemePair: Sendable, Equatable, Hashable {
     public init(light: ThemeRGB, dark: ThemeRGB) { self.light = light; self.dark = dark }
     /// One value for both modes.
     public init(_ both: ThemeRGB) { light = both; dark = both }
+
+    /// The value for a mode. With Increase Contrast on, system colours get darker in light mode and brighter in dark mode, so ours follow.
+    public func resolved(dark: Bool, highContrast: Bool = false) -> ThemeRGB {
+        let c = dark ? self.dark : light
+        guard highContrast else { return c }
+        return c.mixed(with: dark ? .white : .black, by: dark ? 0.2 : 0.25)
+    }
 }
 
 extension Color {
@@ -47,7 +60,7 @@ extension Color {
     public init(_ pair: ThemePair) {
         #if canImport(UIKit)
         self.init(uiColor: UIColor { traits in
-            let c = traits.userInterfaceStyle == .dark ? pair.dark : pair.light
+            let c = pair.resolved(dark: traits.userInterfaceStyle == .dark, highContrast: traits.accessibilityContrast == .high)
             return UIColor(red: c.r, green: c.g, blue: c.b, alpha: 1)
         })
         #elseif canImport(AppKit)

@@ -31,7 +31,7 @@ struct RateHeadline: View {
         HStack(alignment: .firstTextBaseline) {
             // one Text, so it reads "−1.0 lb/wk" as a whole
             Text("\(Text(number).font(Theme.Typography.metricLarge)) \(Text("\(unit.rawValue)/wk").font(Theme.Typography.unit).foregroundStyle(.secondary))")
-                .monospacedDigit().contentTransition(.numericText())
+                .monospacedDigit().contentTransition(.numericText()).lineLimit(1).minimumScaleFactor(0.6)
             Spacer(minLength: 8)
             Text(word).font(Theme.Typography.category).foregroundStyle(word == "Aggressive" ? Color.orange : Color.secondary)
         }
@@ -59,7 +59,7 @@ struct PlanResult: View {
                 Label("Daily Calories", systemImage: "flame.fill").font(Theme.Typography.category).foregroundStyle(Color.calories)
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
                     Text(NumFmt.grouped(kcal)).metricValue(Theme.Typography.metricLarge)
-                    Text("kcal").font(Theme.Typography.unit).foregroundStyle(.secondary)
+                    Text("kcal").font(Theme.Typography.unit).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                 }
             }
             HStack(alignment: .top) {

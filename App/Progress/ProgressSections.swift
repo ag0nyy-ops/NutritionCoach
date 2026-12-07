@@ -37,8 +37,8 @@ struct InsightsCard: View {
         VStack(alignment: .leading, spacing: 1) {
             Text(label).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
             HStack(alignment: .firstTextBaseline, spacing: 1) {
-                Text(value).font(Theme.Typography.metric)
-                Text(suffix).font(.footnote.weight(.semibold)).foregroundStyle(.secondary)
+                Text(value).font(Theme.Typography.metric).lineLimit(1).minimumScaleFactor(0.6)
+                Text(suffix).font(.footnote.weight(.semibold)).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
             }
             .lineLimit(1).minimumScaleFactor(0.7)
         }

@@ -358,9 +358,9 @@ struct StrategyView: View {
             VStack(alignment: .leading, spacing: 4) {
                 Label("Calories", systemImage: "flame.fill").font(Theme.Typography.category).foregroundStyle(Color.calories)
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
-                    Text(t.map { NumFmt.grouped($0.kcal) } ?? "—").font(Theme.Typography.metricHero).monospacedDigit()
+                    Text(t.map { NumFmt.grouped($0.kcal) } ?? "—").font(Theme.Typography.metricHero).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
                         .rolling(t?.kcal ?? 0)
-                    Text("kcal").font(.system(.title3, design: .rounded, weight: .semibold)).foregroundStyle(.secondary)
+                    Text("kcal").font(.system(.title3, design: .rounded, weight: .semibold)).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                 }
             }
             .padding(.vertical, 2)
@@ -439,9 +439,9 @@ struct StrategyView: View {
             let frac = span > 0 ? min(1, max(0, moved / span)) : 0
             VStack(alignment: .leading, spacing: 8) {
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
-                    Text("\(Int((frac * 100).rounded()))").font(Theme.Typography.metricLarge).monospacedDigit().contentTransition(.numericText())
+                    Text("\(Int((frac * 100).rounded()))").font(Theme.Typography.metricLarge).monospacedDigit().contentTransition(.numericText()).lineLimit(1).minimumScaleFactor(0.6)
                     Text("%").font(Theme.Typography.unit).foregroundStyle(.secondary)
-                    Text("to \(Fmt.weight(g.goalKg, unit)) \(unit.rawValue)").font(.subheadline).foregroundStyle(.secondary).padding(.leading, 4)
+                    Text("to \(Fmt.weight(g.goalKg, unit)) \(unit.rawValue)").font(.subheadline).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7).padding(.leading, 4)
                 }
                 ProgressView(value: frac).tint(Color.actionGreen).accessibilityHidden(true)          // the percentage above says the same
                 HStack {
@@ -541,8 +541,8 @@ struct StrategyView: View {
         return VStack(alignment: .leading, spacing: 2) {
             Text(p.action == .keep ? "Suggested: Keep" : "Suggested").font(.subheadline).foregroundStyle(.secondary)
             HStack(alignment: .firstTextBaseline, spacing: 4) {
-                Text(NumFmt.grouped(p.newKcal)).font(Theme.Typography.metricLarge).monospacedDigit()
-                Text("kcal").font(Theme.Typography.unit).foregroundStyle(.secondary)
+                Text(NumFmt.grouped(p.newKcal)).font(Theme.Typography.metricLarge).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                Text("kcal").font(Theme.Typography.unit).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                 if delta != 0 {
                     Text("\(delta > 0 ? "+" : "−")\(abs(delta))").font(.system(.subheadline, design: .rounded, weight: .semibold)).monospacedDigit()
                         .foregroundStyle(.secondary).padding(.leading, 4)

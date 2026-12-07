@@ -11,6 +11,8 @@ private enum AddRoute: Hashable {
 
 /// The Search tab: find a food (library + Open Food Facts + USDA), or scan / describe / quick-add one.
 struct AddFoodView: View {
+    @ScaledMetric(relativeTo: .title3) private var tileIconHeight: CGFloat = 26          // the tile icons and tiles grow with the text instead of overlapping their labels
+    @ScaledMetric(relativeTo: .caption2) private var tileWidth: CGFloat = 84
     @Environment(AppRouter.self) private var router
     @Environment(\.modelContext) private var context
     @Environment(\.dynamicTypeSize) private var typeSize
@@ -148,11 +150,11 @@ struct AddFoodView: View {
     private func addWith(_ title: String, _ symbol: String, spoken: String, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             VStack(spacing: 4) {
-                Image(systemName: symbol).font(.title3).symbolRenderingMode(.monochrome).foregroundStyle(.primary).frame(height: 26)
+                Image(systemName: symbol).font(.title3).symbolRenderingMode(.monochrome).foregroundStyle(.primary).frame(height: tileIconHeight)
                 Text(title).font(.caption2).foregroundStyle(.primary).lineLimit(1)
             }
             .frame(maxWidth: .infinity, minHeight: 62)
-            .frame(width: typeSize >= .xLarge ? 84 : nil)
+            .frame(width: typeSize >= .xLarge ? min(tileWidth, 150) : nil)
         }
         .buttonStyle(.plain).background(Color(.tertiarySystemFill), in: .rect(cornerRadius: Theme.Radius.control))        // plain, so the label gets the whole tile width
         .accessibilityLabel(spoken)

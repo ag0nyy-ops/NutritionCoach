@@ -30,6 +30,7 @@ struct FoodDetailTarget: Identifiable, Hashable {
 }
 
 struct FoodDetailView: View {
+    @ScaledMetric(relativeTo: .body) private var amountFieldMax: CGFloat = 96          // the amount field grows with the text
     let target: FoodDetailTarget
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
@@ -116,8 +117,8 @@ struct FoodDetailView: View {
                         Text(food.isWeightless ? "\(food.brand.isEmpty ? food.source.longLabel : food.brand) · \(serving.amountText(amount))" : "\(food.source.longLabel) · \(NumFmt.int(grams)) g\(prepWord)")
                             .font(.subheadline).foregroundStyle(.secondary)
                         HStack(alignment: .firstTextBaseline, spacing: 4) {
-                            Text(NumFmt.int(n.kcal)).font(Theme.Typography.metricHero).monospacedDigit()
-                            Text("kcal").font(Theme.Typography.metricMedium).foregroundStyle(.secondary)
+                            Text(NumFmt.int(n.kcal)).font(Theme.Typography.metricHero).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                            Text("kcal").font(Theme.Typography.metricMedium).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                         }
                         HStack(spacing: 8) { macro("Protein", n.protein, .protein); macro("Carbs", n.carbs, .carbs); macro("Fat", n.fat, .fat) }
                     }
@@ -200,7 +201,7 @@ struct FoodDetailView: View {
                 LabeledContent("Amount") {
                     HStack(spacing: 6) {
                         TextField("0", text: $amountText).keyboardType(.decimalPad).multilineTextAlignment(.trailing).focused($amountFocused).monospacedDigit()
-                            .frame(minWidth: 56, maxWidth: 96).padding(.horizontal, 10).padding(.vertical, 6)
+                            .frame(minWidth: 56, maxWidth: amountFieldMax).padding(.horizontal, 10).padding(.vertical, 6)
                             .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: Theme.Radius.chip))        // reads as an input, not a label
                         Text(unitWord).foregroundStyle(.secondary).lineLimit(1).accessibilityIdentifier("amountUnit")
                     }

@@ -5,6 +5,7 @@ import NutritionModels
 import HealthDesign
 
 struct SettingsView: View {
+    @ScaledMetric(relativeTo: .body) private var goalFieldWidth: CGFloat = 90          // grows with the text so the weight isn't cut off
     @Environment(\.dismiss) private var dismiss
     @Environment(\.modelContext) private var context
     @Query(sort: \WeightEntry.date) private var weights: [WeightEntry]
@@ -111,7 +112,7 @@ struct SettingsView: View {
                     Text("Goal weight")
                     Spacer()
                     TextField("0.0", text: $goalText).keyboardType(.decimalPad).multilineTextAlignment(.trailing)
-                        .focused($goalFocused).frame(width: 90).onSubmit(commitGoal)
+                        .focused($goalFocused).frame(width: goalFieldWidth).onSubmit(commitGoal)
                     Text(prefs.unit.rawValue).foregroundStyle(.secondary)
                 }
             }

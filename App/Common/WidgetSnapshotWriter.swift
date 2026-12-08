@@ -37,6 +37,7 @@ import NutritionModels
         s.leanKg = lean.last; s.leanChange90dKg = lean.change; s.leanSeries = lean.series
 
         WidgetSnapshotStore.save(s)
+        PhoneWatchLink.shared.send(s)
         for kind in WidgetKinds.all { WidgetCenter.shared.reloadTimelines(ofKind: kind) }
         for kind in ControlKinds.withValues { ControlCenter.shared.reloadControls(ofKind: kind) }
     }

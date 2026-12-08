@@ -75,7 +75,9 @@ extension WidgetSnapshot {
 }
 
 public enum WidgetSnapshotStore {
-    private static var url: URL? { FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: SharedStore.appGroup)?.appendingPathComponent("widget-snapshot.json") }
+    /// Same name on the phone and the watch; each device has its own container.
+    public static let appGroup = "group.com.jay.NutritionCoach"
+    private static var url: URL? { FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: appGroup)?.appendingPathComponent("widget-snapshot.json") }
 
     public static func load() -> WidgetSnapshot? {
         guard let url, let data = try? Data(contentsOf: url) else { return nil }
@@ -85,6 +87,6 @@ public enum WidgetSnapshotStore {
         guard let url, let data = encode(s) else { return }
         try? data.write(to: url, options: .atomic)
     }
-    static func encode(_ s: WidgetSnapshot) -> Data? { let e = JSONEncoder(); e.dateEncodingStrategy = .secondsSince1970; return try? e.encode(s) }
-    static func decode(_ d: Data) -> WidgetSnapshot? { let x = JSONDecoder(); x.dateDecodingStrategy = .secondsSince1970; return try? x.decode(WidgetSnapshot.self, from: d) }
+    public static func encode(_ s: WidgetSnapshot) -> Data? { let e = JSONEncoder(); e.dateEncodingStrategy = .secondsSince1970; return try? e.encode(s) }
+    public static func decode(_ d: Data) -> WidgetSnapshot? { let x = JSONDecoder(); x.dateDecodingStrategy = .secondsSince1970; return try? x.decode(WidgetSnapshot.self, from: d) }
 }

@@ -5,6 +5,7 @@ import HealthDesign
 
 @main
 struct NutritionCoachApp: App {
+    private let watchLink: Void = PhoneWatchLink.shared.activate()
     private let container: ModelContainer?
     private let loadError: String?
 

@@ -48,6 +48,7 @@ struct SettingsView: View {
                     NavigationLink { Form { goalSection }.keyboardDone().navigationTitle("Goal").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Goal Type", "flag", .orange) }
                     NavigationLink { Form { energyProfileSection }.keyboardDone().navigationTitle("Energy Profile").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Energy Profile", "person.text.rectangle", .blue) }
                     NavigationLink { Form { targetsSection }.keyboardDone().navigationTitle("Daily Targets").navigationBarTitleDisplayMode(.inline).onAppear(perform: loadTargets) } label: { settingsLabel("Daily Targets", "chart.pie", .pink) }
+                    NavigationLink { NutrientTargetsEditor() } label: { settingsLabel("Nutrient Targets", "chart.bar.fill", .teal) }
                 }
                 Section("Units") {
                     Picker(selection: prefs.$unit) {

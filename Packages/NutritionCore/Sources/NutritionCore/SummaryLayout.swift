@@ -7,6 +7,13 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
     case caloriesLeft, protein, carbs, fat, waterCaffeine
     /// Today's meals with their calories, each with its own add button.
     case mealsToday
+    /// Today's nutrients against their targets, one card per group, furthest under target first.
+    case electrolytes, keyMinerals, vitamins
+
+    /// The nutrient group a nutrient card shows.
+    public var nutrientGroup: NutrientBoardGroup? {
+        switch self { case .electrolytes: .electrolytes; case .keyMinerals: .keyMinerals; case .vitamins: .vitamins; default: nil }
+    }
 
     public var title: String {
         switch self {
@@ -24,6 +31,9 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .fat: "Fat"
         case .waterCaffeine: "Water & Caffeine"
         case .mealsToday: "Meals Today"
+        case .electrolytes: "Electrolytes"
+        case .keyMinerals: "Key Minerals"
+        case .vitamins: "Vitamins"
         }
     }
     public var subtitle: String {
@@ -42,6 +52,9 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .fat: "Fat eaten against your target"
         case .waterCaffeine: "Today's water and caffeine from Health"
         case .mealsToday: "Calories per meal, with quick add buttons"
+        case .electrolytes: "Sodium, potassium, magnesium and more against your targets"
+        case .keyMinerals: "Iron, zinc, copper, manganese, selenium and iodine"
+        case .vitamins: "A, C, D, E, K and the B vitamins against your targets"
         }
     }
     public var symbol: String {
@@ -60,6 +73,9 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .fat: "drop.fill"
         case .waterCaffeine: "waterbottle.fill"
         case .mealsToday: "fork.knife"
+        case .electrolytes: "bolt.heart.fill"
+        case .keyMinerals: "diamond.fill"
+        case .vitamins: "pills.fill"
         }
     }
 }
@@ -85,11 +101,11 @@ public struct SummaryCardConfig: Codable, Equatable, Identifiable, Sendable {
 }
 
 public enum SummaryLayout {
-    /// The rings, the activity rings and the meal list need the full width; the combined card is large; every other card can be a half-width
+    /// The rings, the activity rings, the meal list and the nutrient cards (one row per nutrient) need the full width; the combined card is large; every other card can be a half-width
     /// tile or a full-width card.
     public static func allowedSizes(_ k: SummaryCardKind) -> [SummaryCardSize] {
         switch k {
-        case .rings, .activityRings, .mealsToday: [.wide]
+        case .rings, .activityRings, .mealsToday, .electrolytes, .keyMinerals, .vitamins: [.wide]
         case .weightAndBody: [.large]
         case .trendWeight, .expenditure, .stepsAndEnergy, .bodyFat, .leanMass, .caloriesLeft, .protein, .carbs, .fat, .waterCaffeine: [.small, .wide]
         }
@@ -109,7 +125,15 @@ public enum SummaryLayout {
     public static func allCards() -> [SummaryCardConfig] {
         [.init(kind: .rings), .init(kind: .caloriesLeft), .init(kind: .protein), .init(kind: .mealsToday), .init(kind: .activityRings), .init(kind: .trendWeight),
          .init(kind: .bodyFat), .init(kind: .leanMass), .init(kind: .expenditure), .init(kind: .stepsAndEnergy), .init(kind: .waterCaffeine),
-         .init(kind: .carbs), .init(kind: .fat), .init(kind: .weightAndBody)]
+         .init(kind: .carbs), .init(kind: .fat), .init(kind: .weightAndBody), .init(kind: .electrolytes), .init(kind: .keyMinerals),
+         .init(kind: .vitamins)]
+    }
+
+    /// The three nutrient cards, appended once to a layout that doesn't have them yet (the caller remembers that it did this, so
+    /// removing a card later sticks).
+    public static func addingNutrientCards(_ cards: [SummaryCardConfig]) -> [SummaryCardConfig] {
+        let have = Set(cards.map(\.kind))
+        return cards + [SummaryCardKind.electrolytes, .keyMinerals, .vitamins].filter { !have.contains($0) }.map { .init(kind: $0) }
     }
 
     /// Cards the Add Card sheet can offer: every kind not already on the screen.

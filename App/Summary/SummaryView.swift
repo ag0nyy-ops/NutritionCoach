@@ -6,6 +6,7 @@ import HealthDesign
 
 /// Where a Summary card goes. Every card pushes a detail page (tab bar hidden, like Apple Health); none jumps to a tab.
 enum SummaryRoute: Hashable { case weight, calories, protein, carbs, fat, macros, energy, activity, bodyFat, leanMass
+    case nutrients, electrolytes, keyMinerals, vitamins
     #if DEBUG
     case expenditureDebug, ringsPreview
     #endif
@@ -26,6 +27,7 @@ struct SummaryView: View {
         #if DEBUG
         if DebugLaunch.flag("summaryLayoutAll") { return SummaryLayout.allCards() }          // `-summaryLayoutAll YES`: every card, for tests and screenshots (not saved)
         #endif
+        StrategyStore.addNutrientCardsOnce()
         return StrategyStore.summaryCards
     }()
     @State private var editMode: EditMode = {
@@ -40,6 +42,8 @@ struct SummaryView: View {
     @State private var activity: DayActivity?
     @State private var drinks: DayDrinks?
     @AppStorage(SettingsKey.showHighlights, store: SharedStore.defaults) private var showHighlights = true
+    /// Watched so the nutrient cards redraw after a target is edited.
+    @AppStorage(SettingsKey.nutrientTargets, store: SharedStore.defaults) private var nutrientTargetsJSON = ""
     #if DEBUG
     @State private var path: [SummaryRoute] = DebugLaunch.route.map { [$0] } ?? []
     @State private var showSettings = DebugLaunch.flag("openSettings")
@@ -131,6 +135,10 @@ struct SummaryView: View {
                 case .activity: ActivityDetailScreen(kind: .steps)
                 case .bodyFat: MetricDetailScreen(kind: .bodyFat)
                 case .leanMass: MetricDetailScreen(kind: .leanMass)
+                case .nutrients: NutrientDetailScreen(group: nil, day: today)
+                case .electrolytes: NutrientDetailScreen(group: .electrolytes, day: today)
+                case .keyMinerals: NutrientDetailScreen(group: .keyMinerals, day: today)
+                case .vitamins: NutrientDetailScreen(group: .vitamins, day: today)
                 #if DEBUG
                 case .expenditureDebug: ExpenditureDebugView()
                 case .ringsPreview: RingsPreviewScreen()
@@ -211,6 +219,12 @@ struct SummaryView: View {
         case .fat: macroCard(.fat, wide: c.size == .wide)
         case .waterCaffeine: drinksCard(wide: c.size == .wide)
         case .mealsToday: mealsCard
+        case .electrolytes, .keyMinerals, .vitamins:
+            if let g = c.kind.nutrientGroup {
+                let sum = NutrientMath.sum(todays.map(\.panel))
+                let _ = nutrientTargetsJSON
+                NutrientGroupCard(group: g, amounts: sum.values, partial: sum.partial, targets: NutrientTargetStore.targets())
+            }
         }
     }
 

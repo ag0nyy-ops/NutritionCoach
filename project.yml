@@ -18,6 +18,8 @@ packages:
     path: Packages/NutritionKit
   HealthDesign:                            # the shared look for the health apps (HEALTH_APPS.md)
     path: Packages/HealthDesign
+  PeerSync:                                # iPhone <-> Mac sync over Wi-Fi (Packages/PeerSync/README.md)
+    path: Packages/PeerSync
 targets:
   NutritionCoach:
     type: application
@@ -34,12 +36,14 @@ targets:
       path: App/Info.plist
       properties:
         USDAFDCAPIKey: $(USDA_FDC_API_KEY)
+        NSBonjourServices: [_nutritionsync._tcp, _nutritionpair._tcp]
     dependencies:
       - target: NutritionWidgets
       - package: NutritionCore
       - package: NutritionKit
         product: NutritionModels
       - package: HealthDesign
+      - package: PeerSync
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoach
@@ -51,6 +55,7 @@ targets:
         INFOPLIST_KEY_NSHealthUpdateUsageDescription: Saves weigh-ins and the nutrition and water in food you log to Apple Health.
         INFOPLIST_KEY_NSCameraUsageDescription: Scans barcodes and nutrition labels so you can log food quickly.
         INFOPLIST_KEY_NSPhotoLibraryUsageDescription: Reads a photo of a nutrition label you choose.
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: Syncs your log with Nutrition on your Mac over your Wi-Fi.
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
     entitlements:
       path: App/NutritionCoach.entitlements

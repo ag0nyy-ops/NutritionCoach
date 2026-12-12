@@ -1,0 +1,67 @@
+# The Mac app, as its own Xcode project so it never touches the iPhone project: xcodegen generate --spec NutritionMac.yml
+# Signed "to run locally" (ad hoc): no Apple ID, no App ID, no profile, no expiry. Not sandboxed, so it needs no entitlements.
+name: NutritionMac
+options:
+  bundleIdPrefix: com.jay
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  NutritionCore:
+    path: Packages/NutritionCore
+  NutritionKit:
+    path: Packages/NutritionKit
+  HealthDesign:
+    path: Packages/HealthDesign
+  PeerSync:
+    path: Packages/PeerSync
+targets:
+  NutritionMac:
+    type: application
+    platform: macOS
+    sources:
+      - Mac
+      - App/Sync/NutritionSyncStore.swift      # the sync bridge, shared with the iPhone app
+      - path: App/Resources/foods.sqlite       # the same bundled food index as the iPhone
+        buildPhase: resources
+    configFiles:
+      Debug: Config/App.xcconfig
+      Release: Config/App.xcconfig
+    info:
+      path: Mac/Info.plist
+      properties:
+        USDAFDCAPIKey: $(USDA_FDC_API_KEY)
+        NSBonjourServices: [_nutritionsync._tcp, _nutritionpair._tcp]
+        LSApplicationCategoryType: public.app-category.healthcare-fitness
+    dependencies:
+      - package: NutritionCore
+      - package: NutritionKit
+        product: NutritionModels
+      - package: HealthDesign
+      - package: PeerSync
+    settings:
+      base:
+        PRODUCT_NAME: Nutrition
+        PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoach.Mac
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Nutrition
+        INFOPLIST_KEY_NSCameraUsageDescription: Scans barcodes and nutrition labels so you can log food quickly.
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: Syncs your log with Nutrition on your iPhone over your Wi-Fi.
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        ENABLE_HARDENED_RUNTIME: NO
+        ENABLE_APP_SANDBOX: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+schemes:
+  NutritionMac:
+    build:
+      targets:
+        NutritionMac: all
+    run:
+      config: Debug

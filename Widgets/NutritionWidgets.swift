@@ -119,12 +119,8 @@ struct QuickLogWidget: Widget {
 
 @main struct NutritionWidgetBundle: WidgetBundle {
     var body: some Widget {
-        RingsWidget()
-        TrendWeightWidget()
-        ExpenditureWidget()
-        BodyCompositionWidget()
-        WeightAndBodyWidget()
-        QuickLogWidget()
+        // Home Screen widgets are left out on purpose (RingsWidget, TrendWeightWidget, ExpenditureWidget, BodyCompositionWidget,
+        // WeightAndBodyWidget, QuickLogWidget): controls only.
         LogFoodControl()
         LogWeightControl()
         CaloriesLeftControl()

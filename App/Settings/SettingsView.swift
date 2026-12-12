@@ -59,6 +59,7 @@ struct SettingsView: View {
                 reminderSection
                 Section {
                     NavigationLink { BackupView() } label: { settingsLabel("Backup & Export", "externaldrive.fill", .blue) }
+                    NavigationLink { MacSyncView() } label: { settingsLabel("Mac", "laptopcomputer", .gray) }
                 } header: { Text("Your Data") } footer: {
                     Text("Your log is stored only on this iPhone. Save a backup so deleting the app doesn't lose it.")
                 }

@@ -51,6 +51,7 @@ struct RootView: View {
             // No Search tab: finding a food lives in Add Food (the + / Log buttons), where you'd log it anyway.
         }
         .healthAccent(.nutrition)
+        .macSync()                                              // pairs with Nutrition on the Mac (Settings > Mac)
         .sensoryFeedback(.selection, trigger: router.tab)
         .environment(router)
         .sheet(isPresented: $router.showAddFood) { AddFoodView().environment(router).tallSheet() }

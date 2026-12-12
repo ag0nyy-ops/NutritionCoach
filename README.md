@@ -89,6 +89,19 @@ cd Packages/NutritionCore && swift test
 
 `Packages/NutritionKit` needs Xcode for its tests (SwiftData macros). The UI tests run from the `NutritionCoach` scheme; `tools/sim/uitests.sh` runs them one suite at a time from a clean store, after you put your own simulator's id in it.
 
+### Mac app
+
+`Mac/` is a small macOS companion: today's log, food search, the scanner (barcodes and nutrition labels through the Mac's camera), quick add, weight, and sync with the iPhone. It has its own project file so the iPhone project stays untouched:
+
+```sh
+xcodegen generate --spec NutritionMac.yml
+open NutritionMac.xcodeproj
+```
+
+Run the `NutritionMac` scheme. It signs to run locally, so it needs no team and no App ID. HealthKit doesn't exist on macOS; the iPhone writes everything the Mac logs to Apple Health after a sync.
+
+Sync runs over the local network (`Packages/PeerSync`, see its README): open the iPhone app on the same Wi-Fi, go to Settings > Mac > Pair a Mac, and type the code into the Mac app's iPhone Sync screen. After that the two sync whenever the iPhone app is open.
+
 ## Food data
 
 The bundled index (`App/Resources/foods.sqlite`) is built from `tools/data/foods.bin`, which `tools/data/build_foods.py` makes from bulk downloads kept outside the repo:

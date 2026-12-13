@@ -1,5 +1,6 @@
 import Foundation
 import SwiftData
+import NutritionCore
 
 /// Turns the store into key -> JSON records for phone <-> Mac sync, and applies records from the other device. Reuses the backup
 /// records, so anything a backup carries also syncs. Keys are "<kind>:<id>"; the payload is canonical JSON (sorted keys, dates as

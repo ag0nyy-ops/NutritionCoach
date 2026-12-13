@@ -1,6 +1,7 @@
 import SwiftUI
 import SwiftData
 import PeerSync
+import NutritionCore
 import NutritionModels
 import HealthDesign
 

@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import NutritionCore
 import NutritionModels
 import HealthDesign
 

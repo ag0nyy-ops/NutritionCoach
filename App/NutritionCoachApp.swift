@@ -55,6 +55,7 @@ struct RootView: View {
         #if DEBUG
         .modifier(DebugDisplayOverrides())
         #endif
+        .macSync()                                              // pairs with Nutrition on the Mac (Settings > Mac)
         .sensoryFeedback(.selection, trigger: router.tab)
         .environment(router)
         .sheet(isPresented: $router.showAddFood) { AddFoodView().environment(router).tallSheet() }

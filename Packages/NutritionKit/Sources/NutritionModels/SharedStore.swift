@@ -8,15 +8,26 @@ public enum SharedStore {
     public static let appGroup = "group.com.jay.NutritionCoach"
 
     /// UserDefaults is thread-safe, hence nonisolated(unsafe). Shared preferences (units, trend smoothing, ...). Falls back to standard defaults if the group is unavailable.
+    /// On the Mac the app has no App Group (free team, no entitlement), so it keeps its own standard defaults and syncs over Wi-Fi.
+    #if os(macOS)
+    nonisolated(unsafe) public static let defaults: UserDefaults = .standard
+    #else
     nonisolated(unsafe) public static let defaults: UserDefaults = UserDefaults(suiteName: appGroup) ?? .standard
+    #endif
 
     /// CloudKit sync is off. It needs the iCloud entitlement, which free Personal Teams can't
     /// provision. With a paid team: pass `cloudKitDatabase: .automatic` and add the iCloud capability.
     public static func makeContainer(inMemory: Bool = false) throws -> ModelContainer {
         let schema = Schema(NutritionSchema.models)
+        #if os(macOS)
+        let config = inMemory
+            ? ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)
+            : ModelConfiguration(schema: schema, url: try macStoreURL(), cloudKitDatabase: .none)
+        #else
         let config = inMemory
             ? ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)
             : ModelConfiguration(schema: schema, groupContainer: .identifier(appGroup), cloudKitDatabase: .none)
+        #endif
         return try ModelContainer(for: schema, configurations: [config])
     }
 
@@ -36,6 +47,15 @@ public enum SharedStore {
     public static func makeContainer(at url: URL) throws -> ModelContainer {
         let schema = Schema(NutritionSchema.models)
         return try ModelContainer(for: schema, configurations: [ModelConfiguration(schema: schema, url: url, cloudKitDatabase: .none)])
+    }
+
+    /// The Mac app's own store: ~/Library/Application Support/NutritionCoach/Nutrition.store (the app isn't sandboxed, so a fixed
+    /// folder keeps it apart from other apps' default.store).
+    public static func macStoreURL() throws -> URL {
+        let dir = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
+            .appendingPathComponent("NutritionCoach", isDirectory: true)
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir.appendingPathComponent("Nutrition.store")
     }
 
     /// Where the store lives (for diagnostics).

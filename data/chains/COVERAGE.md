@@ -50,7 +50,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | El Pollo Loco | 104 | 15 | sauces, dressings, salsas, tortillas; chicken by the piece | https://www.elpolloloco.com/content/pdfs/epl_web_nutrition_guide_mod_5_2026_hr-2.pdf | 2026-12-14 | Done (M5 2026 guide); servings in oz as printed |
 | Zaxby's | 202 | 35 | sauces (dip cup, 2 oz, 8 oz), dry rubs, dressings, sandwich add-ons; wings and fingers per piece | https://www.zaxbys.com/uploads/ZAX_NAI_Guide_Digital_2_01ab6bbb57.pdf | 2026-12-14 | Done (Nov 2025 guide); no serving sizes printed |
 | Bojangles | 134 | 15 | dipping sauces, salad dressings, croutons, biscuit add-ons; chicken by the piece | https://storyblok.pleinaircdn.com/f/110020/x/6c7b2a7e6a/m25-099-2025_02-nutritiongudeupdates_bobitessalad_master.pdf | 2026-12-14 | Done (2025 nutrition sign, company-owned stores) |
-| Church's Texas Chicken |  |  |  |  |  | Not started |
+| Church's Texas Chicken | 111 | 9 | dipping sauces and brown gravy; chicken by the piece, sides in regular/large | https://cdn.sanity.io/files/at6verwz/production/404899e0e50003a294e15b233a0cee39013bc20c.pdf | 2026-12-14 | Done (current guide); no weights printed |
 | Krispy Kreme |  |  |  |  |  | Not started |
 | Smoothie King |  |  |  |  |  | Not started |
 | Tropical Smoothie Cafe |  |  |  |  |  | Not started |

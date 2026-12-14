@@ -1,0 +1,10 @@
+{
+ "chain": "Jersey Mike's Subs",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [{"url": "https://www.jerseymikes.com/menu/nutrition", "what": "Jersey Mike's nutrition page (the nutrition calculator on jerseymikes.com, linked from its menu); data read from the page's own nutrition service, one product and size at a time", "used_for": "every row"}],
+ "extraction_note": "Every product and size in the calculator was read, with each ingredient's own numbers. Components are one portion of one ingredient as used on one size of one sub; the same ingredient can carry different numbers on different subs (for example ham on a #2 vs a #3), so components are listed per portion, not per ingredient. Item rows are the sum of the default ingredients, which is what the site's Totals line shows. Nutrients rounded to 2 decimals as the service gives them. Allergens are the site's per-ingredient flags.",
+ "ordering_model": {"type": "build_your_own", "sizes": ["Mini", "Regular", "Giant", "Wrap", "Bowl"], "component_sections": ["Bread", "Meat", "Cheese", "Toppings", "Flavors", "Add-Ons"], "note": "Each item row has recipe.default (on it as served), recipe.add (extras the calculator offers) and recipe.swap (replacements, mostly the bread choices). Numbers are component_id values of the component rows. 'Mike's Way' is the onion, lettuce, tomato, vinegar, oil and spices portions in the default list. Wraps and bowls swap the bread."},
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

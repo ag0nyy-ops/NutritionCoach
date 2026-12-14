@@ -42,7 +42,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Noodles & Company | 78 | 14 | every bowl in Regular and Small, Duo half bowls and sides, proteins as add-ons per bowl size, sides, desserts, kids' meals | https://www.noodles.com/sites/default/files/2026-10/NTR_1026_r3.pdf (linked from noodles.com/menu; guide NTR.1026) | 2026-12-14 | done |
 | Sweetgreen | 56 | 0 | no; default builds listed with ingredient grams, no per-ingredient nutrition | https://www.sweetgreen.com/nutrition/nomad (NoMad, New York location; menus vary by location) | 2026-12-14 | done |
 | CAVA | 59 | 54 | yes, every base, main, topping, dip/spread, dressing and kids' part (no portion weights printed) | https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf (linked from cava.com/nutrition) | 2026-12-14 | done |
-| Dutch Bros |  |  |  |  |  | Not started |
+| Dutch Bros | 909 | 6 | Nutritional Guide PDF: every drink by type and size (12 columns incl. caffeine; protein coffee adds calcium, Myst adds magnesium/vitamin C without units), toppings, espresso shots, food, seasonal pages | https://www.dutchbros.com/website/menu/nutritional-guide.pdf | 2026-12-14 | done |
 | Tim Hortons |  |  |  |  |  | Not started |
 | Carl's Jr. |  |  |  |  |  | Not started |
 | Hardee's |  |  |  |  |  | Not started |

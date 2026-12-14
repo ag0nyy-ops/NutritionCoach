@@ -1,0 +1,4129 @@
+{
+ "chain": "White Castle",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.whitecastle.com/about-us/restaurant-menu-nutrition-information",
+   "what": "White Castle's official Restaurant Menu Nutrition Information page (linked from https://www.whitecastle.com/about-us/allergens-and-ingredients). A menu-item selector with 209 entries in 11 groups; each entry shows serving size (g, or fl oz for drinks), calories, fat calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars, protein and vitamin/mineral percentages.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every entry of the selector was read as shown on the page ('<5' kept as printed). The vitamin and mineral percentages and the allergen tab were left out. The page notes that slider weights are taken before cooking, that sodium in drinks varies with local water, and that Coca-Cola provided the values for its drinks. Serving sizes are grams for food and fluid ounces for drinks and shakes. Regional versions (New York / New Jersey, Chicago, Columbus and other city shakes, AZ/FL fries) are separate rows named as the site names them. The three 'Chocolate Shake - St. Louis only' entries under BIG RED fountain have soda-like values (no fat or protein) and are kept as printed with a note; the real St. Louis shakes are in the Shakes section. Condiments are components.",
+ "ordering_model": {
+  "type": "fixed_items",
+  "sizes": [
+   "small",
+   "medium",
+   "large / sack (serves 3)"
+  ],
+  "component_sections": [
+   "Condiments"
+  ],
+  "note": "Sliders come as listed (cheese, double, bacon, jalapeño and smoked cheddar variants each have their own row); sides come in small, medium and sack sizes; drinks and shakes in small, medium and large. Condiments come in tubs or packets."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Big Red Fountain",
+   "name": "Chocolate Shake - St. Louis only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   },
+   "note": "the site lists this under BIG RED fountain drinks; the values look like a soda, not a shake, so the item name on the site is probably wrong"
+  },
+  {
+   "section": "Big Red Fountain",
+   "name": "Chocolate Shake - St. Louis only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 94,
+    "fiber_g": 0,
+    "sugar_g": 94,
+    "protein_g": 0
+   },
+   "note": "the site lists this under BIG RED fountain drinks; the values look like a soda, not a shake, so the item name on the site is probably wrong"
+  },
+  {
+   "section": "Big Red Fountain",
+   "name": "Chocolate Shake - St. Louis only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 125,
+    "fiber_g": 0,
+    "sugar_g": 125,
+    "protein_g": 0
+   },
+   "note": "the site lists this under BIG RED fountain drinks; the values look like a soda, not a shake, so the item name on the site is probably wrong"
+  },
+  {
+   "section": "Sliders",
+   "name": "The Original Slider®",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 230,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "serving_g": 55
+  },
+  {
+   "section": "Sliders",
+   "name": "The Original Slider® (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 280,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 6
+   },
+   "serving_g": 59
+  },
+  {
+   "section": "Sliders",
+   "name": "Double Original Slider®",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 1,
+    "chol_mg": 20,
+    "sodium_mg": 690,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "serving_g": 98
+  },
+  {
+   "section": "Sliders",
+   "name": "Double Original Slider® (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 1,
+    "chol_mg": 20,
+    "sodium_mg": 770,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 11
+   },
+   "serving_g": 107
+  },
+  {
+   "section": "Sliders",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.5,
+    "chol_mg": 15,
+    "sodium_mg": 370,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 8
+   },
+   "serving_g": 63
+  },
+  {
+   "section": "Sliders",
+   "name": "Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.5,
+    "chol_mg": 15,
+    "sodium_mg": 410,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 8
+   },
+   "serving_g": 67
+  },
+  {
+   "section": "Sliders",
+   "name": "Double Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 30,
+    "sodium_mg": 680,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 14
+   },
+   "serving_g": 113
+  },
+  {
+   "section": "Sliders",
+   "name": "Double Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 30,
+    "sodium_mg": 760,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 14
+   },
+   "serving_g": 122
+  },
+  {
+   "section": "Sliders",
+   "name": "Smoked Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 360,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 8
+   },
+   "serving_g": 60
+  },
+  {
+   "section": "Sliders",
+   "name": "Smoked Cheddar Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 400,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 8
+   },
+   "serving_g": 65
+  },
+  {
+   "section": "Sliders",
+   "name": "Double Smoked Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 40,
+    "sodium_mg": 640,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 15
+   },
+   "serving_g": 108
+  },
+  {
+   "section": "Sliders",
+   "name": "Double Smoked Cheddar Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 40,
+    "sodium_mg": 730,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 15
+   },
+   "serving_g": 117
+  },
+  {
+   "section": "Sliders",
+   "name": "Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.5,
+    "chol_mg": 15,
+    "sodium_mg": 350,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 8
+   },
+   "serving_g": 60
+  },
+  {
+   "section": "Sliders",
+   "name": "Jalapeño Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.5,
+    "chol_mg": 15,
+    "sodium_mg": 390,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 8
+   },
+   "serving_g": 65
+  },
+  {
+   "section": "Sliders",
+   "name": "Double Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 40,
+    "sodium_mg": 640,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 15
+   },
+   "serving_g": 108
+  },
+  {
+   "section": "Sliders",
+   "name": "Double Jalapeño Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 35,
+    "sodium_mg": 720,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 15
+   },
+   "serving_g": 117
+  },
+  {
+   "section": "Sliders",
+   "name": "Bacon Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0.5,
+    "chol_mg": 25,
+    "sodium_mg": 510,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "serving_g": 66
+  },
+  {
+   "section": "Sliders",
+   "name": "Bacon Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0.5,
+    "chol_mg": 25,
+    "sodium_mg": 550,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "serving_g": 71
+  },
+  {
+   "section": "Sliders",
+   "name": "Bacon Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 540,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "serving_g": 67
+  },
+  {
+   "section": "Sliders",
+   "name": "Bacon Jalapeño Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0.5,
+    "chol_mg": 30,
+    "sodium_mg": 580,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "serving_g": 72
+  },
+  {
+   "section": "Sliders",
+   "name": "Bacon Smoked Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 540,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "serving_g": 68
+  },
+  {
+   "section": "Sliders",
+   "name": "Bacon Smoked Cheddar Cheese (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 590,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "serving_g": 72
+  },
+  {
+   "section": "Sliders",
+   "name": "Panko Fish Slider - Plain",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 320,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "serving_g": 100
+  },
+  {
+   "section": "Sliders",
+   "name": "Panko Fish Slider w/Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 460,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "serving_g": 108
+  },
+  {
+   "section": "Sliders",
+   "name": "Panko Fish Slider w/Jalapeno Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 490,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "serving_g": 109
+  },
+  {
+   "section": "Sliders",
+   "name": "Panko Fish Slider w/Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 490,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "serving_g": 109
+  },
+  {
+   "section": "Sliders",
+   "name": "Chicken Ring w/Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 470,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 9
+   },
+   "serving_g": 71
+  },
+  {
+   "section": "Sliders",
+   "name": "Chicken Ring w/Jalapeno Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 510,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 10
+   },
+   "serving_g": 72
+  },
+  {
+   "section": "Sliders",
+   "name": "Chicken Ring w/Smoked Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 510,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 10
+   },
+   "serving_g": 72
+  },
+  {
+   "section": "Sliders",
+   "name": "Crispy Chicken",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 680,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 13
+   },
+   "serving_g": 112
+  },
+  {
+   "section": "Sliders",
+   "name": "Southwest Veggie Slider",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 540,
+    "carb_g": 31,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 6
+   },
+   "serving_g": 85
+  },
+  {
+   "section": "Sliders",
+   "name": "Sloppy Joe (limited time offering)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 470,
+    "carb_g": 19,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 8
+   },
+   "serving_g": 70
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Egg & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 370,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 9
+   },
+   "serving_g": 81
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Egg & Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 400,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 9
+   },
+   "serving_g": 82
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Egg & Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 400,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 10
+   },
+   "serving_g": 82
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Sausage, Egg & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 240,
+    "fat_g": 26,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 195,
+    "sodium_mg": 680,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 14
+   },
+   "serving_g": 118
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Sausage, Egg & Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 710,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 15
+   },
+   "serving_g": 119
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Sausage, Egg & Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 710,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 15
+   },
+   "serving_g": 119
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Bacon, Egg & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 560,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 12
+   },
+   "serving_g": 88
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Bacon, Egg & Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 590,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 12
+   },
+   "serving_g": 88
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Bacon, Egg & Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 590,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 13
+   },
+   "serving_g": 89
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Bologna, Egg & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 460,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "serving_g": 95
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Bologna, Egg & Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 480,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "serving_g": 96
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Slider w/Bologna, Egg & Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 490,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "serving_g": 96
+  },
+  {
+   "section": "Breakfast",
+   "name": "Original Slider w/Egg & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0.5,
+    "chol_mg": 180,
+    "sodium_mg": 560,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 13
+   },
+   "serving_g": 108
+  },
+  {
+   "section": "Breakfast",
+   "name": "Original Slider w/Egg & Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 600,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 14
+   },
+   "serving_g": 109
+  },
+  {
+   "section": "Breakfast",
+   "name": "Original Slider w/Egg & Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 600,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 14
+   },
+   "serving_g": 109
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Egg, Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 540,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 11
+   },
+   "serving_g": 112
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Egg, Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 560,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 11
+   },
+   "serving_g": 112
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Egg, Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 570,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 12
+   },
+   "serving_g": 112
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Sausage, Egg, Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 250,
+    "fat_g": 27,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 850,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 16
+   },
+   "serving_g": 149
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Sausage, Egg, Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 880,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 17
+   },
+   "serving_g": 150
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Sausage, Egg, Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 880,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 17
+   },
+   "serving_g": 150
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Bacon, Egg, Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 195,
+    "sodium_mg": 910,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 17
+   },
+   "serving_g": 126
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Bacon, Egg, Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 195,
+    "sodium_mg": 940,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 18
+   },
+   "serving_g": 127
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Bacon, Egg, Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 195,
+    "sodium_mg": 940,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 18
+   },
+   "serving_g": 127
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Bologna, Egg, Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 600,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 13
+   },
+   "serving_g": 122
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Bologna, Egg, Jalapeño Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 630,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 13
+   },
+   "serving_g": 123
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Toast Sandwich w/Bologna, Egg, Cheddar Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 630,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 13
+   },
+   "serving_g": 123
+  },
+  {
+   "section": "Bottled Beverages",
+   "name": "BOTTLED WATER",
+   "kind": "item",
+   "serving": "16.9 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Bottled Beverages",
+   "name": "100% APPLE JUICE BOX",
+   "kind": "item",
+   "serving": "6.75 fl oz",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Condiments",
+   "name": "BBQ Sauce Tubs",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 380,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Condiments",
+   "name": "BBQ Sauce Packets",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 9
+  },
+  {
+   "section": "Condiments",
+   "name": "Fat-Free Honey Mustard Tubs",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Condiments",
+   "name": "Fat-Free Honey Mustard Packets",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   },
+   "serving_g": 12
+  },
+  {
+   "section": "Condiments",
+   "name": "Hot Sauce Packets",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 7
+  },
+  {
+   "section": "Condiments",
+   "name": "Marinara Tubs",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Condiments",
+   "name": "Mayonnaise Packets",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 9
+  },
+  {
+   "section": "Condiments",
+   "name": "Ranch Tubs",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 340,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Condiments",
+   "name": "Tartar Sauce Tubs",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 210,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 25
+  },
+  {
+   "section": "Condiments",
+   "name": "Tartar Sauce Packets",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 35,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 80,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "serving_g": 9
+  },
+  {
+   "section": "Condiments",
+   "name": "Zesty Zing Sauce Tubs",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 170,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Condiments",
+   "name": "Yellow Mustard Packets",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": "<5",
+    "cal_from_fat": "<5",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 6
+  },
+  {
+   "section": "Condiments",
+   "name": "Dusseldorf Mustard Packets",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": "<5",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 6
+  },
+  {
+   "section": "Condiments",
+   "name": "Horseradish Mustard Packets",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": "<5",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 6
+  },
+  {
+   "section": "Condiments",
+   "name": "Cheese Sauce",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "serving_g": 43
+  },
+  {
+   "section": "Condiments",
+   "name": "Cheese Sauce (Detroit Only)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 390,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "serving_g": 43
+  },
+  {
+   "section": "Dessert On-A-Stick",
+   "name": "Fudge Dipped Brownie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 90,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 26,
+    "protein_g": 2
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Dessert On-A-Stick",
+   "name": "Strawberry Swirl Cheesecake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 105,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 2
+   },
+   "serving_g": 48
+  },
+  {
+   "section": "Dessert On-A-Stick",
+   "name": "Gooey Butter Cake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 90,
+    "fat_g": 9,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 140,
+    "carb_g": 31,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 3
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Dessert On-A-Stick",
+   "name": "Pumpkin Latte Cheesecake (limited time offering)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 135,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 13,
+    "protein_g": 2
+   },
+   "serving_g": 51
+  },
+  {
+   "section": "Beverages",
+   "name": "Coffee - small",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Coffee - medium",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Coffee - large",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Decaf Coffee - small",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Hot Chocolate - medium",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 1.5,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 41,
+    "fiber_g": 2,
+    "sugar_g": 34,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Hot Chocolate - Columbus only - medium",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 1.5,
+    "chol_mg": 15,
+    "sodium_mg": 280,
+    "carb_g": 46,
+    "fiber_g": 2,
+    "sugar_g": 35,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Chicago only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 410,
+    "carb_g": 108,
+    "fiber_g": 2,
+    "sugar_g": 68,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Chicago only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 590,
+    "carb_g": 155,
+    "fiber_g": 2,
+    "sugar_g": 97,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Chicago only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 65,
+    "sodium_mg": 790,
+    "carb_g": 206,
+    "fiber_g": 3,
+    "sugar_g": 129,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Chicago only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 350,
+    "carb_g": 85,
+    "fiber_g": 1,
+    "sugar_g": 49,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Chicago only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 510,
+    "carb_g": 122,
+    "fiber_g": 1,
+    "sugar_g": 70,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Chicago only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 65,
+    "sodium_mg": 680,
+    "carb_g": 163,
+    "fiber_g": 1,
+    "sugar_g": 94,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Chicago only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 109,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Chicago only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 900,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 156,
+    "fiber_g": 0,
+    "sugar_g": 133,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Chicago only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1190,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 207,
+    "fiber_g": 0,
+    "sugar_g": 177,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Cincinnati only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 460,
+    "carb_g": 114,
+    "fiber_g": 1,
+    "sugar_g": 94,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Cincinnati only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 650,
+    "carb_g": 163,
+    "fiber_g": 1,
+    "sugar_g": 135,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Cincinnati only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 280,
+    "fat_g": 30,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 870,
+    "carb_g": 217,
+    "fiber_g": 2,
+    "sugar_g": 179,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Cincinnati only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Cincinnati only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Cincinnati only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 174,
+    "fiber_g": 0,
+    "sugar_g": 143,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Cincinnati only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 109,
+    "fiber_g": 0,
+    "sugar_g": 94,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Cincinnati only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 900,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 157,
+    "fiber_g": 0,
+    "sugar_g": 134,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Cincinnati only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1200,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 209,
+    "fiber_g": 0,
+    "sugar_g": 178,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Columbus only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 310,
+    "carb_g": 89,
+    "fiber_g": 1,
+    "sugar_g": 77,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Columbus only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 440,
+    "carb_g": 125,
+    "fiber_g": 1,
+    "sugar_g": 108,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Columbus only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1010,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 610,
+    "carb_g": 171,
+    "fiber_g": 2,
+    "sugar_g": 149,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Columbus only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 250,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Columbus only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 350,
+    "carb_g": 93,
+    "fiber_g": 0,
+    "sugar_g": 82,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Columbus only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 490,
+    "carb_g": 128,
+    "fiber_g": 0,
+    "sugar_g": 113,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Columbus only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 260,
+    "carb_g": 84,
+    "fiber_g": 0,
+    "sugar_g": 76,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Columbus only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 360,
+    "carb_g": 118,
+    "fiber_g": 0,
+    "sugar_g": 107,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Columbus only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 960,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 490,
+    "carb_g": 162,
+    "fiber_g": 0,
+    "sugar_g": 147,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Detroit only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Detroit only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Detroit only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 174,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Detroit only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Detroit only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Detroit only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 174,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Indianapolis only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Indianapolis only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Indianapolis only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 174,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Louisville only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 460,
+    "carb_g": 114,
+    "fiber_g": 1,
+    "sugar_g": 94,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Louisville only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 990,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 700,
+    "carb_g": 173,
+    "fiber_g": 1,
+    "sugar_g": 143,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Louisville only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1360,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 960,
+    "carb_g": 238,
+    "fiber_g": 2,
+    "sugar_g": 197,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Louisville only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Louisville only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 610,
+    "carb_g": 139,
+    "fiber_g": 0,
+    "sugar_g": 115,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Louisville only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1160,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 830,
+    "carb_g": 191,
+    "fiber_g": 0,
+    "sugar_g": 158,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Louisville only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 109,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Louisville only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 950,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 610,
+    "carb_g": 166,
+    "fiber_g": 0,
+    "sugar_g": 141,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake - Louisville only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1310,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 830,
+    "carb_g": 228,
+    "fiber_g": 0,
+    "sugar_g": 195,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Nashville only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 460,
+    "carb_g": 114,
+    "fiber_g": 1,
+    "sugar_g": 94,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Nashville only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 990,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 700,
+    "carb_g": 173,
+    "fiber_g": 1,
+    "sugar_g": 143,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Nashville only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1360,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 960,
+    "carb_g": 238,
+    "fiber_g": 2,
+    "sugar_g": 197,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Nashville only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Nashville only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 610,
+    "carb_g": 139,
+    "fiber_g": 0,
+    "sugar_g": 115,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - Nashville only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1160,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 830,
+    "carb_g": 191,
+    "fiber_g": 0,
+    "sugar_g": 158,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Minneapolis only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 330,
+    "carb_g": 85,
+    "fiber_g": 2,
+    "sugar_g": 73,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Minneapolis only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 470,
+    "carb_g": 122,
+    "fiber_g": 3,
+    "sugar_g": 104,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - Minneapolis only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 880,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 630,
+    "carb_g": 163,
+    "fiber_g": 4,
+    "sugar_g": 139,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - New Jersey only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - New Jersey only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - New Jersey only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 174,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - New Jersey only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - New Jersey only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - New Jersey only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 174,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - New York only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - New York only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - New York only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 174,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - New York only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 400,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - New York only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 570,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake - New York only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 760,
+    "carb_g": 174,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - St. Louis only - small",
+   "kind": "item",
+   "serving": "21 fl oz",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 150,
+    "carb_g": 87,
+    "fiber_g": 4,
+    "sugar_g": 64,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - St. Louis only - medium",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 220,
+    "carb_g": 124,
+    "fiber_g": 5,
+    "sugar_g": 92,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake - St. Louis only - large",
+   "kind": "item",
+   "serving": "40 fl oz",
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 300,
+    "carb_g": 174,
+    "fiber_g": 8,
+    "sugar_g": 129,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "SIMPLY® ORANGE JUICE",
+   "kind": "item",
+   "serving": "11.5 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 32,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "serving_g": 148
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries - Medium",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 57,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 6
+   },
+   "serving_g": 266
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries - Sack (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 440,
+    "fat_g": 49,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 76,
+    "fiber_g": 8,
+    "sugar_g": 4,
+    "protein_g": 8
+   },
+   "serving_g": 353
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries (New York / New Jersey only) - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 34,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 5
+   },
+   "serving_g": 148
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries (New York / New Jersey only) - Medium",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 60,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "serving_g": 266
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries (New York / New Jersey only) - Sack (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 810,
+    "cal_from_fat": 440,
+    "fat_g": 49,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 81,
+    "fiber_g": 8,
+    "sugar_g": 4,
+    "protein_g": 12
+   },
+   "serving_g": 353
+  },
+  {
+   "section": "Sides",
+   "name": "Cheese Fries",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 35,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "serving_g": 199
+  },
+  {
+   "section": "Sides",
+   "name": "Cheese Fries (New York / New Jersey only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 35,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "serving_g": 201
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries (AZ/FL only) - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 810,
+    "carb_g": 42,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "serving_g": 195
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries (AZ/FL only) - Medium",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1140,
+    "carb_g": 59,
+    "fiber_g": 5,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "serving_g": 268
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries (AZ/FL only) - Sack (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 460,
+    "fat_g": 51,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1450,
+    "carb_g": 74,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 5
+   },
+   "serving_g": 348
+  },
+  {
+   "section": "Sides",
+   "name": "Cheese Fries (Scottsdale / Orlando only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1110,
+    "carb_g": 43,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "serving_g": 237
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Chips - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 690,
+    "carb_g": 33,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 4
+   },
+   "serving_g": 124
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Chips - Medium",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": 590,
+    "fat_g": 65,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1550,
+    "carb_g": 73,
+    "fiber_g": 13,
+    "sugar_g": 8,
+    "protein_g": 8
+   },
+   "serving_g": 262
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Chips - Sack (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1350,
+    "cal_from_fat": 910,
+    "fat_g": 101,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1950,
+    "carb_g": 92,
+    "fiber_g": 16,
+    "sugar_g": 11,
+    "protein_g": 11
+   },
+   "serving_g": 349
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Rings - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 580,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 6
+   },
+   "serving_g": 141
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Rings - Sack (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 550,
+    "fat_g": 61,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1070,
+    "carb_g": 74,
+    "fiber_g": 3,
+    "sugar_g": 14,
+    "protein_g": 11
+   },
+   "serving_g": 262
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Rings (New York / New Jersey only) - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 310,
+    "carb_g": 33,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 2
+   },
+   "serving_g": 112
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Rings (New York / New Jersey only) - Sack (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 580,
+    "carb_g": 62,
+    "fiber_g": 6,
+    "sugar_g": 9,
+    "protein_g": 4
+   },
+   "serving_g": 210
+  },
+  {
+   "section": "Sides",
+   "name": "Mozzarella Cheese Sticks - 3 Sticks",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 990,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 12
+   },
+   "serving_g": 138
+  },
+  {
+   "section": "Sides",
+   "name": "Mozzarella Cheese Sticks - 5 Sticks",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": 500,
+    "fat_g": 55,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 1560,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 21
+   },
+   "serving_g": 211
+  },
+  {
+   "section": "Sides",
+   "name": "Mozzarella Cheese Sticks - 10 Sticks (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1490,
+    "cal_from_fat": 1000,
+    "fat_g": 111,
+    "sat_fat_g": 31,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 3110,
+    "carb_g": 77,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "protein_g": 41
+   },
+   "serving_g": 394
+  },
+  {
+   "section": "Sides",
+   "name": "Mac & Cheese Nibblers - limited time offering - 5 pc.",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 850,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 8
+   },
+   "serving_g": 119
+  },
+  {
+   "section": "Sides",
+   "name": "Mac & Cheese Nibblers - limited time offering - 11 pc.",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1870,
+    "carb_g": 72,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 17
+   },
+   "serving_g": 261
+  },
+  {
+   "section": "Sides",
+   "name": "Mac & Cheese Nibblers - limited time offering - 20 pc. (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1440,
+    "cal_from_fat": 820,
+    "fat_g": 91,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 3400,
+    "carb_g": 130,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 30
+   },
+   "serving_g": 476
+  },
+  {
+   "section": "Sides",
+   "name": "Fish Nibblers® - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 700,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 16
+   },
+   "serving_g": 141
+  },
+  {
+   "section": "Sides",
+   "name": "Fish Nibblers® - Medium",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1300,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 30
+   },
+   "serving_g": 262
+  },
+  {
+   "section": "Sides",
+   "name": "Fish Nibblers® - Sack (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1100,
+    "cal_from_fat": 480,
+    "fat_g": 53,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 2390,
+    "carb_g": 95,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 55
+   },
+   "serving_g": 483
+  },
+  {
+   "section": "Sides",
+   "name": "Clam Strips - Select locations - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 930,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 8
+   },
+   "serving_g": 128
+  },
+  {
+   "section": "Sides",
+   "name": "Clam Strips - Select locations - Medium",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 510,
+    "fat_g": 57,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1870,
+    "carb_g": 75,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 16
+   },
+   "serving_g": 255
+  },
+  {
+   "section": "Sides",
+   "name": "Clam Strips - Select locations - Sack (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1330,
+    "cal_from_fat": 770,
+    "fat_g": 86,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 2800,
+    "carb_g": 113,
+    "fiber_g": 2,
+    "sugar_g": 14,
+    "protein_g": 25
+   },
+   "serving_g": 383
+  },
+  {
+   "section": "Sides",
+   "name": "Chicken Rings - 6 pc.",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 610,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 18
+   },
+   "serving_g": 114
+  },
+  {
+   "section": "Sides",
+   "name": "Chicken Rings - 9 pc.",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 910,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 26
+   },
+   "serving_g": 171
+  },
+  {
+   "section": "Sides",
+   "name": "Chicken Rings - 20 pc. (serves 3)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1050,
+    "cal_from_fat": 610,
+    "fat_g": 68,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 360,
+    "sodium_mg": 2020,
+    "carb_g": 41,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 58
+   },
+   "serving_g": 380
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Coca-Cola - small",
+   "kind": "item",
+   "serving": "23 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Coca-Cola - medium",
+   "kind": "item",
+   "serving": "32.7 fl oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 71,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Coca-Cola - large",
+   "kind": "item",
+   "serving": "37.5 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 82,
+    "fiber_g": 0,
+    "sugar_g": 82,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Blue Raspberry - small",
+   "kind": "item",
+   "serving": "23 fl oz",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 49,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Blue Raspberry - medium",
+   "kind": "item",
+   "serving": "32.7 fl oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Blue Raspberry - large",
+   "kind": "item",
+   "serving": "37.5 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Wild Cherry - small",
+   "kind": "item",
+   "serving": "23 fl oz",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 49,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Wild Cherry - medium",
+   "kind": "item",
+   "serving": "32.7 fl oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "ICEE Crave Coolers",
+   "name": "Wild Cherry - large",
+   "kind": "item",
+   "serving": "37.5 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Hash Round Nibblers® - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 460,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 119
+  },
+  {
+   "section": "Sides",
+   "name": "Hash Round Nibblers® - Medium",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 500,
+    "fat_g": 55,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 920,
+    "carb_g": 51,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "serving_g": 198
+  },
+  {
+   "section": "Sides",
+   "name": "Hash Round Nibblers® - Sack",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1440,
+    "cal_from_fat": 990,
+    "fat_g": 110,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1830,
+    "carb_g": 101,
+    "fiber_g": 10,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "serving_g": 476
+  },
+  {
+   "section": "Sides",
+   "name": "Hash Round Nibblers® (New York / New Jersey only) - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 380,
+    "carb_g": 23,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 113
+  },
+  {
+   "section": "Sides",
+   "name": "Hash Round Nibblers® (New York / New Jersey only) - Medium",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 640,
+    "carb_g": 39,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "serving_g": 186
+  },
+  {
+   "section": "Sides",
+   "name": "Hash Round Nibblers® (New York / New Jersey only) - Sack",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1330,
+    "cal_from_fat": 910,
+    "fat_g": 101,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1520,
+    "carb_g": 92,
+    "fiber_g": 9,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "serving_g": 447
+  }
+ ],
+ "counts": {
+  "items": 193,
+  "components": 16
+ }
+}

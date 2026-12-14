@@ -1,0 +1,16 @@
+{
+ "chain": "Five Guys",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.fiveguys.com/wp-content/uploads/2025/07/five-guys-us-nutrition-allergen-guide-english-1-final.pdf", "what": "Five Guys US Nutrition & Allergen Guide - English (September 2026), dated 9-1-2026; reached from fiveguys.com/-/media/.../five-guys-us-nutrition--allergen-guide-english.pdf", "used_for": "every row"}
+ ],
+ "extraction_note": "The PDF's text layer scrambles the table, so every row was read off the rendered page (zoomed) and typed in. Serving size in grams is printed per row (serving_g). The 'serving' text (1 slice, 1 portion, Little, Regular...) is our wording from the row name; the guide only prints grams. Where the guide lists two suppliers for the same part (bacon, cheese, mayo, pickles, hot dog, whipped cream) both rows are kept, because a store uses one or the other. Burgers, dogs and sandwiches are not listed as whole items: Five Guys publishes only the parts. Page 3 (ingredient lists) was not copied.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["MEAT", "BUN", "TOPPINGS", "SAUCES", "MILKSHAKES", "MIX-INS", "MINI MILKSHAKES", "MINI MIX-INS", "OTHER ITEMS"],
+  "note": "A hamburger is 1 Hamburger Bun + 2 Hamburger Patties (a Little Hamburger is 1 patty); a cheeseburger adds cheese slices; Bacon adds Bacon (2 pieces). Toppings are free and listed one portion each. Shakes are Vanilla Shake Base + mix-ins (+ whipped cream). Fries are fixed sizes. These build rules are from the Five Guys menu, not from this guide."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "component"
+}

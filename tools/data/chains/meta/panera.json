@@ -1,0 +1,16 @@
+{
+ "chain": "Panera Bread",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.panerabread.com/content/dam/panerabread/documents/c8-26-nutrition-guide.pdf", "what": "Panera Bread Nutrition Guide, effective 9/2/2026, edition 1 (official US PDF)", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied from the PDF's text layer (not typed from a picture), in the guide's own order and wording. Covered: Bagels & Spreads, Breads, Breakfast, Dressings/Sauces/Spreads, Kids, Pastries & Sweets, Salads & Stuffers, Market Bowls, Sandwiches, Sides, Soups & Mac, Grab N Go, and Drinks. Left out: the Catering section, and the 'Drive Thru ... with Ice' drink rows (the same drinks poured over ice at the drive-thru). Three rows print one value too few, so only calories through carbs are kept for them (see their note). Values such as '<1' stay as printed. Caffeine (mg) is published for drinks only. Repeated rows (Broccoli Cheddar and Mac & Cheese appear in two sections) are kept once per section.",
+ "ordering_model": {
+  "type": "fixed_menu_with_components",
+  "component_sections": ["BREADS", "DRESSINGS/SAUCES/SPREADS"],
+  "note": "Panera publishes many pieces on their own: bread portions (sandwich and breakfast), sandwich-portion sauces and spreads, salad dressings as a half portion (1 dressing cup) or whole portion (2 cups), egg whites, scrambled egg, cream cheese, syrup pumps, sweeteners, half & half, extra espresso shot, cold foam and almondmilk. These rows have kind=component. Most sandwiches, salads and bowls come as Half and Whole, and soups as Cup, Bowl and Bread Bowl, which covers the You Pick 2 combo (any two halves or a cup)."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found on panerabread.com."},
+ "default_kind": "item"
+}

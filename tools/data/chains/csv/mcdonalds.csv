@@ -1,0 +1,57 @@
+section,name,serving,cal,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,added_sugar_g,protein_g,calcium_mg,iron_mg,potassium_mg,vit_d_mcg,caffeine_mg,kind,used_in
+burgers,Hamburger,1 sandwich,250,9,3.5,0,30,510,30,1,5,5,12,15,2.5,190,0,0,item,
+burgers,Regular Bun,1 bun,140,1.5,0,0,0,230,27,1,4,3,5,8,1.5,55,0,0,component,Hamburger
+burgers,100% Beef Patty (10:1),1 patty,90,7,3,0,30,160,0,0,0,0,7,4,1,100,0,0,component,Hamburger
+burgers,Ketchup,Hamburger portion,10,0,0,0,0,80,2,0,2,1,0,0,0,25,0,0,component,Hamburger
+burgers,Pickle Slices,Hamburger portion,0,0,0,0,0,45,0,0,0,0,0,4,0,0,0,0,component,Hamburger
+burgers,Onions (chopped),Hamburger portion,0,0,0,0,0,0,1,0,0,0,0,0,0,5,0,0,component,Hamburger
+burgers,Mustard,Hamburger portion (difference: onions+mustard reading minus onions reading),0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,component,Hamburger
+burgers,Big Mac,1 sandwich,580,34,11,1,85,1060,45,3,7,5,25,120,4,370,0,0,item,
+burgers,Big Mac Bun,1 bun,190,2,0,0,0,320,37,2,4,3,7,10,2.5,80,0,0,component,Big Mac
+burgers,Big Mac Sauce,1 serving (Big Mac portion),140,14,2,0,15,135,4,0,2,2,0,10,0,15,0,0,component,Big Mac
+burgers,Pasteurized Process American Cheese,1 slice,50,4,2.5,0,15,200,1,0,0,0,3,80,0,25,0,0,component,Big Mac
+burgers,Shredded Lettuce,1 serving (Big Mac portion),0,0,0,0,0,0,1,0,1,0,0,6,0,40,0,0,component,Big Mac
+burgers,Quarter Pounder with Cheese Deluxe,1 sandwich,630,37,14,1.5,105,1210,44,3,11,8,30,200,4.5,500,0,0,item,
+burgers,Quarter Pound 100% Beef Patty (4 oz before cooking),1 patty,220,16,7,1,70,210,1,0,0,0,18,10,2,240,0,0,component,Quarter Pounder line
+burgers,Quarter Pound Bun,1 bun,180,2.5,0,0,0,260,34,2,5,5,6,10,2,70,0,0,component,Quarter Pounder line
+burgers,Pasteurized Process American Cheese,Quarter Pounder portion (about 2x a single slice),100,8,5,0,30,410,3,0,1,0,5,160,0,50,0,0,component,Quarter Pounder line
+burgers,Mayonnaise,Quarter Pounder Deluxe portion,100,11,1.5,0,10,65,0,0,0,0,0,0,0,0,0,0,component,Quarter Pounder Deluxe
+burgers,Roma Tomato,Quarter Pounder Deluxe portion,0,0,0,0,0,0,1,0,1,0,0,2,0,60,0,0,component,Quarter Pounder Deluxe
+burgers,Quarter Pounder with Cheese,1 sandwich,520,,,,,,,,,,,,,,,,item,
+burgers,Double Quarter Pounder with Cheese,1 sandwich,740,,,,,,,,,,,,,,,,item,
+burgers,McDouble,1 sandwich,390,,,,,,,,,,22,,,,,,item,
+burgers,Daily Double,1 sandwich,490,,,,,,,,,,,,,,,,item,
+burgers,Bacon Quarter Pounder with Cheese,1 sandwich,630,,,,,,,,,,,,,,,,item,
+burgers,Cheeseburger,1 sandwich,300,,,,,,,,,,15,,,,,,item,
+burgers,Double Cheeseburger,1 sandwich,440,,,,,,,,,,,,,,,,item,
+breakfast,Bacon Egg & Cheese Biscuit,1 sandwich,460,,,,,,,,,,,,,,,,item,
+breakfast,Egg McMuffin,1 sandwich,310,,,,,,,,,,17,,,,,,item,
+breakfast,Sausage McMuffin,1 sandwich,400,,,,,,,,,,,,,,,,item,
+breakfast,Sausage McMuffin with Egg,1 sandwich,480,,,,,,,,,,,,,,,,item,
+breakfast,Sausage Biscuit,1 sandwich,460,,,,,,,,,,,,,,,,item,
+breakfast,Sausage Biscuit with Egg,1 sandwich,530,,,,,,,,,,,,,,,,item,
+breakfast,Bacon Egg & Cheese McGriddles,1 sandwich,430,,,,,,,,,,,,,,,,item,
+breakfast,Sausage McGriddles,1 sandwich,430,,,,,,,,,,,,,,,,item,
+breakfast,Sausage Egg & Cheese McGriddles,1 sandwich,550,,,,,,,,,,,,,,,,item,
+breakfast,Bacon Egg & Cheese Bagel,1 sandwich,590,,,,,,,,,,,,,,,,item,
+breakfast,Sausage Egg & Cheese Bagel,1 sandwich,710,,,,,,,,,,,,,,,,item,
+breakfast,Steak Egg & Cheese Bagel,1 sandwich,680,,,,,,,,,,,,,,,,item,
+breakfast,Bagel (plain),1 bagel,270,,,,,,,,,,,,,,,,item,
+breakfast,Egg and Cheese Bagel,1 sandwich,520,,,,,,,,,,,,,,,,item,
+breakfast,Egg Cheese Biscuit,1 sandwich,390,,,,,,,,,,,,,,,,item,
+breakfast,Big Breakfast,1 platter,1060,,,,,,,,,,,,,,,,item,
+breakfast,Big Breakfast with Hotcakes,1 platter,1340,,,,,,,,,,,,,,,,item,
+breakfast,Hotcakes,1 order,580,,,,,,,,,,,,,,,,item,
+breakfast,Hotcakes and Sausage,1 order,770,,,,,,,,,,,,,,,,item,
+breakfast,Sausage Burrito,1 burrito,310,,,,,,,,,,13,,,,,,item,
+breakfast,Hash Browns,1 hash brown,140,,,,,,,,,,,,,,,,item,
+breakfast,Fruit & Maple Oatmeal,1 bowl,320,,,,,,,,,,,,,,,,item,
+chicken & fish,McCrispy,1 sandwich,470,,,,,,,,,,,,,,,,item,
+chicken & fish,Deluxe McCrispy,1 sandwich,530,,,,,,,,,,,,,,,,item,
+chicken & fish,Spicy McCrispy,1 sandwich,530,,,,,,,,,,,,,,,,item,
+chicken & fish,Spicy Deluxe McCrispy,1 sandwich,530,,,,,,,,,,,,,,,,item,
+chicken & fish,Filet-O-Fish,1 sandwich,380,,,,,,,,,,16,,,,,,item,
+chicken & fish,McChicken,1 sandwich,390,,,,,,,,,,,,,,,,item,
+fries & sides,Small World Famous Fries,small,230,,,,,,,,,,,,,,,,item,
+fries & sides,Little Nero's Pizza McShaker Fries,1 order,340,,,,,,,,,,,,,,,,item,
+fries & sides,Apple Slices,1 bag,15,,,,,,,,,,,,,,,,item,

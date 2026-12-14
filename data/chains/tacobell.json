@@ -1,0 +1,1854 @@
+{
+ "chain": "Taco Bell",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.tacobell.com/nutrition/info",
+   "what": "Official 'Full Nutrition Info' table embedded on tacobell.com, marked 'Last Updated: 12/11/2026'",
+   "used_for": "every full-panel item row"
+  },
+  {
+   "url": "https://www.tacobell.com/food/tacos/crunchy-taco-supreme",
+   "what": "Official order page for the Crunchy Taco Supreme",
+   "used_for": "the customization groups and the 'Adds N Cal' value of each add-on and sauce"
+  }
+ ],
+ "extraction_note": "Copied from the table rows as shown in the browser. Kept: Cantina Chicken (2 rows), New (5 strip/slider rows), Tacos, Burritos, Nachos, Quesadillas, Specialties, Sides & Sweets, and a few drinks. Not copied yet: the rest of the New section, Live Mas Cafe, Luxe Value Menu, Veggie Cravings, regional Breakfast, Cantina menus and alcohol, Dirty Sodas and fountain drinks (the table has 573 rows). Taco Bell publishes no per-ingredient full panel; add-on rows are calories only, measured on a Crunchy Taco Supreme, and other items may use a different add-on portion.",
+ "ordering_model": {
+  "type": "fixed_menu_with_modifiers",
+  "groups_on_order_page": [
+   "Make it Fresco (replace dairy and mayo-sauces with pico de gallo)",
+   "Popular Upgrades",
+   "What's Included (each included ingredient is a dropdown)",
+   "Add Ons",
+   "Sauces"
+  ],
+  "crunchy_taco_supreme_included": [
+   "Seasoned Beef",
+   "Tomatoes",
+   "Lettuce",
+   "Reduced-Fat Sour Cream",
+   "Cheese"
+  ]
+ },
+ "modifier_vocabulary": {
+  "confirmed": [
+   "Fresco (official menu wording)"
+  ],
+  "note": "The 'What's Included' dropdown options (likely regular/light/extra/none) were not opened, and no official receipt glossary was found. Leave other receipt codes unmapped until confirmed."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "tacos",
+   "name": "Black Bean Chalupa Supreme (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 17,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 450,
+    "carb_g": 36,
+    "fiber_g": 7,
+    "sugar_g": 4,
+    "added_sugar_g": "<1",
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Chalupa Supreme - Beef",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 570,
+    "carb_g": 32,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": "<1",
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Chalupa Supreme - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 17,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 580,
+    "carb_g": 30,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "added_sugar_g": "<1",
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Chalupa Supreme - Steak",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 18,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 590,
+    "carb_g": 30,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "added_sugar_g": 2,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Cheesy Gordita Crunch",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 26,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 830,
+    "carb_g": 44,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "added_sugar_g": "<1",
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Crunchy Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 310,
+    "carb_g": 13,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Crunchy Taco Supreme",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 10,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 320,
+    "carb_g": 16,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Doritos Cheesy Gordita Crunch - Nacho Cheese",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 26,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 890,
+    "carb_g": 43,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "added_sugar_g": 1,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Double Stacked Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 16,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 610,
+    "carb_g": 34,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "added_sugar_g": "<1",
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Nacho Cheese Doritos Locos Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 10,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 370,
+    "carb_g": 13,
+    "fiber_g": 3,
+    "sugar_g": "<1",
+    "added_sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Nacho Cheese Doritos Locos Taco Supreme",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 11,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 380,
+    "carb_g": 15,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Soft Taco - Beef",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 500,
+    "carb_g": 18,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "added_sugar_g": "<1",
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Soft Taco - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 510,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "added_sugar_g": "<1",
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Soft Taco Supreme - Beef",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 520,
+    "carb_g": 21,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "added_sugar_g": "<1",
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Soft Taco Supreme - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 6,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 520,
+    "carb_g": 19,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "added_sugar_g": "<1",
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "tacos",
+   "name": "Spicy Potato Soft Taco (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 11,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 470,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "added_sugar_g": "<1",
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Bean Burrito (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 10,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1080,
+    "carb_g": 54,
+    "fiber_g": 8,
+    "sugar_g": 3,
+    "added_sugar_g": 2,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Beefy 5-Layer Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1290,
+    "carb_g": 65,
+    "fiber_g": 7,
+    "sugar_g": 4,
+    "added_sugar_g": 2,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Black Bean Grilled Cheese Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 33,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1360,
+    "carb_g": 72,
+    "fiber_g": 9,
+    "sugar_g": 5,
+    "added_sugar_g": 2,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Burrito Supreme - Beef",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1160,
+    "carb_g": 52,
+    "fiber_g": 8,
+    "sugar_g": 4,
+    "added_sugar_g": 2,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Burrito Supreme - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1170,
+    "carb_g": 49,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "added_sugar_g": 2,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Burrito Supreme - Steak",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1180,
+    "carb_g": 50,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "added_sugar_g": 3,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Cheesy Bean & Rice Burrito (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 16,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 950,
+    "carb_g": 56,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "added_sugar_g": 2,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Cheesy Double Beef Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 25,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1340,
+    "carb_g": 64,
+    "fiber_g": 7,
+    "sugar_g": 3,
+    "added_sugar_g": 2,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Chicken Enchilada Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1150,
+    "carb_g": 50,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 2,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Chili Cheese Burrito (regional)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 17,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 970,
+    "carb_g": 41,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "added_sugar_g": 1,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Grilled Cheese Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 36,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1480,
+    "carb_g": 68,
+    "fiber_g": 7,
+    "sugar_g": 4,
+    "added_sugar_g": 2,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Grilled Cheese Burrito - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 33,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1490,
+    "carb_g": 66,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "added_sugar_g": 2,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "burritos",
+   "name": "Grilled Cheese Burrito - Steak",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 34,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1500,
+    "carb_g": 66,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "added_sugar_g": 2,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "nachos",
+   "name": "Chips and Nacho Cheese Sauce (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 13,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "nachos",
+   "name": "Loaded Beef Nachos",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 24,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 910,
+    "carb_g": 45,
+    "fiber_g": 9,
+    "sugar_g": 2,
+    "added_sugar_g": "<1",
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "nachos",
+   "name": "Nachos BellGrande - Beef",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 38,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1180,
+    "carb_g": 81,
+    "fiber_g": 13,
+    "sugar_g": 4,
+    "added_sugar_g": "<1",
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "nachos",
+   "name": "Nachos BellGrande - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 710,
+    "fat_g": 35,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1190,
+    "carb_g": 79,
+    "fiber_g": 12,
+    "sugar_g": 4,
+    "added_sugar_g": "<1",
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "nachos",
+   "name": "Nachos BellGrande - Steak",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 36,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1200,
+    "carb_g": 79,
+    "fiber_g": 12,
+    "sugar_g": 5,
+    "added_sugar_g": 1,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "quesadillas",
+   "name": "Quesadilla - Cheese (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 22,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 980,
+    "carb_g": 43,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 1,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "quesadillas",
+   "name": "Quesadilla - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 23,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1240,
+    "carb_g": 44,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 1,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "quesadillas",
+   "name": "Quesadilla - Steak",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 24,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1260,
+    "carb_g": 44,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "added_sugar_g": 2,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "specialties",
+   "name": "3-Cheese Chicken Flatbread Melt",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 750,
+    "carb_g": 30,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "added_sugar_g": "<1",
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "specialties",
+   "name": "Black Bean Crunchwrap Supreme (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 17,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 1090,
+    "carb_g": 78,
+    "fiber_g": 8,
+    "sugar_g": 6,
+    "added_sugar_g": 2,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "specialties",
+   "name": "Cheesy Roll Up (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 420,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "added_sugar_g": "<1",
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "specialties",
+   "name": "Crunchwrap Supreme",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 20,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1210,
+    "carb_g": 74,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "added_sugar_g": 2,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "specialties",
+   "name": "Mexican Pizza",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 27,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1000,
+    "carb_g": 51,
+    "fiber_g": 8,
+    "sugar_g": 3,
+    "added_sugar_g": "<1",
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "specialties",
+   "name": "Stacker",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1060,
+    "carb_g": 43,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 2,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "specialties",
+   "name": "Veggie Mexican Pizza (V)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 23,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 740,
+    "carb_g": 48,
+    "fiber_g": 7,
+    "sugar_g": 3,
+    "added_sugar_g": "<1",
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Black Beans & Rice (V)",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 25,
+    "fiber_g": 5,
+    "sugar_g": "<1",
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Black Beans (V)",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 7,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Cheesy Fiesta Potatoes (V)",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 520,
+    "carb_g": 29,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Cinnabon Delights (2 Pk) (V)",
+   "kind": "item",
+   "serving": "2 pieces",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 11,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 70,
+    "carb_g": 15,
+    "fiber_g": "<1",
+    "sugar_g": 9,
+    "added_sugar_g": 9,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Cinnabon Delights (12 Pk - Serves 4) (V)",
+   "kind": "item",
+   "serving": "12 pieces",
+   "nutrients": {
+    "cal": 1010,
+    "fat_g": 68,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 430,
+    "carb_g": 88,
+    "fiber_g": 5,
+    "sugar_g": 52,
+    "added_sugar_g": 52,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Cinnamon Twists (V)",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 27,
+    "fiber_g": "<1",
+    "sugar_g": 11,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Diablo Sauce Packet (V)",
+   "kind": "item",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Fire Sauce Packet (V)",
+   "kind": "item",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Hot Sauce Packet (V)",
+   "kind": "item",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Mild Sauce Packet (V)",
+   "kind": "item",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Nacho Fries",
+   "kind": "item",
+   "serving": "1 regular",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 21,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 790,
+    "carb_g": 36,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Large Nacho Fries",
+   "kind": "item",
+   "serving": "1 large",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 29,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1090,
+    "carb_g": 52,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Pintos N Cheese (V)",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 680,
+    "carb_g": 19,
+    "fiber_g": 7,
+    "sugar_g": 1,
+    "added_sugar_g": "<1",
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "sides & sweets",
+   "name": "Caramel Apple Empanada",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 14,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 250,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "cantina chicken menu",
+   "name": "Cantina Chicken Rolled Quesadilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 28,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1410,
+    "carb_g": 46,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "added_sugar_g": 1,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "cantina chicken menu",
+   "name": "Cantina Chicken Soft Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 10,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 530,
+    "carb_g": 19,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "added_sugar_g": "<1",
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "new",
+   "name": "Crispy Chicken Strips - 2 piece",
+   "kind": "item",
+   "serving": "2 pieces",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 11,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 710,
+    "carb_g": 19,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "new",
+   "name": "Crispy Chicken Strips - 4 piece",
+   "kind": "item",
+   "serving": "4 pieces",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 22,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1420,
+    "carb_g": 39,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "new",
+   "name": "Cheesy Gordita Crunch Sliders - Beef",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 750,
+    "carb_g": 30,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "added_sugar_g": "<1",
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "new",
+   "name": "Cheesy Gordita Crunch Sliders - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 700,
+    "carb_g": 28,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "new",
+   "name": "Cheesy Gordita Crunch Sliders - Steak",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 770,
+    "carb_g": 28,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "added_sugar_g": 1,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Blue Raspberry Freeze (16 oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "added_sugar_g": 30,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Blue Raspberry Freeze (20 oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "added_sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Mtn Dew Baja Blast Freeze (16 oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "added_sugar_g": 41,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Mtn Dew Baja Blast Freeze (20 oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 51,
+    "added_sugar_g": 51,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Premium Roast Coffee - Hot",
+   "kind": "item",
+   "serving": "1 cup",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Premium Roast Coffee - Iced",
+   "kind": "item",
+   "serving": "1 cup",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Hot Coffee with Creamer",
+   "kind": "item",
+   "serving": "1 cup",
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 10,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "added_sugar_g": 7,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Orange Juice",
+   "kind": "item",
+   "serving": "1 bottle",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 33,
+    "fiber_g": "<1",
+    "sugar_g": 28,
+    "added_sugar_g": 28,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Guacamole",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   },
+   "note": "official order page shows 'Adds 35 Cal'"
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Nacho Cheese Sauce",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Spicy Ranch",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 25,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Onions",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Pico De Gallo",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Jalapeno Peppers",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Beans",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Three-Cheese Blend",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Potatoes",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Chicken",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 45,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Steak",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Seasoned Fries",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Purple Cabbage",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Black Beans",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Seasoned Rice",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Slow-Roasted Chicken",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Onion and Cilantro Blend",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Fiesta Strips",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Red Sauce",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Creamy Jalapeno Sauce",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 25,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Chipotle Sauce",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 25,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "add-ons (calories only)",
+   "name": "Avocado Ranch Sauce",
+   "kind": "component",
+   "serving": "added to a Crunchy Taco Supreme",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "added_sugar_g": null,
+    "protein_g": null
+   }
+  }
+ ],
+ "counts": {
+  "items": 73,
+  "components": 22
+ }
+}

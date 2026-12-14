@@ -1,0 +1,20 @@
+{
+ "chain": "Dairy Queen",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.dairyqueen.com/en-us/nutrition/food-treats/", "what": "DQ's official Food & Treats nutrition tables (HTML). The page says the nutrition and allergy information is current as of August 26, 2024, that it applies to DQ Grill & Chill and Brazier locations, and that values come from R-TECH and Commercial Testing Laboratory analyses.", "used_for": "every food and treat row"},
+  {"url": "https://www.dairyqueen.com/en-us/nutrition/breakfast/", "what": "DQ's official Breakfast nutrition table (HTML), marked current as of September 2020.", "used_for": "BREAKFAST section"}
+ ],
+ "extraction_note": "All food tables, the newer of the two treat blocks on the page (it repeats every row of the older block and adds Mint OREO and Mocha Brownie Mudslide Blizzards plus DQ Coffee Coolers), and the breakfast table were copied as printed and checked against the page by checksum. Columns: calories, fat calories, total/saturated/trans fat, cholesterol, sodium, carbs, fiber, sugars, protein; blank cells stay empty. The page prints no grams per serving, so serving_g is empty except in SUPPLEMENTAL FACTS, which has its own columns (serving grams, no fat calories, vitamin % Daily Value; '-' left empty). Serving holds the size printed in the name (Mini, Small, Medium, Large, Kids', Double, Triple, N pc, oz, 6 Pack, Store Made vs RTD). Allergens are kept in the note as the published codes; the code legend sits behind a link and was not decoded. The 4-piece Parmesan Garlic Sauced & Tossed basket row is misaligned on the page, so only calories through saturated fat are kept. The LIMITED TIME treats block lists Dipped Cones with fat calories 0 while CONES lists them with real values; both are copied as printed. Orange Julius drinks appear because DQ lists them; Orange Julius's own site was not used. Registered and trademark marks were dropped from names.",
+ "ordering_model": {
+  "type": "sized_treats_plus_add_ins",
+  "component_sections": ["DRESSING, SAUCES, AND DIPS", "MOBILE ADD ONS", "SUPPLEMENTAL FACTS"],
+  "note": "Blizzards, shakes, sundaes, cones, Misty drinks and smoothies come in sizes (Mini/Kids', Small, Medium, Large, XLarge), one row per size. Extra Blizzard mix-ins and toppings are listed per size group (Mini/Small Blizzard or Medium/Large Blizzard; sundae/shake/malt); add that row to the base treat. 'Make It A Malt Adds' is the malt add per shake size. Burgers are listed whole as Single/Double/Triple; baskets include their sides as listed. Smoothie boosts and Add A Banana are in SUPPLEMENTAL FACTS. Breakfast cheeses are add-ons."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item"
+}

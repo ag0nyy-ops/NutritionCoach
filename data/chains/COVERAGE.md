@@ -21,7 +21,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | KFC | 163 | 68 | yes, each chicken piece by recipe, tender and nugget count, side size, sauce and dressing | https://www.kfc.com/full-nutrition-guide | 2026-12-14 | Full: whole interactive guide (updated 11/30/2026, served through its embedded vendor table); no grams published |
 | Arby's | 181 | 39 | yes, sandwich add-on toppings with portions, side sizes and counts, sauce cups | https://www.arbys.com/nutrition | 2026-12-14 | Full: whole Nov 2026 guide (PDF linked from that page); grams for food, drinks by size word only |
 | Sonic Drive-In | 426 | 155 | yes, drink add-ins per cup size, burger toppings and dipping sauces | https://www.sonicdrivein.com/nutrition-allergen/ | 2026-12-14 | Full: whole November 2026 nutrition guide PDF (linked from that page), all 27 sections; no grams or fl oz per cup size published |
-| Dairy Queen |  |  |  |  |  | Not started |
+| Dairy Queen | 270 | 56 | yes, Blizzard mix-ins and toppings per size group, malt adds, smoothie boosts, dips and breakfast cheeses | https://www.dairyqueen.com/en-us/nutrition/food-treats/ | 2026-12-14 | Full: every food and treat table on that page (current as of Aug 26 2024, Grill & Chill/Brazier) plus the breakfast page (Sept 2020); no grams per serving except smoothie boosts |
 | Jack in the Box |  |  |  |  |  | Not started |
 | Panda Express |  |  |  |  |  | Not started |
 | Qdoba |  |  |  |  |  | Not started |

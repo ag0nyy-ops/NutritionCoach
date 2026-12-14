@@ -4,6 +4,10 @@ name: Food database
 # and uploads the database as an artifact (it is too big for git). Also runs the NutritionCore Swift tests on macOS.
 on:
   workflow_dispatch:
+    inputs:
+      fdc_url:
+        description: "USDA Branded Foods JSON zip URL (blank = find the newest)"
+        required: false
   pull_request:
     paths:
       - "tools/fooddb/**"
@@ -31,6 +35,8 @@ jobs:
       - name: Unit tests
         run: cd tools && python3 -m unittest discover -s fooddb/tests -t fooddb
       - name: Download sources
+        env:
+          FDC_BRANDED_URL: ${{ inputs.fdc_url }}
         run: python3 tools/fooddb/fetch.py "$RUNNER_TEMP/fooddata" && ls -la "$RUNNER_TEMP/fooddata"
       - name: Build grocery.sqlite
         run: |

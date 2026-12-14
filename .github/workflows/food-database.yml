@@ -53,7 +53,7 @@ jobs:
       - name: Barcode coverage
         run: |
           python3 tools/fooddb/coverage.py --off "$RUNNER_TEMP/fooddata"/en.openfoodfacts.org.products.csv.gz \
-            --db out/grocery.sqlite --app-db out/grocery-app.sqlite --usda-only-db "$RUNNER_TEMP/usda-only.sqlite" \
+            --db out/grocery.sqlite --app-db out/grocery-app.sqlite --bundled App/Resources/foods.sqlite --usda-only-db "$RUNNER_TEMP/usda-only.sqlite" \
             --sample 1000 --out out/coverage.json
       - name: Summary
         run: |
@@ -63,7 +63,8 @@ jobs:
           size = os.path.getsize("out/grocery.sqlite")
           line = (f"full: {size/1e6:.0f} MB, {r.get('search rows')} search rows, {r.get('barcodes')} barcodes, "
                   f"{c.get('found %')}% of top {c.get('sample')} US barcodes (USDA only {c.get('found usda only %')}%). "
-                  f"in the app: {app.get('size MB')} MB, {app.get('rows')} products, {app.get('barcodes')} barcodes, {c.get('found in app %')}%")
+                  f"in the app: {app.get('size MB')} MB, {app.get('rows')} products, {app.get('barcodes')} barcodes, {c.get('found in app %')}%; "
+                  f"on the phone with the bundled foods: {c.get('found on the phone %')}%")
           print(f"::notice title=Food database::{line}")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
               f.write("## Food database\n\n" + line + "\n\n```json\n" + json.dumps({"report": r, "app": app, "coverage": c}, indent=1) + "\n```\n")

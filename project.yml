@@ -105,7 +105,6 @@ targets:
       - package: NutritionCore
       - package: NutritionKit
         product: NutritionShared
-      - target: NutritionWatchWidgets
     info:
       path: Watch/Info.plist
       properties:
@@ -125,31 +124,6 @@ targets:
       properties:
         com.apple.developer.healthkit: true
         com.apple.developer.healthkit.access: []
-        com.apple.security.application-groups: [group.com.jay.NutritionCoach]
-  NutritionWatchWidgets:
-    type: app-extension
-    platform: watchOS
-    deploymentTarget: "26.0"
-    sources:
-      - WatchWidgets
-    dependencies:
-      - package: NutritionCore
-      - package: NutritionKit
-        product: NutritionShared
-    info:
-      path: WatchWidgets/Info.plist
-      properties:
-        CFBundleDisplayName: Nutrition
-        NSExtension:
-          NSExtensionPointIdentifier: com.apple.widgetkit-extension
-    settings:
-      base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.jay.NutritionCoach.watchkitapp.widgets
-        TARGETED_DEVICE_FAMILY: "4"
-        SKIP_INSTALL: YES
-    entitlements:
-      path: WatchWidgets/NutritionWatchWidgets.entitlements
-      properties:
         com.apple.security.application-groups: [group.com.jay.NutritionCoach]
   NutritionCoachUITests:
     type: bundle.ui-testing

@@ -19,7 +19,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Raising Cane's | 101 | 16 | yes, each part (finger, fries, sauce, toast, slaw) plus combo recipes | https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf | 2026-12-14 | Full: whole Aug 2026 guide; printed combo totals don't equal their parts (noted) |
 | Popeyes | 31 | 38 | yes, each chicken piece, tender count, side size and sauce | https://plk-use1-prod.sites.rbictg.com/nutrition/PLK_Nutrition.pdf | 2026-12-14 | Full: whole Nov 2026 guide; no grams or cup sizes published |
 | KFC | 163 | 68 | yes, each chicken piece by recipe, tender and nugget count, side size, sauce and dressing | https://www.kfc.com/full-nutrition-guide | 2026-12-14 | Full: whole interactive guide (updated 11/30/2026, served through its embedded vendor table); no grams published |
-| Arby's |  |  |  |  |  | Not started |
+| Arby's | 181 | 39 | yes, sandwich add-on toppings with portions, side sizes and counts, sauce cups | https://www.arbys.com/nutrition | 2026-12-14 | Full: whole Nov 2026 guide (PDF linked from that page); grams for food, drinks by size word only |
 | Sonic Drive-In |  |  |  |  |  | Not started |
 | Dairy Queen |  |  |  |  |  | Not started |
 | Jack in the Box |  |  |  |  |  | Not started |

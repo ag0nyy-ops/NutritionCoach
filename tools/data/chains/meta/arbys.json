@@ -1,0 +1,16 @@
+{
+ "chain": "Arby's",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://assets.ctfassets.net/30q5w5l98nbx/6CplhZeKpu7X9ts2pSE3Lg/624b24407875e1dbdf6f07f0da28897e/Arbys_Nutritional_and_Allergen_NOV_2026.pdf", "what": "Arby's Nutrition & Allergen Information (U.S.), November 2026 (10 pages, 'effective as of October 2026'), the 'Nutrition & Allergen Guide' link on https://www.arbys.com/nutrition", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were taken from the PDF's own text layer (page by page, 12 numeric columns each, checksummed against the page) and one row with no text name was read off the rendered page (Classic Shirley Temple – XL). Serving weight in grams is printed for food; fountain drinks print only a size word (Small/Med/Large/XL) and milks '8oz', so those have no serving_g. Allergen text and the guide's markers (†, *, •, °) are kept in each row's note. Value menu, kids menu and breakfast repeat some sides and sauces; they are kept under their own sections.",
+ "ordering_model": {
+  "type": "sandwich_plus_toppings_and_sides",
+  "component_sections": ["TOPPINGS", "SIGNATURE SIDES"],
+  "note": "Arby's sandwiches are whole items; the guide lists add-on toppings (bacon, cheese slices, cheese sauce, crispy onions, red ranch, tomato, red onion, bun) with portion sizes so a customized sandwich can be logged as the item plus or minus toppings. Sauces marked 'Adds' are extra cups or packets. Meals are a sandwich plus a side (fries by size, potato cakes by count) and a drink by size; the guide lists no meal totals."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

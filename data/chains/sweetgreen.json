@@ -1,0 +1,1094 @@
+{
+ "chain": "Sweetgreen",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.sweetgreen.com/nutrition/nomad",
+   "what": "Sweetgreen's Nutrition + Allergens Guide for its NoMad location (1153 Broadway, New York, NY), reached from sweetgreen.com/menu via 'Nutrition + Allergens Guide' (sweetgreen.com/nutrition, which asks for a location).",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the location's 8 nutrition tables was copied as printed (56 rows). Menus vary by location, so these values are for the NoMad (New York) menu; other locations may list different items. Serving grams are as printed; '-' (packaged items and drinks) is left empty. Drinks printed as '(Regular)' and '(Large)' are split into two servings of one name. The page's Ingredients section lists each item's default build with ingredient grams; that build is kept in the note. Sweetgreen does not publish nutrition per ingredient on this page, so there are no component rows. Allergens were left out.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": [],
+  "component_sections": [],
+  "note": "Bowls, salads, plates and wraps can be customized, but only the default builds have nutrition. Each default build is listed in its row's note with ingredient grams; per-ingredient nutrition is not published here."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Warm Plates",
+   "name": "Jammy Sunday Chicken",
+   "kind": "item",
+   "serving": "1 plate",
+   "nutrients": {
+    "cal": 960,
+    "fat_g": 47,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 2210,
+    "carb_g": 99,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 40
+   },
+   "serving_g": 582,
+   "note": "default build: Umami Rice (190g), Spicy Broccoli (66g), Sweet Onion Jammy (28g), Antibiotic-Free Rotisserie-Seasoned Chicken (150g), Warm Roasted Sweet Potatoes (98g), Lemon Squeeze (15g), Green Goddess Ranch (35g)"
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Wild Chicken Bello",
+   "kind": "item",
+   "serving": "1 plate",
+   "nutrients": {
+    "cal": 965,
+    "fat_g": 43,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 2440,
+    "carb_g": 105,
+    "fiber_g": 11,
+    "sugar_g": 18,
+    "protein_g": 39
+   },
+   "serving_g": 622,
+   "note": "default build: Wild Rice (190g), Sweet Onion Jammy (28g), Warm Portobello Mix (65g), Napa Cabbage Slaw (49g), Antibiotic-Free Rotisserie-Seasoned Chicken (150g), Warm Roasted Sweet Potatoes (98g), Charred Jalapeño Ranch (42g)"
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Caramelized Garlic Steak",
+   "kind": "item",
+   "serving": "1 plate",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 41,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1900,
+    "carb_g": 95,
+    "fiber_g": 9,
+    "sugar_g": 8,
+    "protein_g": 36
+   },
+   "serving_g": 525,
+   "note": "default build: Wild Rice (190g), Spicy Broccoli (66g), Sweet Onion Jammy (28g), Antibiotic-Free Grass-Fed Caramelized Garlic Steak (104g), Warm Roasted Sweet Potatoes (98g), Pesto Vinaigrette (39g)"
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Miso Glazed Salmon",
+   "kind": "item",
+   "serving": "1 plate",
+   "nutrients": {
+    "cal": 915,
+    "fat_g": 50,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1660,
+    "carb_g": 84,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 34
+   },
+   "serving_g": 534,
+   "note": "default build: Umami Rice (190g), Cucumbers (44g), Nori Sesame Seasoning (2g), Crispy Onions (6g), Antibiotic-Free Miso Glazed Salmon (117g), Napa Cabbage Slaw (49g), Avocado Mash (66g), Lemon Squeeze (15g), Spicy Cashew (45g)"
+  },
+  {
+   "section": "Warm Plates",
+   "name": "Hot Honey Chicken",
+   "kind": "item",
+   "serving": "1 plate",
+   "nutrients": {
+    "cal": 875,
+    "fat_g": 38,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 2630,
+    "carb_g": 72,
+    "fiber_g": 8,
+    "sugar_g": 19,
+    "protein_g": 50
+   },
+   "serving_g": 570,
+   "note": "default build: Golden Quinoa (166g), Crispy Onions (6g), Antibiotic-Free Blackened Chicken (210g), Napa Cabbage Slaw (49g), Warm Roasted Sweet Potatoes (98g), Hot Honey Mustard Sauce (41g)"
+  },
+  {
+   "section": "Wraps",
+   "name": "Classic Chicken Caesar",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 990,
+    "fat_g": 60,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 2484,
+    "carb_g": 64,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 47
+   },
+   "serving_g": 486,
+   "note": "default build: Chopped Romaine (140g), Tortilla (102g), Garlic Breadcrumbs (14g), Parmesan Crisps (20g), Antibiotic-Free Roasted Chicken (100g), Shaved Parmesan (17g), Caesar (78g), Lemon Squeeze (15g)"
+  },
+  {
+   "section": "Wraps",
+   "name": "Cali Chicken Club",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 1205,
+    "fat_g": 84,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 2843,
+    "carb_g": 73,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 47
+   },
+   "serving_g": 590,
+   "note": "default build: Chopped Romaine (140g), Tortilla (102g), Tomatoes (46g), Garlic Breadcrumbs (14g), Antibiotic-Free Roasted Chicken (100g), Crumbled Bacon (20g), Avocado Mash (66g), Garlic Aioli (102g)"
+  },
+  {
+   "section": "Wraps",
+   "name": "Chicken Jalapeño Ranch",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 1360,
+    "fat_g": 80,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 3632,
+    "carb_g": 114,
+    "fiber_g": 5,
+    "sugar_g": 18,
+    "protein_g": 42
+   },
+   "serving_g": 646,
+   "note": "default build: Tortilla (102g), Umami Rice (95g), Shredded Cabbage (25g), Pickled Onions (38g), Corn Salsa (120g), Antibiotic-Free Blackened Chicken (105g), White Cheddar (35g), Charred Jalapeño Ranch (126g)"
+  },
+  {
+   "section": "Wraps",
+   "name": "Umami Chicken Rice",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 1070,
+    "fat_g": 48,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 2585,
+    "carb_g": 96,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 55
+   },
+   "serving_g": 494,
+   "note": "default build: Tortilla (102g), Umami Rice (95g), Shredded Cabbage (25g), Sweet Onion Jammy (28g), Crumbled Bacon (20g), White Cheddar (35g), Antibiotic-Free Rotisserie-Seasoned Chicken (150g), Pesto Vinaigrette (39g)"
+  },
+  {
+   "section": "Bowls",
+   "name": "Chicken Avocado Ranch",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 715,
+    "fat_g": 42,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1630,
+    "carb_g": 56,
+    "fiber_g": 8,
+    "sugar_g": 9,
+    "protein_g": 27
+   },
+   "serving_g": 525,
+   "note": "default build: Chopped Romaine (140g), Umami Rice (95g), Apples (32g), Pickled Onions (38g), Garlic Breadcrumbs (14g), Antibiotic-Free Blackened Chicken (105g), Avocado Mash (66g), Green Goddess Ranch (35g)"
+  },
+  {
+   "section": "Bowls",
+   "name": "Crispy Rice Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 31,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1225,
+    "carb_g": 61,
+    "fiber_g": 8,
+    "sugar_g": 9,
+    "protein_g": 33
+   },
+   "serving_g": 457,
+   "note": "default build: Organic Arugula (60g), Wild Rice (95g), Cilantro (5g), Cucumbers (44g), Shredded Cabbage (25g), Roasted Almonds (14g), Crispy Rice (26g), Raw Carrots (23g), Antibiotic-Free Blackened Chicken (105g), Lime Squeeze (15g), Spicy Cashew (45g)"
+  },
+  {
+   "section": "Bowls",
+   "name": "Harvest Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 42,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1265,
+    "carb_g": 60,
+    "fiber_g": 10,
+    "sugar_g": 12,
+    "protein_g": 40
+   },
+   "serving_g": 425,
+   "note": "default build: Organic Shredded Kale (70g), Wild Rice (95g), Roasted Sweet Potatoes (39g), Roasted Almonds (14g), Apples (32g), Goat Cheese (34g), Antibiotic-Free Roasted Chicken (100g), Balsamic Vinaigrette (41g)"
+  },
+  {
+   "section": "Bowls",
+   "name": "Chicken Pesto Parm",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1561,
+    "carb_g": 30,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 38
+   },
+   "serving_g": 420,
+   "note": "default build: Organic Baby Spinach (60g), Golden Quinoa (83g), Spicy Broccoli (33g), Tomatoes (46g), Garlic Breadcrumbs (14g), Antibiotic-Free Roasted Chicken (100g), Shaved Parmesan (17g), Pesto Vinaigrette (39g), Sweetgreen Hot Sauce (28g)"
+  },
+  {
+   "section": "Bowls",
+   "name": "Steak Honey Crunch",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 605,
+    "fat_g": 33,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1825,
+    "carb_g": 43,
+    "fiber_g": 5,
+    "sugar_g": 16,
+    "protein_g": 32
+   },
+   "serving_g": 466,
+   "note": "default build: Chopped Romaine (140g), Golden Quinoa (83g), Tomatoes (46g), Pickled Onions (38g), Garlic Breadcrumbs (14g), Antibiotic-Free Grass-Fed Caramelized Garlic Steak (104g), Hot Honey Mustard Sauce (41g)"
+  },
+  {
+   "section": "Bowls",
+   "name": "Shroomami",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 665,
+    "fat_g": 45,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1250,
+    "carb_g": 51,
+    "fiber_g": 11,
+    "sugar_g": 7,
+    "protein_g": 20
+   },
+   "serving_g": 457,
+   "note": "default build: Organic Shredded Kale (70g), Wild Rice (95g), Basil (7g), Cucumbers (44g), Shredded Cabbage (25g), Roasted Almonds (14g), Warm Portobello Mix (65g), Roasted Tofu (101g), Miso Sesame Ginger (36g)"
+  },
+  {
+   "section": "Bowls",
+   "name": "Omega Glow",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 45,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1138,
+    "carb_g": 52,
+    "fiber_g": 7,
+    "sugar_g": 10,
+    "protein_g": 32
+   },
+   "serving_g": 515,
+   "note": "default build: Chopped Romaine (140g), Umami Rice (95g), Cilantro (5g), Shredded Cabbage (25g), Roasted Almonds (14g), Raw Carrots (23g), Corn Salsa (60g), Antibiotic-Free Miso Glazed Salmon (117g), Miso Sesame Ginger (36g)"
+  },
+  {
+   "section": "Salads",
+   "name": "Guacamole Greens",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 505,
+    "fat_g": 30,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1685,
+    "carb_g": 32,
+    "fiber_g": 7,
+    "sugar_g": 12,
+    "protein_g": 27
+   },
+   "serving_g": 614,
+   "note": "default build: Chopped Romaine (140g), Organic Spring Mix (70g), Shredded Cabbage (25g), Pickled Onions (38g), Corn Salsa (120g), Antibiotic-Free Roasted Chicken (100g), Avocado Mash (66g), Lime Squeeze (15g), Lime Cilantro Jalapeño Sauce (40g)"
+  },
+  {
+   "section": "Salads",
+   "name": "Chicken Sesame Crunch Salad",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 615,
+    "fat_g": 29,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1433,
+    "carb_g": 54,
+    "fiber_g": 9,
+    "sugar_g": 21,
+    "protein_g": 35
+   },
+   "serving_g": 496,
+   "note": "default build: Chopped Romaine (140g), Organic Shredded Kale (70g), Shredded Cabbage (25g), Sesame Crunch (21g), Raw Carrots (23g), Crispy Noodles (33g), Antibiotic-Free Roasted Chicken (100g), Napa Cabbage Slaw (49g), Citrus Sesame Vinaigrette (35g)"
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Chicken",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 35,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1935,
+    "carb_g": 30,
+    "fiber_g": 8,
+    "sugar_g": 12,
+    "protein_g": 37
+   },
+   "serving_g": 541,
+   "note": "default build: Chopped Romaine (140g), Organic Shredded Kale (70g), Cilantro (5g), Tomatoes (46g), Pickled Onions (38g), Garlic Breadcrumbs (14g), Raw Carrots (23g), Antibiotic-Free Blackened Chicken (105g), Feta Crumble (33g), Caesar (39g), Sweetgreen Hot Sauce (28g)"
+  },
+  {
+   "section": "Salads",
+   "name": "Super Green Goddess",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 465,
+    "fat_g": 32,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1230,
+    "carb_g": 36,
+    "fiber_g": 13,
+    "sugar_g": 8,
+    "protein_g": 12
+   },
+   "serving_g": 347,
+   "note": "default build: Organic Shredded Kale (70g), Organic Baby Spinach (60g), Roasted Sweet Potatoes (39g), Shredded Cabbage (25g), Spicy Broccoli (33g), Roasted Almonds (14g), Raw Carrots (23g), Seasoned Chickpeas (48g), Green Goddess Ranch (35g)"
+  },
+  {
+   "section": "Salads",
+   "name": "Kale Caesar",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 545,
+    "fat_g": 35,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 1549,
+    "carb_g": 18,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 41
+   },
+   "serving_g": 415,
+   "note": "default build: Chopped Romaine (140g), Organic Shredded Kale (70g), Garlic Breadcrumbs (14g), Parmesan Crisps (20g), Antibiotic-Free Roasted Chicken (100g), Shaved Parmesan (17g), Caesar (39g), Lemon Squeeze (15g)"
+  },
+  {
+   "section": "Salads",
+   "name": "Hummus Crunch",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 505,
+    "fat_g": 27,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1818,
+    "carb_g": 42,
+    "fiber_g": 10,
+    "sugar_g": 12,
+    "protein_g": 21
+   },
+   "serving_g": 562,
+   "note": "default build: Chopped Romaine (140g), Organic Shredded Kale (70g), Basil (7g), Cucumbers (44g), Shredded Cabbage (25g), Tomatoes (46g), Garlic Breadcrumbs (14g), Seasoned Chickpeas (48g), Hummus (47g), Napa Cabbage Slaw (49g), Feta Crumble (33g), Pesto Vinaigrette (39g)"
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Ranchy Chicken + Rice",
+   "kind": "item",
+   "serving": "1 kids' meal",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 32,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1330,
+    "carb_g": 34,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 33
+   },
+   "serving_g": 294,
+   "note": "default build: Wild Rice (95g), Cucumbers (44g), Parmesan Crisps (20g), Antibiotic-Free Roasted Chicken (100g), Green Goddess Ranch (35g)"
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Honest Kids Apple Juice",
+   "kind": "item",
+   "serving": "1 kids' meal",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Mini Mezze",
+   "kind": "item",
+   "serving": "1 kids' meal",
+   "nutrients": {
+    "cal": 295,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 730,
+    "carb_g": 26,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 30
+   },
+   "serving_g": 219,
+   "note": "default build: Cucumbers (44g), Focaccia Breadstick (28g), Hummus (47g), Antibiotic-Free Roasted Chicken (100g)"
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Little Harvest",
+   "kind": "item",
+   "serving": "1 kids' meal",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 29,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 970,
+    "carb_g": 29,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 25
+   },
+   "serving_g": 271,
+   "note": "default build: Apples (32g), Antibiotic-Free Roasted Chicken (100g), Warm Roasted Sweet Potatoes (98g), Balsamic Vinaigrette (41g)"
+  },
+  {
+   "section": "Sides",
+   "name": "Olive Oil Tortilla",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 610,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Rosemary Focaccia",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 530,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "SG X Siete: Green Goddess Ranch Potato Chips",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 220,
+    "carb_g": 23,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Hummus + Focaccia",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 11,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 660,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 10
+   },
+   "serving_g": 47,
+   "note": "default build: Hummus (47g)"
+  },
+  {
+   "section": "Sides",
+   "name": "Siete Sea Salt Potato Chips",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Roasted Sweet Potatoes + Hot Honey Mustard",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 21,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1010,
+    "carb_g": 49,
+    "fiber_g": 6,
+    "sugar_g": 19,
+    "protein_g": 4
+   },
+   "serving_g": 237,
+   "note": "default build: Warm Roasted Sweet Potatoes (196g), Hot Honey Mustard Sauce (41g)"
+  },
+  {
+   "section": "Sides",
+   "name": "Roasted Sweet Potatoes + Green Goddess Ranch",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 26,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1010,
+    "carb_g": 41,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 5
+   },
+   "serving_g": 231,
+   "note": "default build: Warm Roasted Sweet Potatoes (196g), Green Goddess Ranch (35g)"
+  },
+  {
+   "section": "Dessert",
+   "name": "Sourdough Chocolate Chip Cookie",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 11,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 200,
+    "carb_g": 32,
+    "fiber_g": 3,
+    "sugar_g": 16,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Dessert",
+   "name": "Crispy Rice Treat",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 80,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Dessert",
+   "name": "Hu Salty Dark Chocolate Bar",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 28,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 28,
+    "fiber_g": 6,
+    "sugar_g": 14,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Dessert",
+   "name": "Hu Cashews + Vanilla Bean Hunks",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 12,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Fresh Blackberry Basil",
+   "kind": "item",
+   "serving": "Regular drink",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 20,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Fresh Blackberry Basil",
+   "kind": "item",
+   "serving": "Large drink",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 30,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Ginger Greens",
+   "kind": "item",
+   "serving": "Regular drink",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Ginger Greens",
+   "kind": "item",
+   "serving": "Large drink",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 29,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Signature Lemonade",
+   "kind": "item",
+   "serving": "Regular drink",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Signature Lemonade",
+   "kind": "item",
+   "serving": "Large drink",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropical Black Tea",
+   "kind": "item",
+   "serving": "Regular drink",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropical Black Tea",
+   "kind": "item",
+   "serving": "Large drink",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Harney & Sons Organic Lemonade",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "OLIPOP Lemon Lime Soda",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 16,
+    "fiber_g": 9,
+    "sugar_g": 4,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "OLIPOP Vintage Cola",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 16,
+    "fiber_g": 9,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Still Water",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Raspberry Lime",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sparkling Water",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Organic Hibiscus Berry Tea",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Organic Jasmine Green Tea",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Loonen Still Water",
+   "kind": "item",
+   "serving": "Large drink",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Health-Ade Kombucha Blueberry Pomegranate",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Lemon",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 3,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 56,
+  "components": 0
+ }
+}

@@ -1,0 +1,113 @@
+section,name,serving,serving_g,kind,used_in,note,cal,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g
+Burgers,Double-Double(R),1 burger,287,item,,,610,34,15,0,110,1670,42,2,9,34
+Burgers,"Double-Double(R), with mustard & ketchup instead of spread",1 burger,280,item,,,550,27,14,0,105,1600,41,2,10,34
+Burgers,"Double-Double(R), Protein Style(R) (bun replaced with lettuce)",1 burger,289,item,,,460,32,15,0,110,1390,12,2,7,30
+Burgers,Cheeseburger,1 burger,229,item,,,430,21,8,0,55,1080,40,2,9,20
+Burgers,"Cheeseburger, with mustard & ketchup instead of spread",1 burger,222,item,,,380,15,7,0,55,1020,39,2,9,20
+Burgers,"Cheeseburger, Protein Style(R) (bun replaced with lettuce)",1 burger,231,item,,,280,19,8,0,55,800,11,2,7,16
+Burgers,Hamburger,1 burger,209,item,,,360,16,5,0,35,670,38,2,8,16
+Burgers,"Hamburger, with mustard & ketchup instead of spread",1 burger,202,item,,,300,10,4,0,35,610,38,2,9,16
+Burgers,"Hamburger, Protein Style(R) (bun replaced with lettuce)",1 burger,211,item,,,210,14,4.5,0,35,390,9,2,6,12
+Drinks,Coca-Cola,small (11 fl oz),,item,,,130,0,0,0,0,35,37,0,37,0
+Drinks,Coca-Cola,medium (15 fl oz),,item,,,180,0,0,0,0,50,50,0,50,0
+Drinks,Coca-Cola,large (22 fl oz),,item,,,270,0,0,0,0,75,74,0,74,0
+Drinks,Coca-Cola,x-large (29 fl oz),,item,,,360,0,0,0,0,95,97,0,97,0
+Drinks,Diet Coke,small (11 fl oz),,item,,,0,0,0,0,0,45,0,0,0,0
+Drinks,Diet Coke,medium (15 fl oz),,item,,,0,0,0,0,0,60,<1,0,0,0
+Drinks,Diet Coke,large (22 fl oz),,item,,,0,0,0,0,0,90,<1,0,0,0
+Drinks,Diet Coke,x-large (29 fl oz),,item,,,0,0,0,0,0,115,<1,0,0,0
+Drinks,Cherry Coke,small (11 fl oz),,item,,,140,0,0,0,0,40,38,0,38,0
+Drinks,Cherry Coke,medium (15 fl oz),,item,,,190,0,0,0,0,50,52,0,52,0
+Drinks,Cherry Coke,large (22 fl oz),,item,,,280,0,0,0,0,75,77,0,77,0
+Drinks,Cherry Coke,x-large (29 fl oz),,item,,,370,0,0,0,0,100,101,0,101,0
+Drinks,Barq's Root Beer,small (11 fl oz),,item,,,140,0,0,0,0,65,37,0,37,0
+Drinks,Barq's Root Beer,medium (15 fl oz),,item,,,190,0,0,0,0,85,50,0,50,0
+Drinks,Barq's Root Beer,large (22 fl oz),,item,,,270,0,0,0,0,125,74,0,74,0
+Drinks,Barq's Root Beer,x-large (29 fl oz),,item,,,360,0,0,0,0,170,97,0,97,0
+Drinks,7-Up,small (11 fl oz),,item,,,130,0,0,0,0,35,35,0,35,0
+Drinks,7-Up,medium (15 fl oz),,item,,,180,0,0,0,0,50,48,0,48,0
+Drinks,7-Up,large (22 fl oz),,item,,,260,0,0,0,0,75,71,0,70,0
+Drinks,7-Up,x-large (29 fl oz),,item,,,350,0,0,0,0,120,93,0,92,0
+Drinks,Dr. Pepper,small (11 fl oz),,item,,,130,0,0,0,0,40,36,0,35,0
+Drinks,Dr. Pepper,medium (15 fl oz),,item,,,180,0,0,0,0,55,49,0,48,0
+Drinks,Dr. Pepper,large (22 fl oz),,item,,,260,0,0,0,0,80,72,0,70,0
+Drinks,Dr. Pepper,x-large (29 fl oz),,item,,,350,0,0,0,0,105,94,0,93,0
+Drinks,Signature Pink Lemonade,small (11 fl oz),,item,,,150,0,0,0,0,25,35,0,33,0
+Drinks,Signature Pink Lemonade,medium (15 fl oz),,item,,,200,0,0,0,0,30,48,0,45,0
+Drinks,Signature Pink Lemonade,large (22 fl oz),,item,,,300,0,0,0,0,50,70,0,66,0
+Drinks,Signature Pink Lemonade,x-large (29 fl oz),,item,,,400,0,0,0,0,65,93,0,87,0
+Drinks,Lite Pink Lemonade,small (11 fl oz),,item,,,5,0,0,0,0,25,3,0,0,0
+Drinks,Lite Pink Lemonade,medium (15 fl oz),,item,,,10,0,0,0,0,35,4,0,0,0
+Drinks,Lite Pink Lemonade,large (22 fl oz),,item,,,15,0,0,0,0,50,5,0,0,0
+Drinks,Lite Pink Lemonade,x-large (29 fl oz),,item,,,15,0,0,0,0,65,7,0,0,0
+Drinks,Sweet Iced Tea,small (6 fl oz),,item,,marked with * in the official data; the footnote text is not in it,80,0,0,0,0,0,20,0,20,0
+Drinks,Sweet Iced Tea,medium (9 fl oz),,item,,marked with * in the official data; the footnote text is not in it,110,0,0,0,0,0,30,0,30,0
+Drinks,Sweet Iced Tea,large (14 fl oz),,item,,marked with * in the official data; the footnote text is not in it,180,0,0,0,0,0,46,0,46,0
+Drinks,Sweet Iced Tea,x-large (19 fl oz),,item,,marked with * in the official data; the footnote text is not in it,240,0,0,0,0,0,63,0,63,0
+Drinks,Unsweetened Iced Tea,small (6 fl oz),,item,,,0,0,0,0,0,0,0,0,0,0
+Drinks,Unsweetened Iced Tea,medium (9 fl oz),,item,,,0,0,0,0,0,0,0,0,0,0
+Drinks,Unsweetened Iced Tea,large (14 fl oz),,item,,,0,0,0,0,0,0,0,0,0,0
+Drinks,Unsweetened Iced Tea,x-large (19 fl oz),,item,,,0,0,0,0,0,0,0,0,0,0
+Hot Drinks & Milk,Milk,small (10 fl oz),,item,,,160,7,4,0,25,160,16,0,16,10
+Hot Drinks & Milk,Hot Cocoa,small (8 fl oz),,item,,,160,3,2.5,0,0,240,33,2,29,2
+Hot Drinks & Milk,Hot Cocoa w/ Marshmallows,small (8 fl oz),,item,,,180,3,2.5,0,0,240,33,2,34,2
+Hot Drinks & Milk,Coffee,medium (15 fl oz),,item,,,0,0,0,0,0,0,0,0,0,0
+Hot Drinks & Milk,Decaf Coffee,medium (15 fl oz),,item,,,0,0,0,0,0,0,0,0,0,0
+Shakes,Chocolate Shake,regular (15 fl oz),,item,,,610,30,19,1,110,370,74,0,61,16
+Shakes,Chocolate Shake,large (20 fl oz),,item,,,820,40,26,1.5,150,500,99,0,82,21
+Shakes,Chocolate Shake,x-large (30 fl oz),,item,,,1220,61,39,2,220,750,149,0,122,32
+Shakes,Vanilla Shake,regular (15 fl oz),,item,,,590,31,20,1,115,360,66,0,55,16
+Shakes,Vanilla Shake,large (20 fl oz),,item,,,790,41,26,1.5,150,470,88,0,73,21
+Shakes,Vanilla Shake,x-large (30 fl oz),,item,,,1180,62,40,2,230,710,132,0,110,32
+Shakes,Strawberry Shake,regular (15 fl oz),,item,,,610,30,19,1,110,350,74,0,63,15
+Shakes,Strawberry Shake,large (20 fl oz),,item,,,820,40,25,1.5,145,460,99,0,84,20
+Shakes,Strawberry Shake,x-large (30 fl oz),,item,,,1230,60,38,2,220,700,148,0,126,31
+Burger Ingredients,Bun,regular,66.17,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",calculator's starting build has 1; unrounded calculator values,167.79,1.91,0.19,0,0,287.7,31.29,1,3.57,5.06
+Burger Ingredients,Meat Patty,regular,37.18,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",calculator's starting build has 1; unrounded calculator values,109,7.45,3.59,0,34.42,41.38,0,0,0,10.43
+Burger Ingredients,Seasoning,regular,0.36,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",calculator's starting build has 1; unrounded calculator values,0,0,0,0,0,136.29,0,0,0,0
+Burger Ingredients,Seasoning,light,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (0.36 g) for light; grams for this size not given; calculator's starting build has 1; unrounded calculator values,0,0,0,0,0,68.145,0,0,0,0
+Burger Ingredients,Seasoning,extra,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (0.36 g) for extra; grams for this size not given; calculator's starting build has 1; unrounded calculator values,0,0,0,0,0,272.58,0,0,0,0
+Burger Ingredients,Salt,regular,0.36,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",hidden in the calculator; not selectable in the calculator; unrounded calculator values,0,0,0,0,0,136.29,0,0,0,0
+Burger Ingredients,Salt,light,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (0.36 g) for light; grams for this size not given; hidden in the calculator; not selectable in the calculator; unrounded calculator values,0,0,0,0,0,68.145,0,0,0,0
+Burger Ingredients,Cheese,regular,20.36,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",calculator's starting build has 1; unrounded calculator values,69.37,5.18,3.52,0,18.96,409.14,1.85,0,0.61,3.69
+Burger Ingredients,Cheese (cold),regular,23.6,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",calculator's starting build has 2; hidden in the calculator; not selectable in the calculator; unrounded calculator values,85.93,7.26,4.46,0.31,23.79,427.24,1.24,0,0.56,4.37
+Burger Ingredients,Spread,regular,20,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",unrounded calculator values,72.13,6.52,1.06,0,2.94,196.36,3.14,0.47,1.64,0.22
+Burger Ingredients,Spread,light,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (20 g) for light; grams for this size not given; unrounded calculator values,36.065,3.26,0.53,0,1.47,98.18,1.57,0.235,0.82,0.11
+Burger Ingredients,Spread,extra,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (20 g) for extra; grams for this size not given; unrounded calculator values,144.26,13.04,2.12,0,5.88,392.72,6.28,0.94,3.28,0.44
+Burger Ingredients,Lettuce,regular,18,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",unrounded calculator values,2.02,0,0,0,0,2.02,0.4,0.2,0.4,0.2
+Burger Ingredients,Lettuce,light,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (18 g) for light; grams for this size not given; unrounded calculator values,0.8888,0,0,0,0,0.8888,0.176,0.088,0.176,0.088
+Burger Ingredients,Lettuce,extra,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (18 g) for extra; grams for this size not given; unrounded calculator values,5.1712,0,0,0,0,5.1712,1.024,0.512,1.024,0.512
+Burger Ingredients,Lettuce Wrap,regular,18,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",hidden in the calculator; not selectable in the calculator; unrounded calculator values,6.3973,0,0,0,0,6.3973,1.2668,0.6334,1.2668,0.6334
+Burger Ingredients,Mustard Fried Patty,regular,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",hidden in the calculator; not selectable in the calculator; unrounded calculator values,4.6143,0.2954,0.0188,0.007,0.0699,84,0.3149,0.2345,0.0322,0.2912
+Burger Ingredients,Tomato,regular,41,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",unrounded calculator values,6.93,0,0,0,0,5.54,1.39,0.29,0.82,0.29
+Burger Ingredients,Tomato,light,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (41 g) for light; grams for this size not given; unrounded calculator values,4.0887,0,0,0,0,3.2686,0.8201,0.1711,0.4838,0.1711
+Burger Ingredients,Tomato,extra,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (41 g) for extra; grams for this size not given; unrounded calculator values,11.8503,0,0,0,0,9.4734,2.3769,0.4959,1.4022,0.4959
+Burger Ingredients,Tomato (protein style),regular,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",hidden in the calculator; not selectable in the calculator; unrounded calculator values,11.8486,0,0,0,0,9.4649,2.3837,0.4908,1.4022,0.4908
+Burger Ingredients,Tomato (protein style),light,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",hidden in the calculator; not selectable in the calculator; unrounded calculator values,11.8486,0,0,0,0,9.4649,2.3837,0.4908,1.4022,0.4908
+Burger Ingredients,Tomato (protein style),extra,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",hidden in the calculator; not selectable in the calculator; unrounded calculator values,11.8486,0,0,0,0,9.4649,2.3837,0.4908,1.4022,0.4908
+Burger Ingredients,Onion,regular,26,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",unrounded calculator values,7.91,0,0,0,0,0.88,1.93,0.53,1.58,0.18
+Burger Ingredients,Onion,light,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (26 g) for light; grams for this size not given; unrounded calculator values,4.9042,0,0,0,0,0.5456,1.1966,0.3286,0.9796,0.1116
+Burger Ingredients,Onion,extra,,component,"burger builds (Double-Double(R), Cheeseburger, Hamburger)",the calculator scales the regular portion (26 g) for extra; grams for this size not given; unrounded calculator values,15.82,0,0,0,0,1.76,3.86,1.06,3.16,0.36
+Extras,Grilled Onions,1 serving,,component,extra or add-on on a burger or fries,unrounded calculator values,15.2037,0,0,0,0,1.6902,3.7152,1.0125,3.0402,0.3375
+Extras,Whole Grilled Onion,1 serving,,component,extra or add-on on a burger or fries,unrounded calculator values,7.9042,0,0,0,0,0.8786,1.9323,0.5268,1.5805,0.175
+Extras,Ketchup,1 serving,,component,extra or add-on on a burger or fries,unrounded calculator values,13.2795,0.0143,0.0026,0,0,126.4315,3.0914,0.1872,2.9705,0.1482
+Extras,Mustard,1 serving,,component,extra or add-on on a burger or fries,unrounded calculator values,5.2736,0.3376,0.0216,0.008,0.08,96,0.36,0.268,0.0368,0.3328
+Extras,Pickles,1 serving,37,component,extra or add-on on a burger or fries,unrounded calculator values,3.07,0.1,0.01,0,0,554.43,0.58,0.18,0.29,0.11
+Extras,Chopped Chilies,1 serving,,component,extra or add-on on a burger or fries,unrounded calculator values,1.5301,0.0091,0.0007,0,0,91.5304,0.2132,0.0891,0.0988,0.0696
+Fries,French Fries,1 order,125,item,,,360,15,1.5,0,0,150,49,6,0,6
+Fries,Animal Fries,1 order,229,item,,,620,36,11,0.5,50,1200,59,8,7,16
+Fries,Cheese Fries,1 order,173,item,,,530,30,10,0.5,50,1010,51,6,2,15
+Fries,Salt,1 serving,,component,salt on fries,unrounded calculator value,0,0,0,0,0,136.2857,0,0,0,0
+Condiments,Ketchup Packets,1 packet,11,component,packet added to an order,,10,0,0,0,0,105,3,0,3,0
+Condiments,Mustard Packets,1 packet,7,component,packet added to an order,,5,0,0,0,0,85,0,0,0,0
+Condiments,Spread Packets,1 packet,28,component,packet added to an order,,100,9,1.5,0,5,280,4,1,2,0
+Condiments,Stevia in the Raw,1 packet,1,component,packet added to an order,,5,0,0,0,0,0,<1,0,1,0
+Condiments,Sugar,1 packet,3.5,component,packet added to an order,,15,0,0,0,0,0,3,0,3,0
+Condiments,Creamer,1 packet,10,component,packet added to an order,,10,1,0.5,0,<5,0,<1,0,0,0
+Condiments,Oat Milk Creamer,1 packet,12,component,packet added to an order,,20,0.5,0.5,0,0,15,4,0,3,0
+Add-Ons,Pickles,1 serving,37,component,extra or add-on on a burger or fries,,0,0,0,0,0,550,1,0,0,0
+Add-Ons,Chopped Chilies,1 serving,7,component,extra or add-on on a burger or fries,,0,0,0,0,0,90,0,0,0,0
+Add-Ons,Grilled Onions,1 serving,27,component,extra or add-on on a burger or fries,,15,0,0,0,0,0,4,1,3,0
+Cookout Menu,"Cape Cod Potato Chips, Kettle Cooked",1 bag,42,item,,cookout trailer and event menu only,200,9,0.5,0,0,190,27,2,0,3
+Cookout Menu,Salt and Vinegar Chips,1 bag,43,item,,cookout trailer and event menu only,210,12,1.5,0,0,410,23,2,0,3
+Cookout Menu,Fuji Apple Fruit Crisps (for school events),1 bag,10,item,,cookout trailer and event menu only,40,0,0,0,0,0,10,1,8,0

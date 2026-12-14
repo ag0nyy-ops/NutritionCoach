@@ -1,0 +1,18 @@
+{
+ "chain": "In-N-Out Burger",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.in-n-out.com/customapi/nutrition-data", "what": "In-N-Out's own nutrition data (version 202611241632), the JSON its nutrition calculator loads.", "used_for": "every row"},
+  {"url": "https://www.in-n-out.com/menu/nutrition-calculator", "what": "In-N-Out's nutrition calculator page that loads the data above.", "used_for": "source link; how the build works"},
+  {"url": "https://www.in-n-out.com/docs/default-source/downloads/nutrition_info.pdf", "what": "In-N-Out's printable nutrition guide, linked from in-n-out.com/menu/nutrition-info.", "used_for": "not used; the calculator data has the same menu plus per-ingredient values"}
+ ],
+ "extraction_note": "Every entry of the calculator data was copied (112 rows; the calculatorBeverages list repeats the hot drinks and milk exactly, which the script checks, so it is not added twice). Menu items are rounded values with grams where given; drinks and shakes give fl oz. Burger ingredients, extras and salt are the calculator's unrounded per-ingredient values; floating-point noise was cut to 4 decimals, nothing else was changed. For light and extra ingredient sizes the data repeats the regular portion's grams, so serving_g is empty for those and the note says so. Fat calories are empty in the data, so that column is left out. Entries the calculator hides or does not let you pick (Salt, Cheese (cold), Lettuce Wrap, Mustard Fried Patty, Tomato (protein style)) are kept with a note. Sweet Iced Tea carries an asterisk in the data with no footnote text.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["Burger Ingredients", "Extras", "Add-Ons", "Condiments"],
+  "note": "The calculator builds a burger from parts: bun, patty, seasoning, cheese, spread, lettuce, tomato and onion (spread, lettuce, tomato and onion come light, regular or extra), plus extras like grilled onions, pickles, chopped chilies, ketchup and mustard, and a mustard-fried patty. Protein Style swaps the bun for a lettuce wrap. The three menu burgers and their mustard-and-ketchup and Protein Style versions are also listed whole. Fries come plain, Animal Fries or Cheese Fries."
+ },
+ "modifier_vocabulary": {"confirmed": ["Protein Style", "light", "regular", "extra"], "note": "Protein Style and light/regular/extra come from the official calculator data. Animal Style, receipt abbreviations and the not-so-secret menu terms were not found in an official source, so they are not listed."},
+ "default_kind": "item"
+}

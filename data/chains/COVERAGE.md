@@ -34,7 +34,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Little Caesars | 48 | 34 | base pizza (cheese) and each topping for whole custom round and Detroit-Style pizzas; stuffed crust add-on | https://littlecaesars.com/static/usnutritionguide.pdf (linked from littlecaesars.com/en-us/menu/nutrition/) | 2026-12-14 | done |
 | Culver's | 279 | 30 | sauces, dressings and condiments per cup or packet; burgers by patty count, custard by scoops or size | https://www.nutritionix.com/culvers/menu/premium (linked from culvers.com/nutrition-and-allergen-guide) | 2026-12-14 | done |
 | Whataburger | 210 | 33 | add-ons (avocado, egg, bacon per slice, cheeses per slice, jalapeños, chiles, mushrooms), condiments and sauces per portion cup; guide dated Mar 29, 2021 | https://wbimageserver.whataburger.com/Nutrition.pdf (linked from whataburger.com) | 2026-12-14 | done |
-| In-N-Out Burger |  |  |  |  |  | Not started |
+| In-N-Out Burger | 69 | 43 | burger ingredients (bun, patty, seasoning, cheese, spread, lettuce, tomato, onion; light/regular/extra) with grams, extras, add-ons and packets; Protein Style and mustard-ketchup versions | https://www.in-n-out.com/customapi/nutrition-data (loaded by in-n-out.com/menu/nutrition-calculator) | 2026-12-14 | done |
 | Shake Shack |  |  |  |  |  | Not started |
 | Jimmy John's |  |  |  |  |  | Not started |
 | Firehouse Subs |  |  |  |  |  | Not started |

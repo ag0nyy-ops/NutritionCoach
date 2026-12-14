@@ -1,0 +1,17 @@
+{
+ "chain": "Church's Texas Chicken",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://cdn.sanity.io/files/at6verwz/production/404899e0e50003a294e15b233a0cee39013bc20c.pdf", "what": "Church's Texas Chicken nutrition and allergen information PDF (2 pages), linked as 'Nutrition / Allergen Details' in the footer of https://www.churchs.com.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every row was copied as printed. Column order (read from the rotated headers): Portion, Calories, Calories from Fat, Total Fat, Saturated Fat, Trans Fat, Cholesterol, Sodium, Carbohydrates, Dietary Fiber, Sugars, Protein. The portion column prints 1 for single items and a count for multi-piece orders; no weights are given, so servings are '1 piece', 'N pieces' or '1 serving'. Sides, gravies, rice and drinks come in Regular and Large (drinks also Medium); cup ounces are not printed. Page 1 section names come from the rotated side labels (Main Courses, Sides & Desserts, Sauces, Breakfast, Local Favorites); brown gravy sits in the sauces block. The Dr Pepper Large row prints its sodium (200) slightly above the row's baseline; it was placed in the sodium column, matching Diet Dr Pepper Large. Buttered Corn prints more saturated fat than total fat, Grits prints 23 g fiber, and the two chicken sandwiches share every value but calories; all kept as printed. Allergen columns were left out. The guide says not all products are available in all restaurants.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": ["Regular", "Medium", "Large"],
+  "component_sections": ["Sauces & Gravy"],
+  "note": "Chicken is sold by the piece (wing, leg, thigh, breast, tender, boneless wing) in Original or Spicy, so a box or meal is built from pieces plus sides, a honey-butter biscuit, a sauce and a drink."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

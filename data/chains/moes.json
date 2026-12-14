@@ -1,0 +1,1590 @@
+{
+ "chain": "Moe's Southwest Grill",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/zqt8tllj2cy0/229Bgcvw5c0RwcUkhyghXG/d3722a14b4b1dd925316a8936200f5bd/MOES_1906368_Nutrition_Chart_2026_R4.pdf",
+   "what": "Moe's official 2026 Nutrition Chart PDF, linked as Nutrition from the moes.com footer and served from Moe's own content store. It is an ingredient chart: every ingredient at each portion Moe's uses.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All 3 pages were read glyph by glyph and checked by checksum. Columns: calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars, protein (no potassium, no weights). Names that wrap onto a second line were joined. The chart prints no grams or ounces; portions are the chart's own names (Jr. ingredient portion, ingredient portion, cup, bowl, side, add-on, small/medium/double protein). The protein size key at the foot of the pages says Small = tacos and kids meal, Medium = burrito, bowls, salads, nachos, quesadillas, stacks, Double = double protein items; that key is copied into the serving names. Fresh ingredients are listed once, at the portion added to an entree.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": [
+   "Proteins",
+   "Fresh Ingredients",
+   "Seasoned Rice",
+   "Cilantro Lime Rice",
+   "Pinto Beans",
+   "Black Beans",
+   "Queso (Add-On)",
+   "Guac (Add-On)"
+  ],
+  "note": "Burritos, bowls, tacos, nachos, quesadillas and stacks are built from a tortilla or chips, a protein at the size the entree uses (small for tacos and kids meals, medium for most entrees, double for double-protein items), rice and beans at the burrito or Jr. portion, and fresh ingredients at one portion each. Queso and guac have add-on portions for builds plus side, cup and bowl sizes sold alone. No finished entree totals are published in this chart."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Moe's page."
+ },
+ "default_kind": "component",
+ "rows": [
+  {
+   "section": "Pinto Beans",
+   "name": "Pinto Beans",
+   "kind": "component",
+   "serving": "Jr. ingredient portion (taco, fresh free modifier)",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Pinto Beans",
+   "name": "Pinto Beans",
+   "kind": "component",
+   "serving": "Ingredient portion (burrito, bowl, nacho, quesadilla, stack)",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 12,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Pinto Beans",
+   "name": "Pinto Beans",
+   "kind": "item",
+   "serving": "Cup",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 400,
+    "carb_g": 24,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Pinto Beans",
+   "name": "Pinto Beans",
+   "kind": "item",
+   "serving": "Bowl",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 670,
+    "carb_g": 40,
+    "fiber_g": 10,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Grilled Onions and Peppers",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 25,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 1
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Roasted Corn Salsa",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 9,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 1
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Oaxaca Cheese",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 280,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 10
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "New Pico",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Guac",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 5,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Sour Cream",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 5,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 15,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Romaine Lettuce",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Onions, Diced",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Jalapenos, Pickled",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Jalapenos, Fresh",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Black Olives",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Moe's Sauce",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 410,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Poblano Crema",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 200,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Chili Lime Sauce",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 330,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Hard Rock",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Chipotle Ranch",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 15,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 140,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "SW Vin",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "House-Made Salsa",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Tomatillo Salsa",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "12\" Flour Tortilla",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 51,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 8
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "8\" Flour Tortilla",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "6\" Flour Tortilla",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "6\" Crispy Corn Tortilla/Stack Shell",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Tortilla Chips",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Bacon",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 13,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 710,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 17
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Potatoes",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 220,
+    "carb_g": 29,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 140,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Fresh Ingredients",
+   "name": "Spicy Red Salsa",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "one ingredient portion as added to an entree; the chart prints no weight"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca Cola Zero",
+   "kind": "item",
+   "serving": "Kids cup",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca Cola Zero",
+   "kind": "item",
+   "serving": "Regular cup",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca Cola Zero",
+   "kind": "item",
+   "serving": "Large cup",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Kids cup",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 36,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Regular cup",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 49,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Large cup",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 91,
+    "fiber_g": 1,
+    "sugar_g": 91,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Kids cup",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Regular cup",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Large cup",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Kids cup",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 39,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Regular cup",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 52,
+    "fiber_g": 1,
+    "sugar_g": 52,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Large cup",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 97,
+    "fiber_g": 1,
+    "sugar_g": 97,
+    "protein_g": 0
+   },
+   "note": "fountain cup size; ounces not printed"
+  },
+  {
+   "section": "Tortilla Chips",
+   "name": "Tortilla Chips",
+   "kind": "item",
+   "serving": "Side",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 188,
+    "carb_g": 45,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Tortilla Chips",
+   "name": "Tortilla Chips",
+   "kind": "item",
+   "serving": "Cup",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 36,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 376,
+    "carb_g": 90,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Tortilla Chips",
+   "name": "Tortilla Chips",
+   "kind": "item",
+   "serving": "Bowl",
+   "nutrients": {
+    "cal": 1050,
+    "fat_g": 54,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 564,
+    "carb_g": 135,
+    "fiber_g": 8,
+    "sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Adobo Chicken",
+   "kind": "component",
+   "serving": "Small (tacos, kids meal)",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 255,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Adobo Chicken",
+   "kind": "component",
+   "serving": "Medium (burrito, bowl, salad, nachos, quesadilla, stack)",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 510,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Adobo Chicken",
+   "kind": "component",
+   "serving": "Double (double protein items)",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 10,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 1020,
+    "carb_g": 2,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "White Meat Chicken",
+   "kind": "component",
+   "serving": "Small (tacos, kids meal)",
+   "nutrients": {
+    "cal": 55,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 160,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "White Meat Chicken",
+   "kind": "component",
+   "serving": "Medium (burrito, bowl, salad, nachos, quesadilla, stack)",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 320,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "White Meat Chicken",
+   "kind": "component",
+   "serving": "Double (double protein items)",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 640,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Hand Cut Steak",
+   "kind": "component",
+   "serving": "Small (tacos, kids meal)",
+   "nutrients": {
+    "cal": 65,
+    "fat_g": 4,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 23,
+    "sodium_mg": 250,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Hand Cut Steak",
+   "kind": "component",
+   "serving": "Medium (burrito, bowl, salad, nachos, quesadilla, stack)",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 500,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Hand Cut Steak",
+   "kind": "component",
+   "serving": "Double (double protein items)",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 16,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1000,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Ground Beef",
+   "kind": "component",
+   "serving": "Small (tacos, kids meal)",
+   "nutrients": {
+    "cal": 75,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 250,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Ground Beef",
+   "kind": "component",
+   "serving": "Medium (burrito, bowl, salad, nachos, quesadilla, stack)",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 500,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Ground Beef",
+   "kind": "component",
+   "serving": "Double (double protein items)",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1000,
+    "carb_g": 10,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Tofu",
+   "kind": "component",
+   "serving": "Small (tacos, kids meal)",
+   "nutrients": {
+    "cal": 55,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Tofu",
+   "kind": "component",
+   "serving": "Medium (burrito, bowl, salad, nachos, quesadilla, stack)",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Tofu",
+   "kind": "component",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 18
+   },
+   "note": "the chart labels the third tofu size Large where other proteins say Double"
+  },
+  {
+   "section": "Queso",
+   "name": "Queso",
+   "kind": "item",
+   "serving": "Side",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 45,
+    "sodium_mg": 770,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Queso",
+   "name": "Queso",
+   "kind": "item",
+   "serving": "Cup",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 32,
+    "sat_fat_g": 21,
+    "trans_fat_g": 2,
+    "chol_mg": 95,
+    "sodium_mg": 1590,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Queso",
+   "name": "Queso",
+   "kind": "item",
+   "serving": "Bowl",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 59,
+    "sat_fat_g": 40,
+    "trans_fat_g": 3,
+    "chol_mg": 175,
+    "sodium_mg": 2940,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Queso",
+   "name": "Queso",
+   "kind": "component",
+   "serving": "Add-On",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 10,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 490,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Queso",
+   "name": "Queso",
+   "kind": "component",
+   "serving": "Add-On, Small",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 4,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 210,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Guac",
+   "name": "Guac",
+   "kind": "item",
+   "serving": "Side",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 460,
+    "carb_g": 7,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Guac",
+   "name": "Guac",
+   "kind": "item",
+   "serving": "Cup",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 22,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1040,
+    "carb_g": 15,
+    "fiber_g": 10,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Guac",
+   "name": "Guac",
+   "kind": "item",
+   "serving": "Bowl",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 36,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1730,
+    "carb_g": 26,
+    "fiber_g": 17,
+    "sugar_g": 3,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Guac",
+   "name": "Guac",
+   "kind": "component",
+   "serving": "Add-On",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 4,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Guac",
+   "name": "Guac",
+   "kind": "component",
+   "serving": "Add-On, Small",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Seasoned Rice",
+   "name": "Seasoned Rice",
+   "kind": "component",
+   "serving": "Ingredient for Jr. Burrito",
+   "nutrients": {
+    "cal": 94,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 226,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Seasoned Rice",
+   "name": "Seasoned Rice",
+   "kind": "component",
+   "serving": "Ingredient for Burrito",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 339,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Seasoned Rice",
+   "name": "Seasoned Rice",
+   "kind": "component",
+   "serving": "Cup and Burrito Bowl",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 678,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Seasoned Rice",
+   "name": "Seasoned Rice",
+   "kind": "component",
+   "serving": "Bowl",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 10,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1130,
+    "carb_g": 90,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Cilantro Lime Rice",
+   "name": "Cilantro Lime Rice",
+   "kind": "component",
+   "serving": "Ingredient for Jr. Burrito",
+   "nutrients": {
+    "cal": 93,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 154,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Cilantro Lime Rice",
+   "name": "Cilantro Lime Rice",
+   "kind": "component",
+   "serving": "Ingredient for Burrito",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 231,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Cilantro Lime Rice",
+   "name": "Cilantro Lime Rice",
+   "kind": "component",
+   "serving": "Cup and Burrito Bowl",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 462,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Cilantro Lime Rice",
+   "name": "Cilantro Lime Rice",
+   "kind": "component",
+   "serving": "Bowl",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 10,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 770,
+    "carb_g": 90,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Black Beans",
+   "name": "Black Beans",
+   "kind": "component",
+   "serving": "Jr. ingredient portion (taco, fresh free modifier)",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Black Beans",
+   "name": "Black Beans",
+   "kind": "component",
+   "serving": "Ingredient portion (burrito, bowl, nacho, quesadilla, stack)",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 12,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Black Beans",
+   "name": "Black Beans",
+   "kind": "item",
+   "serving": "Cup",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 24,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Black Beans",
+   "name": "Black Beans",
+   "kind": "item",
+   "serving": "Bowl",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 800,
+    "carb_g": 40,
+    "fiber_g": 10,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  }
+ ],
+ "counts": {
+  "items": 26,
+  "components": 58
+ }
+}

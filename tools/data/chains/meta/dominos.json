@@ -1,0 +1,23 @@
+{
+ "chain": "Domino's",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://cache.dominos.com/olo/6_168_0/assets/build/market/US/_en/pdf/DominosNutritionGuide.pdf",
+   "what": "Domino's official US Nutrition Guide PDF (dated November 2025, 'Includes Specialty Pizza update'), linked as 'Nutrition Details (PDF)' from dominos.com/en/pages/content/nutritional/nutrition and served from Domino's own content host.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Pages 2 to 17 and 19 of the guide (the pizza build tables per size and crust, specialty pizzas, breakfast pizzas, sides, and hoagies) were read glyph by glyph and checked by checksum. Page 18 repeats page 17 and the allergen and ingredient pages were not used. Columns: weight (g), calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, total sugars, added sugars, protein. Values are as printed. Toppings marked * in the guide are only available in select markets, and the 8 inch Extra Small pizza page is marked the same way. The breakfast pizza and hoagie pages carry a '*VARIANCE' marker whose footnote did not come through in the extracted text. Drinks are not in the guide (it says drink nutrition is on the package label).",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["Pizza Crust", "Pizza Sauce", "Pizza Cheese (cheese-only pizza)", "Pizza Cheese (pizza with other toppings)", "Pizza Toppings", "Breakfast Pizza Build (Ham & Bacon Breakfast Pizza)", "Breakfast Pizza Build (Breakfast Pizza)", "Hoagie Build: Base", "Hoagie Build: Sauce", "Hoagie Build: Cheese", "Hoagie Build: Garlic Oil", "Hoagie Build: Toppings", "Salad Dressings"],
+  "note": "Every pizza component row is per slice (the guide's serving: 1/2, 1/3, 1/4, 1/6 or 1/8 of the pizza depending on size and crust), so log one row per slice eaten. A pizza = the crust row for its size and crust (plus Garlic Oil Blend on Hand Tossed, and the Garlic Oil Blend and Parmesan rows on Parmesan Stuffed Crust) + one sauce + one cheese row (use 'cheese-only pizza' when there are no toppings, 'pizza with other toppings' otherwise; Light / Regular / Extra are the guide's cheese levels) + each topping. The guide says topping values are for a one-topping pizza and more toppings change them. On the 14 inch Large page the sauce, cheese and topping rows are shared by Hand Tossed and Crunchy Thin. Specialty pizzas are whole items for Hand Tossed crust only. A build-your-own hoagie = bun + beef patty + sauces (one-sauce or two-sauce amounts) + cheese + garlic oil + toppings (1-3 or 4-5 topping amounts), all per half hoagie. Sides, chicken, desserts, pasta and salads are fixed items with the guide's serving."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Domino's page. The guide's own amount words are Light / Regular / Extra (cheese)."
+ },
+ "default_kind": "component"
+}

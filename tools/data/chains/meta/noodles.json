@@ -1,0 +1,18 @@
+{
+ "chain": "Noodles & Company",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.noodles.com/sites/default/files/2026-10/NTR_1026_r3.pdf", "what": "Noodles & Company's nutrition guide PDF (code NTR.1026, uploaded October 2026), linked as 'View Our Nutritional Menu' on noodles.com/menu.", "used_for": "every row"},
+  {"url": "https://noodles.mymenuhd.com/MyMenu/Nutrition", "what": "Noodles & Company's MyMenu nutrition chart, linked from noodles.com/menu. It lists the same bowls in Regular and Small but no proteins, Duo or sides by portion, so it was only checked, not used.", "used_for": "cross-check"}
+ ],
+ "extraction_note": "Every data row of the 2-page guide was copied as printed (92 rows from 75 printed lines); the bowl sections print Regular and Small side by side and become two rows. The guide gives calories from fat and net carbs and no added sugars or grams, so serving_g is empty. Kids' rows have no calories-from-fat column. Baked Chicken Parmesan is printed in one size only. Proteins are listed as add-on portions for a regular bowl and for a Duo half bowl. Four salad and soup names carry a trailing 'w' mark; the guide's legend symbols (gluten sensitive, vegetarian, contains wine or alcohol in sauce) are images, so the mark is kept as a note and its meaning is not confirmed. Allergen dots and the Rice Crispy ingredient list were left out.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": ["Small bowl", "Regular bowl", "Duo half bowl"],
+  "component_sections": ["Add a Protein"],
+  "note": "Pick a bowl in Regular or Small, and optionally add a protein (portions printed for a regular bowl and for a Duo half bowl). A Duo is one half bowl plus a Duo side or a second half bowl."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

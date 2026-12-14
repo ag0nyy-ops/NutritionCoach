@@ -1,0 +1,17 @@
+{
+ "chain": "Raising Cane's",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf", "what": "Raising Cane's Allergen & Nutritional Information (web, August 2026), linked from https://www.raisingcanes.com/allergens/", "used_for": "every row"},
+  {"url": "https://raisingcanes.com/menu", "what": "Cane's menu page", "used_for": "what each combo contains (recipe field)"}
+ ],
+ "extraction_note": "The PDF has no text layer, so every row was read off the rendered page (zoomed) and typed in. Drinks exclude ice, as the guide says. Allergen key from the guide: E=Eggs, S=Soy, F=Fish (anchovies), M=Milk, N=Nuts, W=Wheat, SS=Sesame (so MSWSS = M, S, W, SS); EMW* = may contain eggs, milk and wheat from the shared fryer. The guide's combo totals are kept as printed, but they do not equal the sum of the listed parts (a 3 Finger Combo's food alone adds to 1150 cal vs 1050 printed) and they look like they leave the drink out; the app should build a combo from its recipe parts plus the chosen drink. The guide prints nothing for the Chicken Sandwich's parts (bun, lettuce) on their own. 'Box Combo - The Posty Way' is in the guide (51 oz) but not on the menu page, so its recipe is unknown.",
+ "ordering_model": {
+  "type": "fixed_combos_with_parts",
+  "component_sections": ["INDIVIDUAL ITEMS", "CONDIMENTS"],
+  "note": "Cane's sells a few fixed combos made of the same parts (fingers, fries, Cane's Sauce, Texas Toast, coleslaw) plus a drink in Kid's 12 fl oz, Regular 22 fl oz or Large 32 fl oz. Extra fingers, sauce, toast, slaw and fries are sold a la carte, so a modified combo is the recipe plus or minus those parts. Recipes come from the menu page."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "component"
+}

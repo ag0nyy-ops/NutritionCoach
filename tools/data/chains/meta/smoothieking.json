@@ -1,0 +1,24 @@
+{
+ "chain": "Smoothie King",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.smoothieking.com/menu/smoothies/",
+   "what": "Smoothie King's US menu; every product has its own page under https://www.smoothieking.com/menu/ (smoothies by goal category, bowls, food, grab-and-go). Each page's embedded page data holds that product's nutrition table per cup size, its ingredient list and allergens, plus the site's smoothie customizer ingredient table.",
+   "used_for": "all 173 product pages were read; 148 carry nutrition (smoothies, bowls, food, 2 snack boxes) and became items; the customizer table became the components"
+  }
+ ],
+ "extraction_note": "Smoothie King posts no nutrition PDF; the nutrition table on each product page (https://www.smoothieking.com/menu/<category>/<product>) was copied as printed, one row per cup size: 20, 32 and 44 fl oz for smoothies, 12 fl oz for kids smoothies, one serving for bowls, food and snack boxes. The site prints no trans fat or calories from fat; added sugars and caffeine are kept in the note, together with the ingredient list the page shows. Some smoothies appear under two goal categories with different names and identical values (for example Keto Champ and Keto Champ GLP-1, Gladiator and Gladiator GLP-1); both are kept. The 25 grab-and-go drinks, packaged snacks and supplements (Alani Nu, CELSIUS, water, Barebells, Quest and similar) show no nutrition on their pages and are left out. Components come from the site's smoothie customizer table, which prints unrounded values per add-in at 20, 32 and 40 fl oz (the customizer uses 40 where the menu uses 44); they were rounded to 0.1 and are site data, not label values. Where the customizer gives no per-size values the single value is used, and some bowl toppings carry calories only. The customizer's second Enhancers list repeats the first under shorter names (its Gladiator Protein entry shows 25 cal against about 229 cal for a Gladiator scoop elsewhere) and was left out, as were the egg cloud entries that repeat the Food items. Allergen text was left out.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": ["20 fl oz", "32 fl oz", "44 fl oz"],
+  "component_sections": ["Smoothie Extras", "Fruits & Veggies", "Other Smoothie Ingredients", "Juice Blends", "Enhancers", "Smoothie Bowl Bases & Toppings", "Bowl Customizations", "Food & Snack Parts"],
+  "note": "Every menu smoothie comes in 20, 32 or 44 fl oz (kids 12 fl oz). Guests can add enhancers and extras or swap ingredients; add-in values come per 20/32/40 fl oz cup where the site lists them, otherwise per portion. Bowls and food are single servings."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item"
+}

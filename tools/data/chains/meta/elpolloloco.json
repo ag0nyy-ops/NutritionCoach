@@ -1,0 +1,17 @@
+{
+ "chain": "El Pollo Loco",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.elpolloloco.com/content/pdfs/epl_web_nutrition_guide_mod_5_2026_hr-2.pdf", "what": "El Pollo Loco Nutrition Guide (M5 2026, 'valid as of September 2026'), the PDF that elpolloloco.com/nutrition redirects to. 1 tall page.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every row was copied as printed; columns confirmed from the header (Serving Size (oz.), Total Calories, Calories from Fat, Total Fat, Saturated Fat, Trans Fat, Cholesterol, Sodium, Total Carbohydrates, Dietary Fiber, Sugars, Protein). Servings are in ounces as printed and were not converted to grams; drinks are measured without ice. Items listed in more than one section (e.g. Original Pollo Bowl, Original BRC Burrito) are kept once, in the first section they appear. Combo and kids rows are the entree only. Marks: * dressing not included, ** Texas and Louisiana only, *** limited locations. 'Cinammon Churro' is spelled as printed. Allergen columns were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": ["Small", "Regular", "Large", "Side", "Original", "Bottle"],
+  "component_sections": ["sauces, dressings, salsas and tortillas inside Sides (small) & Sauces, Featured and Salsas"],
+  "note": "Chicken is sold by the piece (leg, thigh, breast, wing), so a chicken meal can be built from the pieces plus sides and tortillas. No per-ingredient data for bowls or burritos."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

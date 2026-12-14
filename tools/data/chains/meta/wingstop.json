@@ -1,0 +1,23 @@
+{
+ "chain": "Wingstop",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf",
+   "what": "Wingstop's official Nutritional Guide PDF, linked as Nutritional Facts from wingstop.com/nutrition and stored in Wingstop's own asset bucket. The file is dated April 2025 and was still the linked guide on the retrieval date.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All 4 pages were read glyph by glyph and checked by checksum. Food columns: calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, total sugars, added sugars, protein, vitamin D, calcium, iron, potassium, with the printed weight per serving. Wings, boneless wings and tenders are printed per piece for each of 13 flavors (Plain = no sauce or rub). The beverage page is a separate table with calories, calories from fat, fat, saturated fat, sugars, sodium and carbs only; protein, fiber and cholesterol are left empty for drinks. The guide is the April 2025 edition; flavors added after that date are not in it.",
+ "ordering_model": {
+  "type": "pick_and_count",
+  "component_sections": ["Classic Wings", "Boneless Wings", "Chicken Tenders", "Sides"],
+  "note": "An order is a piece count of classic wings, boneless wings or tenders in one or more flavors (multiply the per-piece row), plus dip cups, veggie sticks and a side such as fries or fried corn. Sandwiches, sides and drinks are fixed items."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Wingstop page."
+ },
+ "default_kind": "item"
+}

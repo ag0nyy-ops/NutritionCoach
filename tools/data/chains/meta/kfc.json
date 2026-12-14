@@ -1,0 +1,16 @@
+{
+ "chain": "KFC",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.kfc.com/full-nutrition-guide", "what": "KFC Interactive Nutrition Menu (US), 'Last Updated 11/30/2026'. KFC serves the table on that page through an embedded frame from its nutrition vendor, https://www.nutritionix.com/kfc/menu/premium; the rows were read from that embedded official table, not from any third-party database.", "used_for": "every row"}
+ ],
+ "extraction_note": "All 231 rows of the guide (20 sections) were copied as printed, including '<1' and '<5' values. The guide prints no grams per serving, so serving_g is empty; serving holds the size printed in the item name (fl oz, Family, Large, (1), 1 Slice). Salads exclude dressing and croutons, which are listed separately. Regional and limited-time items are kept with their section names.",
+ "ordering_model": {
+  "type": "pieces_plus_sides",
+  "component_sections": ["ORIGINAL RECIPE CHICKEN", "EXTRA CRISPY CHICKEN", "KENTUCKY GRILLED CHICKEN", "SPICY CRISPY CHICKEN", "ORIGINAL RECIPE® TENDERS", "KENTUCKY FRIED NUGGETS", "HOMESTYLE SIDES (INDIVIDUAL)", "HOMESTYLE SIDES (FAMILY)", "DRESSING AND CROUTONS", "DIPPING SAUCES & CONDIMENTS"],
+  "note": "KFC meals and buckets are built from chicken pieces (breast, drumstick, thigh, whole wing in Original Recipe, Extra Crispy, Kentucky Grilled or Spicy Crispy), tenders or nuggets counted each, individual or family sides, a biscuit, sauces and a drink. Most combos are not listed, so log them as the sum of their parts. A few limited-time meals and buckets have their own rows."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

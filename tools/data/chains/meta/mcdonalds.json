@@ -1,0 +1,27 @@
+{
+  "chain": "McDonald's",
+  "country": "US",
+  "retrieved": "2026-12-14",
+  "sources": [
+    {
+      "url": "https://www.mcdonalds.com/us/en-us/about-our-food/nutrition-calculator.html",
+      "what": "Official McDonald's US Nutrition Calculator (Edit Ingredients view)",
+      "used_for": "all rows"
+    }
+  ],
+  "extraction_note": "McDonald's US publishes no nutrition PDF. Item panels and per-ingredient values were read from the official calculator, which lets you untick each ingredient and updates the totals. Component rows were read with only that ingredient ticked, except where 'method' in the row's serving says otherwise. Values are rounded by McDonald's (FDA rules), so components can be off by a few units from item totals. The calculator states its data is 'correct as of January 2022, unless stated otherwise'. Rows with only calories came from the category lists, which show calories (and sometimes a protein badge) only; the other fields are empty because they were not read, not because they are zero. The same ingredient name can carry a different portion per sandwich (e.g. cheese on a Big Mac vs a Quarter Pounder, ketchup on a Hamburger vs a Quarter Pounder), so used_in says which sandwich the portion belongs to.",
+  "ordering_model": {
+    "type": "fixed_menu_with_modifiers",
+    "note": "Each sandwich has a fixed ingredient list. The official calculator models customization as removing ingredients and shows them as 'No <ingredient>' (e.g. 'No Pickle Slices, No Onions'). It does not offer extra or light portions.",
+    "ingredient_lists": {
+      "Hamburger": ["Regular Bun", "100% Beef Patty (10:1)", "Ketchup", "Pickle Slices", "Onions (chopped)", "Mustard"],
+      "Big Mac": ["Big Mac Bun", "100% Beef Patty (10:1) x2", "Shredded Lettuce", "Big Mac Sauce", "Pasteurized Process American Cheese", "Pickle Slices", "Onions"],
+      "Quarter Pounder with Cheese Deluxe": ["Quarter Pound 100% Beef Patty", "Quarter Pound Bun", "Pasteurized Process American Cheese", "Roma Tomato", "Ketchup", "Shredded Lettuce", "Mayonnaise", "Pickle Slices", "Onions", "Mustard"]
+    }
+  },
+  "modifier_vocabulary": {
+    "confirmed": ["No <ingredient> (official calculator wording)"],
+    "note": "Receipt and order-sticker abbreviations were not found on an official McDonald's page, so none are listed."
+  },
+  "default_kind": "item"
+}

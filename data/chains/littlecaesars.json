@@ -1,0 +1,1669 @@
+{
+ "chain": "Little Caesars",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://littlecaesars.com/static/usnutritionguide.pdf",
+   "what": "Little Caesars' own US nutrition and allergen guide (7 pages; nutrition tables on pages 1-3, ingredients on 4-7), prepared for Little Caesars by MenuTrinfo, LLC per the guide's footer.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://littlecaesars.com/en-us/menu/nutrition/",
+   "what": "Little Caesars' nutrition page, whose 'Download PDF' link is the guide above.",
+   "used_for": "confirming the guide is Little Caesars' own"
+  }
+ ],
+ "extraction_note": "The guide's text was read from the PDF and each value was placed in its column by position (column headings are printed sideways: Total Calories, Calories From Fat, Total Fat, Saturated Fat, Trans Fat, Cholesterol, Sodium, Total Carbohydrates, Dietary Fiber, Sugars, Protein), copied out as text and checked against checksums taken in the page. Pizza rows are for the whole pizza. Values are as printed; Ranch dip's sodium (48 mg) and sugars (32 g) are kept as printed and flagged in its note. Rows printed with no values are left out: Pretzel Crust Pizza with Pizza Sauce and Cheese, Old World Fanceroni Pepperoni, Little Caesars Cookies (1 pack), Zap Pak! and Parmesan Cheese Packet (a visual check of the PDF shows those cells blank). The Meals & Lunch Combos rows give only calorie ranges for a side plus a PEPSI-COLA product, so they are left out. The guide has no added sugar column and no gram weights. Footnote on the toppings page: 'Amounts shown are the highest count for each topping. Add topping calories to Cheese pizza base for total calorie count.'",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": [
+   "Custom Round Pizza (1-2 toppings)",
+   "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "Make It Stuffed Crust"
+  ],
+  "note": "A custom pizza is the Base Pizza (cheese) row of its style plus each topping row, all for the whole pizza (large round, or Detroit-Style Deep Dish). Topping amounts are the highest count for that topping. Stuffed crust is added to a whole round or Detroit-Style pizza. The guide gives no light/extra amounts and no per-slice values."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt wording was confirmed for Little Caesars."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Large ExtraMostBestest Pizzas",
+   "name": "Pepperoni",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2500,
+    "cal_from_fat": 1000,
+    "fat_g": 113,
+    "sat_fat_g": 50,
+    "trans_fat_g": 3.5,
+    "chol_mg": 275,
+    "sodium_mg": 5640,
+    "carb_g": 252,
+    "fiber_g": 13,
+    "sugar_g": 19,
+    "protein_g": 122
+   }
+  },
+  {
+   "section": "Large ExtraMostBestest Pizzas",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2220,
+    "cal_from_fat": 750,
+    "fat_g": 84,
+    "sat_fat_g": 42,
+    "trans_fat_g": 3,
+    "chol_mg": 215,
+    "sodium_mg": 4430,
+    "carb_g": 252,
+    "fiber_g": 13,
+    "sugar_g": 17,
+    "protein_g": 117
+   }
+  },
+  {
+   "section": "Large ExtraMostBestest Pizzas",
+   "name": "Italian Sausage",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2660,
+    "cal_from_fat": 1130,
+    "fat_g": 128,
+    "sat_fat_g": 53,
+    "trans_fat_g": 2.5,
+    "chol_mg": 310,
+    "sodium_mg": 5680,
+    "carb_g": 252,
+    "fiber_g": 13,
+    "sugar_g": 19,
+    "protein_g": 129
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "5 Meat Feast",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2830,
+    "cal_from_fat": 1250,
+    "fat_g": 142,
+    "sat_fat_g": 58,
+    "trans_fat_g": 3.5,
+    "chol_mg": 345,
+    "sodium_mg": 7120,
+    "carb_g": 252,
+    "fiber_g": 13,
+    "sugar_g": 20,
+    "protein_g": 139
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Ultimate Supreme",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2500,
+    "cal_from_fat": 990,
+    "fat_g": 112,
+    "sat_fat_g": 47,
+    "trans_fat_g": 3,
+    "chol_mg": 265,
+    "sodium_mg": 5780,
+    "carb_g": 259,
+    "fiber_g": 15,
+    "sugar_g": 23,
+    "protein_g": 118
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "3 Meat Treat",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2860,
+    "cal_from_fat": 1300,
+    "fat_g": 147,
+    "sat_fat_g": 61,
+    "trans_fat_g": 3,
+    "chol_mg": 340,
+    "sodium_mg": 6590,
+    "carb_g": 252,
+    "fiber_g": 13,
+    "sugar_g": 20,
+    "protein_g": 135
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Hula Hawaiian",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2180,
+    "cal_from_fat": 620,
+    "fat_g": 70,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2,
+    "chol_mg": 220,
+    "sodium_mg": 5570,
+    "carb_g": 272,
+    "fiber_g": 13,
+    "sugar_g": 35,
+    "protein_g": 121
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Veggie",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2240,
+    "cal_from_fat": 740,
+    "fat_g": 84,
+    "sat_fat_g": 38,
+    "trans_fat_g": 2,
+    "chol_mg": 155,
+    "sodium_mg": 5430,
+    "carb_g": 266,
+    "fiber_g": 20,
+    "sugar_g": 25,
+    "protein_g": 100
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Slices-N-Stix",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2300,
+    "cal_from_fat": 860,
+    "fat_g": 97,
+    "sat_fat_g": 41,
+    "trans_fat_g": 2.5,
+    "chol_mg": 205,
+    "sodium_mg": 5220,
+    "carb_g": 253,
+    "fiber_g": 13,
+    "sugar_g": 20,
+    "protein_g": 107
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Slices-N-Stix Bacon",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2980,
+    "cal_from_fat": 1020,
+    "fat_g": 115,
+    "sat_fat_g": 48,
+    "trans_fat_g": 3,
+    "chol_mg": 235,
+    "sodium_mg": 5560,
+    "carb_g": 252,
+    "fiber_g": 13,
+    "sugar_g": 19,
+    "protein_g": 116
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Slices-N-Stix Jalapeño",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2330,
+    "cal_from_fat": 880,
+    "fat_g": 99,
+    "sat_fat_g": 41,
+    "trans_fat_g": 2.5,
+    "chol_mg": 205,
+    "sodium_mg": 6000,
+    "carb_g": 255,
+    "fiber_g": 15,
+    "sugar_g": 20,
+    "protein_g": 107
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Stuffed Crust Pepperoni",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2980,
+    "cal_from_fat": 1350,
+    "fat_g": 153,
+    "sat_fat_g": 70,
+    "trans_fat_g": 4.5,
+    "chol_mg": 385,
+    "sodium_mg": 7040,
+    "carb_g": 259,
+    "fiber_g": 13,
+    "sugar_g": 20,
+    "protein_g": 144
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Pretzel Crust Pizza with Pizza Sauce",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2080,
+    "cal_from_fat": 750,
+    "fat_g": 85,
+    "sat_fat_g": 34,
+    "trans_fat_g": 2,
+    "chol_mg": 170,
+    "sodium_mg": 10500,
+    "carb_g": 240,
+    "fiber_g": 11,
+    "sugar_g": 14,
+    "protein_g": 91
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Cheese Pretzel Crust Pizza with Cheese Sauce",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 1940,
+    "cal_from_fat": 630,
+    "fat_g": 71,
+    "sat_fat_g": 28,
+    "trans_fat_g": 1.5,
+    "chol_mg": 125,
+    "sodium_mg": 10080,
+    "carb_g": 243,
+    "fiber_g": 9,
+    "sugar_g": 12,
+    "protein_g": 85
+   }
+  },
+  {
+   "section": "Large Specialty Pizzas",
+   "name": "Pretzel Crust Pizza with Cheese Sauce",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2190,
+    "cal_from_fat": 820,
+    "fat_g": 93,
+    "sat_fat_g": 36,
+    "trans_fat_g": 2,
+    "chol_mg": 180,
+    "sodium_mg": 10980,
+    "carb_g": 244,
+    "fiber_g": 9,
+    "sugar_g": 13,
+    "protein_g": 94
+   }
+  },
+  {
+   "section": "Large Classic Pizzas",
+   "name": "Pepperoni",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2300,
+    "cal_from_fat": 860,
+    "fat_g": 97,
+    "sat_fat_g": 42,
+    "trans_fat_g": 3,
+    "chol_mg": 230,
+    "sodium_mg": 5050,
+    "carb_g": 250,
+    "fiber_g": 13,
+    "sugar_g": 19,
+    "protein_g": 109
+   }
+  },
+  {
+   "section": "Large Classic Pizzas",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 1950,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2,
+    "chol_mg": 150,
+    "sodium_mg": 3740,
+    "carb_g": 248,
+    "fiber_g": 12,
+    "sugar_g": 17,
+    "protein_g": 95
+   }
+  },
+  {
+   "section": "Large Classic Pizzas",
+   "name": "Italian Sausage",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2270,
+    "cal_from_fat": 800,
+    "fat_g": 91,
+    "sat_fat_g": 40,
+    "trans_fat_g": 2,
+    "chol_mg": 225,
+    "sodium_mg": 4480,
+    "carb_g": 255,
+    "fiber_g": 13,
+    "sugar_g": 17,
+    "protein_g": 111
+   }
+  },
+  {
+   "section": "Detroit-Style Deep Dish Pizzas",
+   "name": "Pepperoni",
+   "kind": "item",
+   "serving": "1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 2770,
+    "cal_from_fat": 980,
+    "fat_g": 111,
+    "sat_fat_g": 47,
+    "trans_fat_g": 3,
+    "chol_mg": 240,
+    "sodium_mg": 5280,
+    "carb_g": 319,
+    "fiber_g": 16,
+    "sugar_g": 20,
+    "protein_g": 129
+   }
+  },
+  {
+   "section": "Detroit-Style Deep Dish Pizzas",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 2500,
+    "cal_from_fat": 750,
+    "fat_g": 85,
+    "sat_fat_g": 38,
+    "trans_fat_g": 2.5,
+    "chol_mg": 175,
+    "sodium_mg": 4230,
+    "carb_g": 317,
+    "fiber_g": 16,
+    "sugar_g": 19,
+    "protein_g": 118
+   }
+  },
+  {
+   "section": "Detroit-Style Deep Dish Pizzas",
+   "name": "Italian Sausage",
+   "kind": "item",
+   "serving": "1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 2820,
+    "cal_from_fat": 1010,
+    "fat_g": 114,
+    "sat_fat_g": 48,
+    "trans_fat_g": 2.5,
+    "chol_mg": 250,
+    "sodium_mg": 5130,
+    "carb_g": 319,
+    "fiber_g": 16,
+    "sugar_g": 20,
+    "protein_g": 133
+   }
+  },
+  {
+   "section": "Detroit-Style Deep Dish Specialty Pizzas",
+   "name": "Ultimate Supreme",
+   "kind": "item",
+   "serving": "1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 3050,
+    "cal_from_fat": 1150,
+    "fat_g": 130,
+    "sat_fat_g": 54,
+    "trans_fat_g": 3,
+    "chol_mg": 290,
+    "sodium_mg": 6270,
+    "carb_g": 332,
+    "fiber_g": 20,
+    "sugar_g": 27,
+    "protein_g": 141
+   }
+  },
+  {
+   "section": "Detroit-Style Deep Dish Specialty Pizzas",
+   "name": "3 Meat Treat",
+   "kind": "item",
+   "serving": "1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 3480,
+    "cal_from_fat": 1550,
+    "fat_g": 175,
+    "sat_fat_g": 70,
+    "trans_fat_g": 3.5,
+    "chol_mg": 365,
+    "sodium_mg": 7240,
+    "carb_g": 321,
+    "fiber_g": 16,
+    "sugar_g": 22,
+    "protein_g": 159
+   }
+  },
+  {
+   "section": "Detroit-Style Deep Dish Specialty Pizzas",
+   "name": "Hula Hawaiian",
+   "kind": "item",
+   "serving": "1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 2690,
+    "cal_from_fat": 780,
+    "fat_g": 88,
+    "sat_fat_g": 38,
+    "trans_fat_g": 2.5,
+    "chol_mg": 230,
+    "sodium_mg": 5610,
+    "carb_g": 341,
+    "fiber_g": 17,
+    "sugar_g": 37,
+    "protein_g": 137
+   }
+  },
+  {
+   "section": "Detroit-Style Deep Dish Specialty Pizzas",
+   "name": "Veggie",
+   "kind": "item",
+   "serving": "1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 2730,
+    "cal_from_fat": 870,
+    "fat_g": 99,
+    "sat_fat_g": 43,
+    "trans_fat_g": 2.5,
+    "chol_mg": 180,
+    "sodium_mg": 5760,
+    "carb_g": 333,
+    "fiber_g": 22,
+    "sugar_g": 26,
+    "protein_g": 123
+   }
+  },
+  {
+   "section": "Detroit-Style Deep Dish Specialty Pizzas",
+   "name": "5 Meat Feast",
+   "kind": "item",
+   "serving": "1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 3500,
+    "cal_from_fat": 1520,
+    "fat_g": 172,
+    "sat_fat_g": 69,
+    "trans_fat_g": 4,
+    "chol_mg": 400,
+    "sodium_mg": 8140,
+    "carb_g": 322,
+    "fiber_g": 16,
+    "sugar_g": 23,
+    "protein_g": 171
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Crazy Combo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1860,
+    "carb_g": 135,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Crazy Bread",
+   "kind": "item",
+   "serving": "1 order (8 bread sticks)",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1290,
+    "carb_g": 128,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Crazy Sauce",
+   "kind": "item",
+   "serving": "1 sauce cup",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Italian Cheese Bread",
+   "kind": "item",
+   "serving": "1 order (10 bread sticks)",
+   "nutrients": {
+    "cal": 1340,
+    "cal_from_fat": 480,
+    "fat_g": 54,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1.5,
+    "chol_mg": 90,
+    "sodium_mg": 2250,
+    "carb_g": 156,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 59
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Pepperoni Cheese Bread",
+   "kind": "item",
+   "serving": "1 order (10 bread sticks)",
+   "nutrients": {
+    "cal": 1520,
+    "cal_from_fat": 630,
+    "fat_g": 71,
+    "sat_fat_g": 27,
+    "trans_fat_g": 2,
+    "chol_mg": 130,
+    "sodium_mg": 2840,
+    "carb_g": 155,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 66
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Zesty Cheese Bread",
+   "kind": "item",
+   "serving": "1 order (10 bread sticks)",
+   "nutrients": {
+    "cal": 1490,
+    "cal_from_fat": 630,
+    "fat_g": 71,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1.5,
+    "chol_mg": 90,
+    "sodium_mg": 2540,
+    "carb_g": 158,
+    "fiber_g": 7,
+    "sugar_g": 10,
+    "protein_g": 55
+   },
+   "note": "at participating locations"
+  },
+  {
+   "section": "Sides",
+   "name": "Stuffed Crazy Bread",
+   "kind": "item",
+   "serving": "1 order (3 bread sticks and Crazy Sauce)",
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": 330,
+    "fat_g": 38,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 2200,
+    "carb_g": 126,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Pepperoni Crazy Puffs",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 85,
+    "sodium_mg": 1520,
+    "carb_g": 56,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "4 Cheese Crazy Puffs",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 1230,
+    "carb_g": 56,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Cookie Dough Brownie made with M&M'S® MINIS Chocolate Candies",
+   "kind": "item",
+   "serving": "1 full package",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 300,
+    "carb_g": 96,
+    "fiber_g": 4,
+    "sugar_g": 68,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Cookie Dough Brownie made with TWIX® Cookie Bar Pieces",
+   "kind": "item",
+   "serving": "1 full package",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 600,
+    "carb_g": 120,
+    "fiber_g": 4,
+    "sugar_g": 80,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Caesar Wings",
+   "name": "Oven Roasted",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 285,
+    "sodium_mg": 1740,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 47
+   },
+   "note": "the guide gives no piece count for this row; its meal combo lists Caesar Wings as an 8-piece order"
+  },
+  {
+   "section": "Caesar Wings",
+   "name": "Buffalo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 285,
+    "sodium_mg": 3330,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 47
+   },
+   "note": "the guide gives no piece count for this row; its meal combo lists Caesar Wings as an 8-piece order"
+  },
+  {
+   "section": "Caesar Wings",
+   "name": "BBQ",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 285,
+    "sodium_mg": 2300,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 48
+   },
+   "note": "the guide gives no piece count for this row; its meal combo lists Caesar Wings as an 8-piece order"
+  },
+  {
+   "section": "Caesar Wings",
+   "name": "Garlic Parmesan",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 290,
+    "sodium_mg": 2510,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 49
+   },
+   "note": "the guide gives no piece count for this row; its meal combo lists Caesar Wings as an 8-piece order"
+  },
+  {
+   "section": "Caesar Dips",
+   "name": "Cheezy Jalapeño",
+   "kind": "item",
+   "serving": "1 container",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 460,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Caesar Dips",
+   "name": "Ranch",
+   "kind": "item",
+   "serving": "1 container",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 48,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 2
+   },
+   "note": "as printed: sodium 48 mg and sugars 32 g on the page (Buffalo Ranch shows 580 mg and 3 g)"
+  },
+  {
+   "section": "Caesar Dips",
+   "name": "Buffalo Ranch",
+   "kind": "item",
+   "serving": "1 container",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 580,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Caesar Dips",
+   "name": "Butter Garlic Flavor",
+   "kind": "item",
+   "serving": "1 container",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 370,
+    "fat_g": 42,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Caesar Dips",
+   "name": "Cheddar Cheese Sauce",
+   "kind": "item",
+   "serving": "1 container",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 770,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "note": "at participating locations"
+  },
+  {
+   "section": "Thin Crust Pizzas",
+   "name": "Pepperoni",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 2130,
+    "cal_from_fat": 1130,
+    "fat_g": 128,
+    "sat_fat_g": 50,
+    "trans_fat_g": 3.5,
+    "chol_mg": 255,
+    "sodium_mg": 4270,
+    "carb_g": 148,
+    "fiber_g": 9,
+    "sugar_g": 5,
+    "protein_g": 94
+   }
+  },
+  {
+   "section": "Thin Crust Pizzas",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "1 whole large pizza",
+   "nutrients": {
+    "cal": 1980,
+    "cal_from_fat": 960,
+    "fat_g": 109,
+    "sat_fat_g": 48,
+    "trans_fat_g": 3,
+    "chol_mg": 225,
+    "sodium_mg": 3390,
+    "carb_g": 150,
+    "fiber_g": 10,
+    "sugar_g": 3,
+    "protein_g": 99
+   }
+  },
+  {
+   "section": "Make It Stuffed Crust",
+   "name": "Add Stuffed Crust to any round pizza",
+   "kind": "component",
+   "serving": "added to 1 whole pizza",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 410,
+    "fat_g": 46,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1.5,
+    "chol_mg": 130,
+    "sodium_mg": 1610,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 29
+   },
+   "used_in": "any round pizza"
+  },
+  {
+   "section": "Make It Stuffed Crust",
+   "name": "Add Stuffed Crust to any Detroit-Style Deep Dish",
+   "kind": "component",
+   "serving": "added to 1 whole pizza",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 350,
+    "fat_g": 40,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1.5,
+    "chol_mg": 145,
+    "sodium_mg": 1710,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 33
+   },
+   "used_in": "any Detroit-Style Deep Dish pizza"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Base Pizza (cheese)",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 1950,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2,
+    "chol_mg": 150,
+    "sodium_mg": 3740,
+    "carb_g": 248,
+    "fiber_g": 12,
+    "sugar_g": 17,
+    "protein_g": 95
+   },
+   "used_in": "custom round pizza",
+   "note": "crust, sauce and cheese; the same values as the cheese pizza in the guide"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Pepperoni",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 280,
+    "fat_g": 32,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 80,
+    "sodium_mg": 1310,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 13
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Bacon",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1060,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Seasoned Beef",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1.5,
+    "chol_mg": 70,
+    "sodium_mg": 1080,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Italian Sausage",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1180,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 19
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Smoky Ham",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1830,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 26
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Green Peppers",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Onions",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 8,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 1
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Mushrooms, canned",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 560,
+    "carb_g": 7,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 2
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Mushrooms, fresh",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 5
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Black Olives",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1080,
+    "carb_g": 4,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Jalapeño Peppers",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 60,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2000,
+    "carb_g": 4,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Mild Banana Peppers",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2840,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 0
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Pineapple",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Extra Cheese",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 65,
+    "sodium_mg": 690,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 21
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Round Pizza (1-2 toppings)",
+   "name": "Fresh Mozzarella",
+   "kind": "component",
+   "serving": "on 1 whole large round pizza",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 360,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 15
+   },
+   "used_in": "custom round pizza",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Base Pizza (cheese)",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 2500,
+    "cal_from_fat": 750,
+    "fat_g": 85,
+    "sat_fat_g": 38,
+    "trans_fat_g": 2.5,
+    "chol_mg": 175,
+    "sodium_mg": 4230,
+    "carb_g": 317,
+    "fiber_g": 16,
+    "sugar_g": 19,
+    "protein_g": 118
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "crust, sauce and cheese; the same values as the cheese pizza in the guide"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Pepperoni",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.5,
+    "chol_mg": 65,
+    "sodium_mg": 1050,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Bacon",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1060,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Seasoned Beef",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1.5,
+    "chol_mg": 55,
+    "sodium_mg": 830,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Italian Sausage",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 900,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 15
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Smoky Ham",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 30,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1380,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 19
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Green Peppers",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Onions",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 6,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 1
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Mushrooms, canned",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 560,
+    "carb_g": 7,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 2
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Mushrooms, fresh",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 5
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Black Olives",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 810,
+    "carb_g": 3,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Jalapeño Peppers",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1460,
+    "carb_g": 3,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Mild Banana Peppers",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2120,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Pineapple",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Extra Cheese",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 65,
+    "sodium_mg": 690,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 21
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  },
+  {
+   "section": "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "name": "Fresh Mozzarella",
+   "kind": "component",
+   "serving": "on 1 whole Detroit-Style Deep Dish pizza",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 360,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 15
+   },
+   "used_in": "custom Detroit-Style Deep Dish",
+   "note": "amounts are the highest count for each topping; the guide says to add topping calories to the cheese pizza base for the total"
+  }
+ ],
+ "counts": {
+  "items": 48,
+  "components": 34
+ }
+}

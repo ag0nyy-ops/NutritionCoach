@@ -1,0 +1,891 @@
+D Açai base|Purely Elizabeth® Granola|Diced Strawberries|Bananas|Sweetened Cacao Nibs|Chocolate Hazelnut Drizzle|Dragon Fruit Sorbet|Whole Blueberries|Mangoes|Honey|Shredded Coconut|Goji Berries|Coconut Sorbet|Pineapples|Greek Nonfat Yogurt|Chia Seeds|Peanut Butter Drizzle|Peanut Butter|Chicken – Seared Diced Breast|Nutrition information does not include dipping sauce. Calories and nutritional values will vary by sauce selection.|Chicken Flatbread Base|Chipotle Sauce|Basil Pesto|Buttermilk Ranch|Egg Cloud – Turkey Bacon|Egg Cloud – Turkey Sausage|Egg Clouds – Veggie|Multigrain Bread|Chunky Avocado Spread|Everything Bagel Seasoning|Hard Boiled Eggs|Crushed Red Pepper|Garlic Chili Extra Virgin Olive Oil|Colby Jack Snacking Cheese|Salt Packet|Pepper Packet|Red Seedless Grapes|Honey Peanut Butter|Vermont BBQ Beef Meat Stick|Blueberries|Apple Blueberry Juice Blend|White Grape Lemon Juice Blend|Protein Blend|Dates|Coconut Water|Vegan Plant-Based Protein|Joint Health Enhancer with Collagen|Kale – Organic|Almonds|Fiber Blend Enhancer|Stevia Plant-Based Sweetener|Spinach – Organic|Papaya Juice Blend|Ginger – Organic|Gut Health Enhancer|Apple Pineapple Juice Blend|Kiwi Apple Juice Blend|Strawberries|Apple Juice Blend|Blueberries (Wild)|Pear Juice Blend|Raspberries|Electrolyte Blend|Califia Farms® Almond Milk|Immune Support Enhancer|Carrots – Organic|Gladiator® Protein Vanilla|Multivitamin Enhancer|Cinnamon|Pumpkin – Organic|Spice Blend|Oatmilk by Califia Farms®|100% Cocoa|Super Grains Enhancer|Cold Brew Coffee|Nonfat Milk|Turbinado|Vanilla Frozen Yogurt|Whey Protein|Espresso|Gladiator® Protein Chocolate|Almond Butter|Keto Protein Blend|Pure Recharge® Enhancer|Nutrient Blend|Hulk Blend|Butter Pecan Ice Cream|Strawberries*|Gladiator® Protein Strawberry|Power Slim Protein|Slim N Trim™ Blend|Metabolism Boost Enhancer|Diet Down Enhancer
+P bowls/acai-cocoa-haze-bowl|Açai Cocoa Haze Bowl™|Bowls|Hazelnut||0.1.2.3.4.5|
+20,630,17,5,0,105,125,12,63,54,4,0
+P bowls/bee-berry-sting-bowl|Bee Berry Sting® Bowl|Bowls|||6.1.2.7.8.9|
+20,510,4,2.5,0,105,119,6,77,55,6,0
+P bowls/berry-goji-getaway-bowl|Berry Goji Getaway™ Bowl|Bowls|||0.10.8.2.9.11|
+20,540,13,6,0,35,111,11,61,49,2,0
+P bowls/coco-colada-bowl|Coco Colada™ Bowl|Bowls|||12.1.13.2.7.9|
+20,520,13,11,0,115,108,25,69,53,3,0
+P bowls/coco-pitaya-yah-bowl|Coco Pitaya-Yah® Bowl|Bowls|Hazelnut||6.1.2.10.4.5|
+20,610,17,11,0,120,117,10,70,56,8,0
+P bowls/go-coconuts-bowl|Go Coconuts™ Bowl|Bowls|Hazelnut||12.1.2.7.3.5|
+20,570,17,12,0,125,111,26,67,52,4,0
+P bowls/go-go-goji-crunch-bowl|Go Go Goji Crunch™ Bowl|Bowls|||0.1.7.2.9.11|
+20,550,10,2.5,0,120,116,10,61,53,3,0
+P bowls/high-protein-greek-yogurt-honey-berry-bowl|High Protein Greek Yogurt Honey Berry Bowl|Bowls|Milk||14.1.2.7.15.9|
+20,440,9,5,15,260,61,7,39,24,32,0
+P bowls/high-protein-greek-yogurt-pb-banana-bowl|High Protein Greek Yogurt PB Banana Bowl|Bowls|Milk, Peanut||14.1.3.4.16.9.2|
+20,600,17,8,15,320,83,9,51,27,35,0
+P bowls/hive-five-bowl|Hive Five™ Bowl|Bowls|||6.10.8.3.11.9|
+20,540,7,6,0,45,120,8,78,50,5,0
+P bowls/pb-delight-bowl|PB Delight® Bowl|Bowls|Peanut||6.1.3.7.11.16|
+20,590,10,3.5,0,180,122,9,72,47,9,0
+P bowls/pb-swizzle-bowl|PB Swizzle™ Bowl|Bowls|Peanut||0.1.2.3.7.17|
+20,610,16,3.5,0,130,121,11,58,46,6,0
+P food/chicken-bites|Chicken Bites|Food|||18.19|Chicken - Seared Diced Breast
+20,140,5,0.5,60,570,2,0,0,0,20,0
+P food/chicken-chipotle-flatbread|Chicken Chipotle Flatbread|Food|Egg, Milk, Wheat, Soy||20.21|
+1,270,15,5,40,650,18,1,1,1,15,0
+P food/chicken-flatbread-no-sauce|Chicken Flatbread – No Sauce|Food|Milk, Soy, Wheat||20|Chicken Flatbread with Cheese
+1,210,8,4,35,595,18,1,1,1,15,0
+P food/chicken-pesto-flatbread|Chicken Pesto Flatbread|Food|Milk, Wheat, Soy||20.22|
+20,240,11,4.5,35,650,17,1,1,1,15,0
+P food/chicken-ranch-flatbread|Chicken Ranch Flatbread|Food|Egg, Milk, Soy, Wheat||20.23|
+1,240,11,4.5,35,660,18,1,1,1,15,0
+P food/egg-clouds-turkey-bacon|Egg Clouds – Turkey Bacon|Food|Egg, Milk||24|Egg Cloud - Turkey Bacon
+20,260,9,8,60,580,12,<1,<1,0,18,0
+P food/egg-clouds-turkey-sausage|Egg Clouds – Turkey Sausage|Food|Egg, Milk||25|Egg Cloud - Turkey Sausage
+20,240,15,9,50,530,11,<1,<1,0,16,0
+P food/egg-clouds-veggie|Egg Clouds – Veggie|Food|Egg, Milk||26|Egg Clouds - Veggie
+20,230,14,8,40,380,14,0,<1,0,15,0
+P food/loaded-avocado-toast|Loaded Avocado Toast|Food|Milk, Sesame, Wheat||27.28.29|
+20,350,14,2,0,800,45,8,6,5,11,0
+P food/loaded-chocolate-hazelnut-toast|Loaded Chocolate Hazelnut Toast|Food|Hazelnut, Milk, Sesame, Wheat||27.5.1.2.7|
+20,390,13,2.5,0,490,68,8,27,21,12,0
+P food/loaded-peanut-butter-toast|Loaded Peanut Butter Toast|Food|Milk, Sesame, Wheat, Peanut||27.17.3.2.7.9|
+20,440,15,2.5,0,510,66,8,24,13,15,0
+P food/loaded-spicy-avocado-toast-with-egg|Egg & Avocado Signature Toast|Food|Milk, Sesame, Wheat, Egg||27.28.29.30.31.32|
+20,430,21,4,175,860,45,8,6,5,16,0
+P grab-and-go/snacks/protein-box-egg-cheese|Protein Box – Eggs & Cheese|Snacks/Grab and Go|Egg, Wheat, Milk||30.33.34.35.36|Hard Boiled Eggs, Flax & Sea Salt Crackers, Colby Jack Snacking Cheese, Salt Packet, Pepper Packet, Red Seedless Grapes
+20,440,27,11,395,1040,30,2,12,2,22,0
+P grab-and-go/snacks/protein-box-peanut-butter|Protein Box – Peanut Butter & Fruit|Snacks/Grab and Go|Wheat, Milk, Peanut||33.37.38.36|Flax & Sea Salt Crackers, Colby Jack Snacking Cheese, Honey Peanut Butter, Vermont BBQ Beef Meat Stick, Red Seedless Grapes
+20,470,31,11,50,960,33,3,14,5,16,0
+P smoothies/be-well/blueberry-heaven|Blueberry Heaven®|Smoothies/Be Well|Milk||3.39.40.41.42|
+20,260,2,1.5,5,250,58,4,41,0,6,0
+32,400,3,2,10,370,89,6,63,0,9,0
+44,520,4,3,15,490,116,8,83,0,11,0
+P smoothies/be-well/collagen-power-pineapple-kale|Collagen Power Pineapple Kale|Smoothies/Be Well|||3.13.43.44.45.46.47|Bananas, Pineapples, Dates, Coconut Water, Vegan Plant-Based Protein, Joint Health Enhancer with Collagen, Kale - Organic
+20,230,1.5,0,0,135,49,8,32,0,10,0
+32,350,2.5,0.5,0,190,78,11,52,0,14,0
+44,450,3.5,1,0,260,97,14,65,0,19,0
+P smoothies/be-well/daily-warrior|Daily Warrior®|Smoothies/Be Well|Almond, Peanut||3.17.43.39.40.48.49.50.51|Bananas, Peanut Butter, Dates, Blueberries, Apple Blueberry Juice Blend, Almonds, Fiber Blend Enhancer, Stevia Plant-Based Sweetener, Spinach - Organic
+20,620,32,5,0,270,86,15,48,0,17,0
+32,930,48,8,0,410,128,22,71,0,25,0
+44,1250,64,10,0,540,172,30,97,0,34,0
+P smoothies/be-well/gut-health-papaya-mango-ginger|Gut Health Papaya Mango Ginger|Smoothies/Be Well|||3.8.52.41.53.50.54|Bananas, Mangoes, Papaya Juice Blend, White Grape Lemon Juice Blend, Ginger - Organic, Stevia Plant-Based Sweetener, Gut Health Enhancer
+20,190,0.5,0,0,60,56,5,36,0,2,0
+32,260,1,0,0,85,77,6,50,0,2,0
+44,370,1.5,0.5,0,120,108,8,73,0,3,0
+P smoothies/be-well/high-protein-greek-yogurt-gut-health-pineapple-mango|High Protein Greek Yogurt Gut Health Pineapple Mango|Smoothies/Be Well|Milk||13.8.14.55.56.42.54|
+20,250,1.5,1,5,150,54,5,44,0,10,0
+32,380,2,1,10,230,82,7,67,0,16,0
+44,490,3,1.5,15,290,105,8,87,0,20,0
+P smoothies/be-well/high-protein-greek-yogurt-strawberry-banana|High Protein Greek Yogurt Gut Health Strawberry Banana|Smoothies/Be Well|Milk||3.57.14.58.55.42.54|
+20,330,2,1.5,10,270,71,6,54,0,12,0
+32,500,3,2,15,410,106,8,81,0,19,0
+44,650,4,3,20,540,139,10,108,0,24,0
+P smoothies/be-well/high-protein-greek-yogurt-strawberry-blueberry|High Protein Greek Yogurt Gut Health Strawberry Blueberry|Smoothies/Be Well|Milk||57.59.14.40.60.42.54|
+20,240,1,0.5,5,160,50,5,35,0,10,0
+32,360,1.5,1,10,240,74,7,53,0,15,0
+44,470,2,1.5,15,300,98,8,70,0,19,0
+P smoothies/be-well/hydration-berry|Hydration Berry|Smoothies/Be Well|||13.61.57.52.55.44.62.50|
+20,190,0,0,0,260,49,5,34,0,2,0
+32,290,0,0,0,390,76,8,53,0,3,0
+44,380,0.5,0,0,520,99,10,69,0,3,0
+P smoothies/be-well/hydration-pineapple-mango|Hydration Pineapple Mango|Smoothies/Be Well|||13.8.55.44.62.50|
+20,240,0.5,0,0,260,62,4,50,0,2,0
+32,350,1,0,0,390,91,5,73,0,3,0
+44,480,1.5,0,0,520,123,7,99,0,4,0
+P smoothies/be-well/immune-builder-mixed-berry|Immune Builder® Mixed Berry|Smoothies/Be Well|Almond||3.57.61.39.40.63.60.64|
+20,330,1,0,0,85,81,10,55,0,2,0
+32,490,1,0,0,105,119,14,81,0,3,0
+44,660,1.5,0,0,125,160,18,109,0,5,0
+P smoothies/be-well/immune-builder-veggie-superfood|Immune Builder® Veggie Superfood|Smoothies/Be Well|||3.55.43.62.64.65.47.51|Bananas, Apple Pineapple Juice Blend, Dates, Electrolyte Blend, Immune Support Enhancer, Carrots - Organic, Kale - Organic, Spinach - Organic
+20,350,1,0.5,0,240,84,9,63,0,3,0
+32,510,2,0.5,0,330,124,13,94,0,5,0
+44,690,2.5,1,0,420,166,16,127,0,7,0
+P smoothies/be-well/power-meal-blueberry-raspberry|Power Meal™ Blueberry Raspberry|Smoothies/Be Well|Almond, Egg, Milk||39.61.58.48.66.42.67|
+20,320,11,2.5,10,360,41,8,29,0,20,0
+32,480,17,3.5,15,530,58,11,41,0,30,0
+44,640,22,4.5,20,700,79,14,57,0,40,0
+P smoothies/be-well/power-meal-cinnamon-banana|Power Meal™ Cinnamon Banana|Smoothies/Be Well|Almond, Egg, Milk||43.3.48.42.66.67.68|
+20,310,11,2.5,10,350,38,9,24,0,20,0
+32,460,17,3.5,15,520,55,12,35,0,30,0
+44,620,23,5,20,690,75,16,49,0,40,0
+P smoothies/be-well/power-meal-spinach-pineapple|Power Meal™ Spinach Pineapple|Smoothies/Be Well|Almond, Egg, Milk||13.41.48.51.66.42.67|Pineapples, White Grape Lemon Juice Blend, Almonds, Spinach - Organic, Gladiator® Protein Vanilla, Protein Blend, Multivitamin Enhancer
+20,350,11,2.5,10,370,48,7,34,0,21,0
+32,530,17,3.5,15,560,73,10,52,0,31,0
+44,700,23,5,20,730,95,12,67,0,41,0
+P smoothies/be-well/pumpkin-power-meal|Pumpkin Power Meal™|Smoothies/Be Well|Almond, Egg, Milk||69.43.48.42.66.67.70|Pumpkin - Organic, Dates, Almonds, Protein Blend, Gladiator® Protein Vanilla, Multivitamin Enhancer, Spice Blend
+20,310,11,2.5,10,350,36,10,23,0,20,0
+32,450,17,4,15,520,52,13,33,0,30,0
+44,610,23,5,20,690,70,17,46,0,40,0
+P smoothies/be-well/pumpkin-vegan|Pumpkin Vegan|Smoothies/Be Well|||69.3.43.71.70.45.50|Pumpkin - Organic, Bananas, Dates, Oatmilk by Califia Farms®, Spice Blend, Vegan Plant-Based Protein, Stevia Plant-Based Sweetener
+20,260,4,1,0,210,49,8,28,1,12,0
+32,380,6,1.5,0,310,72,12,41,1,18,0
+44,520,8,2,0,410,98,16,56,2,24,0
+P smoothies/be-well/vegan-dark-chocolate-banana|Vegan Dark Chocolate Banana|Smoothies/Be Well|||3.43.39.72.45|
+20,310,3,1.5,0,95,70,13,38,0,10,0
+32,470,4,2,0,125,104,19,57,0,16,0
+44,630,6,2.5,0,170,140,25,77,0,21,0
+P smoothies/be-well/vegan-mango-kale|Vegan Mango Kale|Smoothies/Be Well|Almond||3.8.47.58.55.48.45|Bananas, Mangoes, Kale - Organic, Apple Juice Blend, Apple Pineapple Juice Blend, Almonds, Vegan Plant-Based Protein
+20,320,6,1,0,100,64,7,45,0,10,0
+32,490,9,1.5,0,135,96,10,67,0,14,0
+44,640,12,1.5,0,180,127,13,90,0,19,0
+P smoothies/be-well/vegan-mixed-berry|Vegan Mixed Berry|Smoothies/Be Well|||3.57.39.40.60.61.71.45.73|
+20,280,3,0.5,0,190,54,7,34,0,12,0
+32,430,5,1,0,280,82,10,52,<1,18,0
+44,570,6,1.5,0,370,109,13,69,<1,23,0
+P smoothies/be-well/vegan-nutty-super-grain|Vegan Nutty Super Grain|Smoothies/Be Well|Almond, Peanut||3.17.58.63.72.45.73|
+20,500,26,5,0,390,56,9,33,0,19,0
+32,760,39,7,0,590,87,14,51,0,28,0
+44,990,51,10,0,780,112,18,66,0,37,0
+P smoothies/be-well/vegan-pineapple-spinach|Vegan Pineapple Spinach|Smoothies/Be Well|Almond||3.13.55.41.48.45.50.51.65|Bananas, Pineapples, Apple Pineapple Juice Blend, White Grape Lemon Juice Blend, Almonds, Vegan Plant-Based Protein, Stevia Plant-Based Sweetener, Spinach - Organic, Carrots - Organic
+20,350,6,1,0,160,74,8,50,0,10,0
+32,540,9,1.5,0,250,112,12,76,0,16,0
+44,700,12,2,0,330,147,16,99,0,21,0
+P smoothies/be-well/veggie-apple-kiwi-kale|Veggie Apple Kiwi Kale|Smoothies/Be Well|||3.58.56.62.47|Bananas, Apple Juice Blend, Kiwi Apple Juice Blend, Electrolyte Blend, Kale - Organic
+20,290,0,0,0,140,72,3,58,0,2,0
+32,440,0.5,0,0,210,109,4,87,0,3,0
+44,580,1,0,0,280,145,6,116,0,3,0
+P smoothies/be-well/veggie-carrot-kale-dream|Veggie Carrot Kale Dream™|Smoothies/Be Well|Milk||3.47.65.41.55.42|Bananas, Kale - Organic, Carrots - Organic, White Grape Lemon Juice Blend, Apple Pineapple Juice Blend, Protein Blend
+20,270,1.5,1,<5,160,62,3,48,0,4,0
+32,410,2.5,1.5,5,240,95,5,74,0,7,0
+44,530,3,2,5,300,124,7,97,0,8,0
+P smoothies/be-well/veggie-lemon-ginger-spinach|Veggie Lemon Ginger Spinach|Smoothies/Be Well|||13.8.52.41.50.51.65.47.53|Pineapples, Mangoes, Papaya Juice Blend, White Grape Lemon Juice Blend, Stevia Plant-Based Sweetener, Spinach - Organic, Carrots - Organic, Kale - Organic, Ginger - Organic
+20,300,1,0,0,95,78,6,60,0,4,0
+32,470,2,0.5,0,140,121,10,94,0,7,0
+44,600,2.5,0.5,0,190,155,13,119,0,8,0
+P smoothies/feel-energized/coffee-d-lite-mocha|Coffee D-Lite™ Mocha|Smoothies/Feel Energized|Milk||74.75.72.76.42.77|
+20,320,5,3,20,220,56,2,49,32,14,83
+32,480,7,5,30,330,84,3,74,49,21,125
+44,640,10,6,45,430,111,4,98,65,27,166
+P smoothies/feel-energized/coffee-d-lite-vanilla|Coffee D-Lite™ Vanilla|Smoothies/Feel Energized|Milk||74.75.76.42.77|
+20,230,5,3.5,20,270,37,0,32,20,10,83
+32,350,8,5,35,400,57,<1,50,30,15,125
+44,460,10,7,45,530,75,<1,66,40,20,166
+P smoothies/feel-energized/coffee-high-protein-almond-mocha|Coffee High Protein Almond Mocha|Smoothies/Feel Energized|Almond, Milk||74.43.75.42.48.78.72|
+20,370,13,3.5,55,350,38,6,27,0,31,83
+32,550,19,5,85,520,56,9,38,0,46,125
+44,750,25,7,115,700,77,13,53,0,61,166
+P smoothies/feel-energized/coffee-high-protein-vanilla|Coffee High Protein Vanilla|Smoothies/Feel Energized|Almond, Milk||43.74.48.75.42.78|
+20,370,13,3,55,350,37,6,27,0,30,83
+32,540,19,4.5,85,520,54,8,38,0,45,125
+44,740,25,6,115,700,74,11,53,0,60,166
+P smoothies/feel-energized/espresso-d-lite-mocha|Espresso D-Lite™ Mocha|Smoothies/Feel Energized|Milk||79.75.72.76.42.77|
+20,330,5,3,20,220,58,2,49,32,14,159
+32,490,7,5,30,330,87,3,74,49,21,238
+44,660,10,6,45,430,115,4,98,65,28,318
+P smoothies/feel-energized/espresso-d-lite-vanilla|Espresso D-Lite™ Vanilla|Smoothies/Feel Energized|Milk||79.75.76.42.77|
+20,240,5,3.5,20,270,39,0,32,20,10,159
+32,360,8,5,35,400,60,<1,50,30,16,238
+44,480,10,7,45,540,78,<1,66,40,21,318
+P smoothies/feel-energized/espresso-high-protein-almond-mocha|Espresso High Protein Almond Mocha|Smoothies/Feel Energized|Almond, Milk||43.79.48.72.75.42.78|
+20,380,13,3.5,55,350,40,6,27,0,31,159
+32,570,19,5,85,520,59,9,38,0,46,238
+44,770,25,7,115,700,81,13,53,0,62,318
+P smoothies/feel-energized/espresso-high-protein-vanilla|Espresso High Protein Vanilla|Smoothies/Feel Energized|Almond, Milk||43.79.48.75.42.78|
+20,380,12,3,55,350,39,6,27,0,30,159
+32,560,19,4.5,85,520,57,8,38,0,46,238
+44,760,25,6,115,700,79,11,53,0,61,318
+P smoothies/feel-energized/gladiator-chocolate-coffee|Gladiator® Chocolate Coffee|Smoothies/Feel Energized|Egg, Milk||3.80.74|
+20,300,3.5,2,10,500,26,5,11,0,46,89
+32,340,4,2,10,500,36,6,16,0,46,131
+44,380,4,2.5,10,500,46,7,22,0,47,172
+P smoothies/feel-energized/gladiator-chocolate-espresso|Gladiator® Chocolate Espresso|Smoothies/Feel Energized|Egg, Milk||3.80.79|
+20,310,3.5,2,10,500,28,5,11,0,46,165
+32,360,4,2,10,500,39,6,16,0,47,244
+44,400,4,2.5,10,500,51,7,22,0,48,324
+P smoothies/feel-energized/keto-champ-coffee|Keto Champ™ Coffee|Smoothies/Feel Energized|Almond, Milk||81.63.74.82.72|
+20,430,33,19,15,440,18,13,1,0,24,83
+32,690,54,29,20,660,27,20,2,0,38,125
+44,840,66,38,30,870,34,25,2,0,48,166
+P smoothies/feel-energized/keto-champ-espresso|Keto Champ™ Espresso|Smoothies/Feel Energized|Almond, Milk||63.79.81.82.72|
+20,440,33,19,15,440,20,13,1,0,24,159
+32,700,54,29,20,660,30,20,2,0,38,238
+44,860,66,38,30,880,38,25,2,0,48,318
+P smoothies/feel-energized/pumpkin-coffee-high-protein-cold-brew|Pumpkin Coffee High Protein Cold Brew|Smoothies/Feel Energized|Almond, Milk||69.43.74.48.75.42.70.78|Pumpkin - Organic, Dates, Cold Brew Coffee, Almonds, Nonfat Milk, Protein Blend, Spice Blend, Whey Protein
+20,390,13,3.5,55,350,42,8,28,0,31,83
+32,580,19,5,85,530,62,11,41,0,46,125
+44,780,25,7,115,700,84,15,57,0,62,166
+P smoothies/feel-energized/pumpkin-coffee-high-protein-espresso|Pumpkin Coffee High Protein Espresso|Smoothies/Feel Energized|Almond, Milk||69.43.79.48.75.42.70.78|Pumpkin - Organic, Dates, Espresso, Almonds, Nonfat Milk, Protein Blend, Spice Blend, Whey Protein
+20,400,13,3.5,55,350,44,8,28,0,31,159
+32,590,19,5,85,530,65,11,41,0,47,238
+44,800,25,7,115,700,89,15,57,0,62,318
+P smoothies/feel-energized/pure-recharge-mango-strawberry|Pure Recharge® Mango Strawberry|Smoothies/Feel Energized|||8.57.55.83.62|
+20,300,0.5,0,0,150,75,4,64,0,2,181
+32,460,1,0,0,230,112,5,96,0,3,271
+44,610,1.5,0.5,0,310,150,7,127,0,4,361
+P smoothies/feel-energized/pure-recharge-pineapple|Pure Recharge® Pineapple|Smoothies/Feel Energized|Milk||3.13.83.55.84|
+20,370,2,1.5,15,160,89,6,63,0,10,181
+32,550,3,2,20,220,134,8,94,0,15,271
+44,740,4,2.5,30,290,179,11,126,0,20,361
+P smoothies/feel-energized/pure-recharge-strawberry|Pure Recharge® Strawberry|Smoothies/Feel Energized|Milk||57.60.83.84.42.62|
+20,190,1.5,1,10,320,43,2,27,0,7,181
+32,290,2.5,2,15,480,64,4,41,0,10,271
+44,380,3,2.5,20,630,85,5,54,0,13,361
+P smoothies/feel-energized/the-activator-recovery-coffee|The Activator® Recovery Coffee|Smoothies/Feel Energized|Egg, Milk||74.80.42.3.44.75|
+20,220,3,2,10,430,24,2,14,0,29,86
+32,310,3.5,2.5,15,560,32,4,17,0,40,171
+44,440,5,3.5,20,850,48,5,28,0,57,172
+P smoothies/feel-energized/the-activator-recovery-espresso|The Activator® Recovery Espresso|Smoothies/Feel Energized|Egg, Milk||3.79.44.80.75.42|
+20,230,2.5,2,10,430,26,2,14,0,29,162
+32,330,3.5,2.5,15,560,36,4,17,0,41,322
+44,460,5,3.5,20,850,52,5,28,0,58,324
+P smoothies/feel-energized/the-hulk-coffee|The Hulk™ Coffee|Smoothies/Feel Energized|Milk, Pecan||3.74.76.85.86|
+20,700,21,10,75,360,103,4,89,59,23,166
+32,1050,32,16,115,540,155,6,133,87,35,249
+44,1400,42,21,155,720,207,8,178,117,47,332
+P smoothies/feel-energized/the-hulk-espresso|The Hulk™ Espresso|Smoothies/Feel Energized|Milk, Pecan||3.79.76.85.86|
+20,700,21,10,75,360,104,4,89,58,23,159
+32,1050,32,16,115,540,156,6,133,87,35,238
+44,1410,42,21,155,720,210,8,178,117,47,318
+P smoothies/feel-energized/vegan-coffee-mocha|Vegan Coffee Mocha|Smoothies/Feel Energized|||3.43.71.74.72.45|
+20,230,3,1,0,140,45,7,29,0,9,83
+32,340,4.5,1,0,190,67,10,44,<1,13,125
+44,470,6,1.5,0,270,90,14,59,<1,19,166
+P smoothies/feel-energized/vegan-espresso-mocha|Vegan Espresso Mocha|Smoothies/Feel Energized|||3.43.71.79.72.45|
+20,240,3,1,0,135,47,7,29,0,10,159
+32,360,4.5,1,0,190,70,10,44,<1,15,238
+44,480,6,1.5,0,270,94,14,59,<1,19,318
+P smoothies/fruit-classics/angel-food-slim|Angel Food® Slim|Smoothies/Fruit Classics|Milk||3.57.60.42.50|
+20,220,1,1,<5,150,55,4,33,0,4,0
+32,330,2,1,5,230,83,7,50,0,6,0
+44,440,2.5,1.5,5,300,111,9,66,0,7,0
+P smoothies/fruit-classics/angel-food|Angel Food®|Smoothies/Fruit Classics|Milk||87.3.75.76|
+20,350,0.5,0,0,50,82,4,71,50,5,0
+32,520,1,0,<5,75,123,6,106,76,7,0
+44,690,1.5,0,<5,100,165,9,141,101,10,0
+P smoothies/fruit-classics/banana-berry-treat|Banana Berry Treat®|Smoothies/Fruit Classics|Milk||3.87.61.52.42|
+20,290,2,1.5,5,240,66,6,51,26,6,0
+32,440,3,2,10,360,101,10,77,39,10,0
+44,580,4,3,15,480,132,12,101,52,13,0
+P smoothies/fruit-classics/banana-boat|Banana Boat®|Smoothies/Fruit Classics|Milk||3.76.42.77|
+20,440,5,3.5,20,240,91,6,66,32,10,0
+32,650,8,5.5,30,350,138,9,101,49,15,0
+44,870,11,7,40,470,184,11,134,65,20,0
+P smoothies/fruit-classics/berry-punch|Berry Punch®|Smoothies/Fruit Classics|||87.39.61.40.62|
+20,260,0,0,0,125,65,5,53,26,2,0
+32,400,0.5,0,0,190,97,8,79,39,2,0
+44,530,0.5,0,0,250,129,10,105,52,3,0
+P smoothies/fruit-classics/caribbean-way|Caribbean Way®|Smoothies/Fruit Classics|||3.87.52.76|
+20,390,0.5,0,0,10,97,4,83,50,2,0
+32,590,1,0,0,15,145,6,125,76,3,0
+44,780,1.5,0,0,20,194,9,167,101,4,0
+P smoothies/fruit-classics/island-impact|Island Impact®|Smoothies/Fruit Classics|Milk||13.8.52.55.42|
+20,270,2,1.5,5,240,61,4,52,0,6,0
+32,400,3.5,2,10,370,91,5,76,0,9,0
+44,540,4.5,3,15,490,123,7,103,0,13,0
+P smoothies/fruit-classics/lemon-twist-banana|Lemon Twist® Banana|Smoothies/Fruit Classics|||3.41.52.76|
+20,370,0.5,0,0,15,91,2,76,25,2,0
+32,550,1,0.5,0,25,136,4,114,37,3,0
+44,730,1,0.5,0,30,182,5,152,49,4,0
+P smoothies/fruit-classics/lemon-twist-strawberry|Lemon Twist® Strawberry|Smoothies/Fruit Classics|||87.41.52.76|
+20,390,0.5,0,0,15,95,2,88,50,1,0
+32,580,1,0,0,20,143,3,132,76,2,0
+44,780,1,0,0,25,191,5,176,101,3,0
+P smoothies/fruit-classics/muscle-punch|Muscle Punch®|Smoothies/Fruit Classics|Milk||3.87.75.76.78.73|
+20,320,1,0,10,60,72,5,59,38,8,0
+32,470,1.5,0,15,120,103,7,84,51,14,0
+44,630,2,0.5,15,120,144,10,117,76,15,0
+P smoothies/fruit-classics/peppermint-d-lite-dark-chocolate|Peppermint D-Lite® Dark Chocolate|Smoothies/Fruit Classics|Milk|||
+20,480,6,4,25,290,95,7,79,57,15,0
+32,730,10,6,35,430,145,10,120,85,22,
+44,960,13,8,45,570,190,13,158,114,29,
+P smoothies/fruit-classics/peppermint-d-lite-vanilla|Peppermint D-Lite® Vanilla|Smoothies/Fruit Classics|Milk|||
+20,340,5,3.5,25,280,65,2,55,32,12,0
+32,520,8,5,35,430,99,3,83,49,17,
+44,680,10,7,45,570,130,4,110,65,23,
+P smoothies/fruit-classics/pineapple-surf|Pineapple Surf®|Smoothies/Fruit Classics|Milk||87.13.56.76.42|
+20,410,2,1.5,5,240,96,4,83,37,6,0
+32,610,3,2,10,370,144,6,124,56,9,0
+44,820,4,1.5,15,490,192,9,165,75,12,0
+P smoothies/fruit-classics/pumpkin-d-lite|Pumpkin D-Lite®|Smoothies/Fruit Classics|Milk||69.43.75.42.70.77|Pumpkin - Organic, Dates, Nonfat Milk, Protein Blend, Spice Blend, Vanilla Frozen Yogurt
+20,310,5,3.5,25,290,55,6,45,8,12,0
+32,460,8,6,35,430,81,9,66,12,18,0
+44,610,11,7,45,570,109,12,90,16,24,0
+P smoothies/fruit-classics/strawberry-kiwi-breeze|Strawberry-Kiwi Breeze®|Smoothies/Fruit Classics|Milk||87.56.52.42|
+20,360,1,0.5,<5,140,85,2,76,26,3,0
+32,540,2,1,5,210,128,4,113,39,5,0
+44,720,2.5,0.5,5,280,171,5,151,52,7,0
+P smoothies/fruit-classics/strawberry-x-treme|Strawberry X-Treme®|Smoothies/Fruit Classics|||87.52|
+20,300,0.5,0,0,0,74,4,68,52,1,0
+32,450,1,0,0,5,111,6,102,78,2,0
+44,600,1.5,0,0,10,149,8,136,104,3,0
+P smoothies/fruit-classics/yogurt-d-lite|Yogurt D-Lite®|Smoothies/Fruit Classics|Milk||75.76.42.77|
+20,290,4.5,3.5,20,280,49,0,46,32,11,0
+32,430,8,5,35,420,75,<1,70,49,16,0
+44,570,9,7,45,560,100,<1,92,65,22,0
+P smoothies/get-fit/gladiator-chocolate|Gladiator® Chocolate|Get Fit/Smoothies|Egg, Milk||80|
+20,220,3.5,2,10,500,5,2,<1,0,45,6
+32,220,3.5,2,10,500,5,2,<1,0,45,6
+44,220,3.5,2,10,500,5,2,<1,0,45,6
+P smoothies/get-fit/gladiator-strawberry|Gladiator® Strawberry|Get Fit/Smoothies|Egg, Milk||88|
+20,220,3,2,10,350,3,1,1,0,45,0
+32,220,3,2,10,350,3,1,1,0,45,0
+44,220,3,2,10,350,3,1,1,0,45,0
+P smoothies/get-fit/gladiator-vanilla|Gladiator® Vanilla|Get Fit/Smoothies|Egg, Milk||66|
+20,220,2.5,1,15,400,3,1,1,0,45,0
+32,220,2.5,1,15,400,3,1,1,0,45,0
+44,220,2.5,1,15,400,3,1,1,0,45,0
+P smoothies/get-fit/orangetheory-all-out-smoothie|Orangetheory® All Out Smoothie|Get Fit/Smoothies|Egg, Milk||57.8.62.44.66.3.58.42|
+20,310,2.5,1.5,10,570,49,5,35,0,27,0
+32,480,4,2.5,15,910,75,7,53,0,41,0
+44,620,5,2.5,20,1150,98,10,70,0,53,0
+P smoothies/get-fit/original-high-protein-banana|Original High Protein Banana|Get Fit/Smoothies|Almond, Milk||3.48.42.78|
+20,330,12,3,55,300,33,5,17,0,27,0
+32,490,19,4.5,85,450,49,8,26,0,41,0
+44,660,25,6,110,600,65,10,34,0,54,0
+P smoothies/get-fit/original-high-protein-chocolate|Original High Protein Chocolate|Get Fit/Smoothies|Almond, Milk||43.75.42.48.72.78|
+20,370,13,3.5,55,350,37,6,27,0,30,0
+32,540,19,5,85,520,53,9,38,0,45,0
+44,730,25,7,115,690,74,13,53,0,61,0
+P smoothies/get-fit/original-high-protein-lemon|Original High Protein Lemon|Get Fit/Smoothies|Almond, Milk||41.42.48.78|
+20,380,12,3,55,310,44,3,33,0,27,0
+32,570,19,4.5,85,460,66,5,50,0,40,0
+44,750,25,6,110,620,88,6,66,0,54,0
+P smoothies/get-fit/original-high-protein-pineapple|Original High Protein Pineapple|Get Fit/Smoothies|Almond, Milk||13.48.42.78|
+20,300,12,3,55,300,27,4,17,0,27,0
+32,460,18,4.5,85,450,42,7,26,0,40,0
+44,610,25,6,110,600,53,9,34,0,54,0
+P smoothies/get-fit/peanut-power-plus-chocolate|Peanut Power Plus™ Chocolate|Get Fit/Smoothies|Milk, Peanut||3.17.43.75.42.72|
+20,540,26,7,10,600,64,11,42,0,23,0
+32,810,39,10,20,920,96,16,63,0,35,0
+44,1070,51,13,25,1200,126,21,84,0,45,0
+P smoothies/get-fit/peanut-power-plus-strawberry|Peanut Power Plus™ Strawberry|Get Fit/Smoothies|Peanut, Milk||3.57.17.43.75.42.76|
+20,590,24,5,5,370,83,11,62,25,18,0
+32,830,36,8,10,580,112,16,79,25,26,0
+44,1170,46,10,10,740,166,21,124,49,35,0
+P smoothies/get-fit/peanut-power-plus|Peanut Power Plus™|Get Fit/Smoothies|Peanut, Milk||3.17.43.75.42|
+20,520,25,6,10,480,63,10,42,0,20,0
+32,770,37,9,15,720,92,14,62,0,29,0
+44,1030,49,11,20,960,125,19,85,0,39,0
+P smoothies/get-fit/power-punch-plus|Power Punch Plus®|Get Fit/Smoothies|Milk||3.57.84.76|
+20,280,3,2,25,200,64,6,36,12,14,0
+32,420,4,2.5,35,300,96,8,54,18,21,0
+44,560,6,3.5,50,390,128,11,72,25,28,0
+P smoothies/get-fit/the-activator-recovery-blueberry-strawberry|The Activator® Recovery Blueberry Strawberry|Get Fit/Smoothies|Egg, Milk||57.59.40.44.88|
+20,250,1.5,1,5,190,38,4,25,0,24,0
+32,370,2.5,1.5,10,290,54,6,37,0,35,0
+44,510,3,2,10,380,76,8,51,0,47,0
+P smoothies/get-fit/the-activator-recovery-chocolate|The Activator® Recovery Chocolate|Get Fit/Smoothies|Egg, Milk||3.44.80.42.72|
+20,200,3,2,10,380,22,4,10,0,26,3
+32,280,4,2.5,10,510,28,6,12,0,38,5
+44,380,6,4,15,750,40,8,18,0,52,6
+P smoothies/get-fit/the-activator-recovery-pineapple-spinach|The Activator® Recovery Pineapple Spinach|Get Fit/Smoothies|Egg, Milk||13.56.44.42.66.51|Pineapples, Kiwi Apple Juice Blend, Coconut Water, Protein Blend, Gladiator® Protein Vanilla, Spinach - Organic
+20,270,2.5,1.5,10,360,40,4,29,0,27,0
+32,450,3.5,2,15,580,69,6,51,0,41,0
+44,550,4.5,2.5,20,710,80,7,59,0,53,0
+P smoothies/get-fit/the-activator-recovery-pineapple|The Activator® Recovery Pineapple|Get Fit/Smoothies|Egg, Milk||3.13.58.44.66|
+20,300,1.5,0.5,5,220,50,3,42,0,24,0
+32,450,2,1,10,330,74,4,60,0,36,0
+44,610,3,1,15,440,102,5,84,0,47,0
+P smoothies/get-fit/the-activator-recovery-strawberry-banana|The Activator® Recovery Strawberry Banana|Get Fit/Smoothies|Egg, Milk||3.57.58.44.42.66|
+20,260,2.5,1.5,10,340,37,4,24,0,26,0
+32,420,3.5,2,15,560,61,6,41,0,40,0
+44,520,4.5,2.5,20,680,74,8,47,0,52,0
+P smoothies/get-fit/the-hulk-chocolate|The Hulk™ Chocolate|Get Fit/Smoothies|Milk, Pecan||3.72.85.76.86|
+20,700,22,11,75,360,104,6,89,59,24,0
+32,1060,33,16,115,540,155,9,133,87,36,0
+44,1410,43,21,155,720,207,12,178,117,48,0
+P smoothies/get-fit/the-hulk-strawberry|The Hulk™ Strawberry|Get Fit/Smoothies|Milk, Pecan||3.87.76.85.86|
+20,820,21,10,75,360,134,6,120,85,23,0
+32,1230,32,16,115,540,203,9,180,126,35,0
+44,1650,43,21,155,720,269,13,240,169,47,0
+P smoothies/get-fit/the-hulk-vanilla|The Hulk™ Vanilla|Get Fit/Smoothies|Milk, Pecan||3.76.85.86|
+20,690,21,10,75,360,100,4,89,59,23,0
+32,1030,32,16,115,540,151,6,133,87,34,0
+44,1370,42,21,155,720,201,8,178,117,45,0
+P smoothies/glp-1/gladiator-glp-1-chocolate|Gladiator® GLP-1 Chocolate|Smoothies/GLP-1|Egg, Milk||80|
+20,220,3.5,2,10,500,5,2,<1,0,45,6
+32,220,3.5,2,10,500,5,2,<1,0,45,6
+44,220,3.5,2,10,500,5,2,<1,0,45,6
+P smoothies/glp-1/gladiator-glp-1-strawberry|Gladiator® GLP-1 Strawberry|Smoothies/GLP-1|Egg, Milk||88|
+20,220,3,2,10,350,3,1,1,0,45,0
+32,220,3,2,10,350,3,1,1,0,45,0
+44,220,3,2,10,350,3,1,1,0,45,0
+P smoothies/glp-1/gladiator-glp-1-vanilla|Gladiator® GLP-1 Vanilla|Smoothies/GLP-1|Egg, Milk||66|
+20,220,2.5,1,15,400,3,1,1,0,45,0
+32,220,2.5,1,15,400,3,1,1,0,45,0
+44,220,2.5,1,15,400,3,1,1,0,45,0
+P smoothies/glp-1/keto-champ-glp-1-berry|Keto Champ™ GLP-1 Berry|Smoothies/GLP-1|Almond, Milk||39.61.63.81.82.72|
+20,450,33,19,15,440,23,15,5,0,24,0
+32,720,54,29,20,660,35,23,8,0,38,0
+44,900,66,38,30,870,46,31,11,0,48,0
+P smoothies/glp-1/keto-champ-glp-1-chocolate|Keto Champ™ GLP-1 Chocolate|Smoothies/GLP-1|Almond, Milk||63.81.72.82.50|
+20,420,33,19,15,440,19,14,1,0,24,0
+32,680,54,29,20,660,29,21,2,0,38,0
+44,850,66,38,30,870,38,27,2,0,49,0
+P smoothies/glp-1/power-meal-slim-glp-1-chocolate|Power Meal Slim™ GLP-1 Chocolate|Smoothies/GLP-1|Almond, Egg, Milk||3.63.89.72|
+20,210,7,4,10,630,26,10,6,0,22,0
+32,320,10,6,15,950,39,15,10,0,33,0
+44,430,14,8,20,1270,52,20,13,0,44,0
+P smoothies/glp-1/power-meal-slim-glp-1-strawberry|Power Meal Slim™ GLP-1 Strawberry|Smoothies/GLP-1|Egg, Milk||3.57.89|
+20,210,4.5,3.5,10,570,32,8,13,0,19,0
+32,330,7,5,15,850,50,12,20,0,29,0
+44,430,9,7,20,1140,65,16,26,0,39,0
+P smoothies/glp-1/power-meal-slim-glp-1-vanilla|Power Meal Slim™ GLP-1 Vanilla|Smoothies/GLP-1|Almond, Egg, Milk||3.63.89|
+20,190,6,3.5,10,630,22,6,7,0,19,0
+32,280,8,5,15,950,34,9,12,0,29,0
+44,370,11,7,20,1260,43,12,15,0,39,0
+P smoothies/glp-1/pumpkin-glp-1-slim-n-trim|Pumpkin GLP-1 Slim-N-Trim™|Smoothies/GLP-1|Almond, Milk||69.63.90.3.48.70|Pumpkin - Organic, Califia Farms® Almond Milk, Slim N Trim™ Blend, Bananas, Almonds, Spice Blend
+20,300,13,2.5,30,560,34,9,13,0,23,0
+32,480,20,4.5,45,930,55,14,21,0,38,0
+44,600,26,5,55,1120,68,17,26,0,46,0
+P smoothies/glp-1/slim-n-trim-glp-1-mango-greens|Slim-N-Trim GLP-1 Mango Greens|Smoothies/GLP-1|Almond, Milk||8.14.63.90.47.53.51|Mangoes, Greek Nonfat Yogurt, Califia Farms® Almond Milk, Slim N Trim™ Blend, Kale - Organic, Ginger - Organic, Spinach - Organic
+20,200,3.5,1.5,20,430,30,5,17,0,22,0
+32,310,5,2,35,650,45,8,26,0,33,0
+44,410,7,2.5,45,870,61,11,35,0,43,0
+P smoothies/glp-1/the-activator-recovery-glp-1-almond-berry|The Activator® Recovery GLP-1 Almond Berry|Smoothies/GLP-1|Almond, Egg, Milk||57.39.63.44.88|
+20,200,2.5,1,5,230,22,5,13,0,24,0
+32,290,3.5,1.5,10,320,31,7,18,0,36,0
+44,400,4.5,2,10,430,44,10,25,0,47,0
+P smoothies/kids/apple-kiwi-bunga|Apple Kiwi Bunga™|Smoothies/Kids|||3.58.56.67.47|Bananas, Apple Juice Blend, Kiwi Apple Juice Blend, Multivitamin Enhancer, Kale - Organic
+12,170,0,0,0,25,43,3,34,0,1,0
+P smoothies/kids/berry-interesting|Berry Interesting™|Smoothies/Kids|||87.61.40.67|
+12,200,0,0,0,15,49,5,41,26,1,0
+P smoothies/kids/choc-a-laka|Choc-A-Laka™|Smoothies/Kids|Milk||43.77.75.72.76.67|
+12,270,5,3,20,105,54,4,49,19,11,0
+P smoothies/kids/cw-jr|CW Jr.®|Smoothies/Kids|||3.87.52.67|
+12,240,0.5,0,0,15,59,4,49,26,1,0
+P smoothies/kids/lemon-twist-strawberry-kids|Lemon Twist® Strawberry|Smoothies/Kids|||87.41.52.76.67|
+12,260,0,0,0,20,66,3,59,32,1,
+P smoothies/kids/lil-angel|Lil Angel™|Smoothies/Kids|||3.87.67|
+12,190,0.5,0,0,10,47,4,38,26,1,0
+P smoothies/kids/strawberry-bluegurt-blitz|Strawberry Bluegurt Blitz™|Smoothies/Kids|Milk||87.14.40.42.67|
+12,160,1,0.5,5,150,33,2,27,13,7,0
+P smoothies/kids/strawberry-kiwi-breeze-kids|Strawberry Kiwi Breeze®|Smoothies/Kids|Milk||57.52.56.42.67|
+12,240,1,0.5,5,160,58,3,52,19,3,
+P smoothies/manage-weight/keto-champ-berry|Keto Champ™ Berry|Smoothies/Manage Weight|Almond, Milk||39.61.63.81.82.72|
+20,450,33,19,15,440,23,15,5,0,24,0
+32,720,54,29,20,660,35,23,8,0,38,0
+44,900,66,38,30,870,46,31,11,0,48,0
+P smoothies/manage-weight/keto-champ-chocolate|Keto Champ™ Chocolate|Smoothies/Manage Weight|Almond, Milk||63.81.72.82.50|
+20,420,33,19,15,440,19,14,1,0,24,0
+32,680,54,29,20,660,29,21,2,0,38,0
+44,850,66,38,30,870,38,27,2,0,49,0
+P smoothies/manage-weight/mangofest|MangoFest™|Smoothies/Manage Weight|||8.55.52|
+20,290,1,0,0,15,71,3,65,0,2,0
+32,430,1.5,0,0,25,106,4,97,0,3,0
+44,580,1.5,0.5,0,30,142,5,129,0,4,0
+P smoothies/manage-weight/metabolism-boost-dark-chocolate-banana|Metabolism Boost® Dark Chocolate Banana|Smoothies/Manage Weight|Milk, Egg||3.75.42.66.72.49.91|
+20,330,4,2.5,10,520,62,12,30,0,24,100
+32,500,6,4,20,780,92,18,45,0,35,150
+44,670,8,5,25,1050,123,24,60,0,47,200
+P smoothies/manage-weight/metabolism-boost-mango-ginger|Metabolism Boost® Mango Ginger|Smoothies/Manage Weight|Milk, Egg||3.8.41.42.66.49.91.51.53|Bananas, Mangoes, White Grape Lemon Juice Blend, Protein Blend, Gladiator® Protein Vanilla, Fiber Blend Enhancer, Metabolism Boost Enhancer, Spinach - Organic, Ginger - Organic
+20,270,3,2,10,490,51,7,35,0,18,100
+32,400,5,3,15,740,74,11,50,0,27,150
+44,540,6,4,20,980,102,14,69,0,36,200
+P smoothies/manage-weight/metabolism-boost-strawberry-pineapple|Metabolism Boost® Strawberry Pineapple|Smoothies/Manage Weight|Egg, Milk||57.13.56.66.42.91.49|
+20,270,2.5,2,10,480,53,8,34,0,17,100
+32,420,4,2.5,15,720,81,12,53,0,25,150
+44,550,5,3.5,20,960,105,16,69,0,34,200
+P smoothies/manage-weight/power-meal-slim-chocolate|Power Meal Slim Chocolate|Smoothies/Manage Weight|Almond, Egg, Milk||3.63.89.72|
+20,210,7,4,10,630,26,10,6,0,22,0
+32,320,10,6,15,950,39,15,10,0,33,0
+44,430,14,8,20,1270,52,20,13,0,44,0
+P smoothies/manage-weight/power-meal-slim-strawberry|Power Meal Slim Strawberry|Smoothies/Manage Weight|Egg, Milk||3.57.89|
+20,210,4.5,3.5,10,570,32,8,13,0,19,0
+32,330,7,5,15,850,50,12,20,0,29,0
+44,430,9,7,20,1140,65,16,26,0,39,0
+P smoothies/manage-weight/power-meal-slim-vanilla|Power Meal Slim Vanilla|Smoothies/Manage Weight|Almond, Egg, Milk||3.63.89|
+20,190,6,3.5,10,630,22,6,7,0,19,0
+32,280,8,5,15,950,34,9,12,0,29,0
+44,370,11,7,20,1260,43,12,15,0,39,0
+P smoothies/manage-weight/pumpkin-keto-champ|Pumpkin Keto Champ™|Smoothies/Manage Weight|Almond, Milk||81.69.63.70.82|Almond Butter, Pumpkin - Organic, Califia Farms® Almond Milk, Spice Blend, Keto Protein Blend
+20,440,33,19,15,440,22,15,4,0,24,0
+32,710,54,29,20,670,34,22,7,0,38,0
+44,880,66,38,30,880,45,29,9,0,48,0
+P smoothies/manage-weight/pumpkin-slim-n-trim|Pumpkin Slim-N-Trim™|Smoothies/Manage Weight|Milk||69.3.43.90.70|Pumpkin - Organic, Bananas, Dates, Slim N Trim™ Blend, Spice Blend
+20,210,2.5,1.5,20,350,39,7,24,0,13,0
+32,310,4,2,30,520,59,11,35,0,20,0
+44,410,5,3,35,690,79,14,48,0,26,0
+P smoothies/manage-weight/slim-n-trim-blueberry|Slim-N-Trim™ Blueberry|Smoothies/Manage Weight|Milk||39.40.90|
+20,250,2.5,1,20,350,50,4,34,0,12,0
+32,370,3.5,2,30,530,75,6,51,0,19,0
+44,500,4.5,2.5,35,710,100,8,68,0,25,0
+P smoothies/manage-weight/slim-n-trim-chocolate|Slim-N-Trim™ Chocolate|Smoothies/Manage Weight|Milk||3.75.90.72|
+20,210,3,1.5,20,440,34,5,19,0,20,0
+32,330,5,2.5,35,660,52,9,28,0,31,0
+44,420,6,3.5,45,880,67,10,38,0,41,0
+P smoothies/manage-weight/slim-n-trim-strawberry|Slim-N-Trim™ Strawberry|Smoothies/Manage Weight|Milk||57.90|
+20,160,2.5,1,20,350,28,6,13,0,13,0
+32,230,3.5,2,30,520,43,9,19,0,19,0
+44,310,5,2.5,35,690,57,12,26,0,25,0
+P smoothies/manage-weight/slim-n-trim-vanilla|Slim-N-Trim™ Vanilla|Smoothies/Manage Weight|Milk||3.90|
+20,170,2.5,1.5,20,340,31,4,15,0,13,0
+32,250,3.5,2,30,520,46,6,22,0,19,0
+44,330,5,2.5,35,690,61,8,29,0,25,0
+P smoothies/manage-weight/slim-n-trim-veggie|Slim-N-Trim™ Veggie|Smoothies/Manage Weight|Milk||3.8.55.90.47.53.51|Bananas, Mangoes, Apple Pineapple Juice Blend, Slim N Trim™ Blend, Kale - Organic, Ginger - Organic, Spinach - Organic
+20,240,3,1.5,20,380,47,6,29,0,15,0
+32,360,4.5,2,30,580,71,10,44,0,23,0
+44,480,6,3,35,770,94,13,59,0,31,0
+P smoothies/manage-weight/the-shredder-chocolate|The Shredder® Chocolate|Smoothies/Manage Weight|Egg, Milk||72.80.42.92|
+20,230,5,4,20,720,21,4,10,0,32,6
+32,320,7,5,25,960,28,5,12,0,45,9
+44,400,8,6,30,1210,34,7,15,0,59,11
+P smoothies/manage-weight/the-shredder-strawberry|The Shredder® Strawberry|Smoothies/Manage Weight|Egg, Milk||57.60.88.42.92|
+20,310,3,2,15,430,47,3,32,0,28,3
+32,470,4.5,3.5,20,640,71,5,49,0,41,4
+44,620,6,4.5,25,840,94,7,65,0,55,5
+P smoothies/manage-weight/the-shredder-vanilla|The Shredder® Vanilla|Smoothies/Manage Weight|Egg, Milk||66.42.92|
+20,220,4.5,3,20,670,19,2,10,0,32,3
+32,330,6,4.5,30,1010,28,3,14,0,48,4
+44,440,9,6,40,1350,37,5,19,0,63,5
+G 0|Extras|extras
+C 100-cocoa|100% Cocoa|ingredient|0|1
+a 11.697,0.6127,0.3676,0,1.0527,3.2139,2.0052,0.0278,0,1.5039,0
+C almonds|Almonds|ingredient|1|1
+20 102.2514,8.8176,0.6714,0,0.1766,3.8057,2.2075,0.7682,0,3.7351,0
+32 153.3771,13.2265,1.0072,0,0.2649,5.7086,3.3113,1.1523,0,5.6026,0
+40 204.5028,17.6353,1.3429,0,0.3532,7.6115,4.415,1.5364,0,7.4702,0
+C butter-pecan-ice-cream|Butter Pecan Ice Cream|ingredient|1|1
+20 252.5492,18.0136,7.9948,46.8556,68.356,19.0072,0.7452,17.9032,13.3124,3.5512,0
+32 378.8238,27.0204,11.9922,70.2834,102.534,28.5108,1.1178,26.8548,19.9686,5.3268,0
+40 505.0984,36.0272,15.9896,93.7112,136.712,38.0144,1.4904,35.8064,26.6248,7.1024,0
+C califia-farms-almond-milk|Califia Farms® Almond Milk|ingredient|0|1
+a 7.7041,0.6126,0.0464,0,31.9533,0.2367,0.1392,0.0464,0,0.2321,0
+C coconut-water|Coconut Water|ingredient|1|1
+20 8.3346,0,0,0,8.1816,1.9737,0,1.233,0,0.0717,0
+32 12.5027,0,0,0,12.2733,2.9608,0,1.8496,0,0.1075,0
+40 16.6692,0,0,0,16.3633,3.9475,0,2.466,0,0.1434,0
+C cold-brew-coffee|Cold Brew Coffee|ingredient|1|1
+20 8.1883,0.0583,0.0033,0,1.0919,1.5536,0,0,0,0.3684,0
+32 12.2849,0.0875,0.005,0,1.6382,2.3309,0,0,0,0.5527,0
+40 16.3766,0.1167,0.0067,0,2.1838,3.1073,0,0,0,0.7368,0
+C greek-nonfat-yogurt|Greek Nonfat Yogurt|ingredient|0|1
+a 47.392,0.192,0.009,4.434,28.273,2.751,0,2.751,0,8.75,0
+C peanut-butter|Peanut Butter|ingredient|1|1
+20 261.129,22.47,4.055,0,139.712,9.176,3.411,1.783,0,10.102,0
+32 392.6956,33.7912,6.0981,0,210.1042,13.7992,5.1296,2.6813,0,15.1918,0
+40 522.258,44.94,8.11,0,279.424,18.352,6.822,3.566,0,20.204,0
+C vanilla-frozen-yogurt|Vanilla Frozen Yogurt|ingredient|1|1
+20 127.4521,4.3381,2.6909,18.389,0,17.324,0.0639,16.7773,10.2595,4.0683,0
+32 190.9448,6.4992,4.0314,27.5498,0,25.9543,0.0957,25.1352,15.3705,6.095,0
+40 254.9042,8.6762,5.3818,36.778,0,34.648,0.1278,33.5546,20.519,8.1366,0
+G 1|Fruits & Veggies|fruits-veggies
+C bananas|Bananas|ingredient|1|1
+20 74.76,0.277,0.094,0,0.84,19.186,2.184,10.273,0,0.916,0
+32 111.9976,0.415,0.1408,0,1.2584,28.7425,3.2718,15.39,0,1.3723,0
+40 149.52,0.5541,0.188,0,1.68,38.372,4.368,20.5461,0,1.832,0
+C blueberries-wild|Blueberries (Wild)|ingredient|0|1
+n 45,0,0,0,0,10,2,7,0,0,
+C carrots-organic|Carrots &#8211; Organic|ingredient|1|1
+20 11.52,0.1472,0.015,0,18.88,2.528,1.056,1.5232,0,0.2496,0
+32 18.72,0.2392,0.0244,0,30.68,4.108,1.716,2.4752,0,0.4056,0
+40 23.04,0.2944,0.0301,0,37.76,5.056,2.112,3.0464,0,0.4992,0
+C dates|Dates|ingredient|1|1
+20 92.916,0.1231,0.0238,0.03,2.7063,22.432,3.4581,18.283,0,0.4962,0
+32 139.3894,0.1847,0.0357,0.045,4.0599,33.6517,5.1877,27.4276,0,0.7443,0
+40 185.832,0.2462,0.0476,0.06,5.4126,44.864,6.9161,36.566,0,0.9923,0
+C ginger-organic|Ginger &#8211; Organic|ingredient|1|1
+20 2.262,0.024,0.007,0,0.426,0.495,0.065,0,0,0.057,0
+32 3.7059,0.0393,0.0115,0,0.6979,0.811,0.1065,0,0,0.0934,0
+40 4.524,0.048,0.014,0,0.852,0.99,0.13,0,0,0.114,0
+C kale-organic|Kale &#8211; Organic|ingredient|1|1
+20 4.76,0.0782,0.0102,0,2.55,0.833,0.34,0,0,0.4522,0
+32 7.7364,0.1271,0.0166,0,4.1445,1.3539,0.5526,0,0,0.735,0
+40 9.52,0.1564,0.0204,0,5.1,1.666,0.68,0,0,0.9044,0
+C mangoes|Mangoes|ingredient|1|1
+20 47.802,0.303,0.073,0,0.797,11.935,1.251,10.683,0,0.653,0
+32 71.706,0.4545,0.1095,0,1.1956,17.9032,1.8765,16.0252,0,0.9795,0
+40 95.604,0.606,0.146,0,1.594,23.8699,2.502,21.3661,0,1.306,0
+C pineapples|Pineapples|ingredient|1|1
+20 50.49,0.122,0,0,1.04,13.219,1.408,9.976,0,0.551,0
+32 82.0463,0.1982,0,0,1.69,21.4809,2.288,16.211,0,0.8953,0
+40 100.98,0.2439,0,0,2.0799,26.438,2.8161,19.9521,0,1.102,0
+C pumpkin-organic|Pumpkin &#8211; Organic|ingredient|1|1
+20 16.575,0.1365,0.0731,0,2.4375,3.9439,1.4138,1.6088,0,0.5363,0
+32 27.234,0.2243,0.1202,0,4.005,6.4801,2.3229,2.6433,0,0.8811,0
+40 33.15,0.273,0.1463,0,4.875,7.8878,2.8275,3.2175,0,1.0725,0
+C raspberries|Raspberries|ingredient|1|1
+20 34.178,0,0,0,0.65,7.761,4.225,2.873,0,0.78,0
+32 51.267,0,0,0,0.975,11.6415,6.3375,4.3095,0,1.17,0
+40 68.356,0,0,0,1.3,15.522,8.45,5.746,0,1.56,0
+C red-seedless-grapes|Red Seedless Grapes|ingredient|0|1
+a 41.7219,0,0,0,0,11.2649,0.4172,9.596,0,0.4172,0
+C spinach-organic|Spinach &#8211; Organic|ingredient|1|1
+20 5.263,0.068,0.011,0,16.228,0.879,0.658,0,0,0.643,0
+32 8.5533,0.1105,0.0179,0,26.3733,1.4285,1.0694,0,0,1.045,0
+40 10.526,0.136,0.022,0,32.456,1.758,1.316,0,0,1.286,0
+C strawberries|Strawberries|ingredient|1|1
+20 32.645,0.103,0.006,0,1.865,8.516,1.959,4.253,0,0.401,0
+32 48.9692,0.1545,0.009,0,2.7976,12.7745,2.9387,6.3798,0,0.6015,0
+40 65.2899,0.2059,0.0119,0,3.7301,17.032,3.9181,8.506,0,0.8019,0
+C strawberries-2|Strawberries*|ingredient|0|1
+n 140,0,0,0,0,34,2,31,26,1,
+G 2|Smoothie Bowls - Varieties|smoothie-bowls
+C acai-base|Açai base|ingredient|0|1
+a 387,6,0,0,3,84,6,40.5,40.5,1.38,0
+C coconut-sorbet|Coconut Sorbet|ingredient|0|1
+a 308.2258,8.2984,8.2984,0,23.7097,64.0161,18.9677,40.3065,37.9355,0,0
+C diced-strawberries|Diced Strawberries|ingredient|0|1
+a 10.4,0.0975,0.0049,0,0.325,2.496,0.65,1.5893,0,0.2178,0
+C goji-berries|Goji Berries|ingredient|0|1
+a 22.2,0.09,0.0192,0,27.6,4.68,1.02,3.42,0,0.72,0
+C honey|Honey|ingredient|0|1
+a 27.625,0,0,0,0,6.919,0,6.919,6.919,0,0
+C pitaya-base|Pitaya base|ingredient|0|1
+n 140,3.5,0.5,0,30,23,6,18,0,4,
+C purely-elizabeth-granola|Purely Elizabeth® Granola|ingredient|0|1
+n 90,3.5,2.5,0,90,13,2,5,4,2,
+C shredded-coconut|Shredded Coconut|ingredient|0|1
+a 72.71,6.226,5.852,0,2.453,3.388,2.222,0.715,0,0.792,0
+C whole-blueberries|Whole Blueberries|ingredient|0|1
+a 17.955,0.104,0.0088,0,0.315,4.5644,0.756,3.1374,0,0.2331,0
+G 3|Other Ingredients|other-ingredients
+C almond-butter|Almond Butter|ingredient|1|1
+20 170.595,15.2235,2.04,0,22.95,2.295,1.53,0.765,0,6.63,0
+32 302.5218,26.9963,3.6176,0,40.698,4.0698,2.7132,1.3566,0,11.7572,0
+40 341.19,30.447,4.08,0,45.9,4.59,3.06,1.53,0,13.26,0
+C chocolate-hazelnut-drizzle|Chocolate Hazelnut Drizzle|ingredient|0|1
+a 69.696,4.2725,0.6005,0,8.7149,8.3477,1.0354,6.8803,6.624,1.1923,0
+C cinnamon|Cinnamon|ingredient|0|1
+a 1.6055,0.0081,0.0022,0,0.065,0.5238,0.3452,0.0141,0,0.0259,0
+C dairy-whey-blend|Dairy Whey Blend|ingredient|0|1
+a 32.7204,0.5536,0.5536,3.9519,144.4337,4.9172,0.2288,4.3792,2.059,2.3424,0
+C electrolyte-blend|Electrolyte Blend|ingredient|0|1
+a 27.9805,0.0035,0.0035,0,241.3486,7.0746,0.1766,4.2631,0,0.1837,0
+C espresso|Espresso|ingredient|0|1
+a 17.165,0.041,0.0086,0,2.4299,3.6132,0,0.0154,0,0.6088,0
+C hulk-blend|Hulk Blend|ingredient|0|1
+a 60.4037,0.6695,0.5408,7.1973,69.1024,9.0265,0.3079,8.6818,4.8779,4.285,0
+C nonfat-milk|Nonfat Milk|ingredient|0|1
+a 32.689,0.07,0.045,1.806,48.31,4.694,0,4.694,0,3.265,0
+C nutrient-blend|Nutrient Blend|ingredient|0|1
+a 33.9958,0.7192,0.5196,7.4784,58.5392,6.4678,0.2269,2.3312,0.0006,3.7932,0
+C oatmilk-by-califia-farms|Oatmilk by Califia Farms®|ingredient|0|1
+a 23.3983,1.3316,0.1292,0,20.5901,2.6328,0,0.5202,0.4743,0.2372,0
+C protein-blend|Protein Blend|ingredient|0|1
+a 27.739,0.513,0.128,3.323,126.9196,3.182,0.1965,2.7609,0,2.5736,0
+C spice-blend|Spice Blend|ingredient|0|1
+a 1.878,0.0249,0.0138,0,0.1186,0.5038,0.2553,0.0165,0,0.0375,0
+C stevia-plant-based-sweetener|Stevia Plant-Based Sweetener|ingredient|0|1
+a 3.562,0.0499,0.048,0.0009,55.8521,8.9101,0.3262,0.0259,0,0.0185,0
+C sweetened-cacao-nibs|Sweetened Cacao Nibs|ingredient|0|1
+a 45.1707,3.1299,1.871,0,5.3138,4.3021,1.6612,2.6391,2.5195,0.7751,0
+C turbinado|Turbinado|ingredient|0|1
+a 50.7875,0,0,0,0,12.25,0,12.25,12.25,0.02,0
+G 4|Juice Blends|juice-blends
+C apple-blueberry-juice-blend|Apple Blueberry Juice Blend|ingredient|1|1
+20 115.2907,0,0,0,8.3628,28.7813,0,22.919,0,0.2738,0
+32 172.9361,0,0,0,12.5442,43.1719,0,34.3786,0,0.4107,0
+40 230.5814,0,0,0,16.7256,57.5626,0,45.8381,0,0.5476,0
+C apple-juice-blend|Apple Juice Blend|ingredient|1|1
+20 76.1634,0.0266,0,0,7.0528,18.962,0.0836,18.2248,0,0.057,0
+32 114.2451,0.0399,0,0,10.5792,28.443,0.1254,27.3372,0,0.0855,0
+40 152.3268,0.0532,0,0,14.1056,37.924,0.1672,36.4496,0,0.114,0
+C apple-pineapple-juice-blend|Apple Pineapple Juice Blend|ingredient|0|1
+n 130,0,0,0,10,30,0,28,0,0,
+C kiwi-apple-juice-blend|Kiwi Apple Juice Blend|ingredient|1|1
+20 126.8532,0.0293,0,0,12.1633,30.9472,0.1289,27.2092,0,0.1816,0
+32 190.2906,0.0439,0,0,18.246,46.4235,0.1934,40.8161,0,0.2725,0
+40 253.7064,0.0586,0,0,24.3266,61.8945,0.2578,54.4184,0,0.3633,0
+C papaya-juice-blend|Papaya Juice Blend|ingredient|1|1
+20 77.8049,0.1088,0.0653,0,7.1577,19.1725,0.049,17.5027,0,0.2556,0
+32 116.7002,0.1632,0.0979,0,10.7359,28.757,0.0734,26.2524,0,0.3834,0
+40 155.6098,0.2176,0.1305,0,14.3154,38.345,0.0979,35.0054,0,0.5113,0
+C pear-juice-blend|Pear Juice Blend|ingredient|1|1
+20 82.5218,0.0039,0,0,4.1352,20.0332,0.0276,16.3159,0,0.1301,0
+32 123.7827,0.0059,0,0,6.2027,30.0499,0.0414,24.4739,0,0.1951,0
+40 165.0437,0.0079,0,0,8.2703,40.0665,0.0552,32.6319,0,0.2602,0
+C pear-passion-fruit-juice-blend|Pear Passion Fruit Juice Blend|ingredient|1|1
+20 121.6475,0.0058,0,0,6.0957,29.5315,0.0407,24.0517,0,0.1918,0
+32 182.4817,0.0087,0,0,9.1441,44.2998,0.061,36.0797,0,0.2877,0
+40 243.2949,0.0116,0,0,12.1915,59.063,0.0814,48.1035,0,0.3835,0
+C pineapple-mango-refresher-base|Pineapple Mango Refresher Base|ingredient|0|1
+n 50,0,0,0,40,12,0,10,7,0,
+C strawberry-guava-refresher-base|Strawberry Guava Refresher Base|ingredient|0|1
+n 60,0,0,0,25,14,0,12,0,0,
+C watermelon-juice-blend|Watermelon Juice Blend|ingredient|0|1
+n 130,0,0,0,10,29,0,24,0,1,
+C white-grape-lemon-juice-blend|White Grape Lemon Juice Blend|ingredient|1|1
+20 122.8946,0.222,0.146,0,9.5792,30.5426,0.1811,26.3663,0,0.5432,0
+32 184.3314,0.3329,0.219,0,14.368,45.8113,0.2716,39.5472,0,0.8148,0
+40 245.7893,0.4439,0.2921,0,19.1585,61.0852,0.3621,52.7325,0,1.0864,0
+G 5|Enhancers|enhancers
+C blue-spirulina|Blue Spirulina|ingredient|0|1
+a 10.752,0.0014,0,0,0.0084,0.2884,0.0274,0.0069,0,0.3507,0
+C diet-down-enhancer|Diet Down Enhancer|ingredient|0|1
+a 4.9131,0.0382,0.003,0,5.211,2.687,1.0429,0.067,0.067,0.0291,0
+C energy-boost-enhancer|Energy Boost Enhancer|ingredient|0|1
+a 6.363,0.05,0.004,0,0.448,2.572,0.127,0.136,0.135,0.003,0
+C fiber-blend-enhancer|Fiber Blend Enhancer|ingredient|0|1
+a 3.6426,0.0492,0.009,0,7.251,5.2746,5.0706,0.0912,0,0.1332,0
+C gladiator-protein-chocolate|Gladiator® Protein Chocolate|ingredient|0|1
+a 228.6272,3.5328,2.1568,10.7968,520,5.1968,2.5408,1.0304,0.0128,46.7072,0
+C gladiator-protein-strawberry|Gladiator® Protein Strawberry|ingredient|0|1
+a 224.907,2.928,1.8544,11.1508,364.2005,2.7938,1.3481,1.0675,0.0061,47.275,0
+C gladiator-protein-vanilla|Gladiator® Protein Vanilla|ingredient|0|1
+a 228.7012,2.4705,1.1834,14.4143,425.1822,2.7389,1.159,1.0553,0.0061,47.7508,0
+C gut-health-enhancer|Gut Health Enhancer|ingredient|0|1
+a 5.5187,0.0145,0.0091,0,1.218,2.8717,2.2535,0.2026,0,0.0109,0
+C immune-support-enhancer|Immune Support Enhancer|ingredient|0|1
+a 6.0633,0.1477,0.1026,0,61.0679,2.0414,1.9381,0.0161,0,0.0229,0
+C joint-health-enhancer-with-collagen|Joint Health Enhancer with Collagen|ingredient|0|1
+a 2.4934,0.0005,0,0.0357,12.0683,1.1568,1.072,0.0043,0,0.0308,0
+C keto-protein-blend|Keto Protein Blend|ingredient|0|1
+a 71.6104,5.3026,5.1808,4.3196,118.0411,3.5636,3.0556,0.0932,0,4.996,0
+C metabolism-boost-enhancer|Metabolism Boost Enhancer|ingredient|0|1
+a 7,0.2342,0.1834,0.0032,134.1382,2.5035,1.1897,0.0294,0.0294,0.048,0
+C multivitamin-enhancer|Multivitamin Enhancer|ingredient|0|1
+a 6.277,0.0612,0.0612,0,22.2153,2.7495,2.7409,1.1556,0,0.0304,0
+C muscle-builder-enhancer|Muscle Builder Enhancer|ingredient|0|1
+a 6.426,0,0,0,0,0,0,0,0,0,0
+C power-slim-protein|Power Slim Protein|ingredient|0|1
+a 39.1129,1.312,1.0057,3.5322,178.1412,2.9835,1.4187,0.3341,0.0035,5.7501,0
+C probiotic-powder-enhancer|Probiotic Powder Enhancer|ingredient|0|1
+n 0,0,0,0,0,3,0,0,0,0,
+C pure-recharge-enhancer|Pure Recharge® Enhancer|ingredient|0|1
+a 0.0313,0.0019,0.0006,0.0006,33.1703,0.3886,0.0125,0,0,0.0063,0
+C slim-n-trim-blend|Slim N Trim™ Blend|ingredient|0|1
+a 38.2641,0.924,0.501,7.8611,144.875,4.8354,0.8399,1.8134,0.0025,5.0024,0
+C super-grains-enhancer|Super Grains Enhancer|ingredient|0|1
+a 27.3042,0.625,0.1,0,1.9807,5.885,1.8505,0.1924,0,1.0492,0
+C vegan-plant-based-protein|Vegan Plant-Based Protein|ingredient|0|1
+a 29.8205,0.7394,0.2516,0,89.6148,0.5363,0.5348,0.0008,0,5.6761,0
+C whey-protein|Whey Protein|ingredient|0|1
+a 27.7806,0.5152,0.2888,13.6043,18.2961,0.6828,0.1262,0.4444,0,5.1075,0
+G 6|Customize Smoothie Bowls|smoothie-bowl-ings
+C sub-blueberries|Blueberries|ingredient|1|1
+20 42.75,0.12,0.023,0,2.25,9.75,2.175,6.66,0,0,0
+32 64.125,0.18,0.0345,0,3.375,14.625,3.2625,9.99,0,0,0
+40 85.5,0.24,0.0461,0,4.5,19.5,4.35,13.32,0,0,0
+C chocolate-hazelnut|Chocolate Hazelnut|ingredient|0|1
+n 40,,,,,,,,,,
+C cocoa-nibs|Cocoa Nibs|ingredient|0|1
+n 45,,,,,,,,,,
+C sub-coconut-flakes|Coconut Flakes|ingredient|0|1
+n 70,,,,,,,,,,
+C sub-goji-berries|Goji Berries|ingredient|0|1
+n 20,,,,,,,,,,
+C granola|Granola|ingredient|0|1
+a 88.2892,3.7169,2.446,0,88.8583,12.9764,1.5402,4.6634,4.488,1.8238,0
+R honey
+C pb-squeeze|PB Squeeze|ingredient|0|1
+n 70,,,,,,,,,,
+C sliced-banana|Sliced Banana|ingredient|0|1
+n 50,,,,,,,,,,
+C strawberries-3|Strawberries|ingredient|0|1
+n 10,,,,,,,,,,
+C sub-mangoes|Sub Mangoes|ingredient|0|1
+n 25,,,,,,,,,,
+G 7|Other Ingredients|other-ingredients
+C almond-vanilla-blend|Almond Vanilla Blend|ingredient|0|1
+a 2.3088,0.0096,0,0,0.6176,0.28,0,0,0,0,0
+C avocado-extra|Avocado Extra|ingredient|0|1
+a 120,11,1.9995,0,0,5,3,0,0,1,0
+C basil-pesto|Basil Pesto|ingredient|0|1
+a 27.5,2.75,0.4342,2.1711,55,0.2895,0,0,0,0.5789,0
+C boom-boom-sauce|Boom Boom Sauce|ingredient|0|1
+n 54,5.7,0.9,5,0,0,0,1,0.7,0,0
+C buttermilk-ranch|Buttermilk Ranch|ingredient|0|1
+n 46,5,0.7,4,64,0,0,0,0.4,0,0
+C cannonball-bbq|Cannonball BBQ|ingredient|0|1
+n 17,0,0,0,109,4,0,4,2.9,0,0
+C chia-seeds|Chia Seeds|ingredient|0|1
+a 65,3.5,0.25,0,0,5,5,0,0,3,0
+C chicken-seared-diced-breast|Chicken &#8211; Seared Diced Breast|ingredient|0|1
+a 137.5,5,0.63,62.5,575,2.5,0,0,0,20,0
+C chicken-flatbread-base|Chicken Flatbread Base|ingredient|0|1
+a 208.362,8.9298,4.4649,34.727,605.242,16.8674,0.9922,1.9844,0.9922,14.883,0
+C chipotle-sauce|Chipotle Sauce|ingredient|0|0
+n ,,,,,,,,,,
+C chunky-avocado-spread|Chunky Avocado Spread|ingredient|0|1
+a 120,11,1.9995,0,0,5,3,0,0,1,0
+C colby-jack-snacking-cheese|Colby Jack Snacking Cheese|ingredient|0|1
+a 160,14,8,40,300,2,0,0,0,8,0
+C crushed-red-pepper|Crushed Red Pepper|ingredient|0|1
+a 0,0,0,0,0,0,0,0,0,0,0
+C dragon-fruit-sorbet|Dragon Fruit Sorbet|ingredient|0|1
+a 340.32,0,0,0,14.18,85.08,2.836,53.884,42.54,2.836,0
+C egg-cloud-turkey-bacon|Egg Cloud &#8211; Turkey Bacon|ingredient|0|1
+a 260,9,81,60,580,12,1,1,0,18,0
+C egg-cloud-turkey-sausage|Egg Cloud &#8211; Turkey Sausage|ingredient|0|1
+a 240,15,9,50,530,11,1,1,0,16,0
+C egg-clouds-veggie|Egg Clouds &#8211; Veggie|ingredient|0|1
+a 230,14,8,40,380,14,0,1,0,15,0
+C everything-bagel-seasoning|Everything Bagel Seasoning|ingredient|0|1
+a 18.3585,0.9552,0.1286,0,365.278,2.0797,0.5408,0.1212,0,0.6311,0
+C fitaid-paleo-protein-enhancer|FITAID® + Paleo Protein Enhancer|ingredient|0|1
+n 37,0.3,0,0,133,1,0.2,0,0,7,0
+C flax-sea-salt-crackers-2|Flax &#038; Sea Salt Crackers|ingredient|0|1
+n 35,1.5,0,0,124,5,0.6,1,0.6,0.6,0
+C flax-sea-salt-crackers|Flax &amp; Sea Salt Crackers|ingredient|0|1
+a 120,5,0,0,420,16,2,2,2,2,0
+C garlic-chili-extra-virgin-olive-oil|Garlic Chili Extra Virgin Olive Oil|ingredient|0|1
+a 23.868,2.6862,0.4725,0,0.0327,0,0,0,0,0,0
+C green-goddess-dressing|Green Goddess Dressing|ingredient|0|1
+a 16.7742,1.3419,0.1677,1.6774,87.2258,0.671,0,0.3355,0.3355,0.3355,0
+C grillos-pickles|Grillo&#8217;s Pickles®|ingredient|0|1
+n 1,0,0,0,81,0,0,0,0,0.1,0
+C hard-boiled-eggs|Hard Boiled Eggs|ingredient|0|1
+a 118.8,8.228,2.6576,353.76,123.2,0.704,0,0.176,0,11.352,0
+C heat|Heat|ingredient|0|1
+a 1.3944,0,0,0,0.1574,0.3693,0,0,0,0.0222,0
+C honey-peanut-butter|Honey Peanut Butter|ingredient|0|1
+a 100,8,1.5,0,50,3,0,2,2,3,0
+C ice|Ice|ingredient|0|1
+a 0,0,0,0,0,0,0,0,0,0,0
+C matcha-green-tea|Matcha Green Tea|ingredient|0|1
+n 26,0.3,0.1,0,2,4,0,0,0,2.1,0
+C multigrain-bread|Multigrain Bread|ingredient|0|1
+a 210,2.5,0,0,430,38,4,6,5,9,0
+C nutrition-information-does-not-include-dipping-sauce-calories-and-nutritional-values-will-vary-by-sauce-selection|Nutrition information does not include dipping sauce. Calories and nutritional values will vary by sauce selection.|ingredient|0|0
+n ,,,,,,,,,,
+C orange-juice-blend|Orange Juice Blend|ingredient|0|1
+n 21,0,0,0,0,5,0,4,0,0.3,0
+C peaches|Peaches|ingredient|0|1
+n 7,0,0,0,0,2,0.1,1,0,0,0
+C peanut-butter-drizzle|Peanut Butter Drizzle|ingredient|0|1
+a 68.1228,5.8944,0.9948,0,53.406,1.8852,0.942,0.6288,0,2.8272,0
+C pepper-packet|Pepper Packet|ingredient|0|1
+a 0,0,0,0,0,0,0,0,0,0,0
+C pickled-onions|Pickled Onions|ingredient|0|1
+a 9.688,0,0,0,41.52,2.2144,0,1.7992,1.5224,0,0
+C pineapple-mango-juice-blend|Pineapple Mango Juice Blend|ingredient|1|1
+20 125.5969,0.1615,0.1385,0,9.1727,30.4142,0.1269,28.0604,0,0.4384,0
+32 188.3845,0.2423,0.2077,0,13.7583,45.6186,0.1904,42.0882,0,0.6576,0
+40 251.1938,0.3231,0.2769,0,18.3454,60.8283,0.2538,56.1208,0,0.8769,0
+C prenatal-multivitamin-enhancer|Prenatal Multivitamin Enhancer|ingredient|0|1
+n 19,0,0,0,1,7,0,0,0,0.1,0
+C salt-packet|Salt Packet|ingredient|0|1
+a 0,0,0,0,200,0,0,0,0,0,0
+C tart-cherries|Tart Cherries|ingredient|0|1
+n 50,0,0,0,0,11,1,11,0,1,
+C vanilla-flavor-with-other-natural-flavors|Vanilla Flavor With Other Natural Flavors|ingredient|0|1
+n 8,0,0,0,0,2,0,0,0,0,0
+C vegetarian-flatbread-base|Vegetarian Flatbread Base|ingredient|0|1
+a 181.44,8.1648,4.0824,18.144,408.24,16.3296,0,0.9072,0,10.8864,0
+C vermont-bbq-beef-meat-stick|Vermont BBQ Beef Meat Stick|ingredient|0|1
+a 50.6071,4.0486,1.7712,7.5911,187.2464,1.0121,0.5061,0.5061,0.5061,3.0364,0
+C water|Water|ingredient|0|1
+a 0,0,0,0,0,0,0,0,0,0,0
+G 8|Enhancers|enhancers
+C diet-down|Diet Down|enhancer|0|1
+n 4.9131,0.0382,0.003,0,5.211,2.687,1.0429,0.067,0.067,0.0291,0
+C energy-boost|Energy Boost|enhancer|0|1
+n 6.363,0.05,0.004,0,0.448,2.572,0.127,0.136,0.135,0.003,0
+C fiber-blend|Fiber Blend|enhancer|0|1
+n 3.6426,0.0492,0.009,0,7.251,5.2746,5.0706,0.0912,0,0.1332,0
+C fitaid-paleo-protein|FITAID® + Paleo Protein|enhancer|0|0
+n ,,,,,,,,,,
+C gladiator-protein|Gladiator® Protein|enhancer|0|1
+n 25,0,0,0,50,0,0,0,0,6,0
+R gut-health-enhancer
+C immune-support|Immune Support|enhancer|0|1
+n 6.0633,0.1477,0.1026,0,61.0679,2.0414,1.9381,0.0161,0,0.0229,0
+R joint-health-enhancer-with-collagen
+C keto-protein|Keto Protein|enhancer|0|1
+n 71.6104,5.3026,5.1808,4.3196,118.0411,3.5636,3.0556,0.0932,0,4.996,0
+C multivitamin|Multivitamin|enhancer|0|1
+n 6.277,0.0612,0.0612,0,22.2153,2.7495,2.7409,1.1556,0,0.0304,0
+C muscle-builder|Muscle Builder|enhancer|0|1
+n 6.426,0,0,0,0,0,0,0,0,0,0
+C vegan-protein|Organic Vegan Protein|enhancer|0|1
+n 29.8205,0.7394,0.2516,0,89.6148,0.5363,0.5348,0.0008,0,5.6761,0
+R power-slim-protein
+C premama-prenatal-multi-vitamin|Premama® Prenatal Multivitamin|enhancer|0|0
+n ,,,,,,,,,,
+C probiotics|Probiotics|enhancer|0|0
+n ,,,,,,,,,,
+C pure-recharge|Pure Recharge|enhancer|0|1
+n 0.0313,0.0019,0.0006,0.0006,33.1703,0.3886,0.0125,0,0,0.0063,0
+C sunwarrior-organic-vegan-protein|Sunwarrior™ Organic Vegan Protein|enhancer|0|1
+n 30,1,0,0,110,0,0,0,0,5,0
+C sunwarrior-warrior-blend-chocolate|Sunwarrior™ Vegan Protein|enhancer|0|0
+n ,,,,,,,,,,
+C super-grains|Super Grains|enhancer|0|1
+n 27.3042,0.625,0.1,0,1.9807,5.885,1.8505,0.1924,0,1.0492,0
+R whey-protein

@@ -1,0 +1,17 @@
+{
+ "chain": "Dutch Bros",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.dutchbros.com/website/menu/nutritional-guide.pdf", "what": "Dutch Bros Nutritional Guide PDF; dutchbros.com/nutrition redirects to it. Pages 2-33.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every nutrition row of the guide was copied as printed (915 rows). Drinks are listed by drink, type (Hot, Iced, Blended, Toasted) and size (Small, Medium, Large, Kids, Nitro); the guide gives no ounces or grams, so serving names the type and size and serving_g is empty. Most drinks have 12 columns ending in caffeine. Protein Coffee rows also print protein %DV, calcium (mg) and calcium %DV. Myst Energy Refresher rows also print magnesium and vitamin C, but the guide prints no unit for them. Food (Eats N' Sweets) has no calories-from-fat or caffeine. Values printed as <1 are kept as text. Caffeine is approximate per the guide. White Chocolate Mocha appears in both Dutch Faves and Coffee Classics with the same numbers and is kept in both. Hazelnut Truffle, Candy Cane Classics, Merry Magic, Sprinkle Cookie and the Holiday Sugar Cookie Cake Pop are seasonal pages and are marked in note. Allergens were left out.",
+ "ordering_model": {
+  "type": "drink_by_type_and_size",
+  "sizes": ["Kids", "Small", "Medium", "Large", "Nitro"],
+  "component_sections": ["Toppings", "Espresso"],
+  "note": "Each drink is a fixed recipe per type and size. Soft Top (2 scoops), drizzles (one 'hashtag') and extra espresso (a 'Dub Shot', i.e. double shot) are add-ons listed separately in the guide."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

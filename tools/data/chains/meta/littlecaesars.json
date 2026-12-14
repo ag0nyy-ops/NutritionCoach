@@ -1,0 +1,32 @@
+{
+ "chain": "Little Caesars",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://littlecaesars.com/static/usnutritionguide.pdf",
+   "what": "Little Caesars' own US nutrition and allergen guide (7 pages; nutrition tables on pages 1-3, ingredients on 4-7), prepared for Little Caesars by MenuTrinfo, LLC per the guide's footer.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://littlecaesars.com/en-us/menu/nutrition/",
+   "what": "Little Caesars' nutrition page, whose 'Download PDF' link is the guide above.",
+   "used_for": "confirming the guide is Little Caesars' own"
+  }
+ ],
+ "extraction_note": "The guide's text was read from the PDF and each value was placed in its column by position (column headings are printed sideways: Total Calories, Calories From Fat, Total Fat, Saturated Fat, Trans Fat, Cholesterol, Sodium, Total Carbohydrates, Dietary Fiber, Sugars, Protein), copied out as text and checked against checksums taken in the page. Pizza rows are for the whole pizza. Values are as printed; Ranch dip's sodium (48 mg) and sugars (32 g) are kept as printed and flagged in its note. Rows printed with no values are left out: Pretzel Crust Pizza with Pizza Sauce and Cheese, Old World Fanceroni Pepperoni, Little Caesars Cookies (1 pack), Zap Pak! and Parmesan Cheese Packet (a visual check of the PDF shows those cells blank). The Meals & Lunch Combos rows give only calorie ranges for a side plus a PEPSI-COLA product, so they are left out. The guide has no added sugar column and no gram weights. Footnote on the toppings page: 'Amounts shown are the highest count for each topping. Add topping calories to Cheese pizza base for total calorie count.'",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": [
+   "Custom Round Pizza (1-2 toppings)",
+   "Custom Detroit-Style Deep Dish (1-3 toppings)",
+   "Make It Stuffed Crust"
+  ],
+  "note": "A custom pizza is the Base Pizza (cheese) row of its style plus each topping row, all for the whole pizza (large round, or Detroit-Style Deep Dish). Topping amounts are the highest count for that topping. Stuffed crust is added to a whole round or Detroit-Style pizza. The guide gives no light/extra amounts and no per-slice values."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt wording was confirmed for Little Caesars."
+ },
+ "default_kind": "item"
+}

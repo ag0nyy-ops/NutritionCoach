@@ -1,0 +1,154 @@
+{
+ "chain": "Starbucks",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.starbucks.com/menu/product/407/hot/nutrition",
+   "what": "Caffè Latte nutrition page",
+   "used_for": "Caffè Latte"
+  },
+  {
+   "url": "https://www.starbucks.com/menu/product/565/hot/nutrition",
+   "what": "Flat White nutrition page",
+   "used_for": "Flat White"
+  },
+  {
+   "url": "https://www.starbucks.com/menu/product/483/iced/nutrition",
+   "what": "Coffee Frappuccino nutrition page",
+   "used_for": "Coffee Frappuccino"
+  },
+  {
+   "url": "https://www.starbucks.com/menu/product/28498/iced/nutrition",
+   "what": "Iced Vanilla Protein Latte nutrition page",
+   "used_for": "Iced Vanilla Protein Latte"
+  },
+  {
+   "url": "https://www.starbucks.com/menu/product/367/single/nutrition",
+   "what": "Sausage, Cheddar & Egg Sandwich nutrition page",
+   "used_for": "Sausage, Cheddar & Egg Sandwich"
+  }
+ ],
+ "extraction_note": "SAMPLE ONLY. Starbucks publishes nutrition one product page at a time (no menu-wide table or PDF found), and each page shows one size. Rows are the size the page showed when opened; other sizes were not opened. 5 products copied.",
+ "ordering_model": {
+  "type": "build_your_own_drink",
+  "component_sections": [],
+  "note": "Drinks are customized by size, milk, shots, syrup pumps and toppings, but the US site doesn't publish per-pump, per-shot or per-milk values on these pages, so customizations can't be logged from official data yet."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official cup or sticker code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Hot Coffee & Espresso",
+   "name": "Caffè Latte",
+   "kind": "item",
+   "serving": "Venti",
+   "nutrients": {
+    "serving_fl_oz": 20,
+    "cal": 250,
+    "fat_g": 9,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 220,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 16,
+    "caffeine_mg": 150
+   },
+   "note": "Size shown by the product nutrition page. Ingredients: milk, brewed espresso. Caffeine approximate per Starbucks"
+  },
+  {
+   "section": "Hot Coffee & Espresso",
+   "name": "Flat White",
+   "kind": "item",
+   "serving": "Tall",
+   "nutrients": {
+    "serving_fl_oz": 12,
+    "cal": 170,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 115,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": 9,
+    "caffeine_mg": 130
+   },
+   "note": "Size shown by the product nutrition page. Whole milk, ristretto shots. Caffeine approximate per Starbucks"
+  },
+  {
+   "section": "Frappuccino Blended Beverages",
+   "name": "Coffee Frappuccino® Blended Beverage",
+   "kind": "item",
+   "serving": "Grande",
+   "nutrients": {
+    "serving_fl_oz": 16,
+    "cal": 230,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 230,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 3,
+    "caffeine_mg": 95
+   },
+   "note": "Caffeine approximate per Starbucks"
+  },
+  {
+   "section": "Protein Beverages",
+   "name": "Iced Vanilla Protein Latte",
+   "kind": "item",
+   "serving": "Grande",
+   "nutrients": {
+    "serving_fl_oz": 16,
+    "cal": 270,
+    "fat_g": 4,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 125,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 29,
+    "caffeine_mg": 150
+   },
+   "note": "Milk, vanilla syrup, espresso, whey protein powder. Caffeine approximate per Starbucks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Sausage, Cheddar & Egg Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "serving_fl_oz": null,
+    "cal": 480,
+    "fat_g": 29,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 890,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 18,
+    "caffeine_mg": null
+   },
+   "serving_g": 157
+  }
+ ],
+ "counts": {
+  "items": 5,
+  "components": 0
+ }
+}

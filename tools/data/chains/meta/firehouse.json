@@ -1,0 +1,18 @@
+{
+ "chain": "Firehouse Subs",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.nutritionix.com/firehouse-subs/menu/premium", "what": "Firehouse Subs' interactive nutrition menu hosted by Nutritionix ('Last Updated: 12/11/2026'). firehousesubs.com/nutritional-information has an 'Open Nutrition Menu' button that opens https://www.nutritionix.com/firehouse-subs/portal, which leads to this table.", "used_for": "every row"},
+  {"url": "https://www.firehousesubs.com/nutritional-information", "what": "Firehouse Subs' own nutrition page that links to the Nutritionix menu.", "used_for": "source link"}
+ ],
+ "extraction_note": "Every row of the 12/11/2026 table was copied as printed (1137 rows, 35 section headings left out); thousands commas were removed and '<1'/'<5' kept. The Nutritionix calculator data for this chain is dated 2024-09-24, so it was not used. Subs are listed whole in Large, Medium and Small, and every bread, cheese, meat, topping, condiment and add-on is listed per sub size, so a changed sub can be built from parts. The table gives no grams and no inch lengths, so serving_g is empty. Small Sub Bread rows are printed with the names 'Medium Wheat/White Sub Roll' but carry smaller values; they are kept as printed with a note. Medium bread also lists two gluten-free rolls. Fountain drinks are listed for 12, 22, 32 and 44 fl oz cups as printed (ice not stated). Catering and boxed-lunch rows are per serving as printed; boxed-lunch values cover the sandwich only. Allergen statements were left out.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": ["Small", "Medium", "Large"],
+  "component_sections": ["Sub Bread", "Sub Cheese", "Sub Meats", "Sub Toppings", "Sub Condiments", "Sub Add-On Toppings", "Salad Add-On Toppings", "Salad Dressings"],
+  "note": "Pick a sub and a size (Small, Medium, Large); each part is listed per size, so 'used_in' says which size a part row belongs to. Chopped salads take the salad add-ons and dressings."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

@@ -1,0 +1,16 @@
+{
+ "chain": "Burger King",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.bk.com/nutrition-explorer", "what": "Official US Nutrition Explorer (each item card opens a full panel with ingredients and allergens)", "used_for": "every row: calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugar, protein, and the ingredient list in note"}
+ ],
+ "extraction_note": "Every item listed in all six sections of the Nutrition Explorer on 2026-12-14 (221 rows). Chicken nuggets listed again under Sides and shakes listed again under Drinks & Coffee are kept once (under Chicken & Fish and Sweets). BK labels each panel 'Per serving' and gives no weight or fluid ounces, so serving_g is empty. Drink sizes are Value/Small/Medium/Large as BK names them; the cup sizes in fl oz are not on this page. Caffeine is not published here.",
+ "ordering_model": {
+  "type": "fixed_menu_with_custom",
+  "component_sections": [],
+  "note": "Each item lists its ingredients (patty, bun, sauces, toppings), which is the base for 'no mayo' or 'add bacon' edits, but BK does not publish nutrition per ingredient on this page. Some add-on deltas can be worked out from item pairs that differ by one ingredient (for example Whopper vs Whopper with Bacon = +60 cal), but those are derived, not official, so they are not stored here."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found on bk.com."},
+ "default_kind": "item"
+}

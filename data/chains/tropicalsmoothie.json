@@ -1,0 +1,2119 @@
+{
+ "chain": "Tropical Smoothie Cafe",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.tropicalsmoothiecafe.com/nutrition/nutrition-guide.pdf",
+   "what": "Tropical Smoothie Cafe's official Nutrition Guide PDF (dated 05/14/26), linked as 'Nutrition Guide (PDF)' from https://www.tropicalsmoothiecafe.com/nutrition. Page 1: smoothies, kids smoothies, supplements, fresh add-ins and bottled drinks; page 2: bowls and food; pages 3-4: seasonal smoothie sheets (Salted Caramel Javablender, 9/16/26 to 1/5/2027; Cranberry Truffle, 11/4/2026 to 1/5/2027).",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All values copied from the guide's tables as printed ('.5' written as 0.5, 'N/A' left empty). The smoothie table also prints calories, carbs and sugars for the same smoothie made with Splenda instead of turbinado sugar; those are kept in the note rather than as extra rows. Caffeine goes in the note. Allergen superscripts were matched to the row they sit on and listed in the note as 'contains: ...' (10 = supplements; those values include the supplement). The gluten-friendly and vegetarian marks are icons and were left out. The two seasonal sheets list sugar variants as separate rows (add turbinado, add half turbinado, no turbinado, sub Splenda); each became its own item named as the sheet labels it. No gram weights are printed. Supplements and fresh add-ins are per add-in portion; the guide doesn't give the portion size.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": [
+   "24 fl oz",
+   "12 fl oz (kids)"
+  ],
+  "component_sections": [
+   "Smoothie Supplements",
+   "Smoothie Fresh Add-Ins",
+   "Bowl Drizzles"
+  ],
+  "note": "All smoothies are 24 fl oz (kids 12 fl oz) and made with turbinado sugar unless the guest asks otherwise; Splenda can be substituted (values in each smoothie's note). Supplements and fresh add-ins are added per portion. Bowls can take a NUTELLA or peanut butter drizzle. Food is one size."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Smoothies",
+   "name": "Acai Berry Boost",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 18,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 114,
+    "fiber_g": 5,
+    "sugar_g": 102,
+    "protein_g": 2
+   },
+   "note": "made with Splenda instead of turbinado sugar: 240 cal, 62 g carbs, 44 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Avocolada",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 72,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 114,
+    "fiber_g": 5,
+    "sugar_g": 107,
+    "protein_g": 4
+   },
+   "note": "made with Splenda instead of turbinado sugar: 350 cal, 63 g carbs, 49 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Bahama Mama",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 40.5,
+    "fat_g": 4.5,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 119,
+    "fiber_g": 4,
+    "sugar_g": 112,
+    "protein_g": 3
+   },
+   "note": "made with Splenda instead of turbinado sugar: 290 cal, 67 g carbs, 54 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Beach Bum (Chocolate Frappe)",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 36,
+    "fat_g": 4,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 128,
+    "fiber_g": 7,
+    "sugar_g": 108,
+    "protein_g": 4
+   },
+   "note": "made with Splenda instead of turbinado sugar: 310 cal, 76 g carbs, 49 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Beach Bum (White Chocolate Frappe)",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 127,
+    "fiber_g": 3,
+    "sugar_g": 109,
+    "protein_g": 4
+   },
+   "note": "made with Splenda instead of turbinado sugar: 330 cal, 76 g carbs, 51 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Blimey Limey",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 127,
+    "fiber_g": 2,
+    "sugar_g": 120,
+    "protein_g": 3
+   },
+   "note": "made with Splenda instead of turbinado sugar: 220 cal, 60 g carbs, 47 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Blueberry Bliss",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 9,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 85,
+    "fiber_g": 4,
+    "sugar_g": 74,
+    "protein_g": 1
+   },
+   "note": "made with Splenda instead of turbinado sugar: 110 cal, 33 g carbs, 16 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Chia Banana Boost",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 234,
+    "fat_g": 26,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 111,
+    "fiber_g": 11,
+    "sugar_g": 73,
+    "protein_g": 13
+   },
+   "note": "made with Splenda instead of turbinado sugar: 570 cal, 89 g carbs, 45 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Detox Island Green",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 9,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 53,
+    "fiber_g": 6,
+    "sugar_g": 39,
+    "protein_g": 4
+   },
+   "note": "no turbinado sugar (only natural sugars)"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Island Green",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 9,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 110,
+    "fiber_g": 6,
+    "sugar_g": 97,
+    "protein_g": 4
+   },
+   "note": "made with Splenda instead of turbinado sugar: 200 cal, 48 g carbs, 33 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Jetty Punch",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 4.5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 90,
+    "fiber_g": 4,
+    "sugar_g": 76,
+    "protein_g": 2
+   },
+   "note": "made with Splenda instead of turbinado sugar: 130 cal, 38 g carbs, 18 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Kiwi Quencher",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 117,
+    "fiber_g": 1,
+    "sugar_g": 109,
+    "protein_g": 3
+   },
+   "note": "made with Splenda instead of turbinado sugar: 260 cal, 66 g carbs, 51 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Mango Magic",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 9,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 113,
+    "fiber_g": 3,
+    "sugar_g": 104,
+    "protein_g": 4
+   },
+   "note": "made with Splenda instead of turbinado sugar: 220 cal, 62 g carbs, 46 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Mango Monsoon",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 27,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 133,
+    "fiber_g": 4,
+    "sugar_g": 127,
+    "protein_g": 2
+   },
+   "note": "made with Splenda instead of turbinado sugar: 310 cal, 82 g carbs, 69 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Mocha Madness",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 810,
+    "cal_from_fat": 54,
+    "fat_g": 6,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 185,
+    "fiber_g": 3,
+    "sugar_g": 163,
+    "protein_g": 9
+   },
+   "note": "made with Splenda instead of turbinado sugar: 580 cal, 134 g carbs, 105 g sugars; caffeine 225 mg"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Paradise Point",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 9,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 106,
+    "fiber_g": 6,
+    "sugar_g": 91,
+    "protein_g": 2
+   },
+   "note": "made with Splenda instead of turbinado sugar: 190 cal, 54 g carbs, 33 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Peanut Butter Cup",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 171,
+    "fat_g": 19,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 128,
+    "fiber_g": 7,
+    "sugar_g": 106,
+    "protein_g": 10
+   },
+   "note": "made with Splenda instead of turbinado sugar: 450 cal, 76 g carbs, 48 g sugars; contains: milk, peanuts, soy"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Peanut Paradise with Pea",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": 153,
+    "fat_g": 17,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 610,
+    "carb_g": 112,
+    "fiber_g": 5,
+    "sugar_g": 90,
+    "protein_g": 35
+   },
+   "note": "made with Splenda instead of turbinado sugar: 500 cal, 61 g carbs, 31 g sugars; contains: milk, peanuts, soy, supplements; values include the supplement"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Peanut Paradise with Whey",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 144,
+    "fat_g": 16,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 260,
+    "carb_g": 115,
+    "fiber_g": 5,
+    "sugar_g": 91,
+    "protein_g": 26
+   },
+   "note": "made with Splenda instead of turbinado sugar: 470 cal, 63 g carbs, 33 g sugars; contains: milk, peanuts, soy, supplements; values include the supplement"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Pomegranate Plunge",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 135,
+    "fiber_g": 3,
+    "sugar_g": 125,
+    "protein_g": 2
+   },
+   "note": "made with Splenda instead of turbinado sugar: 310 cal, 83 g carbs, 67 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Sunshine Smoothie",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 9,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 128,
+    "fiber_g": 4,
+    "sugar_g": 113,
+    "protein_g": 4
+   },
+   "note": "made with Splenda instead of turbinado sugar: 280 cal, 76 g carbs, 55 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Sunrise Sunset",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 9,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3,
+    "carb_g": 115,
+    "fiber_g": 4,
+    "sugar_g": 106,
+    "protein_g": 3
+   },
+   "note": "made with Splenda instead of turbinado sugar: 230 cal, 63 g carbs, 48 g sugars"
+  },
+  {
+   "section": "Smoothies",
+   "name": "Tropical Dragon Passion",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 99,
+    "fiber_g": 5,
+    "sugar_g": 91,
+    "protein_g": 2
+   },
+   "note": "made with Splenda instead of turbinado sugar: 180 cal, 48 g carbs, 32 g sugars"
+  },
+  {
+   "section": "Kids Smoothies",
+   "name": "Kids Awesome Chocolate",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 18,
+    "fat_g": 2,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 60,
+    "fiber_g": 3,
+    "sugar_g": 51,
+    "protein_g": 2
+   },
+   "note": "made with Splenda instead of turbinado sugar: 140 cal, 38 g carbs, 23 g sugars"
+  },
+  {
+   "section": "Kids Smoothies",
+   "name": "Kids Jetty Junior",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 37,
+    "protein_g": 1
+   },
+   "note": "made with Splenda instead of turbinado sugar: 60 cal, 23 g carbs, 9 g sugars"
+  },
+  {
+   "section": "Kids Smoothies",
+   "name": "Kids Lil' Limeberry",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0
+   },
+   "note": "made with Splenda instead of turbinado sugar: 80 cal, 27 g carbs, 18 g sugars"
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Energizer",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "caffeine 82 mg"
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Fat Burner",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "caffeine 50 mg"
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Multivitamin",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Pea Protein Powder",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 22.5,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 410,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Probiotic",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Vital Proteins® Collagen",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Vitamin B12",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Vitamin C Immune Complex",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Smoothie Supplements",
+   "name": "Whey Protein Powder",
+   "kind": "component",
+   "serving": "1 supplement portion",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 13.5,
+    "fat_g": 1.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 50,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Smoothie Fresh Add-Ins",
+   "name": "Chia Seeds",
+   "kind": "component",
+   "serving": "1 add-in portion",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 18,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Smoothie Fresh Add-Ins",
+   "name": "Fresh Ginger",
+   "kind": "component",
+   "serving": "1 add-in portion",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Smoothie Fresh Add-Ins",
+   "name": "Peanut Butter",
+   "kind": "component",
+   "serving": "1 add-in portion",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 126,
+    "fat_g": 14,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Smoothie Fresh Add-Ins",
+   "name": "Raw Almonds",
+   "kind": "component",
+   "serving": "1 add-in portion",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 27,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Smoothie Fresh Add-Ins",
+   "name": "Spinach & Kale",
+   "kind": "component",
+   "serving": "1 add-in portion",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 2,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Smoothie Fresh Add-Ins",
+   "name": "Whole-Grain Oats",
+   "kind": "component",
+   "serving": "1 add-in portion",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 4.5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Bottled Beverages",
+   "name": "Dasani®",
+   "kind": "item",
+   "serving": "16.9 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Bottled Beverages",
+   "name": "Gold Peak® Sweet Tea",
+   "kind": "item",
+   "serving": "18.5 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 48,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Bottled Beverages",
+   "name": "Coca-Cola®",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Bottled Beverages",
+   "name": "Coca-Cola® Zero Sugar",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Bottled Beverages",
+   "name": "Sprite®",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 64,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Tropic Bowls",
+   "name": "Acai Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 162,
+    "fat_g": 18,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 135,
+    "carb_g": 103,
+    "fiber_g": 10,
+    "sugar_g": 56,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Tropic Bowls",
+   "name": "Acai Bowl with NUTELLA®",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": 243,
+    "fat_g": 27,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 119,
+    "fiber_g": 11,
+    "sugar_g": 71,
+    "protein_g": 8
+   },
+   "note": "contains: milk, soy, tree nuts"
+  },
+  {
+   "section": "Tropic Bowls",
+   "name": "Bahama Mama™ Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 99,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 79,
+    "fiber_g": 17,
+    "sugar_g": 48,
+    "protein_g": 3
+   },
+   "note": "contains: milk, soy, tree nuts"
+  },
+  {
+   "section": "Tropic Bowls",
+   "name": "Chia Oatmeal",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 333,
+    "fat_g": 37,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 250,
+    "carb_g": 105,
+    "fiber_g": 11,
+    "sugar_g": 50,
+    "protein_g": 16
+   },
+   "note": "contains: milk, soy, tree nuts"
+  },
+  {
+   "section": "Tropic Bowls",
+   "name": "Dragon Fruit Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 91,
+    "fiber_g": 7,
+    "sugar_g": 51,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Tropic Bowls",
+   "name": "Mixed Berry Greek Yogurt",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 216,
+    "fat_g": 24,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 270,
+    "carb_g": 63,
+    "fiber_g": 7,
+    "sugar_g": 33,
+    "protein_g": 25
+   },
+   "note": "contains: milk, soy, tree nuts"
+  },
+  {
+   "section": "Tropic Bowls",
+   "name": "PB Protein Crunch",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 810,
+    "cal_from_fat": 414,
+    "fat_g": 46,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 380,
+    "carb_g": 77,
+    "fiber_g": 12,
+    "sugar_g": 41,
+    "protein_g": 31
+   },
+   "note": "contains: milk, peanuts, soy, tree nuts"
+  },
+  {
+   "section": "Bowl Drizzles",
+   "name": "NUTELLA® Drizzle",
+   "kind": "component",
+   "serving": "1 drizzle",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 81,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Bowl Drizzles",
+   "name": "Peanut Butter Drizzle",
+   "kind": "component",
+   "serving": "1 drizzle",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 126,
+    "fat_g": 14,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "All American Wrap - Bacon",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 1040,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 17
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Breakfast",
+   "name": "All American Wrap - Sausage",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1300,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 23
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Cali Breakfast Flatbread - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 260,
+    "fat_g": 30,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1210,
+    "carb_g": 47,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 27
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Cali Breakfast Flatbread - Sausage",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 380,
+    "fat_g": 43,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 1360,
+    "carb_g": 46,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 24
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Breakfast",
+   "name": "PB Banana Crunch Flatbread",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 810,
+    "carb_g": 87,
+    "fiber_g": 8,
+    "sugar_g": 25,
+    "protein_g": 17
+   },
+   "note": "contains: peanuts, soy, wheat"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Sausage, Egg & Cheese ‘Dilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 350,
+    "fat_g": 40,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 2020,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 27
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Southwest Wrap - Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 330,
+    "fat_g": 38,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1260,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 24
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Southwest Wrap - Sausage",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 1480,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 23
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Spinach & Pesto Wrap",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1090,
+    "carb_g": 38,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 20
+   },
+   "note": "contains: egg, milk, tree nuts, wheat"
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Baja Chicken Wrap",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": 260,
+    "fat_g": 30,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 2050,
+    "carb_g": 83,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Baja Chicken Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1410,
+    "carb_g": 36,
+    "fiber_g": 6,
+    "sugar_g": 7,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Buffalo Chicken Wrap",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2400,
+    "carb_g": 59,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 33
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Buffalo Chicken Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 234,
+    "fat_g": 26,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 2560,
+    "carb_g": 17,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Caribbean Jerk Chicken Wrap",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1820,
+    "carb_g": 91,
+    "fiber_g": 5,
+    "sugar_g": 18,
+    "protein_g": 38
+   },
+   "note": "contains: milk, soy, wheat"
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Caribbean Jerk Chicken Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 108,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 990,
+    "carb_g": 41,
+    "fiber_g": 5,
+    "sugar_g": 13,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Hummus Veggie Wrap",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1910,
+    "carb_g": 95,
+    "fiber_g": 11,
+    "sugar_g": 11,
+    "protein_g": 23
+   },
+   "note": "contains: egg, milk, soy, wheat, sesame"
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Hummus Veggie Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 279,
+    "fat_g": 31,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 960,
+    "carb_g": 41,
+    "fiber_g": 8,
+    "sugar_g": 8,
+    "protein_g": 15
+   },
+   "note": "contains: egg, milk, soy, wheat"
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Supergreen Caesar Chicken Wrap",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 340,
+    "fat_g": 39,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 125,
+    "sodium_mg": 1820,
+    "carb_g": 55,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 43
+   },
+   "note": "contains: egg, fish, milk, wheat"
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Supergreen Caesar Chicken Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 324,
+    "fat_g": 36,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 1080,
+    "carb_g": 9,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 37
+   },
+   "note": "contains: egg, fish, milk"
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Thai Chicken Wrap",
+   "kind": "item",
+   "serving": "1 wrap",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1690,
+    "carb_g": 77,
+    "fiber_g": 3,
+    "sugar_g": 15,
+    "protein_g": 31
+   },
+   "note": "contains: peanuts, soy, wheat, sesame"
+  },
+  {
+   "section": "Wraps & Bowls",
+   "name": "Thai Chicken Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 117,
+    "fat_g": 13,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1280,
+    "carb_g": 39,
+    "fiber_g": 4,
+    "sugar_g": 20,
+    "protein_g": 28
+   },
+   "note": "contains: peanuts, soy, wheat, sesame"
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Turkey Bacon Ranch",
+   "kind": "item",
+   "serving": "1 sandwich",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1510,
+    "carb_g": 51,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 39
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Flatbreads",
+   "name": "Chicken Bacon Ranch",
+   "kind": "item",
+   "serving": "1 flatbread",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1230,
+    "carb_g": 47,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 28
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Flatbreads",
+   "name": "Chicken Pesto",
+   "kind": "item",
+   "serving": "1 flatbread",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1220,
+    "carb_g": 46,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 26
+   },
+   "note": "contains: milk, tree nuts, wheat"
+  },
+  {
+   "section": "Flatbreads",
+   "name": "Chipotle Chicken Club",
+   "kind": "item",
+   "serving": "1 flatbread",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1160,
+    "carb_g": 46,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "'Dillas",
+   "name": "Santa Fe Chicken",
+   "kind": "item",
+   "serving": "1 'dilla",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 165,
+    "fat_g": 18,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1140,
+    "carb_g": 46,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "'Dillas",
+   "name": "Three Cheese Chicken",
+   "kind": "item",
+   "serving": "1 'dilla",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1930,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Toasted Snack Rolls",
+   "name": "Bacon Chipotle Chicken",
+   "kind": "item",
+   "serving": "1 snack roll",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 351,
+    "fat_g": 39,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1130,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 23
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Toasted Snack Rolls",
+   "name": "Hawaiian Heat",
+   "kind": "item",
+   "serving": "1 snack roll",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 144,
+    "fat_g": 16,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 880,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 20
+   },
+   "note": "contains: milk, soy, wheat"
+  },
+  {
+   "section": "Toasted Snack Rolls",
+   "name": "Turkey Bacon Honey Dijon",
+   "kind": "item",
+   "serving": "1 snack roll",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 225,
+    "fat_g": 25,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1280,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 23
+   },
+   "note": "contains: egg, milk, wheat"
+  },
+  {
+   "section": "Kids Food",
+   "name": "Cheese ‘Dilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 930,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Kids Food",
+   "name": "Cheese ‘Dilla with Chicken",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1190,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Kids Food",
+   "name": "Turkey & Cheddar Wrap",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1090,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 23
+   },
+   "note": "contains: milk, wheat"
+  },
+  {
+   "section": "Sides",
+   "name": "Apple",
+   "kind": "item",
+   "serving": "1 apple",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 25,
+    "fiber_g": 4,
+    "sugar_g": 19,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Baked Lay’s® Original",
+   "kind": "item",
+   "serving": "1 bag",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 35,
+    "fat_g": 4,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Banana",
+   "kind": "item",
+   "serving": "1 banana",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 27,
+    "fiber_g": 3,
+    "sugar_g": 14,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Jalapeño Corn",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 22,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Kale & Apple Slaw",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 150,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Maple-Kissed Sweet Potatoes",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 35,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 26,
+    "fiber_g": 3,
+    "sugar_g": 17,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Miss Vickie's® Sea Salt & Vinegar",
+   "kind": "item",
+   "serving": "1 bag",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 23,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "SunChips® Harvest Cheddar",
+   "kind": "item",
+   "serving": "1 bag",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 28,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Cookies",
+   "name": "Chocolate Chip",
+   "kind": "item",
+   "serving": "1 cookie",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 230,
+    "carb_g": 43,
+    "fiber_g": 2,
+    "sugar_g": 21,
+    "protein_g": 4
+   },
+   "note": "contains: egg, milk, soy, wheat"
+  },
+  {
+   "section": "Cookies",
+   "name": "Snickerdoodle",
+   "kind": "item",
+   "serving": "1 cookie",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 300,
+    "carb_g": 47,
+    "fiber_g": 1,
+    "sugar_g": 24,
+    "protein_g": 3
+   },
+   "note": "contains: egg, milk, soy, wheat"
+  },
+  {
+   "section": "Seasonal Smoothies",
+   "name": "Salted Caramel Javablender",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 108,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 89,
+    "fiber_g": 2,
+    "sugar_g": 64,
+    "protein_g": 7
+   },
+   "note": "as listed (no turbinado sugar added); caffeine 180 mg; seasonal (guide dated 9/16/26 to 1/5/2027); contains: milk, soy, wheat"
+  },
+  {
+   "section": "Seasonal Smoothies",
+   "name": "Salted Caramel Javablender (add turbinado sugar)",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": 108,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 147,
+    "fiber_g": 2,
+    "sugar_g": 122,
+    "protein_g": 7
+   },
+   "note": "caffeine 180 mg; seasonal (guide dated 9/16/26 to 1/5/2027); contains: milk, soy, wheat"
+  },
+  {
+   "section": "Seasonal Smoothies",
+   "name": "Salted Caramel Javablender (add half turbinado sugar)",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 108,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 117,
+    "fiber_g": 2,
+    "sugar_g": 92,
+    "protein_g": 7
+   },
+   "note": "caffeine 180 mg; seasonal (guide dated 9/16/26 to 1/5/2027); contains: milk, soy, wheat"
+  },
+  {
+   "section": "Seasonal Smoothies",
+   "name": "Salted Caramel Javablender (sub Splenda)",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 108,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 95,
+    "fiber_g": 2,
+    "sugar_g": 64,
+    "protein_g": 7
+   },
+   "note": "caffeine 180 mg; seasonal (guide dated 9/16/26 to 1/5/2027); contains: milk, soy, wheat"
+  },
+  {
+   "section": "Seasonal Smoothies",
+   "name": "Cranberry Truffle",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 153,
+    "fiber_g": 1,
+    "sugar_g": 143,
+    "protein_g": 4
+   },
+   "note": "seasonal (guide dated 11/4/2026 to 1/5/2027); contains: milk, soy, wheat"
+  },
+  {
+   "section": "Seasonal Smoothies",
+   "name": "Cranberry Truffle (add half turbinado sugar)",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 123,
+    "fiber_g": 1,
+    "sugar_g": 113,
+    "protein_g": 4
+   },
+   "note": "seasonal (guide dated 11/4/2026 to 1/5/2027); contains: milk, soy, wheat"
+  },
+  {
+   "section": "Seasonal Smoothies",
+   "name": "Cranberry Truffle (no turbinado sugar)",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 95,
+    "fiber_g": 1,
+    "sugar_g": 85,
+    "protein_g": 4
+   },
+   "note": "seasonal (guide dated 11/4/2026 to 1/5/2027); contains: milk, soy, wheat"
+  },
+  {
+   "section": "Seasonal Smoothies",
+   "name": "Cranberry Truffle (sub Splenda)",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 102,
+    "fiber_g": 1,
+    "sugar_g": 85,
+    "protein_g": 4
+   },
+   "note": "seasonal (guide dated 11/4/2026 to 1/5/2027); contains: milk, soy, wheat"
+  }
+ ],
+ "counts": {
+  "items": 89,
+  "components": 17
+ }
+}

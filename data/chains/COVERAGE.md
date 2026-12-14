@@ -54,7 +54,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Krispy Kreme | 215 | 3 | flavor and sauce shots; drinks by size with skim/oat milk variants | https://www.krispykreme.com/menu/doughnuts/all (per-product label PDFs) | 2026-12-14 | Done (per-product labels); no weights printed |
 | Smoothie King | 376 | 182 | add-ins per 20/32/40 fl oz cup (site customizer, unrounded, rounded to 0.1); smoothies by size with ingredient lists | https://www.smoothieking.com/menu/smoothies/ (per-product pages) | 2026-12-14 | Done (148 products; grab-and-go has no nutrition) |
 | Tropical Smoothie Cafe | 89 | 17 | supplements, fresh add-ins and bowl drizzles per portion; smoothies 24 fl oz with Splenda values in notes; 2 seasonal smoothies with sugar variants | https://www.tropicalsmoothiecafe.com/nutrition/nutrition-guide.pdf | 2026-12-14 | Done |
-| Jamba |  |  |  |  |  | Not started |
+| Jamba | 172 | 51 | boosts, toppings, liquid bases (8 fl oz), frozen yogurt and sherbet per size, dip cups; smoothies and juices in small/medium/large, bowls regular/large; caffeine in notes | https://assets.ctfassets.net/zqt8tllj2cy0/1LNbgRC8F1wlEdYD2Ns2lR/cdcdd6857f78c53c8550363a2a30c3c2/Jamba_Nutrition_Spreadsheet_-_Oct_2026.pdf | 2026-12-14 | Done |
 | White Castle |  |  |  |  |  | Not started |
 | Steak 'n Shake |  |  |  |  |  | Not started |
 | Freddy's Frozen Custard & Steakburgers |  |  |  |  |  | Not started |

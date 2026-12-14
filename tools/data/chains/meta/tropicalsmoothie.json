@@ -1,0 +1,21 @@
+{
+ "chain": "Tropical Smoothie Cafe",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.tropicalsmoothiecafe.com/nutrition/nutrition-guide.pdf",
+   "what": "Tropical Smoothie Cafe's official Nutrition Guide PDF (dated 05/14/26), linked as 'Nutrition Guide (PDF)' from https://www.tropicalsmoothiecafe.com/nutrition. Page 1: smoothies, kids smoothies, supplements, fresh add-ins and bottled drinks; page 2: bowls and food; pages 3-4: seasonal smoothie sheets (Salted Caramel Javablender, 9/16/26 to 1/5/2027; Cranberry Truffle, 11/4/2026 to 1/5/2027).",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All values copied from the guide's tables as printed ('.5' written as 0.5, 'N/A' left empty). The smoothie table also prints calories, carbs and sugars for the same smoothie made with Splenda instead of turbinado sugar; those are kept in the note rather than as extra rows. Caffeine goes in the note. Allergen superscripts were matched to the row they sit on and listed in the note as 'contains: ...' (10 = supplements; those values include the supplement). The gluten-friendly and vegetarian marks are icons and were left out. The two seasonal sheets list sugar variants as separate rows (add turbinado, add half turbinado, no turbinado, sub Splenda); each became its own item named as the sheet labels it. No gram weights are printed. Supplements and fresh add-ins are per add-in portion; the guide doesn't give the portion size.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": ["24 fl oz", "12 fl oz (kids)"],
+  "component_sections": ["Smoothie Supplements", "Smoothie Fresh Add-Ins", "Bowl Drizzles"],
+  "note": "All smoothies are 24 fl oz (kids 12 fl oz) and made with turbinado sugar unless the guest asks otherwise; Splenda can be substituted (values in each smoothie's note). Supplements and fresh add-ins are added per portion. Bowls can take a NUTELLA or peanut butter drizzle. Food is one size."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

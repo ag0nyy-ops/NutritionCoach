@@ -367,15 +367,18 @@ private struct FoodDataSourcesSection: View {
     @State private var sources: [BundledSource] = []
     var body: some View {
         Section {
-            ForEach(sources, id: \.name) { s in
+            ForEach(sources, id: \.detail) { s in
                 VStack(alignment: .leading, spacing: 2) {
                     Text(s.name)
                     Text("\(s.detail). \(s.license).").font(.footnote).foregroundStyle(.secondary)
+                    if let url = URL(string: s.url) { Link(url.host() ?? s.url, destination: url).font(.footnote) }
                 }
             }
             VStack(alignment: .leading, spacing: 2) {
                 Text("Open Food Facts")
-                Text("Looked up online and saved on this iPhone only. © Open Food Facts contributors, Open Database License.").font(.footnote).foregroundStyle(.secondary)
+                Text(sources.contains { $0.name == "Open Food Facts" }
+                     ? "Products not in the database above are looked up online and saved on this iPhone. © Open Food Facts contributors, Open Database License."
+                     : "Looked up online and saved on this iPhone only. © Open Food Facts contributors, Open Database License.").font(.footnote).foregroundStyle(.secondary)
             }
         } header: { Text("Food Data") } footer: {
             Text("Search works offline from the foods on this iPhone: the bundled databases plus every food you have looked up before.")

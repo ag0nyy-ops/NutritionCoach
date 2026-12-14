@@ -40,6 +40,7 @@ def merge(usda, off, stats):
         ob = nutrients.problems(o.core, o.micros) if o else ["missing"]
         if u and not ub:
             m = Merged(u, USDA, 0)
+            if o: u.popularity = max(u.popularity, o.popularity)   # USDA has no scan counts; keep Open Food Facts' so the app trim keeps it
             if o and not ob and nutrients.agree(u.core, o.core):
                 m.filled = fill(u, o)
                 if m.filled: m.mask |= OFF
@@ -68,5 +69,6 @@ def group(merged):
         codes.sort(key=lambda c: (-merged[c].quality, -merged[c].rec.popularity, c))
         keep = codes[0]
         rows[keep] = merged[keep]
+        merged[keep].rec.popularity = sum(merged[c].rec.popularity for c in codes)   # every size's scans count for the row
         for c in codes[1:]: aliases[c] = keep
     return rows, aliases

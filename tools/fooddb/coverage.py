@@ -6,7 +6,7 @@ has their nutrition. That leans toward what people actually scan, and toward pro
 Facts" number is an upper bound; the USDA-only number (--usda-only-db, a build made with just --usda) is the fair one to compare.
 
   python3 tools/fooddb/coverage.py --off fooddata/en.openfoodfacts.org.products.csv.gz --db App/Resources/grocery.sqlite \
-      [--usda-only-db /tmp/usda.sqlite] [--sample 1000] [--out tools/fooddb/coverage.json]"""
+      [--usda-only-db /tmp/usda.sqlite] [--app-db /tmp/grocery-app.sqlite] [--sample 1000] [--out tools/fooddb/coverage.json]"""
 import argparse, csv, gzip, heapq, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fooddb import gtin, writer
@@ -29,17 +29,17 @@ def sample(off_path, n):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--off", required=True); ap.add_argument("--db", required=True); ap.add_argument("--usda-only-db")
+    ap.add_argument("--off", required=True); ap.add_argument("--db", required=True); ap.add_argument("--usda-only-db"); ap.add_argument("--app-db", help="the trimmed database that ships in the app")
     ap.add_argument("--sample", type=int, default=1000); ap.add_argument("--out")
     a = ap.parse_args(argv)
     items = sample(a.off, a.sample)
     result = {"sample": len(items)}
-    for label, path in (("found", a.db), ("found usda only", a.usda_only_db)):
+    for label, path in (("found", a.db), ("found in app", a.app_db), ("found usda only", a.usda_only_db)):
         if not path: continue
         misses = [i for i in items if writer.lookup(path, i[1]) is None]
         result[label] = len(items) - len(misses)
         result[label + " %"] = round(100 * (len(items) - len(misses)) / max(1, len(items)), 1)
-        if label == "found": result["first misses"] = [{"barcode": c, "name": n, "brand": b} for _, c, n, b in misses[:25]]
+        if label in ("found", "found in app"): result[("first misses" if label == "found" else "first app misses")] = [{"barcode": c, "name": n, "brand": b} for _, c, n, b in misses[:25]]
     print(json.dumps(result, indent=1))
     if a.out:
         with open(a.out, "w") as f: json.dump(result, f, indent=1)

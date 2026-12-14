@@ -1,7 +1,7 @@
 import contextlib, csv, gzip, io, json, os, sqlite3, sys, tempfile, unittest, zipfile
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from fooddb import gtin, text, nutrients, sources, merge, writer
-import build_grocery
+import build_grocery, trim
 
 def usda_food(fdc, upc, desc, brand, kcal, p, c, f, extra=None, date="10/1/2026", serving=(30, "g", "1 cup"), ingredients="", discontinued=None):
     n = {1008: kcal, 1003: p, 1005: c, 1004: f, 1093: 100, 1079: 1, 2000: 2, 1258: 0.5}
@@ -136,6 +136,44 @@ class Build(unittest.TestCase):
         self.assertEqual(writer.lookup(self.out, "078742000014")[0], "usda:1")    # alias
         self.assertEqual(writer.lookup(self.out, "04252614")[0], "off:42100005264")  # UPC-E on the package
         self.assertIsNone(writer.lookup(self.out, "5000000000000"))
+
+class Trim(unittest.TestCase):
+    """The copy that ships in the app: the most-scanned products, plus every branded product the app already bundles."""
+    def setUp(self):
+        self.folder = tempfile.mkdtemp()
+        self.full = build(self.folder)
+        self.bundled = os.path.join(self.folder, "foods.sqlite")
+        b = sqlite3.connect(self.bundled)
+        b.executescript("CREATE TABLE food(id INTEGER PRIMARY KEY, kind INT, barcode TEXT);"
+                        "INSERT INTO food(kind, barcode) VALUES (4, '012345678905'), (1, '');")   # the cola, which nobody scanned
+        b.commit(); b.close()
+
+    def test_popular_first(self):
+        db = sqlite3.connect(self.full)
+        order = [k for (k,) in db.execute("SELECT key FROM food ORDER BY id")]
+        self.assertEqual(order[:3], ["usda:1", "off:11111111116", "off:42100005264"])   # USDA's corn flakes keep Open Food Facts' scans
+
+    def test_keeps_popular_and_bundled(self):
+        full = sqlite3.connect(self.full)
+        out = os.path.join(self.folder, "app.sqlite")
+        pinned = trim.pinned_ids(full, self.bundled)
+        rows, barcodes = trim.write(full, out, pinned | {1})
+        self.assertEqual(rows, 2)
+        self.assertEqual(barcodes, 3)                                       # corn flakes, its bigger box, the cola
+        self.assertEqual(writer.lookup(out, "078742000014")[0], "usda:1")    # the alias came along
+        self.assertEqual(writer.lookup(out, "012345678905")[0], "usda:3")
+        self.assertIsNone(writer.lookup(out, "0011111111116"))               # cut, so the app looks it up online
+        db = sqlite3.connect(out)
+        meta = dict(db.execute("SELECT k, v FROM meta"))
+        self.assertEqual((meta["trimmed"], meta["products-in-full"], meta["layer"]), ("1", "4", "grocery"))
+        self.assertEqual(db.execute("SELECT food.key FROM fts JOIN food ON food.id = fts.rowid WHERE fts MATCH 'corn flake'").fetchall(), [("usda:1",)])
+        self.assertTrue(db.execute("SELECT ingredients FROM detail").fetchone())
+
+    def test_budget(self):
+        out = os.path.join(self.folder, "app.sqlite")
+        r = trim.trim(self.full, out, 10, self.bundled, log=lambda *_: None)
+        self.assertEqual(r["rows"], r["rows in full"])                        # everything fits in 10 MB
+        self.assertLessEqual(os.path.getsize(out), 10e6)
 
 if __name__ == "__main__":
     unittest.main()

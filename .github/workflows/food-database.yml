@@ -46,21 +46,27 @@ jobs:
             --off "$D"/en.openfoodfacts.org.products.csv.gz --out out/grocery.sqlite --report out/report.json
           python3 tools/fooddb/build_grocery.py --usda "$D"/FoodData_Central_branded_food_json_*.zip \
             --out "$RUNNER_TEMP/usda-only.sqlite" --report out/report-usda-only.json
+      - name: Trim the copy that ships in the app
+        run: |
+          python3 tools/fooddb/trim.py --db out/grocery.sqlite --bundled App/Resources/foods.sqlite \
+            --out out/grocery-app.sqlite --max-mb 40 --report out/report-app.json
       - name: Barcode coverage
         run: |
           python3 tools/fooddb/coverage.py --off "$RUNNER_TEMP/fooddata"/en.openfoodfacts.org.products.csv.gz \
-            --db out/grocery.sqlite --usda-only-db "$RUNNER_TEMP/usda-only.sqlite" --sample 1000 --out out/coverage.json
+            --db out/grocery.sqlite --app-db out/grocery-app.sqlite --usda-only-db "$RUNNER_TEMP/usda-only.sqlite" \
+            --sample 1000 --out out/coverage.json
       - name: Summary
         run: |
           python3 - <<'PY'
           import json, os
-          r = json.load(open("out/report.json")); c = json.load(open("out/coverage.json"))
+          r = json.load(open("out/report.json")); c = json.load(open("out/coverage.json")); app = json.load(open("out/report-app.json"))
           size = os.path.getsize("out/grocery.sqlite")
-          line = (f"grocery.sqlite {size/1e6:.0f} MB; {r.get('search rows')} search rows, {r.get('barcodes')} barcodes; "
-                  f"coverage {c.get('found %')}% of top {c.get('sample')} US barcodes (USDA only {c.get('found usda only %')}%)")
+          line = (f"full: {size/1e6:.0f} MB, {r.get('search rows')} search rows, {r.get('barcodes')} barcodes, "
+                  f"{c.get('found %')}% of top {c.get('sample')} US barcodes (USDA only {c.get('found usda only %')}%). "
+                  f"in the app: {app.get('size MB')} MB, {app.get('rows')} products, {app.get('barcodes')} barcodes, {c.get('found in app %')}%")
           print(f"::notice title=Food database::{line}")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
-              f.write("## Food database\n\n" + line + "\n\n```json\n" + json.dumps({"report": r, "coverage": {k: v for k, v in c.items() if k != 'first misses'}}, indent=1) + "\n```\n")
+              f.write("## Food database\n\n" + line + "\n\n```json\n" + json.dumps({"report": r, "app": app, "coverage": c}, indent=1) + "\n```\n")
           PY
       - uses: actions/upload-artifact@v4
         with:
@@ -71,6 +77,14 @@ jobs:
             out/report-usda-only.json
             out/coverage.json
           retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grocery-app
+          path: |
+            out/grocery-app.sqlite
+            out/report-app.json
+            out/coverage.json
+          retention-days: 90
 
   swift-tests:
     runs-on: macos-latest

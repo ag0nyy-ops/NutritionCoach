@@ -31,7 +31,9 @@ Nothing is scraped from commercial trackers (MyFitnessPal, Cronometer, MacroFact
 python3 tools/fooddb/fetch.py fooddata                       # latest USDA Branded zip + Open Food Facts CSV (~10 GB unpacked)
 python3 tools/fooddb/build_grocery.py --usda fooddata/FoodData_Central_branded_food_json_*.zip \
     --off fooddata/en.openfoodfacts.org.products.csv.gz --out App/Resources/grocery.sqlite --report tools/fooddb/report.json
-python3 tools/fooddb/coverage.py --off fooddata/en.openfoodfacts.org.products.csv.gz --db App/Resources/grocery.sqlite --sample 1000
+python3 tools/fooddb/trim.py --db App/Resources/grocery.sqlite --bundled App/Resources/foods.sqlite --out /tmp/grocery-app.sqlite
+python3 tools/fooddb/coverage.py --off fooddata/en.openfoodfacts.org.products.csv.gz --db App/Resources/grocery.sqlite \
+    --app-db /tmp/grocery-app.sqlite --sample 1000
 ```
 
 `grocery.sqlite` and the downloads are gitignored. Tests (no downloads needed):
@@ -43,8 +45,14 @@ python3 tools/fooddb/make_fixture.py    # refreshes the small Swift test fixture
 
 ## Shipping and updates
 
+- The full database is about 500 MB, too big to bundle. `trim.py` cuts it to the copy that ships in the app (40 MB by default): the
+  products Open Food Facts users scan most (rows are numbered by scan count, with USDA's products keeping Open Food Facts' counts),
+  plus every branded product `foods.sqlite` already bundles, since the app hides those once a grocery database is present. Anything
+  cut is looked up online on first scan (Open Food Facts, then USDA) and cached on the phone.
+- The "food-database" GitHub Actions workflow builds both copies, reports coverage for each, and uploads the app copy as the
+  `grocery-app` artifact (kept 90 days; the workflow reruns monthly). `tools/fooddb/get-app-db.sh` puts the newest one at
+  `App/Resources/grocery.sqlite`; run xcodegen afterwards. The file stays out of git.
 - The app finds `grocery.sqlite` in its bundle or in Application Support, and runs without it (the bundled index plus online lookup).
-  If the file is too big to bundle comfortably, ship it as an on-demand download into Application Support instead; the code path is the same.
 - Refresh plan: Open Food Facts monthly, USDA Branded when FoodData Central publishes (about twice a year). Each build stamps `meta.bundle`
   with its version, which shows in Settings > Food Data.
 - Scans a user saves for a missing barcode (phase 2) live in the writable cache, so a database refresh never overwrites them.

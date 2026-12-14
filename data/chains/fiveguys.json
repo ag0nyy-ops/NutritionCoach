@@ -1,0 +1,1640 @@
+{
+ "chain": "Five Guys",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.fiveguys.com/wp-content/uploads/2025/07/five-guys-us-nutrition-allergen-guide-english-1-final.pdf",
+   "what": "Five Guys US Nutrition & Allergen Guide - English (September 2026), dated 9-1-2026; reached from fiveguys.com/-/media/.../five-guys-us-nutrition--allergen-guide-english.pdf",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "The PDF's text layer scrambles the table, so every row was read off the rendered page (zoomed) and typed in. Serving size in grams is printed per row (serving_g). The 'serving' text (1 slice, 1 portion, Little, Regular...) is our wording from the row name; the guide only prints grams. Where the guide lists two suppliers for the same part (bacon, cheese, mayo, pickles, hot dog, whipped cream) both rows are kept, because a store uses one or the other. Burgers, dogs and sandwiches are not listed as whole items: Five Guys publishes only the parts. Page 3 (ingredient lists) was not copied.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": [
+   "MEAT",
+   "BUN",
+   "TOPPINGS",
+   "SAUCES",
+   "MILKSHAKES",
+   "MIX-INS",
+   "MINI MILKSHAKES",
+   "MINI MIX-INS",
+   "OTHER ITEMS"
+  ],
+  "note": "A hamburger is 1 Hamburger Bun + 2 Hamburger Patties (a Little Hamburger is 1 patty); a cheeseburger adds cheese slices; Bacon adds Bacon (2 pieces). Toppings are free and listed one portion each. Shakes are Vanilla Shake Base + mix-ins (+ whipped cream). Fries are fixed sizes. These build rules are from the Five Guys menu, not from this guide."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "component",
+ "rows": [
+  {
+   "section": "MEAT",
+   "name": "Bacon (2 pieces) (Supplier S)",
+   "kind": "component",
+   "serving": "2 pieces",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "MEAT",
+   "name": "Bacon (2 pieces) (Supplier D)",
+   "kind": "component",
+   "serving": "2 pieces",
+   "nutrients": {
+    "cal": 73,
+    "cal_from_fat": 48,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 11,
+    "sodium_mg": 213,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "MEAT",
+   "name": "Bacon (1 piece) (Supplier D)",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 36,
+    "cal_from_fat": 24,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 106,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "serving_g": 7
+  },
+  {
+   "section": "MEAT",
+   "name": "Mini Patty",
+   "kind": "component",
+   "serving": "1 patty",
+   "nutrients": {
+    "cal": 163,
+    "cal_from_fat": 86,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 32,
+    "sodium_mg": 27,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "serving_g": 35
+  },
+  {
+   "section": "MEAT",
+   "name": "Hamburger Patty",
+   "kind": "component",
+   "serving": "1 patty",
+   "nutrients": {
+    "cal": 302,
+    "cal_from_fat": 160,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "serving_g": 65
+  },
+  {
+   "section": "MEAT",
+   "name": "Hot Dog (Supplier H)",
+   "kind": "component",
+   "serving": "1 hot dog",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 235,
+    "fat_g": 26,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 56,
+    "sodium_mg": 800,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "serving_g": 90
+  },
+  {
+   "section": "MEAT",
+   "name": "Hot Dog (Supplier K)",
+   "kind": "component",
+   "serving": "1 hot dog",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 750,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "serving_g": 90
+  },
+  {
+   "section": "BUN",
+   "name": "Mini Bun",
+   "kind": "component",
+   "serving": "1 bun",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 40,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 2,
+    "sodium_mg": 170,
+    "carb_g": 20,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 3
+   },
+   "serving_g": 37
+  },
+  {
+   "section": "BUN",
+   "name": "Hamburger Bun",
+   "kind": "component",
+   "serving": "1 bun",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 310,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 7
+   },
+   "serving_g": 77
+  },
+  {
+   "section": "BUN",
+   "name": "Hot Dog Buns",
+   "kind": "component",
+   "serving": "1 bun",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 73,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 4,
+    "sodium_mg": 290,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 6
+   },
+   "serving_g": 71
+  },
+  {
+   "section": "FRIES",
+   "name": "Mini Five Guys Style",
+   "kind": "item",
+   "serving": "Mini",
+   "nutrients": {
+    "cal": 405,
+    "cal_from_fat": 157,
+    "fat_g": 17,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 409,
+    "carb_g": 55,
+    "fiber_g": 6,
+    "sugar_g": 1.5,
+    "protein_g": 6
+   },
+   "serving_g": 175
+  },
+  {
+   "section": "FRIES",
+   "name": "Little Five Guys Style",
+   "kind": "item",
+   "serving": "Little",
+   "nutrients": {
+    "cal": 526,
+    "cal_from_fat": 204,
+    "fat_g": 23,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 531,
+    "carb_g": 72,
+    "fiber_g": 8,
+    "sugar_g": 2,
+    "protein_g": 8
+   },
+   "serving_g": 227
+  },
+  {
+   "section": "FRIES",
+   "name": "Regular Five Guys Style",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 953,
+    "cal_from_fat": 370,
+    "fat_g": 41,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 962,
+    "carb_g": 131,
+    "fiber_g": 15,
+    "sugar_g": 4,
+    "protein_g": 15
+   },
+   "serving_g": 411
+  },
+  {
+   "section": "FRIES",
+   "name": "Large Five Guys Style",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 1314,
+    "cal_from_fat": 511,
+    "fat_g": 57,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1327,
+    "carb_g": 181,
+    "fiber_g": 21,
+    "sugar_g": 6,
+    "protein_g": 20
+   },
+   "serving_g": 567
+  },
+  {
+   "section": "FRIES",
+   "name": "Mini Five Guys Style (second row)",
+   "kind": "item",
+   "serving": "Mini",
+   "nutrients": {
+    "cal": 413,
+    "cal_from_fat": 160,
+    "fat_g": 17,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 417,
+    "carb_g": 56,
+    "fiber_g": 6,
+    "sugar_g": 1.5,
+    "protein_g": 6
+   },
+   "serving_g": 178,
+   "note": "the guide prints this name twice; this second row sits with the Cajun rows and is probably Mini Cajun Style, but the guide does not say so"
+  },
+  {
+   "section": "FRIES",
+   "name": "Little Cajun Style",
+   "kind": "item",
+   "serving": "Little",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 204,
+    "fat_g": 28,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 862,
+    "carb_g": 75,
+    "fiber_g": 8,
+    "sugar_g": 2,
+    "protein_g": 8
+   },
+   "serving_g": 232
+  },
+  {
+   "section": "FRIES",
+   "name": "Regular Cajun Style",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 967,
+    "cal_from_fat": 370,
+    "fat_g": 41,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1293,
+    "carb_g": 134,
+    "fiber_g": 15,
+    "sugar_g": 4,
+    "protein_g": 15
+   },
+   "serving_g": 416
+  },
+  {
+   "section": "FRIES",
+   "name": "Large Cajun Style",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 1328,
+    "cal_from_fat": 511,
+    "fat_g": 57,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1658,
+    "carb_g": 184,
+    "fiber_g": 21,
+    "sugar_g": 6,
+    "protein_g": 20
+   },
+   "serving_g": 572
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "A.1. Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "serving_g": 17
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 49,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 400,
+    "carb_g": 15,
+    "fiber_g": "<1",
+    "sugar_g": 10,
+    "protein_g": "<1"
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Cheese (1 slice) (Supplier K)",
+   "kind": "component",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 300,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 4
+   },
+   "serving_g": 19
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Cheese (1 slice) (Supplier S)",
+   "kind": "component",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 330,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 3
+   },
+   "serving_g": 19
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Cheese (1/2 slice) (Supplier S)",
+   "kind": "component",
+   "serving": "1/2 slice",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 165,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 9
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Green Peppers",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 3,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1,
+    "carb_g": 1,
+    "fiber_g": "<1",
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "serving_g": 25
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Grilled Mushrooms",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 6,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "serving_g": 21
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Hot Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 5
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Jalapeño Peppers",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 3,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 11
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Ketchup",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   },
+   "serving_g": 17
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Lettuce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 3,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3,
+    "carb_g": 1,
+    "fiber_g": "<1",
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "serving_g": 30
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Mayonnaise (Supplier K)",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 111,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 70,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Mayonnaise (Supplier S)",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 103,
+    "cal_from_fat": 101,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 7,
+    "sodium_mg": 69,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Mustard",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 5
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Onions / Grilled Onions",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 11,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "serving_g": 26
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Pickles (Supplier M)",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Pickles (Supplier B)",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Relish",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 16,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 15
+  },
+  {
+   "section": "TOPPINGS",
+   "name": "Tomatoes",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 8,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 1,
+    "protein_g": "<1"
+   },
+   "serving_g": 52
+  },
+  {
+   "section": "MILKSHAKES",
+   "name": "Vanilla Shake Base",
+   "kind": "component",
+   "serving": "1 shake base",
+   "nutrients": {
+    "cal": 524,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 96,
+    "sodium_mg": 317,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "protein_g": 10
+   },
+   "serving_g": 315
+  },
+  {
+   "section": "MILKSHAKES",
+   "name": "Whipped Cream (Supplier S)",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 7,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "serving_g": 7
+  },
+  {
+   "section": "MILKSHAKES",
+   "name": "Whipped Cream (Supplier A)",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 6,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "serving_g": 6
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Blackberry Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 20,
+    "fiber_g": "<1",
+    "sugar_g": 18,
+    "protein_g": 0
+   },
+   "serving_g": 60
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Bacon (2 pieces)",
+   "kind": "component",
+   "serving": "2 pieces",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Banana Marinade",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 174,
+    "cal_from_fat": "<1",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 31,
+    "carb_g": 43,
+    "fiber_g": 2,
+    "sugar_g": 33,
+    "protein_g": "<1"
+   },
+   "serving_g": 120
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Chocolate",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 133,
+    "cal_from_fat": 7,
+    "fat_g": 2,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 22,
+    "protein_g": 2
+   },
+   "serving_g": 50
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Coffee",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 27,
+    "cal_from_fat": "<1",
+    "fat_g": "<1",
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 7,
+    "fiber_g": "<1",
+    "sugar_g": 1,
+    "protein_g": "<1"
+   },
+   "serving_g": 17
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Oreo Crème",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 224,
+    "fat_g": 25,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 48,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   },
+   "serving_g": 50
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Oreo Cookie Pieces",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 46,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 86,
+    "carb_g": 18,
+    "fiber_g": "<1",
+    "sugar_g": 10,
+    "protein_g": 1
+   },
+   "serving_g": 25
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Peanut Butter",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 322,
+    "cal_from_fat": 250,
+    "fat_g": 29,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 218,
+    "carb_g": 9,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 9
+   },
+   "serving_g": 50
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Reese's Peanut Butter Cup",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 2,
+    "sodium_mg": 98,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 14,
+    "protein_g": 3
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Salted Caramel",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 155,
+    "cal_from_fat": 3,
+    "fat_g": "<1",
+    "sat_fat_g": "<1",
+    "trans_fat_g": 0,
+    "chol_mg": 2,
+    "sodium_mg": 290,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": "<1"
+   },
+   "serving_g": 50
+  },
+  {
+   "section": "MIX-INS",
+   "name": "Strawberry",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 107,
+    "cal_from_fat": "<1",
+    "fat_g": "<1",
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 12,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 24,
+    "protein_g": "<1"
+   },
+   "serving_g": 80
+  },
+  {
+   "section": "MINI MILKSHAKES",
+   "name": "Mini Vanilla Shake Base",
+   "kind": "component",
+   "serving": "1 mini shake base",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 114,
+    "fat_g": 12,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 48,
+    "sodium_mg": 157,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 5
+   },
+   "serving_g": 155
+  },
+  {
+   "section": "MINI MILKSHAKES",
+   "name": "Whipped Cream (Supplier S)",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 4,
+    "cal_from_fat": 7,
+    "fat_g": "<1",
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 2,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 4
+  },
+  {
+   "section": "MINI MILKSHAKES",
+   "name": "Whipped Cream (Supplier A)",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 3,
+    "cal_from_fat": 7,
+    "fat_g": "<1",
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 2,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 3
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Blackberry Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   },
+   "serving_g": 30
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Bacon (2 pieces)",
+   "kind": "component",
+   "serving": "2 pieces",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 7,
+    "sodium_mg": 105,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 7
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Banana Marinade",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 87,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 16,
+    "protein_g": 0
+   },
+   "serving_g": 60
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Chocolate",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 66,
+    "cal_from_fat": 3,
+    "fat_g": 1,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 1
+   },
+   "serving_g": 25
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Coffee",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 13,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 52,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "serving_g": 8
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Oreo Crème",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 112,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 24,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "serving_g": 25
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Oreo Cookie Pieces",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 23,
+    "fat_g": 2,
+    "sat_fat_g": "<1",
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 43,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": "<1"
+   },
+   "serving_g": 12
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Peanut Butter",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 161,
+    "cal_from_fat": 125,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 109,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "serving_g": 25
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Reese's Peanut Butter Cup",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 75,
+    "cal_from_fat": 40,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 1,
+    "sodium_mg": 49,
+    "carb_g": 7,
+    "fiber_g": "<1",
+    "sugar_g": 7,
+    "protein_g": 1
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Salted Caramel",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 77,
+    "cal_from_fat": 1,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 1,
+    "sodium_mg": 145,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 0
+   },
+   "serving_g": 25
+  },
+  {
+   "section": "MINI MIX-INS",
+   "name": "Strawberry",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 53,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 6,
+    "carb_g": 14,
+    "fiber_g": "<1",
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "serving_g": 40
+  },
+  {
+   "section": "DRINKS",
+   "name": "Chocolate Milk",
+   "kind": "item",
+   "serving": "1 bottle",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 180,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 22,
+    "protein_g": 8
+   },
+   "serving_g": 245
+  },
+  {
+   "section": "DRINKS",
+   "name": "Low Fat Milk",
+   "kind": "item",
+   "serving": "1 bottle",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 90,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 7
+   },
+   "serving_g": 213
+  },
+  {
+   "section": "DRINKS",
+   "name": "Apple Juice",
+   "kind": "item",
+   "serving": "1 bottle",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "serving_g": 177
+  },
+  {
+   "section": "DRINKS",
+   "name": "Orange Juice Blend",
+   "kind": "item",
+   "serving": "1 bottle",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 1
+   },
+   "serving_g": 300
+  },
+  {
+   "section": "SAUCES",
+   "name": "Cheese Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 92,
+    "cal_from_fat": 62,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": "<1",
+    "chol_mg": 10,
+    "sodium_mg": 622,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "serving_g": 90
+  },
+  {
+   "section": "SAUCES",
+   "name": "Five Guys Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 169,
+    "cal_from_fat": 141,
+    "fat_g": 15,
+    "sat_fat_g": 2.8,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 300,
+    "carb_g": 4,
+    "fiber_g": "<1",
+    "sugar_g": 3,
+    "protein_g": "<1"
+   },
+   "serving_g": 35
+  },
+  {
+   "section": "PEANUTS",
+   "name": "Bulk Peanuts (1oz.)",
+   "kind": "item",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 5,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 7
+   },
+   "serving_g": 30
+  },
+  {
+   "section": "PEANUTS",
+   "name": "Cajun Peanuts",
+   "kind": "item",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 5,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 7
+   },
+   "serving_g": 30
+  },
+  {
+   "section": "OTHER ITEMS",
+   "name": "Fry Sauce Bulk",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 58,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 8,
+    "sodium_mg": 294,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "OTHER ITEMS",
+   "name": "Fry Sauce PC",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 240,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 35
+  },
+  {
+   "section": "OTHER ITEMS",
+   "name": "Malt Vinegar (1tbs)",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 15
+  },
+  {
+   "section": "OTHER ITEMS",
+   "name": "Eggs (2)",
+   "kind": "component",
+   "serving": "2 eggs",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 87,
+    "fat_g": 11,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 400,
+    "sodium_mg": 130,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "serving_g": 105
+  },
+  {
+   "section": "OTHER ITEMS",
+   "name": "Liquid Butter Flavored Oil",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": "<1",
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "OTHER ITEMS",
+   "name": "Chives Seasoning",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": "1-2"
+  },
+  {
+   "section": "OTHER ITEMS",
+   "name": "Lemons (1 slice)",
+   "kind": "component",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 3,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": "<1",
+    "sugar_g": "<1",
+    "protein_g": "<1"
+   },
+   "serving_g": 10
+  }
+ ],
+ "counts": {
+  "items": 14,
+  "components": 66
+ }
+}

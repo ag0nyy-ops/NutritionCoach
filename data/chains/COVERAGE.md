@@ -10,12 +10,12 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Taco Bell | 73 | 22 | calories only | https://www.tacobell.com/nutrition/info | 2026-12-14 | Partial. Core menu with full panels; add-ons are calories only; 'Fresco' confirmed. Cafe, value, breakfast, Cantina and drinks sections not copied. |
 | Chick-fil-A | 88 | 41 | yes | https://www.chick-fil-a.com/nutrition-allergens | 2026-12-14 | Full menu (default sizes) plus buns, filets, cheeses, toppings, sauces and dressings. |
 | Wendy's | 43 | 0 | no | https://order.wendys.com/us/en/national/menu/ | 2026-12-14 | Partial. 4 categories, calories only except Dave's Single; the US site has no per-ingredient data. |
-| Burger King | 0 | 0 | unknown | https://www.bk.com/nutrition-explorer | 2026-12-14 | Blocked for now. The nutrition page opens behind a cookie banner that says continuing means agreeing to BK's terms, so it waits on Jay's ok before anything on that page is clicked. The only PDFs found are from 2022 on test hosts. |
+| Burger King | 221 | 0 | no | https://www.bk.com/nutrition-explorer | 2026-12-14 | Full menu as items (per serving, no weights); ingredient lists kept in each row's note. BK publishes no per-topping nutrition. |
 | Starbucks | 5 | 0 | no | https://www.starbucks.com/menu/product/407/hot/nutrition | 2026-12-14 | Sample of 5 products; nutrition is one page per product and size; no per-pump or per-milk data found. |
-| Dunkin' |  |  |  |  |  | Not started |
-| Panera Bread |  |  |  |  |  | Not started |
+| Dunkin' | 0 | 0 | unknown | https://assets.ctfassets.net/ubkcphxhphh0/6eWteuQMjRtyQjxnYls5a1/978d4208c77de257455362434eb59b90/DD_W9_nutrition_guide.pdf | 2026-12-14 | Blocked. The official 47-page guide (updated 11-19-2026) is a drink × size × milk grid whose text layer comes out scrambled, and its host is blocked from the cloud. Needs pdftotext on a home computer or the host allowed. |
+| Panera Bread | 392 | 85 | yes | https://www.panerabread.com/content/dam/panerabread/documents/c8-26-nutrition-guide.pdf | 2026-12-14 | Full (guide effective 9/2/2026). Every food and drink section incl. half/whole and cup/bowl sizes; breads, dressings, sauces and spreads as components. Catering and drive-thru ice rows left out; 3 rows keep only calories through carbs. |
 | Jersey Mike's |  |  |  |  |  | Not started |
-| Five Guys |  |  |  |  |  | Not started |
+| Five Guys | 14 | 66 | yes | https://www.fiveguys.com/wp-content/uploads/2025/07/five-guys-us-nutrition-allergen-guide-english-1-final.pdf | 2026-12-14 | Full (guide dated 9-1-2026). Build-your-own: patties, buns, every topping, sauces, shake base and mix-ins (regular and mini), fry sizes, drinks. Grams per row. Read off the page by eye since the PDF text is scrambled. |
 | Raising Cane's |  |  |  |  |  | Not started |
 | Popeyes |  |  |  |  |  | Not started |
 | KFC |  |  |  |  |  | Not started |
@@ -59,9 +59,3 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Steak 'n Shake |  |  |  |  |  | Not started |
 | Freddy's Frozen Custard & Steakburgers |  |  |  |  |  | Not started |
 | Portillo's |  |  |  |  |  | Not started |
-
-Each JSON is built from `tools/data/chains/csv/<chain>.csv` and `tools/data/chains/meta/<chain>.json`:
-
-```
-python3 tools/data/chains/build.py tools/data/chains/meta/<chain>.json tools/data/chains/csv/<chain>.csv data/chains/<chain>.json
-```

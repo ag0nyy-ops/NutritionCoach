@@ -25,13 +25,11 @@ def pinned_ids(db, bundled_path):
     codes = {gtin.canonical(b) for (b,) in src.execute("SELECT barcode FROM food WHERE kind = ? AND barcode != ''", (BRANDED,))}
     src.close()
     codes.discard("")
-    ids = set()
-    for code in codes:
-        row = db.execute("SELECT id FROM food WHERE barcode = ?", (code,)).fetchone()
-        if not row:
-            a = db.execute("SELECT target FROM alias WHERE barcode = ?", (code,)).fetchone()
-            row = a and db.execute("SELECT id FROM food WHERE barcode = ?", (a[0],)).fetchone()
-        if row: ids.add(row[0])
+    # one pass over each table: a lookup per barcode can't use the partial barcode index with a bound parameter, so it scans
+    by_code = {b: i for i, b in db.execute("SELECT id, barcode FROM food WHERE barcode != ''")}
+    ids = {by_code[c] for c in codes if c in by_code}
+    for b, t in db.execute("SELECT barcode, target FROM alias"):
+        if b in codes and t in by_code: ids.add(by_code[t])
     return ids
 
 def write(full, out, ids):

@@ -70,11 +70,11 @@ def lookup(path, code):
     db = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
     try:
         for k in gtin.keys(code):
-            row = db.execute("SELECT key, name, brand, kcal FROM food WHERE barcode = ?", (k,)).fetchone()
+            row = db.execute("SELECT key, name, brand, kcal FROM food WHERE barcode = ? AND barcode != ''", (k,)).fetchone()
             if row: return row
             a = db.execute("SELECT target FROM alias WHERE barcode = ?", (k,)).fetchone()
             if a:
-                row = db.execute("SELECT key, name, brand, kcal FROM food WHERE barcode = ?", (a[0],)).fetchone()
+                row = db.execute("SELECT key, name, brand, kcal FROM food WHERE barcode = ? AND barcode != ''", (a[0],)).fetchone()
                 if row: return row
         return None
     finally:

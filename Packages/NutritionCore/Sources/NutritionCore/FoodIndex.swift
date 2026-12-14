@@ -393,8 +393,8 @@ public final class LocalFoodIndex: @unchecked Sendable {
         guard !codes.isEmpty else { return nil }
         if !readOnly, let hit = base?.food(barcode: barcode) { return hit }
         for code in codes {
-            var keys = query("SELECT key FROM food WHERE barcode = ? LIMIT 1", [code]) { self.text($0, 0) }
-            if keys.isEmpty { keys = query("SELECT food.key FROM alias JOIN food ON food.barcode = alias.target WHERE alias.barcode = ? LIMIT 1", [code]) { self.text($0, 0) } }
+            var keys = query("SELECT key FROM food WHERE barcode = ? AND barcode != '' LIMIT 1", [code]) { self.text($0, 0) }
+            if keys.isEmpty { keys = query("SELECT food.key FROM alias JOIN food ON food.barcode = alias.target WHERE alias.barcode = ? AND food.barcode != '' LIMIT 1", [code]) { self.text($0, 0) } }
             if keys.isEmpty { keys = query("SELECT key FROM food WHERE barcode != '' AND ltrim(barcode, '0') = ? LIMIT 1", [code]) { self.text($0, 0) } }
             if let hit = keys.first.flatMap(food(key:)) { return hit }
         }

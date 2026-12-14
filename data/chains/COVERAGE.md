@@ -45,7 +45,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Dutch Bros | 909 | 6 | Nutritional Guide PDF: every drink by type and size (12 columns incl. caffeine; protein coffee adds calcium, Myst adds magnesium/vitamin C without units), toppings, espresso shots, food, seasonal pages | https://www.dutchbros.com/website/menu/nutritional-guide.pdf | 2026-12-14 | done |
 | Tim Hortons | 0 | 0 | no | https://www.timhortons.com/allergens | 2026-12-14 | Skipped: the US site has no nutrition guide or explorer (only an allergen PDF); nutrition shows only per item inside a store's online menu |
 | Carl's Jr. | 129 | 5 | dipping sauces only; no per-topping or per-patty data | https://www.carlsjr.com/nutritional_info | 2026-12-14 | Full: every table on the page (updated Dec 4 2026) with serving grams for food, drinks by fl oz; whole items only |
-| Hardee's |  |  |  |  |  | Not started |
+| Hardee's | 119 | 0 | no; whole items only | https://www.hardees.com/nutritional-info | 2026-12-14 | Full: every table on the page (updated Dec 4 2026) with serving grams for food, drinks by fl oz |
 | Del Taco |  |  |  |  |  | Not started |
 | El Pollo Loco |  |  |  |  |  | Not started |
 | Zaxby's |  |  |  |  |  | Not started |

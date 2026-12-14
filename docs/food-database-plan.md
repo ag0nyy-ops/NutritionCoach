@@ -64,6 +64,13 @@ three phases, each its own branch and pull request that builds and passes tests 
 - CUSTOM opens a sheet. The main action is "Scan receipt"; "Input manually" sits at the bottom. Manual opens the builder pre-filled with
   the item's default build.
 
+### Split pieces and leftovers
+
+Items that come cut show as pieces: a Subway footlong as 2 halves, a Jersey Mike's giant as 4, pizza as its slices. Under each piece's
+glyph the builder shows that piece's calories (a 1,180 kcal footlong shows 590 kcal under each half), with macros a tap away. The user
+logs any number of pieces now; the rest go to a leftovers list to log later in one tap ("I'll eat one half now and the other tomorrow").
+The piece count comes from the chain's own cut, and the day-budget generator can offer a saved leftover as an option.
+
 ### Receipt and wrapper-sticker scanning
 
 - VisionKit/Vision OCR on the receipt or the sticker on the wrapper, on device. Detect the chain from the header, then map each line and

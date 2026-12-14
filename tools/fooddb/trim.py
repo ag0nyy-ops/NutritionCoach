@@ -3,8 +3,8 @@
 
 The full database is too big to bundle (about 500 MB), so the app carries the products people scan most and looks the rest up
 online (Open Food Facts, then USDA), caching what it finds. build_grocery.py numbers rows by Open Food Facts scan counts, popular
-first, so this keeps the lowest ids until the file reaches --max-mb. Every branded product the app already bundles in foods.sqlite
-(--bundled) is kept as well, because the app hides the bundle's branded rows once a grocery database is present.
+first, so this keeps the lowest ids until the file reaches --max-mb. Products the app already bundles in foods.sqlite (--bundled)
+are left out, since the app still has them: a trimmed file (meta trimmed=1) doesn't hide the bundle's branded rows.
 
   python3 tools/fooddb/trim.py --db out/grocery.sqlite --bundled App/Resources/foods.sqlite --out out/grocery-app.sqlite \
       [--max-mb 40] [--report out/report-app.json]
@@ -18,8 +18,8 @@ from fooddb import gtin, text, writer
 FOOD_COLS = "key, kind, name, brand, category, barcode, kcal, p, c, f, serving, micros, prior, grp, variant, bundled, format, payload, fetched"
 BRANDED = 4
 
-def pinned_ids(db, bundled_path):
-    """The rows of the full database that stand for the bundle's branded products."""
+def bundled_ids(db, bundled_path):
+    """The rows of the full database that the bundle's branded products already cover."""
     if not bundled_path: return set()
     src = sqlite3.connect(f"file:{bundled_path}?mode=ro", uri=True)
     codes = {gtin.canonical(b) for (b,) in src.execute("SELECT barcode FROM food WHERE kind = ? AND barcode != ''", (BRANDED,))}
@@ -70,20 +70,23 @@ def trim(full_path, out, max_mb, bundled=None, log=print):
     full = sqlite3.connect(f"file:{full_path}?mode=ro", uri=True)
     try:
         ids_by_rank = [i for (i,) in full.execute("SELECT id FROM food ORDER BY id")]
-        pinned = pinned_ids(full, bundled)
+        skip = bundled_ids(full, bundled)
+        ids_by_rank = [i for i in ids_by_rank if i not in skip]
         budget = max_mb * 1e6
         per_row = os.path.getsize(full_path) / max(1, len(ids_by_rank))
         n = min(len(ids_by_rank), max(1, int(budget / per_row)))
         for _ in range(8):   # write, measure, adjust: rows differ in size, so the first guess is only a guess
-            rows, barcodes = write(full, out, pinned | set(ids_by_rank[:n]))
+            rows, barcodes = write(full, out, set(ids_by_rank[:n]))
             size = os.path.getsize(out)
-            log(f"trim: {n} popular + {len(pinned)} bundled -> {rows} rows, {size / 1e6:.1f} MB")
+            log(f"trim: {n} most-scanned -> {rows} rows, {size / 1e6:.1f} MB")
             if size <= budget and (n == len(ids_by_rank) or size > 0.95 * budget): break
-            n = min(len(ids_by_rank), max(1, int(n * budget / size * (0.98 if size > budget else 1.0))))
+            # part of the file doesn't grow with rows (schema, word list), so step by the per-row size, not the ratio
+            per_row = max(1.0, size / max(1, rows))
+            n = min(len(ids_by_rank), max(1, n + int((0.97 * budget - size) / per_row)))
         if size > budget:
-            raise SystemExit(f"trim: could not get under {max_mb} MB (the bundled products alone may be too big)")
-        return {"rows": rows, "barcodes": barcodes, "bundled kept": len(pinned), "popular kept": n,
-                "rows in full": len(ids_by_rank), "size MB": round(size / 1e6, 1)}
+            raise SystemExit(f"trim: could not get under {max_mb} MB")
+        return {"rows": rows, "barcodes": barcodes, "left out (already bundled)": len(skip),
+                "rows in full": len(ids_by_rank) + len(skip), "size MB": round(size / 1e6, 1)}
     finally:
         full.close()
 
@@ -91,7 +94,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--db", required=True, help="the full grocery.sqlite")
     ap.add_argument("--out", required=True)
-    ap.add_argument("--bundled", help="the app's foods.sqlite, whose branded products are always kept")
+    ap.add_argument("--bundled", help="the app's foods.sqlite; its branded products are left out")
     ap.add_argument("--max-mb", type=float, default=40)
     ap.add_argument("--report")
     a = ap.parse_args(argv)

@@ -155,7 +155,7 @@ public final class LocalFoodIndex: @unchecked Sendable {
     /// False for the writable cache; true for a prebuilt file (the bundled foods, the grocery database).
     private let readOnly: Bool
     /// Kinds of the layer below that this layer replaces (the grocery database replaces the bundle's few branded foods).
-    private let hiding: Set<FoodKind>
+    private var hiding: Set<FoodKind>
     private let lock = NSLock()
     private var microNames: [String] = []
     private var vocabulary: [String: Int]?
@@ -181,11 +181,14 @@ public final class LocalFoodIndex: @unchecked Sendable {
     }
 
     /// A prebuilt index: read-only and immutable (no journal, no locks, nothing is ever written beside it). The bundled foods have no
-    /// `base`; the grocery database (tools/fooddb) sits over them and `hiding` the bundle's branded foods, which it has newer copies of.
+    /// `base`; the grocery database (tools/fooddb) sits over them and `hiding` the bundle's branded foods, which it has newer copies of
+    /// (unless it is the trimmed app copy, which leaves those products out instead).
     public init(readOnly path: String, base: LocalFoodIndex? = nil, hiding: Set<FoodKind> = []) throws {
         self.base = base; readOnly = true; self.hiding = hiding
         guard sqlite3_open_v2(URL(fileURLWithPath: path).absoluteString + "?immutable=1", &db, SQLITE_OPEN_READONLY | SQLITE_OPEN_URI | SQLITE_OPEN_FULLMUTEX, nil) == SQLITE_OK,
               (Int(meta("bundle") ?? "") ?? 0) > 0 else { throw IndexError.open }  // opening is lazy: reading the version proves it is the index
+        // the trimmed copy that ships in the app leaves out what the bundle already has, so the bundle's rows stay visible under it
+        if meta("trimmed") == "1" { self.hiding = [] }
         readMeta()
     }
 

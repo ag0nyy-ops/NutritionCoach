@@ -138,7 +138,7 @@ class Build(unittest.TestCase):
         self.assertIsNone(writer.lookup(self.out, "5000000000000"))
 
 class Trim(unittest.TestCase):
-    """The copy that ships in the app: the most-scanned products, plus every branded product the app already bundles."""
+    """The copy that ships in the app: the most-scanned products the app doesn't already bundle."""
     def setUp(self):
         self.folder = tempfile.mkdtemp()
         self.full = build(self.folder)
@@ -153,15 +153,14 @@ class Trim(unittest.TestCase):
         order = [k for (k,) in db.execute("SELECT key FROM food ORDER BY id")]
         self.assertEqual(order[:3], ["usda:1", "off:11111111116", "off:42100005264"])   # USDA's corn flakes keep Open Food Facts' scans
 
-    def test_keeps_popular_and_bundled(self):
+    def test_leaves_out_bundled(self):
         full = sqlite3.connect(self.full)
         out = os.path.join(self.folder, "app.sqlite")
-        pinned = trim.pinned_ids(full, self.bundled)
-        rows, barcodes = trim.write(full, out, pinned | {1})
-        self.assertEqual(rows, 2)
-        self.assertEqual(barcodes, 3)                                       # corn flakes, its bigger box, the cola
+        skip = trim.bundled_ids(full, self.bundled)
+        self.assertEqual([k for (k,) in full.execute(f"SELECT key FROM food WHERE id IN ({','.join(map(str, skip))})")], ["usda:3"])
+        rows, barcodes = trim.write(full, out, {1})
+        self.assertEqual((rows, barcodes), (1, 2))                          # corn flakes and its bigger box
         self.assertEqual(writer.lookup(out, "078742000014")[0], "usda:1")    # the alias came along
-        self.assertEqual(writer.lookup(out, "012345678905")[0], "usda:3")
         self.assertIsNone(writer.lookup(out, "0011111111116"))               # cut, so the app looks it up online
         db = sqlite3.connect(out)
         meta = dict(db.execute("SELECT k, v FROM meta"))
@@ -172,7 +171,7 @@ class Trim(unittest.TestCase):
     def test_budget(self):
         out = os.path.join(self.folder, "app.sqlite")
         r = trim.trim(self.full, out, 10, self.bundled, log=lambda *_: None)
-        self.assertEqual(r["rows"], r["rows in full"])                        # everything fits in 10 MB
+        self.assertEqual((r["rows"], r["left out (already bundled)"], r["rows in full"]), (3, 1, 4))   # all but the bundled cola fits
         self.assertLessEqual(os.path.getsize(out), 10e6)
 
 if __name__ == "__main__":

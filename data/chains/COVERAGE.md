@@ -57,5 +57,5 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Jamba | 172 | 51 | boosts, toppings, liquid bases (8 fl oz), frozen yogurt and sherbet per size, dip cups; smoothies and juices in small/medium/large, bowls regular/large; caffeine in notes | https://assets.ctfassets.net/zqt8tllj2cy0/1LNbgRC8F1wlEdYD2Ns2lR/cdcdd6857f78c53c8550363a2a30c3c2/Jamba_Nutrition_Spreadsheet_-_Oct_2026.pdf | 2026-12-14 | Done |
 | White Castle | 193 | 16 | sauces and condiments per tub or packet; sliders with weight in grams (before cooking), sides and drinks by size, regional versions as separate rows | https://www.whitecastle.com/about-us/restaurant-menu-nutrition-information | 2026-12-14 | Done |
 | Steak 'n Shake |  |  |  |  |  | Not started |
-| Freddy's Frozen Custard & Steakburgers |  |  |  |  |  | Not started |
+| Freddy's Frozen Custard & Steakburgers | 252 | 55 | custard toppings, cheeses, bacon, sauces and condiments per portion (sauce cups sized), plus the lettuce-wrap change; burgers by patty count, custard by size; no serving weights on the site | https://www.freddys.com/nutrition-and-allergens | 2026-12-14 | Done |
 | Portillo's |  |  |  |  |  | Not started |

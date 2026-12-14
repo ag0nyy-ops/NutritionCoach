@@ -92,6 +92,79 @@ three phases, each its own branch and pull request that builds and passes tests 
   is read when it changes).
 - Original design. Not a copy of any other tracker's UI.
 
+## Next build: weigh-ins, generated meals and nudges
+
+These come after the database work above. Weigh-in mode goes first.
+
+### 1. Weigh-in mode (first)
+
+For a sport with weigh-ins (wrestling first): the user sets a weigh-in date and a target weight, and the app plans the days back from it.
+
+- **Weight in:** reads body mass from HealthKit (`HKQuantityType(.bodyMass)`), the same trend weight the coach already uses. A manual
+  entry in the app still works when there's no scale data.
+- **The plan:** the needed loss is spread over the days left, then held inside the app's existing plan limits from `Strategy`:
+  at most 1.5% of body weight per week, and never under the coach floor, max(1,200, 0.75 × BMR). The daily target comes from the same
+  `TargetWriter` path as every other target, so nothing new can go under the floor.
+- **When it can't be done safely:** the app says so plainly ("you can't reach 145 by Jan 10 inside safe limits") and shows the closest
+  safe weight by that date, with the plan for that weight. It never stretches the limits to make the date.
+- **What it never does:** no dehydration, sauna, spitting, water-cut or "make weight the last day" advice, no diuretics or laxatives,
+  and no target under the floor. If the user asks for any of that, the app doesn't give it.
+- **Screens (SwiftUI, HealthDesign style):** a Weigh-in card on Today with days left, today's target and where the trend is against
+  the plan line; a setup sheet (date picker, target weight, current weight from Health); and a chart of the trend against the plan,
+  with the closest safe weight marked when the target is out of reach.
+- **Re-planning:** the plan is redone each morning from the latest trend weight, so a good or bad week moves the daily target, never
+  the limits. After the weigh-in date the mode ends and asks what's next (hold weight, next weigh-in, or back to the normal goal).
+- **Tests:** a reachable target lands on the date; an unreachable one is capped at 1.5%/week and reports the closest safe weight; no day
+  goes under the floor for any start weight, date or BMR.
+
+### 2. "Generate a ___" under every Add button
+
+"Generate a breakfast / lunch / dinner / snack" fills a meal that fits what's left of the day.
+
+- **A day budget, not one meal at a time.** Before an earlier meal is generated, each later meal's share is held back: breakfast leaves
+  room for lunch and dinner, lunch leaves room for dinner. The split comes from the user's own logged history (their usual share per
+  meal); with no history it uses a default split.
+- **No meal dumps.** Any single meal is capped (default about 40% of the day's calories, tunable), so dinner never has to take a
+  leftover 1,000 kcal. If the day is already off, the remaining meals share the difference instead of one meal taking it all.
+- **Later meals re-plan** from what was actually eaten, not from the old plan.
+- **Real numbers:** the on-device model only picks foods; a solver adjusts the portions until calories and macros fit, using database
+  numbers. The model never puts a number in the log. Everything stays inside the plan limits and the floor.
+- **The user's own food:** picks come from what they actually log and buy first, so the result looks like their week.
+- **Eating out:** "generate from Chipotle" builds the order in that chain's CUSTOM builder (see below).
+- **One tap to log it**, or swap one item and let the solver re-fit the rest.
+
+### 3. "Generate for me" inside every chain CUSTOM builder
+
+The same generator, limited to that chain's menu items and modifiers. It fills the builder (the bowl, the sub, the burger) with a build
+that fits the day budget above, which the user can then change layer by layer before logging.
+
+### 4. Saved orders ("my usual")
+
+Any custom build or logged meal can be saved as a usual, with its mods and amounts. Usuals show at the top of that chain's search and in
+"Add", and log in one tap. Changing a usual's mods updates it or saves a new one, the user's choice.
+
+### 5. "At a chain" nudge (opt-in, off by default)
+
+- Off until the user turns it on in Settings, which shows a clear explainer first: what it does, that it only works near chains on the
+  list, and that nothing about where they are leaves the phone.
+- Location permission is asked only after they opt in. It uses Core Location region monitoring (`CLMonitor` on iOS 17 and later) for
+  nearby chain locations only, kept under the system's region limit by watching the closest ones. All on-device; no location is stored
+  or uploaded.
+- On arrival a local notification opens that chain's CUSTOM builder, or logs their saved usual there in one tap.
+- With location off it falls back to a time-based "log lunch?" nudge with saved orders on top.
+- Turning it off stops all monitoring at once.
+
+### 6. Cleaner swaps
+
+When a scan or search flags ingredients (the ingredient explainer in phase 2), the app suggests a similar product without the flagged
+ingredients from the same category, with the reason in plain words and the source of the concern. It only suggests; it never swaps a
+log entry on its own.
+
+### 7. New menu item alerts
+
+The weekly menu watch (chain data above) notes new items at the chains a user eats at. New items show in that chain's search with a
+"new" mark, and, if the user wants it, a quiet note in the weekly check-in. No push notification by default.
+
 ## Not doing
 
 - Scraping commercial trackers' databases.

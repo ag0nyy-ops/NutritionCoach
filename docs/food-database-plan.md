@@ -64,6 +64,21 @@ three phases, each its own branch and pull request that builds and passes tests 
 - CUSTOM opens a sheet. The main action is "Scan receipt"; "Input manually" sits at the bottom. Manual opens the builder pre-filled with
   the item's default build.
 
+### "Fit it" suggestions
+
+When a custom build would push the day over budget, the builder suggests the smallest low-regret change that brings it back in: remove
+an item, go light on it, or downsize a double. It shows as one tap with the result, like "drop the queso: −120 kcal, fits".
+
+- **Score each item by what it saves against what it costs, not by macro category.** Every removable item or amount is a candidate.
+- **Protein has a target and a soft ceiling** (default about 120% of the target, tunable in Settings: a 150 g goal is fine up to about
+  180 g). Under the ceiling, protein is the last thing cut. Past it, the extra protein counts as wasted (230 g on a 150 g goal) and the
+  item supplying it becomes a top candidate, so a double meat that overshoots gets "drop the extra chicken" first.
+- **A fatty protein item can still be the right cut.** When the build is over on fat or calories and the main contributor is something
+  like a burger patty with about as much fat as protein, dropping it can be the cleanest fix even though it loses a lot of protein, as long
+  as the day stays near the protein target. The trade is shown plainly, like "drop one patty: fat and protein both go down, fits".
+- The same rules drive the generator's portion solver.
+- The builder mockups will show the suggestion under the total.
+
 ### Split pieces and leftovers
 
 Items that come cut show as pieces: a Subway footlong as 2 halves, a Jersey Mike's giant as 4, pizza as its slices. Under each piece's

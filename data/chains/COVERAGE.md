@@ -36,7 +36,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Whataburger | 210 | 33 | add-ons (avocado, egg, bacon per slice, cheeses per slice, jalapeños, chiles, mushrooms), condiments and sauces per portion cup; guide dated Mar 29, 2021 | https://wbimageserver.whataburger.com/Nutrition.pdf (linked from whataburger.com) | 2026-12-14 | done |
 | In-N-Out Burger | 69 | 43 | burger ingredients (bun, patty, seasoning, cheese, spread, lettuce, tomato, onion; light/regular/extra) with grams, extras, add-ons and packets; Protein Style and mustard-ketchup versions | https://www.in-n-out.com/customapi/nutrition-data (loaded by in-n-out.com/menu/nutrition-calculator) | 2026-12-14 | done |
 | Shake Shack | 274 | 39 | buns, patty, veggie patty, cheese, toppings and bacon listed separately; breakfast extras, sauces, shake toppings; burgers by patty count | https://shakeshack.widen.net/view/pdf/f0ckdbaukl (linked from shakeshack.com/nutritionandallergeninfo; revised 11.23.26) | 2026-12-14 | done |
-| Jimmy John's |  |  |  |  |  | Not started |
+| Jimmy John's | 172 | 53 | every bread, meat, cheese and topping as its own ingredient (per 100 g) with regular portion grams for 8-inch, 16-inch Giant and Little John; sandwiches list default grams and the calculator's option groups (EZ/REG/XTRA) | https://restaurant.nutritionix.com/jimmy-johns/landing (linked from jimmyjohns.com as Nutrition & Allergen Guide; calculator data 2026-11-23, 8 newer preview rows from its 12/11/2026 table) | 2026-12-14 | done |
 | Firehouse Subs |  |  |  |  |  | Not started |
 | Potbelly |  |  |  |  |  | Not started |
 | Noodles & Company |  |  |  |  |  | Not started |

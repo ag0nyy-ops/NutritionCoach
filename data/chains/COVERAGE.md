@@ -22,7 +22,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Arby's | 181 | 39 | yes, sandwich add-on toppings with portions, side sizes and counts, sauce cups | https://www.arbys.com/nutrition | 2026-12-14 | Full: whole Nov 2026 guide (PDF linked from that page); grams for food, drinks by size word only |
 | Sonic Drive-In | 426 | 155 | yes, drink add-ins per cup size, burger toppings and dipping sauces | https://www.sonicdrivein.com/nutrition-allergen/ | 2026-12-14 | Full: whole November 2026 nutrition guide PDF (linked from that page), all 27 sections; no grams or fl oz per cup size published |
 | Dairy Queen | 270 | 56 | yes, Blizzard mix-ins and toppings per size group, malt adds, smoothie boosts, dips and breakfast cheeses | https://www.dairyqueen.com/en-us/nutrition/food-treats/ | 2026-12-14 | Full: every food and treat table on that page (current as of Aug 26 2024, Grill & Chill/Brazier) plus the breakfast page (Sept 2020); no grams per serving except smoothie boosts |
-| Jack in the Box |  |  |  |  |  | Not started |
+| Jack in the Box | 145 | 33 | yes, cheeses, dip cups, sandwich sauces in oz, condiment packets, salad dressings and toppings | https://cdn.sanity.io/files/j2jr32rk/content-production/5cbdb27f7f3cd5978732e01d566d4e11e064f0e4.pdf (linked from jackinthebox.com) | 2026-12-14 | Full: the whole 2026 nutrition PDF (effective Nov 2026) with serving grams and potassium; 4 rows with no printed name skipped, a few blank cells left empty |
 | Panda Express |  |  |  |  |  | Not started |
 | Qdoba |  |  |  |  |  | Not started |
 | Moe's Southwest Grill |  |  |  |  |  | Not started |

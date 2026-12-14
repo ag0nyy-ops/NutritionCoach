@@ -132,6 +132,16 @@ For a sport with weigh-ins (wrestling first): the user sets a weigh-in date and 
 - **The user's own food:** picks come from what they actually log and buy first, so the result looks like their week.
 - **Eating out:** "generate from Chipotle" builds the order in that chain's CUSTOM builder (see below).
 - **One tap to log it**, or swap one item and let the solver re-fit the rest.
+- **A few options side by side,** one per effort level, all fitting the same day budget:
+  - **A lot of steps:** a real cooked recipe.
+  - **A few steps:** simple assembly or a quick cook.
+  - **Instant:** no cooking, grab-and-go items and packaged foods the user actually buys.
+  - **Fast food:** a chain order or CUSTOM build that fits.
+  The user picks one, then logs it or swaps an item.
+- **Calories and protein are the firm targets; carbs and fat trade against each other by calories** (1 g carb is about 4 kcal,
+  1 g fat about 9 kcal), within sane bounds: a fat floor always stays, and carbs never go to zero on training days. So when little
+  of the carb budget is used, the solver can spend it on a fattier, higher-protein pick (at McDonald's, the higher-protein item
+  even if it's fattier). Whenever an option trades, it says so in one plain line, like "uses your leftover carbs as fat, same calories".
 
 ### 3. "Generate for me" inside every chain CUSTOM builder
 

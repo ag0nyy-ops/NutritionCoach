@@ -29,7 +29,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Wingstop | 54 | 43 | yes, per piece for classic wings, boneless wings and tenders in all 13 flavors, plus dip cups | https://s3.amazonaws.com/wingstop.com/assets/static/WSR18-0009-Corporate-NutritionalGuide-JumboWings-HR_OFFICAL.pdf | 2026-12-14 | Full: whole Nutritional Guide (April 2025 edition, linked from wingstop.com/nutrition); drinks lack protein/fiber/cholesterol |
 | Buffalo Wild Wings | 217 | 498 | yes, sauce and dry rub for every wing count and type, plus dips, burger and sandwich add-ons and Regular / Large side toppings | https://assets.ctfassets.net/6dxmiqksdkqb/2aJ36QwuCuSjtPCDZwKLsu/c4215ff23ff51fb345689798b30fc698/BWW_Nutrition_Guide__11-10-2026_-_02-23-2027_.pdf | 2026-12-14 | Full: whole Nutrition Guide valid 11-10-2026 to 02-23-2027 (linked from buffalowildwings.com/nutrition); no weights; range rows and the scrambled 3 / 5 count dipper sauce tables left out |
 | Domino's | 99 | 627 | crust, sauce, cheese (light/regular/extra, cheese-only vs with toppings) and every topping per slice for all 13 size and crust combos; breakfast pizza and hoagie builds; weights in g | https://cache.dominos.com/olo/6_168_0/assets/build/market/US/_en/pdf/DominosNutritionGuide.pdf | 2026-12-14 | Done (full US guide, Nov 2025) |
-| Pizza Hut |  |  |  |  |  | Not started |
+| Pizza Hut | 613 | 574 | crust, sauce, cheese, each topping and drizzles per slice by size and crust; dressings, dips, wing sauces | https://www.nutritionix.com/pizza-hut/menu/premium (linked from pizzahut.com/c/content/nutrition) | 2026-12-14 | done |
 | Papa John's |  |  |  |  |  | Not started |
 | Little Caesars |  |  |  |  |  | Not started |
 | Culver's |  |  |  |  |  | Not started |

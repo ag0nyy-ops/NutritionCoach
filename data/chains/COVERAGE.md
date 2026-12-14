@@ -1,0 +1,67 @@
+# Chain nutrition coverage
+
+Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Empty fields mean the chain didn't publish the value; nothing is estimated.
+
+| chain | items | components | has per-component data | source | date | status |
+|---|---|---|---|---|---|---|
+| Chipotle | 0 | 74 | yes | https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf | 2026-12-14 | Full. Every ingredient with portion size; build-your-own category structure included. |
+| McDonald's | 41 | 15 | yes | https://www.mcdonalds.com/us/en-us/about-our-food/nutrition-calculator.html | 2026-12-14 | Partial. Core items plus 15 ingredients from the calculator; 'No <ingredient>' wording confirmed. |
+| Subway | 26 | 63 | yes | https://www.subway.com/en-us/menunutrition/nutrition | 2026-12-14 | Partial. Every bread, protein, cheese, veggie and sauce (PDF pages 3-4); assembled sandwiches on PDF pages 1-2 not copied yet. |
+| Taco Bell | 73 | 22 | calories only | https://www.tacobell.com/nutrition/info | 2026-12-14 | Partial. Core menu with full panels; add-ons are calories only; 'Fresco' confirmed. Cafe, value, breakfast, Cantina and drinks sections not copied. |
+| Chick-fil-A | 88 | 41 | yes | https://www.chick-fil-a.com/nutrition-allergens | 2026-12-14 | Full menu (default sizes) plus buns, filets, cheeses, toppings, sauces and dressings. |
+| Wendy's | 43 | 0 | no | https://order.wendys.com/us/en/national/menu/ | 2026-12-14 | Partial. 4 categories, calories only except Dave's Single; the US site has no per-ingredient data. |
+| Burger King | 0 | 0 | unknown | https://www.bk.com/nutrition-explorer | 2026-12-14 | Blocked for now. The nutrition page opens behind a cookie banner that says continuing means agreeing to BK's terms, so it waits on Jay's ok before anything on that page is clicked. The only PDFs found are from 2022 on test hosts. |
+| Starbucks | 5 | 0 | no | https://www.starbucks.com/menu/product/407/hot/nutrition | 2026-12-14 | Sample of 5 products; nutrition is one page per product and size; no per-pump or per-milk data found. |
+| Dunkin' |  |  |  |  |  | Not started |
+| Panera Bread |  |  |  |  |  | Not started |
+| Jersey Mike's |  |  |  |  |  | Not started |
+| Five Guys |  |  |  |  |  | Not started |
+| Raising Cane's |  |  |  |  |  | Not started |
+| Popeyes |  |  |  |  |  | Not started |
+| KFC |  |  |  |  |  | Not started |
+| Arby's |  |  |  |  |  | Not started |
+| Sonic Drive-In |  |  |  |  |  | Not started |
+| Dairy Queen |  |  |  |  |  | Not started |
+| Jack in the Box |  |  |  |  |  | Not started |
+| Panda Express |  |  |  |  |  | Not started |
+| Qdoba |  |  |  |  |  | Not started |
+| Moe's Southwest Grill |  |  |  |  |  | Not started |
+| Wingstop |  |  |  |  |  | Not started |
+| Buffalo Wild Wings |  |  |  |  |  | Not started |
+| Domino's |  |  |  |  |  | Not started |
+| Pizza Hut |  |  |  |  |  | Not started |
+| Papa John's |  |  |  |  |  | Not started |
+| Little Caesars |  |  |  |  |  | Not started |
+| Culver's |  |  |  |  |  | Not started |
+| Whataburger |  |  |  |  |  | Not started |
+| In-N-Out Burger |  |  |  |  |  | Not started |
+| Shake Shack |  |  |  |  |  | Not started |
+| Jimmy John's |  |  |  |  |  | Not started |
+| Firehouse Subs |  |  |  |  |  | Not started |
+| Potbelly |  |  |  |  |  | Not started |
+| Noodles & Company |  |  |  |  |  | Not started |
+| Sweetgreen |  |  |  |  |  | Not started |
+| CAVA |  |  |  |  |  | Not started |
+| Dutch Bros |  |  |  |  |  | Not started |
+| Tim Hortons |  |  |  |  |  | Not started |
+| Carl's Jr. |  |  |  |  |  | Not started |
+| Hardee's |  |  |  |  |  | Not started |
+| Del Taco |  |  |  |  |  | Not started |
+| El Pollo Loco |  |  |  |  |  | Not started |
+| Zaxby's |  |  |  |  |  | Not started |
+| Bojangles |  |  |  |  |  | Not started |
+| Church's Texas Chicken |  |  |  |  |  | Not started |
+| Krispy Kreme |  |  |  |  |  | Not started |
+| Smoothie King |  |  |  |  |  | Not started |
+| Tropical Smoothie Cafe |  |  |  |  |  | Not started |
+| Jamba |  |  |  |  |  | Not started |
+| White Castle |  |  |  |  |  | Not started |
+| Steak 'n Shake |  |  |  |  |  | Not started |
+| Freddy's Frozen Custard & Steakburgers |  |  |  |  |  | Not started |
+| Portillo's |  |  |  |  |  | Not started |
+
+Each JSON is built from `tools/data/chains/csv/<chain>.csv` and `tools/data/chains/meta/<chain>.json`:
+
+```
+python3 tools/data/chains/build.py tools/data/chains/meta/<chain>.json tools/data/chains/csv/<chain>.csv data/chains/<chain>.json
+```

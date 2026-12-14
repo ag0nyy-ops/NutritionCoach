@@ -1,0 +1,17 @@
+{
+ "chain": "Wendy's",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://order.wendys.com/us/en/national/menu/", "what": "Official US ordering site, national menu category pages", "used_for": "calories for every row"},
+  {"url": "https://order.wendys.com/us/en/national/menu/hamburgers", "what": "Dave's Single item page", "used_for": "full nutrition panel for Dave's Single"}
+ ],
+ "extraction_note": "PARTIAL. The US site shows calories on each category page and the full panel only on each item page. Only Dave's Single has the full panel here; every other row is calories only, with the other fields left empty. Categories copied: Hamburgers, Chicken Nuggets & More, Fries & Sides, Fresh-Made Salads. Not yet copied: Tenders, Frosty, Beverages, Coffee, Bakery, Kids' Meal and breakfast. The wendys.com nutrition PDFs that search turns up are UK/EU, so they were not used. Wendy's machine-readable menu feed could not be opened from here.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [],
+  "note": "Wendy's US site does not publish per-ingredient nutrition, so a 'no mayo' or 'add bacon' change can't be logged from official data yet."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt or sticker glossary found."},
+ "default_kind": "item"
+}

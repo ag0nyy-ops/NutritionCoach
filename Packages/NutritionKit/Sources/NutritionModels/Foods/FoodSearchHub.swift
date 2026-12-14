@@ -14,7 +14,7 @@ public struct USDASource: FoodSearchSource {
     }
 }
 
-/// Open Food Facts over the network. Results are cached per user on this device, never bundled (ODbL).
+/// Open Food Facts over the network, for products the grocery database doesn't have. Results are cached per user on this device.
 public struct OpenFoodFactsSource: FoodSearchSource {
     public let id = FoodSourceID.openFoodFacts
     public let isRemote = true
@@ -42,15 +42,23 @@ public final class FoodSearchHub: Sendable {
     /// The opened index, once it is open, for the few places that need one answer without waiting (a food's other servings).
     private let opened = OSAllocatedUnfairLock<LocalFoodIndex?>(initialState: nil)
 
-    /// Opens both index files off the main thread. Nothing is built at launch: the bundled foods arrive already indexed (`foods.sqlite`
+    /// Opens the index files off the main thread. Nothing is built at launch: the bundled foods arrive already indexed (`foods.sqlite`
     /// in the app, made by `test_buildBundledIndex`), so the first search has the whole index. `folder` nil = Application Support.
-    public init(bundled: URL? = Bundle.main.url(forResource: "foods", withExtension: "sqlite"), folder: URL? = nil) {
+    /// The grocery database (`grocery.sqlite`, every packaged product with a barcode, built by tools/fooddb) is optional: from the app
+    /// bundle when the build included it, else from `folder` when it was downloaded there. It sits over the bundled foods and replaces
+    /// their few hundred brands; without it the app works as before.
+    public init(bundled: URL? = Bundle.main.url(forResource: "foods", withExtension: "sqlite"),
+                grocery: URL? = Bundle.main.url(forResource: "grocery", withExtension: "sqlite"), folder: URL? = nil) {
         let opened = self.opened
         engineTask = Task.detached(priority: .userInitiated) {
             let started = Date()
-            let base = bundled.flatMap { try? LocalFoodIndex(readOnly: $0.path) }
             let folder = folder ?? URL.applicationSupportDirectory
             try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+            let bundledIndex = bundled.flatMap { try? LocalFoodIndex(readOnly: $0.path) }
+            let downloaded = folder.appending(path: "grocery.sqlite")
+            let groceryFile = grocery ?? (FileManager.default.fileExists(atPath: downloaded.path) ? downloaded : nil)
+            let groceryIndex = groceryFile.flatMap { try? LocalFoodIndex(readOnly: $0.path, base: bundledIndex, hiding: [.branded]) }
+            let base = groceryIndex ?? bundledIndex
             let index = (try? LocalFoodIndex(path: folder.appending(path: "foodcache.sqlite").path, base: base)) ?? base
             // Older builds used one file that held the bundled foods (indexed at first launch, about 50 MB) and the cache. Keep its cached foods, drop the file.
             let old = folder.appending(path: "foodindex.sqlite")
@@ -60,7 +68,7 @@ public final class FoodSearchHub: Sendable {
             }
             let engine = FoodSearchEngine(index: index)
             opened.withLock { $0 = index }
-            print("food index: \(index?.count ?? 0) foods ready in \(Int(Date().timeIntervalSince(started) * 1000)) ms\(base == nil ? " (no prebuilt index in this bundle)" : ""); USDA key: \(SharedStore.usdaKeySource)")
+            print("food index: \(index?.count ?? 0) foods ready in \(Int(Date().timeIntervalSince(started) * 1000)) ms\(bundledIndex == nil ? " (no prebuilt index in this bundle)" : "")\(groceryIndex == nil ? ", no grocery database" : ", grocery database \(groceryIndex?.groceryVersion ?? 0)"); USDA key: \(SharedStore.usdaKeySource)")
             return engine
         }
     }
@@ -71,7 +79,7 @@ public final class FoodSearchHub: Sendable {
     /// "1 cup" and "1 Grand Mac" were gone once a food was logged). Looked up by the food's source id; empty when it is not in the index.
     public func alternateServings(for c: FoodCandidate) -> [Serving] {
         guard let id = c.externalID, !id.isEmpty, let index = opened.withLock({ $0 }) else { return [] }
-        for key in ["\(c.source.rawValue):\(id)", "usda:\(id)", "menustat:\(id)"] {
+        for key in ["\(c.source.rawValue):\(id)", "usda:\(id)", "menustat:\(id)", "off:\(id)"] {
             if let hit = index.food(key: key) { return hit.servings + [hit.serving] }
         }
         return []

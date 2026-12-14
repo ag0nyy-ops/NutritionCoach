@@ -111,6 +111,9 @@ python3 tools/data/build_foods.py <downloads folder> [--menustat <menustat.csv>]
 (cd Packages/NutritionCore && BUILD_INDEX=1 swift test --filter test_buildBundledIndex)
 ```
 
+Packaged groceries and barcodes come from a second, larger database, `grocery.sqlite` (USDA Branded Foods plus Open Food Facts), built by
+`tools/fooddb/build_grocery.py`. See [tools/fooddb/README.md](tools/fooddb/README.md). It is searched offline first, before any network lookup.
+
 ## Third-party data
 
 The bundled food database is built from data that is not covered by [LICENSE](LICENSE):
@@ -118,7 +121,9 @@ The bundled food database is built from data that is not covered by [LICENSE](LI
 - USDA FoodData Central (public domain, CC0 1.0)
 - MenuStat, NYC Department of Health and Mental Hygiene, via NYC Open Data
 
-Online lookups (Open Food Facts) are fetched at runtime and never bundled.
+- Open Food Facts (https://openfoodfacts.org), in the grocery database `grocery.sqlite` and in online lookups. The database is
+  available under the Open Database License (ODbL 1.0) and its contents under the Database Contents License (DbCL 1.0). The grocery
+  database is a derivative database under ODbL; `tools/fooddb` rebuilds it from the public sources.
 
 ## License
 

@@ -1,0 +1,6174 @@
+{
+ "chain": "Shake Shack",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://shakeshack.widen.net/view/pdf/f0ckdbaukl",
+   "what": "Shake Shack's 'Nutrition & Allergen Information' PDF (file '_Master Nut & Allergen 1.6.26.pdf', footer 'Revised 11.23.26'), hosted on Shake Shack's own asset library.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://shakeshack.com/nutritionandallergeninfo",
+   "what": "The 'Nutrition & Allergen Info' link in shakeshack.com's footer, which redirects to the PDF above.",
+   "used_for": "source link"
+  }
+ ],
+ "extraction_note": "All 16 pages were read from the PDF's text layer and every table row was copied as printed (313 rows); allergen statements were left out. Combo meals, featured lemonades and liquor shots print ranges, which are kept as ranges. The two Meomi wines print 'glass/bottle' pairs and were split into two rows. The regional beer table gives calories only, as a range across breweries. The PDF gives no grams per serving, so serving_g is empty; burger rows carry the patty count, and the guide says each patty is about 4 oz before cooking. Items marked * are not available at all Shacks. The Coffee Shake's caffeine (211.1 mg) is the only caffeine value printed.",
+ "ordering_model": {
+  "type": "fixed_menu_with_add_ons",
+  "component_sections": [
+   "Burger Components",
+   "Breakfast Extras",
+   "Sauces"
+  ],
+  "note": "Burgers come single, double or triple; the guide also lists each bun, patty, cheese, topping and bacon on its own, so a changed burger can be built from parts. Lettuce wrap and gluten-free bun versions are listed whole under Lifestyle Offerings. Sauces, shake toppings and 'Add' items (grilled onions, cheese sauce, LTO add-ons) are components."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Burgers",
+   "name": "Big Shack",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 56,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1.5,
+    "chol_mg": 195,
+    "sodium_mg": 2860,
+    "carb_g": 42,
+    "fiber_g": 4,
+    "sugar_g": 9,
+    "protein_g": 56,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "ShackBurger(R)",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 30,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 105,
+    "sodium_mg": 1250,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 29,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "ShackBurger(R)",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 48,
+    "sat_fat_g": 20,
+    "trans_fat_g": 2,
+    "chol_mg": 185,
+    "sodium_mg": 2280,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 51,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "ShackBurger(R)",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 1020,
+    "fat_g": 67,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2.5,
+    "chol_mg": 265,
+    "sodium_mg": 3310,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 74,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Hamburger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 75,
+    "sodium_mg": 850,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 25,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Hamburger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 30,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1.5,
+    "chol_mg": 140,
+    "sodium_mg": 1540,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 44,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Hamburger",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 43,
+    "sat_fat_g": 17,
+    "trans_fat_g": 2,
+    "chol_mg": 205,
+    "sodium_mg": 2220,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 63,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Cheeseburger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 24,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1,
+    "chol_mg": 95,
+    "sodium_mg": 1200,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 29,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Cheeseburger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 42,
+    "sat_fat_g": 20,
+    "trans_fat_g": 2,
+    "chol_mg": 175,
+    "sodium_mg": 2220,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 51,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Cheeseburger",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 60,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2.5,
+    "chol_mg": 255,
+    "sodium_mg": 3250,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 73,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "SmokeShack^TM",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 38,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 1880,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 36,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "SmokeShack^TM",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 860,
+    "fat_g": 56,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1.5,
+    "chol_mg": 205,
+    "sodium_mg": 2910,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 58,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "SmokeShack^TM",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 1120,
+    "fat_g": 74,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2.5,
+    "chol_mg": 285,
+    "sodium_mg": 3930,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 80,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Bacon Cheeseburger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 32,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 1350,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 35,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Bacon Cheeseburger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 50,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1.5,
+    "chol_mg": 195,
+    "sodium_mg": 2380,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 58,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Bacon Cheeseburger",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 1050,
+    "fat_g": 68,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2.5,
+    "chol_mg": 275,
+    "sodium_mg": 3410,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 80,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Avocado Bacon Burger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 45,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 1410,
+    "carb_g": 30,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 37,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Avocado Bacon Burger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 920,
+    "fat_g": 63,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1.5,
+    "chol_mg": 200,
+    "sodium_mg": 2440,
+    "carb_g": 31,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 59,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Avocado Bacon Burger",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 1180,
+    "fat_g": 81,
+    "sat_fat_g": 32,
+    "trans_fat_g": 2.5,
+    "chol_mg": 285,
+    "sodium_mg": 2840,
+    "carb_g": 31,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 81,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "'Shroom Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 27,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 45,
+    "sodium_mg": 670,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 18,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Shack Stack(R)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 770,
+    "fat_g": 45,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1.5,
+    "chol_mg": 125,
+    "sodium_mg": 1700,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 40,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Veggie Shack",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 31,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1630,
+    "carb_g": 53,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 20,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Veggie Shack",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 910,
+    "fat_g": 41,
+    "sat_fat_g": 27,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 2730,
+    "carb_g": 73,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 31,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Grilled Cheese",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 18,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 45,
+    "sodium_mg": 850,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 14,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "BLT",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 34,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 610,
+    "carb_g": 28,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 20,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Burger Components",
+   "name": "Potato Roll",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 170,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 7,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Gluten Free Bun",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 3.0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 3,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Lettuce Wrap",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Burger Patty",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 12,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0.5,
+    "chol_mg": 65,
+    "sodium_mg": 690,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 19,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches",
+   "note": "about 4 oz before cooking, per the guide"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Veggie Patty (soy)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 760,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 8,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "American Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 6,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 340,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Avocado",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Lettuce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Tomato",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Pickle",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Onion",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Bacon",
+   "kind": "component",
+   "serving": "2 slices",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Cherry Peppers",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 470,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Pickled Jalapenos",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches",
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Burger Components",
+   "name": "Crispy Onions",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "burgers and sandwiches"
+  },
+  {
+   "section": "Chicken",
+   "name": "Chicken Shack^TM",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 31,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1170,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 33,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Chicken Bites",
+   "kind": "item",
+   "serving": "6 pieces",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 18,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 980,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 18,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Chicken Bites",
+   "kind": "item",
+   "serving": "10 pieces",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 30,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1640,
+    "carb_g": 47,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 31,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Chicken Bites",
+   "kind": "item",
+   "serving": "1 serving of a catering box (12 servings)",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 22,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1170,
+    "carb_g": 34,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 22,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Avocado Bacon Chicken",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 41,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 1350,
+    "carb_g": 35,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 40,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Buttermilk Chicken Breast",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 16,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 650,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 26,
+    "caffeine_mg": null
+   },
+   "used_in": "chicken sandwiches"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Egg and Cheese Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 19,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 850,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 17,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Egg and Cheese Sandwich (Dbl Egg)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 25,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 400,
+    "sodium_mg": 1190,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 23,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Bacon Egg and Cheese Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 26,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 230,
+    "sodium_mg": 1010,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 23,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Bacon Egg and Cheese Sandwich (Dbl Egg)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 33,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 415,
+    "sodium_mg": 1350,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 29,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Sausage Breakfast Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 32,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 1220,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 30,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Sausage Breakfast Sandwich (Dbl Egg)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 39,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 445,
+    "sodium_mg": 1310,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 36,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Wake up Shack",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 47,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 255,
+    "sodium_mg": 1420,
+    "carb_g": 38,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 24,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Wake up Shack (Dbl Egg)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 53,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 440,
+    "sodium_mg": 1760,
+    "carb_g": 38,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 31,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Egg White Light",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 440,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 15,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Egg White Light (Dbl Egg)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 500,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 19,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Hashbrowns with Sauce",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 740,
+    "fat_g": 54,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 990,
+    "carb_g": 58,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 6,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Crossiant",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 26,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 480,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 7,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Chocolate Crossiant",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 24,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 390,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 6,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Blueberry Cheese Danish",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 19,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 260,
+    "carb_g": 37,
+    "fiber_g": 1,
+    "sugar_g": 12,
+    "protein_g": 6,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Monkey Bread",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 18,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 280,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 21,
+    "protein_g": 6,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast Extras",
+   "name": "Egg",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 340,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6,
+    "caffeine_mg": null
+   },
+   "used_in": "breakfast sandwiches",
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast Extras",
+   "name": "Egg White",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 360,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 7,
+    "caffeine_mg": null
+   },
+   "used_in": "breakfast sandwiches",
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast Extras",
+   "name": "Hashbrowns",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "breakfast sandwiches",
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Breakfast Extras",
+   "name": "Sausage Patty",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 610,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 13,
+    "caffeine_mg": null
+   },
+   "used_in": "breakfast sandwiches",
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Flat-Top Dogs",
+   "name": "Hot Dog",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 800,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 16,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Flat-Top Dogs",
+   "name": "Shack-Cago Dog",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1490,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 17,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Flat-Top Dogs",
+   "name": "Garden Dog",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 1060,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 8,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Flat-Top Dogs",
+   "name": "Cheese Dog",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 31,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 910,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 19,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Flat-Top Dogs",
+   "name": "Bacon Cheese Dog",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 38,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1070,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 25,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Flat-Top Dogs",
+   "name": "Crispy Onion Cheese Dog",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 39,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 1010,
+    "carb_g": 32,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 20,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Fries & Sides",
+   "name": "Regular Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 22,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 740,
+    "carb_g": 63,
+    "fiber_g": 7,
+    "sugar_g": 1,
+    "protein_g": 6,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Fries & Sides",
+   "name": "Cheese Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 710,
+    "fat_g": 44,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1020,
+    "carb_g": 64,
+    "fiber_g": 7,
+    "sugar_g": 1,
+    "protein_g": 12,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Fries & Sides",
+   "name": "Bacon Cheese Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 850,
+    "fat_g": 55,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0.5,
+    "chol_mg": 125,
+    "sodium_mg": 1260,
+    "carb_g": 65,
+    "fiber_g": 6,
+    "sugar_g": 1,
+    "protein_g": 21,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Fries & Sides",
+   "name": "Double Down Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1920,
+    "fat_g": 120,
+    "sat_fat_g": 51,
+    "trans_fat_g": 1,
+    "chol_mg": 265,
+    "sodium_mg": 3700,
+    "carb_g": 164,
+    "fiber_g": 16,
+    "sugar_g": 6,
+    "protein_g": 39,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Fries & Sides",
+   "name": "Beer Battered Onion Rings",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 33,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 670,
+    "carb_g": 64,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "protein_g": 6,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Fries & Sides",
+   "name": "Beer Battered Onion Rings",
+   "kind": "item",
+   "serving": "1 serving of a catering box (6 servings)",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 36,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 740,
+    "carb_g": 71,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 7,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Fries & Sides",
+   "name": "Grilled/Caramelized Onions",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 250,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "added to an order"
+  },
+  {
+   "section": "Sauces",
+   "name": "Shack Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "sauce added to an order"
+  },
+  {
+   "section": "Sauces",
+   "name": "Secret Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 340,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "sauce added to an order"
+  },
+  {
+   "section": "Sauces",
+   "name": "Herb Mayonnaise",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 10,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "sauce added to an order"
+  },
+  {
+   "section": "Sauces",
+   "name": "Ranch",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 14,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 250,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "sauce added to an order"
+  },
+  {
+   "section": "Sauces",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 380,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "sauce added to an order"
+  },
+  {
+   "section": "Sauces",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 19,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 230,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "sauce added to an order"
+  },
+  {
+   "section": "Sauces",
+   "name": "Breakfast Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 15,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 250,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "sauce added to an order",
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Sauces",
+   "name": "Cheese Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 7,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 95,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2,
+    "caffeine_mg": null
+   },
+   "used_in": "sauce added to an order"
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 36,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 235,
+    "sodium_mg": 430,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 71,
+    "protein_g": 18,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 45,
+    "sat_fat_g": 27,
+    "trans_fat_g": 1.5,
+    "chol_mg": 255,
+    "sodium_mg": 310,
+    "carb_g": 76,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 16,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla & Chocolate Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 41,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0.5,
+    "chol_mg": 245,
+    "sodium_mg": 380,
+    "carb_g": 74,
+    "fiber_g": 2,
+    "sugar_g": 71,
+    "protein_g": 18,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Black & White Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 770,
+    "fat_g": 42,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 245,
+    "sodium_mg": 460,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 76,
+    "protein_g": 19,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 35,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 230,
+    "sodium_mg": 430,
+    "carb_g": 77,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 17,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Cookies & Cream Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 850,
+    "fat_g": 44,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 235,
+    "sodium_mg": 580,
+    "carb_g": 98,
+    "fiber_g": 0,
+    "sugar_g": 86,
+    "protein_g": 19,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Orange County Dreamsicle Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 740,
+    "fat_g": 38,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 240,
+    "sodium_mg": 420,
+    "carb_g": 86,
+    "fiber_g": 0,
+    "sugar_g": 85,
+    "protein_g": 16,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Shakes",
+   "name": "Coffee Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 36,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 240,
+    "sodium_mg": 430,
+    "carb_g": 76,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "protein_g": 19,
+    "caffeine_mg": 211.1
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Whipped Cream",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 5,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 20,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "shake topping or mix-in"
+  },
+  {
+   "section": "Shakes",
+   "name": "Malt",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 70,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 2,
+    "caffeine_mg": null
+   },
+   "used_in": "shake topping or mix-in"
+  },
+  {
+   "section": "Shakes",
+   "name": "Oreo Cookie Crumbs",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 9,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 2,
+    "caffeine_mg": null
+   },
+   "used_in": "shake topping or mix-in"
+  },
+  {
+   "section": "Floats",
+   "name": "Root Beer Float",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 250,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 7,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Floats",
+   "name": "Creamsicle(R) Float",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 240,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "protein_g": 7,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Cups & Sundaes",
+   "name": "Chocolate Cup",
+   "kind": "item",
+   "serving": "single",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 19,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 110,
+    "sodium_mg": 120,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 6,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Cups & Sundaes",
+   "name": "Chocolate Cup",
+   "kind": "item",
+   "serving": "double",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 30,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 175,
+    "sodium_mg": 190,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "protein_g": 9,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Cups & Sundaes",
+   "name": "Vanilla Cup",
+   "kind": "item",
+   "serving": "single",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 180,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 7,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Cups & Sundaes",
+   "name": "Vanilla Cup",
+   "kind": "item",
+   "serving": "double",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 24,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 280,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 48,
+    "protein_g": 11,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Cups & Sundaes",
+   "name": "Vanilla & Chocolate Cup",
+   "kind": "item",
+   "serving": "single",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 17,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 150,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 6,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Cups & Sundaes",
+   "name": "Vanilla & Chocolate Cup",
+   "kind": "item",
+   "serving": "double",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 27,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 230,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "protein_g": 10,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Cups & Sundaes",
+   "name": "Whipped Cream",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 10,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "used_in": "cup topping"
+  },
+  {
+   "section": "Drinks",
+   "name": "Lemonade",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Lemonade",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Lemonade",
+   "kind": "item",
+   "serving": "1 gallon",
+   "nutrients": {
+    "cal": 1480,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 369,
+    "fiber_g": 0,
+    "sugar_g": 345,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Fifty-Fifty",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Fifty-Fifty",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Strawberry Lemonade",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Strawberry Lemonade",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "1 gallon",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "printed as 'Unsweetened Iced (Gallon)'"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweetened Iced Tea",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 27,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweetened Iced Tea",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweetened Iced Tea",
+   "kind": "item",
+   "serving": "1 gallon",
+   "nutrients": {
+    "cal": 1190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 309,
+    "fiber_g": 0,
+    "sugar_g": 298,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "printed as 'Sweetened Iced (Gallon)'"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coke",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Coke",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Coke Zero",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Coke Zero",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Gingerale",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Gingerale",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 49,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 59,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Dr. Pepper",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Dr. Pepper",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Crush",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Crush",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Starry",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Starry",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mountain Dew",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mountain Dew",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 69,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Mountain Dew",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Mountain Dew",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 62,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi Zero Sugar",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi Zero Sugar",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Root Beer",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Root Beer",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Root Beer (20oz Bottle)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Orange Juice (8 fl.oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 2,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "ShackBlend Drip Coffee (12oz or 16oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Drinks",
+   "name": "Joe's Coffee Cold Brew (16oz & 24oz)- Draft",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Joe's Coffee Nitro Cold Brew (10oz & 16oz)- Draft",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Joe Coffee Cold Brew (7.5oz can)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Honest Kids Apple Juice",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "SHACK2O Sparkling",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 23,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "SHACK2O",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Big Shack",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": "1380-1640",
+    "fat_g": 78,
+    "sat_fat_g": 26,
+    "trans_fat_g": 2,
+    "chol_mg": 210,
+    "sodium_mg": "3660-3700",
+    "carb_g": "105-169",
+    "fiber_g": 10,
+    "sugar_g": "10-74",
+    "protein_g": 61,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "ShackBurger(R)",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": "970-1240",
+    "fat_g": 53,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 115,
+    "sodium_mg": "2050-2090",
+    "carb_g": "89-153",
+    "fiber_g": 9,
+    "sugar_g": "6-71",
+    "protein_g": 35,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "ShackBurger(R)",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": "1230-1490",
+    "fat_g": 71,
+    "sat_fat_g": 25,
+    "trans_fat_g": 2,
+    "chol_mg": 200,
+    "sodium_mg": "3080-3120",
+    "carb_g": "89-154",
+    "fiber_g": 9,
+    "sugar_g": "6-71",
+    "protein_g": 57,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "SmokeShack^TM",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": "1070-1340",
+    "fat_g": 60,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 135,
+    "sodium_mg": "2620-2720",
+    "carb_g": "91-155",
+    "fiber_g": 9,
+    "sugar_g": "8-72",
+    "protein_g": 42,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "SmokeShack^TM",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": "1330-1600",
+    "fat_g": 78,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2,
+    "chol_mg": 215,
+    "sodium_mg": "3700-3740",
+    "carb_g": "91-156",
+    "fiber_g": 9,
+    "sugar_g": "8-73",
+    "protein_g": 64,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Avocado Bacon Burger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": "1140-1400",
+    "fat_g": 67,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "chol_mg": 135,
+    "sodium_mg": "2200-2250",
+    "carb_g": "93-157",
+    "fiber_g": 12,
+    "sugar_g": "6-71",
+    "protein_g": 42,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Avocado Bacon Burger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": "1400-1660",
+    "fat_g": 85,
+    "sat_fat_g": 29,
+    "trans_fat_g": 2,
+    "chol_mg": 215,
+    "sodium_mg": "3230-3270",
+    "carb_g": "93-158",
+    "fiber_g": 12,
+    "sugar_g": "6-71",
+    "protein_g": 64,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Bacon Cheeseburger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": "1010-1270",
+    "fat_g": 54,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 125,
+    "sodium_mg": "2150-2190",
+    "carb_g": "88-153",
+    "fiber_g": 8,
+    "sugar_g": "6-70",
+    "protein_g": 41,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Bacon Cheeseburger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": "1260-1530",
+    "fat_g": 72,
+    "sat_fat_g": 27,
+    "trans_fat_g": 2,
+    "chol_mg": 205,
+    "sodium_mg": "3180-3220",
+    "carb_g": "89-153",
+    "fiber_g": 8,
+    "sugar_g": "6-71",
+    "protein_g": 63,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Cheeseburger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": "910-1180",
+    "fat_g": 46,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 105,
+    "sodium_mg": "1990-2030",
+    "carb_g": "88-152",
+    "fiber_g": 8,
+    "sugar_g": "5-70",
+    "protein_g": 35,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Cheeseburger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": "1170-1430",
+    "fat_g": 64,
+    "sat_fat_g": 24,
+    "trans_fat_g": 2,
+    "chol_mg": 190,
+    "sodium_mg": "3020-3060",
+    "carb_g": "88-153",
+    "fiber_g": 8,
+    "sugar_g": "6-70",
+    "protein_g": 57,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Hot Dog",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": "830-1090",
+    "fat_g": 44,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": "1590-1640",
+    "carb_g": "88-152",
+    "fiber_g": 9,
+    "sugar_g": "7-71",
+    "protein_g": 22,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Chicken Shack^TM",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": "1030-1290",
+    "fat_g": 54,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": "1970-2010",
+    "carb_g": "97-162",
+    "fiber_g": 9,
+    "sugar_g": "6-71",
+    "protein_g": 39,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Chicken Bites w/ BBQ , Honey Mustard & Ranch",
+   "kind": "item",
+   "serving": "6 pieces",
+   "nutrients": {
+    "cal": "880-1230",
+    "fat_g": "41-55",
+    "sat_fat_g": "8-10",
+    "trans_fat_g": 0,
+    "chol_mg": "60-70",
+    "sodium_mg": "2080-2130",
+    "carb_g": "95-168",
+    "fiber_g": 8,
+    "sugar_g": "4-77",
+    "protein_g": 25,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Chicken Bites w/ BBQ , Honey Mustard & Ranch",
+   "kind": "item",
+   "serving": "10 pieces",
+   "nutrients": {
+    "cal": "1110-1470",
+    "fat_g": "53-67",
+    "sat_fat_g": "10-12",
+    "trans_fat_g": 0,
+    "chol_mg": "85-95",
+    "sodium_mg": "2620-2780",
+    "carb_g": "113-187",
+    "fiber_g": 9,
+    "sugar_g": "5-78",
+    "protein_g": 37,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Black Truffle Burger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": "1050-1310",
+    "fat_g": 56,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": "2120-2170",
+    "carb_g": "95-160",
+    "fiber_g": 9,
+    "sugar_g": "8-72",
+    "protein_g": 37,
+    "caffeine_mg": null
+   },
+   "note": "combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Black Truffle Burger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": "1320-1580",
+    "fat_g": 75,
+    "sat_fat_g": 27,
+    "trans_fat_g": 1.5,
+    "chol_mg": 195,
+    "sodium_mg": "2940-2980",
+    "carb_g": "95-160",
+    "fiber_g": 9,
+    "sugar_g": "8-72",
+    "protein_g": 61,
+    "caffeine_mg": null
+   },
+   "note": "combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Black Truffle Shroom Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": "930-1190",
+    "fat_g": 43,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": "1410-1460",
+    "carb_g": "111-176",
+    "fiber_g": 12,
+    "sugar_g": 7,
+    "protein_g": 24,
+    "caffeine_mg": null
+   },
+   "note": "combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Black Truffle Shack Stack",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": "1200-1460",
+    "fat_g": 62,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1,
+    "chol_mg": 135,
+    "sodium_mg": "2230-2270",
+    "carb_g": "111-176",
+    "fiber_g": 12,
+    "sugar_g": "7-71",
+    "protein_g": 47,
+    "caffeine_mg": null
+   },
+   "note": "combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Combo Meals",
+   "name": "Black Truffle Honey Chicken Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": "1120-1390",
+    "fat_g": 60,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": "1920-1960",
+    "carb_g": "105-170",
+    "fiber_g": 9,
+    "sugar_g": "13-78",
+    "protein_g": 40,
+    "caffeine_mg": null
+   },
+   "note": "combo with a side and a drink; ranges cover the choices, as printed"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Burger",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 34,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1330,
+    "carb_g": 32,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 32,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Burger",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 53,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1.5,
+    "chol_mg": 180,
+    "sodium_mg": 2150,
+    "carb_g": 32,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 55,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Burger",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 1110,
+    "fat_g": 71,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2,
+    "chol_mg": 265,
+    "sodium_mg": 2960,
+    "carb_g": 32,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 79,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Shroom Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 21,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 620,
+    "carb_g": 48,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 18,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Shack Stack",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 39,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 1430,
+    "carb_g": 48,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 41,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Honey Chicken Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 650,
+    "fat_g": 38,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 1120,
+    "carb_g": 43,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "protein_g": 34,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Parmesan Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 800,
+    "fat_g": 52,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1340,
+    "carb_g": 65,
+    "fiber_g": 6,
+    "sugar_g": 1,
+    "protein_g": 13,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Mac & Cheese Bites",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 19,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1170,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 10,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Fontina Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 130,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5,
+    "caffeine_mg": null
+   },
+   "used_in": "added to an order"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Mayo",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 26,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 380,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 2,
+    "caffeine_mg": null
+   },
+   "used_in": "added to an order"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Black Truffle Honey",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "added to an order"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "NYC Late Night- Chopped Cheese Loaded Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 910,
+    "fat_g": 57,
+    "sat_fat_g": 25,
+    "trans_fat_g": 1,
+    "chol_mg": 135,
+    "sodium_mg": 2060,
+    "carb_g": 147,
+    "fiber_g": 7,
+    "sugar_g": 3,
+    "protein_g": 23,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "NYC Late Night - Fry/Onion Ring Combo, (Small)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 740,
+    "fat_g": 37,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 780,
+    "carb_g": 92,
+    "fiber_g": 8,
+    "sugar_g": 4,
+    "protein_g": 9,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "NYC Late Night - Fry/Onion Ring Combo, (Double Down Bucket)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1470,
+    "fat_g": 74,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1560,
+    "carb_g": 184,
+    "fiber_g": 16,
+    "sugar_g": 8,
+    "protein_g": 17,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Spicy Fries with Ranch",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 37,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 970,
+    "carb_g": 64,
+    "fiber_g": 7,
+    "sugar_g": 2,
+    "protein_g": 6,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Spicy Cheese Fries with Ranch",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 850,
+    "fat_g": 58,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.5,
+    "chol_mg": 115,
+    "sodium_mg": 1250,
+    "carb_g": 66,
+    "fiber_g": 7,
+    "sugar_g": 2,
+    "protein_g": 12,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Spicy Seasoning",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "added to an order"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Ferrero Rocher Nutella Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1470,
+    "fat_g": 88,
+    "sat_fat_g": 56,
+    "trans_fat_g": 0,
+    "chol_mg": 255,
+    "sodium_mg": 570,
+    "carb_g": 147,
+    "fiber_g": 6,
+    "sugar_g": 135,
+    "protein_g": 30,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Christmas Cookie Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 43,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 840,
+    "carb_g": 96,
+    "fiber_g": 0,
+    "sugar_g": 94,
+    "protein_g": 20,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Tropical Mango Shake with Passionfruit Boba",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 800,
+    "fat_g": 43,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 460,
+    "carb_g": 86,
+    "fiber_g": 6,
+    "sugar_g": 84,
+    "protein_g": 20,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Butterscotch Crème Brulee Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 51,
+    "sat_fat_g": 32,
+    "trans_fat_g": 0,
+    "chol_mg": 320,
+    "sodium_mg": 540,
+    "carb_g": 105,
+    "fiber_g": 0,
+    "sugar_g": 98,
+    "protein_g": 19,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Featured Lemonade",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": "280-300",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": "71-76",
+    "fiber_g": 0,
+    "sugar_g": "70-72",
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Featured Lemonade",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": "460-480",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": "117-124",
+    "fiber_g": 0,
+    "sugar_g": "115-119",
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Fifty-Fifty Featured Lemonade",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": "36-38",
+    "fiber_g": 0,
+    "sugar_g": "35-36",
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Fifty-Fifty Featured Lemonade",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": "59-63",
+    "fiber_g": 0,
+    "sugar_g": "58-59",
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Passionfruit Boba",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "added to an order"
+  },
+  {
+   "section": "Limited Time Offerings",
+   "name": "Strawberry Boba",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "used_in": "added to an order"
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "ShackBurger Lettuce Wrap(R)",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 25,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 90,
+    "sodium_mg": 480,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 23,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "ShackBurger Lettuce Wrap(R)",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 43,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "chol_mg": 175,
+    "sodium_mg": 880,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 45,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "ShackBurger Lettuce Wrap(R)",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 61,
+    "sat_fat_g": 25,
+    "trans_fat_g": 2.5,
+    "chol_mg": 255,
+    "sodium_mg": 1290,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 67,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "ShackBurger Gluten Free Bun(R)",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 28,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 90,
+    "sodium_mg": 820,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 25,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "ShackBurger Gluten Free Bun(R)",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 740,
+    "fat_g": 46,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "chol_mg": 175,
+    "sodium_mg": 1220,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 47,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "ShackBurger Gluten Free Bun(R)",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 1000,
+    "fat_g": 64,
+    "sat_fat_g": 26,
+    "trans_fat_g": 2.5,
+    "chol_mg": 255,
+    "sodium_mg": 1630,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 69,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "SmokeShack Lettuce Wrap^TM",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 32,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 1110,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 29,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "SmokeShack Lettuce Wrap^TM",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 50,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1.5,
+    "chol_mg": 190,
+    "sodium_mg": 1510,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 52,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "SmokeShack Lettuce Wrap^TM",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 68,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2.5,
+    "chol_mg": 275,
+    "sodium_mg": 1920,
+    "carb_g": 6,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 74,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "Avocado Bacon Burger Lettuce Wrap",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 33,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 640,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 29,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "Avocado Bacon Burger Lettuce Wrap",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 51,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1.5,
+    "chol_mg": 190,
+    "sodium_mg": 1040,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 51,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "Avocado Bacon Burger Lettuce Wrap",
+   "kind": "item",
+   "serving": "triple (3 patties)",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 69,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2.5,
+    "chol_mg": 275,
+    "sodium_mg": 1450,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 73,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "Chicken Shack Lettuce Wrap^TM",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 30,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1080,
+    "carb_g": 11,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 27,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "Veggie Shack Lettuce Wrap",
+   "kind": "item",
+   "serving": "single (1 patty)",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 25,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1480,
+    "carb_g": 30,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 13,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Lifestyle Offerings",
+   "name": "Veggie Shack Lettuce Wrap",
+   "kind": "item",
+   "serving": "double (2 patties)",
+   "nutrients": {
+    "cal": 740,
+    "fat_g": 35,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0.5,
+    "chol_mg": 45,
+    "sodium_mg": 2570,
+    "carb_g": 51,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "protein_g": 25,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Brooklyn Brewery ShackMeister Ale (12oz. Draft)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Brooklyn Brewery ShackMeister Ale (16oz. Draft)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Brooklyn Brewery ShackMeister Ale (24oz. Draft)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Brooklyn Brewery ShackMeister Ale (32oz. Draft)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Brooklyn Brewery ShackMeister Ale (60oz. Draft)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 780,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Shack White (6oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Shack Red (6oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Shack Red Can (8.4oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Shack White Can (8.4oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Shack Rosé Can (8.4oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1,
+    "caffeine_mg": null
+   }
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Gotham Project Red Wine Can (8.4oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Gotham Project White Wine Can (8.4oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Gotham Project Rosé Wine Can (8.4oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Chardonnay (Meomi)",
+   "kind": "item",
+   "serving": "5 fl oz",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Chardonnay (Meomi)",
+   "kind": "item",
+   "serving": "750 ml bottle",
+   "nutrients": {
+    "cal": 405,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 450,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; printed 450 g carbs for the bottle; copied as printed"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Pinot Noir (Meomi)",
+   "kind": "item",
+   "serving": "5 fl oz",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Pinot Noir (Meomi)",
+   "kind": "item",
+   "serving": "750 ml bottle",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 450,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; printed 450 g carbs for the bottle; copied as printed"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Margarita Can (100mL)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Old Fashioned Can Tip Top or Straightaway (100mL)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Negroni Can (100mL)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Appico Spritz Can (250mL)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Vodka White Tea Soda Can (250mL)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Paloma Can (250mL)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Tip Top Cosmopolitan - 100ml can",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Truly Can (24oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Surfside Iced Tea & Lemonade (12oz can)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "White Claw Black Cherry (12oz can)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "High Noon Pineapple (12oz can)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Topo Chico Strawberry Guava Hard Seltzer (16oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 54,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Angry Orchid Crisp Apple (12oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Frozen Lemonade (16oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Vodka (Tito's, Grey Goose & Hunker)",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "100-150",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Gin (Tanquerey, Botanist & Hendricks)",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "100-180",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Rum (Bacardi Silver, Captain Morgan Spiced & RumHaven Coconut)",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "85-150",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Tequila (Espolon Blanco, Patron Silver & Reposado)",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "100-150",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Bourbon (Jim Beam White Label & Maker's Mark)",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "100-150",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Rye, Whiskey (Angel's Envy, Jameson, Fireball Cinnamon)",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "100-185",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Jack Daniel's Black",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "100-150",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Hennessey Vs Cognac",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "100-160",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Crown Royal",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "100-150",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Mr Boston Apricot Brandy",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "40/80",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; printed as single/double"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Kahlua",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "40/80",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; printed as single/double"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Vermoutth (Cinzano Sweet & Dry)",
+   "kind": "item",
+   "serving": "single or double shot",
+   "nutrients": {
+    "cal": "20-50",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; calorie range covers a single to a double shot"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Prosecco (La Marca, Mionetto), 187ml Bottle",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Prosecco (Mionetto), 750ml Bottle",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Vodka Soda",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Rum and Coke",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Gin and Tonic",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Tequila Soda",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Whiskey Ginger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Lemon Fizz",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Gin Slam",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 7,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Bourbon Peach Fifty/Fifty",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 22,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Aperol Spritz",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Patron Shackarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 27,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Spicy Patron Shackarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 32,
+    "fiber_g": 3,
+    "sugar_g": 15,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Frozen Patron Shackarita, Classic",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1370,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Frozen Patron Shackarita, Strawberry",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1380,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Boozy Frozen Lemonade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "RBI Mai Tai",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "protein_g": 1,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Bourbon Peaches & Cream Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 34,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 205,
+    "sodium_mg": 360,
+    "carb_g": 104,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 16,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Boozy Espresso Shake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 780,
+    "fat_g": 40,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1,
+    "chol_mg": 215,
+    "sodium_mg": 260,
+    "carb_g": 72,
+    "fiber_g": 3,
+    "sugar_g": 61,
+    "protein_g": 15,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Negroni",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Old Fashioned Cocktail",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Manhattan",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Martini (Gin or Vodka)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Dirty Martini (Gin or Vodka)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 680,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Long Island Iced Tea",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Espresso Martini",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks; trans fat is blank in the guide"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Cosmopolitan Cocktail",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Hugo Spritz",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Desert Sunrise",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 25,
+    "protein_g": 2,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Bloody Mary",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2570,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 2,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Fever-Tree Ginger Beer Mixer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Fever-Tree Tonic Water Mixer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Club Soda Mixer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Red Bull Mixer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Orange Juice Mixer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Cranberry Juice Mixer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Beer, Wine & Cocktails",
+   "name": "Pineapple Juice Mixer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0,
+    "caffeine_mg": null
+   },
+   "note": "marked * in the guide: not available at all Shacks"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Ales & IPAs",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": "40-290",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Ales & IPAs",
+   "kind": "item",
+   "serving": "16 oz",
+   "nutrients": {
+    "cal": "130-390",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Ales & IPAs",
+   "kind": "item",
+   "serving": "24 oz",
+   "nutrients": {
+    "cal": "230-580",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Ales & IPAs",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": "310-670",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Ales & IPAs",
+   "kind": "item",
+   "serving": "Pitcher (64 oz)",
+   "nutrients": {
+    "cal": "620-1120",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Lagers & Pilsners",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": "100-180",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Lagers & Pilsners",
+   "kind": "item",
+   "serving": "16 oz",
+   "nutrients": {
+    "cal": "100-240",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Lagers & Pilsners",
+   "kind": "item",
+   "serving": "24 oz",
+   "nutrients": {
+    "cal": "150-360",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Lagers & Pilsners",
+   "kind": "item",
+   "serving": "25 oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Lagers & Pilsners",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": "250-470",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  },
+  {
+   "section": "Regional Beers",
+   "name": "Regional Draft Beer, Lagers & Pilsners",
+   "kind": "item",
+   "serving": "Pitcher (64 oz)",
+   "nutrients": {
+    "cal": "300-940",
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null,
+    "caffeine_mg": null
+   },
+   "note": "calories only, as a range across the breweries listed"
+  }
+ ],
+ "counts": {
+  "items": 274,
+  "components": 39
+ }
+}

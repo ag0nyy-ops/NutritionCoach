@@ -35,7 +35,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Culver's | 279 | 30 | sauces, dressings and condiments per cup or packet; burgers by patty count, custard by scoops or size | https://www.nutritionix.com/culvers/menu/premium (linked from culvers.com/nutrition-and-allergen-guide) | 2026-12-14 | done |
 | Whataburger | 210 | 33 | add-ons (avocado, egg, bacon per slice, cheeses per slice, jalapeños, chiles, mushrooms), condiments and sauces per portion cup; guide dated Mar 29, 2021 | https://wbimageserver.whataburger.com/Nutrition.pdf (linked from whataburger.com) | 2026-12-14 | done |
 | In-N-Out Burger | 69 | 43 | burger ingredients (bun, patty, seasoning, cheese, spread, lettuce, tomato, onion; light/regular/extra) with grams, extras, add-ons and packets; Protein Style and mustard-ketchup versions | https://www.in-n-out.com/customapi/nutrition-data (loaded by in-n-out.com/menu/nutrition-calculator) | 2026-12-14 | done |
-| Shake Shack |  |  |  |  |  | Not started |
+| Shake Shack | 274 | 39 | buns, patty, veggie patty, cheese, toppings and bacon listed separately; breakfast extras, sauces, shake toppings; burgers by patty count | https://shakeshack.widen.net/view/pdf/f0ckdbaukl (linked from shakeshack.com/nutritionandallergeninfo; revised 11.23.26) | 2026-12-14 | done |
 | Jimmy John's |  |  |  |  |  | Not started |
 | Firehouse Subs |  |  |  |  |  | Not started |
 | Potbelly |  |  |  |  |  | Not started |

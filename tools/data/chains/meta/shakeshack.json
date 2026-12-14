@@ -1,0 +1,17 @@
+{
+ "chain": "Shake Shack",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://shakeshack.widen.net/view/pdf/f0ckdbaukl", "what": "Shake Shack's 'Nutrition & Allergen Information' PDF (file '_Master Nut & Allergen 1.6.26.pdf', footer 'Revised 11.23.26'), hosted on Shake Shack's own asset library.", "used_for": "every row"},
+  {"url": "https://shakeshack.com/nutritionandallergeninfo", "what": "The 'Nutrition & Allergen Info' link in shakeshack.com's footer, which redirects to the PDF above.", "used_for": "source link"}
+ ],
+ "extraction_note": "All 16 pages were read from the PDF's text layer and every table row was copied as printed (313 rows); allergen statements were left out. Combo meals, featured lemonades and liquor shots print ranges, which are kept as ranges. The two Meomi wines print 'glass/bottle' pairs and were split into two rows. The regional beer table gives calories only, as a range across breweries. The PDF gives no grams per serving, so serving_g is empty; burger rows carry the patty count, and the guide says each patty is about 4 oz before cooking. Items marked * are not available at all Shacks. The Coffee Shake's caffeine (211.1 mg) is the only caffeine value printed.",
+ "ordering_model": {
+  "type": "fixed_menu_with_add_ons",
+  "component_sections": ["Burger Components", "Breakfast Extras", "Sauces"],
+  "note": "Burgers come single, double or triple; the guide also lists each bun, patty, cheese, topping and bacon on its own, so a changed burger can be built from parts. Lettuce wrap and gluten-free bun versions are listed whole under Lifestyle Offerings. Sauces, shake toppings and 'Add' items (grilled onions, cheese sauce, LTO add-ons) are components."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

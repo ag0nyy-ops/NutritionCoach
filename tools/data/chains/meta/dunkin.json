@@ -1,0 +1,16 @@
+{
+ "chain": "Dunkin'",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://assets.ctfassets.net/ubkcphxhphh0/6eWteuQMjRtyQjxnYls5a1/978d4208c77de257455362434eb59b90/DD_W9_nutrition_guide.pdf", "what": "Official Dunkin' Nutrition Guide PDF (47 pages, 'last updated on 11-19-2026'), linked from dunkindonuts.com", "used_for": "every row"}
+ ],
+ "extraction_note": "Read from the PDF's text layer with word positions (tools/data/chains/dunkin_csv.py): each row is one product in one size, numbers are matched to the guide's 15 columns by position, and names that wrap onto a second or third line are joined. Values are as printed, thousands commas dropped. Every row passes a calories check (calories within 20% or 25 of 9 x fat + 4 x carbs + 4 x protein), saturated fat never exceeds fat, and 886 unique rows were kept (the guide prints a few rows twice with identical values; extra copies dropped). Hot tea and herbal infusions are NOT included: the guide prints no values for them ('no nutritional significance'). Limited-time products are marked in the note column. The guide gives no serving weights or fluid ounces, so serving_g is empty; drink sizes are Small, Medium, Large and XLarge as the guide prints them. One printed oddity kept as is: Plain Butter Croissant lists 6 g added sugars but 3 g total sugars. Limited-time products were current on the guide's date (11-19-2026) and will change.",
+ "ordering_model": {
+  "type": "fixed_menu_with_custom",
+  "component_sections": [],
+  "note": "Drinks are listed per size, and lattes, cappuccinos, macchiatos, iced coffee and hot coffee are listed per milk or cream choice as separate rows (for example 'with Skim Milk', 'with Whole Milk', 'with Black'). Flavor swirls are rows of their own where the guide lists them. The guide does not publish nutrition per pump, per shot or per topping, so custom orders beyond the listed rows are not computable from it."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found in this guide."},
+ "default_kind": "item"
+}

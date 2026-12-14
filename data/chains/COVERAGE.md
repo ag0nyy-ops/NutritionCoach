@@ -17,7 +17,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Jersey Mike's | 247 | 805 | yes, every ingredient portion per sub and size, with default/add/swap lists | https://www.jerseymikes.com/menu/nutrition | 2026-12-14 | Full: every sub, size, side and drink in the calculator; 15 empty combos left out |
 | Five Guys | 14 | 66 | yes | https://www.fiveguys.com/wp-content/uploads/2025/07/five-guys-us-nutrition-allergen-guide-english-1-final.pdf | 2026-12-14 | Full (guide dated 9-1-2026). Build-your-own: patties, buns, every topping, sauces, shake base and mix-ins (regular and mini), fry sizes, drinks. Grams per row. Read off the page by eye since the PDF text is scrambled. |
 | Raising Cane's | 101 | 16 | yes, each part (finger, fries, sauce, toast, slaw) plus combo recipes | https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf | 2026-12-14 | Full: whole Aug 2026 guide; printed combo totals don't equal their parts (noted) |
-| Popeyes |  |  |  |  |  | Not started |
+| Popeyes | 31 | 38 | yes, each chicken piece, tender count, side size and sauce | https://plk-use1-prod.sites.rbictg.com/nutrition/PLK_Nutrition.pdf | 2026-12-14 | Full: whole Nov 2026 guide; no grams or cup sizes published |
 | KFC |  |  |  |  |  | Not started |
 | Arby's |  |  |  |  |  | Not started |
 | Sonic Drive-In |  |  |  |  |  | Not started |

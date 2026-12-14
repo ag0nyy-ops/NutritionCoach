@@ -47,7 +47,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Carl's Jr. | 129 | 5 | dipping sauces only; no per-topping or per-patty data | https://www.carlsjr.com/nutritional_info | 2026-12-14 | Full: every table on the page (updated Dec 4 2026) with serving grams for food, drinks by fl oz; whole items only |
 | Hardee's | 119 | 0 | no; whole items only | https://www.hardees.com/nutritional-info | 2026-12-14 | Full: every table on the page (updated Dec 4 2026) with serving grams for food, drinks by fl oz |
 | Del Taco | 170 | 4 | sauce packets only | https://deltaco.com/files/pdf/2026/nutritional-11-2026.pdf | 2026-12-14 | Done (Nov 2026 PDF); meal calorie ranges left out |
-| El Pollo Loco |  |  |  |  |  | Not started |
+| El Pollo Loco | 104 | 15 | sauces, dressings, salsas, tortillas; chicken by the piece | https://www.elpolloloco.com/content/pdfs/epl_web_nutrition_guide_mod_5_2026_hr-2.pdf | 2026-12-14 | Done (M5 2026 guide); servings in oz as printed |
 | Zaxby's |  |  |  |  |  | Not started |
 | Bojangles |  |  |  |  |  | Not started |
 | Church's Texas Chicken |  |  |  |  |  | Not started |

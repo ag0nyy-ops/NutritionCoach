@@ -39,7 +39,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Jimmy John's | 172 | 53 | every bread, meat, cheese and topping as its own ingredient (per 100 g) with regular portion grams for 8-inch, 16-inch Giant and Little John; sandwiches list default grams and the calculator's option groups (EZ/REG/XTRA) | https://restaurant.nutritionix.com/jimmy-johns/landing (linked from jimmyjohns.com as Nutrition & Allergen Guide; calculator data 2026-11-23, 8 newer preview rows from its 12/11/2026 table) | 2026-12-14 | done |
 | Firehouse Subs | 936 | 201 | subs whole in 3 sizes, every bread/cheese/meat/topping/sauce per size, salads, soups, sides, 4 cup sizes of drinks | https://www.nutritionix.com/firehouse-subs/menu/premium (opened from firehousesubs.com/nutritional-information; table updated 12/11/2026) | 2026-12-14 | done |
 | Potbelly | 292 | 159 | sandwiches whole in Skinny/Originals/BIGS and wraps, every bread/topping per size, full and half salads with dressings, soups and macs cup/bowl, shakes, drinks by cup size | https://www.nutritionix.com/potbelly/menu/premium (opened from potbelly.com/nutrition-calculator; table updated 12/11/2026) | 2026-12-14 | done |
-| Noodles & Company |  |  |  |  |  | Not started |
+| Noodles & Company | 78 | 14 | every bowl in Regular and Small, Duo half bowls and sides, proteins as add-ons per bowl size, sides, desserts, kids' meals | https://www.noodles.com/sites/default/files/2026-10/NTR_1026_r3.pdf (linked from noodles.com/menu; guide NTR.1026) | 2026-12-14 | done |
 | Sweetgreen |  |  |  |  |  | Not started |
 | CAVA |  |  |  |  |  | Not started |
 | Dutch Bros |  |  |  |  |  | Not started |

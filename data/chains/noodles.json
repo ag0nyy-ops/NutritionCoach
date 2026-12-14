@@ -1,0 +1,1904 @@
+{
+ "chain": "Noodles & Company",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.noodles.com/sites/default/files/2026-10/NTR_1026_r3.pdf",
+   "what": "Noodles & Company's nutrition guide PDF (code NTR.1026, uploaded October 2026), linked as 'View Our Nutritional Menu' on noodles.com/menu.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://noodles.mymenuhd.com/MyMenu/Nutrition",
+   "what": "Noodles & Company's MyMenu nutrition chart, linked from noodles.com/menu. It lists the same bowls in Regular and Small but no proteins, Duo or sides by portion, so it was only checked, not used.",
+   "used_for": "cross-check"
+  }
+ ],
+ "extraction_note": "Every data row of the 2-page guide was copied as printed (92 rows from 75 printed lines); the bowl sections print Regular and Small side by side and become two rows. The guide gives calories from fat and net carbs and no added sugars or grams, so serving_g is empty. Kids' rows have no calories-from-fat column. Baked Chicken Parmesan is printed in one size only. Proteins are listed as add-on portions for a regular bowl and for a Duo half bowl. Four salad and soup names carry a trailing 'w' mark; the guide's legend symbols (gluten sensitive, vegetarian, contains wine or alcohol in sauce) are images, so the mark is kept as a note and its meaning is not confirmed. Allergen dots and the Rice Crispy ingredient list were left out.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": [
+   "Small bowl",
+   "Regular bowl",
+   "Duo half bowl"
+  ],
+  "component_sections": [
+   "Add a Protein"
+  ],
+  "note": "Pick a bowl in Regular or Small, and optionally add a protein (portions printed for a regular bowl and for a Duo half bowl). A Duo is one half bowl plus a Duo side or a second half bowl."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Culinary Classics",
+   "name": "Roasted Garlic Cream Tortelloni",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 346,
+    "fat_g": 38,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0.5,
+    "chol_mg": 140,
+    "sodium_mg": 2400,
+    "carb_g": 72,
+    "net_carb_g": 67,
+    "fiber_g": 5,
+    "sugar_g": 7,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Roasted Garlic Cream Tortelloni",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 173,
+    "fat_g": 19,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1200,
+    "carb_g": 36,
+    "net_carb_g": 34,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Basil Pesto Cavatappi",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": 366,
+    "fat_g": 41,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 1140,
+    "carb_g": 103,
+    "net_carb_g": 93,
+    "fiber_g": 10,
+    "sugar_g": 8,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Basil Pesto Cavatappi",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 183,
+    "fat_g": 20,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 570,
+    "carb_g": 51,
+    "net_carb_g": 46,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Buttery Parmesan Noodles",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": 301,
+    "fat_g": 34,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 210,
+    "sodium_mg": 330,
+    "carb_g": 98,
+    "net_carb_g": 94,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Buttery Parmesan Noodles",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 160,
+    "carb_g": 49,
+    "net_carb_g": 47,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Pasta Fresca",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1240,
+    "carb_g": 103,
+    "net_carb_g": 93,
+    "fiber_g": 10,
+    "sugar_g": 10,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Pasta Fresca",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 620,
+    "carb_g": 52,
+    "net_carb_g": 47,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Pad Thai",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 1040,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 340,
+    "sodium_mg": 2020,
+    "carb_g": 143,
+    "net_carb_g": 139,
+    "fiber_g": 4,
+    "sugar_g": 44,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Pad Thai",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1010,
+    "carb_g": 72,
+    "net_carb_g": 70,
+    "fiber_g": 2,
+    "sugar_g": 22,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Japanese Pan Noodles",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2010,
+    "carb_g": 114,
+    "net_carb_g": 109,
+    "fiber_g": 5,
+    "sugar_g": 22,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Culinary Classics",
+   "name": "Japanese Pan Noodles",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1000,
+    "carb_g": 57,
+    "net_carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Rigatoni Rosa with Parmesan Chicken",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 900,
+    "cal_from_fat": 272,
+    "fat_g": 30,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 90,
+    "sodium_mg": 1640,
+    "carb_g": 113,
+    "net_carb_g": 99,
+    "fiber_g": 13,
+    "sugar_g": 12,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Rigatoni Rosa with Parmesan Chicken",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 172,
+    "fat_g": 19,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1280,
+    "carb_g": 60,
+    "net_carb_g": 53,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Lemon Garlic Shrimp Scampi",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 1050,
+    "cal_from_fat": 539,
+    "fat_g": 60,
+    "sat_fat_g": 27,
+    "trans_fat_g": 1,
+    "chol_mg": 215,
+    "sodium_mg": 1400,
+    "carb_g": 104,
+    "net_carb_g": 93,
+    "fiber_g": 11,
+    "sugar_g": 8,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Lemon Garlic Shrimp Scampi",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 272,
+    "fat_g": 30,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 155,
+    "sodium_mg": 860,
+    "carb_g": 52,
+    "net_carb_g": 46,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Spaghetti & Meatballs",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": 430,
+    "fat_g": 48,
+    "sat_fat_g": 18,
+    "trans_fat_g": 3,
+    "chol_mg": 90,
+    "sodium_mg": 1580,
+    "carb_g": 102,
+    "net_carb_g": 98,
+    "fiber_g": 4,
+    "sugar_g": 16,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Spaghetti & Meatballs",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 16,
+    "trans_fat_g": 2.5,
+    "chol_mg": 85,
+    "sodium_mg": 1180,
+    "carb_g": 53,
+    "net_carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Crispy Chicken Bacon Alfredo",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 1150,
+    "cal_from_fat": 532,
+    "fat_g": 59,
+    "sat_fat_g": 30,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 1840,
+    "carb_g": 105,
+    "net_carb_g": 95,
+    "fiber_g": 10,
+    "sugar_g": 7,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Crispy Chicken Bacon Alfredo",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 311,
+    "fat_g": 35,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 1380,
+    "carb_g": 57,
+    "net_carb_g": 51,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Baked Chicken Parmesan",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 940,
+    "cal_from_fat": 292,
+    "fat_g": 32,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 90,
+    "sodium_mg": 1840,
+    "carb_g": 115,
+    "net_carb_g": 107,
+    "fiber_g": 8,
+    "sugar_g": 15,
+    "protein_g": 51
+   },
+   "note": "only one size printed"
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Cajun Shrimp Fettuccine",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 1050,
+    "cal_from_fat": 515,
+    "fat_g": 57,
+    "sat_fat_g": 28,
+    "trans_fat_g": 0,
+    "chol_mg": 255,
+    "sodium_mg": 1770,
+    "carb_g": 98,
+    "net_carb_g": 90,
+    "fiber_g": 8,
+    "sugar_g": 9,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Chef-Curated with Protein",
+   "name": "Cajun Shrimp Fettuccine",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 269,
+    "fat_g": 30,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 1200,
+    "carb_g": 49,
+    "net_carb_g": 45,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Mac & Cheese",
+   "name": "Creamy Cheddar Mac",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 1050,
+    "cal_from_fat": 389,
+    "fat_g": 43,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1.5,
+    "chol_mg": 115,
+    "sodium_mg": 1910,
+    "carb_g": 120,
+    "net_carb_g": 115,
+    "fiber_g": 5,
+    "sugar_g": 10,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Mac & Cheese",
+   "name": "Creamy Cheddar Mac",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 195,
+    "fat_g": 22,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 950,
+    "carb_g": 60,
+    "net_carb_g": 57,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Mac & Cheese",
+   "name": "Buffalo Chicken Ranch Mac",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 1380,
+    "cal_from_fat": 545,
+    "fat_g": 61,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1.5,
+    "chol_mg": 215,
+    "sodium_mg": 3450,
+    "carb_g": 128,
+    "net_carb_g": 121,
+    "fiber_g": 6,
+    "sugar_g": 12,
+    "protein_g": 70
+   }
+  },
+  {
+   "section": "Mac & Cheese",
+   "name": "Buffalo Chicken Ranch Mac",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 292,
+    "fat_g": 32,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 160,
+    "sodium_mg": 2000,
+    "carb_g": 64,
+    "net_carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Mac & Cheese",
+   "name": "Pulled Pork BBQ Mac",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 439,
+    "fat_g": 49,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1,
+    "chol_mg": 165,
+    "sodium_mg": 2580,
+    "carb_g": 137,
+    "net_carb_g": 131,
+    "fiber_g": 6,
+    "sugar_g": 21,
+    "protein_g": 63
+   }
+  },
+  {
+   "section": "Mac & Cheese",
+   "name": "Pulled Pork BBQ Mac",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 241,
+    "fat_g": 27,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.5,
+    "chol_mg": 115,
+    "sodium_mg": 1530,
+    "carb_g": 69,
+    "net_carb_g": 66,
+    "fiber_g": 3,
+    "sugar_g": 11,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Ramen",
+   "name": "Gochujang Carbonara Ramen Noodles",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 880,
+    "cal_from_fat": 92,
+    "fat_g": 10,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1110,
+    "carb_g": 158,
+    "net_carb_g": 154,
+    "fiber_g": 1,
+    "sugar_g": 13,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Ramen",
+   "name": "Gochujang Carbonara Ramen Noodles",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 55,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 560,
+    "carb_g": 79,
+    "net_carb_g": 77,
+    "fiber_g": 0.5,
+    "sugar_g": 7,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Ramen",
+   "name": "Sesame Steak Ramen Noodles",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 1050,
+    "cal_from_fat": 351,
+    "fat_g": 39,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 4470,
+    "carb_g": 140,
+    "net_carb_g": 135,
+    "fiber_g": 3,
+    "sugar_g": 30,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Ramen",
+   "name": "Sesame Steak Ramen Noodles",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 217,
+    "fat_g": 24,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 2430,
+    "carb_g": 71,
+    "net_carb_g": 69,
+    "fiber_g": 1.5,
+    "sugar_g": 15,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Ramen",
+   "name": "Spicy Korean Steak Ramen Noodles",
+   "kind": "item",
+   "serving": "Regular bowl",
+   "nutrients": {
+    "cal": 960,
+    "cal_from_fat": 221,
+    "fat_g": 25,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 3400,
+    "carb_g": 150,
+    "net_carb_g": 144,
+    "fiber_g": 3,
+    "sugar_g": 43,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Ramen",
+   "name": "Spicy Korean Steak Ramen Noodles",
+   "kind": "item",
+   "serving": "Small bowl",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 143,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1890,
+    "carb_g": 76,
+    "net_carb_g": 73,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Salad & Soup",
+   "name": "Chicken Caesar Salad",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 453,
+    "fat_g": 50,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.5,
+    "chol_mg": 155,
+    "sodium_mg": 1630,
+    "carb_g": 18,
+    "net_carb_g": 15,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 41
+   },
+   "note": "printed with a trailing 'w' mark after the name (the guide's legend symbols are images, so the mark's meaning is not confirmed)"
+  },
+  {
+   "section": "Salad & Soup",
+   "name": "Mediterranean Chicken Salad",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 153,
+    "fat_g": 17,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 1700,
+    "carb_g": 34,
+    "net_carb_g": 31,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Salad & Soup",
+   "name": "Chicken Noodle Soup",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 2320,
+    "carb_g": 41,
+    "net_carb_g": 39,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 30
+   },
+   "note": "printed with a trailing 'w' mark after the name (the guide's legend symbols are images, so the mark's meaning is not confirmed)"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Parmesan-Crusted Chicken",
+   "kind": "component",
+   "serving": "portion added to a regular bowl",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 920,
+    "carb_g": 8,
+    "net_carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 22
+   },
+   "used_in": "Regular bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Grilled Chicken",
+   "kind": "component",
+   "serving": "portion added to a regular bowl",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 40,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 540,
+    "carb_g": 0,
+    "net_carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 27
+   },
+   "used_in": "Regular bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Sautéed Shrimp",
+   "kind": "component",
+   "serving": "portion added to a regular bowl",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 310,
+    "carb_g": 0,
+    "net_carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "Regular bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Marinated Steak",
+   "kind": "component",
+   "serving": "portion added to a regular bowl",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 390,
+    "carb_g": 3,
+    "net_carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 14
+   },
+   "used_in": "Regular bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Pulled Pork",
+   "kind": "component",
+   "serving": "portion added to a regular bowl",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 43,
+    "fat_g": 5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 480,
+    "carb_g": 1,
+    "net_carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 20
+   },
+   "used_in": "Regular bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Oven-Roasted Meatballs",
+   "kind": "component",
+   "serving": "portion added to a regular bowl",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1.5,
+    "chol_mg": 80,
+    "sodium_mg": 780,
+    "carb_g": 5,
+    "net_carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 16
+   },
+   "used_in": "Regular bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Seasoned Tofu",
+   "kind": "component",
+   "serving": "portion added to a regular bowl",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 6,
+    "net_carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 20
+   },
+   "used_in": "Regular bowls"
+  },
+  {
+   "section": "Sides",
+   "name": "Potstickers with dipping sauce",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1690,
+    "carb_g": 47,
+    "net_carb_g": 45,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Cheesy Garlic Bread with marinara",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 55,
+    "sodium_mg": 1610,
+    "carb_g": 78,
+    "net_carb_g": 78,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Korean BBQ Meatballs",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1.5,
+    "chol_mg": 80,
+    "sodium_mg": 1340,
+    "carb_g": 16,
+    "net_carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Garden Salad",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 5,
+    "net_carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Caesar Salad",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 176,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 480,
+    "carb_g": 9,
+    "net_carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 7
+   },
+   "note": "printed with a trailing 'w' mark after the name (the guide's legend symbols are images, so the mark's meaning is not confirmed)"
+  },
+  {
+   "section": "Sides",
+   "name": "Creamy Cheddar Mac",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 97,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 480,
+    "carb_g": 30,
+    "net_carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Lemon Parmesan Broccoli",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 113,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 350,
+    "carb_g": 4,
+    "net_carb_g": 2,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Chicken Noodle Soup",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 840,
+    "carb_g": 11,
+    "net_carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 13
+   },
+   "note": "printed with a trailing 'w' mark after the name (the guide's legend symbols are images, so the mark's meaning is not confirmed)"
+  },
+  {
+   "section": "Sides",
+   "name": "Baguette",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 410,
+    "carb_g": 33,
+    "net_carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Rice Crispy",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 460,
+    "carb_g": 87,
+    "net_carb_g": 87,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 290,
+    "carb_g": 64,
+    "net_carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 36,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Snoodle Doodle Cookie",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 290,
+    "carb_g": 64,
+    "net_carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 36,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Creamy Cheddar Mac",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 195,
+    "fat_g": 22,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 950,
+    "carb_g": 60,
+    "net_carb_g": 57,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Rigatoni Rosa",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 360,
+    "carb_g": 52,
+    "net_carb_g": 46,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Pad Thai",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1010,
+    "carb_g": 72,
+    "net_carb_g": 70,
+    "fiber_g": 2,
+    "sugar_g": 22,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Crispy Bacon Alfredo",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 245,
+    "fat_g": 27,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 460,
+    "carb_g": 48,
+    "net_carb_g": 44,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Buffalo Ranch Mac",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 253,
+    "fat_g": 28,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 1450,
+    "carb_g": 64,
+    "net_carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Buttery Parmesan Noodles",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 160,
+    "carb_g": 49,
+    "net_carb_g": 47,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "BBQ Mac",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 197,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 1050,
+    "carb_g": 68,
+    "net_carb_g": 65,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Japanese Pan Noodles",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1000,
+    "carb_g": 57,
+    "net_carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Basil Pesto Cavatappi",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 183,
+    "fat_g": 20,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 570,
+    "carb_g": 51,
+    "net_carb_g": 46,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Spaghetti",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 77,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0.5,
+    "chol_mg": 5,
+    "sodium_mg": 400,
+    "carb_g": 49,
+    "net_carb_g": 47,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Gochujang Carbonara Ramen Noodles",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 55,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 560,
+    "carb_g": 79,
+    "net_carb_g": 77,
+    "fiber_g": 0.5,
+    "sugar_g": 7,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Sesame Ramen Noodles",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 152,
+    "fat_g": 17,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2040,
+    "carb_g": 69,
+    "net_carb_g": 66,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Spicy Korean Ramen Noodles",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 78,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1510,
+    "carb_g": 74,
+    "net_carb_g": 71,
+    "fiber_g": 1,
+    "sugar_g": 21,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Cajun Fettuccine",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 247,
+    "fat_g": 27,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 750,
+    "carb_g": 49,
+    "net_carb_g": 45,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Pasta Fresca",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 620,
+    "carb_g": 52,
+    "net_carb_g": 47,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Lemon Garlic Scampi",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 268,
+    "fat_g": 30,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 60,
+    "sodium_mg": 550,
+    "carb_g": 52,
+    "net_carb_g": 46,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Duo Bowls",
+   "name": "Roasted Garlic Cream Tortelloni",
+   "kind": "item",
+   "serving": "Duo half bowl (small)",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 173,
+    "fat_g": 19,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1200,
+    "carb_g": 36,
+    "net_carb_g": 34,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Duo Sides",
+   "name": "Caesar Salad",
+   "kind": "item",
+   "serving": "Duo side",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 176,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 480,
+    "carb_g": 9,
+    "net_carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 7
+   },
+   "note": "printed with a trailing 'w' mark after the name (the guide's legend symbols are images, so the mark's meaning is not confirmed)"
+  },
+  {
+   "section": "Duo Sides",
+   "name": "Garden Salad",
+   "kind": "item",
+   "serving": "Duo side",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 5,
+    "net_carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Duo Sides",
+   "name": "Lemon Parmesan Broccoli",
+   "kind": "item",
+   "serving": "Duo side",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 113,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 350,
+    "carb_g": 4,
+    "net_carb_g": 2,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Duo Sides",
+   "name": "Chicken Noodle Soup",
+   "kind": "item",
+   "serving": "Duo side",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 840,
+    "carb_g": 11,
+    "net_carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 13
+   },
+   "note": "printed with a trailing 'w' mark after the name (the guide's legend symbols are images, so the mark's meaning is not confirmed)"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Parmesan-Crusted Chicken",
+   "kind": "component",
+   "serving": "portion added to a Duo half bowl",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 36,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 460,
+    "carb_g": 4,
+    "net_carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "used_in": "Duo bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Grilled Chicken",
+   "kind": "component",
+   "serving": "portion added to a Duo half bowl",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 19,
+    "fat_g": 2,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 270,
+    "carb_g": 0,
+    "net_carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "used_in": "Duo bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Sautéed Shrimp",
+   "kind": "component",
+   "serving": "portion added to a Duo half bowl",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 2,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "net_carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "Duo bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Marinated Steak",
+   "kind": "component",
+   "serving": "portion added to a Duo half bowl",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 33,
+    "fat_g": 3.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 190,
+    "carb_g": 1,
+    "net_carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "Duo bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Pulled Pork",
+   "kind": "component",
+   "serving": "portion added to a Duo half bowl",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 22,
+    "fat_g": 2.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 240,
+    "carb_g": 1,
+    "net_carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "Duo bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Oven-Roasted Meatballs",
+   "kind": "component",
+   "serving": "portion added to a Duo half bowl",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 166,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 440,
+    "carb_g": 2,
+    "net_carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "Duo bowls"
+  },
+  {
+   "section": "Add a Protein",
+   "name": "Seasoned Tofu",
+   "kind": "component",
+   "serving": "portion added to a Duo half bowl",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 73,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 4,
+    "net_carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "used_in": "Duo bowls"
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Buttery Parmesan Noodles",
+   "kind": "item",
+   "serving": "kids' meal portion",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 210,
+    "carb_g": 49,
+    "net_carb_g": 47,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Creamy Cheddar Mac",
+   "kind": "item",
+   "serving": "kids' meal portion",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 22,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 950,
+    "carb_g": 60,
+    "net_carb_g": 57,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Spaghetti & Meatballs",
+   "kind": "item",
+   "serving": "kids' meal portion",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 26,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 760,
+    "carb_g": 51,
+    "net_carb_g": 49,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Grilled Chicken Breast with Dipping Marinara",
+   "kind": "item",
+   "serving": "kids' meal portion",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 640,
+    "carb_g": 3,
+    "net_carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "note": "meets Kids LiveWell criteria with organic lowfat milk (per the guide footnote)"
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Broccoli",
+   "kind": "item",
+   "serving": "kids' meal portion",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 3,
+    "net_carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "note": "meets Kids LiveWell criteria with organic lowfat milk (per the guide footnote)"
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Applesauce",
+   "kind": "item",
+   "serving": "kids' meal portion",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 16,
+    "net_carb_g": 13,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Rice Crispy",
+   "kind": "item",
+   "serving": "kids' meal portion",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 115,
+    "carb_g": 22,
+    "net_carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 1
+   }
+  }
+ ],
+ "counts": {
+  "items": 78,
+  "components": 14
+ }
+}

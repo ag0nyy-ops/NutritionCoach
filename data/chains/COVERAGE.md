@@ -18,7 +18,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Five Guys | 14 | 66 | yes | https://www.fiveguys.com/wp-content/uploads/2025/07/five-guys-us-nutrition-allergen-guide-english-1-final.pdf | 2026-12-14 | Full (guide dated 9-1-2026). Build-your-own: patties, buns, every topping, sauces, shake base and mix-ins (regular and mini), fry sizes, drinks. Grams per row. Read off the page by eye since the PDF text is scrambled. |
 | Raising Cane's | 101 | 16 | yes, each part (finger, fries, sauce, toast, slaw) plus combo recipes | https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf | 2026-12-14 | Full: whole Aug 2026 guide; printed combo totals don't equal their parts (noted) |
 | Popeyes | 31 | 38 | yes, each chicken piece, tender count, side size and sauce | https://plk-use1-prod.sites.rbictg.com/nutrition/PLK_Nutrition.pdf | 2026-12-14 | Full: whole Nov 2026 guide; no grams or cup sizes published |
-| KFC |  |  |  |  |  | Not started |
+| KFC | 163 | 68 | yes, each chicken piece by recipe, tender and nugget count, side size, sauce and dressing | https://www.kfc.com/full-nutrition-guide | 2026-12-14 | Full: whole interactive guide (updated 11/30/2026, served through its embedded vendor table); no grams published |
 | Arby's |  |  |  |  |  | Not started |
 | Sonic Drive-In |  |  |  |  |  | Not started |
 | Dairy Queen |  |  |  |  |  | Not started |

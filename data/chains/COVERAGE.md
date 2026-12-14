@@ -38,7 +38,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Shake Shack | 274 | 39 | buns, patty, veggie patty, cheese, toppings and bacon listed separately; breakfast extras, sauces, shake toppings; burgers by patty count | https://shakeshack.widen.net/view/pdf/f0ckdbaukl (linked from shakeshack.com/nutritionandallergeninfo; revised 11.23.26) | 2026-12-14 | done |
 | Jimmy John's | 172 | 53 | every bread, meat, cheese and topping as its own ingredient (per 100 g) with regular portion grams for 8-inch, 16-inch Giant and Little John; sandwiches list default grams and the calculator's option groups (EZ/REG/XTRA) | https://restaurant.nutritionix.com/jimmy-johns/landing (linked from jimmyjohns.com as Nutrition & Allergen Guide; calculator data 2026-11-23, 8 newer preview rows from its 12/11/2026 table) | 2026-12-14 | done |
 | Firehouse Subs | 936 | 201 | subs whole in 3 sizes, every bread/cheese/meat/topping/sauce per size, salads, soups, sides, 4 cup sizes of drinks | https://www.nutritionix.com/firehouse-subs/menu/premium (opened from firehousesubs.com/nutritional-information; table updated 12/11/2026) | 2026-12-14 | done |
-| Potbelly |  |  |  |  |  | Not started |
+| Potbelly | 292 | 159 | sandwiches whole in Skinny/Originals/BIGS and wraps, every bread/topping per size, full and half salads with dressings, soups and macs cup/bowl, shakes, drinks by cup size | https://www.nutritionix.com/potbelly/menu/premium (opened from potbelly.com/nutrition-calculator; table updated 12/11/2026) | 2026-12-14 | done |
 | Noodles & Company |  |  |  |  |  | Not started |
 | Sweetgreen |  |  |  |  |  | Not started |
 | CAVA |  |  |  |  |  | Not started |

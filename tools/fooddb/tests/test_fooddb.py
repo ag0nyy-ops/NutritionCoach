@@ -14,8 +14,10 @@ def usda_food(fdc, upc, desc, brand, kcal, p, c, f, extra=None, date="10/1/2026"
     if discontinued: d["discontinuedDate"] = discontinued
     return d
 
-def usda_zip(path, foods):
-    body = '{"BrandedFoods": [\n' + ",\n".join(json.dumps(x, separators=(",", ":")) for x in foods) + "\n]}\n"
+def usda_zip(path, foods, layout="lines"):
+    if layout == "lines": body = '{"BrandedFoods": [\n' + ",\n".join(json.dumps(x, separators=(",", ":")) for x in foods) + "\n]}\n"
+    elif layout == "one line": body = json.dumps({"BrandedFoods": foods})
+    else: body = json.dumps({"BrandedFoods": foods}, indent=2)
     with zipfile.ZipFile(path, "w") as z: z.writestr("brandedDownload.json", body)
 
 OFF_COLS = ["code", "product_name", "brands", "countries_en", "serving_size", "serving_quantity", "ingredients_text", "categories_en",
@@ -137,3 +139,21 @@ class Build(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class USDALayout(unittest.TestCase):
+    """FoodData Central has shipped the Branded file one product per line and as one long line; both must read the same."""
+    def test_every_layout(self):
+        foods = [usda_food(10 + i, f"0001234500{i}", f"Thing {i}", "Acme", 100 + i, 1, 2, 3) for i in range(5)]
+        foods.append({"foodClass": "Survey", "fdcId": 99})
+        got = {}
+        for layout in ("lines", "one line", "pretty"):
+            d = tempfile.mkdtemp()
+            usda_zip(os.path.join(d, "b.zip"), foods, layout)
+            got[layout] = [r.id for r in sources.usda_branded(os.path.join(d, "b.zip"))]
+        self.assertEqual(got["lines"], ["10", "11", "12", "13", "14"])
+        self.assertEqual(got["one line"], got["lines"]); self.assertEqual(got["pretty"], got["lines"])
+
+    def test_objects_split_across_chunks(self):
+        body = json.dumps({"BrandedFoods": [{"a": i, "s": "x" * 50} for i in range(200)]})
+        items = list(sources.json_array_items(io.StringIO(body), chunk=37))
+        self.assertEqual([x["a"] for x in items], list(range(200)))

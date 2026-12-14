@@ -11,14 +11,36 @@ class Record:
     def __init__(self, **kw):
         for k in self.__slots__: setattr(self, k, kw.get(k))
 
+def json_array_items(f, chunk=1 << 22):
+    """The objects of the first JSON array in a text stream, one at a time, whatever the layout (one object per line, everything
+    on one line, or pretty-printed). Only one object plus one chunk is held in memory."""
+    dec = json.JSONDecoder()
+    buf, pos, started = "", 0, False
+    while True:
+        if not started:
+            i = buf.find("[", pos)
+            if i >= 0: started, pos = True, i + 1
+        if started:
+            while True:
+                while pos < len(buf) and buf[pos] in " \t\r\n,": pos += 1
+                if pos < len(buf) and buf[pos] == "]": return
+                if pos >= len(buf): break
+                try: obj, end = dec.raw_decode(buf, pos)
+                except ValueError: break                                    # object cut off at the chunk's end: read more
+                yield obj; pos = end
+        more = f.read(chunk)
+        if not more:
+            if started and buf[pos:].strip(): raise ValueError("unfinished JSON at the end of the file")
+            return
+        buf, pos = buf[pos:] + more, 0
+
 def usda_branded(path):
-    """USDA FoodData Central Branded Foods JSON (the zip as downloaded). Yields one Record per product line; discontinued products are skipped."""
+    """USDA FoodData Central Branded Foods JSON (the zip as downloaded). Yields one Record per product; discontinued products are skipped."""
     z = zipfile.ZipFile(path)
-    f = io.TextIOWrapper(z.open(z.infolist()[0]), encoding="utf8")
-    for line in f:
-        line = line.strip().rstrip(",")
-        if not line.startswith('{"foodClass"'): continue
-        d = json.loads(line)
+    member = max(z.infolist(), key=lambda i: i.file_size)
+    f = io.TextIOWrapper(z.open(member), encoding="utf8")
+    for d in json_array_items(f):
+        if not isinstance(d, dict) or d.get("foodClass", "Branded") != "Branded": continue
         if d.get("discontinuedDate"): continue
         code = gtin.canonical(d.get("gtinUpc"))
         if not code: continue

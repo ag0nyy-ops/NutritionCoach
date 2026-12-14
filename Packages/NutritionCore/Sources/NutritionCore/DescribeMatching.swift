@@ -36,9 +36,13 @@ public enum DescribeMatching {
 
     /// The database's own portion of a size ("1 medium" for medium), among a food's servings.
     public static func portion(_ size: PortionSize, of food: FoodCandidate) -> Serving? {
-        // the plainest label wins: "1 large" over "cup (4.86 large eggs)", where the size only describes another measure
-        ([food.serving] + food.servings).filter { !$0.isPer100g && !$0.label.contains("(") && hasSize(size, in: $0.label) }
-            .min { $0.label.count < $1.label.count }
+        // read the label without its parentheses: "1 large (180 g)" is large, "cup (4.86 large eggs)" is a cup; the plainest label wins
+        ([food.serving] + food.servings).filter { !$0.isPer100g && hasSize(size, in: outside($0.label)) }
+            .min { outside($0.label).count < outside($1.label).count }
+    }
+
+    static func outside(_ label: String) -> String {
+        label.replacingOccurrences(of: #"\([^)]*\)"#, with: " ", options: .regularExpression)
     }
 
     /// True when one item's calories are high enough that the portion is worth a second look (a "serving" of something that turned

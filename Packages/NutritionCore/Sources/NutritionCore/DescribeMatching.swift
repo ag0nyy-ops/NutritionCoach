@@ -38,7 +38,15 @@ public enum DescribeMatching {
     public static func portion(_ size: PortionSize, of food: FoodCandidate) -> Serving? {
         // read the label without its parentheses: "1 large (180 g)" is large, "cup (4.86 large eggs)" is a cup; the plainest label wins
         ([food.serving] + food.servings).filter { !$0.isPer100g && hasSize(size, in: outside($0.label)) }
-            .min { outside($0.label).count < outside($1.label).count }
+            .min { a, b in
+                // the size's own word first ("1 extra large" over "1 jumbo"), then the plainest label
+                let (ka, kb) = (rank(size, a), rank(size, b))
+                return ka != kb ? ka < kb : outside(a.label).count < outside(b.label).count
+            }
+    }
+
+    private static func rank(_ size: PortionSize, _ s: Serving) -> Int {
+        (" " + FoodText.normalize(outside(s.label)) + " ").contains(" " + FoodText.normalize(size.words[0]) + " ") ? 0 : 1
     }
 
     static func outside(_ label: String) -> String {

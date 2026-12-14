@@ -6,7 +6,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 |---|---|---|---|---|---|---|
 | Chipotle | 0 | 74 | yes | https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf | 2026-12-14 | Full. Every ingredient with portion size; build-your-own category structure included. |
 | McDonald's | 41 | 15 | yes | https://www.mcdonalds.com/us/en-us/about-our-food/nutrition-calculator.html | 2026-12-14 | Partial. Core items plus 15 ingredients from the calculator; 'No <ingredient>' wording confirmed. |
-| Subway | 26 | 63 | yes | https://www.subway.com/en-us/menunutrition/nutrition | 2026-12-14 | Partial. Every bread, protein, cheese, veggie and sauce (PDF pages 3-4); assembled sandwiches on PDF pages 1-2 not copied yet. |
+| Subway | 147 | 63 | yes, every bread, protein, cheese, veggie and sauce with its 6in portion; footlong, wrap and dressing scaling rules | https://www.subway.com/en-us/menunutrition/nutrition | 2026-12-14 | Full: whole Oct 2026 US PDF (linked from that page), all 4 pages incl. assembled subs, wraps, pockets, salads and bowls |
 | Taco Bell | 73 | 22 | calories only | https://www.tacobell.com/nutrition/info | 2026-12-14 | Partial. Core menu with full panels; add-ons are calories only; 'Fresco' confirmed. Cafe, value, breakfast, Cantina and drinks sections not copied. |
 | Chick-fil-A | 88 | 41 | yes | https://www.chick-fil-a.com/nutrition-allergens | 2026-12-14 | Full menu (default sizes) plus buns, filets, cheeses, toppings, sauces and dressings. |
 | Wendy's | 43 | 0 | no | https://order.wendys.com/us/en/national/menu/ | 2026-12-14 | Partial. 4 categories, calories only except Dave's Single; the US site has no per-ingredient data. |

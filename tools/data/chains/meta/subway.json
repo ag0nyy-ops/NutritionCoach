@@ -3,22 +3,55 @@
  "country": "US",
  "retrieved": "2026-12-14",
  "sources": [
-  {"url": "https://www.subway.com/en-us/menunutrition/nutrition", "what": "Official US nutrition page that links the PDF", "used_for": "finding the PDF"},
-  {"url": "https://media.subway.com/dam/urn:aaid:aem:f20a4541-8c88-496b-940d-4aa8318cae26/original/as/us-nutrition-en.pdf", "what": "Official 'U.S. Nutrition Information' PDF (4 pages; the PDF's internal title reads 'CAN Nutrition 9.2025' but the header says U.S.)", "used_for": "every row in this file"}
+  {
+   "url": "https://www.subway.com/en-us/menunutrition/nutrition",
+   "what": "Official US nutrition page that links the PDF",
+   "used_for": "finding the PDF"
+  },
+  {
+   "url": "https://media.subway.com/dam/urn:aaid:aem:f20a4541-8c88-496b-940d-4aa8318cae26/original/as/us-nutrition-en.pdf",
+   "what": "Official 'U.S. Nutrition Information' PDF (4 pages; the PDF's internal title reads 'CAN Nutrition 9.2025' but the header says U.S.)",
+   "used_for": "every row in this file (pages 1-4)"
+  }
  ],
- "extraction_note": "Typed by hand from zoomed screenshots of the PDF (it could not be downloaded as text). Values are as printed; '<1' kept as text. Vitamin A, vitamin C, calcium and iron are % Daily Value, as Subway prints them. Rows read: page 3 (egg-patty items, 8in pizzas, sliders, breads, every sauce, seasoning, vegetable, cheese and protein) and page 4 (remaining proteins, cookies, sides, soups). Pages 1 and 2 (assembled 6in sandwiches, salads, protein bowls, wraps) are NOT transcribed yet: they are sums of the components below, so the app can build them, but they should be added from the PDF before treating Subway as complete.",
+ "extraction_note": "Pages 3-4 (egg-patty items on Artisan Flatbread and wrap, 8in pizzas, sliders, breads, every sauce, seasoning, vegetable, cheese and protein, cookies, sides, soups) were typed from zoomed screenshots. Pages 1-2 (assembled 6in sandwiches, Fresh Fit, Kids' Mini Sub, wraps, Protein Pockets, salads, protein bowls, egg patty on Artisan Italian) were read from the PDF's own text layer in the browser on 2026-12-14 and checked against the page by length and character sum. Values are as printed; '<1' kept as text. Vitamin A, vitamin C, calcium and iron are % Daily Value, as Subway prints them. '**' (local favorite) markers and each section's 'values include' line are kept in the row note.",
  "ordering_model": {
   "type": "build_your_own",
   "steps": [
-   {"step": "Size / bread", "options": "breads section; 6in values, footlong = two 6in servings (double)"},
-   {"step": "Protein", "options": "proteins section; amounts are for a 6in sub or salad, double for footlong or wrap"},
-   {"step": "Cheese", "options": "cheese section; amount on a 6in sandwich, salad or wrap"},
-   {"step": "Vegetables", "options": "vegetables section; amount on a 6in sandwich or wrap, portions printed as rings/slices/strips/wheels/chips"},
-   {"step": "Sauces and condiments", "options": "condiments section; amount on a 6in sandwich or wrap; PDF says double sauce values for a salad dressing portion"},
-   {"step": "Seasonings", "options": "seasonings section"}
+   {
+    "step": "Size / bread",
+    "options": "breads section; 6in values, footlong = two 6in servings (double)"
+   },
+   {
+    "step": "Protein",
+    "options": "proteins section; amounts are for a 6in sub or salad, double for footlong or wrap"
+   },
+   {
+    "step": "Cheese",
+    "options": "cheese section; amount on a 6in sandwich, salad or wrap"
+   },
+   {
+    "step": "Vegetables",
+    "options": "vegetables section; amount on a 6in sandwich or wrap, portions printed as rings/slices/strips/wheels/chips"
+   },
+   {
+    "step": "Sauces and condiments",
+    "options": "condiments section; amount on a 6in sandwich or wrap; PDF says double sauce values for a salad dressing portion"
+   },
+   {
+    "step": "Seasonings",
+    "options": "seasonings section"
+   }
   ],
-  "scaling_rules": ["footlong = 2x every 6in value (PDF)", "wrap protein = 2x the 6in protein amount (PDF)", "salad dressing = 2x the sauce amount (PDF)"]
+  "scaling_rules": [
+   "footlong = 2x every 6in value (PDF)",
+   "wrap protein = 2x the 6in protein amount (PDF)",
+   "salad dressing = 2x the sauce amount (PDF)"
+  ]
  },
- "modifier_vocabulary": {"confirmed": [], "note": "No official Subway receipt or order-sticker glossary found; leave unmapped."},
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official Subway receipt or order-sticker glossary found; leave unmapped."
+ },
  "default_kind": "component"
 }

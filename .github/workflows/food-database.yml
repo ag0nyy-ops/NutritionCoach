@@ -1,0 +1,102 @@
+name: Food database
+
+# Builds grocery.sqlite from USDA Branded Foods + Open Food Facts, checks barcode coverage on the most-scanned US products,
+# and uploads the database as an artifact (it is too big for git). Also runs the NutritionCore Swift tests on macOS.
+on:
+  workflow_dispatch:
+    inputs:
+      fdc_url:
+        description: "USDA Branded Foods JSON zip URL (blank = find the newest)"
+        required: false
+  pull_request:
+    paths:
+      - "tools/fooddb/**"
+      - "Packages/NutritionCore/**"
+      - ".github/workflows/food-database.yml"
+  schedule:
+    - cron: "17 9 3 * *"   # monthly refresh (Open Food Facts exports nightly, USDA about twice a year)
+
+permissions:
+  contents: read
+
+concurrency:
+  group: food-database-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: cd tools && python3 -m unittest discover -s fooddb/tests -t fooddb
+      - name: Download sources
+        env:
+          FDC_BRANDED_URL: ${{ inputs.fdc_url }}
+        run: python3 tools/fooddb/fetch.py "$RUNNER_TEMP/fooddata" && ls -la "$RUNNER_TEMP/fooddata"
+      - name: Build grocery.sqlite
+        run: |
+          D="$RUNNER_TEMP/fooddata"
+          mkdir -p out
+          python3 tools/fooddb/build_grocery.py --usda "$D"/FoodData_Central_branded_food_json_*.zip \
+            --off "$D"/en.openfoodfacts.org.products.csv.gz --out out/grocery.sqlite --report out/report.json
+          python3 tools/fooddb/build_grocery.py --usda "$D"/FoodData_Central_branded_food_json_*.zip \
+            --out "$RUNNER_TEMP/usda-only.sqlite" --report out/report-usda-only.json
+      - name: Trim the copy that ships in the app
+        run: |
+          python3 tools/fooddb/trim.py --db out/grocery.sqlite --bundled App/Resources/foods.sqlite \
+            --out out/grocery-app.sqlite --max-mb 40 --report out/report-app.json
+      - name: Barcode coverage
+        run: |
+          python3 tools/fooddb/coverage.py --off "$RUNNER_TEMP/fooddata"/en.openfoodfacts.org.products.csv.gz \
+            --db out/grocery.sqlite --app-db out/grocery-app.sqlite --bundled App/Resources/foods.sqlite --usda-only-db "$RUNNER_TEMP/usda-only.sqlite" \
+            --sample 1000 --out out/coverage.json
+      - name: Summary
+        run: |
+          python3 - <<'PY'
+          import json, os
+          r = json.load(open("out/report.json")); c = json.load(open("out/coverage.json")); app = json.load(open("out/report-app.json"))
+          size = os.path.getsize("out/grocery.sqlite")
+          line = (f"full: {size/1e6:.0f} MB, {r.get('search rows')} search rows, {r.get('barcodes')} barcodes, "
+                  f"{c.get('found %')}% of top {c.get('sample')} US barcodes (USDA only {c.get('found usda only %')}%). "
+                  f"in the app: {app.get('size MB')} MB, {app.get('rows')} products, {app.get('barcodes')} barcodes, {c.get('found in app %')}%; "
+                  f"on the phone with the bundled foods: {c.get('found on the phone %')}%")
+          print(f"::notice title=Food database::{line}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write("## Food database\n\n" + line + "\n\n```json\n" + json.dumps({"report": r, "app": app, "coverage": c}, indent=1) + "\n```\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grocery-database
+          path: |
+            out/grocery.sqlite
+            out/report.json
+            out/report-usda-only.json
+            out/coverage.json
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grocery-app
+          path: |
+            out/grocery-app.sqlite
+            out/report-app.json
+            out/coverage.json
+          retention-days: 90
+
+  swift-tests:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Newest Xcode
+        run: |
+          X="$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
+          sudo xcode-select -s "$X" && xcodebuild -version
+      - name: NutritionCore tests
+        run: swift test --package-path Packages/NutritionCore

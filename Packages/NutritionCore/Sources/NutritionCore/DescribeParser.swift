@@ -21,7 +21,38 @@ public struct ParsedFoodItem: Sendable, Equatable {
     public var query: String               // what to search for, e.g. "chicken breast"
     public var quantity: Double            // 2, 1, 0.5 ...
     public var unit: DescribedUnit?        // nil = a count of the food itself ("2 chicken breasts")
-    public init(query: String, quantity: Double, unit: DescribedUnit? = nil) { self.query = query; self.quantity = quantity; self.unit = unit }
+    public var size: PortionSize?          // "medium fries", "large egg"
+    public var brand: String               // a restaurant or brand named with the food ("mcdonalds"), "" when none
+    public init(query: String, quantity: Double, unit: DescribedUnit? = nil, size: PortionSize? = nil, brand: String = "") {
+        self.query = query; self.quantity = quantity; self.unit = unit; self.size = size; self.brand = brand
+    }
+}
+
+/// A size word said with a food. It picks the portion of that size the database lists ("1 medium" fries = 145 g), never a number of its own.
+public enum PortionSize: String, Sendable, Codable, CaseIterable {
+    case kids, small, medium, large, extraLarge
+    /// The words for it, as people say them and as databases label portions.
+    public var words: [String] {
+        switch self {
+        case .kids: ["kids", "kid", "child", "childs", "children", "junior", "jr", "happy meal"]
+        case .small: ["small", "sm", "snack size", "snack"]
+        case .medium: ["medium", "med", "regular", "reg"]
+        case .large: ["large", "lg", "big"]
+        case .extraLarge: ["extra large", "xl", "jumbo", "super size", "supersize"]
+        }
+    }
+    /// The size a phrase names, matching whole words ("medium fries" → medium; "mediterranean" → nil).
+    public static func named(in text: String) -> PortionSize? {
+        let padded = " " + FoodText.normalize(text) + " "
+        for size in [PortionSize.extraLarge, .kids, .small, .medium, .large] where size.words.contains(where: { padded.contains(" \($0) ") }) { return size }
+        return nil
+    }
+    /// The phrase with this size's words taken out.
+    public func removed(from text: String) -> String {
+        var padded = " " + text.lowercased() + " "
+        for w in words.sorted(by: { $0.count > $1.count }) { padded = padded.replacingOccurrences(of: " \(w) ", with: " ") }
+        return padded.split(separator: " ").joined(separator: " ")
+    }
 }
 
 /// Rule-based fallback for describe-your-food, used when on-device Foundation Models isn't available.
@@ -90,8 +121,10 @@ public enum DescribeParser {
             if tokens.count > 1 { unit = u.0; tokens.removeFirst() }
         }
         if tokens.first == "of" { tokens.removeFirst() }
-        let name = tokens.joined(separator: " ").trimmingCharacters(in: .whitespaces)
+        var name = tokens.joined(separator: " ").trimmingCharacters(in: .whitespaces)
+        let size = PortionSize.named(in: name)
+        if let size, !size.removed(from: name).isEmpty { name = size.removed(from: name) }   // "medium fries" → fries, medium
         guard !name.isEmpty else { return nil }
-        return ParsedFoodItem(query: name, quantity: qty ?? 1, unit: unit)
+        return ParsedFoodItem(query: name, quantity: qty ?? 1, unit: unit, size: size)
     }
 }

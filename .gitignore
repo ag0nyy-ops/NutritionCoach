@@ -8,3 +8,10 @@ build/
 shots/
 build_dev/
 Config/Secrets.xcconfig
+
+# The grocery database and its source downloads are built, not committed (tools/fooddb/README.md)
+App/Resources/grocery.sqlite
+fooddata/
+tools/fooddb/report.json
+tools/fooddb/coverage.json
+__pycache__/

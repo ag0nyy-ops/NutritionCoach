@@ -209,7 +209,7 @@ final class FoodSearchEngineTests: XCTestCase {
         XCTAssertEqual(SearchFixture.index.bundleVersion, try BundledFoods.lines(SearchFixture.dataFile).header.version,
                        "App/Resources/foods.sqlite is older than tools/data/foods.bin: BUILD_INDEX=1 swift test --filter test_buildBundledIndex")
         XCTAssertTrue(SearchFixture.index.sources.contains { $0.name.contains("USDA") && $0.license.contains("Public domain") })
-        XCTAssertFalse(SearchFixture.index.sources.contains { $0.name.contains("Open Food Facts") }, "Open Food Facts data is never bundled")
+        XCTAssertFalse(SearchFixture.index.sources.contains { $0.name.contains("Open Food Facts") }, "foods.sqlite holds no Open Food Facts data: that is only in the separate grocery database, which carries its own attribution")
         XCTAssertEqual(SearchFixture.index.menuDataYear, 2018)
         // the shipped file is never written: caching into it directly changes nothing, and nothing appears beside it
         let shipped = try LocalFoodIndex(readOnly: SearchFixture.shipped.path)

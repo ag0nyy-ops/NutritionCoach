@@ -28,8 +28,12 @@ enum DescribeParsing {
 
     #if canImport(FoundationModels) && !targetEnvironment(simulator)
     @Generable struct GeneratedItem {
-        @Guide(description: "The food to search for, without quantity or unit, singular, e.g. 'chicken breast' or 'jasmine rice'")
+        @Guide(description: "The food to search for, without quantity, unit, size or brand, singular, e.g. 'chicken breast', 'jasmine rice', 'fries'")
         var name: String
+        @Guide(description: "A restaurant or brand named with the food, e.g. 'mcdonalds' for 'medium mcdonalds fries'. Empty when none was said.")
+        var brand: String
+        @Guide(description: "Exactly one of: kids, small, medium, large, extraLarge, when a size was said ('medium fries', '2 large eggs'). Empty otherwise.")
+        var size: String
         @Guide(description: "How many units. 2 for '2 chicken breasts', 1 for 'a cup'")
         var quantity: Double
         @Guide(description: "Exactly one of: gram, ounce, pound, cup, tablespoon, teaspoon, milliliter, fluidOunce, slice, piece, serving. Empty when counting the food itself (2 chicken breasts, 3 eggs).")
@@ -38,12 +42,13 @@ enum DescribeParsing {
     @Generable struct GeneratedMeal { var items: [GeneratedItem] }
 
     private static func parseOnDevice(_ text: String) async throws -> [ParsedFoodItem] {
-        let session = LanguageModelSession(instructions: "Split a description of food someone ate into separate foods. Give each food's plain name, quantity and unit. Do not invent foods.")
+        let session = LanguageModelSession(instructions: "Split a description of food someone ate into separate foods. Give each food's plain name, brand, size, quantity and unit, only as the person said them. Do not invent foods and never give calories or nutrition: those come from the food database.")
         let r = try await session.respond(to: text, generating: GeneratedMeal.self)
         return r.content.items.compactMap { g in
             let name = g.name.trimmingCharacters(in: .whitespaces)
             guard !name.isEmpty else { return nil }
-            return ParsedFoodItem(query: name, quantity: g.quantity > 0 ? g.quantity : 1, unit: DescribedUnit(rawValue: g.unit))
+            return ParsedFoodItem(query: name, quantity: g.quantity > 0 ? g.quantity : 1, unit: DescribedUnit(rawValue: g.unit),
+                                  size: PortionSize(rawValue: g.size), brand: g.brand.trimmingCharacters(in: .whitespaces))
         }
     }
     #endif
@@ -59,15 +64,13 @@ struct DescribedRow: Identifiable {
     var include = true
     var prep: FoodState = .none
     var confidence: String
-    /// Set when no database entry exists and the model's own numbers are being used (always labelled "AI estimate").
-    var isAI = false
-    var aiNutrition: Nutrition?
     var dot: Color = .green
+    /// Always the matched database entry's numbers; nothing without a match.
     var nutrition: Nutrition {
-        if let m = match { return Cooking.per100g(m.per100g, from: m.state, to: prep, yield: m.cookedYield).forGrams(grams) }
-        return aiNutrition ?? Nutrition()
+        guard let m = match else { return Nutrition() }
+        return Cooking.per100g(m.per100g, from: m.state, to: prep, yield: m.cookedYield).forGrams(grams)
     }
-    var hasNumbers: Bool { match != nil || aiNutrition != nil }
+    var hasNumbers: Bool { match != nil }
 }
 
 struct DescribeView: View {
@@ -175,17 +178,16 @@ struct DescribeView: View {
             Button { editing = r } label: {
                 HStack(spacing: 10) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(r.match?.name ?? (r.isAI ? r.item.query.capitalized : "No match for “\(r.item.query)”")).font(.body).oneLineUnlessLargeText()
+                        Text(r.match?.name ?? "No match for “\(r.item.query)”").font(.body).oneLineUnlessLargeText()
                         Text(amountText(r)).font(.footnote).foregroundStyle(.secondary)
                         HStack(spacing: 5) {
                             if isPhoto { Circle().fill(r.dot).frame(width: 8, height: 8).accessibilityHidden(true) }
-                            Text(r.confidence).font(.caption).foregroundStyle(r.isAI ? Color.orange : Color.secondary.opacity(0.8)).lineLimit(2)
+                            Text(r.confidence).font(.caption).foregroundStyle(r.dot == .green ? Color.secondary.opacity(0.8) : Color.orange).lineLimit(2)
                         }
                     }
                     Spacer(minLength: 8)
                     VStack(alignment: .trailing, spacing: 0) {
                         Text(r.hasNumbers ? NumFmt.int(r.nutrition.kcal) : "—").font(Theme.Typography.metricSmall).foregroundStyle(.secondary)
-                        if r.isAI && r.hasNumbers { Text("AI estimate").font(.caption2.weight(.semibold)).foregroundStyle(.orange) }
                     }
                 }
                 .padding(.vertical, 10).padding(.trailing, 16).contentShape(Rectangle())
@@ -227,15 +229,7 @@ struct DescribeView: View {
 
     private func addAll() {
         for r in included {
-            guard let c = r.match else {
-                // no database entry: log the model's guess as a Quick Add, named and labelled as an AI estimate
-                if let n = r.aiNutrition {
-                    let e = FoodRepository.quickAdd(n, meal: meal, day: day, context: context)
-                    e.title = r.item.query.capitalized; e.sourceName = "AI estimate"; try? context.save()
-                    router.addedCount += 1
-                }
-                continue
-            }
+            guard let c = r.match else { continue }                              // no database entry, no numbers: never a model guess
             let food = FoodRepository.upsert(c, context: context)
             FoodRepository.log(food: food, grams: r.grams, prep: r.prep, unit: .grams, amount: r.grams, meal: meal, day: day, context: context)
             router.addedCount += 1

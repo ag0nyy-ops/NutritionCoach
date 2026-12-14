@@ -1,0 +1,17 @@
+{
+ "chain": "Whataburger",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://wbimageserver.whataburger.com/Nutrition.pdf", "what": "Whataburger nutrition guide PDF, the only 'Nutritional Information' link on whataburger.com (footer). It says 'Nutritional information as of March 29, 2021' (file code nh-nutrition-0421).", "used_for": "every row"},
+  {"url": "https://whataburger.com/", "what": "Whataburger's own site, whose footer links the PDF above. Its online menu needs a store picked and showed no nutrition table.", "used_for": "source link"}
+ ],
+ "extraction_note": "All 243 rows of the 2-page guide were copied as printed. The guide is dated March 29, 2021, so the current menu may differ (new or dropped items, changed recipes); it is still the guide Whataburger links today. Names split over two lines in the PDF were joined by hand, and four rows the reader could not split were typed from the glyph positions. Footnotes: '*' = limited market only, dagger = limited time only (both moved to the note). No grams per serving are printed, so serving_g is empty. Texas Toast is printed as what it adds to the #13-#15 meals. Jalapeño sodium is printed as a range (90-140 mg) and kept as text.",
+ "ordering_model": {
+  "type": "fixed_menu_with_add_ons",
+  "component_sections": ["Add-Ons", "Condiments", "Dipping Sauces & Dressings"],
+  "note": "Burgers and sandwiches are fixed builds (#1-#16, Jr. and seasonal). Customizing means adding from Add-Ons (avocado, egg, bacon per slice, grilled peppers and onions, jalapeños, small or large American cheese per slice, Monterey Jack, cheddar, blue cheese, green chiles, mushrooms) and sauces or dressings by the portion cup. The guide has no values for buns, patties or the standard toppings, so removing something can't be logged."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

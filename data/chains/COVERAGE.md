@@ -32,7 +32,7 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Pizza Hut | 613 | 574 | crust, sauce, cheese, each topping and drizzles per slice by size and crust; dressings, dips, wing sauces | https://www.nutritionix.com/pizza-hut/menu/premium (linked from pizzahut.com/c/content/nutrition) | 2026-12-14 | done |
 | Papa John's | 494 | 290 | crust, sauce (light/regular/extra), cheese (light/regular/extra) and each topping per slice by size and crust; dipping sauces, extras | https://www.papajohns.com/company/nutritional-details/index.html (14 pages, linked from papajohns.com/company/nutrition-allergen-information.html) | 2026-12-14 | done |
 | Little Caesars | 48 | 34 | base pizza (cheese) and each topping for whole custom round and Detroit-Style pizzas; stuffed crust add-on | https://littlecaesars.com/static/usnutritionguide.pdf (linked from littlecaesars.com/en-us/menu/nutrition/) | 2026-12-14 | done |
-| Culver's |  |  |  |  |  | Not started |
+| Culver's | 279 | 30 | sauces, dressings and condiments per cup or packet; burgers by patty count, custard by scoops or size | https://www.nutritionix.com/culvers/menu/premium (linked from culvers.com/nutrition-and-allergen-guide) | 2026-12-14 | done |
 | Whataburger |  |  |  |  |  | Not started |
 | In-N-Out Burger |  |  |  |  |  | Not started |
 | Shake Shack |  |  |  |  |  | Not started |

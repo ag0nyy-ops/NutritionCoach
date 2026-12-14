@@ -1,0 +1,17 @@
+{
+ "chain": "Culver's",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.nutritionix.com/culvers/menu/premium", "what": "Culver's nutrition table, 'Last Updated: 12/11/2026'. culvers.com/nutrition-and-allergen-guide sends visitors to Culver's nutrition menu at r.nutritionix.com/culvers/landing, hosted by its nutrition vendor; this is that official table's full view, not a third-party database.", "used_for": "every row"},
+  {"url": "https://www.culvers.com/nutrition-and-allergen-guide", "what": "Culver's own nutrition and allergen page that links to the table above.", "used_for": "source link"}
+ ],
+ "extraction_note": "All 309 rows of the table (12 sections) were copied as printed, including '<1' and '<5' values; thousands separators were removed. The table prints no grams per serving, so serving_g is empty; serving holds the size from the item name (Single/Double/Triple patties, scoops, pieces, Small/Medium/Large/Mini/Family, pint). The table's footer says values are estimates for standard portions, within 10% of the actual meal. A newer-dated table was chosen over the older PDF guide at cdn.culvers.com (January 2026). Kids' Meals rows repeat the regular items. Rows under 'Test and LTOs (preview only)' are test, regional or limited-time items. Odd printed values are kept and flagged in the note.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sizes",
+  "component_sections": ["Sauces, Dressings & Condiments"],
+  "note": "Burgers come Single, Double or Triple; custard comes by scoop count or cup size; sides and soups by size. Value baskets and dinners are listed as their own rows. Sauces, dressings and condiments are per cup or packet and can be added to any order. The table gives no per-topping values, so a changed burger can only be logged as the listed burger."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

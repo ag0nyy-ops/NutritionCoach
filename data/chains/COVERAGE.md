@@ -43,8 +43,8 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Sweetgreen | 56 | 0 | no; default builds listed with ingredient grams, no per-ingredient nutrition | https://www.sweetgreen.com/nutrition/nomad (NoMad, New York location; menus vary by location) | 2026-12-14 | done |
 | CAVA | 59 | 54 | yes, every base, main, topping, dip/spread, dressing and kids' part (no portion weights printed) | https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf (linked from cava.com/nutrition) | 2026-12-14 | done |
 | Dutch Bros | 909 | 6 | Nutritional Guide PDF: every drink by type and size (12 columns incl. caffeine; protein coffee adds calcium, Myst adds magnesium/vitamin C without units), toppings, espresso shots, food, seasonal pages | https://www.dutchbros.com/website/menu/nutritional-guide.pdf | 2026-12-14 | done |
-| Tim Hortons |  |  |  |  |  | Not started |
-| Carl's Jr. |  |  |  |  |  | Not started |
+| Tim Hortons | 0 | 0 | no | https://www.timhortons.com/allergens | 2026-12-14 | Skipped: the US site has no nutrition guide or explorer (only an allergen PDF); nutrition shows only per item inside a store's online menu |
+| Carl's Jr. | 129 | 5 | dipping sauces only; no per-topping or per-patty data | https://www.carlsjr.com/nutritional_info | 2026-12-14 | Full: every table on the page (updated Dec 4 2026) with serving grams for food, drinks by fl oz; whole items only |
 | Hardee's |  |  |  |  |  | Not started |
 | Del Taco |  |  |  |  |  | Not started |
 | El Pollo Loco |  |  |  |  |  | Not started |

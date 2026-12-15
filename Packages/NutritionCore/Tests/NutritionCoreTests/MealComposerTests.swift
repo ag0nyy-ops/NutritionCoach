@@ -11,23 +11,35 @@ final class MealComposerTests: XCTestCase {
     }
     func test_everyModeHasRecipesAndTheyScaleToTheRoom() throws {
         let t = try templates()
-        for mode in [MealMode.lots, .little, .instant] {
-            XCTAssertGreaterThanOrEqual(t.filter { $0.mode == mode.rawValue }.count, 5, "\(mode)")
-            for seed in 0..<10 as Range<UInt64> {
-                let b = MealBudget(targetKcal: 2000, eatenKcal: 0, heldBackKcal: 0)
-                let m = try XCTUnwrap(MealComposer.compose(mode: mode, templates: t, budget: b, seed: seed, resolve: fake), "\(mode) \(seed)")
-                XCTAssertLessThanOrEqual(m.total.kcal, b.room); XCTAssertGreaterThan(m.total.kcal, 150); XCTAssertFalse(m.steps.isEmpty)
+        for meal in ["breakfast", "lunch", "dinner", "snacks"] {
+            XCTAssertGreaterThanOrEqual(t.filter { $0.meal == meal }.count, 100, meal)
+            for mode in [MealMode.lots, .little, .instant] {
+                for seed in 0..<6 as Range<UInt64> {
+                    let b = MealBudget(targetKcal: 2000, eatenKcal: 0, heldBackKcal: 0).sized(for: meal, breakfastLogged: false)
+                    let m = try XCTUnwrap(MealComposer.compose(mode: mode, meal: meal, templates: t, budget: b, seed: seed, resolve: fake), "\(meal) \(mode) \(seed)")
+                    XCTAssertLessThanOrEqual(m.total.kcal, b.room); XCTAssertFalse(m.steps.isEmpty)
+                }
             }
         }
-        XCTAssertNil(MealComposer.compose(mode: .instant, templates: t, budget: MealBudget(targetKcal: 2000, eatenKcal: 1900, heldBackKcal: 0), seed: 1, resolve: fake))
+        XCTAssertNil(MealComposer.compose(mode: .instant, meal: "lunch", templates: t, budget: MealBudget(targetKcal: 2000, eatenKcal: 1950, heldBackKcal: 0), seed: 1, resolve: fake))
+    }
+    func test_mealSizes() {
+        let b = MealBudget(targetKcal: 2000, eatenKcal: 0, heldBackKcal: 0)
+        XCTAssertEqual(b.sized(for: "breakfast", breakfastLogged: false).room, 400)
+        XCTAssertEqual(b.sized(for: "lunch", breakfastLogged: true).room, 600)
+        XCTAssertEqual(b.sized(for: "lunch", breakfastLogged: false).room, 800)
+        XCTAssertEqual(b.sized(for: "snacks", breakfastLogged: true).room, 200)
+        var d = MealBudget(targetKcal: 2000, eatenKcal: 1000, heldBackKcal: 200)
+        XCTAssertEqual(d.sized(for: "dinner", breakfastLogged: true).room, 800)   // everything left except the snacks' 10%
+        d.eatenKcal = 600; XCTAssertEqual(d.sized(for: "dinner", breakfastLogged: true).room, 1100)
     }
     func test_anIngredientThatDoesNotResolveSkipsTheRecipeAndSodiumCeilingsHold() throws {
         let t = try templates()
         var b = MealBudget(targetKcal: 2000, eatenKcal: 0, heldBackKcal: 0); b.headroom = ["sodium": 150]
         for seed in 0..<6 as Range<UInt64> {
-            if let m = MealComposer.compose(mode: .little, templates: t, budget: b, seed: seed, resolve: fake) { XCTAssertLessThanOrEqual(m.total.sodiumMg, 150.001) }
+            if let m = MealComposer.compose(mode: .little, meal: "lunch", templates: t, budget: b, seed: seed, resolve: fake) { XCTAssertLessThanOrEqual(m.total.sodiumMg, 150.001) }
         }
-        XCTAssertNil(MealComposer.compose(mode: .little, templates: t, budget: MealBudget(targetKcal: 2000, eatenKcal: 0, heldBackKcal: 0), seed: 1, resolve: { _ in nil }))
+        XCTAssertNil(MealComposer.compose(mode: .little, meal: "lunch", templates: t, budget: MealBudget(targetKcal: 2000, eatenKcal: 0, heldBackKcal: 0), seed: 1, resolve: { _ in nil }))
     }
     func test_fastFoodPicksFromAnyChainsMenuWithinTheRoom() throws {
         for chain in ["mcdonalds", "wendys", "tacobell", "chickfila", "whataburger"] {

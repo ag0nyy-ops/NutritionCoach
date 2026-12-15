@@ -17,6 +17,19 @@ public struct MealBudget: Sendable, Equatable {
     }
     public var remaining: Double { max(0, targetKcal - eatenKcal) }
     public var room: Double { max(0, min(targetKcal * capShare, remaining - heldBackKcal)) }
+
+    /// The budget for a generated meal. Breakfast is always light; lunch is medium after a breakfast and heavy without one; dinner takes almost
+    /// everything left, keeping the snacks' share back; a snack stays small.
+    public func sized(for meal: String, breakfastLogged: Bool) -> MealBudget {
+        var b = self
+        switch meal {
+        case "breakfast": b.capShare = 0.20
+        case "lunch": b.capShare = breakfastLogged ? 0.30 : 0.40
+        case "dinner": b.capShare = 0.55; b.heldBackKcal = min(heldBackKcal, targetKcal * 0.10)
+        default: b.capShare = 0.10
+        }
+        return b
+    }
     /// Protein this meal can add before the day passes the soft ceiling.
     public var proteinRoom: Double? { proteinTarget.map { max(0, $0 * proteinCeilingShare - eatenProtein) } }
     /// The worst ceiling a build would pass, as the nutrient and how far over (in its own unit). Nil when it stays under all of them.

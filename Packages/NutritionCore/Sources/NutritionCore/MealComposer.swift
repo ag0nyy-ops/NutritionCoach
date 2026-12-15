@@ -19,7 +19,7 @@ public enum MealMode: String, Sendable, CaseIterable, Identifiable {
 /// A recipe from `data/meal-recipes.json`.
 public struct RecipeTemplate: Decodable, Sendable, Equatable {
     public struct Ingredient: Decodable, Sendable, Equatable { public let label: String, prefix: String, grams: Double }
-    public let mode: String, title: String, minutes: Int
+    public let meal: String, mode: String, title: String, minutes: Int
     public let steps: [String]
     public let ingredients: [Ingredient]
 
@@ -70,32 +70,38 @@ public enum MealComposer {
         return MealPart(label: ing.label, candidate: f.candidate, grams: g, nutrition: n, micros: NutrientMath.scaled(f.candidate.micros, by: g / 100), isMenuItem: false)
     }
 
-    /// A recipe of `mode` scaled to fit the budget, or nil when nothing fits. `resolve` finds the food for an ingredient (your own food first,
-    /// else the database); a recipe with an ingredient that doesn't resolve is skipped, not guessed at. `seed` picks among the ones that fit.
-    public static func compose(mode: MealMode, templates: [RecipeTemplate], budget: MealBudget, seed: UInt64,
+    /// A recipe for `meal` in `mode`, scaled to fit the budget, or nil when nothing fits. When the meal has nothing in that mode that fits, the nearest mode
+    /// is tried (lots → little → instant). `resolve` finds the food for an ingredient (your own food first, else the database); a recipe with an
+    /// ingredient that doesn't resolve is skipped, not guessed at. `seed` picks among the ones that fit, preferring ones that need little scaling.
+    public static func compose(mode: MealMode, meal: String, templates: [RecipeTemplate], budget: MealBudget, seed: UInt64,
                                resolve: (RecipeTemplate.Ingredient) -> ResolvedFood?) -> GeneratedMeal? {
-        guard budget.room >= 150, mode != .fastFood else { return nil }
+        guard budget.room >= 100, mode != .fastFood else { return nil }
         var rng = SplitMix(seed: seed)
-        var fits: [GeneratedMeal] = []
-        for t in templates.filter({ $0.mode == mode.rawValue }).shuffled(using: &rng) {
-            let foods = t.ingredients.map { ($0, resolve($0)) }
-            guard foods.allSatisfy({ $0.1 != nil }) else { continue }
-            let base = foods.reduce(0.0) { $0 + $1.1!.candidate.per100g.forGrams($1.0.grams).kcal }
-            guard base > 0 else { continue }
-            var s = min(1.8, max(0.5, budget.room * 0.97 / base))
-            var meal: GeneratedMeal
-            repeat {
-                meal = GeneratedMeal(mode: mode, title: t.title, minutes: t.minutes, steps: t.steps, parts: foods.map { part($0.0, $0.1!, scale: s) })
-                let n = meal.total
-                if n.kcal <= budget.room && budget.breach(n, micros: meal.micros) == nil { break }
-                s -= 0.1
-            } while s >= 0.45
-            let n = meal.total
-            guard n.kcal <= budget.room, budget.breach(n, micros: meal.micros) == nil else { continue }
-            if let pr = budget.proteinRoom, n.protein > pr { continue }
-            fits.append(meal)
+        let order: [MealMode] = { switch mode { case .lots: [.lots, .little, .instant]; case .little: [.little, .instant, .lots]; default: [.instant, .little, .lots] } }()
+        for m in order {
+            var fits: [(GeneratedMeal, Double)] = []
+            for t in templates.filter({ $0.meal == meal && $0.mode == m.rawValue }).shuffled(using: &rng) {
+                let foods = t.ingredients.map { ($0, resolve($0)) }
+                guard foods.allSatisfy({ $0.1 != nil }) else { continue }
+                let base = foods.reduce(0.0) { $0 + $1.1!.candidate.per100g.forGrams($1.0.grams).kcal }
+                guard base > 0 else { continue }
+                let ratio = budget.room * 0.97 / base
+                var s = min(1.8, max(0.5, ratio))
+                var g: GeneratedMeal
+                repeat {
+                    g = GeneratedMeal(mode: m, title: t.title, minutes: t.minutes, steps: t.steps, parts: foods.map { part($0.0, $0.1!, scale: s) })
+                    let n = g.total
+                    if n.kcal <= budget.room && budget.breach(n, micros: g.micros) == nil { break }
+                    s -= 0.1
+                } while s >= 0.45
+                let n = g.total
+                guard n.kcal <= budget.room, budget.breach(n, micros: g.micros) == nil else { continue }
+                if let pr = budget.proteinRoom, n.protein > pr { continue }
+                fits.append((g, ratio))
+            }
+            if let best = fits.first(where: { $0.1 >= 0.75 && $0.1 <= 1.35 }) ?? fits.first { return best.0 }
         }
-        return fits.first
+        return nil
     }
 }
 

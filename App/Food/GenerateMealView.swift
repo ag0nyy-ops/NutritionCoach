@@ -14,10 +14,11 @@ enum DayBudget {
         let eaten = today.map(\.nutrition)
         let idx = Meal.allCases.firstIndex(of: meal) ?? 0
         let held = (idx + 1 ..< Meal.allCases.count).reduce(0.0) { $0 + MealBudget.defaultShare($1) } * t.kcal
+        let breakfastLogged = today.contains { $0.meal == .breakfast }
         var b = MealBudget(targetKcal: t.kcal, eatenKcal: eaten.reduce(0) { $0 + $1.kcal }, heldBackKcal: held,
                            proteinTarget: t.protein > 0 ? t.protein : nil, eatenProtein: eaten.reduce(0) { $0 + $1.protein })
         b.headroom = LimitWatch.headroom(amounts: sum.values, targets: NutrientTargetStore.targets())
-        return (b, sum.values, sum.partial)
+        return (b.sized(for: meal.rawValue, breakfastLogged: breakfastLogged), sum.values, sum.partial)
     }
 }
 
@@ -175,9 +176,9 @@ struct GeneratedMealView: View {
         working = true; defer { working = false }
         if mode == .fastFood { outcome = await fastFood(budget); return }
         let templates = (Bundle.main.url(forResource: "meal-recipes", withExtension: "json").flatMap { try? Data(contentsOf: $0) }.flatMap { try? RecipeTemplate.load($0) }) ?? []
-        let wanted = templates.filter { $0.mode == mode.rawValue }.flatMap(\.ingredients)
+        let wanted = templates.filter { $0.meal == meal.rawValue }.flatMap(\.ingredients)
         let resolved = await resolveAll(wanted)
-        let g = MealComposer.compose(mode: mode, templates: templates, budget: budget, seed: seed) { resolved[$0.prefix] }
+        let g = MealComposer.compose(mode: mode, meal: meal.rawValue, templates: templates, budget: budget, seed: seed) { resolved[$0.prefix] }
         outcome = g.map(Outcome.meal) ?? .none("Not enough room left for \(meal.name.lowercased()), or every idea would pass a nutrient limit. Try another mode.")
     }
 

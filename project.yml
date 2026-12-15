@@ -32,6 +32,12 @@ targets:
         buildPhase: resources
       - path: data/chains/chipotle.json
         buildPhase: resources
+      - path: data/chains/mcdonalds.json        # pieces for editing a burger from its item page
+        buildPhase: resources
+      - path: data/chains/innout.json
+        buildPhase: resources
+      - path: data/chains/whataburger.json
+        buildPhase: resources
       - Widgets/AppOpenIntents.swift       # the controls' and widget buttons' open-app intents run in the app
     configFiles:                           # USDA_FDC_API_KEY comes from Config/Secrets.xcconfig (git-ignored)
       Debug: Config/App.xcconfig

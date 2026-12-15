@@ -53,6 +53,7 @@ struct FoodDetailView: View {
     /// The menu year of the bundled chain menus, for a chain's own menu item.
     @State private var menuYear: Int?
     @State private var editAsCustom = false
+    @State private var editBurger = false
 
     init(target: FoodDetailTarget) {
         self.target = target
@@ -121,6 +122,9 @@ struct FoodDetailView: View {
                             Text("kcal").font(Theme.Typography.metricMedium).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                         }
                         HStack(spacing: 8) { macro("Protein", n.protein, .protein); macro("Carbs", n.carbs, .carbs); macro("Fat", n.fat, .fat) }
+                        if !isEdit, food.source == .restaurant, ChainMenuStore.burgerMenu(brand: food.brand, itemName: food.name) != nil {
+                            Button("Edit", systemImage: "slider.horizontal.3") { editBurger = true }.buttonStyle(.bordered).padding(.top, 4)
+                        }
                     }
                     .frame(maxWidth: .infinity)
                     .accessibilityElement(children: .combine)
@@ -166,6 +170,11 @@ struct FoodDetailView: View {
             }
             .sensoryFeedback(.success, trigger: saved)
             .task { if food.source == .restaurant { menuYear = await FoodSearchHub.shared.engine.index?.menuDataYear } }
+            .sheet(isPresented: $editBurger) {
+                if let m = ChainMenuStore.burgerMenu(brand: food.brand, itemName: food.name) {
+                    BurgerEditView(menu: m, itemName: food.name, fallback: n, meal: meal, day: target.day).presentationDetents([.large])
+                }
+            }
             .sheet(isPresented: $editAsCustom) {
                 // the item as the chain published it, ready to correct; saving makes a custom food under the same restaurant and closes this sheet
                 let s = food.serving

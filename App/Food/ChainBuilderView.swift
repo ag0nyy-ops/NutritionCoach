@@ -6,11 +6,23 @@ import HealthDesign
 
 /// Which chains have a build-your-own screen: the ones whose component data ships in the app (`data/chains/<name>.json`).
 enum ChainMenuStore {
-    private static let files = ["subway": "subway", "chipotle": "chipotle"]
-    static func menu(for place: String) -> ChainBuilderMenu? {
-        guard let file = files.first(where: { place.lowercased().contains($0.key) })?.value,
-              let url = Bundle.main.url(forResource: file, withExtension: "json"), let data = try? Data(contentsOf: url) else { return nil }
+    /// Chains with a build-your-own screen (Places → chain → Build your own).
+    private static let builders = ["subway": "subway", "chipotle": "chipotle"]
+    /// Chains whose burgers can be edited from the item page.
+    private static let burgers = ["mcdonald": "mcdonalds", "in-n-out": "innout", "whataburger": "whataburger"]
+
+    private static func load(_ file: String) -> ChainBuilderMenu? {
+        guard let url = Bundle.main.url(forResource: file, withExtension: "json"), let data = try? Data(contentsOf: url) else { return nil }
         return try? ChainBuilderMenu(json: data)
+    }
+    static func menu(for place: String) -> ChainBuilderMenu? {
+        builders.first { place.lowercased().contains($0.key) }.flatMap { load($0.value) }
+    }
+    /// The chain's data for editing one of its burgers, when the item is a burger and the chain data has pieces to edit.
+    static func burgerMenu(brand: String, itemName: String) -> ChainBuilderMenu? {
+        let n = itemName.lowercased()
+        guard ["burger", "whopper", "pounder", "mcdouble", "big mac", "double-double", "hamburger", "daily double"].contains(where: n.contains) else { return nil }
+        return burgers.first { brand.lowercased().contains($0.key) }.flatMap { load($0.value) }
     }
 }
 

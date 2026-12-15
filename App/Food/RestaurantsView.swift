@@ -76,6 +76,11 @@ struct RestaurantsView: View {
         let categories = index?.menuCategories(chain: place) ?? []
         let mine = library.filter { $0.source == .custom && $0.brand.caseInsensitiveCompare(place) == .orderedSame }.map(FoodRepository.candidate)
         return List {
+            if let menu = ChainMenuStore.menu(for: place) {
+                Section { NavigationLink("Build your own", destination: { ChainBuilderView(menu: menu, meal: meal, day: day) }) } footer: {
+                    Text("Pick the pieces; the total follows. Amounts start at regular.")
+                }
+            }
             if !mine.isEmpty { Section("My Items") { ForEach(mine) { c in itemRow(c, title: c.name) } } }
             if !categories.isEmpty {
                 Section("Menu") {

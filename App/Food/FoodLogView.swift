@@ -75,6 +75,7 @@ private struct DayLog: View {
     @Environment(\.dynamicTypeSize) private var typeSize
     @Query private var entries: [LogEntry]
     @Query private var status: [DayStatus]
+    @State private var generating: GenerateRequest?
     @Query(sort: \DailyTarget.effectiveFrom) private var targets: [DailyTarget]
     private var importModel = HealthImportModel.shared
 
@@ -99,6 +100,7 @@ private struct DayLog: View {
             Section { statsRow }
             ForEach(Meal.allCases, id: \.self) { meal in mealSection(meal) }
         }
+        .sheet(item: $generating) { GenerateMealSheet(meal: $0.meal, day: day).tallSheet() }
         .listStyle(.insetGrouped)
         .listSectionSpacing(.compact)
         .contentMargins(.bottom, 80, for: .scrollContent)
@@ -199,6 +201,9 @@ private struct DayLog: View {
                     Label("Add Food", systemImage: "plus.circle.fill").foregroundStyle(Color.actionGreen)
                 }
             }
+            Button { generating = GenerateRequest(meal: meal) } label: {
+                Label("Generate meal", systemImage: "sparkles").foregroundStyle(Color.actionGreen)
+            }
         } header: {
             HStack(alignment: .firstTextBaseline) {
                 Text(meal.name).font(.headline).foregroundStyle(.primary)
@@ -217,6 +222,32 @@ private struct DayLog: View {
         FoodRepository.removeFromHealth(e)
         context.delete(e)
         try? context.save()
+    }
+}
+
+struct GenerateRequest: Identifiable { let id = UUID(); let meal: Meal }
+
+/// "Generate meal" under Add Food: pick a chain, and its builder opens with a build already made to fit what's left of today for this meal.
+struct GenerateMealSheet: View {
+    let meal: Meal
+    let day: Date
+    @Environment(\.dismiss) private var dismiss
+    var body: some View {
+        NavigationStack {
+            List {
+                Section {
+                    ForEach(ChainMenuStore.builderPlaces, id: \.self) { place in
+                        if let menu = ChainMenuStore.menu(for: place) {
+                            NavigationLink(place) { ChainBuilderView(menu: menu, meal: meal, day: day, autoGenerate: true, onDone: { dismiss() }) }
+                        }
+                    }
+                } header: { Text("Pick a place") } footer: {
+                    Text("Fills \(meal.name.lowercased()) with a build that fits what's left of today's targets, holding room back for later meals and keeping nutrient limits in mind. Use Try another for a different one.")
+                }
+            }
+            .navigationTitle("Generate \(meal.name)").navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close") { dismiss() } } }
+        }
     }
 }
 

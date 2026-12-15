@@ -8,6 +8,7 @@ import HealthDesign
 enum ChainMenuStore {
     /// Chains with a build-your-own screen (Places → chain → Build your own).
     private static let builders = ["subway": "subway", "chipotle": "chipotle"]
+    static let builderPlaces = ["Subway", "Chipotle"]
     /// Chains whose burgers can be edited from the item page.
     private static let burgers = ["mcdonald": "mcdonalds", "in-n-out": "innout", "whataburger": "whataburger"]
 
@@ -76,6 +77,9 @@ struct ChainBuilderView: View {
     let menu: ChainBuilderMenu
     let meal: Meal
     let day: Date
+    /// Opened from "Generate meal": make a build as soon as the screen appears, and call `onDone` instead of just going back after logging.
+    var autoGenerate = false
+    var onDone: (() -> Void)?
 
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
@@ -150,7 +154,7 @@ struct ChainBuilderView: View {
         .healthPage()
         .navigationTitle("\(menu.chain), CUSTOM").navigationBarTitleDisplayMode(.inline)
         .safeAreaInset(edge: .bottom) { bottomBar }
-        .onAppear { applyType() }
+        .onAppear { applyType(); if autoGenerate && state.amounts.count <= 1 && generatedFrom == nil { generate() } }
         .onChange(of: typeIndex) { _, _ in applyType() }
         .sheet(item: Binding(get: { openStep.map { StepRef(id: $0) } }, set: { openStep = $0?.id })) { ref in
             if let st = layout.steps.first(where: { $0.id == ref.id }) { PickerSheet(step: st, groups: st.groups.compactMap(group), state: $state) }
@@ -225,7 +229,7 @@ struct ChainBuilderView: View {
         let e = FoodRepository.quickAdd(total, meal: meal, day: day, context: context)
         e.extras = buildAmounts
         try? context.save()
-        saved.toggle(); dismiss()
+        saved.toggle(); (onDone ?? dismiss.callAsFunction)()
     }
 
     private func pill(_ text: String, symbol: String, tint: Color) -> some View {

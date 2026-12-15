@@ -98,13 +98,6 @@ private struct DayLog: View {
             }
             Section { statsRow }
             ForEach(Meal.allCases, id: \.self) { meal in mealSection(meal) }
-            // after the meals: you mark the day complete once you've logged them, so it reads in that order
-            Section {
-                Toggle("Day Complete", isOn: Binding(
-                    get: { status.first?.isComplete ?? false },
-                    set: { FoodRepository.setComplete($0, day: day, context: context) }))
-                    .sensoryFeedback(.selection, trigger: status.first?.isComplete)
-            } footer: { completeFooter }
         }
         .listStyle(.insetGrouped)
         .listSectionSpacing(.compact)
@@ -139,17 +132,6 @@ private struct DayLog: View {
         }
         .padding(.vertical, 8)
         .accessibilityElement(children: .combine)
-    }
-
-    /// The explanation lives in the section footer, like every other setting.
-    @ViewBuilder private var completeFooter: some View {
-        let kcal = entries.totals.kcal
-        VStack(alignment: .leading, spacing: 4) {
-            Text("Mark a day complete when you've logged everything. Only complete days count toward your expenditure.")
-            if status.first?.isComplete == true, kcal < Completeness.floorMarked || kcal > Completeness.ceiling {
-                Label("This day has \(kcal < Completeness.floorMarked ? "under 500" : "over 8,000") kcal, so it won't count toward your expenditure.", systemImage: "info.circle")
-            }
-        }
     }
 
     /// With a target: what's left (or "over") and a bar of how far along the day is, like the Health app's progress cards. Without: what you've eaten.

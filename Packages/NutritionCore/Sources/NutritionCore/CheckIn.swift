@@ -141,7 +141,7 @@ public enum CheckInEngine {
         }
         if i.weekCompleteDays < 4 {
             flags.append(.badLogging)
-            notes.append("Only \(i.weekCompleteDays) of the last 7 days counted. A day counts once you mark it complete in the Food Log, and days with implausibly low or high calories are ignored.")
+            notes.append("Only \(i.weekCompleteDays) of the last 7 days counted. A day counts once it has ended with food logged, and days with implausibly low or high calories are ignored.")
             return proposal(.keep, i.currentKcal, "Too few complete days this week to adjust. Keeping your targets.")
         }
 

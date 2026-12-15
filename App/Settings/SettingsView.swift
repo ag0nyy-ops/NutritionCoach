@@ -89,13 +89,13 @@ struct SettingsView: View {
         }
     }
 
-    /// Every Settings row gets the same icon: a white symbol on a coloured rounded square, like Apple's own Settings.
+    /// Every Settings row gets the same icon: the plain symbol in its colour, no square behind it.
     private func settingsLabel(_ title: String, _ symbol: String, _ tint: Color, destructive: Bool = false) -> some View {
         Label {
             Text(title).foregroundStyle(destructive ? Color.red : Color.primary)
         } icon: {
-            Image(systemName: symbol).font(.callout.weight(.semibold)).foregroundStyle(.white)
-                .frame(width: 30, height: 30).background(tint, in: .rect(cornerRadius: Theme.Radius.icon))
+            Image(systemName: symbol).font(.callout.weight(.semibold)).foregroundStyle(tint)
+                .frame(width: 30, height: 30)
         }
     }
 

@@ -86,15 +86,39 @@ struct ChainBuilderView: View {
     private func component(_ id: String) -> BuilderComponent? { menu.groups.flatMap(\.components).first { $0.id == id } }
     private var picked: [BuilderComponent] { menu.groups.flatMap(\.components).filter { state.amount(of: $0) > 0 } }
 
-    /// The day's budget for this meal, from today's target and what is already logged. Nil with no target set.
+    /// Today's logged nutrient amounts (sodium, saturated fat, vitamins and so on), summed from what is already in the log.
+    private var todayPanel: (values: NutrientAmounts, partial: Set<String>) {
+        let cal = Calendar.current
+        let sum = NutrientMath.sum(entries.filter { cal.isDate($0.timestamp, inSameDayAs: day) }.map(\.panel))
+        return (sum.values, sum.partial)
+    }
+    /// The build as nutrient amounts, in the same keys the log uses.
+    private var buildAmounts: NutrientAmounts { Self.amounts(of: total, micros: state.micros(in: menu)) }
+    static func amounts(of n: Nutrition, micros: NutrientAmounts) -> NutrientAmounts {
+        var m = micros
+        for (k, v) in [("sodium", n.sodiumMg), ("saturatedFat", n.satFat), ("cholesterol", n.cholesterolMg), ("fiber", n.fiber), ("sugar", n.sugar)] where v > 0 { m[k] = v }
+        return m
+    }
+
+    /// The day's budget for this meal, from today's target, what is already logged and how much room is left under each nutrient ceiling.
+    /// Nil with no target set.
     private var budget: MealBudget? {
         guard let t = targets.baseTarget(on: day), t.kcal > 0 else { return nil }
         let cal = Calendar.current
         let eaten = entries.filter { cal.isDate($0.timestamp, inSameDayAs: day) }.map(\.nutrition)
         let idx = Meal.allCases.firstIndex(of: meal) ?? 0
         let held = (idx + 1 ..< Meal.allCases.count).reduce(0.0) { $0 + MealBudget.defaultShare($1) } * t.kcal
-        return MealBudget(targetKcal: t.kcal, eatenKcal: eaten.reduce(0) { $0 + $1.kcal }, heldBackKcal: held,
-                          proteinTarget: t.protein > 0 ? t.protein : nil, eatenProtein: eaten.reduce(0) { $0 + $1.protein })
+        var b = MealBudget(targetKcal: t.kcal, eatenKcal: eaten.reduce(0) { $0 + $1.kcal }, heldBackKcal: held,
+                           proteinTarget: t.protein > 0 ? t.protein : nil, eatenProtein: eaten.reduce(0) { $0 + $1.protein })
+        b.headroom = LimitWatch.headroom(amounts: todayPanel.values, targets: NutrientTargetStore.targets())
+        return b
+    }
+    /// The nutrient this build pushes closest to (or past) its ceiling for the day, when that is 80% or more.
+    private var limitNote: LimitStatus? {
+        guard !state.amounts.isEmpty else { return nil }
+        var all = todayPanel.values
+        for (k, v) in buildAmounts { all[k, default: 0] += v }
+        return LimitWatch.statuses(amounts: all, partial: todayPanel.partial, targets: NutrientTargetStore.targets()).first { $0.level >= .close }
     }
     private var fitIt: FitSuggestion? { budget.flatMap { MealGenerator.fitSuggestion(menu: menu, state: state, budget: $0) } }
 
@@ -158,6 +182,9 @@ struct ChainBuilderView: View {
 
     private var bottomBar: some View {
         VStack(spacing: 8) {
+            if let n = limitNote {
+                pill("\(n.limit.nutrient.displayName) \(n.level == .over ? "over" : "close to") today's limit with this: \(Int((n.fraction * 100).rounded()))%", symbol: "exclamationmark.triangle.fill", tint: n.level == .over ? Theme.Palette.recoveryLow : Theme.Palette.recoveryStrained)
+            }
             if let b = budget, let g = generatedFrom, g == state {
                 pill("Fits today: leaves \(Int(b.leftAfter(total.kcal).rounded())) kcal for later", symbol: "checkmark.circle.fill", tint: Theme.Palette.calories)
             } else if noRoom {
@@ -172,13 +199,21 @@ struct ChainBuilderView: View {
                         .background(Color(red: 0.07, green: 0.30, blue: 0.15), in: Theme.Shapes.control)
                 }
                 .buttonStyle(.plain).disabled(budget == nil)
-                Button { FoodRepository.quickAdd(total, meal: meal, day: day, context: context); saved.toggle(); dismiss() } label: {
+                Button { log() } label: {
                     Text("Log \(Int(total.kcal.rounded())) kcal").frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.healthPrimary).disabled(state.amounts.isEmpty)
             }
         }
         .padding(.horizontal).padding(.vertical, 10).background(.bar)
+    }
+
+    /// Logs the build as one entry with its calories and macros, plus every nutrient the chain lists, so the day's limits see it.
+    private func log() {
+        let e = FoodRepository.quickAdd(total, meal: meal, day: day, context: context)
+        e.extras = buildAmounts
+        try? context.save()
+        saved.toggle(); dismiss()
     }
 
     private func pill(_ text: String, symbol: String, tint: Color) -> some View {

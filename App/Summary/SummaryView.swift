@@ -28,6 +28,7 @@ struct SummaryView: View {
         if DebugLaunch.flag("summaryLayoutAll") { return SummaryLayout.allCards() }          // `-summaryLayoutAll YES`: every card, for tests and screenshots (not saved)
         #endif
         StrategyStore.addNutrientCardsOnce()
+        StrategyStore.addLimitsCardOnce()
         return StrategyStore.summaryCards
     }()
     @State private var editMode: EditMode = {
@@ -219,6 +220,10 @@ struct SummaryView: View {
         case .fat: macroCard(.fat, wide: c.size == .wide)
         case .waterCaffeine: drinksCard(wide: c.size == .wide)
         case .mealsToday: mealsCard
+        case .limits:
+            let sum = NutrientMath.sum(todays.map(\.panel))
+            let _ = nutrientTargetsJSON
+            LimitsCard(amounts: sum.values, partial: sum.partial, targets: NutrientTargetStore.targets())
         case .electrolytes, .keyMinerals, .vitamins:
             if let g = c.kind.nutrientGroup {
                 let sum = NutrientMath.sum(todays.map(\.panel))

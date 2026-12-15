@@ -9,6 +9,8 @@ public struct MealBudget: Sendable, Equatable {
     public var proteinTarget: Double?
     public var eatenProtein = 0.0
     public var proteinCeilingShare = 1.2     // protein past 120% of the target is wasted
+    /// Room left under each nutrient ceiling today (`LimitWatch.headroom`). A meal that would pass one is trimmed, like one over on calories.
+    public var headroom: [String: Double] = [:]
     public init(targetKcal: Double, eatenKcal: Double, heldBackKcal: Double, proteinTarget: Double? = nil, eatenProtein: Double = 0) {
         self.targetKcal = targetKcal; self.eatenKcal = eatenKcal; self.heldBackKcal = heldBackKcal
         self.proteinTarget = proteinTarget; self.eatenProtein = eatenProtein
@@ -17,6 +19,18 @@ public struct MealBudget: Sendable, Equatable {
     public var room: Double { max(0, min(targetKcal * capShare, remaining - heldBackKcal)) }
     /// Protein this meal can add before the day passes the soft ceiling.
     public var proteinRoom: Double? { proteinTarget.map { max(0, $0 * proteinCeilingShare - eatenProtein) } }
+    /// The worst ceiling a build would pass, as the nutrient and how far over (in its own unit). Nil when it stays under all of them.
+    public func breach(_ n: Nutrition, micros: NutrientAmounts) -> (nutrient: Nutrient, over: Double)? {
+        var amounts = micros
+        amounts[Nutrient.sodium.rawValue] = n.sodiumMg; amounts[Nutrient.saturatedFat.rawValue] = n.satFat
+        var worst: (Nutrient, Double, Double)?
+        for (k, room) in headroom {
+            guard let nut = Nutrient(rawValue: k), let a = amounts[k], a > room + 0.001 else { continue }
+            let rel = (a - room) / max(room, 1)
+            if worst == nil || rel > worst!.2 { worst = (nut, a - room, rel) }
+        }
+        return worst.map { ($0.0, $0.1) }
+    }
     /// What the day has left after a meal of `kcal`.
     public func leftAfter(_ kcal: Double) -> Double { max(0, remaining - kcal) }
 
@@ -31,11 +45,14 @@ public struct FitSuggestion: Equatable, Sendable {
     public let kind: Kind
     public let savedKcal: Double
     public let fits: Bool
+    /// Set when a nutrient ceiling, not calories, is what the change fixes: "keeps sodium under its limit".
+    public let reason: String?
     public var text: String {
         let n = Int(savedKcal.rounded())
+        let tail = (fits ? ", fits" : "") + (reason.map { " (\($0))" } ?? "")
         switch kind {
-        case .drop: return "drop the \(component.name.lowercased()): −\(n) kcal" + (fits ? ", fits" : "")
-        case .lighter(let a, let b): return "go lighter on \(component.name.lowercased()) (\(Self.f(a)) → \(Self.f(b))): −\(n) kcal" + (fits ? ", fits" : "")
+        case .drop: return "drop the \(component.name.lowercased()): −\(n) kcal" + tail
+        case .lighter(let a, let b): return "go lighter on \(component.name.lowercased()) (\(Self.f(a)) → \(Self.f(b))): −\(n) kcal" + tail
         }
     }
     private static func f(_ a: Double) -> String { a.formatted(.number.precision(.fractionLength(0...2))) }
@@ -50,18 +67,26 @@ public enum MealGenerator {
     /// Score each candidate by what it saves against what it costs; protein is the last thing cut under the ceiling, and the first once past it.
     public static func fitSuggestion(menu: ChainBuilderMenu, state s: BuilderState, budget: MealBudget) -> FitSuggestion? {
         let total = s.total(in: menu), over = total.kcal - budget.room
-        guard over > 0.5 else { return nil }
+        let breach = budget.breach(total, micros: s.micros(in: menu))
+        guard over > 0.5 || breach != nil else { return nil }
+        func ok(_ t: BuilderState) -> Bool {
+            let n = t.total(in: menu)
+            return n.kcal <= budget.room + 0.5 && budget.breach(n, micros: t.micros(in: menu)) == nil
+        }
         let pastCeiling = budget.proteinRoom.map { total.protein > $0 } ?? false
         var best: (FitSuggestion, Double)?
         for (c, a) in removable(menu, s) {
             let newA = a >= 2 ? a - 1 : 0
+            var t = s; t.set(c, to: newA)
             let saved = c.nutrition.kcal * s.sizeFactor * (a - newA)
             let lostP = c.nutrition.protein * s.sizeFactor * (a - newA)
-            guard saved > 0 else { continue }
-            let fits = saved >= over
-            // lower is better: protein lost per kcal saved; past the ceiling the protein itself counts in favour of cutting it
-            let cost = (pastCeiling ? -lostP : lostP) / saved + (fits ? 0 : 1000 - saved)
-            let sug = FitSuggestion(component: c, kind: newA == 0 ? .drop : .lighter(from: a, to: newA), savedKcal: saved, fits: fits)
+            // a change that only helps a nutrient ceiling can save no calories; it still counts when it clears the breach
+            let helpsBreach = breach.map { b in budget.breach(t.total(in: menu), micros: t.micros(in: menu)).map { $0.over < b.over } ?? true } ?? false
+            guard saved > 0 || helpsBreach else { continue }
+            let fits = ok(t)
+            let cost = (pastCeiling ? -lostP : lostP) / max(saved, 1) + (fits ? 0 : 1000 - saved)
+            let reason = over <= 0.5 ? breach.map { "keeps \($0.nutrient.displayName.lowercased()) under its limit" } : nil
+            let sug = FitSuggestion(component: c, kind: newA == 0 ? .drop : .lighter(from: a, to: newA), savedKcal: saved, fits: fits, reason: reason)
             if best == nil || cost < best!.1 { best = (sug, cost) }
         }
         return best?.0
@@ -90,8 +115,9 @@ public enum MealGenerator {
             }
         }
         // too big: apply the same cuts "Fit it" would, until it fits
+        func tooBig(_ t: BuilderState) -> Bool { let n = t.total(in: menu); return n.kcal > budget.room || budget.breach(n, micros: t.micros(in: menu)) != nil }
         var guardCount = 0
-        while s.total(in: menu).kcal > budget.room, guardCount < 30, let f = fitSuggestion(menu: menu, state: s, budget: budget) {
+        while tooBig(s), guardCount < 30, let f = fitSuggestion(menu: menu, state: s, budget: budget) {
             switch f.kind { case .drop: s.set(f.component, to: 0); case .lighter(_, let b): s.set(f.component, to: b) }
             guardCount += 1
         }
@@ -99,9 +125,10 @@ public enum MealGenerator {
         if let main = menu.groups.first(where: { ["proteins", "protein"].contains($0.name.lowercased()) })?.components.first(where: { s.amount(of: $0) == 1 }) {
             var t = s; t.set(main, to: 2)
             let tot = t.total(in: menu)
-            if tot.kcal <= budget.room, budget.proteinRoom.map({ tot.protein <= $0 }) ?? true, s.total(in: menu).kcal < budget.room * 0.8 { s = t }
+            if tot.kcal <= budget.room, budget.breach(tot, micros: t.micros(in: menu)) == nil, budget.proteinRoom.map({ tot.protein <= $0 }) ?? true, s.total(in: menu).kcal < budget.room * 0.8 { s = t }
         }
-        return s.total(in: menu).kcal <= budget.room ? s : nil
+        let end = s.total(in: menu)
+        return end.kcal <= budget.room && budget.breach(end, micros: s.micros(in: menu)) == nil ? s : nil
     }
 }
 

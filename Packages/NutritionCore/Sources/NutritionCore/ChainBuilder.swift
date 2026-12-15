@@ -8,6 +8,9 @@ public struct BuilderComponent: Hashable, Identifiable, Sendable {
     public let name: String, group: String
     public let unit: String?              // the chain's own serving words ("4 oz", "2 strips"), shown beside the amount
     public let nutrition: Nutrition       // for one regular amount
+    /// What the chain also publishes, keyed by `Nutrient.rawValue`, in that nutrient's unit: added sugar, and vitamin A, vitamin C, calcium and iron
+    /// (the chain gives % Daily Value; converted with the FDA's Daily Values). Missing stays missing, never a guess.
+    public let micros: [String: Double]
 }
 
 public struct BuilderGroup: Hashable, Identifiable, Sendable {
@@ -35,8 +38,15 @@ public struct ChainBuilderMenu: Sendable {
             func v(_ k: String) -> Double { (r.nutrients[k] ?? nil)?.v ?? 0 }
             let n = Nutrition(kcal: v("cal"), protein: v("protein_g"), carbs: v("carb_g"), fat: v("fat_g"), fiber: v("fiber_g"),
                               sugar: v("sugar_g"), sodiumMg: v("sodium_mg"), satFat: v("sat_fat_g"), cholesterolMg: v("chol_mg"))
+            func has(_ k: String) -> Bool { (r.nutrients[k] ?? nil) != nil }
+            var m: [String: Double] = [:]
+            if has("added_sugar_g") { m[Nutrient.addedSugar.rawValue] = v("added_sugar_g") }
+            if has("vit_a_dv_pct") { m[Nutrient.vitaminA.rawValue] = v("vit_a_dv_pct") * 9 }          // DV 900 mcg RAE
+            if has("vit_c_dv_pct") { m[Nutrient.vitaminC.rawValue] = v("vit_c_dv_pct") * 0.9 }        // DV 90 mg
+            if has("calcium_dv_pct") { m[Nutrient.calcium.rawValue] = v("calcium_dv_pct") * 13 }      // DV 1,300 mg
+            if has("iron_dv_pct") { m[Nutrient.iron.rawValue] = v("iron_dv_pct") * 0.18 }             // DV 18 mg
             if by[r.section] == nil { order.append(r.section) }
-            by[r.section, default: []].append(BuilderComponent(name: r.name, group: r.section, unit: r.serving, nutrition: n))
+            by[r.section, default: []].append(BuilderComponent(name: r.name, group: r.section, unit: r.serving, nutrition: n, micros: m))
         }
         chain = f.chain
         groups = order.map { BuilderGroup(name: $0, components: by[$0]!) }
@@ -70,6 +80,13 @@ public struct BuilderState: Equatable, Sendable {
     /// The text field's contents: "2", "1.5" or "1,5". Nil when it isn't a number, so return can leave the old value alone.
     public static func parseAmount(_ s: String) -> Double? {
         Double(s.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: "."))
+    }
+
+    /// The listed micronutrients and added sugar of the build. Only what the chain publishes; a nutrient no picked piece lists is absent.
+    public func micros(in menu: ChainBuilderMenu) -> NutrientAmounts {
+        var t: NutrientAmounts = [:]
+        for g in menu.groups { for c in g.components { if let a = amounts[c.id] { for (k, v) in c.micros { t[k, default: 0] += v * a * sizeFactor } } } }
+        return t
     }
 
     public func total(in menu: ChainBuilderMenu) -> Nutrition {

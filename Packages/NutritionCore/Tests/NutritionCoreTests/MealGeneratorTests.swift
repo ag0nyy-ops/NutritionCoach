@@ -44,3 +44,35 @@ final class MealGeneratorTests: XCTestCase {
         XCTAssertNil(MealGenerator.fitSuggestion(menu: m, state: s, budget: MealBudget(targetKcal: 5000, eatenKcal: 0, heldBackKcal: 0)))
     }
 }
+
+final class NutrientLimitTests: XCTestCase {
+    func test_closestToItsCeilingComesFirstAndWarnsFromEightyPercent() {
+        let s = LimitWatch.statuses(amounts: ["sodium": 1900, "saturatedFat": 21, "vitaminC": 100], partial: ["sodium"], targets: [:])
+        XCTAssertEqual(s[0].limit.nutrient, .saturatedFat); XCTAssertEqual(s[0].level, .over)
+        XCTAssertEqual(s[1].limit.nutrient, .sodium); XCTAssertEqual(s[1].level, .close); XCTAssertTrue(s[1].partial)   // 1900 / 2300 = 83%
+        XCTAssertEqual(s[2].level, .fine); XCTAssertEqual(s.last?.level, .notLogged)
+        XCTAssertNotNil(s[1].advice); XCTAssertNil(s[2].advice)
+        XCTAssertNil(NutrientLimits.table[.potassium], "no invented ceiling")
+    }
+    func test_yourOwnCeilingWinsAndHeadroomIsWhatsLeft() {
+        let t: [Nutrient: NutrientTarget] = [.sodium: .atMost(1500)]
+        XCTAssertEqual(NutrientLimits.limit(for: .sodium, targets: t)?.ceiling, 1500)
+        XCTAssertEqual(LimitWatch.headroom(amounts: ["sodium": 1000], targets: t)["sodium"], 500)
+        XCTAssertEqual(LimitWatch.headroom(amounts: [:], targets: [:])["saturatedFat"], 20)
+    }
+    func test_theGeneratorStaysUnderASodiumCeilingAndFitItNamesTheReason() throws {
+        let url = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+            .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("data/chains/subway.json")
+        let m = try ChainBuilderMenu(json: Data(contentsOf: url))
+        var b = MealBudget(targetKcal: 2500, eatenKcal: 0, heldBackKcal: 0)
+        b.headroom = ["sodium": 900]
+        for seed in 0..<15 as Range<UInt64> {
+            guard let s = MealGenerator.generate(menu: m, from: BuilderState(), budget: b, seed: seed) else { continue }
+            XCTAssertLessThanOrEqual(s.total(in: m).sodiumMg, 900.001, "seed \(seed)")
+        }
+        var s = BuilderState()
+        for (g, n) in [("proteins", "Pastrami"), ("cheese", "American")] { let grp = m.groups.first { $0.name == g }!; s.add(grp.components.first { $0.name == n }!, in: grp) }
+        let f = try XCTUnwrap(MealGenerator.fitSuggestion(menu: m, state: s, budget: b))
+        XCTAssertTrue(f.fits)
+    }
+}

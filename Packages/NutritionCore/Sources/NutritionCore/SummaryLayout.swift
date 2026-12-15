@@ -9,6 +9,8 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
     case mealsToday
     /// Today's nutrients against their targets, one card per group, furthest under target first.
     case electrolytes, keyMinerals, vitamins
+    /// The five nutrients closest to a harmful or effective limit today; tap for the full list.
+    case limits
 
     /// The nutrient group a nutrient card shows.
     public var nutrientGroup: NutrientBoardGroup? {
@@ -34,6 +36,7 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .electrolytes: "Electrolytes"
         case .keyMinerals: "Key Minerals"
         case .vitamins: "Vitamins"
+        case .limits: "Limits"
         }
     }
     public var subtitle: String {
@@ -55,6 +58,7 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .electrolytes: "Sodium, potassium, magnesium and more against your targets"
         case .keyMinerals: "Iron, zinc, copper, manganese, selenium and iodine"
         case .vitamins: "A, C, D, E, K and the B vitamins against your targets"
+        case .limits: "What is closest to a harmful or effective limit today"
         }
     }
     public var symbol: String {
@@ -76,6 +80,7 @@ public enum SummaryCardKind: String, Codable, CaseIterable, Sendable, Hashable {
         case .electrolytes: "bolt.heart.fill"
         case .keyMinerals: "diamond.fill"
         case .vitamins: "pills.fill"
+        case .limits: "exclamationmark.triangle.fill"
         }
     }
 }
@@ -105,7 +110,7 @@ public enum SummaryLayout {
     /// tile or a full-width card.
     public static func allowedSizes(_ k: SummaryCardKind) -> [SummaryCardSize] {
         switch k {
-        case .rings, .activityRings, .mealsToday, .electrolytes, .keyMinerals, .vitamins: [.wide]
+        case .rings, .activityRings, .mealsToday, .electrolytes, .keyMinerals, .vitamins, .limits: [.wide]
         case .weightAndBody: [.large]
         case .trendWeight, .expenditure, .stepsAndEnergy, .bodyFat, .leanMass, .caloriesLeft, .protein, .carbs, .fat, .waterCaffeine: [.small, .wide]
         }
@@ -126,7 +131,7 @@ public enum SummaryLayout {
         [.init(kind: .rings), .init(kind: .caloriesLeft), .init(kind: .protein), .init(kind: .mealsToday), .init(kind: .activityRings), .init(kind: .trendWeight),
          .init(kind: .bodyFat), .init(kind: .leanMass), .init(kind: .expenditure), .init(kind: .stepsAndEnergy), .init(kind: .waterCaffeine),
          .init(kind: .carbs), .init(kind: .fat), .init(kind: .weightAndBody), .init(kind: .electrolytes), .init(kind: .keyMinerals),
-         .init(kind: .vitamins)]
+         .init(kind: .vitamins), .init(kind: .limits)]
     }
 
     /// The three nutrient cards, appended once to a layout that doesn't have them yet (the caller remembers that it did this, so

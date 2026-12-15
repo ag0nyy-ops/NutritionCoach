@@ -71,6 +71,7 @@ public enum SettingsKey {
     public static let healthEnabled = "healthEnabled"    // Bool, Health connected
     public static let dailyPick = "dailyPick"            // DailyPick raw value
     public static let dampenOutliers = "dampenOutliers"  // Bool
+    public static let limitsCardAdded = "limitsCardAdded"         // Bool: the Limits card was added to Summary once
     public static let nutrientCardsAdded = "nutrientCardsAdded"   // Bool: the three nutrient cards were added to Summary once
     public static let summaryLayout = "summaryLayout"   // JSON [SummaryCardConfig]: which cards the Summary shows, in order and size
     public static let showHighlights = "summaryShowHighlights"   // Bool, default true: the Highlights section under the Summary cards
@@ -153,6 +154,12 @@ public enum StrategyStore {
         guard !d.bool(forKey: SettingsKey.nutrientCardsAdded) else { return }
         summaryCards = SummaryLayout.addingNutrientCards(summaryCards)
         d.set(true, forKey: SettingsKey.nutrientCardsAdded)
+    }
+    /// Puts the Limits card on Summary the first time this build runs. Only once, so removing it sticks.
+    public static func addLimitsCardOnce() {
+        guard !d.bool(forKey: SettingsKey.limitsCardAdded) else { return }
+        if !summaryCards.contains(where: { $0.kind == .limits }) { summaryCards = summaryCards + [.init(kind: .limits)] }
+        d.set(true, forKey: SettingsKey.limitsCardAdded)
     }
     /// nil = never offered. "shown" or "completed" = it has been offered; it never presents itself again (the Plan tab has a row to redo it).
     public static var dietSetupState: String? {

@@ -4,7 +4,7 @@ import Foundation
 /// Amount 1 is "regular". Meats and cheeses start there. Subs and bowls take more than one meat, subs more than one cheese.
 
 public struct BuilderComponent: Hashable, Identifiable, Sendable {
-    public var id: String { group + "/" + name }
+    public var id: String { group + "/" + name + "/" + (unit ?? "") }   // two pieces can share a name (a slice and a double portion)
     public let name: String, group: String
     public let unit: String?              // the chain's own serving words ("4 oz", "2 strips"), shown beside the amount
     public let nutrition: Nutrition       // for one regular amount
@@ -22,18 +22,36 @@ public struct BuilderGroup: Hashable, Identifiable, Sendable {
     static let singleChoice: Set<String> = ["breads", "base"]
 }
 
+/// A published menu item (a whole sandwich or bowl), with the chain's own numbers.
+public struct BuilderItem: Hashable, Sendable {
+    public let name: String, section: String
+    public let nutrition: Nutrition
+    /// The item's ingredient list when the chain data has one: component names, with a count ("... x2").
+    public let ingredients: [String]?
+}
+
 public struct ChainBuilderMenu: Sendable {
     public let chain: String
     public let groups: [BuilderGroup]
+    public let items: [BuilderItem]
 
     /// Reads a `data/chains/<chain>.json` file. Only component rows are used. A missing number counts as zero, never a guess.
     public init(json: Data) throws {
-        struct File: Decodable { let chain: String; let rows: [Row] }
+        struct File: Decodable { let chain: String; let rows: [Row]; let ordering_model: Model?
+            struct Model: Decodable { let ingredient_lists: [String: [String]]? } }
         struct Row: Decodable { let section: String; let name: String; let kind: String; let serving: String?; let nutrients: [String: Num?] }
         /// A number, or text like "<1" or "105-169" that the chain printed instead. Text counts as zero, never a guess.
         struct Num: Decodable { let v: Double; init(from d: Decoder) throws { let c = try d.singleValueContainer(); v = (try? c.decode(Double.self)) ?? 0 } }
         let f = try JSONDecoder().decode(File.self, from: json)
-        var order: [String] = [], by: [String: [BuilderComponent]] = [:]
+        var order: [String] = [], by: [String: [BuilderComponent]] = [:], items: [BuilderItem] = []
+        func nutrition(_ r: Row) -> Nutrition {
+            func v(_ k: String) -> Double { (r.nutrients[k] ?? nil)?.v ?? 0 }
+            return Nutrition(kcal: v("cal"), protein: v("protein_g"), carbs: v("carb_g"), fat: v("fat_g"), fiber: v("fiber_g"),
+                             sugar: v("sugar_g"), sodiumMg: v("sodium_mg"), satFat: v("sat_fat_g"), cholesterolMg: v("chol_mg"))
+        }
+        for r in f.rows where r.kind == "item" {
+            items.append(BuilderItem(name: r.name, section: r.section, nutrition: nutrition(r), ingredients: f.ordering_model?.ingredient_lists?[r.name]))
+        }
         for r in f.rows where r.kind == "component" {
             func v(_ k: String) -> Double { (r.nutrients[k] ?? nil)?.v ?? 0 }
             let n = Nutrition(kcal: v("cal"), protein: v("protein_g"), carbs: v("carb_g"), fat: v("fat_g"), fiber: v("fiber_g"),
@@ -48,7 +66,7 @@ public struct ChainBuilderMenu: Sendable {
             if by[r.section] == nil { order.append(r.section) }
             by[r.section, default: []].append(BuilderComponent(name: r.name, group: r.section, unit: r.serving, nutrition: n, micros: m))
         }
-        chain = f.chain
+        chain = f.chain; self.items = items
         groups = order.map { BuilderGroup(name: $0, components: by[$0]!) }
     }
 }

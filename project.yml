@@ -28,15 +28,10 @@ targets:
       - App
       - Widgets/TrendWidgetViews.swift     # also compiled into the app for the DEBUG widget gallery
       - Widgets/NutritionWidgetViews.swift
-      - path: data/chains/subway.json         # component data for the build-your-own screen
+      - path: data/chains                 # every chain's menu and component data (builders, burger edits, fast food generator)
+        type: folder
         buildPhase: resources
-      - path: data/chains/chipotle.json
-        buildPhase: resources
-      - path: data/chains/mcdonalds.json        # pieces for editing a burger from its item page
-        buildPhase: resources
-      - path: data/chains/innout.json
-        buildPhase: resources
-      - path: data/chains/whataburger.json
+      - path: data/meal-recipes.json      # recipes for the meal generator
         buildPhase: resources
       - Widgets/AppOpenIntents.swift       # the controls' and widget buttons' open-app intents run in the app
     configFiles:                           # USDA_FDC_API_KEY comes from Config/Secrets.xcconfig (git-ignored)

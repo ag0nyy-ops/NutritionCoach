@@ -13,9 +13,20 @@ enum ChainMenuStore {
     private static let burgers = ["mcdonald": "mcdonalds", "in-n-out": "innout", "whataburger": "whataburger"]
 
     private static func load(_ file: String) -> ChainBuilderMenu? {
-        guard let url = Bundle.main.url(forResource: file, withExtension: "json"), let data = try? Data(contentsOf: url) else { return nil }
+        guard let url = Bundle.main.url(forResource: file, withExtension: "json", subdirectory: "chains"), let data = try? Data(contentsOf: url) else { return nil }
         return try? ChainBuilderMenu(json: data)
     }
+    /// Every chain in the bundled data: its file name and the chain's own name. Read once.
+    static let chains: [(file: String, name: String)] = {
+        let urls = Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: "chains") ?? []
+        struct Name: Decodable { let chain: String }
+        return urls.compactMap { u in
+            (try? Data(contentsOf: u)).flatMap { try? JSONDecoder().decode(Name.self, from: $0) }.map { (u.deletingPathExtension().lastPathComponent, $0.chain) }
+        }.sorted { $0.name.localizedCaseInsensitiveCompare($1.name) == .orderedAscending }
+    }()
+    static func menu(file: String) -> ChainBuilderMenu? { load(file) }
+    /// Chains that have a build-your-own screen.
+    static let builderFiles: Set<String> = Set(builders.values)
     static func menu(for place: String) -> ChainBuilderMenu? {
         builders.first { place.lowercased().contains($0.key) }.flatMap { load($0.value) }
     }

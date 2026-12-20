@@ -8,10 +8,6 @@ A calorie and macro tracker for iPhone that coaches your targets from your own d
 
 It shows up on the home screen as **Nutrition**, and it's one of a small set of my own Apple Health apps that share one look.
 
-## Screenshots
-
-Coming soon.
-
 ## Features
 
 **Logging food**

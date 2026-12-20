@@ -8,15 +8,26 @@ public enum SharedStore {
     public static let appGroup = "group.com.jay.NutritionCoach"
 
     /// UserDefaults is thread-safe, hence nonisolated(unsafe). Shared preferences (units, trend smoothing, ...). Falls back to standard defaults if the group is unavailable.
+    /// On the Mac the app has no App Group (free team, no entitlement), so it keeps its own standard defaults and syncs over Wi-Fi.
+    #if os(macOS)
+    nonisolated(unsafe) public static let defaults: UserDefaults = .standard
+    #else
     nonisolated(unsafe) public static let defaults: UserDefaults = UserDefaults(suiteName: appGroup) ?? .standard
+    #endif
 
     /// CloudKit sync is off. It needs the iCloud entitlement, which free Personal Teams can't
     /// provision. With a paid team: pass `cloudKitDatabase: .automatic` and add the iCloud capability.
     public static func makeContainer(inMemory: Bool = false) throws -> ModelContainer {
         let schema = Schema(NutritionSchema.models)
+        #if os(macOS)
+        let config = inMemory
+            ? ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)
+            : ModelConfiguration(schema: schema, url: try macStoreURL(), cloudKitDatabase: .none)
+        #else
         let config = inMemory
             ? ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)
             : ModelConfiguration(schema: schema, groupContainer: .identifier(appGroup), cloudKitDatabase: .none)
+        #endif
         return try ModelContainer(for: schema, configurations: [config])
     }
 
@@ -32,6 +43,21 @@ public enum SharedStore {
         !(defaults.string(forKey: SettingsKey.usdaKey) ?? "").trimmingCharacters(in: .whitespaces).isEmpty ? "Settings" : usdaKey.isEmpty ? "none (DEMO_KEY)" : "build setting"
     }
 
+    /// A store at a file you choose (tests: open, close and reopen the same file to check old data still loads).
+    public static func makeContainer(at url: URL) throws -> ModelContainer {
+        let schema = Schema(NutritionSchema.models)
+        return try ModelContainer(for: schema, configurations: [ModelConfiguration(schema: schema, url: url, cloudKitDatabase: .none)])
+    }
+
+    /// The Mac app's own store: ~/Library/Application Support/NutritionCoach/Nutrition.store (the app isn't sandboxed, so a fixed
+    /// folder keeps it apart from other apps' default.store).
+    public static func macStoreURL() throws -> URL {
+        let dir = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
+            .appendingPathComponent("NutritionCoach", isDirectory: true)
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir.appendingPathComponent("Nutrition.store")
+    }
+
     /// Where the store lives (for diagnostics).
     public static var containerURL: URL? {
         FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: appGroup)
@@ -45,7 +71,10 @@ public enum SettingsKey {
     public static let healthEnabled = "healthEnabled"    // Bool, Health connected
     public static let dailyPick = "dailyPick"            // DailyPick raw value
     public static let dampenOutliers = "dampenOutliers"  // Bool
+    public static let nutrientCardsAdded = "nutrientCardsAdded"   // Bool: the three nutrient cards were added to Summary once
     public static let summaryLayout = "summaryLayout"   // JSON [SummaryCardConfig]: which cards the Summary shows, in order and size
+    public static let showHighlights = "summaryShowHighlights"   // Bool, default true: the Highlights section under the Summary cards
+    public static let pendingAction = "pendingAction"    // String: a screen a Shortcut, control or widget asked the app to open ("addFood", "addWeight")
     public static let activityCardEnabled = "activityCardEnabled"   // Bool: Activity rings access was asked for; the card may read HealthKit
     public static let dietSetupState = "dietSetupState"  // "shown" or "completed": the guided diet setup is offered once, never again on its own
     public static let photoCloud = "photoCloud"          // Bool, allow Private Cloud Compute for hard photos (default off)
@@ -61,6 +90,7 @@ public enum SettingsKey {
     public static let onboardingDone = "onboardingDone"        // Bool: the goal setup flow has been shown once
     public static let lastTrendKg = "lastTrendKg"              // Double: latest trend weight in kg, so the coach floor can be derived anywhere
     public static let lastPhaseApplied = "lastPhaseApplied"    // UUID string of the last phase whose targets were written
+    public static let nutrientTargets = "nutrientTargets"     // JSON {"sodium": NutrientTarget, ...}: your edits on top of NutrientTargets.defaults
     public static let mealNames = "mealNames"            // JSON {"breakfast":"Brekkie", ...}
     public static let usdaKey = "usdaAPIKey"             // FoodData Central key (free); DEMO_KEY when empty
     public static let changeWindow = "weightChangeWindow"   // "7d" etc, last pick on the changes card
@@ -117,6 +147,13 @@ public enum StrategyStore {
         get { SummaryLayout.decode(d.string(forKey: SettingsKey.summaryLayout)) }
         set { d.set(SummaryLayout.encode(newValue), forKey: SettingsKey.summaryLayout) }
     }
+    /// Puts the Electrolytes, Key Minerals and Vitamins cards on Summary the first time this build runs. Only once, so a card you
+    /// remove stays removed.
+    public static func addNutrientCardsOnce() {
+        guard !d.bool(forKey: SettingsKey.nutrientCardsAdded) else { return }
+        summaryCards = SummaryLayout.addingNutrientCards(summaryCards)
+        d.set(true, forKey: SettingsKey.nutrientCardsAdded)
+    }
     /// nil = never offered. "shown" or "completed" = it has been offered; it never presents itself again (the Plan tab has a row to redo it).
     public static var dietSetupState: String? {
         get { d.string(forKey: SettingsKey.dietSetupState) }
@@ -143,5 +180,28 @@ public enum StrategyStore {
         let wd = calendar.component(.weekday, from: t)
         let back = (wd - checkInWeekday + 7) % 7
         return calendar.date(byAdding: .day, value: -back, to: t)!
+    }
+}
+
+/// Your daily nutrient targets: the defaults (`NutrientTargets.defaults`) with what you changed in Settings on top.
+/// Kept in the shared defaults (no store change) and included in backups.
+public enum NutrientTargetStore {
+    public static func overrides(_ d: UserDefaults = SharedStore.defaults) -> [String: NutrientTarget] {
+        d.string(forKey: SettingsKey.nutrientTargets).flatMap { $0.data(using: .utf8) }
+            .flatMap { try? JSONDecoder().decode([String: NutrientTarget].self, from: $0) } ?? [:]
+    }
+    public static func targets(_ d: UserDefaults = SharedStore.defaults) -> [Nutrient: NutrientTarget] {
+        NutrientTargets.resolved(overrides: overrides(d))
+    }
+    /// Saves one nutrient's target. Passing the default (or nil for "back to default") drops the override.
+    public static func set(_ t: NutrientTarget?, for n: Nutrient, _ d: UserDefaults = SharedStore.defaults) {
+        var o = overrides(d)
+        if let t, t != NutrientTargets.defaults[n] ?? NutrientTarget() { o[n.rawValue] = t } else { o[n.rawValue] = nil }
+        write(o, d)
+    }
+    public static func resetAll(_ d: UserDefaults = SharedStore.defaults) { d.removeObject(forKey: SettingsKey.nutrientTargets) }
+    private static func write(_ o: [String: NutrientTarget], _ d: UserDefaults) {
+        if o.isEmpty { d.removeObject(forKey: SettingsKey.nutrientTargets); return }
+        if let data = try? JSONEncoder().encode(o), let s = String(data: data, encoding: .utf8) { d.set(s, forKey: SettingsKey.nutrientTargets) }
     }
 }

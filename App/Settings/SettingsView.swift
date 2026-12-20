@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
@@ -47,6 +48,7 @@ struct SettingsView: View {
                     NavigationLink { Form { goalSection }.keyboardDone().navigationTitle("Goal").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Goal Type", "flag", .orange) }
                     NavigationLink { Form { energyProfileSection }.keyboardDone().navigationTitle("Energy Profile").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Energy Profile", "person.text.rectangle", .blue) }
                     NavigationLink { Form { targetsSection }.keyboardDone().navigationTitle("Daily Targets").navigationBarTitleDisplayMode(.inline).onAppear(perform: loadTargets) } label: { settingsLabel("Daily Targets", "chart.pie", .pink) }
+                    NavigationLink { NutrientTargetsEditor() } label: { settingsLabel("Nutrient Targets", "chart.bar.fill", .teal) }
                 }
                 Section("Units") {
                     Picker(selection: prefs.$unit) {
@@ -57,6 +59,7 @@ struct SettingsView: View {
                 reminderSection
                 Section {
                     NavigationLink { BackupView() } label: { settingsLabel("Backup & Export", "externaldrive.fill", .blue) }
+                    NavigationLink { MacSyncView() } label: { settingsLabel("Mac", "laptopcomputer", .gray) }
                 } header: { Text("Your Data") } footer: {
                     Text("Your log is stored only on this iPhone. Save a backup so deleting the app doesn't lose it.")
                 }
@@ -91,7 +94,7 @@ struct SettingsView: View {
             Text(title).foregroundStyle(destructive ? Color.red : Color.primary)
         } icon: {
             Image(systemName: symbol).font(.callout.weight(.semibold)).foregroundStyle(.white)
-                .frame(width: 30, height: 30).background(tint, in: .rect(cornerRadius: 7))
+                .frame(width: 30, height: 30).background(tint, in: .rect(cornerRadius: Theme.Radius.icon))
         }
     }
 
@@ -296,7 +299,7 @@ struct SettingsView: View {
         case .ok: return nil
         case .raisedToMinimum: return ("900 kcal is the lowest this app allows. It will be saved as 900.", .red)
         case .belowCoachFloor:
-            return ("Below the \(NumFmt.grouped(StrategyStore.coachFloor)) kcal coach floor (the higher of 1,200 and your estimated BMR). Allowed as a short-term aggressive cut: a 7-day counter starts, and check-ins won't extend it.", .orange)
+            return ("Below the \(NumFmt.grouped(StrategyStore.coachFloor)) kcal coach floor (the higher of 1,200 and 75% of your estimated BMR). Allowed as a short-term aggressive cut: a 7-day counter starts, and check-ins won't extend it.", .orange)
         }
     }
 
@@ -364,15 +367,18 @@ private struct FoodDataSourcesSection: View {
     @State private var sources: [BundledSource] = []
     var body: some View {
         Section {
-            ForEach(sources, id: \.name) { s in
+            ForEach(sources, id: \.detail) { s in
                 VStack(alignment: .leading, spacing: 2) {
                     Text(s.name)
                     Text("\(s.detail). \(s.license).").font(.footnote).foregroundStyle(.secondary)
+                    if let url = URL(string: s.url) { Link(url.host() ?? s.url, destination: url).font(.footnote) }
                 }
             }
             VStack(alignment: .leading, spacing: 2) {
                 Text("Open Food Facts")
-                Text("Looked up online and saved on this iPhone only. © Open Food Facts contributors, Open Database License.").font(.footnote).foregroundStyle(.secondary)
+                Text(sources.contains { $0.name == "Open Food Facts" }
+                     ? "Products not in the database above are looked up online and saved on this iPhone. © Open Food Facts contributors, Open Database License."
+                     : "Looked up online and saved on this iPhone only. © Open Food Facts contributors, Open Database License.").font(.footnote).foregroundStyle(.secondary)
             }
         } header: { Text("Food Data") } footer: {
             Text("Search works offline from the foods on this iPhone: the bundled databases plus every food you have looked up before.")

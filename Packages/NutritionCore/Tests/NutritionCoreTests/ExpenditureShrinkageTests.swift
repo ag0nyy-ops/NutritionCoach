@@ -75,7 +75,9 @@ final class ExpenditureShrinkageTests: XCTestCase {
         XCTAssertEqual(StrategyLimits.minCompleteDaysForFullSteps, 21)
         XCTAssertEqual(StrategyLimits.coachMinKcal, 1200)
         XCTAssertEqual(StrategyLimits.absoluteMinKcal, 900)
-        XCTAssertEqual(StrategyLimits.coachFloor(bmr: 1500), 1500)
+        XCTAssertEqual(StrategyLimits.coachFloor(bmr: 2000), 1500)            // 75% of BMR since the fast-cut change
         XCTAssertEqual(StrategyLimits.coachFloor(bmr: 1000), 1200)
+        XCTAssertEqual(StrategyLimits.maxCutPercentPerWeek, 1.5)
+        XCTAssertEqual(StrategyLimits.maxBulkPercentPerWeek, 0.5)
     }
 }

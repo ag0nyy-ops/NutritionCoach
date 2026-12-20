@@ -3,6 +3,7 @@ import SwiftData
 import PhotosUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Where the failure screen sends you instead: the same food, by words, or typed in.
 enum PhotoFallback { case describe, manual }
@@ -109,15 +110,15 @@ struct PhotoMealView: View {
                     Text(state.detail).font(.footnote).foregroundStyle(.secondary)
                 } } icon: { Image(systemName: state.symbol).foregroundStyle(.orange) }
                     .padding(14).frame(maxWidth: .infinity, alignment: .leading)
-                    .background(.fill.tertiary, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    .background(.fill.tertiary, in: RoundedRectangle(cornerRadius: Theme.Radius.tile, style: .continuous))
             }
             VStack(spacing: 10) {
                 if UIImagePickerController.isSourceTypeAvailable(.camera) {
                     Button { showCamera = true } label: { Label("Take Photo", systemImage: "camera.fill").frame(maxWidth: .infinity) }
-                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
+                        .buttonStyle(.healthPrimary)
                 }
                 PhotosPicker(selection: $picked, matching: .images) { Label("Choose Photo", systemImage: "photo").frame(maxWidth: .infinity) }
-                    .buttonStyle(.bordered).controlSize(.large)
+                    .buttonStyle(.healthSecondary)
                 if state != .ready { fallbackButtons }
             }
             .padding(.top, 8)
@@ -157,10 +158,10 @@ struct PhotoMealView: View {
             VStack(spacing: 10) {
                 if lastImage != nil {
                     Button { if let i = lastImage { Task { await process(i) } } } label: { Label("Try Again", systemImage: "arrow.clockwise").frame(maxWidth: .infinity) }
-                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
+                        .buttonStyle(.healthPrimary)
                 } else {
                     Button { phase = .idle } label: { Label("Choose Another Photo", systemImage: "photo").frame(maxWidth: .infinity) }
-                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
+                        .buttonStyle(.healthPrimary)
                 }
                 fallbackButtons
             }
@@ -171,9 +172,9 @@ struct PhotoMealView: View {
     private var fallbackButtons: some View {
         Group {
             Button { stop(); onFallback(.describe) } label: { Label("Describe It Instead", systemImage: "text.bubble").frame(maxWidth: .infinity) }
-                .buttonStyle(.bordered).controlSize(.large)
+                .buttonStyle(.healthSecondary)
             Button { stop(); onFallback(.manual) } label: { Label("Log Manually", systemImage: "square.and.pencil").frame(maxWidth: .infinity) }
-                .buttonStyle(.bordered).controlSize(.large)
+                .buttonStyle(.healthSecondary)
         }
     }
 

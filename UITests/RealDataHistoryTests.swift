@@ -49,7 +49,7 @@ final class RealDataHistoryTests: AppTestCase {
             app.navigationBars.buttons.firstMatch.tap()
         }
         time("plan tab") { tab("Plan"); wait(any("Daily target"), 12) }
-        time("search 'milk'") { tab("Search"); let f = wait(app.searchFields.firstMatch); f.tap(); f.typeText("milk"); wait(any("milk"), 10) }
+        time("search 'milk'") { tab("Food"); app.buttons["Log"].firstMatch.tap(); let f = wait(app.searchFields.firstMatch); f.tap(); f.typeText("milk"); wait(any("milk"), 10) }
         XCTAssertTrue(slow.isEmpty, "slow screens: \(slow)")
     }
 }

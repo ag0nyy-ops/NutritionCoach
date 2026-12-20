@@ -34,6 +34,10 @@ It shows up on the home screen as **Nutrition**, and it's one of a small set of 
 
 Your data stays on the phone. It's stored with SwiftData in an App Group container shared with the widgets, with no iCloud sync and no account.
 
+## Design
+
+NutritionCoach shares one look with the other health apps (workout, liquid tracker, smart alarm). The tokens and components live in the local package `Packages/HealthDesign`, and the rules behind them are in [Packages/HealthDesign/HEALTH_APPS.md](Packages/HealthDesign/HEALTH_APPS.md). The app sets its accent once at the root with `.healthAccent(.nutrition)`.
+
 ## Tech stack
 
 - **UI:** SwiftUI, Swift Charts, WidgetKit (with App Intents for configurable widgets)
@@ -47,7 +51,7 @@ The code is split into:
 
 | Folder | What's in it |
 |---|---|
-| `App/` | The SwiftUI app: Summary, Food, Plan and Search tabs, settings, scanning |
+| `App/` | The SwiftUI app: Summary, Food and Plan tabs, settings, scanning |
 | `Widgets/` | The WidgetKit extension |
 | `Packages/NutritionCore` | Pure Swift with no Apple framework dependencies: trend weight, expenditure, targets, check-ins, food search ranking, serving parsing. Unit tested |
 | `Packages/NutritionKit` | SwiftData models, the HealthKit bridge, food APIs, label OCR, backup |
@@ -81,6 +85,19 @@ cd Packages/NutritionCore && swift test
 
 `Packages/NutritionKit` needs Xcode for its tests (SwiftData macros). The UI tests run from the `NutritionCoach` scheme; `tools/sim/uitests.sh` runs them one suite at a time from a clean store, after you put your own simulator's id in it.
 
+### Mac app
+
+`Mac/` is a small macOS companion: today's log, food search, the scanner (barcodes and nutrition labels through the Mac's camera), quick add, weight, and sync with the iPhone. It has its own project file so the iPhone project stays untouched:
+
+```sh
+xcodegen generate --spec NutritionMac.yml
+open NutritionMac.xcodeproj
+```
+
+Run the `NutritionMac` scheme. It signs to run locally, so it needs no team and no App ID. HealthKit doesn't exist on macOS; the iPhone writes everything the Mac logs to Apple Health after a sync.
+
+Sync runs over the local network (`Packages/PeerSync`, see its README): open the iPhone app on the same Wi-Fi, go to Settings > Mac > Pair a Mac, and type the code into the Mac app's iPhone Sync screen. After that the two sync whenever the iPhone app is open.
+
 ## Food data
 
 The bundled index (`App/Resources/foods.sqlite`) is built from `tools/data/foods.bin`, which `tools/data/build_foods.py` makes from bulk downloads kept outside the repo:
@@ -90,6 +107,9 @@ python3 tools/data/build_foods.py <downloads folder> [--menustat <menustat.csv>]
 (cd Packages/NutritionCore && BUILD_INDEX=1 swift test --filter test_buildBundledIndex)
 ```
 
+Packaged groceries and barcodes come from a second, larger database, `grocery.sqlite` (USDA Branded Foods plus Open Food Facts), built by
+`tools/fooddb/build_grocery.py`. See [tools/fooddb/README.md](tools/fooddb/README.md). It is searched offline first, before any network lookup.
+
 ## Third-party data
 
 The bundled food database is built from data that is not covered by [LICENSE](LICENSE):
@@ -97,7 +117,9 @@ The bundled food database is built from data that is not covered by [LICENSE](LI
 - USDA FoodData Central (public domain, CC0 1.0)
 - MenuStat, NYC Department of Health and Mental Hygiene, via NYC Open Data
 
-Online lookups (Open Food Facts) are fetched at runtime and never bundled.
+- Open Food Facts (https://openfoodfacts.org), in the grocery database `grocery.sqlite` and in online lookups. The database is
+  available under the Open Database License (ODbL 1.0) and its contents under the Database Contents License (DbCL 1.0). The grocery
+  database is a derivative database under ODbL; `tools/fooddb` rebuilds it from the public sources.
 
 ## License
 

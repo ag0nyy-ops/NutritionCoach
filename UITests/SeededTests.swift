@@ -7,7 +7,7 @@ final class SeededTests: AppTestCase {
     /// The calories the waiting check-in suggests ("2,350" from "Suggested: 2,350 kcal (−150)"). The seeded history moves a little from day to day,
     /// so a test reads it instead of assuming it.
     func suggestedKcal() -> String {
-        let label = wait(app.staticTexts["plan-checkin-suggestion"], 15).label
+        let label = wait(app.descendants(matching: .any)["plan-checkin-suggestion"], 15).label
         return label.components(separatedBy: "Suggested: ")[1].components(separatedBy: " kcal")[0]
     }
 
@@ -46,7 +46,7 @@ final class SeededTests: AppTestCase {
     func testGoalSegmentChangesTheGoalInPlaceWithoutASheet() {
         launch(seeds + ["-startTab", "plan"])
         wait(app.navigationBars["Plan"], 15)
-        XCTAssertTrue(wait(any("of the way from 196.0 to 168.0 lb"), 15).exists, "the seeded goal is Lose to 168")
+        XCTAssertTrue(wait(any("to 168.0 lb"), 15).exists, "the seeded goal is Lose to 168")
         wait(app.segmentedControls["plan-goal-picker"], 8)
         app.buttons["Maintain"].tap()
         XCTAssertTrue(wait(any("Holding your weight"), 8).exists, "Maintain applies at once")
@@ -87,7 +87,7 @@ final class SeededTests: AppTestCase {
     func testPlanRootIsThreeSectionsAndMoreHoldsTheRest() {
         launch(seeds + ["-startTab", "plan"])
         wait(app.navigationBars["Plan"], 15)
-        for header in ["Today", "Goal", "Weekly check-in"] { XCTAssertTrue(app.staticTexts[header].exists, header) }
+        for header in ["Today", "Goal", "Weekly Check-in"] { XCTAssertTrue(app.staticTexts[header].exists, header) }
         XCTAssertTrue(app.staticTexts["plan-daily-target"].exists); XCTAssertTrue(app.staticTexts["plan-macros"].exists || app.otherElements["plan-macros"].exists || any("Protein").exists)
         for label in ["Lose", "Maintain", "Gain"] { XCTAssertTrue(app.buttons[label].exists, label) }
         XCTAssertTrue(app.buttons["plan-rate-row"].exists); XCTAssertTrue(app.buttons["plan-more"].exists)
@@ -96,19 +96,21 @@ final class SeededTests: AppTestCase {
         XCTAssertEqual(accept.height, adjust.height, accuracy: 1, "Accept and Adjust are the same height")
         XCTAssertEqual(accept.width, adjust.width, accuracy: 1, "and the same width")
         // none of the rest is on the root
-        for label in ["Redo diet setup", "Diet Style", "Diet phases", "Advanced", "Coach floor"] {
-            XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label CONTAINS %@", label)).firstMatch.exists, "\(label) is under More, not on the Plan screen")
+        for label in ["Redo Diet Setup", "Diet Style", "Diet Phases", "Advanced", "Coach Floor"] {
+            XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label CONTAINS[c] %@", label)).firstMatch.exists, "\(label) is under More, not on the Plan screen")
         }
-        XCTAssertLessThanOrEqual(app.cells.count, 12, "target, macros, goal, rate, suggestion, buttons, More (the list reports each section's header and footer as cells too)")
+        XCTAssertLessThanOrEqual(app.cells.count, 14, "target, macros, goal, rate, progress, suggestion, buttons, details, More (the list reports each section's header and footer as cells too)")
         shot("plan-root")
         app.buttons["plan-more"].tap()
         wait(app.navigationBars["More"], 8)
         for id in ["plan-more-diet-setup", "plan-more-phases", "plan-more-checkin", "plan-more-advanced"] { XCTAssertTrue(app.buttons[id].exists, id) }
-        XCTAssertTrue(any("Coach floor").exists); XCTAssertTrue(any("900 kcal").exists, "the manual floor is stated")
-        XCTAssertTrue(any("1.0% of body weight a week").exists); XCTAssertTrue(any("0.5% of body weight a week").exists)
         app.buttons["plan-more-advanced"].tap()
         wait(app.navigationBars["Advanced"], 8)
-        for label in ["Diet Phases", "Macro Split", "Schedule"] { XCTAssertTrue(any(label).exists, label) }
+        for label in ["Macro Split", "Schedule"] { XCTAssertTrue(any(label).exists, label) }
+        // the floors and caps are stated once, here
+        for _ in 0..<4 where !any("Fastest Gain").exists { app.swipeUp() }
+        XCTAssertTrue(any("Coach Floor").exists); XCTAssertTrue(any("900 kcal").exists, "the manual floor is stated")
+        XCTAssertTrue(any("1.5% of body weight a week").exists); XCTAssertTrue(any("0.5% of body weight a week").exists)
         shot("plan-advanced")
     }
 

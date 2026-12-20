@@ -7,6 +7,7 @@ import Vision
 import os
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Which prompt the scanner opens with. Both tiles open the same live scanner: it reads barcodes and Nutrition Facts panels at the same time.
 enum ScanMode: Int, Identifiable { case barcode, label; var id: Int { rawValue } }
@@ -468,9 +469,9 @@ struct ScannerView: View {
                 }
                 HStack(spacing: 10) {
                     Button("Adjust") { detail = FoodDetailTarget(candidate: f, meal: meal, day: day, fromSearch: true) }
-                        .buttonStyle(.bordered).controlSize(.large).frame(maxWidth: .infinity)
+                        .buttonStyle(.healthSecondary)
                     Button { addFound(f) } label: { Text("Add to \(meal.name)").frame(maxWidth: .infinity) }
-                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
+                        .buttonStyle(.healthPrimary)
                 }
             }
         }

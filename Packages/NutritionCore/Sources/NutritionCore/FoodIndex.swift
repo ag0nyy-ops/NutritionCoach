@@ -5,6 +5,8 @@ import SQLite3
 public enum FoodKind: Int, Codable, Sendable, CaseIterable {
     case foundation = 0, srLegacy = 1, fndds = 2, restaurant = 3, branded = 4, openFoodFacts = 5, yours = 6
     public var isGeneric: Bool { self == .foundation || self == .srLegacy || self == .fndds }
+    /// A packaged product with a barcode and a label serving (USDA Branded or Open Food Facts).
+    public var isPackaged: Bool { self == .branded || self == .openFoodFacts }
 }
 
 /// The few columns ranking needs, read for every candidate; the full food is decoded only for the rows that are shown.
@@ -70,16 +72,24 @@ public enum BundledFoods {
     static func indexed(_ line: Substring) -> IndexedFood? {
         guard let a = array(line), a.count >= 9, let k = (a[0] as? NSNumber)?.intValue, let kind = FoodKind(rawValue: k),
               let id = a[1] as? String, let name = a[2] as? String, let core = a[5] as? [Any], core.count >= 4 else { return nil }
-        var row = FoodRow(key: (id.hasPrefix("ms") ? "menustat:" : "usda:") + id, kind: kind, name: name, brand: (a[3] as? String) ?? "")
+        var row = FoodRow(key: key(id), kind: kind, name: name, brand: (a[3] as? String) ?? "")
         row.category = (a[4] as? String) ?? ""
         row.kcal = num(core[0]) ?? 0; row.protein = num(core[1]) ?? 0; row.carbs = num(core[2]) ?? 0; row.fat = num(core[3]) ?? 0
-        if kind == .branded { let s = a[6] as? [Any]; row.servingKnown = (num(s?.first) ?? 0) > 0 }
+        if kind.isPackaged { let s = a[6] as? [Any]; row.servingKnown = (num(s?.first) ?? 0) > 0 }
         else { row.servingKnown = !((a[6] as? [Any]) ?? []).isEmpty }
         row.hasMicros = ((a[7] as? [Any])?.count ?? 0) > 6
         row.prior = StaplePrior.score(name: name, kind: kind, category: row.category)
-        var f = IndexedFood(row: row, barcode: kind == .branded ? ((a[8] as? String) ?? "") : "", payload: String(line), format: 0)
+        var f = IndexedFood(row: row, barcode: kind.isPackaged ? ((a[8] as? String) ?? "") : "", payload: String(line), format: 0)
         if let extra = a[8] as? [Any], extra.count >= 2 { f.group = (extra[0] as? String) ?? ""; f.variant = (extra[1] as? String) ?? "" }
         return f
+    }
+
+    /// The index key of a bundle line's id: "usda:<fdcId>", "menustat:ms…" or, in the grocery database, "off:<barcode>" for Open Food Facts rows
+    /// (the same keys the network cache uses, so a product found online yesterday and the same product shipped today are one row).
+    static func key(_ id: String) -> String {
+        if id.hasPrefix("ms") { return "menustat:" + id }
+        if id.hasPrefix("off") { return "off:" + id.dropFirst(3) }
+        return "usda:" + id
     }
 
     /// The whole food from a bundle line.
@@ -89,7 +99,7 @@ public enum BundledFoods {
         let per100 = Nutrition(kcal: core[0], protein: core[1], carbs: core[2], fat: core[3], fiber: core[4], sugar: core[5], sodiumMg: core[6], satFat: core[7], cholesterolMg: core[8])
         var facts = ServingFacts(kcalPer100g: core[0])
         var barcode: String?
-        if kind == .branded {
+        if kind.isPackaged {
             let s = (a[6] as? [Any]) ?? []
             facts.labelSize = s.count > 0 ? num(s[0]) : nil; facts.labelUnit = s.count > 1 ? s[1] as? String : nil; facts.household = s.count > 2 ? s[2] as? String : nil
             barcode = (a[8] as? String).flatMap { $0.isEmpty ? nil : $0 }
@@ -106,7 +116,9 @@ public enum BundledFoods {
         if kind == .restaurant, resolved.serving.isPer100g, let label = (((a[6] as? [Any])?.first as? [Any])?[3] as? String), !label.isEmpty {
             resolved = ResolvedServing(serving: .weightless(label), alternates: [])
         }
-        var c = FoodCandidate(name: name, brand: (a[3] as? String) ?? "", barcode: barcode, externalID: id, source: id.hasPrefix("ms") ? .restaurant : .usda,
+        let isOFF = id.hasPrefix("off")
+        var c = FoodCandidate(name: name, brand: (a[3] as? String) ?? "", barcode: barcode, externalID: isOFF ? String(id.dropFirst(3)) : id,
+                              source: id.hasPrefix("ms") ? .restaurant : isOFF ? .off : .usda,
                               state: kind.isGeneric ? Cooking.guessState(from: name) : .none, per100g: per100,
                               servingGrams: resolved.serving.grams, servingLabel: resolved.serving.label, micros: micros)
         c.servings = resolved.alternates
@@ -140,6 +152,10 @@ public enum StaplePrior {
 public final class LocalFoodIndex: @unchecked Sendable {
     private var db: OpaquePointer?
     private let base: LocalFoodIndex?
+    /// False for the writable cache; true for a prebuilt file (the bundled foods, the grocery database).
+    private let readOnly: Bool
+    /// Kinds of the layer below that this layer replaces (the grocery database replaces the bundle's few branded foods).
+    private var hiding: Set<FoodKind>
     private let lock = NSLock()
     private var microNames: [String] = []
     private var vocabulary: [String: Int]?
@@ -149,7 +165,7 @@ public final class LocalFoodIndex: @unchecked Sendable {
 
     /// A writable index; `path` nil = in memory (tests). `base` is the prebuilt index it adds to.
     public init(path: String? = nil, base: LocalFoodIndex? = nil) throws {
-        self.base = base
+        self.base = base; readOnly = false; hiding = []
         guard sqlite3_open_v2(path ?? ":memory:", &db, SQLITE_OPEN_READWRITE | SQLITE_OPEN_CREATE | SQLITE_OPEN_FULLMUTEX, nil) == SQLITE_OK else { throw IndexError.open }
         try exec("""
             PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL;
@@ -164,17 +180,27 @@ public final class LocalFoodIndex: @unchecked Sendable {
         readMeta()
     }
 
-    /// The prebuilt index in the app bundle: read-only and immutable (no journal, no locks, nothing is ever written beside it).
-    public init(readOnly path: String) throws {
-        base = nil
+    /// A prebuilt index: read-only and immutable (no journal, no locks, nothing is ever written beside it). The bundled foods have no
+    /// `base`; the grocery database (tools/fooddb) sits over them and `hiding` the bundle's branded foods, which it has newer copies of
+    /// (unless it is the trimmed app copy, which leaves those products out instead).
+    public init(readOnly path: String, base: LocalFoodIndex? = nil, hiding: Set<FoodKind> = []) throws {
+        self.base = base; readOnly = true; self.hiding = hiding
         guard sqlite3_open_v2(URL(fileURLWithPath: path).absoluteString + "?immutable=1", &db, SQLITE_OPEN_READONLY | SQLITE_OPEN_URI | SQLITE_OPEN_FULLMUTEX, nil) == SQLITE_OK,
-              bundleVersion > 0 else { throw IndexError.open }                    // opening is lazy: reading the version proves it is the index
+              (Int(meta("bundle") ?? "") ?? 0) > 0 else { throw IndexError.open }  // opening is lazy: reading the version proves it is the index
+        // the trimmed copy that ships in the app leaves out what the bundle already has, so the bundle's rows stay visible under it
+        if meta("trimmed") == "1" { self.hiding = [] }
         readMeta()
     }
 
     private func readMeta() {
         microNames = (meta("micros") ?? "").split(separator: ",").map(String.init)
-        sources = base?.sources ?? (meta("sources").flatMap { try? JSONDecoder().decode([BundledSource].self, from: Data($0.utf8)) }) ?? []
+        let own = (meta("sources").flatMap { try? JSONDecoder().decode([BundledSource].self, from: Data($0.utf8)) }) ?? []
+        sources = (base?.sources ?? []) + own.filter { !(base?.sources ?? []).contains($0) }
+    }
+    /// The version of the grocery database layered in, if one is (nil = only the bundled foods).
+    public var groceryVersion: Int? {
+        if meta("layer") == "grocery" { return Int(meta("bundle") ?? "") }
+        return base?.groceryVersion
     }
     deinit { sqlite3_close_v2(db) }
 
@@ -247,7 +273,7 @@ public final class LocalFoodIndex: @unchecked Sendable {
         try exec("INSERT INTO fts(fts) VALUES('optimize'); PRAGMA journal_mode=DELETE; VACUUM;")
     }
 
-    private func has(key: String) -> Bool { !query("SELECT 1 FROM food WHERE key = ?", [key]) { _ in 1 }.isEmpty }
+    private func has(key: String) -> Bool { !query("SELECT 1 FROM food WHERE key = ?", [key]) { _ in 1 }.isEmpty || base?.has(key: key) == true }
 
     /// Every food cached from the network (moving an older index's cache into a new one).
     public func cachedFoods() -> [FoodCandidate] {
@@ -321,12 +347,19 @@ public final class LocalFoodIndex: @unchecked Sendable {
     public func candidates(match: String, kinds: [FoodKind]? = nil, brand: String? = nil, limit: Int) -> [FoodRow] {
         // the two files' BM25 scores are compared as they are, though each is computed over its own (very different size) corpus.
         // Fine while the cache is a few hundred foods; if cached foods rank oddly, score both against the base's term statistics.
-        var scored = self.scored(match: match, kinds: kinds, brand: brand, limit: limit)
-        // Cached rows always stay in (a tiny corpus scores near zero and would be cut behind the bundle's 150 matches, losing a food found online yesterday).
-        if let base { scored = (scored.prefix(25) + base.scored(match: match, kinds: kinds, brand: brand, limit: limit)).sorted { $0.score < $1.score } }
+        let scored = layered(match: match, kinds: kinds, brand: brand, limit: limit).sorted { $0.score < $1.score }
         var out = scored.map(\.row)
         for i in out.indices { out[i].bm25Rank = i }
         return out
+    }
+
+    /// This file's matches and every layer's below it. Cached rows always stay in (a tiny corpus scores near zero and would be cut behind
+    /// the bundle's 150 matches, losing a food found online yesterday), so the cache adds at most 25; prebuilt layers add their own `limit`.
+    private func layered(match: String, kinds: [FoodKind]?, brand: String?, limit: Int) -> [(row: FoodRow, score: Double)] {
+        let own = scored(match: match, kinds: kinds, brand: brand, limit: limit)
+        guard let base else { return own }
+        let below = hiding.isEmpty ? kinds : (kinds ?? FoodKind.allCases).filter { !hiding.contains($0) }
+        return (readOnly ? Array(own) : Array(own.prefix(25))) + base.layered(match: match, kinds: below, brand: brand, limit: limit)
     }
 
     private func scored(match: String, kinds: [FoodKind]?, brand: String?, limit: Int) -> [(row: FoodRow, score: Double)] {
@@ -343,22 +376,32 @@ public final class LocalFoodIndex: @unchecked Sendable {
 
     /// The full food for a row key.
     public func food(key: String) -> FoodCandidate? {
-        if let hit = base?.food(key: key) { return hit }
-        return query("SELECT format, payload, kind, category FROM food WHERE key = ?", [key]) { s -> FoodCandidate? in
+        if !readOnly, let hit = base?.food(key: key) { return hit }
+        let own = query("SELECT format, payload, kind, category FROM food WHERE key = ?", [key]) { s -> FoodCandidate? in
             let payload = self.text(s, 1)
             if sqlite3_column_int64(s, 0) == 0 { return BundledFoods.candidate(payload, micros: self.microNames) }
             guard var c = try? JSONDecoder().decode(FoodCandidate.self, from: Data(payload.utf8)) else { return nil }
             c.kind = FoodKind(rawValue: Int(sqlite3_column_int64(s, 2))); c.category = self.text(s, 3)
             return c
         }.first ?? nil
+        if readOnly, own == nil { return base?.food(key: key) }
+        return own
     }
 
+    /// The product for a scanned barcode. Leading zeros never matter (UPC-A 0123… = EAN-13 00123…), and an 8-digit UPC-E is also tried
+    /// as the UPC-A it stands for. The grocery database stores barcodes without leading zeros (an indexed lookup) and lists other package
+    /// sizes of a product as aliases of its row.
     public func food(barcode: String) -> FoodCandidate? {
-        let trimmed = String(barcode.drop { $0 == "0" })
-        guard !trimmed.isEmpty else { return nil }
-        if let hit = base?.food(barcode: barcode) { return hit }
-        let keys = query("SELECT key FROM food WHERE barcode != '' AND ltrim(barcode, '0') = ? LIMIT 1", [trimmed]) { self.text($0, 0) }
-        return keys.first.flatMap(food(key:))
+        let codes = GTIN.lookupKeys(barcode)
+        guard !codes.isEmpty else { return nil }
+        if !readOnly, let hit = base?.food(barcode: barcode) { return hit }
+        for code in codes {
+            var keys = query("SELECT key FROM food WHERE barcode = ? AND barcode != '' LIMIT 1", [code]) { self.text($0, 0) }
+            if keys.isEmpty { keys = query("SELECT food.key FROM alias JOIN food ON food.barcode = alias.target WHERE alias.barcode = ? AND food.barcode != '' LIMIT 1", [code]) { self.text($0, 0) } }
+            if keys.isEmpty { keys = query("SELECT key FROM food WHERE barcode != '' AND ltrim(barcode, '0') = ? LIMIT 1", [code]) { self.text($0, 0) } }
+            if let hit = keys.first.flatMap(food(key:)) { return hit }
+        }
+        return readOnly ? base?.food(barcode: barcode) : nil
     }
 
     /// Every indexed word (lightly stemmed, as `FoodText.words` gives it) with the number of foods it appears in. Used for typo correction.

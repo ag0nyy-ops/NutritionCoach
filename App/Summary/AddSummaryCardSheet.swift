@@ -1,5 +1,6 @@
 import SwiftUI
 import NutritionCore
+import HealthDesign
 
 /// The cards that aren't on Summary yet.
 struct AddSummaryCardSheet: View {
@@ -25,13 +26,13 @@ struct AddSummaryCardSheet: View {
                             }
                             .accessibilityLabel("Add \(k.title)")
                         }
-                    } footer: { Text("Activity Rings asks for activity access in Health, and only appears if Health returns data.") }
+                    } footer: { Text("Activity Rings asks for activity access in Health, and only appears if Health returns data. Water & Caffeine and Steps need Health connected.") }
                 }
             }
             .navigationTitle("Add Card").navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } }
         }
         .shortSheet()
-        .tint(.actionGreen)
+        .healthAccent(.nutrition)
     }
 }

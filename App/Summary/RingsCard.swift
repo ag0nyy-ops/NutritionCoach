@@ -1,6 +1,7 @@
 import SwiftUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// What a Summary ring (and the detail screen behind it) shows.
 enum RingMetric: String, CaseIterable, Identifiable, Hashable {
@@ -22,8 +23,8 @@ extension Macro {
 }
 
 /// The Today card: four separate concentric rings on the left (calories outermost, then the macros by their share of the target calories),
-/// the matching stats on the right in the same order and colours. Flat, thin, butt-ended strokes with a gap between rings and no end glyphs:
-/// deliberately not Apple's Activity rings. A full ring stays a full ring (no second lap); calories past the target change colour instead.
+/// the matching stats on the right in the same order and colours, laid out like the Fitness app's ring card: the name in the primary colour,
+/// the numbers rounded and in the ring's colour. The ring style is `RingStyle.current` (round-capped, gradient rings that lap past 100%).
 struct RingsCard: View {
     let eaten: Nutrition
     let target: DailyTarget?
@@ -69,7 +70,7 @@ struct RingsCard: View {
         .overlay(alignment: .topTrailing) {
             if onOpen != nil { Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary).padding(14) }
         }
-        .contentShape(.rect(cornerRadius: 20))
+        .contentShape(.rect(cornerRadius: Theme.Radius.card))
         .onTapGesture { onOpen?(.calories) }
         .sensoryFeedback(trigger: order.filter { fraction($0) >= 1 }.count) { old, new in new > old ? .impact(weight: .light) : nil }          // a ring just crossed 100%
         .accessibilityElement(children: .ignore)
@@ -106,10 +107,10 @@ struct RingsCard: View {
         let color = m.color
         let v = m.value(eaten), t = m.target(target)
         return VStack(alignment: .leading, spacing: 0) {
-            Text(m.title).font(.caption.weight(.bold))
-            (Text(NumFmt.grouped(v)).font(.system(size: numberSize, weight: .bold)).monospacedDigit()
-             + Text(t.map { " / \(NumFmt.grouped($0))" } ?? "").font(.system(size: targetSize, weight: .semibold)).monospacedDigit()
-             + Text(" \(m.unit.uppercased())").font(.system(size: unitSize, weight: .bold))).rolling(v)
+            Text(m.title).font(.caption.weight(.bold)).foregroundStyle(.primary)
+            (Text(NumFmt.grouped(v)).font(.system(size: numberSize, weight: .bold, design: .rounded)).monospacedDigit()
+             + Text(t.map { " / \(NumFmt.grouped($0))" } ?? "").font(.system(size: targetSize, weight: .semibold, design: .rounded)).monospacedDigit()
+             + Text(" \(m.unit.uppercased())").font(.system(size: unitSize, weight: .bold, design: .rounded))).rolling(v)
                 .lineLimit(typeSize.isAccessibilitySize ? 3 : 1).minimumScaleFactor(0.55)
         }
         .foregroundStyle(color)
@@ -118,7 +119,7 @@ struct RingsCard: View {
     @ViewBuilder private func footer(left: Double?, over: Bool) -> some View {
         if let left {
             HStack(alignment: .firstTextBaseline, spacing: 5) {
-                Text(NumFmt.grouped(abs(left))).font(.system(size: leftSize, weight: .bold)).monospacedDigit().rolling(left)
+                Text(NumFmt.grouped(abs(left))).font(.system(size: leftSize, weight: .bold, design: .rounded)).monospacedDigit().rolling(left)
                 Text(over ? "kcal over" : "kcal left").font(.subheadline.weight(.medium)).foregroundStyle(.secondary)
             }
             .foregroundStyle(over ? Color(rgb: RingOvershoot.color(for: .calories, progress: calFraction)) : Color.primary)

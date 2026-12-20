@@ -3,6 +3,7 @@ import HealthKit
 import HealthKitUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Apple's own Activity rings, drawn by `HKActivityRingView` (colours untouched), fed by `HKActivitySummaryQuery`. Display only: nothing here
 /// touches the coach or the expenditure. Health is only read after you allow it (the Settings row or Add Card), never on its own, and with no data
@@ -84,23 +85,41 @@ struct ActivityRingsCard: View {
         }
     }
 
+    /// The colours HKActivityRingView draws its rings in.
+    private func ringColor(_ m: ActivityRows.Metric) -> Color {
+        switch m {
+        case .move: Color(.sRGB, red: 0.98, green: 0.07, blue: 0.31)
+        case .exercise: Color(.sRGB, red: 0.57, green: 0.91, blue: 0.16)
+        case .stand: Color(.sRGB, red: 0.12, green: 0.92, blue: 0.94)
+        }
+    }
+
     var body: some View {
-        HStack(spacing: 20) {
-            ActivityRingView(summary: summary).frame(width: 118, height: 118)
-            VStack(alignment: .leading, spacing: 8) {
-                ForEach(rows, id: \.0) { _, title, value in
-                    VStack(alignment: .leading, spacing: 0) {
-                        Text(title).font(.caption.weight(.semibold)).foregroundStyle(.white.opacity(0.7))
-                        Text(value).font(.system(size: 19, weight: .bold)).foregroundStyle(.white).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
-                    }
-                }
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
+        // the numbers beside the rings while they fit at full size, under them otherwise (bigger text, Bold Text, Display Zoom)
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 20) { ringsView; numbers }
+            VStack(alignment: .leading, spacing: 16) { ringsView.frame(maxWidth: .infinity); numbers }
         }
         .padding(16)
-        .background(Color.black, in: .rect(cornerRadius: 20))
-        .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(Color.white.opacity(0.08)))
+        .background(Color.black, in: .rect(cornerRadius: Theme.Radius.card))
+        .overlay(RoundedRectangle(cornerRadius: Theme.Radius.card).strokeBorder(Color.white.opacity(0.08)))
+        .accessibilityIgnoresInvertColors()          // Fitness's black card and ring colours, which Smart Invert would turn white and into their opposites
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(rows.map { "\($0.1) \($0.2.lowercased())" }.joined(separator: ", "))
+    }
+
+    private var ringsView: some View { ActivityRingView(summary: summary).frame(width: 118, height: 118) }
+
+    private var numbers: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            ForEach(rows, id: \.0) { m, title, value in
+                // Fitness's layout: the ring's name in white, its numbers in the ring's own colour, rounded
+                VStack(alignment: .leading, spacing: 0) {
+                    Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(.white)
+                    Text(value).font(.system(.title3, design: .rounded, weight: .semibold)).foregroundStyle(ringColor(m)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }

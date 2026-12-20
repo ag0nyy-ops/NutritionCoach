@@ -2,25 +2,26 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
-// MARK: theme (system colours; carbs are yellow, not orange)
+// MARK: theme (the shared health app kit: Packages/HealthDesign, HEALTH_APPS.md)
 
+// The app's own colour names stay, so every screen keeps compiling; each one now comes from the shared kit.
 extension Color {
-    /// Yellow. System yellow (#FFD60A) in dark mode; on a light page it is a deeper golden yellow, because the system one is 1.6:1 against white
-    /// and the carbs numbers are text.
-    static let carbs = Color(UIColor { $0.userInterfaceStyle == .dark ? .systemYellow : UIColor(red: 0.69, green: 0.52, blue: 0.0, alpha: 1) })
-    static let protein = Color.blue
-    static let fat = Color(red: 1.0, green: 0.40, blue: 0.24)        // red-orange
+    /// Yellow. System yellow in dark mode; a deeper golden yellow on a light page, because the system one is 1.6:1 against white and carbs numbers are text.
+    static let carbs = Theme.Palette.carbs
+    static let protein = Theme.Palette.protein
+    static let fat = Theme.Palette.fat
     /// Calories past the target: the second lap and the "over" number turn amber.
-    static let caloriesOver = Color(red: 1.0, green: 0.62, blue: 0.08)         // amber warning tint
-    static let calories = Color.green
-    /// Cards use the system secondary grouped background (#1C1C1E in dark mode, white in light).
-    static let card = Color(.secondarySystemGroupedBackground)
+    static let caloriesOver = Theme.Palette.caloriesOver
+    static let calories = Theme.Palette.calories
+    /// Cards: the system secondary grouped background (#1C1C1E in dark mode, white in light).
+    static let card = Theme.Surface.card
     /// Screen background: the system grouped background (true black in dark mode).
-    static let page = Color(.systemGroupedBackground)
-    /// Fill for prominent buttons that carry a white label: system green (#30D158) is too light for white text, this is the same hue, deeper.
-    static let actionGreen = Color(red: 0.13, green: 0.60, blue: 0.28)
-    static let actionOrange = Color(red: 0.80, green: 0.40, blue: 0.02)
+    static let page = Theme.Surface.page
+    /// Nutrition's accent: the fill for prominent buttons that carry a white label (system green is too light for white text).
+    static let actionGreen = HealthAccent.nutrition.color
+    static let actionOrange = Color(Theme.Swatch.caloriesOver.light)
 }
 
 // MARK: pushed or presented
@@ -41,9 +42,9 @@ extension View {
 
 extension View {
     /// The one rule for a short form in a sheet (add a weight, quick add, a phase): it opens at medium, grows to large, and shows the grabber.
-    func shortSheet() -> some View { presentationDetents([.medium, .large]).presentationDragIndicator(.visible) }
+    func shortSheet() -> some View { healthSheet(.short) }
     /// A sheet that is a whole screen of its own (Add Food, settings, setup, a food's page): full height, with the grabber.
-    func tallSheet() -> some View { presentationDragIndicator(.visible) }
+    func tallSheet() -> some View { healthSheet(.tall) }
     /// One line for a name in a list, but the whole name once the text is at an accessibility size (it was cut to "Chicken Bre…").
     func oneLineUnlessLargeText() -> some View { modifier(OneLineUnlessLargeText()) }
 }
@@ -91,9 +92,8 @@ extension View {
     func primaryToolbarAction() -> some View { buttonStyle(.glassProminent).tint(.actionGreen) }
 
     /// The rounded card used all over the food screens.
-    func foodCard(padding: CGFloat = 16, fillHeight: Bool = false) -> some View {
-        self.padding(padding).frame(maxWidth: .infinity, maxHeight: fillHeight ? .infinity : nil, alignment: .topLeading)
-            .background(Color.card, in: .rect(cornerRadius: 20))
+    func foodCard(padding: CGFloat = Theme.Spacing.cardPadding, fillHeight: Bool = false) -> some View {
+        healthCard(padding: padding, fillHeight: fillHeight)
     }
 }
 

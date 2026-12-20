@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 // The simulator's older iOS runtime lacks a Foundation Models symbol the 27.3 SDK links, which aborts at launch;
 // on a device (and the matching simulator runtime) this is the on-device parser.
 #if canImport(FoundationModels) && !targetEnvironment(simulator)
@@ -132,7 +133,7 @@ struct DescribeView: View {
                             }
                         }
                         .padding(.leading, 16)
-                        .background(Color.card, in: .rect(cornerRadius: 20))
+                        .background(Color.card, in: .rect(cornerRadius: Theme.Radius.card))
                         Text("Tap an item to fix the match or the amount. Amounts are best guesses — weigh when you can.")
                             .font(.footnote).foregroundStyle(.secondary).padding(.horizontal, 4)
                     }
@@ -147,7 +148,7 @@ struct DescribeView: View {
                 Button(action: addAll) {
                     Text(included.isEmpty ? "Add to \(meal.name)" : "Add \(included.count) \(included.count == 1 ? "Item" : "Items") to \(meal.name)").font(.headline).frame(maxWidth: .infinity)
                 }
-                .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.extraLarge).disabled(included.isEmpty)
+                .buttonStyle(.healthPrimary).disabled(included.isEmpty)
                 .padding(.horizontal, 16).padding(.bottom, 8)
             }
             .task(id: text) { if !isPhoto { await analyze() } }
@@ -183,7 +184,7 @@ struct DescribeView: View {
                     }
                     Spacer(minLength: 8)
                     VStack(alignment: .trailing, spacing: 0) {
-                        Text(r.hasNumbers ? NumFmt.int(r.nutrition.kcal) : "—").font(.system(.body, weight: .semibold)).foregroundStyle(.secondary)
+                        Text(r.hasNumbers ? NumFmt.int(r.nutrition.kcal) : "—").font(Theme.Typography.metricSmall).foregroundStyle(.secondary)
                         if r.isAI && r.hasNumbers { Text("AI estimate").font(.caption2.weight(.semibold)).foregroundStyle(.orange) }
                     }
                 }

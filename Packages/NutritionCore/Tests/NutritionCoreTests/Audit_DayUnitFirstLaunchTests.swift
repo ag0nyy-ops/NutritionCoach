@@ -443,7 +443,7 @@ final class Audit_FirstLaunchTests: XCTestCase {
     }
     func test_checkInSaysSoWhenTheFloorForcesAGainOnALoseGoal() {
         let i = CheckInInput(kind: .lose, planRateKgPerWeek: -0.45, goalKg: 70, weightKg: 80, actualRateKgPerWeek: -0.05, expenditure: 1700,
-                             currentKcal: 1800, bmr: 1800, unit: .lb)
+                             currentKcal: 1800, bmr: 2400, unit: .lb)     // floor = 75% of 2,400 = 1,800, above the 1,700 expenditure
         let p = CheckInEngine.propose(i)
         XCTAssertGreaterThan(p.impliedRateKgPerWeek, 0.02)
         let text = (p.reasons + [p.headline]).joined(separator: " ").lowercased()

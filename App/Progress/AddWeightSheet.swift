@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 struct AddWeightSheet: View {
     @Environment(\.modelContext) private var context
@@ -26,7 +27,7 @@ struct AddWeightSheet: View {
                 Section {
                     HStack {
                         TextField("Weight", text: $text).keyboardType(.decimalPad).focused($focused)
-                            .font(.system(.largeTitle, weight: .semibold))
+                            .font(Theme.Typography.metricHero)
                         Text(unit.rawValue).foregroundStyle(.secondary)
                     }
                     DatePicker("Date", selection: $date, in: ...Date.now)

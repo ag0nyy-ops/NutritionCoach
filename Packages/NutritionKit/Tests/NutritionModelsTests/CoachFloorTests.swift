@@ -41,7 +41,7 @@ import NutritionCore
     func testFloorIsDerivedFromProfileAndWeightWithoutOpeningThePlan() {
         setProfile(); StrategyStore.lastTrendKg = WeightUnit.lb.toKg(200)
         let f = StrategyStore.coachFloor
-        XCTAssertEqual(f, floor(forLb: 200)); XCTAssertGreaterThan(f, 1850); XCTAssertLessThan(f, 1950)    // ~1,910
+        XCTAssertEqual(f, floor(forLb: 200)); XCTAssertGreaterThan(f, 1400); XCTAssertLessThan(f, 1460)    // 75% of a ~1,905 BMR, ~1,430
     }
 
     func testFloorFollowsWeightLossAndProfileEdits() {
@@ -56,10 +56,12 @@ import NutritionCore
     func testTypingBelowTheRealFloorInSettingsIsFlaggedAndStartsTheCounter() throws {
         setProfile(); StrategyStore.lastTrendKg = WeightUnit.lb.toKg(200)
         let c = try SharedStore.makeContainer(inMemory: true)
-        let r = TargetWriter.writeManual(kcal: 1500, protein: 170, carbs: 100, fat: 40, coachFloor: StrategyStore.coachFloor, context: c.mainContext)
+        // the floor here is ~1,430 (75% of BMR), so 1,350 is below it
+        XCTAssertLessThan(1350, StrategyStore.coachFloor)
+        let r = TargetWriter.writeManual(kcal: 1350, protein: 170, carbs: 100, fat: 40, coachFloor: StrategyStore.coachFloor, context: c.mainContext)
         XCTAssertEqual(r.level, .belowCoachFloor)
         XCTAssertNotNil(StrategyStore.aggressiveStart)
-        let status = AggressiveMode.status(targetKcal: 1500, coachFloor: StrategyStore.coachFloor, startedOn: StrategyStore.aggressiveStart, today: .now)
+        let status = AggressiveMode.status(targetKcal: 1350, coachFloor: StrategyStore.coachFloor, startedOn: StrategyStore.aggressiveStart, today: .now)
         XCTAssertTrue(status.isOn)
     }
 

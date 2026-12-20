@@ -12,6 +12,29 @@ enum ChangeColor {
         case .neutral: return .secondary
         }
     }
+
+    /// The same meaning without colour, for Differentiate Without Color: a check toward your goal, a cross away from it.
+    static func symbol(_ ch: TrendChange?, _ goal: GoalKind?) -> String? {
+        guard let ch, let goal else { return nil }
+        switch goal.alignment(ofChangeKg: ch.kg) {
+        case .good: return "checkmark.circle.fill"
+        case .bad: return "xmark.circle.fill"
+        case .neutral: return nil
+        }
+    }
+}
+
+/// The check or cross beside a change, only when Differentiate Without Color is on (otherwise the colour already says it).
+private struct ChangeMark: View {
+    let ch: TrendChange?
+    let goal: GoalKind?
+    @Environment(\.accessibilityDifferentiateWithoutColor) private var noColor
+    var body: some View {
+        if noColor, let name = ChangeColor.symbol(ch, goal) {
+            Image(systemName: name).foregroundStyle(ChangeColor.tint(ch, goal))
+                .accessibilityLabel(name.hasPrefix("checkmark") ? "toward your goal" : "away from your goal")
+        }
+    }
 }
 
 /// "How much has it moved" over the SAME range the chart above is showing (one range picker per page, W / M / 3M / 6M / Y / All).
@@ -32,6 +55,7 @@ struct MetricChangesCard: View {
                     Text(ch.map { "\(spec.formatDelta($0.kg, unit)) · \(Fmt.signed($0.percent, digits: 1))%" } ?? "Not enough history yet")
                         .monospacedDigit().lineLimit(1).minimumScaleFactor(0.7)
                         .foregroundStyle(ch == nil ? Color.secondary : ChangeColor.tint(ch, goal))
+                    ChangeMark(ch: ch, goal: goal)
                     Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary)
                 }
             } label: { Text("Over \(range.long)") }
@@ -46,6 +70,7 @@ struct MetricChangesCard: View {
 /// The full table: every period, in the metric's units and as a percentage.
 struct MetricChangesSheet: View {
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.accessibilityDifferentiateWithoutColor) private var noColor
     let spec: MetricSpec
     let points: [TrendPoint]
     let unit: WeightUnit
@@ -63,6 +88,7 @@ struct MetricChangesSheet: View {
                             if let ch {
                                 Text(spec.formatDelta(ch.kg, unit)).frame(minWidth: 80, alignment: .trailing)
                                 Text(Fmt.signed(ch.percent, digits: 2) + "%").frame(minWidth: 64, alignment: .trailing)
+                                ChangeMark(ch: ch, goal: goal)
                             } else {
                                 Text("—").foregroundStyle(.tertiary)
                             }
@@ -72,7 +98,7 @@ struct MetricChangesSheet: View {
                         .accessibilityElement(children: .combine)
                     }
                 } footer: {
-                    if goal != nil { Text("Green moves toward your goal, red away from it.") }
+                    if goal != nil { Text(noColor ? "A check moves toward your goal, a cross away from it." : "Green moves toward your goal, red away from it.") }
                 }
             }
             .navigationTitle("\(spec.title) Changes")

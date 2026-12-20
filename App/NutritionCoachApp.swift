@@ -1,6 +1,7 @@
 import SwiftUI
 import SwiftData
 import NutritionModels
+import HealthDesign
 
 @main
 struct NutritionCoachApp: App {
@@ -28,7 +29,7 @@ struct NutritionCoachApp: App {
     }
 }
 
-enum AppTab: Hashable { case summary, food, plan, search }
+enum AppTab: Hashable { case summary, food, plan }
 
 struct RootView: View {
     @Environment(\.modelContext) private var context
@@ -45,11 +46,12 @@ struct RootView: View {
             Tab("Summary", systemImage: "square.grid.2x2", value: AppTab.summary) { SummaryView() }
             Tab("Food", systemImage: "fork.knife", value: AppTab.food) { FoodLogView() }
             Tab("Plan", systemImage: "list.bullet.clipboard", value: AppTab.plan) { StrategyView() }
-            // A plain tab with an always-visible search field. On iOS 27.3 (tested on the phone) `Tab(role: .search)` drew neither the detached
-            // search bubble nor a field, so the field itself could not be found; this form shows it everywhere.
-            Tab("Search", systemImage: "magnifyingglass", value: AppTab.search) { GlobalSearchView() }
+            // No Search tab: finding a food lives in Add Food (the + / Log buttons), where you'd log it anyway.
         }
-        .tint(.actionGreen)
+        .healthAccent(.nutrition)
+        #if DEBUG
+        .modifier(DebugDisplayOverrides())
+        #endif
         .sensoryFeedback(.selection, trigger: router.tab)
         .environment(router)
         .sheet(isPresented: $router.showAddFood) { AddFoodView().environment(router).tallSheet() }
@@ -69,6 +71,24 @@ struct RootView: View {
         }
     }
 }
+
+#if DEBUG
+/// Simulator-only stand-ins for iPhone display settings that `simctl` can't switch, for the display-settings tests and screenshots:
+/// `-forceBoldText YES` (Settings > Display & Text Size > Bold Text), `-forceWidth 320` (Display Zoom: a 6.1" iPhone zoomed is 320 pt wide,
+/// a Pro Max zoomed 375), `-forceAppearance dark|light`. Text size comes from `-UIPreferredContentSizeCategoryName`; Increase Contrast,
+/// Reduce Transparency and Reduce Motion are switched on the simulator itself (see `tools/display-matrix.sh`).
+struct DebugDisplayOverrides: ViewModifier {
+    func body(content: Content) -> some View {
+        let d = UserDefaults.standard
+        let width = d.string(forKey: "forceWidth").flatMap(Double.init).map { CGFloat($0) }
+        let scheme: ColorScheme? = switch d.string(forKey: "forceAppearance") { case "dark": .dark; case "light": .light; default: nil }
+        content
+            .if(d.bool(forKey: "forceBoldText")) { $0.environment(\.legibilityWeight, .bold) }
+            .preferredColorScheme(scheme)
+            .if(width != nil) { $0.frame(width: width).frame(maxWidth: .infinity).background(Color.black.ignoresSafeArea()) }
+    }
+}
+#endif
 
 /// Honest placeholder for tabs whose feature lands in a later phase.
 struct ComingSoon: View {

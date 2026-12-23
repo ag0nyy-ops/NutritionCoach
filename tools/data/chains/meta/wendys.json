@@ -1,17 +1,25 @@
 {
  "chain": "Wendy's",
  "country": "US",
- "retrieved": "2026-12-14",
+ "retrieved": "2026-12-23",
  "sources": [
-  {"url": "https://order.wendys.com/us/en/national/menu/", "what": "Official US ordering site, national menu category pages", "used_for": "calories for every row"},
-  {"url": "https://order.wendys.com/us/en/national/menu/hamburgers", "what": "Dave's Single item page", "used_for": "full nutrition panel for Dave's Single"}
+  {
+   "url": "https://order.wendys.com/us/en/national/menu/",
+   "what": "Wendy's official US ordering site (national menu), linked from wendys.com/nutrition-allergens ('View Our Menu'). Each item page has a 'Nutritional Value' panel: calories, total fat, saturated fat, trans fat, cholesterol, sodium, total carbohydrate, dietary fiber, total sugars, protein, and calcium, iron and potassium as % daily value.",
+   "used_for": "every row"
+  }
  ],
- "extraction_note": "PARTIAL. The US site shows calories on each category page and the full panel only on each item page. Only Dave's Single has the full panel here; every other row is calories only, with the other fields left empty. Categories copied: Hamburgers, Chicken Nuggets & More, Fries & Sides, Fresh-Made Salads. Not yet copied: Tenders, Frosty, Beverages, Coffee, Bakery, Kids' Meal and breakfast. The wendys.com nutrition PDFs that search turns up are UK/EU, so they were not used. Wendy's machine-readable menu feed could not be opened from here.",
+ "extraction_note": "Every item page in 15 food and drink categories was opened in the browser and its panel copied as shown (126 pages). Combos, meal deals and Biggie Deals were skipped because they are bundles of the items here. Items listed in more than one category with the same values are kept once. Six pages showed no panel when read (Barq's Root Beer and the five Kids' Meal entries) and are left out. Salads show the salad and its dressing packet in two columns; the salad row is without dressing and the dressing is its own component row. Drinks, Frosty, fries and sides open on one size and the panel does not say which unless the name does (Jr., Small); those rows carry a note. Calcium, iron and potassium are % daily value as printed, not milligrams. The page footer says nutrition is based on standard formulations and drinks on a standard ice fill.",
  "ordering_model": {
-  "type": "fixed_menu",
-  "component_sections": [],
-  "note": "Wendy's US site does not publish per-ingredient nutrition, so a 'no mayo' or 'add bacon' change can't be logged from official data yet."
+  "type": "fixed_menu_with_sizes",
+  "component_sections": [
+   "Salad Dressings"
+  ],
+  "note": "Burgers, chicken and breakfast items are whole items. Salads are logged without dressing plus the dressing packet if used. The site gives one size per drink, Frosty and side; other sizes are not listed."
  },
- "modifier_vocabulary": {"confirmed": [], "note": "No official receipt or sticker glossary found."},
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
  "default_kind": "item"
 }

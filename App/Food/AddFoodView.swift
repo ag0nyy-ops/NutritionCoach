@@ -38,6 +38,7 @@ struct AddFoodView: View {
                         }
                         .pickerStyle(.menu)
                     }
+                    PhotoInboxSection()
                     if typeSize.isAccessibilitySize {
                         // the tile bar cannot hold six labels at this size ("Bar…", "La…"): the same six ways in are plain rows
                         Section("Add With") {
@@ -128,12 +129,14 @@ struct AddFoodView: View {
 
     /// Every way of adding food, as one row of identical labelled tiles pinned under the Recents (one tap away, always visible).
     private var addWithItems: [(title: String, symbol: String, spoken: String, action: () -> Void)] {
+        let all: [(title: String, symbol: String, spoken: String, action: () -> Void)] =
         [("Barcode", "barcode.viewfinder", "Scan Barcode", { scanner = .barcode }),
          ("Label", "text.viewfinder", "Scan Label", { scanner = .label }),
          ("Places", "fork.knife", "Restaurants and Places", { path.append(AddRoute.places) }),
          ("Photo", "camera", "Log from a Photo", { path.append(AddRoute.photo) }),
          ("Describe", "sparkles", "Describe a Meal", { path.append(AddRoute.describe) }),
          ("Calories", "bolt", "Quick Add Calories", { path.append(AddRoute.quick) })]
+        return PhotoAnalysis.supported ? all : all.filter { $0.title != "Photo" }          // no Photo tile without Apple Intelligence
     }
 
     private var addWithBar: some View {

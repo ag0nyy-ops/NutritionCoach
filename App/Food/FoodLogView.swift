@@ -88,6 +88,7 @@ private struct DayLog: View {
     var body: some View {
         List {
             Section { AggressiveBannerHost() }.listRowBackground(Color.clear).listRowInsets(EdgeInsets())
+            PhotoInboxSection()
             if importModel.isRunning {
                 Section {
                     VStack(alignment: .leading, spacing: 6) {

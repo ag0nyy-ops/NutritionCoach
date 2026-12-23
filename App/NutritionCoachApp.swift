@@ -6,6 +6,7 @@ import HealthDesign
 @main
 struct NutritionCoachApp: App {
     private let watchLink: Void = PhoneWatchLink.shared.activate()
+    @UIApplicationDelegateAdaptor(PhotoAppDelegate.self) private var photoDelegate
     private let container: ModelContainer?
     private let loadError: String?
 
@@ -58,6 +59,7 @@ struct RootView: View {
         .macSync()                                              // pairs with Nutrition on the Mac (Settings > Mac)
         .sensoryFeedback(.selection, trigger: router.tab)
         .environment(router)
+        .photoInbox(router)
         .sheet(isPresented: $router.showAddFood) { AddFoodView().environment(router).tallSheet() }
         .sheet(isPresented: $router.showAddWeight) { AddWeightSheet().shortSheet() }
         .onReceive(NotificationCenter.default.publisher(for: PendingAction.requested)) { _ in openPending() }      // a Shortcut run while the app is open

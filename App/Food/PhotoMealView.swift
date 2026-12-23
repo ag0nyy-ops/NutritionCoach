@@ -11,25 +11,31 @@ enum PhotoFallback { case describe, manual }
 /// Take or choose a photo of a plate, menu or package. Apple Intelligence (on this iPhone) names the foods and estimates portions;
 /// the numbers then come from your library / Open Food Facts / USDA, and land on the same editable review screen as Describe.
 /// The model can be slow or stuck, so every stage has a visible step, the whole thing has a hard time limit and a Cancel button,
-/// and a failure always leaves Describe and manual entry one tap away.
+/// and a failure always leaves Describe and manual entry one tap away. The work itself runs in `PhotoQueue`, so leaving is fine.
 struct PhotoMealView: View {
     let meal: Meal
     let day: Date
     var onFallback: (PhotoFallback) -> Void = { _ in }
     @Environment(\.dismiss) private var dismiss
     @Environment(\.embeddedInStack) private var embedded
-    @Query(sort: \FoodItem.name) private var library: [FoodItem]
-    @AppStorage(SettingsKey.photoCloud, store: SharedStore.defaults) private var photoCloud = false
+    @Environment(AppRouter.self) private var router
     @State private var picked: PhotosPickerItem?
     @State private var showCamera = false
     @State private var phase = Phase.idle
-    @State private var step = PhotoStep.reading
     @State private var slow = false
-    @State private var rows: [DescribedRow]?
-    @State private var note: String?
     @State private var lastImage: UIImage?
-    @State private var analysisJob: TimedJob<PhotoAnalysisResult>?
-    @State private var matchJob: TimedJob<SendBox<[DescribedRow]>>?
+    @State private var jobID: UUID?
+    @State private var baseline = 0
+
+    private var queue: PhotoQueue { .shared }
+    private var job: PhotoJob? { jobID.flatMap { queue.job($0) } }
+    private var step: PhotoStep { jobID.flatMap { queue.steps[$0] } ?? .reading }
+    /// What to draw: the queued job's state once there is one.
+    private var shown: Phase {
+        guard let job else { return phase }
+        if job.state == .failed { return .failed(title: job.failureTitle ?? "Couldn't read that photo", detail: job.failureDetail ?? "") }
+        return .working
+    }
 
     /// Analysis and matching each get this long.
     #if DEBUG
@@ -45,13 +51,14 @@ struct PhotoMealView: View {
     }
 
     var body: some View {
-        if let rows {
-            DescribeView(meal: meal, day: day, preloaded: rows, note: note)
+        ZStack {
+        if let job, job.state == .ready, let rows = queue.rows[job.id] {
+            DescribeView(meal: meal, day: day, preloaded: rows, note: job.note)
         } else {
             StackIfNeeded {
                 VStack(spacing: 18) {
                     Spacer(minLength: 0)
-                    switch phase {
+                    switch shown {
                     case .idle: idleContent
                     case .working: workingContent
                     case .failed(let title, let detail): failedContent(title, detail)
@@ -61,10 +68,10 @@ struct PhotoMealView: View {
                 .padding(24)
                 .background(Color.page)
                 .navigationTitle("Photo").navigationBarTitleDisplayMode(.inline)
-                .toolbar { if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { stop(); dismiss() }.tint(.primary) } } }
+                .toolbar { if !embedded { ToolbarItem(placement: .cancellationAction) { Button("Close", systemImage: "xmark") { dismiss() }.tint(.primary) } } }
                 .onChange(of: picked) { _, item in
                     guard let item else { return }
-                    phase = .working; step = .reading
+                    phase = .working
                     Task {
                         guard let data = try? await item.loadTransferable(type: Data.self), let image = UIImage(data: data) else {
                             picked = nil; phase = .failed(title: "That photo couldn't be opened", detail: "Pick a different one, or log it another way."); return
@@ -78,10 +85,9 @@ struct PhotoMealView: View {
                 }
                 .task(id: step) {
                     slow = false
-                    guard phase == .working else { return }
+                    guard shown == .working else { return }
                     try? await Task.sleep(for: .seconds(12)); if !Task.isCancelled { slow = true }
                 }
-                .onDisappear { stop() }
                 #if DEBUG
                 .task {
                     if DebugLaunch.flag("photoDemo") {
@@ -91,6 +97,14 @@ struct PhotoMealView: View {
                 }
                 #endif
             }
+        }
+        }
+        .onAppear { queue.watching = jobID; baseline = router.addedCount }
+        .onChange(of: jobID) { _, id in queue.watching = id }
+        .onDisappear {
+            queue.watching = nil
+            // added from the review: the photo is dealt with. Otherwise it stays in the Photos list.
+            if let jobID, router.addedCount > baseline { queue.remove(jobID) }
         }
     }
 
@@ -145,6 +159,8 @@ struct PhotoMealView: View {
                 Text("This is taking longer than usual. It stops by itself after \(Int(step == .matching ? Self.matchLimit : Self.analysisLimit)) seconds.")
                     .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
+            Text("You can leave this screen or the app. A notification says when it's ready to check.")
+                .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
             Button("Cancel", role: .cancel) { stop(); phase = .failed(title: "Cancelled", detail: "Nothing was logged.") }
                 .buttonStyle(.bordered).controlSize(.large)
         }
@@ -180,73 +196,18 @@ struct PhotoMealView: View {
 
     // MARK: work
 
-    private func stop() { analysisJob?.cancel(); matchJob?.cancel() }
+    /// Drops this screen's photo: a cancel, another photo, or logging it another way.
+    private func stop() { if let id = jobID { queue.remove(id); jobID = nil } }
 
-    private func fail(_ title: String, _ detail: String) { phase = .failed(title: title, detail: detail) }
-
+    /// Hands the photo to the queue, which keeps reading it even if this screen or the app is left.
     private func process(_ image: UIImage) async {
         lastImage = image
-        PhotoLog.begin()
+        stop()
+        phase = .working
         PhotoLog.line("picked image \(Int(image.size.width))x\(Int(image.size.height)) scale \(image.scale)")
-        phase = .working; step = .reading
-        PhotoLog.line("step: reading photo (downscale to \(Int(PhotoPrep.maxEdge)) px)")
-        let box = SendBox(value: image)
-        guard let cg = await Task.detached(priority: .userInitiated, operation: { PhotoPrep.downscaled(box.value) }).value else {
-            fail("That photo couldn't be read", "Try another one, or log it another way."); return
-        }
-        PhotoLog.line("downscaled to \(cg.width)x\(cg.height)")
-
-        step = .finding
-        PhotoLog.line("step: finding foods (limit \(Int(Self.analysisLimit)) s, state \(PhotoAnalysis.modelState))")
-        #if DEBUG
-        let cloudSetting = photoCloud || DebugLaunch.flag("photoCloudOn")          // `-photoCloudOn YES`: the setting forced on, to prove it can't crash without the entitlement
-        #else
-        let cloudSetting = photoCloud
-        #endif
-        let allowCloud = cloudSetting && PhotoAnalysis.cloudEntitled
-        let job = TimedJob<PhotoAnalysisResult>(); analysisJob = job
-        let outcome = await job.run(seconds: Self.analysisLimit) { await PhotoAnalysis.analyze(cg, orientation: .up, allowCloud: allowCloud) }
-        analysisJob = nil
-        let result: PhotoAnalysisResult
-        switch outcome {
-        case .value(let r): result = r
-        case .timedOut:
-            PhotoLog.line("TIMEOUT after \(Int(Self.analysisLimit)) s while finding foods (last stage before: \(PhotoLog.lastStage))")
-            fail("That took too long", "Reading the photo didn't finish in \(Int(Self.analysisLimit)) seconds, so it was stopped. Nothing was logged."); return
-        case .cancelled: return
-        }
-        PhotoLog.line("analysis done via \(result.engine.rawValue), \(result.items.count) items")
-
-        step = .matching
-        PhotoLog.line("step: matching database (limit \(Int(Self.matchLimit)) s)")
-        let matcher = MealMatcher(library: library)
-        let items = result.items, lines = result.ocrLines
-        let mj = TimedJob<SendBox<[DescribedRow]>>(); matchJob = mj
-        let matched = await mj.runOnMain(seconds: Self.matchLimit) {
-            var out: [DescribedRow] = []
-            for item in items { out.append(await matcher.row(for: item)); PhotoLog.line("matched \(item.name)") }
-            // Vision fallback with printed text but no barcode: treat readable lines as a description.
-            if out.isEmpty, !lines.isEmpty {
-                let parsed = await DescribeParsing.parse(lines.prefix(12).joined(separator: ", "))
-                for item in parsed.items { out.append(await matcher.row(for: item)) }
-            }
-            return SendBox(value: out)
-        }
-        matchJob = nil
-        let out: [DescribedRow]
-        switch matched {
-        case .value(let b): out = b.value
-        case .timedOut:
-            PhotoLog.line("TIMEOUT after \(Int(Self.matchLimit)) s while matching the database (last stage: \(PhotoLog.lastStage))")
-            fail("The food databases didn't answer", "The photo was read, but matching it took too long. Check your connection, or describe it instead."); return
-        case .cancelled: return
-        }
-        PhotoLog.line("finished with \(out.count) rows")
-        guard !out.isEmpty else {
-            fail("Nothing recognisable in that photo", result.note ?? "Try a closer shot, or use Barcode, Label or Describe."); return
-        }
-        note = ["Read by \(result.engine.rawValue).", result.note].compactMap { $0 }.joined(separator: " ")
-        rows = out
+        if let id = await queue.add(image, meal: meal, day: day) {
+            if phase == .working { jobID = id } else { queue.remove(id) }          // cancelled while the photo was being saved
+        } else { phase = .failed(title: "That photo couldn't be read", detail: "Try another one, or log it another way.") }
     }
 }
 

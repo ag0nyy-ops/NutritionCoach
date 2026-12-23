@@ -95,6 +95,9 @@ public final class NutritionSync {
                 case "log":
                     let rec = try dec.decode(LogRecord.self, from: data)
                     let food = try rec.foodID.flatMap { try fetchOne(FoodItem.self, $0) }
+                    // Index first: model(food:) inserts itself through the relationship, and an index built after that would
+                    // hand replace() the new log as the "old" one, deleting it.
+                    _ = try index(LogEntry.self)
                     try replace(LogEntry.self, rec.id, with: rec.model(food: food))
                     savedLogs.append(rec.id)
                 case "day":

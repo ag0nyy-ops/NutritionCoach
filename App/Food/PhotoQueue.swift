@@ -65,6 +65,7 @@ import NutritionModels
     func resume(_ context: ModelContext) {
         self.context = context
         outOfTime = false
+        if worker != nil { beginBackgroundTime() }          // a worker that outlived an expired background task needs a new one
         pump()
     }
 

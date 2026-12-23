@@ -157,6 +157,14 @@ for page, title, flags, ntext, c in items:
     row(section=sec, name=name, serving=serving, serving_g=serving_g, kind=kind, used_in=used,
         note='; '.join(notes), **nut)
 
+# Jay (Dec 23): let people build the pizza instead of listing every specialty pizza. Specialty pizzas on Original,
+# Thin or Gluten Free crust are dropped (crust, sauce, cheese and toppings cover them); the ones on Epic Stuffed or
+# Pan crust stay, because the site gives no crust row for those crusts. Pizzas the page lists as no longer available go too.
+BUILDABLE = ('Original Crust', 'Thin Crust', 'Gluten Free')
+rows = [r for r in rows if r['section'] != 'Specialty Pizzas' or
+        (not any(k in r['serving'] for k in BUILDABLE) and 'no longer available' not in r['note'])]
+for r in rows:
+    if r['section'] == 'Specialty Pizzas': r['section'] = 'Stuffed & Pan Crust Pizzas'
 keys = [(r['section'], r['name'], r['serving']) for r in rows]
 dup = {k for k in keys if keys.count(k) > 1}
 assert not dup, dup

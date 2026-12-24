@@ -2567,7 +2567,7 @@
   {
    "section": "Salads, Soups, and Bowls",
    "name": "House Side Salad without Dressing",
-   "kind": "item",
+   "kind": "component",
    "serving": "1 order",
    "nutrients": {
     "cal": 130,
@@ -2711,7 +2711,7 @@
   {
    "section": "Salads, Soups, and Bowls",
    "name": "Ranch Dressing",
-   "kind": "item",
+   "kind": "component",
    "serving": "1.5 oz",
    "nutrients": {
     "cal": 170,
@@ -2837,7 +2837,7 @@
   {
    "section": "Salads, Soups, and Bowls",
    "name": "House Large Salad without Dressing",
-   "kind": "item",
+   "kind": "component",
    "serving": "1 order",
    "nutrients": {
     "cal": 270,
@@ -6041,7 +6041,7 @@
   {
    "section": "Party Platters",
    "name": "Ranch Dressing",
-   "kind": "item",
+   "kind": "component",
    "serving": "4 fl oz",
    "nutrients": {
     "cal": 450,
@@ -6221,7 +6221,7 @@
   {
    "section": "Party Platters",
    "name": "House Salad without Dressing",
-   "kind": "item",
+   "kind": "component",
    "serving": "1 order",
    "nutrients": {
     "cal": 1060,
@@ -6454,7 +6454,7 @@
   }
  ],
  "counts": {
-  "items": 336,
-  "components": 21
+  "items": 331,
+  "components": 26
  }
 }

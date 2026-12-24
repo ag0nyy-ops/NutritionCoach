@@ -140,7 +140,7 @@ Quesadillas,Quesadillas - Veggie,1 order,,item,,1390,101,36,1,130,2160,79,3,12,4
 3 for Me,"Crispy Crispers, 3 Count, with Honey Chipotle Sauce",1 order,,item,,1370,73,12,0,85,3650,140,7,38,41
 3 for Me,"Crispy Crispers, 3 Count, with Nashville Sauce",1 order,,item,,1440,97,17,0.5,85,4090,100,6,6,43
 "Salads, Soups, and Bowls",Chipotle Chicken Fresh Mex Bowl,1 order,,item,,880,42,11,0,100,2610,80,7,9,46
-"Salads, Soups, and Bowls",House Side Salad without Dressing,1 order,,item,,130,7,3,0,15,290,12,1,3,5
+"Salads, Soups, and Bowls",House Side Salad without Dressing,1 order,,component,,130,7,3,0,15,290,12,1,3,5
 "Salads, Soups, and Bowls",Quesadilla Explosion Salad with Crispers,1 order,,item,,1420,100,29,0.5,125,2850,82,6,14,51
 "Salads, Soups, and Bowls",Quesadilla Explosion Salad with Grilled Chicken,1 order,,item,,1180,77,25,0.5,145,2270,65,6,14,58
 "Salads, Soups, and Bowls",Santa Fe Chicken Salad with Crispers,1 order,,item,,780,58,10,0,65,2150,42,6,7,28
@@ -148,14 +148,14 @@ Quesadillas,Quesadillas - Veggie,1 order,,item,,1390,101,36,1,130,2160,79,3,12,4
 "Salads, Soups, and Bowls",Avocado Ranch,1.5 oz,,item,,130,14,2.5,0,10,260,3,1,1,1
 "Salads, Soups, and Bowls",Blue Cheese,1.5 oz,,item,,250,27,5,0,15,260,1,0,1,1
 "Salads, Soups, and Bowls",Citrus Balsamic Vinaigrette,1.5 oz,,item,,250,25,4,0,0,230,5,0,5,0
-"Salads, Soups, and Bowls",Ranch Dressing,1.5 oz,,item,,170,18,3,0,15,290,2,0,2,1
+"Salads, Soups, and Bowls",Ranch Dressing,1.5 oz,,component,,170,18,3,0,15,290,2,0,2,1
 "Salads, Soups, and Bowls",Santa Fe,1.5 oz,,item,,230,24,4,0,15,580,3,0,2,1
 "Salads, Soups, and Bowls",Thousand Island,1.5 oz,,item,,200,19,3,0,20,370,6,0,6,0
 "Salads, Soups, and Bowls",Chicken Enchilada,Bowl,,item,,390,24,8,0,50,1240,23,2,3,19
 "Salads, Soups, and Bowls",Chicken Enchilada,Cup,,item,,200,12,4,0,25,620,11,1,2,10
 "Salads, Soups, and Bowls",Loaded Baked Potato,Bowl,,item,,430,30,19,0.5,95,1220,25,2,8,16
 "Salads, Soups, and Bowls",Loaded Baked Potato,Cup,,item,,220,15,9,0,50,610,12,1,4,8
-"Salads, Soups, and Bowls",House Large Salad without Dressing,1 order,,item,,270,14,6,0,25,580,25,4,5,11
+"Salads, Soups, and Bowls",House Large Salad without Dressing,1 order,,component,,270,14,6,0,25,580,25,4,5,11
 Alcohol,Bud Light,12 fl oz,,item,,110,0,0,0,0,0,7,0,0,1
 Alcohol,Budweiser,12 fl oz,,item,,150,0,0,0,0,0,11,0,0,1
 Alcohol,Coors Light,12 fl oz,,item,,100,0,0,0,0,10,5,0,0,1
@@ -333,7 +333,7 @@ Party Platters,Lemonade - Strawberry,1 gallon,,item,,1910,0,0,0,0,460,522,9,485,
 Party Platters,BBQ Sauce House,4 fl oz,,item,,280,0,0,0,0,1160,72,2,65,1
 Party Platters,Blue Cheese,4 fl oz,,item,,650,71,13,1,35,700,3,0,2,3
 Party Platters,Honey Mustard,4 fl oz,,item,,550,49,8,0.5,50,890,27,1,25,2
-Party Platters,Ranch Dressing,4 fl oz,,item,,450,47,8,0.5,40,790,5,0,4,3
+Party Platters,Ranch Dressing,4 fl oz,,component,,450,47,8,0.5,40,790,5,0,4,3
 Party Platters,Crispy Style Crispers,12 Count,,item,,2370,153,26,0,280,7960,114,6,3,136
 Party Platters,Honey-Chipotle Crispers,12 Count,,item,,3130,153,26,0,280,10760,309,8,145,136
 Party Platters,Nashville Hot Crispers,12 Count,,item,,3420,249,43,1,285,12530,152,6,15,144
@@ -343,7 +343,7 @@ Party Platters,Tortillas Corn,12 Each,,item,,710,11,11,0,0,135,133,14,3,15
 Party Platters,Tortillas Flour,12 Each,,item,,1180,41,21,0,0,2750,172,5,9,25
 Party Platters,Cajun Pasta with Chicken,1 order,,item,,2600,116,44,2,290,7440,251,17,12,135
 Party Platters,Texas-Size Baby Back Ribs,1 order,,item,,8490,580,223,2.5,2265,10870,288,6,262,542
-Party Platters,House Salad without Dressing,1 order,,item,,1060,57,22,0,100,2360,98,11,22,43
+Party Platters,House Salad without Dressing,1 order,,component,,1060,57,22,0,100,2360,98,11,22,43
 Party Platters,Quesadilla Explosion Salad,1 order,,item,,5040,343,105,2,585,9410,266,23,64,234
 Party Platters,Avocado Ranch,8 fl oz,,item,,710,72,12,1,55,1400,14,5,6,6
 Party Platters,Blue Cheese,8 fl oz,,item,,1310,142,26,2,75,1400,7,1,4,5

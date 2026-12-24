@@ -1,57 +1,128 @@
-section,name,serving,cal,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,added_sugar_g,protein_g,calcium_mg,iron_mg,potassium_mg,vit_d_mcg,caffeine_mg,kind,used_in
-burgers,Hamburger,1 sandwich,250,9,3.5,0,30,510,30,1,5,5,12,15,2.5,190,0,0,item,
-burgers,Regular Bun,1 bun,140,1.5,0,0,0,230,27,1,4,3,5,8,1.5,55,0,0,component,Hamburger
-burgers,100% Beef Patty (10:1),1 patty,90,7,3,0,30,160,0,0,0,0,7,4,1,100,0,0,component,Hamburger
-burgers,Ketchup,Hamburger portion,10,0,0,0,0,80,2,0,2,1,0,0,0,25,0,0,component,Hamburger
-burgers,Pickle Slices,Hamburger portion,0,0,0,0,0,45,0,0,0,0,0,4,0,0,0,0,component,Hamburger
-burgers,Onions (chopped),Hamburger portion,0,0,0,0,0,0,1,0,0,0,0,0,0,5,0,0,component,Hamburger
-burgers,Mustard,Hamburger portion (difference: onions+mustard reading minus onions reading),0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,component,Hamburger
-burgers,Big Mac,1 sandwich,580,34,11,1,85,1060,45,3,7,5,25,120,4,370,0,0,item,
-burgers,Big Mac Bun,1 bun,190,2,0,0,0,320,37,2,4,3,7,10,2.5,80,0,0,component,Big Mac
-burgers,Big Mac Sauce,1 serving (Big Mac portion),140,14,2,0,15,135,4,0,2,2,0,10,0,15,0,0,component,Big Mac
-burgers,Pasteurized Process American Cheese,1 slice,50,4,2.5,0,15,200,1,0,0,0,3,80,0,25,0,0,component,Big Mac
-burgers,Shredded Lettuce,1 serving (Big Mac portion),0,0,0,0,0,0,1,0,1,0,0,6,0,40,0,0,component,Big Mac
-burgers,Quarter Pounder with Cheese Deluxe,1 sandwich,630,37,14,1.5,105,1210,44,3,11,8,30,200,4.5,500,0,0,item,
-burgers,Quarter Pound 100% Beef Patty (4 oz before cooking),1 patty,220,16,7,1,70,210,1,0,0,0,18,10,2,240,0,0,component,Quarter Pounder line
-burgers,Quarter Pound Bun,1 bun,180,2.5,0,0,0,260,34,2,5,5,6,10,2,70,0,0,component,Quarter Pounder line
-burgers,Pasteurized Process American Cheese,Quarter Pounder portion (about 2x a single slice),100,8,5,0,30,410,3,0,1,0,5,160,0,50,0,0,component,Quarter Pounder line
-burgers,Mayonnaise,Quarter Pounder Deluxe portion,100,11,1.5,0,10,65,0,0,0,0,0,0,0,0,0,0,component,Quarter Pounder Deluxe
-burgers,Roma Tomato,Quarter Pounder Deluxe portion,0,0,0,0,0,0,1,0,1,0,0,2,0,60,0,0,component,Quarter Pounder Deluxe
-burgers,Quarter Pounder with Cheese,1 sandwich,520,,,,,,,,,,,,,,,,item,
-burgers,Double Quarter Pounder with Cheese,1 sandwich,740,,,,,,,,,,,,,,,,item,
-burgers,McDouble,1 sandwich,390,,,,,,,,,,22,,,,,,item,
-burgers,Daily Double,1 sandwich,490,,,,,,,,,,,,,,,,item,
-burgers,Bacon Quarter Pounder with Cheese,1 sandwich,630,,,,,,,,,,,,,,,,item,
-burgers,Cheeseburger,1 sandwich,300,,,,,,,,,,15,,,,,,item,
-burgers,Double Cheeseburger,1 sandwich,440,,,,,,,,,,,,,,,,item,
-breakfast,Bacon Egg & Cheese Biscuit,1 sandwich,460,,,,,,,,,,,,,,,,item,
-breakfast,Egg McMuffin,1 sandwich,310,,,,,,,,,,17,,,,,,item,
-breakfast,Sausage McMuffin,1 sandwich,400,,,,,,,,,,,,,,,,item,
-breakfast,Sausage McMuffin with Egg,1 sandwich,480,,,,,,,,,,,,,,,,item,
-breakfast,Sausage Biscuit,1 sandwich,460,,,,,,,,,,,,,,,,item,
-breakfast,Sausage Biscuit with Egg,1 sandwich,530,,,,,,,,,,,,,,,,item,
-breakfast,Bacon Egg & Cheese McGriddles,1 sandwich,430,,,,,,,,,,,,,,,,item,
-breakfast,Sausage McGriddles,1 sandwich,430,,,,,,,,,,,,,,,,item,
-breakfast,Sausage Egg & Cheese McGriddles,1 sandwich,550,,,,,,,,,,,,,,,,item,
-breakfast,Bacon Egg & Cheese Bagel,1 sandwich,590,,,,,,,,,,,,,,,,item,
-breakfast,Sausage Egg & Cheese Bagel,1 sandwich,710,,,,,,,,,,,,,,,,item,
-breakfast,Steak Egg & Cheese Bagel,1 sandwich,680,,,,,,,,,,,,,,,,item,
-breakfast,Bagel (plain),1 bagel,270,,,,,,,,,,,,,,,,item,
-breakfast,Egg and Cheese Bagel,1 sandwich,520,,,,,,,,,,,,,,,,item,
-breakfast,Egg Cheese Biscuit,1 sandwich,390,,,,,,,,,,,,,,,,item,
-breakfast,Big Breakfast,1 platter,1060,,,,,,,,,,,,,,,,item,
-breakfast,Big Breakfast with Hotcakes,1 platter,1340,,,,,,,,,,,,,,,,item,
-breakfast,Hotcakes,1 order,580,,,,,,,,,,,,,,,,item,
-breakfast,Hotcakes and Sausage,1 order,770,,,,,,,,,,,,,,,,item,
-breakfast,Sausage Burrito,1 burrito,310,,,,,,,,,,13,,,,,,item,
-breakfast,Hash Browns,1 hash brown,140,,,,,,,,,,,,,,,,item,
-breakfast,Fruit & Maple Oatmeal,1 bowl,320,,,,,,,,,,,,,,,,item,
-chicken & fish,McCrispy,1 sandwich,470,,,,,,,,,,,,,,,,item,
-chicken & fish,Deluxe McCrispy,1 sandwich,530,,,,,,,,,,,,,,,,item,
-chicken & fish,Spicy McCrispy,1 sandwich,530,,,,,,,,,,,,,,,,item,
-chicken & fish,Spicy Deluxe McCrispy,1 sandwich,530,,,,,,,,,,,,,,,,item,
-chicken & fish,Filet-O-Fish,1 sandwich,380,,,,,,,,,,16,,,,,,item,
-chicken & fish,McChicken,1 sandwich,390,,,,,,,,,,,,,,,,item,
-fries & sides,Small World Famous Fries,small,230,,,,,,,,,,,,,,,,item,
-fries & sides,Little Nero's Pizza McShaker Fries,1 order,340,,,,,,,,,,,,,,,,item,
-fries & sides,Apple Slices,1 bag,15,,,,,,,,,,,,,,,,item,
+section,name,serving,cal,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,added_sugar_g,protein_g,calcium_mg,iron_mg,potassium_mg,vit_d_mcg,caffeine_mg,kind,used_in,note
+breakfast,"Bacon, Egg & Cheese Biscuit",1 sandwich,460,26,13,0,215,1330,39,2,3,1,17,180,3,240,0,0,item,,
+breakfast,Egg McMuffin,1 sandwich,310,13,6,0,250,770,30,2,3,1,17,170,3,200,2,0,item,,
+breakfast,Sausage McMuffin,1 sandwich,400,26,10,0.5,55,760,29,2,2,1,14,140,2.5,190,0,0,item,,
+breakfast,Sausage McMuffin with Egg,1 sandwich,480,31,12,0.5,280,830,30,2,2,1,20,170,3,260,4,0,item,,
+breakfast,Sausage Biscuit,1 sandwich,460,30,13,0,35,1090,37,2,2,1,11,70,2.5,200,0,0,item,,
+breakfast,Sausage Biscuit with Egg,1 sandwich,530,35,15,0,225,1190,38,2,3,1,17,110,3.5,260,0,0,item,,
+breakfast,"Bacon, Egg & Cheese McGriddles",1 sandwich,430,21,9,0,215,1230,44,2,15,13,17,190,3,220,0,0,item,,
+breakfast,Sausage McGriddles,1 sandwich,430,24,9,0,35,990,41,2,14,13,11,80,2.5,180,0,0,item,,
+breakfast,"Sausage, Egg & Cheese McGriddles",1 sandwich,550,33,13,0,235,1290,44,2,15,13,19,190,3,270,0,0,item,,
+breakfast,"Bacon, Egg & Cheese Bagel",1 sandwich,590,30,12,0.5,245,1320,56,2,7,2,25,210,4,240,0,0,item,,
+breakfast,"Sausage, Egg & Cheese Bagel",1 sandwich,710,42,16,0.5,265,1380,56,2,6,2,27,210,4.5,290,0,0,item,,
+breakfast,"Steak, Egg & Cheese Bagel",1 sandwich,680,35,15,1.5,275,1510,57,3,7,2,34,210,5,380,0,0,item,,
+breakfast,Bagel (plain),1 bagel,270,3.5,0.5,0,0,550,51,2,5,2,9,15,3,80,0,0,item,,
+breakfast,Egg and Cheese Bagel,1 sandwich,520,24,10,0.5,230,1100,55,2,6,2,21,210,4,200,0,0,item,,
+breakfast,Egg Cheese Biscuit,1 sandwich,390,21,11,0,205,1110,39,1,3,1,13,180,3,190,0,0,item,,
+breakfast,Big Breakfast,1 platter,1060,48,18,0,485,1540,131,3,56,54,26,140,4.5,590,2,0,item,,
+breakfast,Big Breakfast with Hotcakes,1 platter,1340,63,24,0.5,525,2070,158,5,48,41,36,280,7.5,980,2,0,item,,
+breakfast,Hotcakes,1 order,580,15,6,0,40,530,101,2,45,40,9,130,3,430,0,0,item,,
+breakfast,Hotcakes and Sausage,1 order,770,33,12,0,75,810,102,2,46,40,15,140,3,520,0,0,item,,
+breakfast,Sausage Burrito,1 burrito,310,17,7,0,170,800,25,1,2,1,13,140,2.5,170,0,0,item,,
+breakfast,Hash Browns,1 hash brown,140,8,1,0,0,310,18,2,0,0,2,8,0.5,240,0,0,item,,
+breakfast,Fruit & Maple Oatmeal,1 bowl,320,4.5,1.5,0,5,150,64,4,31,18,6,80,2,330,0,0,item,,
+burgers,Big Mac,1 sandwich,580,34,11,1,85,1060,45,3,7,5,25,120,4,370,0,,item,,
+burgers,Quarter Pounder with Cheese,1 sandwich,520,26,12,1.5,95,1140,42,2,10,8,30,190,4,420,0,0,item,,
+burgers,Double Quarter Pounder with Cheese,1 sandwich,740,42,20,2.5,165,1360,43,2,10,8,48,200,6,660,0,0,item,,
+burgers,Quarter Pounder with Cheese Deluxe,1 sandwich,630,37,14,1.5,105,1210,44,3,11,8,30,200,4.5,500,0,0,item,,
+burgers,McDouble,1 sandwich,390,20,9,1,70,920,32,2,6,5,22,100,3.5,320,0,0,item,,
+burgers,Daily Double,1 sandwich,490,31,11,1,80,810,30,2,5,3,22,100,3.5,320,0,0,item,,
+burgers,Bacon Quarter Pounder with Cheese,1 sandwich,630,35,15,1.5,115,1470,43,3,10,8,36,190,4.5,490,0,0,item,,
+burgers,Cheeseburger,1 sandwich,300,13,6,0.5,40,720,31,2,6,5,15,90,2.5,210,0,0,item,,
+burgers,Double Cheeseburger,1 sandwich,440,24,11,1.5,85,1120,34,2,6,5,25,180,3.5,350,0,0,item,,
+burgers,Hamburger,1 sandwich,250,9,3.5,0,30,510,30,1,5,5,12,15,2.5,190,0,0,item,,
+chicken & fish,McCrispy,1 sandwich,470,20,5,0,70,1140,46,1,9,7,26,30,2,420,0,0,item,,
+chicken & fish,Deluxe McCrispy,1 sandwich,530,26,4,0,65,1050,48,2,10,7,27,30,2.5,490,0,0,item,,
+chicken & fish,Spicy McCrispy,1 sandwich,530,26,4,0,65,1320,48,2,9,8,27,30,2.5,440,0,0,item,,
+chicken & fish,Spicy Deluxe McCrispy,1 sandwich,530,26,4,0,65,1200,49,2,10,8,27,30,2.5,510,0,0,item,,
+chicken & fish,Filet-O-Fish,1 sandwich,380,19,4,0,30,580,38,1,4,4,16,60,2,280,0,0,item,,
+chicken & fish,McChicken,1 sandwich,390,21,3.5,0,40,560,38,1,4,4,14,20,2,310,0,0,item,,
+mcnuggets & strips,Chicken McNuggets,1 serving,170,10,1.5,0,25,340,10,0,0,0,9,6,0.5,150,0,0,item,,"the calculator offers sizes 4 piece 6 piece 10 piece 20 piece 40 piece; values are for the size it opens on, which the page does not name"
+mcnuggets & strips,McCrispy Strips,1 serving,400,20,2,0,90,1320,24,2,1,0,31,10,1,650,0,0,item,,
+snack wraps,Ranch Snack Wrap,1 serving,400,23,6,0,45,970,32,1,3,1,17,130,2,310,0,0,item,,
+snack wraps,Spicy Snack Wrap,1 serving,390,22,6,0,50,1000,32,2,2,1,17,130,2,300,0,0,item,,
+fries & sides,Little Nero’s Pizza McShaker Fries,1 order,340,15,2,0,0,860,46,4,2,1,5,40,1,690,0,0,item,,"the calculator offers sizes Medium Large; values are for the size it opens on, which the page does not name"
+fries & sides,Small World Famous Fries,1 serving,230,11,1.5,0,0,190,31,3,0,0,3,10,0.5,470,0,0,item,,
+fries & sides,Apple Slices,1 bag,15,0,0,0,0,0,4,0,3,0,0,10,0,35,0,0,item,,
+sweets & treats,Everything Sundae McFlurry,1 serving,620,20,13,0,35,310,96,3,77,65,12,390,1.5,640,0,0,item,,"the calculator offers sizes Mini Regular; values are for the size it opens on, which the page does not name"
+sweets & treats,OREO McFlurry,1 serving,410,13,7,0,35,210,64,1,48,39,10,310,1,430,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+sweets & treats,M&M'S McFlurry,1 serving,570,19,12,0,35,170,85,2,74,62,11,370,0.5,570,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+sweets & treats,Vanilla Cone,1 serving,200,5,3,0,20,80,33,0,23,17,5,180,0.5,240,0,0,item,,
+sweets & treats,Chocolate Shake,1 serving,520,14,9,0.5,55,250,85,,67,54,12,400,0.5,640,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+sweets & treats,Vanilla Shake,1 serving,480,13,8,0.5,50,210,80,0,51,40,10,340,0,460,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+sweets & treats,Strawberry Shake,1 serving,470,13,8,0.5,50,160,77,,58,46,10,350,0,500,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+sweets & treats,Hot Fudge Sundae,1 serving,330,10,7,0,25,170,51,2,44,36,8,260,0.5,420,0,0,item,,
+sweets & treats,Hot Caramel Sundae,1 serving,330,7,4.5,0,30,150,58,0,41,34,7,240,0,320,0,0,item,,
+sweets & treats,Baked Apple Pie,1 serving,230,11,6,0,0,100,33,1,14,13,2,6,1,70,0,0,item,,
+sweets & treats,Chocolate Chip Cookie,1 serving,170,8,4,0,10,95,22,1,15,15,2,10,2,60,0,0,item,,
+mccafe,McCafé Iced Coffee,1 serving,150,5,3,0,15,35,25,0,20,19,1,40,0,150,0,85,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Iced Black Coffee,1 serving,5,0,0,0,0,10,1,0,0,0,1,8,0,135,0,110,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Iced Caramel Coffee,1 serving,150,5,3,0,15,210,23,0,19,18,2,70,0,200,0,85,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Iced French Vanilla Coffee,1 serving,150,5,3,0,15,35,25,0,17,15,1,40,0,150,0,85,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Premium Roast Coffee,1 serving,5,0,0,0,0,10,1,0,0,0,0,6,0,160,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Premium Roast Decaf Coffee,1 serving,5,0,0,0,0,10,1,0,0,0,1,8,0,170,0,5,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Hot Tea,1 serving,10,0,0,0,0,5,0,0,0,0,2,10,0,55,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Hot Chocolate,1 serving,360,12,8,0,45,170,51,1,45,29,11,380,0.5,550,2,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Red Bull Frosted Cranberry Energizer,1 serving,300,7,0.5,0,0,120,56,0,53,53,0,8,0,60,0,80,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Reduced Sugar Red Bull Frosted Cranberry Energizer,1 serving,200,7,0.5,0,0,45,34,0,27,27,0,8,0,60,0,80,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Frosted Cranberry Splash with Sprite,1 serving,260,6,0.5,0,0,70,51,0,49,49,0,6,0,45,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Red Bull Dragonberry Energizer,1 serving,200,0,0,0,0,115,50,1,48,46,0,10,0,90,0,80,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Reduced Sugar Red Bull Dragonberry Energizer,1 serving,100,0,0,0,0,35,29,1,24,22,0,10,0,60,0,80,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Sprite Berry Blast,1 serving,240,6,0.5,0,0,65,47,0,45,45,0,4,0,25,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Strawberry Watermelon Refresher,1 serving,160,0,0,0,0,40,36,0,34,30,0,20,0.5,115,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Dirty Dr Pepper,1 serving,250,6,0.5,0,0,45,51,0,47,46,0,6,0,30,0,25,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Vanilla Swirl with Coca-Cola,1 serving,260,6,0.5,0,0,40,53,0,49,48,0,6,0,35,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Reduced Sugar Vanilla Swirl with Diet Coke,1 serving,150,6,0.5,0,0,45,25,0,23,23,0,6,0,60,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Mango Pineapple Refresher,1 serving,180,0,0,0,0,40,43,0,39,34,0,90,0,115,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Blackberry Passion Fruit Refresher,1 serving,170,0,0,0,0,40,40,1,35,30,1,20,0.5,180,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Orange Dream with Hi-C,1 serving,260,6,0.5,0,0,45,53,0,49,48,0,6,26.5,45,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Orange Dream with Fanta,1 serving,250,6,0.5,0,0,40,51,0,49,49,0,6,0,45,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Cookie Butter Frappé,1 serving,510,20,13,1,80,230,75,1,70,61,6,190,0,350,0,70,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Caramel Frappé,1 serving,420,17,11,0.5,55,80,60,1,53,44,7,200,0,360,0,70,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Mocha Frappé,1 serving,430,17,11,0.5,65,120,61,0,51,45,7,210,0.5,430,0,90,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Caramel Macchiato,1 serving,260,6,4,0,25,320,41,0,35,26,9,290,0,490,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Iced Caramel Macchiato,1 serving,200,5,3,0,20,250,33,0,28,20,7,230,0,380,0,35,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Mocha Latte,1 serving,290,9,5,0,30,125,45,1,39,29,8,240,0.5,440,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Iced Mocha Latte,1 serving,270,10,6,0,35,115,39,1,33,24,7,220,0.5,390,0,35,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Cookie Butter Latte,1 serving,330,14,8,0.5,65,310,43,0,39,28,8,270,0,460,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,Cookie Butter Iced Latte,1 serving,300,14,8,0.5,65,270,36,0,32,22,8,280,0,460,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Latte,1 serving,140,7,4,0,25,90,13,0,10,0,8,260,0,430,2,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Caramel Latte,1 serving,250,7,4,0,25,320,39,0,34,24,9,300,0,500,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé French Vanilla Latte,1 serving,240,6,4,0,25,90,37,0,32,22,8,250,0,430,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Iced Latte,1 serving,80,4,2.5,0,15,60,8,0,6,0,5,160,0,290,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Iced Caramel Latte,1 serving,180,4.5,2.5,0,20,240,28,0,25,18,6,210,0,360,0,35,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Cappuccino,1 serving,110,5,3.5,0,20,75,10,0,8,0,6,210,0,360,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé French Vanilla Cappuccino,1 serving,200,4.5,3,0,20,65,34,0,29,22,5,180,0,340,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Caramel Cappuccino,1 serving,210,4.5,3,0,20,290,35,0,31,24,7,230,0,400,0,45,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+mccafe,McCafé Americano,1 serving,0,0,0,0,0,10,1,0,0,0,0,10,0,110,0,60,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Coca-Cola,1 serving,200,0,0,0,0,50,53,0,53,53,0,0,0,10,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Diet Coke,1 serving,0,0,0,0,0,50,0,,0,0,0,2,0,45,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Sprite,1 serving,190,0,0,0,0,90,49,0,49,49,0,0,0,0,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Hi-C Orange Lavaburst,1 serving,220,0,0,0,0,55,56,0,56,56,0,0,53.5,20,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Dr Pepper,1 serving,190,0,0,0,0,60,52,0,51,51,0,0,0,0,0,55,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Lemonade,1 serving,120,0,0,0,0,5,31,0,29,24,0,15,0,45,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Sweet Tea,1 serving,170,0,0,0,0,15,42,0,40,40,1,10,0,60,0,95,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Unsweetened Iced Tea,1 serving,0,0,0,0,0,10,0,,0,0,1,10,0,45,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,DASANI Water,1 serving,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Minute Maid Premium Orange Juice,1 serving,190,0,0,0,0,45,45,1,41,0,3,45,0.5,760,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Honest Kids Appley Ever After Organic Juice Drink,1 serving,35,0,0,0,0,15,8,0,8,0,0,0,0,75,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Frozen Hawaiian Punch,1 serving,60,0,0,0,0,20,15,0,15,15,0,0,0,0,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Frozen Coca-Cola Classic,1 serving,90,0,0,0,0,0,24,0,24,24,0,0,0,0,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Frozen Fanta Blue Raspberry,1 serving,90,0,0,0,0,10,23,0,23,23,0,0,0,0,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Strawberry Banana Smoothie,1 serving,190,0.5,0,0,5,40,44,2,39,39,2,70,0.5,250,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+drinks,Mango Pineapple Smoothie,1 serving,200,0.5,0,0,5,35,45,1,42,34,2,70,0,210,0,0,item,,"comes in more than one size; values are for the size the calculator opens on, which it does not name"
+burgers,Regular Bun,1 bun,140,1.5,0,0,0,230,27,1,4,3,5,8,1.5,55,0,0,component,Hamburger,
+burgers,100% Beef Patty (10:1),1 patty,90,7,3,0,30,160,0,0,0,0,7,4,1,100,0,0,component,Hamburger,
+burgers,Ketchup,Hamburger portion,10,0,0,0,0,80,2,0,2,1,0,0,0,25,0,0,component,Hamburger,
+burgers,Pickle Slices,Hamburger portion,0,0,0,0,0,45,0,0,0,0,0,4,0,0,0,0,component,Hamburger,
+burgers,Onions (chopped),Hamburger portion,0,0,0,0,0,0,1,0,0,0,0,0,0,5,0,0,component,Hamburger,
+burgers,Mustard,Hamburger portion (difference: onions+mustard reading minus onions reading),0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,component,Hamburger,
+burgers,Big Mac Bun,1 bun,190,2,0,0,0,320,37,2,4,3,7,10,2.5,80,0,0,component,Big Mac,
+burgers,Big Mac Sauce,1 serving (Big Mac portion),140,14,2,0,15,135,4,0,2,2,0,10,0,15,0,0,component,Big Mac,
+burgers,Pasteurized Process American Cheese,1 slice,50,4,2.5,0,15,200,1,0,0,0,3,80,0,25,0,0,component,Big Mac,
+burgers,Shredded Lettuce,1 serving (Big Mac portion),0,0,0,0,0,0,1,0,1,0,0,6,0,40,0,0,component,Big Mac,
+burgers,Quarter Pound 100% Beef Patty (4 oz before cooking),1 patty,220,16,7,1,70,210,1,0,0,0,18,10,2,240,0,0,component,Quarter Pounder line,
+burgers,Quarter Pound Bun,1 bun,180,2.5,0,0,0,260,34,2,5,5,6,10,2,70,0,0,component,Quarter Pounder line,
+burgers,Pasteurized Process American Cheese,Quarter Pounder portion (about 2x a single slice),100,8,5,0,30,410,3,0,1,0,5,160,0,50,0,0,component,Quarter Pounder line,
+burgers,Mayonnaise,Quarter Pounder Deluxe portion,100,11,1.5,0,10,65,0,0,0,0,0,0,0,0,0,0,component,Quarter Pounder Deluxe,
+burgers,Roma Tomato,Quarter Pounder Deluxe portion,0,0,0,0,0,0,1,0,1,0,0,2,0,60,0,0,component,Quarter Pounder Deluxe,

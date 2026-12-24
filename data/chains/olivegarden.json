@@ -1,0 +1,5226 @@
+{
+ "chain": "Olive Garden",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://media.olivegarden.com/en_us/pdf/olive_garden_nutrition.pdf",
+   "what": "Olive Garden's Nutrition Information PDF (U.S. restaurants, excludes Hawaii; footer US_112326), linked as 'Nutritional Menu' from olivegarden.com/nutrition. Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF's 24 table pages was read from its text layer and checksummed. 'Less than 1 g' is written <1 and 'less than 5' mg cholesterol <5. 'Add ...' rows under a dish are its add-ons (components). The Create Your Own Pasta section's pastas, sauces, proteins and toppings are components. Lighter Portions repeat the lunch values and are kept once. Serving weights are not published. Some catering drinks sit under the catering pans heading in the PDF and are kept there.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "Create Your Own Pasta"
+  ],
+  "note": "Create Your Own Pasta: one pasta + one sauce, plus optional protein (grilled chicken, crispy chicken fritta, sausage, meatballs, shrimp) and broccoli. Every other dish is listed whole, with its add-ons as separate rows."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Appetizers",
+   "name": "Calamari",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 300,
+    "sodium_mg": 1600,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Marinara (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 4,
+    "fiber_g": "<1",
+    "sugar_g": 2,
+    "protein_g": "<1"
+   },
+   "used_in": "add-on for Calamari"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Spicy ranch (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 740,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 1
+   },
+   "used_in": "add-on for Calamari"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Fried Mozzarella",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 450,
+    "fat_g": 49,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1990,
+    "carb_g": 57,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Lasagna Fritta",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1130,
+    "cal_from_fat": 680,
+    "fat_g": 76,
+    "sat_fat_g": 31,
+    "trans_fat_g": 1.5,
+    "chol_mg": 185,
+    "sodium_mg": 1800,
+    "carb_g": 75,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 39
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Meatballs Parmigiana",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1040,
+    "cal_from_fat": 750,
+    "fat_g": 83,
+    "sat_fat_g": 40,
+    "trans_fat_g": 3.5,
+    "chol_mg": 145,
+    "sodium_mg": 2800,
+    "carb_g": 27,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 51
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Shrimp Fritto Misto",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1280,
+    "cal_from_fat": 710,
+    "fat_g": 79,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 240,
+    "sodium_mg": 5010,
+    "carb_g": 101,
+    "fiber_g": 9,
+    "sugar_g": 9,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Spinach-Artichoke Dip with flatbread crisps",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1160,
+    "cal_from_fat": 730,
+    "fat_g": 81,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 2440,
+    "carb_g": 75,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Stuffed Ziti Fritta",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 240,
+    "fat_g": 26,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1040,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": "<1",
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Alfredo (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 70,
+    "sodium_mg": 300,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 4
+   },
+   "used_in": "add-on for Stuffed Ziti Fritta"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Toasted Ravioli",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1330,
+    "carb_g": 69,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Alfredo dipping sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 27,
+    "trans_fat_g": 1,
+    "chol_mg": 140,
+    "sodium_mg": 600,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Alfredo dipping sauce (Large)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": 780,
+    "fat_g": 87,
+    "sat_fat_g": 54,
+    "trans_fat_g": 2,
+    "chol_mg": 285,
+    "sodium_mg": 1200,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Five Cheese Marinara dipping sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.5,
+    "chol_mg": 40,
+    "sodium_mg": 650,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Five Cheese Marinara dipping sauce (Large)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 80,
+    "sodium_mg": 1300,
+    "carb_g": 17,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Marinara dipping sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 640,
+    "carb_g": 8,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Marinara sipping sauce (Large)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1280,
+    "carb_g": 17,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Breadstick with garlic topping (1 ea.)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 460,
+    "carb_g": 25,
+    "fiber_g": "<1",
+    "sugar_g": 1,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Breadstick, plain (no garlic topping, 1 ea.)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Chicken & Gnocchi Soup",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1290,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Minestrone Soup",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 810,
+    "carb_g": 17,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Pasta Fagioli Soup",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 50,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 710,
+    "carb_g": 16,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Zuppa Toscana Soup",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 790,
+    "carb_g": 15,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Stellini Soup (Regional)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 70,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1240,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Salad with Signature Italian Dressing",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 770,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Salad without Dressing",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Italian Dressing (1 fl oz)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 520,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soups, Salad & Breadsticks",
+   "name": "Low-Fat Italian Dressing (1 fl oz)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 410,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Angel Hair",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 67,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 12
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Bucatini",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 81,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 15
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Gluten-Free Rotini",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 260,
+    "carb_g": 77,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Rigatoni",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 83,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 14
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Spaghetti",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 67,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 12
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Creamy Mushroom Sauce",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 780,
+    "fat_g": 87,
+    "sat_fat_g": 54,
+    "trans_fat_g": 2,
+    "chol_mg": 250,
+    "sodium_mg": 1090,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 10
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Five Cheese Marinara",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 80,
+    "sodium_mg": 1300,
+    "carb_g": 17,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 11
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Marinara",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1280,
+    "carb_g": 17,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 4
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Meat Sauce",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1040,
+    "carb_g": 19,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 14
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Crispy Chicken Fritta",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 730,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": "<1",
+    "protein_g": 20
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Grilled Chicken",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 540,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 26
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Italian Sausage (2 Links)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 360,
+    "fat_g": 39,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 1140,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Meatballs (3)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 360,
+    "fat_g": 40,
+    "sat_fat_g": 19,
+    "trans_fat_g": 2,
+    "chol_mg": 65,
+    "sodium_mg": 1060,
+    "carb_g": 7,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 23
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Sauteed Shrimp",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 245,
+    "sodium_mg": 410,
+    "carb_g": 1,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 33
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Create Your Own Pasta",
+   "name": "Broccoli",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 220,
+    "carb_g": 8,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "used_in": "Create Your Own Pasta: pick a pasta, a sauce and optional protein or topping"
+  },
+  {
+   "section": "Lunch",
+   "name": "Cheese Ravioli with Marinara Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1330,
+    "carb_g": 38,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Cheese Ravioli with Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1240,
+    "carb_g": 39,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Chicken Parmigiana",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1970,
+    "carb_g": 61,
+    "fiber_g": 5,
+    "sugar_g": 10,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Eggplant Parmigiana",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1540,
+    "carb_g": 75,
+    "fiber_g": 7,
+    "sugar_g": 13,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Fettuccine Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 920,
+    "cal_from_fat": 600,
+    "fat_g": 67,
+    "sat_fat_g": 41,
+    "trans_fat_g": 1.5,
+    "chol_mg": 215,
+    "sodium_mg": 910,
+    "carb_g": 58,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Broccoli (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "add-on for Fettuccine Alfredo"
+  },
+  {
+   "section": "Lunch",
+   "name": "Five Cheese Ziti al Forno",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0.5,
+    "chol_mg": 85,
+    "sodium_mg": 1220,
+    "carb_g": 57,
+    "fiber_g": 4,
+    "sugar_g": 9,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Lasagna Classico",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0.5,
+    "chol_mg": 105,
+    "sodium_mg": 1290,
+    "carb_g": 33,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Shrimp Scampi",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1020,
+    "carb_g": 52,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Spaghetti with Marinara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 970,
+    "carb_g": 63,
+    "fiber_g": 5,
+    "sugar_g": 10,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Spaghetti with Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 790,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Spaghetti & Meatballs with Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1.5,
+    "chol_mg": 90,
+    "sodium_mg": 1490,
+    "carb_g": 69,
+    "fiber_g": 5,
+    "sugar_g": 13,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Spaghetti & Meatballs with Marinara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1.5,
+    "chol_mg": 45,
+    "sodium_mg": 1670,
+    "carb_g": 67,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Lunch",
+   "name": "Spaghetti with Meat Sauce & Italian Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 330,
+    "fat_g": 36,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1360,
+    "carb_g": 65,
+    "fiber_g": 4,
+    "sugar_g": 14,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Chicken Parmigiana Sandwich (with fries)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 960,
+    "cal_from_fat": 440,
+    "fat_g": 49,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0.5,
+    "chol_mg": 105,
+    "sodium_mg": 2260,
+    "carb_g": 92,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Grilled Chicken Parmigiana Sandwich (with fries)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": 360,
+    "fat_g": 40,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 125,
+    "sodium_mg": 2050,
+    "carb_g": 78,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Eggplant Parmigiana Sandwich (with fries)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": 470,
+    "fat_g": 52,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 1810,
+    "carb_g": 106,
+    "fiber_g": 9,
+    "sugar_g": 10,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Italian Grilled Chicken Sandwich (with fries)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 370,
+    "fat_g": 42,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 130,
+    "sodium_mg": 2140,
+    "carb_g": 77,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Chicken Alfredo Flatbread",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 920,
+    "cal_from_fat": 490,
+    "fat_g": 55,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 205,
+    "sodium_mg": 2210,
+    "carb_g": 55,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 55
+   }
+  },
+  {
+   "section": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Five Cheese Flatbread",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1060,
+    "carb_g": 53,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Classic Pepperoni Flatbread",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1470,
+    "carb_g": 53,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Limited Time Chicken Lombardy",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1520,
+    "cal_from_fat": 920,
+    "fat_g": 103,
+    "sat_fat_g": 50,
+    "trans_fat_g": 1.5,
+    "chol_mg": 340,
+    "sodium_mg": 2880,
+    "carb_g": 78,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 69
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Limited Time Braised Beef Tortelloni",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1300,
+    "cal_from_fat": 630,
+    "fat_g": 70,
+    "sat_fat_g": 34,
+    "trans_fat_g": 1.5,
+    "chol_mg": 270,
+    "sodium_mg": 2870,
+    "carb_g": 98,
+    "fiber_g": 5,
+    "sugar_g": 15,
+    "protein_g": 67
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Calabrian Steak & Shrimp Bucatini",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1220,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2,
+    "chol_mg": 360,
+    "sodium_mg": 2960,
+    "carb_g": 82,
+    "fiber_g": 6,
+    "sugar_g": 11,
+    "protein_g": 78
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Calabrian Steak Bucatini",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1130,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2,
+    "chol_mg": 225,
+    "sodium_mg": 2730,
+    "carb_g": 81,
+    "fiber_g": 6,
+    "sugar_g": 11,
+    "protein_g": 59
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Calabrian Shrimp Bucatini",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1040,
+    "cal_from_fat": 520,
+    "fat_g": 58,
+    "sat_fat_g": 29,
+    "trans_fat_g": 2,
+    "chol_mg": 360,
+    "sodium_mg": 2160,
+    "carb_g": 81,
+    "fiber_g": 6,
+    "sugar_g": 11,
+    "protein_g": 51
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Cheese Ravioli with Marinara Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 2370,
+    "carb_g": 63,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Cheese Ravioli with Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 410,
+    "fat_g": 46,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 2190,
+    "carb_g": 65,
+    "fiber_g": 4,
+    "sugar_g": 11,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Chicken & Shrimp Carbonara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1370,
+    "cal_from_fat": 820,
+    "fat_g": 91,
+    "sat_fat_g": 47,
+    "trans_fat_g": 2.5,
+    "chol_mg": 390,
+    "sodium_mg": 2050,
+    "carb_g": 75,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 64
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Chicken Alfredo (with crispy chicken fritta)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1710,
+    "cal_from_fat": 1020,
+    "fat_g": 113,
+    "sat_fat_g": 57,
+    "trans_fat_g": 2,
+    "chol_mg": 385,
+    "sodium_mg": 2670,
+    "carb_g": 106,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 67
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Chicken Alfredo (with grilled chicken)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1480,
+    "cal_from_fat": 850,
+    "fat_g": 95,
+    "sat_fat_g": 56,
+    "trans_fat_g": 2,
+    "chol_mg": 430,
+    "sodium_mg": 2290,
+    "carb_g": 79,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 79
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Broccoli (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 220,
+    "carb_g": 8,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "used_in": "add-on for Chicken Alfredo (with grilled chicken)"
+  },
+  {
+   "section": "Dinner",
+   "name": "Chicken Parmigiana",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1020,
+    "cal_from_fat": 460,
+    "fat_g": 51,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 3300,
+    "carb_g": 80,
+    "fiber_g": 7,
+    "sugar_g": 13,
+    "protein_g": 64
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Chicken Scampi",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1050,
+    "cal_from_fat": 400,
+    "fat_g": 45,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 2470,
+    "carb_g": 106,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Chicken Tortelloni Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1980,
+    "cal_from_fat": 1180,
+    "fat_g": 131,
+    "sat_fat_g": 76,
+    "trans_fat_g": 2.5,
+    "chol_mg": 650,
+    "sodium_mg": 3720,
+    "carb_g": 95,
+    "fiber_g": 5,
+    "sugar_g": 9,
+    "protein_g": 112
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Eggplant Parmigiana",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1070,
+    "cal_from_fat": 520,
+    "fat_g": 58,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 2440,
+    "carb_g": 108,
+    "fiber_g": 11,
+    "sugar_g": 20,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Fettuccine Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1220,
+    "cal_from_fat": 800,
+    "fat_g": 89,
+    "sat_fat_g": 55,
+    "trans_fat_g": 2,
+    "chol_mg": 285,
+    "sodium_mg": 1210,
+    "carb_g": 78,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Five Cheese Ziti al Forno",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1170,
+    "cal_from_fat": 620,
+    "fat_g": 69,
+    "sat_fat_g": 36,
+    "trans_fat_g": 1.5,
+    "chol_mg": 170,
+    "sodium_mg": 2440,
+    "carb_g": 98,
+    "fiber_g": 6,
+    "sugar_g": 16,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Grilled Chicken Margherita",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 2120,
+    "carb_g": 15,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 65
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Herb-Grilled Salmon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 400,
+    "fat_g": 45,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 1360,
+    "carb_g": 9,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Herb-Grilled Salmon Coho (Regional)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 270,
+    "fat_g": 31,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 1020,
+    "carb_g": 9,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Lasagna Classico",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 940,
+    "cal_from_fat": 490,
+    "fat_g": 55,
+    "sat_fat_g": 30,
+    "trans_fat_g": 1,
+    "chol_mg": 200,
+    "sodium_mg": 2260,
+    "carb_g": 61,
+    "fiber_g": 6,
+    "sugar_g": 11,
+    "protein_g": 54
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Ravioli Carbonara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1390,
+    "cal_from_fat": 930,
+    "fat_g": 104,
+    "sat_fat_g": 63,
+    "trans_fat_g": 2.5,
+    "chol_mg": 325,
+    "sodium_mg": 2660,
+    "carb_g": 63,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Seafood Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1370,
+    "cal_from_fat": 830,
+    "fat_g": 93,
+    "sat_fat_g": 55,
+    "trans_fat_g": 2,
+    "chol_mg": 435,
+    "sodium_mg": 1690,
+    "carb_g": 81,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Shrimp Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1390,
+    "cal_from_fat": 830,
+    "fat_g": 93,
+    "sat_fat_g": 55,
+    "trans_fat_g": 2,
+    "chol_mg": 525,
+    "sodium_mg": 1620,
+    "carb_g": 79,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 60
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Shrimp Carbonara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1200,
+    "cal_from_fat": 720,
+    "fat_g": 81,
+    "sat_fat_g": 46,
+    "trans_fat_g": 2.5,
+    "chol_mg": 450,
+    "sodium_mg": 1710,
+    "carb_g": 63,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 58
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Shrimp Scampi",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0.5,
+    "chol_mg": 165,
+    "sodium_mg": 1120,
+    "carb_g": 52,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Spaghetti with Marinara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1290,
+    "carb_g": 83,
+    "fiber_g": 6,
+    "sugar_g": 13,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Spaghetti with Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1050,
+    "carb_g": 85,
+    "fiber_g": 4,
+    "sugar_g": 17,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Spaghetti with Meat Sauce & Meatballs (3)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1120,
+    "cal_from_fat": 560,
+    "fat_g": 62,
+    "sat_fat_g": 27,
+    "trans_fat_g": 2.5,
+    "chol_mg": 130,
+    "sodium_mg": 2110,
+    "carb_g": 92,
+    "fiber_g": 7,
+    "sugar_g": 17,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Spaghetti with Meat Sauce & Sausage (2)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1110,
+    "cal_from_fat": 560,
+    "fat_g": 62,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 2190,
+    "carb_g": 87,
+    "fiber_g": 5,
+    "sugar_g": 19,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Steak Gorgonzola Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1580,
+    "cal_from_fat": 950,
+    "fat_g": 105,
+    "sat_fat_g": 63,
+    "trans_fat_g": 2.5,
+    "chol_mg": 410,
+    "sodium_mg": 2750,
+    "carb_g": 85,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "protein_g": 74
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Stuffed Chicken Marsala",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1170,
+    "cal_from_fat": 520,
+    "fat_g": 58,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1,
+    "chol_mg": 300,
+    "sodium_mg": 3020,
+    "carb_g": 94,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 70
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "Tour of Italy",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1550,
+    "cal_from_fat": 880,
+    "fat_g": 97,
+    "sat_fat_g": 50,
+    "trans_fat_g": 1.5,
+    "chol_mg": 325,
+    "sodium_mg": 3220,
+    "carb_g": 99,
+    "fiber_g": 7,
+    "sugar_g": 12,
+    "protein_g": 72
+   }
+  },
+  {
+   "section": "Dinner",
+   "name": "6 oz. Sirloin",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": 560,
+    "fat_g": 62,
+    "sat_fat_g": 36,
+    "trans_fat_g": 2,
+    "chol_mg": 275,
+    "sodium_mg": 1840,
+    "carb_g": 49,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 57
+   }
+  },
+  {
+   "section": "Lunch & Lighter Portions",
+   "name": "Broccoli (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "add-on for Fettuccine Alfredo"
+  },
+  {
+   "section": "Sides",
+   "name": "Italian Sausage (2)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 370,
+    "fat_g": 42,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 1460,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Mashed Potatoes",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 580,
+    "carb_g": 27,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Meatballs (3)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 20,
+    "trans_fat_g": 2,
+    "chol_mg": 65,
+    "sodium_mg": 1380,
+    "carb_g": 11,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Parmesan Garlic Broccoli",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 450,
+    "carb_g": 8,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Limited Time Apple Breadstick Pudding",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 380,
+    "carb_g": 81,
+    "fiber_g": 2,
+    "sugar_g": 52,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Black Tie Mousse Cake",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 30,
+    "trans_fat_g": 1,
+    "chol_mg": 155,
+    "sodium_mg": 290,
+    "carb_g": 76,
+    "fiber_g": 4,
+    "sugar_g": 59,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Lasagna",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": 520,
+    "fat_g": 58,
+    "sat_fat_g": 27,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 630,
+    "carb_g": 116,
+    "fiber_g": 6,
+    "sugar_g": 86,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Sicilian Cheesecake with Strawberry Topping",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1.5,
+    "chol_mg": 155,
+    "sodium_mg": 450,
+    "carb_g": 78,
+    "fiber_g": 2,
+    "sugar_g": 63,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Strawberry Cream Cake",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 240,
+    "fat_g": 26,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0.5,
+    "chol_mg": 170,
+    "sodium_mg": 370,
+    "carb_g": 69,
+    "fiber_g": 2,
+    "sugar_g": 47,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Tiramisu",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 125,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Warm Italian Doughnuts",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 810,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 119,
+    "fiber_g": 6,
+    "sugar_g": 25,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate sauce (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 110,
+    "carb_g": 48,
+    "fiber_g": "<1",
+    "sugar_g": 42,
+    "protein_g": 2
+   },
+   "used_in": "add-on for Warm Italian Doughnuts"
+  },
+  {
+   "section": "Desserts",
+   "name": "Raspberry sauce (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   },
+   "used_in": "add-on for Warm Italian Doughnuts"
+  },
+  {
+   "section": "Desserts",
+   "name": "Mint candy (1 ea.)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Fettuccine",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Small Shells",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Spaghetti",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Alfredo Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 27,
+    "trans_fat_g": 1,
+    "chol_mg": 140,
+    "sodium_mg": 600,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 390,
+    "carb_g": 7,
+    "fiber_g": "<1",
+    "sugar_g": 5,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Tomato Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Meatball",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0.5,
+    "chol_mg": 20,
+    "sodium_mg": 350,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Shrimp",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 130,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Cheese Ravioli",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 980,
+    "carb_g": 33,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Cheese Pizza",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 720,
+    "carb_g": 54,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Pepperoni (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 50,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "add-on for Cheese Pizza"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Chicken Fingers",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 580,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Macaroni & Cheese",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 870,
+    "carb_g": 45,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Grapes",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 11,
+    "fiber_g": "<1",
+    "sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "French Fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 310,
+    "carb_g": 37,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Ketchup (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 640,
+    "carb_g": 20,
+    "fiber_g": "<1",
+    "sugar_g": 16,
+    "protein_g": "<1"
+   },
+   "used_in": "add-on for French Fries"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Spaghetti with Tomato Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Milk, 1%",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 105,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Chocolate Milk, 1%",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 135,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Whole Chocolate Milk",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 150,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 24,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Raspberry Lemonade",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Juice, Apple",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Juice, Cranberry",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Juice, Orange",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Juice, Pineapple",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 48,
+    "fiber_g": "<1",
+    "sugar_g": 45,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Smoothie, Strawberry",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Smoothie, Peach",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Gluten Sensitive Menu",
+   "name": "Salad without Croutons",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 670,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Gluten Sensitive Menu",
+   "name": "6 oz. Tuscan Sirloin",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 260,
+    "fat_g": 30,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 135,
+    "sodium_mg": 1680,
+    "carb_g": 9,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Gluten Sensitive Menu",
+   "name": "Grilled Chicken Parmigiana",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 810,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 250,
+    "sodium_mg": 3040,
+    "carb_g": 59,
+    "fiber_g": 7,
+    "sugar_g": 10,
+    "protein_g": 75
+   }
+  },
+  {
+   "section": "Gluten Sensitive Menu",
+   "name": "Rotini Pasta with Marinara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1530,
+    "carb_g": 94,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Gluten Sensitive Menu",
+   "name": "Rotini Pasta with Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 1300,
+    "carb_g": 96,
+    "fiber_g": 6,
+    "sugar_g": 13,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Gluten Sensitive Menu",
+   "name": "Kids Grilled Chicken with Rotini Pasta & Marinara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 1310,
+    "carb_g": 58,
+    "fiber_g": 5,
+    "sugar_g": 14,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Gluten Sensitive Menu",
+   "name": "Kids Rotini Pasta with Marinara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 770,
+    "carb_g": 47,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Gluten Sensitive Menu",
+   "name": "Kids Rotini Pasta with Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 650,
+    "carb_g": 48,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "OG's Old Fashioned",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Coconut Margarita",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 37,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Frozen Strawberry-Mango Margarita",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 62,
+    "fiber_g": 3,
+    "sugar_g": 52,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Frozen Green Apple Margarita (where available)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 71,
+    "fiber_g": 3,
+    "sugar_g": 63,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Strawberry Frose (where available)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 44,
+    "fiber_g": 1,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Italian Margarita",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 58,
+    "fiber_g": 4,
+    "sugar_g": 49,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Strawberry Limoncello Margarita",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 43,
+    "fiber_g": 2,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Blue Capri",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 49,
+    "fiber_g": 2,
+    "sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Italian Rum Punch",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 48,
+    "fiber_g": 3,
+    "sugar_g": 41,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sicilian Sunset",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Spiked Strawberry Lemonade",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Green Apple Moscato Sangria (Glass)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Green Apple Moscato Sangria (Pitcher)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 161,
+    "fiber_g": 3,
+    "sugar_g": 150,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Berry Sangria (Glass)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 27,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Berry Sangria (Pitcher)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 126,
+    "fiber_g": 3,
+    "sugar_g": 112,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Watermelon Moscato Sangria (Glass)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Watermelon Moscato Sangria (Pitcher)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 138,
+    "fiber_g": 3,
+    "sugar_g": 128,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Wine - Whites and Rosé - Glass",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Wine - Whites and Rosé - Grande Pour",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Wine - Whites and Rosé - Bottle",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Wine - Reds - Glass",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Wine - Reds - Grande Pour",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Wine - Reds - Bottle",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Wine - Sparkling Prosecco - Glass",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Wine - Sparkling Prosecco - Bottle",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Beer - Light Draft (16 oz)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Beer - Light Draft (22 oz)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Beer - Regular Draft (16 oz)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Beer - Regular Draft (22 oz)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Beer - Bottle, Light",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Beer - Bottle, Regular",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Beer - Bottle, Angry Orchard Hard Cider",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Beer - Bottle, Non-Alcoholic",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Tea",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Cappuccino",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 60,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 70,
+    "carb_g": 13,
+    "fiber_g": "<1",
+    "sugar_g": 10,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Iced Coffee - Caramel",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 90,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Iced Coffee - Traditional",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 90,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Iced Coffee - Vanilla",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 90,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Lavazza Espresso",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 10,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 15,
+    "carb_g": 6,
+    "fiber_g": "<1",
+    "sugar_g": 3,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "NAB Half Tea + Half Lemonade",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Iced Tea, Bellini Peach-Raspberry",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Iced Tea, Mango-Passion Fruit",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Italian Bottled Water",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Lemonade, Classic",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Lemonade, Raspberry",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Limonata, Sweet Pear",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Limonata, Strawberry-Passion Fruit",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Coke",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Coke Zero",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Juice, Apple",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Juice, Cranberry",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 56,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Juice, Grapefruit",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Juice, Orange",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Juice, Pineapple",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 60,
+    "fiber_g": "<1",
+    "sugar_g": 56,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Juice, Tomato",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1280,
+    "carb_g": 19,
+    "fiber_g": 4,
+    "sugar_g": 13,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "To Go Soups & Salad",
+   "name": "Famous House Salad To Go",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 1380,
+    "carb_g": 30,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "To Go Soups & Salad",
+   "name": "Chicken & Gnocchi (Per One Serving, Serves Two)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1290,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "To Go Soups & Salad",
+   "name": "Minestrone (Per One Serving, Serves Two)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 810,
+    "carb_g": 17,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "To Go Soups & Salad",
+   "name": "Pasta Fagioli (Per One Serving, Serves Two)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 50,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 710,
+    "carb_g": 16,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "To Go Soups & Salad",
+   "name": "Zuppa Toscana (Per One Serving, Serves Two)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 790,
+    "carb_g": 15,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "To Go Soups & Salad",
+   "name": "Stellini Soup (Per One Serving, Serves Two)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 70,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1240,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Jumbo Famous House Salad (Serves 6)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1650,
+    "cal_from_fat": 1020,
+    "fat_g": 114,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "chol_mg": 55,
+    "sodium_mg": 8260,
+    "carb_g": 134,
+    "fiber_g": 17,
+    "sugar_g": 36,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Chicken & Gnocchi, half-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1870,
+    "cal_from_fat": 840,
+    "fat_g": 93,
+    "sat_fat_g": 38,
+    "trans_fat_g": 2,
+    "chol_mg": 460,
+    "sodium_mg": 10280,
+    "carb_g": 177,
+    "fiber_g": 10,
+    "sugar_g": 31,
+    "protein_g": 88
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Minestrone, half-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 6460,
+    "carb_g": 140,
+    "fiber_g": 31,
+    "sugar_g": 31,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Pasta Fagioli, half-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1170,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 17,
+    "trans_fat_g": 2,
+    "chol_mg": 140,
+    "sodium_mg": 5690,
+    "carb_g": 131,
+    "fiber_g": 24,
+    "sugar_g": 29,
+    "protein_g": 62
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Zuppa Toscana, half-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1760,
+    "cal_from_fat": 1060,
+    "fat_g": 117,
+    "sat_fat_g": 52,
+    "trans_fat_g": 1.5,
+    "chol_mg": 300,
+    "sodium_mg": 6350,
+    "carb_g": 123,
+    "fiber_g": 15,
+    "sugar_g": 17,
+    "protein_g": 59
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Stellini Soup Catering (Regional), half-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1570,
+    "cal_from_fat": 530,
+    "fat_g": 59,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1.5,
+    "chol_mg": 160,
+    "sodium_mg": 9910,
+    "carb_g": 180,
+    "fiber_g": 11,
+    "sugar_g": 15,
+    "protein_g": 73
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Chicken & Gnocchi, one-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3750,
+    "cal_from_fat": 1670,
+    "fat_g": 186,
+    "sat_fat_g": 76,
+    "trans_fat_g": 4,
+    "chol_mg": 915,
+    "sodium_mg": 20570,
+    "carb_g": 353,
+    "fiber_g": 20,
+    "sugar_g": 63,
+    "protein_g": 175
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Minestrone, one-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1700,
+    "cal_from_fat": 150,
+    "fat_g": 18,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 12920,
+    "carb_g": 279,
+    "fiber_g": 63,
+    "sugar_g": 63,
+    "protein_g": 81
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Pasta Fagioli, one-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2350,
+    "cal_from_fat": 790,
+    "fat_g": 87,
+    "sat_fat_g": 33,
+    "trans_fat_g": 4,
+    "chol_mg": 280,
+    "sodium_mg": 11380,
+    "carb_g": 261,
+    "fiber_g": 47,
+    "sugar_g": 59,
+    "protein_g": 124
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Zuppa Toscana, one-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3520,
+    "cal_from_fat": 2110,
+    "fat_g": 234,
+    "sat_fat_g": 105,
+    "trans_fat_g": 2.5,
+    "chol_mg": 600,
+    "sodium_mg": 12700,
+    "carb_g": 246,
+    "fiber_g": 29,
+    "sugar_g": 33,
+    "protein_g": 118
+   }
+  },
+  {
+   "section": "Catering Soups & Salad",
+   "name": "Stellini Soup Catering (Regional), one-gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3130,
+    "cal_from_fat": 1060,
+    "fat_g": 118,
+    "sat_fat_g": 43,
+    "trans_fat_g": 3,
+    "chol_mg": 320,
+    "sodium_mg": 19820,
+    "carb_g": 359,
+    "fiber_g": 22,
+    "sugar_g": 31,
+    "protein_g": 145
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Limited Time Braised Beef Tortelloni",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 5190,
+    "cal_from_fat": 2510,
+    "fat_g": 281,
+    "sat_fat_g": 134,
+    "trans_fat_g": 6,
+    "chol_mg": 1090,
+    "sodium_mg": 11470,
+    "carb_g": 391,
+    "fiber_g": 21,
+    "sugar_g": 59,
+    "protein_g": 267
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Cheese Ravioli with Marinara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2990,
+    "cal_from_fat": 1370,
+    "fat_g": 153,
+    "sat_fat_g": 78,
+    "trans_fat_g": 0.5,
+    "chol_mg": 500,
+    "sodium_mg": 9490,
+    "carb_g": 254,
+    "fiber_g": 21,
+    "sugar_g": 33,
+    "protein_g": 166
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Cheese Ravioli with Meat sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3510,
+    "cal_from_fat": 1780,
+    "fat_g": 198,
+    "sat_fat_g": 98,
+    "trans_fat_g": 2,
+    "chol_mg": 660,
+    "sodium_mg": 9790,
+    "carb_g": 246,
+    "fiber_g": 16,
+    "sugar_g": 22,
+    "protein_g": 195
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Chicken and Shrimp Carbonara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 5460,
+    "cal_from_fat": 3270,
+    "fat_g": 365,
+    "sat_fat_g": 190,
+    "trans_fat_g": 10,
+    "chol_mg": 1560,
+    "sodium_mg": 8190,
+    "carb_g": 300,
+    "fiber_g": 14,
+    "sugar_g": 39,
+    "protein_g": 255
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Chicken Parmigiana",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4790,
+    "cal_from_fat": 1680,
+    "fat_g": 188,
+    "sat_fat_g": 37,
+    "trans_fat_g": 0.5,
+    "chol_mg": 510,
+    "sodium_mg": 13070,
+    "carb_g": 529,
+    "fiber_g": 40,
+    "sugar_g": 71,
+    "protein_g": 266
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Chicken Scampi",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4190,
+    "cal_from_fat": 1600,
+    "fat_g": 178,
+    "sat_fat_g": 65,
+    "trans_fat_g": 3.5,
+    "chol_mg": 530,
+    "sodium_mg": 9900,
+    "carb_g": 424,
+    "fiber_g": 21,
+    "sugar_g": 32,
+    "protein_g": 196
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Chicken Tortelloni Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 7930,
+    "cal_from_fat": 4700,
+    "fat_g": 523,
+    "sat_fat_g": 305,
+    "trans_fat_g": 11,
+    "chol_mg": 2600,
+    "sodium_mg": 14870,
+    "carb_g": 380,
+    "fiber_g": 20,
+    "sugar_g": 35,
+    "protein_g": 446
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Fettuccine Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 5010,
+    "cal_from_fat": 3050,
+    "fat_g": 339,
+    "sat_fat_g": 205,
+    "trans_fat_g": 8,
+    "chol_mg": 1065,
+    "sodium_mg": 4550,
+    "carb_g": 376,
+    "fiber_g": 15,
+    "sugar_g": 20,
+    "protein_g": 116
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Fettuccine Alfredo with Broccoli",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 5620,
+    "cal_from_fat": 3490,
+    "fat_g": 389,
+    "sat_fat_g": 209,
+    "trans_fat_g": 8,
+    "chol_mg": 1065,
+    "sodium_mg": 6340,
+    "carb_g": 409,
+    "fiber_g": 29,
+    "sugar_g": 29,
+    "protein_g": 134
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Five Cheese Ziti al Forno",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4680,
+    "cal_from_fat": 2470,
+    "fat_g": 276,
+    "sat_fat_g": 144,
+    "trans_fat_g": 6,
+    "chol_mg": 685,
+    "sodium_mg": 9750,
+    "carb_g": 391,
+    "fiber_g": 26,
+    "sugar_g": 65,
+    "protein_g": 183
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Grilled Chicken Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 6050,
+    "cal_from_fat": 3240,
+    "fat_g": 360,
+    "sat_fat_g": 209,
+    "trans_fat_g": 8,
+    "chol_mg": 1645,
+    "sodium_mg": 8870,
+    "carb_g": 381,
+    "fiber_g": 19,
+    "sugar_g": 22,
+    "protein_g": 322
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Grilled Chicken Alfredo with Broccoli",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 6660,
+    "cal_from_fat": 3680,
+    "fat_g": 410,
+    "sat_fat_g": 213,
+    "trans_fat_g": 8,
+    "chol_mg": 1650,
+    "sodium_mg": 10660,
+    "carb_g": 414,
+    "fiber_g": 32,
+    "sugar_g": 32,
+    "protein_g": 340
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Lasagna Classico (Serves up to 12)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 6470,
+    "cal_from_fat": 3280,
+    "fat_g": 364,
+    "sat_fat_g": 208,
+    "trans_fat_g": 7,
+    "chol_mg": 1380,
+    "sodium_mg": 13900,
+    "carb_g": 448,
+    "fiber_g": 36,
+    "sugar_g": 71,
+    "protein_g": 370
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Lasagna Classico (Serves up to 6)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3420,
+    "cal_from_fat": 1760,
+    "fat_g": 196,
+    "sat_fat_g": 110,
+    "trans_fat_g": 3.5,
+    "chol_mg": 730,
+    "sodium_mg": 7640,
+    "carb_g": 230,
+    "fiber_g": 19,
+    "sugar_g": 38,
+    "protein_g": 196
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Shrimp Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 5680,
+    "cal_from_fat": 3160,
+    "fat_g": 352,
+    "sat_fat_g": 207,
+    "trans_fat_g": 8,
+    "chol_mg": 2040,
+    "sodium_mg": 6200,
+    "carb_g": 382,
+    "fiber_g": 18,
+    "sugar_g": 22,
+    "protein_g": 248
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Shrimp Scampi",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1980,
+    "cal_from_fat": 640,
+    "fat_g": 72,
+    "sat_fat_g": 29,
+    "trans_fat_g": 2,
+    "chol_mg": 650,
+    "sodium_mg": 4470,
+    "carb_g": 208,
+    "fiber_g": 16,
+    "sugar_g": 20,
+    "protein_g": 114
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Spaghetti with Marinara Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2270,
+    "cal_from_fat": 440,
+    "fat_g": 49,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 4840,
+    "carb_g": 396,
+    "fiber_g": 27,
+    "sugar_g": 55,
+    "protein_g": 72
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Spaghetti with Marinara & Italian Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4260,
+    "cal_from_fat": 1920,
+    "fat_g": 214,
+    "sat_fat_g": 58,
+    "trans_fat_g": 0,
+    "chol_mg": 465,
+    "sodium_mg": 10360,
+    "carb_g": 417,
+    "fiber_g": 33,
+    "sugar_g": 69,
+    "protein_g": 181
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Spaghetti with Marinara Sauce & Meatballs",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3980,
+    "cal_from_fat": 1700,
+    "fat_g": 190,
+    "sat_fat_g": 69,
+    "trans_fat_g": 7,
+    "chol_mg": 225,
+    "sodium_mg": 9340,
+    "carb_g": 433,
+    "fiber_g": 39,
+    "sugar_g": 62,
+    "protein_g": 153
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Spaghetti with Meat Sauce",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2840,
+    "cal_from_fat": 790,
+    "fat_g": 88,
+    "sat_fat_g": 27,
+    "trans_fat_g": 1,
+    "chol_mg": 230,
+    "sodium_mg": 3950,
+    "carb_g": 403,
+    "fiber_g": 20,
+    "sugar_g": 68,
+    "protein_g": 112
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Spaghetti with Meat Sauce & Italian Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4830,
+    "cal_from_fat": 2270,
+    "fat_g": 252,
+    "sat_fat_g": 82,
+    "trans_fat_g": 1,
+    "chol_mg": 695,
+    "sodium_mg": 9470,
+    "carb_g": 424,
+    "fiber_g": 25,
+    "sugar_g": 82,
+    "protein_g": 221
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Spaghetti with Meat Sauce & Meatballs",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4550,
+    "cal_from_fat": 2050,
+    "fat_g": 228,
+    "sat_fat_g": 93,
+    "trans_fat_g": 8,
+    "chol_mg": 455,
+    "sodium_mg": 8440,
+    "carb_g": 440,
+    "fiber_g": 31,
+    "sugar_g": 76,
+    "protein_g": 193
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Catering - Create Your Own Pasta Station (Serves 10)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 17280,
+    "cal_from_fat": 8490,
+    "fat_g": 944,
+    "sat_fat_g": 387,
+    "trans_fat_g": 21,
+    "chol_mg": 2480,
+    "sodium_mg": 45250,
+    "carb_g": 1531,
+    "fiber_g": 103,
+    "sugar_g": 206,
+    "protein_g": 702
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Fried Mozzarella",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3450,
+    "cal_from_fat": 1910,
+    "fat_g": 212,
+    "sat_fat_g": 72,
+    "trans_fat_g": 2,
+    "chol_mg": 290,
+    "sodium_mg": 8540,
+    "carb_g": 243,
+    "fiber_g": 18,
+    "sugar_g": 13,
+    "protein_g": 141
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Toasted Ravioli",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2590,
+    "cal_from_fat": 1100,
+    "fat_g": 123,
+    "sat_fat_g": 40,
+    "trans_fat_g": 2,
+    "chol_mg": 175,
+    "sodium_mg": 5310,
+    "carb_g": 274,
+    "fiber_g": 17,
+    "sugar_g": 18,
+    "protein_g": 98
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Marinara (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 960,
+    "carb_g": 13,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 3
+   },
+   "used_in": "add-on for Toasted Ravioli"
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Spinach-Artichoke Dip with flatbread crisps",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2310,
+    "cal_from_fat": 1450,
+    "fat_g": 161,
+    "sat_fat_g": 43,
+    "trans_fat_g": 2,
+    "chol_mg": 145,
+    "sodium_mg": 4880,
+    "carb_g": 151,
+    "fiber_g": 14,
+    "sugar_g": 17,
+    "protein_g": 66
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Alfredo, one pint",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1750,
+    "cal_from_fat": 1560,
+    "fat_g": 173,
+    "sat_fat_g": 109,
+    "trans_fat_g": 4,
+    "chol_mg": 570,
+    "sodium_mg": 2400,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Five Cheese Marinara, one pint",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 600,
+    "fat_g": 67,
+    "sat_fat_g": 34,
+    "trans_fat_g": 2,
+    "chol_mg": 160,
+    "sodium_mg": 2610,
+    "carb_g": 35,
+    "fiber_g": 5,
+    "sugar_g": 20,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Marinara, one pint",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2550,
+    "carb_g": 33,
+    "fiber_g": 7,
+    "sugar_g": 19,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Meat sauce, one pint",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 125,
+    "sodium_mg": 2070,
+    "carb_g": 37,
+    "fiber_g": 3,
+    "sugar_g": 26,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Parmesan Garlic Broccoli",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1790,
+    "carb_g": 33,
+    "fiber_g": 14,
+    "sugar_g": 9,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Chicken Fingers",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1340,
+    "cal_from_fat": 620,
+    "fat_g": 69,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 305,
+    "sodium_mg": 2590,
+    "carb_g": 69,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 112
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Ketchup (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1280,
+    "carb_g": 39,
+    "fiber_g": 2,
+    "sugar_g": 33,
+    "protein_g": 1
+   },
+   "used_in": "add-on for Chicken Fingers"
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Grilled Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 810,
+    "cal_from_fat": 160,
+    "fat_g": 17,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 440,
+    "sodium_mg": 4530,
+    "carb_g": 7,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 156
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Italian Meatballs",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1710,
+    "cal_from_fat": 1260,
+    "fat_g": 140,
+    "sat_fat_g": 65,
+    "trans_fat_g": 7,
+    "chol_mg": 225,
+    "sodium_mg": 4500,
+    "carb_g": 37,
+    "fiber_g": 11,
+    "sugar_g": 8,
+    "protein_g": 81
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Italian Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1990,
+    "cal_from_fat": 1480,
+    "fat_g": 164,
+    "sat_fat_g": 55,
+    "trans_fat_g": 0,
+    "chol_mg": 465,
+    "sodium_mg": 5520,
+    "carb_g": 21,
+    "fiber_g": 6,
+    "sugar_g": 14,
+    "protein_g": 109
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Iced Tea, Bellini Peach-Raspberry, 1 Gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 191,
+    "fiber_g": 0,
+    "sugar_g": 180,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Half Tea + Half Lemonade, 1 Gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 900,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 237,
+    "fiber_g": 0,
+    "sugar_g": 224,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Iced Tea, Mango-Passion Fruit, 1 Gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 150,
+    "carb_g": 283,
+    "fiber_g": 0,
+    "sugar_g": 266,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Iced Tea, Raspberry, 1 Gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 210,
+    "fiber_g": 0,
+    "sugar_g": 193,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Iced Tea, Fresh Brewed, Unsweetened, 1 Gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Lemonade, Classic, 1 Gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1770,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 463,
+    "fiber_g": 0,
+    "sugar_g": 448,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Lemonade, Raspberry, 1 Gallon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1760,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 475,
+    "fiber_g": 0,
+    "sugar_g": 443,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Coke, 2 Liter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 220,
+    "fiber_g": 0,
+    "sugar_g": 220,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Diet Coke, 2 Liter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering Pans (serves 4-6)",
+   "name": "Sprite, 2 Liter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 214,
+    "fiber_g": 0,
+    "sugar_g": 214,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 245,
+  "components": 27
+ }
+}

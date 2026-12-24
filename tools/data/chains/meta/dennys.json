@@ -1,0 +1,34 @@
+{
+ "chain": "Denny's",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+   "what": "Denny's Core Menu Nutrition Guide (October 2026, 8 pages), linked from dennys.com/nutrition. Serving size, calories, fat, calories from fat, trans fat, saturated fat, cholesterol, sodium, carbohydrates, fiber, protein and sugar.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer and checksummed. Rows that print two sizes ('1.5/3 oz', bowl / cup, with or without margarine) are split into one row each. Ranges (kids soft drinks '0-120') are left empty. Servings given as a bare count are written as pieces. The separate limited-time-offer guide on the same page is not included. Denny's dishes that say 'add egg choice', 'add side choices' etc. do not include those choices; they are the component rows.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "Build Your Own Grand Slam",
+   "Build Your Own Jr. Grand Slam",
+   "Everyday Value Slam choices",
+   "Build Your Own Omelette",
+   "À La Carte Sides",
+   "Premium Sides",
+   "Condiments",
+   "Salad Add-Ons",
+   "Wing Sauces",
+   "Diner Dipper picks"
+  ],
+  "note": "Build Your Own Grand Slam is 4 picks; Slams and dinners list their fixed parts and leave egg, side and sauce choices to the component rows."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

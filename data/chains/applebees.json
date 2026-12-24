@@ -1,0 +1,4113 @@
+{
+ "chain": "Applebee's",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://www.applebees.com/en/nutrition",
+   "what": "Applebee's's nutrition page, which links its interactive nutrition menu",
+   "used_for": "finding the official menu"
+  },
+  {
+   "url": "https://restaurant.nutritionix.com/applebees/landing",
+   "what": "Applebee's's interactive nutrition and allergen menu run by Nutritionix for the chain (its data file, generated 2026-12-22): calories, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein per item.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every active item in every category of the interactive menu was copied from its data file. Items listed in more than one category are kept once. Sizes and counts that are part of an item's name (like '10 oz', '6 Count' or 'To-Go Cup') are moved into the serving. Names and values are as published, typos included. Applebee's embeds this menu at applebees.com/en/nutrition/interactive-menu. Most dishes have no printed totals in the file; their values are the menu's own sum of the dish's default ingredients, rounded here with US label rounding rules. Drinks, kids' desserts and the appetizer trio dips only appear as build-your-own choices with no default, so they are not included. Wing flavors, dipping sauces and dressings appear as separate rows only in catering sizes; at regular size they are build choices in the menu and are not included. Sizes in names (6 oz, Half Rack, Serves 6-8) are kept in the name.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sizes",
+  "component_sections": [],
+  "note": "Each dish is listed whole. Add-ons, sauces and dressings are separate rows marked as components."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Limited Time Offers",
+   "name": "Bayou Shrimp Bowl",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1330,
+    "fat_g": 92,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 230,
+    "sodium_mg": 4130,
+    "carb_g": 93,
+    "fiber_g": 8,
+    "sugar_g": 12,
+    "protein_g": 37
+   },
+   "serving_g": 669,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Cajun Chicken & Sausage Penne",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1570,
+    "fat_g": 89,
+    "sat_fat_g": 47,
+    "trans_fat_g": 2,
+    "chol_mg": 360,
+    "sodium_mg": 3810,
+    "carb_g": 108,
+    "fiber_g": 8,
+    "sugar_g": 13,
+    "protein_g": 86
+   },
+   "serving_g": 787,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Cajun Crunch Shrimp",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 70,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.5,
+    "chol_mg": 215,
+    "sodium_mg": 3000,
+    "carb_g": 56,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "protein_g": 20
+   },
+   "serving_g": 315,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Cajun Shrimp & Sausage Penne",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1570,
+    "fat_g": 100,
+    "sat_fat_g": 48,
+    "trans_fat_g": 2,
+    "chol_mg": 395,
+    "sodium_mg": 3820,
+    "carb_g": 109,
+    "fiber_g": 8,
+    "sugar_g": 13,
+    "protein_g": 61
+   },
+   "serving_g": 733,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Cheesy Chicken Skillet",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1330,
+    "fat_g": 85,
+    "sat_fat_g": 40,
+    "trans_fat_g": 2,
+    "chol_mg": 275,
+    "sodium_mg": 3030,
+    "carb_g": 71,
+    "fiber_g": 9,
+    "sugar_g": 11,
+    "protein_g": 72
+   },
+   "serving_g": 689,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Chicken & Shrimp Scampi Skillet",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 49,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 245,
+    "sodium_mg": 2700,
+    "carb_g": 48,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "protein_g": 57
+   },
+   "serving_g": 603,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Garlic Sirloin Steak Skillet (6 oz)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 740,
+    "fat_g": 45,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 2200,
+    "carb_g": 46,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "protein_g": 43
+   },
+   "serving_g": 506,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Garlic Sirloin Steak Skillet (8 oz)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 810,
+    "fat_g": 47,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 175,
+    "sodium_mg": 2330,
+    "carb_g": 46,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "protein_g": 54
+   },
+   "serving_g": 555,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Oh My Beignets",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1310,
+    "fat_g": 66,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 600,
+    "carb_g": 156,
+    "fiber_g": 8,
+    "sugar_g": 76,
+    "protein_g": 23
+   },
+   "serving_g": 309,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Limited Time Offers",
+   "name": "Smokin' Bayou Sandwich",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1410,
+    "fat_g": 79,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0.5,
+    "chol_mg": 205,
+    "sodium_mg": 3730,
+    "carb_g": 108,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 70
+   },
+   "serving_g": 534,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Bacon Cheeseburger Wonton Tacos",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 51,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 105,
+    "sodium_mg": 1820,
+    "carb_g": 34,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 33
+   },
+   "serving_g": 246,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Boneless Wings (no flavor or dipping sauce)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 32,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1720,
+    "carb_g": 54,
+    "fiber_g": 4,
+    "sugar_g": "<1",
+    "protein_g": 38
+   },
+   "serving_g": 256,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Brew Pub Pretzels & Beer Cheese Dip",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1160,
+    "fat_g": 49,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 3540,
+    "carb_g": 146,
+    "fiber_g": 6,
+    "sugar_g": 17,
+    "protein_g": 34
+   },
+   "serving_g": 447,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Quesadilla",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1170,
+    "fat_g": 75,
+    "sat_fat_g": 34,
+    "trans_fat_g": 0.5,
+    "chol_mg": 180,
+    "sodium_mg": 2510,
+    "carb_g": 74,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "protein_g": 48
+   },
+   "serving_g": 505,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Wonton Tacos",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 26,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1500,
+    "carb_g": 58,
+    "fiber_g": 3,
+    "sugar_g": 27,
+    "protein_g": 30
+   },
+   "serving_g": 296,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Classic Bone-In Wings (no flavor or dipping sauce)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 285,
+    "sodium_mg": 960,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": "<1",
+    "protein_g": 56
+   },
+   "serving_g": 249,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Crispy Pickle Fries",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 54,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 3620,
+    "carb_g": 52,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 6
+   },
+   "serving_g": 45,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Crunchy Onion Rings",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1380,
+    "fat_g": 64,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3030,
+    "carb_g": 185,
+    "fiber_g": 9,
+    "sugar_g": 54,
+    "protein_g": 16
+   },
+   "serving_g": 408,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Loaded Potato Waves",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1420,
+    "fat_g": 111,
+    "sat_fat_g": 35,
+    "trans_fat_g": 0.5,
+    "chol_mg": 155,
+    "sodium_mg": 2490,
+    "carb_g": 63,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 43
+   },
+   "serving_g": 403,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Mozzarella Sticks",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 860,
+    "fat_g": 44,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 2440,
+    "carb_g": 76,
+    "fiber_g": 7,
+    "sugar_g": 12,
+    "protein_g": 41
+   },
+   "serving_g": 359,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "O-M-Cheese Beef Nachos",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 2060,
+    "fat_g": 137,
+    "sat_fat_g": 56,
+    "trans_fat_g": 1.5,
+    "chol_mg": 260,
+    "sodium_mg": 4540,
+    "carb_g": 134,
+    "fiber_g": 12,
+    "sugar_g": 12,
+    "protein_g": 73
+   },
+   "serving_g": 748,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "O-M-Cheese Chicken Nachos",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1940,
+    "fat_g": 124,
+    "sat_fat_g": 49,
+    "trans_fat_g": 1,
+    "chol_mg": 275,
+    "sodium_mg": 4200,
+    "carb_g": 132,
+    "fiber_g": 12,
+    "sugar_g": 11,
+    "protein_g": 77
+   },
+   "serving_g": 751,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Spinach & Artichoke Dip",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 990,
+    "fat_g": 61,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 25,
+    "sodium_mg": 2340,
+    "carb_g": 89,
+    "fiber_g": 9,
+    "sugar_g": 7,
+    "protein_g": 21
+   },
+   "serving_g": 415,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "The Classic Combo (no flavor or dipping sauce)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 2270,
+    "fat_g": 131,
+    "sat_fat_g": 39,
+    "trans_fat_g": 1.5,
+    "chol_mg": 175,
+    "sodium_mg": 5560,
+    "carb_g": 189,
+    "fiber_g": 17,
+    "sugar_g": 16,
+    "protein_g": 83
+   },
+   "serving_g": 927,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Appetizers",
+   "name": "White Queso Dip & Chips",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 920,
+    "fat_g": 54,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.5,
+    "chol_mg": 80,
+    "sodium_mg": 2610,
+    "carb_g": 83,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 28
+   },
+   "serving_g": 344,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Boneless Wings - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 850,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 19
+   },
+   "serving_g": 132,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Brew Pub Pretzels - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 15,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1750,
+    "carb_g": 96,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 18
+   },
+   "serving_g": 211,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Chicken Quesadilla - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 44,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1580,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 27
+   },
+   "serving_g": 264,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Chicken Wonton Tacos - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 20,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1190,
+    "carb_g": 51,
+    "fiber_g": 4,
+    "sugar_g": 21,
+    "protein_g": 23
+   },
+   "serving_g": 286,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Chips & Salsa - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 28,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1300,
+    "carb_g": 78,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 9
+   },
+   "serving_g": 212,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Crispy Pickle Fries - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 20,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1550,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": "<1",
+    "protein_g": 3
+   },
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Crunchy Onion Rings - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 820,
+    "fat_g": 44,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1520,
+    "carb_g": 96,
+    "fiber_g": 5,
+    "sugar_g": 9,
+    "protein_g": 10
+   },
+   "serving_g": 208,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Double Crunch Shrimp - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 700,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": "<1",
+    "protein_g": 8
+   },
+   "serving_g": 96,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Mozzarella Sticks - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 27,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1250,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 25
+   },
+   "serving_g": 166,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Riblets - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 20,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 290,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 2,
+    "protein_g": 31
+   },
+   "serving_g": 112,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Build Your Appetizer Sampler (Choose 3)",
+   "name": "Spinach & Artichoke Dip - Sampler",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 960,
+    "fat_g": 61,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 25,
+    "sodium_mg": 1920,
+    "carb_g": 83,
+    "fiber_g": 8,
+    "sugar_g": 4,
+    "protein_g": 20
+   },
+   "serving_g": 317,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "Caesar Salad",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 17,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 440,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 5
+   },
+   "serving_g": 134,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "Chicken Tortilla Soup",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 15,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 930,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 11
+   },
+   "serving_g": 257,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "French Onion Soup",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 21,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1250,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 16
+   },
+   "serving_g": 299,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "House Salad (no dressing)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 230,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 6
+   },
+   "serving_g": 175,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "Tomato Basil Soup",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1260,
+    "carb_g": 22,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 5
+   },
+   "serving_g": 241,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "12 oz. Ribeye",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 870,
+    "fat_g": 43,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1.5,
+    "chol_mg": 220,
+    "sodium_mg": 2010,
+    "carb_g": 46,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "protein_g": 76
+   },
+   "serving_g": 584,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "6 oz. USDA Select Sirloin",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 25,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 130,
+    "sodium_mg": 1880,
+    "carb_g": 43,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "protein_g": 42
+   },
+   "serving_g": 477,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "8 oz. USDA Select Sirloin",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 27,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 170,
+    "sodium_mg": 2000,
+    "carb_g": 44,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "protein_g": 53
+   },
+   "serving_g": 526,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "Applebee's Riblets Plate (no sauce)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 940,
+    "fat_g": 53,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 1510,
+    "carb_g": 56,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 61
+   },
+   "serving_g": 338,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "Applebee's Riblets Platter (no sauce)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1400,
+    "fat_g": 82,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 255,
+    "sodium_mg": 2000,
+    "carb_g": 73,
+    "fiber_g": 8,
+    "sugar_g": 17,
+    "protein_g": 94
+   },
+   "serving_g": 552,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "Bourbon Street Steak",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 770,
+    "fat_g": 42,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 155,
+    "sodium_mg": 1810,
+    "carb_g": 47,
+    "fiber_g": 6,
+    "sugar_g": 7,
+    "protein_g": 54
+   },
+   "serving_g": 570,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "Double-Glazed Baby Back Ribs (no sauce)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1260,
+    "fat_g": 73,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 280,
+    "sodium_mg": 1790,
+    "carb_g": 68,
+    "fiber_g": 9,
+    "sugar_g": 13,
+    "protein_g": 84
+   },
+   "serving_g": 470,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "Double-Glazed Baby Back Ribs (no sauce) - Half Rack",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 42,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 1300,
+    "carb_g": 53,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 44
+   },
+   "serving_g": 258,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Steaks & Ribs",
+   "name": "Shrimp 'N Parmesan Sirloin",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 52,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1.5,
+    "chol_mg": 325,
+    "sodium_mg": 2790,
+    "carb_g": 48,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 66
+   },
+   "serving_g": 640,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Chicken",
+   "name": "Bourbon Street Chicken & Shrimp",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 800,
+    "fat_g": 44,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 225,
+    "sodium_mg": 2400,
+    "carb_g": 47,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 57
+   },
+   "serving_g": 603,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Chicken",
+   "name": "Chicken Tenders Plate",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1080,
+    "fat_g": 64,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 2430,
+    "carb_g": 90,
+    "fiber_g": 7,
+    "sugar_g": 10,
+    "protein_g": 38
+   },
+   "serving_g": 362,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Chicken",
+   "name": "Chicken Tenders Platter",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1410,
+    "fat_g": 83,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 3090,
+    "carb_g": 116,
+    "fiber_g": 10,
+    "sugar_g": 23,
+    "protein_g": 52
+   },
+   "serving_g": 527,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Chicken",
+   "name": "Fiesta Lime Chicken",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1190,
+    "fat_g": 62,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 180,
+    "sodium_mg": 3670,
+    "carb_g": 98,
+    "fiber_g": 7,
+    "sugar_g": 9,
+    "protein_g": 60
+   },
+   "serving_g": 621,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Chicken",
+   "name": "Grilled Chicken Breast",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 22,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.5,
+    "chol_mg": 160,
+    "sodium_mg": 1800,
+    "carb_g": 43,
+    "fiber_g": 7,
+    "sugar_g": 5,
+    "protein_g": 49
+   },
+   "serving_g": 503,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Chicken",
+   "name": "Lemon Parmesan Chicken",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1030,
+    "fat_g": 63,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 2590,
+    "carb_g": 69,
+    "fiber_g": 9,
+    "sugar_g": 8,
+    "protein_g": 47
+   },
+   "serving_g": 624,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Seafood",
+   "name": "Blackened Cajun Salmon",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 36,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1540,
+    "carb_g": 48,
+    "fiber_g": 8,
+    "sugar_g": 7,
+    "protein_g": 41
+   },
+   "serving_g": 491,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Seafood",
+   "name": "Double Crunch Shrimp",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1120,
+    "fat_g": 49,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 3940,
+    "carb_g": 139,
+    "fiber_g": 12,
+    "sugar_g": 32,
+    "protein_g": 28
+   },
+   "serving_g": 560,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Seafood",
+   "name": "Hand-Battered Fish & Chips",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1470,
+    "fat_g": 95,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 3190,
+    "carb_g": 115,
+    "fiber_g": 10,
+    "sugar_g": 20,
+    "protein_g": 42
+   },
+   "serving_g": 593,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "Caesar Salad (with Blackened Shrimp)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 830,
+    "fat_g": 54,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 205,
+    "sodium_mg": 2180,
+    "carb_g": 56,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 31
+   },
+   "serving_g": 501,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "Caesar Salad (with Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 57,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 175,
+    "sodium_mg": 2250,
+    "carb_g": 56,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 57
+   },
+   "serving_g": 570,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "California Grilled Chicken Salad",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 19,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 1610,
+    "carb_g": 23,
+    "fiber_g": 7,
+    "sugar_g": 13,
+    "protein_g": 53
+   },
+   "serving_g": 580,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "Crispy Chicken Tender Salad",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 830,
+    "fat_g": 47,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 1580,
+    "carb_g": 58,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 44
+   },
+   "serving_g": 521,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "Crispy Chicken Tender Salad (with Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 29,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 190,
+    "sodium_mg": 1470,
+    "carb_g": 37,
+    "fiber_g": 6,
+    "sugar_g": 8,
+    "protein_g": 60
+   },
+   "serving_g": 543,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "Grilled Chicken Balsamic Berry Salad",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 29,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 1200,
+    "carb_g": 53,
+    "fiber_g": 15,
+    "sugar_g": 14,
+    "protein_g": 54
+   },
+   "serving_g": 665,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "Oriental Chicken Salad (with Crispy Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 47,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1460,
+    "carb_g": 82,
+    "fiber_g": 12,
+    "sugar_g": 11,
+    "protein_g": 40
+   },
+   "serving_g": 470,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "Oriental Chicken Salad (with Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 710,
+    "fat_g": 29,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 1360,
+    "carb_g": 61,
+    "fiber_g": 11,
+    "sugar_g": 11,
+    "protein_g": 56
+   },
+   "serving_g": 492,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Salads",
+   "name": "Strawberry Balsamic Chicken Salad",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 870,
+    "carb_g": 38,
+    "fiber_g": 11,
+    "sugar_g": 23,
+    "protein_g": 48
+   },
+   "serving_g": 697,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Pasta",
+   "name": "Bourbon Street Chicken & Sausage Penne",
+   "kind": "item",
+   "serving": "1 Order",
+   "nutrients": {
+    "cal": 1410,
+    "fat_g": 83,
+    "sat_fat_g": 46,
+    "trans_fat_g": 2,
+    "chol_mg": 360,
+    "sodium_mg": 3680,
+    "carb_g": 86,
+    "fiber_g": 8,
+    "sugar_g": 12,
+    "protein_g": 82
+   },
+   "serving_g": 768,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Pasta",
+   "name": "Bourbon Street Shrimp & Sausage Penne",
+   "kind": "item",
+   "serving": "1 Order",
+   "nutrients": {
+    "cal": 1290,
+    "fat_g": 81,
+    "sat_fat_g": 45,
+    "trans_fat_g": 2,
+    "chol_mg": 395,
+    "sodium_mg": 3850,
+    "carb_g": 87,
+    "fiber_g": 7,
+    "sugar_g": 12,
+    "protein_g": 57
+   },
+   "serving_g": 702,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Pasta",
+   "name": "Breadsticks with Alfredo Sauce",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1510,
+    "fat_g": 90,
+    "sat_fat_g": 43,
+    "trans_fat_g": 2,
+    "chol_mg": 180,
+    "sodium_mg": 2570,
+    "carb_g": 139,
+    "fiber_g": 6,
+    "sugar_g": 19,
+    "protein_g": 38
+   },
+   "serving_g": 467,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Pasta",
+   "name": "Chicken Parmesan Fettucine",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1230,
+    "fat_g": 71,
+    "sat_fat_g": 41,
+    "trans_fat_g": 2,
+    "chol_mg": 255,
+    "sodium_mg": 2510,
+    "carb_g": 94,
+    "fiber_g": 7,
+    "sugar_g": 13,
+    "protein_g": 56
+   },
+   "serving_g": 606,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Pasta",
+   "name": "Classic Broccoli Alfredo (with Blackened Shrimp)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1310,
+    "fat_g": 76,
+    "sat_fat_g": 44,
+    "trans_fat_g": 2,
+    "chol_mg": 365,
+    "sodium_mg": 2800,
+    "carb_g": 108,
+    "fiber_g": 9,
+    "sugar_g": 12,
+    "protein_g": 54
+   },
+   "serving_g": 685,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Pasta",
+   "name": "Classic Broccoli Alfredo (with Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1440,
+    "fat_g": 79,
+    "sat_fat_g": 45,
+    "trans_fat_g": 2.5,
+    "chol_mg": 335,
+    "sodium_mg": 2860,
+    "carb_g": 107,
+    "fiber_g": 9,
+    "sugar_g": 12,
+    "protein_g": 79
+   },
+   "serving_g": 754,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Pasta",
+   "name": "Four-Cheese Mac & Cheese with Honey Pepper Chicken Tenders",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1360,
+    "fat_g": 55,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "chol_mg": 135,
+    "sodium_mg": 3320,
+    "carb_g": 159,
+    "fiber_g": 7,
+    "sugar_g": 44,
+    "protein_g": 56
+   },
+   "serving_g": 720,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Pasta",
+   "name": "Three-Cheese Chicken Penne",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1350,
+    "fat_g": 71,
+    "sat_fat_g": 40,
+    "trans_fat_g": 2,
+    "chol_mg": 315,
+    "sodium_mg": 2760,
+    "carb_g": 102,
+    "fiber_g": 7,
+    "sugar_g": 12,
+    "protein_g": 77
+   },
+   "serving_g": 695,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Bowls",
+   "name": "Sesame Salmon Bowl",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 53,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1690,
+    "carb_g": 107,
+    "fiber_g": 10,
+    "sugar_g": 22,
+    "protein_g": 50
+   },
+   "serving_g": 685,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Bowls",
+   "name": "Southwest Chicken Bowl",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 830,
+    "fat_g": 30,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 1730,
+    "carb_g": 90,
+    "fiber_g": 10,
+    "sugar_g": 6,
+    "protein_g": 54
+   },
+   "serving_g": 663,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Bowls",
+   "name": "Tex-Mex Shrimp Bowl",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 710,
+    "fat_g": 27,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 1760,
+    "carb_g": 91,
+    "fiber_g": 10,
+    "sugar_g": 6,
+    "protein_g": 29
+   },
+   "serving_g": 594,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "Big Classic Bacon Cheeseburger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1320,
+    "fat_g": 80,
+    "sat_fat_g": 28,
+    "trans_fat_g": 1.5,
+    "chol_mg": 140,
+    "sodium_mg": 3040,
+    "carb_g": 95,
+    "fiber_g": 7,
+    "sugar_g": 9,
+    "protein_g": 58
+   },
+   "serving_g": 488,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "Bourbon Street Mushroom Swiss Burger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1500,
+    "fat_g": 98,
+    "sat_fat_g": 30,
+    "trans_fat_g": 1.5,
+    "chol_mg": 130,
+    "sodium_mg": 2180,
+    "carb_g": 98,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 57
+   },
+   "serving_g": 559,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "Classic Burger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1090,
+    "fat_g": 61,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1.5,
+    "chol_mg": 85,
+    "sodium_mg": 2050,
+    "carb_g": 93,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 43
+   },
+   "serving_g": 428,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "Classic Cheeseburger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1220,
+    "fat_g": 72,
+    "sat_fat_g": 25,
+    "trans_fat_g": 1.5,
+    "chol_mg": 120,
+    "sodium_mg": 2670,
+    "carb_g": 95,
+    "fiber_g": 7,
+    "sugar_g": 9,
+    "protein_g": 50
+   },
+   "serving_g": 466,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "Grilled Cheese Cheeseburger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1210,
+    "fat_g": 76,
+    "sat_fat_g": 32,
+    "trans_fat_g": 1.5,
+    "chol_mg": 175,
+    "sodium_mg": 3230,
+    "carb_g": 78,
+    "fiber_g": 4,
+    "sugar_g": 18,
+    "protein_g": 58
+   },
+   "serving_g": 473,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "O-M-Cheese Burger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1900,
+    "fat_g": 127,
+    "sat_fat_g": 50,
+    "trans_fat_g": 1.5,
+    "chol_mg": 265,
+    "sodium_mg": 3950,
+    "carb_g": 107,
+    "fiber_g": 7,
+    "sugar_g": 19,
+    "protein_g": 83
+   },
+   "serving_g": 600,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "Quesadilla Burger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1580,
+    "fat_g": 103,
+    "sat_fat_g": 39,
+    "trans_fat_g": 1.5,
+    "chol_mg": 205,
+    "sodium_mg": 3470,
+    "carb_g": 94,
+    "fiber_g": 9,
+    "sugar_g": 5,
+    "protein_g": 70
+   },
+   "serving_g": 571,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "Ultimate Breakfast Burger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1650,
+    "fat_g": 108,
+    "sat_fat_g": 38,
+    "trans_fat_g": 1.5,
+    "chol_mg": 340,
+    "sodium_mg": 3570,
+    "carb_g": 106,
+    "fiber_g": 8,
+    "sugar_g": 8,
+    "protein_g": 65
+   },
+   "serving_g": 563,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Handcrafted Burgers",
+   "name": "Whisky Bacon Burger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1590,
+    "fat_g": 97,
+    "sat_fat_g": 32,
+    "trans_fat_g": 1.5,
+    "chol_mg": 155,
+    "sodium_mg": 3070,
+    "carb_g": 120,
+    "fiber_g": 9,
+    "sugar_g": 19,
+    "protein_g": 63
+   },
+   "serving_g": 561,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sandwiches & More",
+   "name": "Bacon Ranch Chicken Sandwich (with Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1190,
+    "fat_g": 64,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 165,
+    "sodium_mg": 3220,
+    "carb_g": 93,
+    "fiber_g": 7,
+    "sugar_g": 9,
+    "protein_g": 62
+   },
+   "serving_g": 508,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sandwiches & More",
+   "name": "Bacon Ranch Crispy Chicken Sandwich (with Hand-Breaded Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1320,
+    "fat_g": 72,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0.5,
+    "chol_mg": 145,
+    "sodium_mg": 3170,
+    "carb_g": 110,
+    "fiber_g": 8,
+    "sugar_g": 10,
+    "protein_g": 58
+   },
+   "serving_g": 557,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sandwiches & More",
+   "name": "Chicken Fajita Rollup",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1500,
+    "fat_g": 88,
+    "sat_fat_g": 31,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 3610,
+    "carb_g": 114,
+    "fiber_g": 9,
+    "sugar_g": 7,
+    "protein_g": 62
+   },
+   "serving_g": 635,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sandwiches & More",
+   "name": "Spicy Honey Mustard Chicken Sandwich (with Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 Order",
+   "nutrients": {
+    "cal": 1220,
+    "fat_g": 62,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 3300,
+    "carb_g": 106,
+    "fiber_g": 7,
+    "sugar_g": 22,
+    "protein_g": 62
+   },
+   "serving_g": 532,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sandwiches & More",
+   "name": "Spicy Honey Mustard Chicken Sandwich (with Hand-Breaded Chicken)",
+   "kind": "item",
+   "serving": "1 Order",
+   "nutrients": {
+    "cal": 1350,
+    "fat_g": 70,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 3260,
+    "carb_g": 122,
+    "fiber_g": 8,
+    "sugar_g": 22,
+    "protein_g": 58
+   },
+   "serving_g": 561,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sandwiches & More",
+   "name": "Sweet & Spicy Chicken Sandwich (with Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1210,
+    "fat_g": 48,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 3490,
+    "carb_g": 140,
+    "fiber_g": 9,
+    "sugar_g": 49,
+    "protein_g": 56
+   },
+   "serving_g": 556,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sandwiches & More",
+   "name": "Sweet & Spicy Crispy Chicken Sandwich (with Hand-Breaded Chicken)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1330,
+    "fat_g": 57,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 120,
+    "sodium_mg": 3440,
+    "carb_g": 156,
+    "fiber_g": 10,
+    "sugar_g": 49,
+    "protein_g": 52
+   },
+   "serving_g": 585,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Desserts",
+   "name": "Brownie Bite",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 15,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 190,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 34,
+    "protein_g": 4
+   },
+   "serving_g": 101,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Desserts",
+   "name": "Sizzlin' Butter Pecan Blondie",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1020,
+    "fat_g": 57,
+    "sat_fat_g": 28,
+    "trans_fat_g": 1,
+    "chol_mg": 165,
+    "sodium_mg": 390,
+    "carb_g": 115,
+    "fiber_g": 2,
+    "sugar_g": 70,
+    "protein_g": 13
+   },
+   "serving_g": 300,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Desserts",
+   "name": "Sizzlin' Caramel Apple Pie",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1030,
+    "fat_g": 45,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 980,
+    "carb_g": 151,
+    "fiber_g": 4,
+    "sugar_g": 87,
+    "protein_g": 8
+   },
+   "serving_g": 412,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Desserts",
+   "name": "Triple Chocolate Meltdown",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 910,
+    "fat_g": 48,
+    "sat_fat_g": 25,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 640,
+    "carb_g": 116,
+    "fiber_g": 5,
+    "sugar_g": 87,
+    "protein_g": 12
+   },
+   "serving_g": 299,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Baked Potato",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 31,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 75,
+    "sodium_mg": 1120,
+    "carb_g": 59,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 9
+   },
+   "serving_g": 397,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Breadstick",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 7,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 4
+   },
+   "serving_g": 55,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Buttery Fire-Roasted Corn",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 18,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 3
+   },
+   "serving_g": 113,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Caesar Salad (Side)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 17,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 440,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 5
+   },
+   "serving_g": 134,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Classic Fries (Side)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 18,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1000,
+    "carb_g": 53,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "serving_g": 143,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Crunchy Onion Rings (Side)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 32,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1080,
+    "carb_g": 68,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "protein_g": 8
+   },
+   "serving_g": 149,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Four-Cheese Mac & Cheese with Applewood-Smoked Bacon",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1160,
+    "carb_g": 39,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 18
+   },
+   "serving_g": 258,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Fries Basket",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 30,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1580,
+    "carb_g": 84,
+    "fiber_g": 8,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "serving_g": 228,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Garlic Mashed Potatoes",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 720,
+    "carb_g": 37,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 5
+   },
+   "serving_g": 228,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Garlicky Green Beans",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 12,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 8,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "serving_g": 113,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Homestyle Cheesy Broccoli",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 17,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 720,
+    "carb_g": 8,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 10
+   },
+   "serving_g": 180,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "House Salad (no dressing) (Side)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 230,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 6
+   },
+   "serving_g": 175,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Loaded Baked Potato",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 36,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 90,
+    "sodium_mg": 1290,
+    "carb_g": 59,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 13
+   },
+   "serving_g": 411,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Loaded Garlic Mashed Potatoes",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 26,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 910,
+    "carb_g": 40,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 10
+   },
+   "serving_g": 302,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Signature Cole Slaw",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 180,
+    "carb_g": 15,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "protein_g": "<1"
+   },
+   "serving_g": 96,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Steamed Broccoli",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 240,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "serving_g": 115,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Waffle Fries",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 29,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1150,
+    "carb_g": 50,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 142,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Sides & Extras",
+   "name": "Waffle Fries Basket",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 780,
+    "fat_g": 47,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1830,
+    "carb_g": 80,
+    "fiber_g": 8,
+    "sugar_g": "<1",
+    "protein_g": 3
+   },
+   "serving_g": 227,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Cheeseburger",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 35,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 1170,
+    "carb_g": 39,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 25
+   },
+   "serving_g": 215,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Cheesy Pizza",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 27,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1310,
+    "carb_g": 84,
+    "fiber_g": 4,
+    "sugar_g": 13,
+    "protein_g": 25
+   },
+   "serving_g": 260,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Chicken Quesadilla",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 710,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 16
+   },
+   "serving_g": 174,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Chicken Taco",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 560,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 19
+   },
+   "serving_g": 172,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Chicken Tenders",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 710,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 19
+   },
+   "serving_g": 104,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Corn Dog",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 400,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 7
+   },
+   "serving_g": 76,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Garlic Mashed Potatoes",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 360,
+    "carb_g": 19,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "serving_g": 113,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Grilled Chicken Alfredo",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 42,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1,
+    "chol_mg": 165,
+    "sodium_mg": 1320,
+    "carb_g": 41,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 34
+   },
+   "serving_g": 323,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kids Kraft(R) Macaroni & Cheese",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 9,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 830,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 10,
+    "protein_g": 11
+   },
+   "serving_g": 198,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Boneless Wings (no flavor or dipping sauce)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1970,
+    "fat_g": 96,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 265,
+    "sodium_mg": 5160,
+    "carb_g": 163,
+    "fiber_g": 12,
+    "sugar_g": 2,
+    "protein_g": 114
+   },
+   "serving_g": 771,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Boneless Wings Dipping Sauce - Bleu Cheese",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 117,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1.5,
+    "chol_mg": 90,
+    "sodium_mg": 1610,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 7
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Boneless Wings Dipping Sauce - Ranch",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 91,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 1580,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 5
+   },
+   "serving_g": 236,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Boneless Wings Flavor - Classic Hot Buffalo",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 66,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1,
+    "chol_mg": 0,
+    "sodium_mg": 8090,
+    "carb_g": 8,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 270,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Boneless Wings Flavor - Garlic Parmesan",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1180,
+    "fat_g": 122,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2,
+    "chol_mg": 30,
+    "sodium_mg": 2060,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 8
+   },
+   "serving_g": 189,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Boneless Wings Flavor - Honey BBQ",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2570,
+    "carb_g": 146,
+    "fiber_g": 4,
+    "sugar_g": 123,
+    "protein_g": 3
+   },
+   "serving_g": 330,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Boneless Wings Flavor - Honey Pepper",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 176,
+    "fiber_g": 1,
+    "sugar_g": 154,
+    "protein_g": 2
+   },
+   "serving_g": 270,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Boneless Wings Flavor - Sweet Asian Chile",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 4290,
+    "carb_g": 165,
+    "fiber_g": 4,
+    "sugar_g": 138,
+    "protein_g": 9
+   },
+   "serving_g": 338,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Classic Bone-In Wings (no flavor or dipping sauce)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1380,
+    "fat_g": 66,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 950,
+    "sodium_mg": 3190,
+    "carb_g": 10,
+    "fiber_g": 6,
+    "sugar_g": 2,
+    "protein_g": 187
+   },
+   "serving_g": 831,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Classic Bone-In Wings Dipping Sauce - Bleu Cheese",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 117,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1.5,
+    "chol_mg": 90,
+    "sodium_mg": 1610,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 7
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Classic Bone-In Wings Dipping Sauce - Ranch",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 91,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 1580,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 5
+   },
+   "serving_g": 236,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Classic Bone-In Wings Flavor - Classic Hot Buffalo",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 66,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1,
+    "chol_mg": 0,
+    "sodium_mg": 8090,
+    "carb_g": 8,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 270,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Classic Bone-In Wings Flavor - Garlic Parmesan",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1180,
+    "fat_g": 122,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2,
+    "chol_mg": 30,
+    "sodium_mg": 2060,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 8
+   },
+   "serving_g": 189,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Classic Bone-In Wings Flavor - Honey BBQ",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2570,
+    "carb_g": 146,
+    "fiber_g": 4,
+    "sugar_g": 123,
+    "protein_g": 3
+   },
+   "serving_g": 330,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Classic Bone-In Wings Flavor - Honey Pepper",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 176,
+    "fiber_g": 1,
+    "sugar_g": 154,
+    "protein_g": 2
+   },
+   "serving_g": 270,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "(30) Classic Bone-In Wings Flavor - Sweet Asian Chile",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 4290,
+    "carb_g": 165,
+    "fiber_g": 4,
+    "sugar_g": 138,
+    "protein_g": 9
+   },
+   "serving_g": 338,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Applebee's Riblets (no sauce) (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 7820,
+    "fat_g": 460,
+    "sat_fat_g": 141,
+    "trans_fat_g": 2.5,
+    "chol_mg": 1570,
+    "sodium_mg": 10680,
+    "carb_g": 376,
+    "fiber_g": 46,
+    "sugar_g": 146,
+    "protein_g": 555
+   },
+   "serving_g": 4013,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Applebee's Riblets Sauce (Serves 6-8) - Honey BBQ",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 2530,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 10850,
+    "carb_g": 615,
+    "fiber_g": 18,
+    "sugar_g": 519,
+    "protein_g": 12
+   },
+   "serving_g": 1393,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Applebee's Riblets Sauce (Serves 6-8) - Sweet Asian Chile",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 3200,
+    "fat_g": 34,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 18100,
+    "carb_g": 696,
+    "fiber_g": 18,
+    "sugar_g": 584,
+    "protein_g": 36
+   },
+   "serving_g": 1425,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Bacon Ranch Chicken Sandwich (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 4410,
+    "fat_g": 239,
+    "sat_fat_g": 59,
+    "trans_fat_g": 3,
+    "chol_mg": 970,
+    "sodium_mg": 12690,
+    "carb_g": 238,
+    "fiber_g": 15,
+    "sugar_g": 52,
+    "protein_g": 335
+   },
+   "serving_g": 2102,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Bourbon Street Chicken & Sausage Penne (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 6190,
+    "fat_g": 334,
+    "sat_fat_g": 183,
+    "trans_fat_g": 8,
+    "chol_mg": 1440,
+    "sodium_mg": 14640,
+    "carb_g": 454,
+    "fiber_g": 36,
+    "sugar_g": 45,
+    "protein_g": 352
+   },
+   "serving_g": 3378,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Bourbon Street Shrimp & Sausage Penne (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 5790,
+    "fat_g": 328,
+    "sat_fat_g": 180,
+    "trans_fat_g": 8,
+    "chol_mg": 1560,
+    "sodium_mg": 15750,
+    "carb_g": 470,
+    "fiber_g": 38,
+    "sugar_g": 50,
+    "protein_g": 253
+   },
+   "serving_g": 3250,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Breadstick Basket (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1810,
+    "fat_g": 69,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 5,
+    "sodium_mg": 2520,
+    "carb_g": 254,
+    "fiber_g": 12,
+    "sugar_g": 25,
+    "protein_g": 43
+   },
+   "serving_g": 548,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Brownie Bites (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 3550,
+    "fat_g": 172,
+    "sat_fat_g": 75,
+    "trans_fat_g": 1.5,
+    "chol_mg": 415,
+    "sodium_mg": 2140,
+    "carb_g": 484,
+    "fiber_g": 22,
+    "sugar_g": 314,
+    "protein_g": 43
+   },
+   "serving_g": 884,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Caesar Salad (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1570,
+    "fat_g": 127,
+    "sat_fat_g": 25,
+    "trans_fat_g": 1.5,
+    "chol_mg": 115,
+    "sodium_mg": 3190,
+    "carb_g": 82,
+    "fiber_g": 14,
+    "sugar_g": 19,
+    "protein_g": 32
+   },
+   "serving_g": 865,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Chicken Fajita Rollup (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 6480,
+    "fat_g": 409,
+    "sat_fat_g": 167,
+    "trans_fat_g": 2.5,
+    "chol_mg": 1105,
+    "sodium_mg": 15310,
+    "carb_g": 369,
+    "fiber_g": 23,
+    "sugar_g": 43,
+    "protein_g": 332
+   },
+   "serving_g": 2923,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Chicken Tenders (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 3950,
+    "fat_g": 259,
+    "sat_fat_g": 46,
+    "trans_fat_g": 1.5,
+    "chol_mg": 665,
+    "sodium_mg": 8430,
+    "carb_g": 220,
+    "fiber_g": 15,
+    "sugar_g": 56,
+    "protein_g": 191
+   },
+   "serving_g": 1286,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Chips & Salsa (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 3730,
+    "fat_g": 171,
+    "sat_fat_g": 30,
+    "trans_fat_g": 1,
+    "chol_mg": 0,
+    "sodium_mg": 9760,
+    "carb_g": 493,
+    "fiber_g": 43,
+    "sugar_g": 38,
+    "protein_g": 61
+   },
+   "serving_g": 1728,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Classic Broccoli Blackened Shrimp Alfredo (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 7630,
+    "fat_g": 503,
+    "sat_fat_g": 314,
+    "trans_fat_g": 15,
+    "chol_mg": 2160,
+    "sodium_mg": 15800,
+    "carb_g": 503,
+    "fiber_g": 38,
+    "sugar_g": 65,
+    "protein_g": 290
+   },
+   "serving_g": 3745,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Classic Broccoli Chicken Alfredo (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 8130,
+    "fat_g": 514,
+    "sat_fat_g": 318,
+    "trans_fat_g": 15,
+    "chol_mg": 2045,
+    "sodium_mg": 16060,
+    "carb_g": 501,
+    "fiber_g": 39,
+    "sugar_g": 65,
+    "protein_g": 392
+   },
+   "serving_g": 4021,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Classic Fries (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 3090,
+    "fat_g": 111,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 11830,
+    "carb_g": 472,
+    "fiber_g": 36,
+    "sugar_g": 132,
+    "protein_g": 44
+   },
+   "serving_g": 1400,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Double-Glazed Baby Back Ribs (no sauce) (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 6220,
+    "fat_g": 360,
+    "sat_fat_g": 114,
+    "trans_fat_g": 2.5,
+    "chol_mg": 1435,
+    "sodium_mg": 8800,
+    "carb_g": 342,
+    "fiber_g": 49,
+    "sugar_g": 120,
+    "protein_g": 416
+   },
+   "serving_g": 3288,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Double-Glazed Baby Back Ribs Sauce (Serves 6-8) - Honey BBQ",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1200,
+    "fat_g": 1,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5140,
+    "carb_g": 291,
+    "fiber_g": 9,
+    "sugar_g": 246,
+    "protein_g": 6
+   },
+   "serving_g": 660,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Double-Glazed Baby Back Ribs Sauce (Serves 6-8) - Sweet Asian Chile",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1520,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 8570,
+    "carb_g": 329,
+    "fiber_g": 8,
+    "sugar_g": 276,
+    "protein_g": 17
+   },
+   "serving_g": 675,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Fat Free Italian Dressing (Serves 6-8)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2040,
+    "carb_g": 24,
+    "fiber_g": "<1",
+    "sugar_g": 16,
+    "protein_g": "<1"
+   },
+   "serving_g": 248,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Fiesta Lime Chicken (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 6460,
+    "fat_g": 350,
+    "sat_fat_g": 84,
+    "trans_fat_g": 5,
+    "chol_mg": 1080,
+    "sodium_mg": 20800,
+    "carb_g": 487,
+    "fiber_g": 35,
+    "sugar_g": 50,
+    "protein_g": 348
+   },
+   "serving_g": 3442,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Four-Cheese Mac & Cheese with Honey Pepper Chicken Tenders (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 6810,
+    "fat_g": 281,
+    "sat_fat_g": 106,
+    "trans_fat_g": 4.5,
+    "chol_mg": 795,
+    "sodium_mg": 17920,
+    "carb_g": 763,
+    "fiber_g": 35,
+    "sugar_g": 216,
+    "protein_g": 301
+   },
+   "serving_g": 3906,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Garlic Caesar Dressing (Serves 6-8)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1000,
+    "fat_g": 103,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 85,
+    "sodium_mg": 2120,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 7
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Garlic Mashed Potatoes (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1560,
+    "fat_g": 64,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 4330,
+    "carb_g": 223,
+    "fiber_g": 21,
+    "sugar_g": 20,
+    "protein_g": 27
+   },
+   "serving_g": 1365,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Garlicky Green Beans (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 72,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 10,
+    "sodium_mg": 2520,
+    "carb_g": 51,
+    "fiber_g": 16,
+    "sugar_g": 13,
+    "protein_g": 12
+   },
+   "serving_g": 680,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Grilled Chicken Caesar Salad (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 2160,
+    "fat_g": 137,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2,
+    "chol_mg": 515,
+    "sodium_mg": 5700,
+    "carb_g": 84,
+    "fiber_g": 17,
+    "sugar_g": 20,
+    "protein_g": 154
+   },
+   "serving_g": 1345,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Honey BBQ Dressing & Sauce (Serves 6-8)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2280,
+    "carb_g": 129,
+    "fiber_g": 4,
+    "sugar_g": 109,
+    "protein_g": 2
+   },
+   "serving_g": 293,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Honey French Dressing (Serves 6-8)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1130,
+    "fat_g": 90,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1.5,
+    "chol_mg": 0,
+    "sodium_mg": 1770,
+    "carb_g": 80,
+    "fiber_g": 2,
+    "sugar_g": 74,
+    "protein_g": "<1"
+   },
+   "serving_g": 256,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Honey Mustard Dressing & Sauce (Serves 6-8)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1050,
+    "fat_g": 94,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0.5,
+    "chol_mg": 115,
+    "sodium_mg": 1320,
+    "carb_g": 54,
+    "fiber_g": "<1",
+    "sugar_g": 52,
+    "protein_g": 3
+   },
+   "serving_g": 248,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "House Salad (no dressing) (Serves 6-8)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 38,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1120,
+    "carb_g": 65,
+    "fiber_g": 12,
+    "sugar_g": 19,
+    "protein_g": 33
+   },
+   "serving_g": 934,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "House Salad Dressing (Serves 6-8) - Fat Free Italian",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2040,
+    "carb_g": 24,
+    "fiber_g": "<1",
+    "sugar_g": 16,
+    "protein_g": "<1"
+   },
+   "serving_g": 248,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "House Salad Dressing (Serves 6-8) - Honey French",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1130,
+    "fat_g": 90,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1.5,
+    "chol_mg": 0,
+    "sodium_mg": 1770,
+    "carb_g": 80,
+    "fiber_g": 2,
+    "sugar_g": 74,
+    "protein_g": "<1"
+   },
+   "serving_g": 256,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "House Salad Dressing (Serves 6-8) - Mexi Ranch",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 73,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 55,
+    "sodium_mg": 2810,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 4
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "House Salad Dressing (Serves 6-8) - Thousand Island",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1230,
+    "fat_g": 118,
+    "sat_fat_g": 19,
+    "trans_fat_g": 2,
+    "chol_mg": 125,
+    "sodium_mg": 1980,
+    "carb_g": 37,
+    "fiber_g": "<1",
+    "sugar_g": 35,
+    "protein_g": 3
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Lemon Vinaigrette (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 910,
+    "fat_g": 85,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 0,
+    "sodium_mg": 2100,
+    "carb_g": 40,
+    "fiber_g": "<1",
+    "sugar_g": 34,
+    "protein_g": "<1"
+   },
+   "serving_g": 248,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Mexi Ranch Dressing (Serves 6-8)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 73,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 55,
+    "sodium_mg": 2810,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 4
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Mozzarella Sticks (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 5140,
+    "fat_g": 263,
+    "sat_fat_g": 107,
+    "trans_fat_g": 4.5,
+    "chol_mg": 375,
+    "sodium_mg": 14320,
+    "carb_g": 447,
+    "fiber_g": 38,
+    "sugar_g": 68,
+    "protein_g": 246
+   },
+   "serving_g": 2092,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Oriental Chicken Salad (with Crispy Chicken) (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 3200,
+    "fat_g": 219,
+    "sat_fat_g": 35,
+    "trans_fat_g": 1.5,
+    "chol_mg": 225,
+    "sodium_mg": 3860,
+    "carb_g": 216,
+    "fiber_g": 29,
+    "sugar_g": 92,
+    "protein_g": 100
+   },
+   "serving_g": 1453,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Oriental Chicken Salad (with Grilled Chicken) (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 2620,
+    "fat_g": 163,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1.5,
+    "chol_mg": 400,
+    "sodium_mg": 3530,
+    "carb_g": 152,
+    "fiber_g": 26,
+    "sugar_g": 91,
+    "protein_g": 147
+   },
+   "serving_g": 1519,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Oriental Chicken Salad Wrap (with Crispy Chicken) (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 7260,
+    "fat_g": 432,
+    "sat_fat_g": 81,
+    "trans_fat_g": 3,
+    "chol_mg": 450,
+    "sodium_mg": 11100,
+    "carb_g": 622,
+    "fiber_g": 41,
+    "sugar_g": 142,
+    "protein_g": 226
+   },
+   "serving_g": 2343,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Oriental Chicken Salad Wrap (with Grilled Chicken) (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 6110,
+    "fat_g": 320,
+    "sat_fat_g": 62,
+    "trans_fat_g": 3.5,
+    "chol_mg": 805,
+    "sodium_mg": 10440,
+    "carb_g": 494,
+    "fiber_g": 34,
+    "sugar_g": 141,
+    "protein_g": 320
+   },
+   "serving_g": 2475,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Oriental Dressing (Serves 6-8)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1310,
+    "fat_g": 115,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   },
+   "serving_g": 256,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Bleu Cheese",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 117,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1.5,
+    "chol_mg": 90,
+    "sodium_mg": 1610,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 7
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Fat Free Italian",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2040,
+    "carb_g": 24,
+    "fiber_g": "<1",
+    "sugar_g": 16,
+    "protein_g": "<1"
+   },
+   "serving_g": 248,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Garlic Caesar",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1000,
+    "fat_g": 103,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 85,
+    "sodium_mg": 2120,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 7
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Honey French",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1130,
+    "fat_g": 90,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1.5,
+    "chol_mg": 0,
+    "sodium_mg": 1770,
+    "carb_g": 80,
+    "fiber_g": 2,
+    "sugar_g": 74,
+    "protein_g": "<1"
+   },
+   "serving_g": 256,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Lemon Vinaigrette",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 910,
+    "fat_g": 85,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 0,
+    "sodium_mg": 2100,
+    "carb_g": 40,
+    "fiber_g": "<1",
+    "sugar_g": 34,
+    "protein_g": "<1"
+   },
+   "serving_g": 248,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Mexi-Ranch",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 73,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 55,
+    "sodium_mg": 2810,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 4
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Oriental",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1310,
+    "fat_g": 115,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   },
+   "serving_g": 256,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Ranch",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 91,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 1580,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 5
+   },
+   "serving_g": 236,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Salad Dressing (Serves 6-8) - Thousand Island",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1230,
+    "fat_g": 118,
+    "sat_fat_g": 19,
+    "trans_fat_g": 2,
+    "chol_mg": 125,
+    "sodium_mg": 1980,
+    "carb_g": 37,
+    "fiber_g": "<1",
+    "sugar_g": 35,
+    "protein_g": 3
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Signature Cole Slaw (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1050,
+    "fat_g": 65,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 35,
+    "sodium_mg": 1470,
+    "carb_g": 116,
+    "fiber_g": 14,
+    "sugar_g": 96,
+    "protein_g": 8
+   },
+   "serving_g": 767,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Spinach & Artichoke (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 5490,
+    "fat_g": 339,
+    "sat_fat_g": 74,
+    "trans_fat_g": 3.5,
+    "chol_mg": 135,
+    "sodium_mg": 11760,
+    "carb_g": 505,
+    "fiber_g": 48,
+    "sugar_g": 29,
+    "protein_g": 111
+   },
+   "serving_g": 1997,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Steamed Broccoli (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 50,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2,
+    "chol_mg": 125,
+    "sodium_mg": 1410,
+    "carb_g": 32,
+    "fiber_g": 15,
+    "sugar_g": 9,
+    "protein_g": 19
+   },
+   "serving_g": 690,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "The Classic Combo (Serves 6-8) (no flavor or dipping sauce)",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 13140,
+    "fat_g": 759,
+    "sat_fat_g": 227,
+    "trans_fat_g": 7,
+    "chol_mg": 1010,
+    "sodium_mg": 30870,
+    "carb_g": 1097,
+    "fiber_g": 91,
+    "sugar_g": 80,
+    "protein_g": 483
+   },
+   "serving_g": 4999,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "The Classic Combo Dipping Sauce (Serves 6-8) - Bleu Cheese",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 117,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1.5,
+    "chol_mg": 90,
+    "sodium_mg": 1610,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 7
+   },
+   "serving_g": 240,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "The Classic Combo Dipping Sauce (Serves 6-8) - Ranch",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 91,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 1580,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 5
+   },
+   "serving_g": 236,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "The Classic Combo Flavor (Serves 6-8) - Classic Hot Buffalo",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 66,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1,
+    "chol_mg": 0,
+    "sodium_mg": 8090,
+    "carb_g": 8,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 270,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "The Classic Combo Flavor (Serves 6-8) - Garlic Parmesan",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 1180,
+    "fat_g": 122,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2,
+    "chol_mg": 30,
+    "sodium_mg": 2060,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 8
+   },
+   "serving_g": 189,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "The Classic Combo Flavor (Serves 6-8) - Honey BBQ",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2570,
+    "carb_g": 146,
+    "fiber_g": 4,
+    "sugar_g": 123,
+    "protein_g": 3
+   },
+   "serving_g": 330,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "The Classic Combo Flavor (Serves 6-8) - Honey Pepper",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 176,
+    "fiber_g": 1,
+    "sugar_g": 154,
+    "protein_g": 2
+   },
+   "serving_g": 270,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "The Classic Combo Flavor (Serves 6-8) - Sweet Asian Chile",
+   "kind": "component",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 4290,
+    "carb_g": 165,
+    "fiber_g": 4,
+    "sugar_g": 138,
+    "protein_g": 9
+   },
+   "serving_g": 338,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  },
+  {
+   "section": "Catering (INM Only)",
+   "name": "Three-Cheese Chicken Penne (Serves 6-8)",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 6520,
+    "fat_g": 372,
+    "sat_fat_g": 226,
+    "trans_fat_g": 11,
+    "chol_mg": 1610,
+    "sodium_mg": 13080,
+    "carb_g": 452,
+    "fiber_g": 31,
+    "sugar_g": 52,
+    "protein_g": 350
+   },
+   "serving_g": 3401,
+   "note": "computed by the menu from the dish's default build; rounded with US label rounding rules"
+  }
+ ],
+ "counts": {
+  "items": 150,
+  "components": 54
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "chain": "IHOP",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://www.ihop.com/en/nutrition",
+   "what": "IHOP's nutrition page, which links its interactive nutrition menu",
+   "used_for": "finding the official menu"
+  },
+  {
+   "url": "https://www.ihop.com/en/nutrition/calculator",
+   "what": "IHOP's interactive nutrition menu (Nutritionix), embedded on ihop.com: calories, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein per item and per modifier.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every active item in every category of the interactive menu was copied from its data file. Items listed in more than one category are kept once. Sizes and counts that are part of an item's name (like '10 oz', '6 Count' or 'To-Go Cup') are moved into the serving. Names and values are as published, typos included. The menu publishes no rounded figures: every value is its computed default build, rounded here with US label rules (marked in each row's note). Drink sizes and the visible choice groups (eggs, meats, breads, toast, gravies, syrups, dressings, pancake picks) come from the menu's modifier groups, each at the portion that group uses; recipe-only hidden groups are left out.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "Sides",
+   "Syrup Caddy",
+   "Choices: <group>"
+  ],
+  "note": "Combos and Build Your Combo plates are built from the egg, meat, bread and pancake choices listed as components; drinks are items by size."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

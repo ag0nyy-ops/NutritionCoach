@@ -1,0 +1,824 @@
+section,name,serving,kind,note,serving_g,cal,fat_g,sat_fat_g,trans_fat_g,chol_mg,protein_g,carb_g,sodium_mg,sugar_g,fiber_g,caffeine_mg
+Classic,Latte,Small,item,caffeine is approximate (per Caribou),319,140,5,3.5,0,20,10,13,120,13,0,125
+Classic,Latte,Medium,item,caffeine is approximate (per Caribou),456,200,8,5,0,30,14,19,170,19,0,165
+Classic,Latte,Large,item,caffeine is approximate (per Caribou),532,230,9,6,0,35,16,21,200,21,0,240
+Classic,Latte,Extra Large,item,caffeine is approximate (per Caribou),576,250,10,6,0,40,17,23,210,23,0,255
+Classic,Iced Latte,Small,item,caffeine is approximate (per Caribou),476,100,4,2.5,0,15,7,9,85,9,0,125
+Classic,Iced Latte,Medium,item,caffeine is approximate (per Caribou),599,120,5,3,0,20,9,11,105,11,0,165
+Classic,Iced Latte,Large,item,caffeine is approximate (per Caribou),712,140,6,3.5,0,25,10,13,125,13,0,240
+Classic,Iced Latte,Extra Large,item,caffeine is approximate (per Caribou),953,200,8,5,0,30,14,18,170,18,0,255
+Classic,Nitro Latte,1 serving,item,caffeine is approximate (per Caribou),483,140,5,3,0,20,9,13,110,11,0,195
+Classic,Iced Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),354,90,5,3,0,20,2,8,105,6,0,145
+Classic,Iced Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),446,130,6,4,0,25,3,13,190,11,0,180
+Classic,Iced Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),538,160,8,4.5,0,30,4,18,280,16,0,215
+Classic,Iced Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),722,240,10,6,0,40,5,28,450,25,0,290
+Classic,Hot Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),265,100,6,3.5,0,25,3,8,105,7,0,160
+Classic,Hot Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),414,170,9,5,0,35,4,15,200,12,0,250
+Classic,Hot Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),476,200,10,6,0,40,5,20,290,17,0,290
+Classic,Hot Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),548,240,12,7,0,50,5,25,370,21,0,325
+Classic,Blended Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),443,90,5,3,0,20,2,8,105,6,0,145
+Classic,Blended Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),565,130,6,4,0,25,3,13,190,11,0,180
+Classic,Blended Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),686,160,8,4.5,0,30,4,18,280,16,0,215
+Classic,Blended Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),929,240,10,6,0,40,5,28,450,25,0,290
+Classic,Iced Mocha,Small,item,caffeine is approximate (per Caribou),484,190,5,3,0,20,7,30,110,25,0,125
+Classic,Iced Mocha,Medium,item,caffeine is approximate (per Caribou),611,260,6,4,0,25,9,43,140,36,1,165
+Classic,Iced Mocha,Large,item,caffeine is approximate (per Caribou),727,330,8,5,0,30,10,55,180,46,1,240
+Classic,Iced Mocha,Extra Large,item,caffeine is approximate (per Caribou),976,470,11,7,0,40,14,81,250,67,1,255
+Classic,Mocha,Small,item,caffeine is approximate (per Caribou),312,440,29,18,0,80,9,33,110,32,1,140
+Classic,Mocha,Medium,item,caffeine is approximate (per Caribou),403,560,35,22,0,90,13,47,150,45,1,180
+Classic,Mocha,Large,item,caffeine is approximate (per Caribou),445,660,41,25,0,95,15,59,170,57,1,265
+Classic,Mocha,Extra Large,item,caffeine is approximate (per Caribou),511,770,47,29,0,100,17,72,200,69,2,280
+Classic,Nitro Mocha,1 serving,item,caffeine is approximate (per Caribou),538,450,20,12,0,80,10,57,160,45,1,200
+Classic,Cold Brew,Small,item,caffeine is approximate (per Caribou),476,15,0,0,0,0,1,2,10,0,0,195
+Classic,Cold Brew,Medium,item,caffeine is approximate (per Caribou),595,20,0,0,0,0,2,3,10,0,0,245
+Classic,Cold Brew,Large,item,caffeine is approximate (per Caribou),714,20,0,0,0,0,2,3,15,0,0,295
+Classic,Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),952,30,0,0,0,0,2,4,15,0,0,390
+Classic,Nitro Cold Brew,1 serving,item,caffeine is approximate (per Caribou),453,25,0,0,0,0,2,3,0,0,0,390
+Classic,Dark Roast Hot Coffee,Small,item,caffeine is approximate (per Caribou),340,5,0,0,0,0,0,0,0,0,0,230
+Classic,Dark Roast Hot Coffee,Medium,item,caffeine is approximate (per Caribou),454,5,0,0,0,0,0,0,0,0,0,305
+Classic,Dark Roast Hot Coffee,Large,item,caffeine is approximate (per Caribou),567,5,0,0,0,0,0,0,0,0,0,385
+Classic,Dark Roast Hot Coffee,Extra Large,item,caffeine is approximate (per Caribou),680,5,0,0,0,0,0,0,0,0,0,520
+Classic,Light Roast Hot Coffee,Small,item,caffeine is approximate (per Caribou),340,5,0,0,0,0,0,0,0,0,0,230
+Classic,Light Roast Hot Coffee,Medium,item,caffeine is approximate (per Caribou),454,5,0,0,0,0,0,0,0,0,0,305
+Classic,Light Roast Hot Coffee,Large,item,caffeine is approximate (per Caribou),567,5,0,0,0,0,0,0,0,0,0,385
+Classic,Light Roast Hot Coffee,Extra Large,item,caffeine is approximate (per Caribou),680,5,0,0,0,0,0,0,0,0,0,520
+Classic,Decaf Hot Coffee,Small,item,,340,5,0,0,0,0,0,0,0,0,0,0
+Classic,Decaf Hot Coffee,Medium,item,,454,5,0,0,0,0,0,0,0,0,0,0
+Classic,Decaf Hot Coffee,Large,item,,567,5,0,0,0,0,0,0,0,0,0,0
+Classic,Decaf Hot Coffee,Extra Large,item,,680,5,0,0,0,0,0,0,0,0,0,0
+Classic,Steamed Cold Brew,Small,item,caffeine is approximate (per Caribou),358,20,0,0,0,0,2,3,15,0,0,295
+Classic,Steamed Cold Brew,Medium,item,caffeine is approximate (per Caribou),478,30,0,0,0,0,2,4,15,0,0,390
+Classic,Steamed Cold Brew,Large,item,caffeine is approximate (per Caribou),597,35,0,0,0,0,3,5,20,0,0,490
+Classic,Steamed Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),717,40,0,0,0,0,4,6,25,0,0,590
+Classic,Americano,Small,item,caffeine is approximate (per Caribou),349,0,0,0,0,0,1,0,10,0,0,255
+Classic,Americano,Medium,item,caffeine is approximate (per Caribou),444,0,0,0,0,0,1,0,15,0,0,330
+Classic,Americano,Large,item,caffeine is approximate (per Caribou),578,0,0,0,0,0,2,0,15,0,0,480
+Classic,Americano,Extra Large,item,caffeine is approximate (per Caribou),699,5,0,0,0,0,2,0,20,0,0,510
+Classic,Iced Americano,Small,item,caffeine is approximate (per Caribou),325,0,0,0,0,0,1,0,10,0,0,255
+Classic,Iced Americano,Medium,item,caffeine is approximate (per Caribou),414,0,0,0,0,0,1,0,15,0,0,330
+Classic,Iced Americano,Large,item,caffeine is approximate (per Caribou),503,0,0,0,0,0,2,0,15,0,0,480
+Classic,Iced Americano,Extra Large,item,caffeine is approximate (per Caribou),650,5,0,0,0,0,2,0,20,0,0,510
+Classic,Cold Brew w/ Lemonade,Small,item,caffeine is approximate (per Caribou),470,50,0,0,0,0,1,12,0,11,0,100
+Classic,Cold Brew w/ Lemonade,Medium,item,caffeine is approximate (per Caribou),588,70,0,0,0,0,1,15,5,13,0,125
+Classic,Cold Brew w/ Lemonade,Large,item,caffeine is approximate (per Caribou),706,80,0,0,0,0,1,19,5,16,0,150
+Classic,Cold Brew w/ Lemonade,Extra Large,item,caffeine is approximate (per Caribou),941,110,0,0,0,0,1,25,10,21,0,200
+Classic,Cappuccino,Small,item,caffeine is approximate (per Caribou),296,110,4.5,2.5,0,15,8,10,100,10,0,255
+Classic,Cappuccino,Medium,item,caffeine is approximate (per Caribou),362,120,5,3,0,20,9,11,115,11,0,330
+Classic,Cappuccino,Large,item,caffeine is approximate (per Caribou),423,140,6,3.5,0,20,11,13,130,13,0,480
+Classic,Cappuccino,Extra Large,item,caffeine is approximate (per Caribou),512,170,7,4.5,0,25,13,16,160,16,0,510
+Classic,Northern Lite® Latte,Small,item,caffeine is approximate (per Caribou),324,90,0.5,0,0,5,9,20,140,12,0,125
+Classic,Northern Lite® Latte,Medium,item,caffeine is approximate (per Caribou),462,130,0.5,0,0,5,13,28,200,18,0,165
+Classic,Northern Lite® Latte,Large,item,caffeine is approximate (per Caribou),540,160,1,0.5,0,10,15,34,230,20,0,240
+Classic,Northern Lite® Latte,Extra Large,item,caffeine is approximate (per Caribou),632,180,1,0.5,0,10,18,40,270,24,0,255
+Classic,Iced Northern Lite® Latte,Small,item,caffeine is approximate (per Caribou),481,70,0,0,0,5,6,16,95,8,0,125
+Classic,Iced Northern Lite® Latte,Medium,item,caffeine is approximate (per Caribou),605,80,0,0,0,5,8,21,120,10,0,165
+Classic,Iced Northern Lite® Latte,Large,item,caffeine is approximate (per Caribou),720,90,0.5,0,0,5,6,25,140,12,0,240
+Classic,Iced Northern Lite® Latte,Extra Large,item,caffeine is approximate (per Caribou),964,130,1,0,0,5,13,35,190,17,0,255
+Classic,Breve,Small,item,caffeine is approximate (per Caribou),311,350,31,19,0,100,9,12,115,0,0,125
+Classic,Breve,Medium,item,caffeine is approximate (per Caribou),442,510,45,28,0,145,12,17,170,1,0,165
+Classic,Breve,Large,item,caffeine is approximate (per Caribou),524,590,52,32,0,165,14,19,190,1,0,240
+Classic,Breve,Extra Large,item,caffeine is approximate (per Caribou),568,630,55,34,0,180,15,21,210,1,0,255
+Classic,Iced Breve,Small,item,caffeine is approximate (per Caribou),473,250,22,14,0,70,6,8,85,0,0,125
+Classic,Iced Breve,Medium,item,caffeine is approximate (per Caribou),595,310,28,17,0,90,8,10,90,0,0,165
+Classic,Iced Breve,Large,item,caffeine is approximate (per Caribou),707,360,32,20,0,105,9,12,120,0,0,240
+Classic,Iced Breve,Extra Large,item,caffeine is approximate (per Caribou),947,500,44,28,0,140,12,17,170,1,0,255
+Classic,Depth Charge®,Small,item,caffeine is approximate (per Caribou),338,5,0,0,0,0,1,0,10,0,0,285
+Classic,Depth Charge®,Medium,item,caffeine is approximate (per Caribou),451,5,0,0,0,0,1,0,10,0,0,375
+Classic,Depth Charge®,Large,item,caffeine is approximate (per Caribou),565,5,0,0,0,0,1,0,15,0,0,460
+Classic,Depth Charge®,Extra Large,item,caffeine is approximate (per Caribou),678,10,0,0,0,0,1,0,15,0,0,550
+Classic,Espresso,Small,item,caffeine is approximate (per Caribou),82,0,0,0,0,0,1,0,10,0,0,155
+Classic,Espresso,Medium,item,caffeine is approximate (per Caribou),118,0,0,0,0,0,1,0,15,0,0,330
+Classic,Espresso,Large,item,caffeine is approximate (per Caribou),148,0,0,0,0,0,2,0,15,0,0,480
+Classic,Espresso,Extra Large,item,caffeine is approximate (per Caribou),176,5,0,0,0,0,2,0,20,0,0,510
+Classic,Hot Macchiato,Small,item,caffeine is approximate (per Caribou),119,15,0.5,0,0,0,2,1,25,1,0,255
+Classic,Hot Macchiato,Medium,item,caffeine is approximate (per Caribou),149,15,1,0,0,0,2,1,25,1,0,330
+Classic,Hot Macchiato,Large,item,caffeine is approximate (per Caribou),179,20,1,0,0,0,3,1,30,1,0,480
+Classic,Hot Macchiato,Extra Large,item,caffeine is approximate (per Caribou),207,20,1,0.5,0,0,3,1,35,1,0,510
+Classic,Hot Chocolate,Small,item,caffeine is approximate (per Caribou),298,450,29,18,0,85,10,35,120,34,1,10
+Classic,Hot Chocolate,Medium,item,caffeine is approximate (per Caribou),441,610,37,23,0,95,15,52,180,50,1,15
+Classic,Hot Chocolate,Large,item,caffeine is approximate (per Caribou),493,720,43,27,0,105,18,65,210,62,1,20
+Classic,Hot Chocolate,Extra Large,item,caffeine is approximate (per Caribou),545,830,49,30,0,110,20,78,240,75,2,25
+Signature,Ho Ho Mint Mocha®,Small,item,caffeine is approximate (per Caribou),346,530,28,17,0,80,9,59,105,57,0,130
+Signature,Ho Ho Mint Mocha®,Medium,item,caffeine is approximate (per Caribou),446,670,33,20,0,85,12,79,140,76,0,170
+Signature,Ho Ho Mint Mocha®,Large,item,caffeine is approximate (per Caribou),497,790,38,23,0,90,13,96,160,94,0,250
+Signature,Ho Ho Mint Mocha®,Extra Large,item,caffeine is approximate (per Caribou),571,910,44,26,0,95,16,115,180,112,0,260
+Signature,Iced Ho Ho Mint Mocha®,Small,item,caffeine is approximate (per Caribou),491,260,4.5,3,0,15,6,48,100,44,0,130
+Signature,Iced Ho Ho Mint Mocha®,Medium,item,caffeine is approximate (per Caribou),619,350,6,4,0,20,8,67,130,60,0,170
+Signature,Iced Ho Ho Mint Mocha®,Large,item,caffeine is approximate (per Caribou),738,440,7,4.5,0,25,9,85,160,77,0,250
+Signature,Iced Ho Ho Mint Mocha®,Extra Large,item,caffeine is approximate (per Caribou),991,630,9,7,0,35,13,123,220,110,0,260
+Signature,Ho Ho Mint Mocha® Caribou Cooler®,Small,item,caffeine is approximate (per Caribou),528,640,20,13,0,70,3,107,190,97,0,105
+Signature,Ho Ho Mint Mocha® Caribou Cooler®,Medium,item,caffeine is approximate (per Caribou),656,760,21,14,0,70,4,133,240,120,0,130
+Signature,Ho Ho Mint Mocha® Caribou Cooler®,Large,item,caffeine is approximate (per Caribou),784,890,23,15,0,75,5,159,280,144,0,155
+Signature,Ho Ho Mint Mocha® Caribou Cooler®,Extra Large,item,caffeine is approximate (per Caribou),1040,1140,26,18,0,80,6,212,380,192,0,205
+Signature,Nitro Ho Ho Mint Mocha®,1 serving,item,caffeine is approximate (per Caribou),537,430,18,11,0,75,9,54,125,47,0,200
+Signature,Ho Ho Mint Mocha® Iced Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),361,160,5,3.5,0,20,3,25,120,21,0,130
+Signature,Ho Ho Mint Mocha® Iced Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),453,200,7,4,0,25,3,30,210,26,0,170
+Signature,Ho Ho Mint Mocha® Iced Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),549,270,8,5,0,35,4,44,300,38,0,200
+Signature,Ho Ho Mint Mocha® Iced Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),717,450,10,7,0,40,5,79,490,71,0,235
+Signature,Ho Ho Mint Mocha® Hot Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),258,200,10,6,0,25,3,25,115,23,0,145
+Signature,Ho Ho Mint Mocha® Hot Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),407,270,13,8,0,35,5,31,210,28,0,235
+Signature,Ho Ho Mint Mocha® Hot Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),466,350,16,10,0,40,6,45,300,41,0,260
+Signature,Ho Ho Mint Mocha® Hot Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),519,440,19,12,0,45,7,58,390,54,0,285
+Signature,Blended Ho Ho Mint Mocha® Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),480,160,5,3.5,0,20,3,25,120,21,0,130
+Signature,Blended Ho Ho Mint Mocha® Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),601,200,7,4,0,25,3,30,210,26,0,170
+Signature,Blended Ho Ho Mint Mocha® Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),726,270,8,5,0,35,4,44,300,38,0,200
+Signature,Blended Ho Ho Mint Mocha® Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),954,450,10,7,0,40,5,79,490,71,0,235
+Signature,Cookie Butter® White Mocha,Small,item,caffeine is approximate (per Caribou),309,500,27,16,0,80,8,49,105,50,0,130
+Signature,Cookie Butter® White Mocha,Medium,item,caffeine is approximate (per Caribou),376,620,33,19,0,80,10,70,125,68,0,170
+Signature,Cookie Butter® White Mocha,Large,item,caffeine is approximate (per Caribou),451,760,38,23,0,85,12,89,150,86,0,250
+Signature,Cookie Butter® White Mocha,Extra Large,item,caffeine is approximate (per Caribou),595,1120,45,27,0,95,17,111,210,108,0,260
+Signature,Iced Cookie Butter® White Mocha,Small,item,caffeine is approximate (per Caribou),490,260,4.5,3,0,15,6,48,105,44,0,130
+Signature,Iced Cookie Butter® White Mocha,Medium,item,caffeine is approximate (per Caribou),619,360,6,4,0,20,8,67,135,60,0,170
+Signature,Iced Cookie Butter® White Mocha,Large,item,caffeine is approximate (per Caribou),738,450,7,4.5,0,25,9,85,160,76,0,250
+Signature,Iced Cookie Butter® White Mocha,Extra Large,item,caffeine is approximate (per Caribou),991,640,9,6,0,35,13,123,230,110,0,260
+Signature,Cookie Butter® White Mocha Cooler,Small,item,caffeine is approximate (per Caribou),522,630,20,13,0,70,3,101,200,91,0,110
+Signature,Cookie Butter® White Mocha Cooler,Medium,item,caffeine is approximate (per Caribou),650,750,22,14,0,75,4,127,250,114,0,130
+Signature,Cookie Butter® White Mocha Cooler,Large,item,caffeine is approximate (per Caribou),777,880,23,15,0,75,5,153,300,138,0,155
+Signature,Cookie Butter® White Mocha Cooler,Extra Large,item,caffeine is approximate (per Caribou),1034,1130,26,18,0,80,6,206,400,185,0,205
+Signature,Iced Cranberry Dark Chocolate Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),361,160,5,3,0,20,3,25,125,16,1,130
+Signature,Iced Cranberry Dark Chocolate Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),453,190,6,3.5,0,25,3,30,210,21,1,170
+Signature,Iced Cranberry Dark Chocolate Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),549,260,8,4.5,0,30,4,43,310,31,1,200
+Signature,Iced Cranberry Dark Chocolate Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),717,420,9,5,0,35,5,79,510,55,2,235
+Signature,Hot Cranberry Dark Chocolate Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),259,190,11,6,0,20,3,24,105,19,2,160
+Signature,Hot Cranberry Dark Chocolate Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),408,260,14,8,0,35,5,30,200,25,2,250
+Signature,Hot Cranberry Dark Chocolate Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),468,340,17,10,0,40,6,43,280,36,3,285
+Signature,Hot Cranberry Dark Chocolate Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),522,420,21,12,0,45,7,56,370,47,4,320
+Signature,Blended Cranberry Dark Chocolate Crafted Cold Brew,Small,item,caffeine is approximate (per Caribou),480,160,5,3,0,20,3,25,125,16,1,130
+Signature,Blended Cranberry Dark Chocolate Crafted Cold Brew,Medium,item,caffeine is approximate (per Caribou),601,190,6,3.5,0,25,3,30,210,21,1,170
+Signature,Blended Cranberry Dark Chocolate Crafted Cold Brew,Large,item,caffeine is approximate (per Caribou),726,260,8,4.5,0,30,4,43,310,31,1,200
+Signature,Blended Cranberry Dark Chocolate Crafted Cold Brew,Extra Large,item,caffeine is approximate (per Caribou),954,420,9,5,0,35,5,79,510,55,2,235
+Signature,Honeycrisp Apple Caramel High Rise®,Small,item,caffeine is approximate (per Caribou),422,580,21,12,0,85,8,86,270,72,0,145
+Signature,Honeycrisp Apple Caramel High Rise®,Medium,item,caffeine is approximate (per Caribou),521,710,23,13,0,90,11,113,350,94,0,145
+Signature,Honeycrisp Apple Caramel High Rise®,Large,item,caffeine is approximate (per Caribou),659,850,25,15,0,100,13,140,440,116,0,215
+Signature,Honeycrisp Apple Caramel High Rise®,Extra Large,item,caffeine is approximate (per Caribou),828,1000,28,16,0,110,17,168,540,140,0,290
+Signature,Iced Honeycrisp Apple Caramel High Rise®,Small,item,caffeine is approximate (per Caribou),501,370,4.5,2.5,0,15,5,77,220,64,0,70
+Signature,Iced Honeycrisp Apple Caramel High Rise®,Medium,item,caffeine is approximate (per Caribou),623,470,5,3,0,29,6,100,280,82,0,145
+Signature,Iced Honeycrisp Apple Caramel High Rise®,Large,item,caffeine is approximate (per Caribou),746,570,6,3.5,0,20,6,123,330,101,0,215
+Signature,Iced Honeycrisp Apple Caramel High Rise®,Extra Large,item,caffeine is approximate (per Caribou),997,780,8,4.5,0,25,8,172,460,141,0,295
+Signature,Honeycrisp Apple Caramel High Rise® Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),570,730,20,12,0,70,3,130,340,109,0,80
+Signature,Honeycrisp Apple Caramel High Rise® Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),672,880,22,13,0,75,3,161,420,136,0,100
+Signature,Honeycrisp Apple Caramel High Rise® Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),801,1010,23,14,0,80,4,192,500,162,0,120
+Signature,Honeycrisp Apple Caramel High Rise® Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1062,1290,26,16,0,85,5,254,670,214,0,160
+Signature,Honeycrisp Apple Nitro High Rise,1 serving,item,caffeine is approximate (per Caribou),550,540,18,11,0,75,8,82,240,67,0,200
+Signature,Campfire Mocha® Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),530,640,20,13,0,70,3,105,200,95,1,105
+Signature,Campfire Mocha® Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),659,770,22,14,0,75,4,132,250,118,1,130
+Signature,Campfire Mocha® Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),787,890,23,15,0,75,5,158,300,142,1,155
+Signature,Campfire Mocha® Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1044,1140,26,18,0,80,6,211,400,189,2,205
+Signature,Campfire Mocha®,Small,item,caffeine is approximate (per Caribou),322,520,29,17,0,80,9,54,105,51,1,140
+Signature,Campfire Mocha®,Medium,item,caffeine is approximate (per Caribou),416,660,35,21,0,85,12,74,140,70,1,180
+Signature,Campfire Mocha®,Large,item,caffeine is approximate (per Caribou),463,780,40,25,0,90,13,92,160,87,1,265
+Signature,Campfire Mocha®,Extra Large,item,caffeine is approximate (per Caribou),575,940,47,29,0,100,17,113,200,107,2,280
+Signature,Iced Campfire Mocha®,Small,item,caffeine is approximate (per Caribou),492,260,4.5,3,0,15,6,48,105,44,0,125
+Signature,Iced Campfire Mocha®,Medium,item,caffeine is approximate (per Caribou),621,350,6,4,0,20,8,67,135,60,1,165
+Signature,Iced Campfire Mocha®,Large,item,caffeine is approximate (per Caribou),741,440,7,4.5,0,25,9,85,160,76,1,240
+Signature,Iced Campfire Mocha®,Extra Large,item,caffeine is approximate (per Caribou),995,640,10,6,0,35,13,124,230,110,1,255
+Signature,Nitro Campfire Mocha®,1 serving,item,caffeine is approximate (per Caribou),538,430,19,11,0,80,9,53,130,46,0,200
+Signature,Iced Honey Lavender Latte,Small,item,caffeine is approximate (per Caribou),492,180,3.5,2,0,15,6,32,80,32,0,125
+Signature,Iced Honey Lavender Latte,Medium,item,caffeine is approximate (per Caribou),617,230,4.5,2.5,0,15,8,40,100,40,0,165
+Signature,Iced Honey Lavender Latte,Large,item,caffeine is approximate (per Caribou),733,270,5,3,0,20,9,48,120,47,0,240
+Signature,Iced Honey Lavender Latte,Extra Large,item,caffeine is approximate (per Caribou),979,370,7,4.5,0,30,12,64,160,64,0,255
+Signature,Honey Lavender Latte,Small,item,caffeine is approximate (per Caribou),357,230,5,3.5,0,20,10,37,125,37,0,125
+Signature,Honey Lavender Latte,Medium,item,caffeine is approximate (per Caribou),504,320,8,5,0,30,14,49,180,49,0,165
+Signature,Honey Lavender Latte,Large,item,caffeine is approximate (per Caribou),591,380,9,6,0,35,16,58,210,57,0,240
+Signature,Honey Lavender Latte,Extra Large,item,caffeine is approximate (per Caribou),645,420,10,6,0,40,17,65,220,65,0,255
+Signature,Iced Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),397,80,2,0,0,0,2,15,125,7,1,170
+Signature,Iced Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),492,120,3,0,0,0,2,22,220,12,1,195
+Signature,Iced Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),587,160,4,0.5,0,0,2,30,320,17,2,220
+Signature,Iced Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),777,240,6,1,0,0,3,45,510,26,2,270
+Signature,Hot Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),309,90,2,0,0,0,2,23,125,7,1,195
+Signature,Hot Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),464,130,3,0,0,0,3,23,220,12,1,295
+Signature,Hot Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),529,170,4,0.5,0,0,3,31,320,17,2,320
+Signature,Hot Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),594,210,5,0.5,0,0,3,38,420,21,2,345
+Signature,Blended Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),486,80,2,0,0,0,2,15,125,7,1,170
+Signature,Blended Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),611,120,3,0,0,0,2,22,220,12,1,195
+Signature,Blended Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),735,160,4,0.5,0,0,2,30,320,17,2,220
+Signature,Blended Oatmilk Crafted Cold Brew w/ Oatmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),984,240,6,1,0,0,3,45,510,26,2,270
+Signature,Caramel High Rise® Latte,Small,item,caffeine is approximate (per Caribou),388,460,22,13,0,90,10,52,250,41,0,125
+Signature,Caramel High Rise® Latte,Medium,item,caffeine is approximate (per Caribou),505,550,24,14,0,100,13,68,330,53,0,165
+Signature,Caramel High Rise® Latte,Large,item,caffeine is approximate (per Caribou),576,630,26,15,0,105,15,81,400,63,0,240
+Signature,Caramel High Rise® Latte,Extra Large,item,caffeine is approximate (per Caribou),668,710,28,17,0,110,17,96,470,74,0,255
+Signature,Iced Caramel High Rise® Latte,Small,item,caffeine is approximate (per Caribou),488,240,5,3.5,0,20,7,42,200,32,0,125
+Signature,Iced Caramel High Rise® Latte,Medium,item,caffeine is approximate (per Caribou),615,310,7,4,0,25,8,55,260,42,0,165
+Signature,Iced Caramel High Rise® Latte,Large,item,caffeine is approximate (per Caribou),731,380,8,5,0,30,10,68,320,51,0,240
+Signature,Iced Caramel High Rise® Latte,Extra Large,item,caffeine is approximate (per Caribou),980,530,11,7,0,40,13,95,440,72,0,255
+Signature,Nitro High Rise,1 serving,item,caffeine is approximate (per Caribou),546,560,22,13,0,85,9,79,340,57,0,200
+Signature,Caramel High Rise® Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),552,600,21,13,0,70,3,94,340,77,0,115
+Signature,Caramel High Rise® Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),648,710,23,15,0,75,4,116,420,95,0,145
+Signature,Caramel High Rise® Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),774,820,25,16,0,80,4,139,500,114,0,175
+Signature,Caramel High Rise® Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1026,1030,28,18,0,85,6,183,660,150,0,235
+Signature,Turtle Mocha,Small,item,caffeine is approximate (per Caribou),379,660,33,20,0,90,11,78,270,64,1,140
+Signature,Turtle Mocha,Medium,item,caffeine is approximate (per Caribou),488,830,41,25,0,100,14,103,350,86,1,180
+Signature,Turtle Mocha,Large,item,caffeine is approximate (per Caribou),548,990,47,29,0,105,17,127,410,105,2,265
+Signature,Turtle Mocha,Extra Large,item,caffeine is approximate (per Caribou),631,1150,54,33,0,110,19,151,480,126,2,280
+Signature,Iced Turtle Mocha,Small,item,caffeine is approximate (per Caribou),496,330,7,4,0,25,7,63,230,48,0,125
+Signature,Iced Turtle Mocha,Medium,item,caffeine is approximate (per Caribou),626,450,9,5,0,30,8,86,300,66,1,165
+Signature,Iced Turtle Mocha,Large,item,caffeine is approximate (per Caribou),746,560,10,6,0,35,10,110,370,84,1,240
+Signature,Iced Turtle Mocha,Extra Large,item,caffeine is approximate (per Caribou),1003,800,15,9,0,50,14,157,520,120,1,255
+Signature,Nitro Turtle Mocha,1 serving,item,caffeine is approximate (per Caribou),542,510,21,13,0,85,9,67,250,51,0,200
+Signature,Turtle Mocha Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),540,750,25,16,0,80,4,124,370,100,1,90
+Signature,Turtle Mocha Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),669,900,27,18,0,85,6,154,460,124,1,115
+Signature,Turtle Mocha Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),798,1040,29,19,0,90,7,184,550,148,1,135
+Signature,Turtle Mocha Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1057,1330,34,22,0,100,9,244,730,196,2,175
+Signature,Vanilla White Mocha,Small,item,caffeine is approximate (per Caribou),314,490,27,17,0,80,8,49,105,49,0,130
+Signature,Vanilla White Mocha,Medium,item,caffeine is approximate (per Caribou),405,630,33,20,0,85,11,69,140,69,0,170
+Signature,Vanilla White Mocha,Large,item,caffeine is approximate (per Caribou),449,740,38,23,0,85,12,86,160,85,0,250
+Signature,Vanilla White Mocha,Extra Large,item,caffeine is approximate (per Caribou),560,890,44,27,0,95,15,106,210,106,0,260
+Signature,Iced Vanilla White Mocha,Small,item,caffeine is approximate (per Caribou),489,250,4.5,3,0,15,6,47,100,43,0,125
+Signature,Iced Vanilla White Mocha,Medium,item,caffeine is approximate (per Caribou),618,340,6,4,0,20,8,65,135,59,0,165
+Signature,Iced Vanilla White Mocha,Large,item,caffeine is approximate (per Caribou),736,430,7,4.5,0,25,9,83,160,75,0,240
+Signature,Iced Vanilla White Mocha,Extra Large,item,caffeine is approximate (per Caribou),996,640,10,7,0,40,13,125,230,112,0,255
+Signature,Vanilla White Mocha Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),525,620,20,13,0,70,3,101,200,92,0,105
+Signature,Vanilla White Mocha Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),652,750,21,14,0,75,4,127,250,116,0,130
+Signature,Vanilla White Mocha Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),779,870,23,15,0,75,5,152,300,139,0,155
+Signature,Vanilla White Mocha Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1034,1100,26,18,0,80,6,205,390,186,0,205
+Signature,Mint Condition® Mocha,Small,item,caffeine is approximate (per Caribou),327,550,32,21,0,80,9,56,105,55,1,140
+Signature,Mint Condition® Mocha,Medium,item,caffeine is approximate (per Caribou),421,700,38,25,0,85,12,76,140,74,1,180
+Signature,Mint Condition® Mocha,Large,item,caffeine is approximate (per Caribou),467,820,44,28,0,90,14,93,160,91,1,265
+Signature,Mint Condition® Mocha,Extra Large,item,caffeine is approximate (per Caribou),579,970,50,32,0,100,17,114,210,111,2,280
+Signature,Iced Mint Condition® Mocha,Small,item,caffeine is approximate (per Caribou),491,250,4.5,3,0,15,6,48,100,43,0,125
+Signature,Iced Mint Condition® Mocha,Medium,item,caffeine is approximate (per Caribou),619,340,6,4,0,20,8,66,135,59,1,165
+Signature,Iced Mint Condition® Mocha,Large,item,caffeine is approximate (per Caribou),738,430,7,4.5,0,25,9,84,160,74,1,240
+Signature,Iced Mint Condition® Mocha,Extra Large,item,caffeine is approximate (per Caribou),991,620,10,7,0,35,13,122,230,107,1,255
+Signature,Mint Condition® Mocha Cooler,Small,item,caffeine is approximate (per Caribou),529,660,24,16,0,70,3,104,190,94,1,105
+Signature,Mint Condition® Mocha Cooler,Medium,item,caffeine is approximate (per Caribou),657,780,25,18,0,70,4,130,240,117,1,130
+Signature,Mint Condition® Mocha Cooler,Large,item,caffeine is approximate (per Caribou),784,900,27,19,0,75,5,156,290,140,1,155
+Signature,Mint Condition® Mocha Cooler,Extra Large,item,caffeine is approximate (per Caribou),1040,1150,30,21,0,80,6,208,390,186,2,205
+Signature,Malted Mocha Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),513,620,21,14,0,75,5,99,230,85,1,105
+Signature,Malted Mocha Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),636,760,23,15,0,80,7,128,290,109,1,125
+Signature,Malted Mocha Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),759,900,25,16,0,85,9,157,360,134,2,145
+Signature,Malted Mocha Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1005,1180,29,19,0,90,12,215,480,182,2,185
+Signature,Malted Mocha,Small,item,caffeine is approximate (per Caribou),307,520,29,18,0,85,11,54,135,48,1,140
+Signature,Malted Mocha,Medium,item,caffeine is approximate (per Caribou),395,690,36,22,0,90,14,78,190,70,1,180
+Signature,Malted Mocha,Large,item,caffeine is approximate (per Caribou),436,830,42,25,0,95,17,99,220,89,2,265
+Signature,Malted Mocha,Extra Large,item,caffeine is approximate (per Caribou),500,990,48,29,0,100,20,122,260,109,2,280
+Signature,Iced Malted Mocha,Small,item,caffeine is approximate (per Caribou),480,280,5,3.5,0,20,8,50,135,42,1,125
+Signature,Iced Malted Mocha,Medium,item,caffeine is approximate (per Caribou),604,390,7,4.5,0,25,10,73,180,60,1,165
+Signature,Iced Malted Mocha,Large,item,caffeine is approximate (per Caribou),718,500,9,5,0,30,13,95,220,78,1,240
+Signature,Iced Malted Mocha,Extra Large,item,caffeine is approximate (per Caribou),962,730,12,8,0,45,18,141,320,116,2,255
+Signature,Berry White Mocha,Small,item,caffeine is approximate (per Caribou),314,490,27,17,0,80,8,50,105,49,0,130
+Signature,Berry White Mocha,Medium,item,caffeine is approximate (per Caribou),406,630,33,20,0,85,11,69,140,68,0,170
+Signature,Berry White Mocha,Large,item,caffeine is approximate (per Caribou),450,740,38,23,0,85,12,86,160,85,0,250
+Signature,Berry White Mocha,Extra Large,item,caffeine is approximate (per Caribou),561,890,44,27,0,95,15,106,210,105,0,260
+Signature,Iced Berry White Mocha,Small,item,caffeine is approximate (per Caribou),490,250,4.5,3,0,15,6,47,100,43,0,125
+Signature,Iced Berry White Mocha,Medium,item,caffeine is approximate (per Caribou),618,350,6,4,0,20,8,65,135,59,0,165
+Signature,Iced Berry White Mocha,Large,item,caffeine is approximate (per Caribou),737,430,7,4.5,0,25,9,83,160,75,0,240
+Signature,Iced Berry White Mocha,Extra Large,item,caffeine is approximate (per Caribou),989,620,9,6,0,35,13,120,230,108,0,255
+Signature,Berry White Mocha Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),525,620,20,13,0,70,3,101,200,92,0,105
+Signature,Berry White Mocha Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),653,750,21,14,0,75,4,127,250,116,0,130
+Signature,Berry White Mocha Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),780,870,23,15,0,75,5,153,300,139,0,155
+Signature,Berry White Mocha Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1035,1120,26,18,0,80,6,205,390,186,0,205
+Signature,Vanilla Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),515,510,19,12,0,60,2,77,180,73,0,130
+Signature,Vanilla Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),639,590,20,13,0,65,2,94,220,90,0,165
+Signature,Vanilla Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),763,670,21,14,0,65,3,112,260,107,0,200
+Signature,Vanilla Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1011,840,23,16,0,65,3,147,350,141,1,265
+Signature,Chocolate Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),519,560,21,14,0,70,3,84,220,74,1,125
+Signature,Chocolate Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),645,660,22,15,0,75,4,106,280,91,1,155
+Signature,Chocolate Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),770,770,24,16,0,75,5,127,330,111,1,185
+Signature,Chocolate Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),1022,980,27,19,0,80,7,170,440,148,2,245
+Signature,Coffee Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),461,280,4.5,4,0,0,2,54,190,51,0,150
+Signature,Coffee Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),584,340,6,5,0,0,2,68,240,77,0,225
+Signature,Coffee Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),706,410,7,6,0,0,3,81,280,77,0,225
+Signature,Coffee Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),952,550,9,8,0,0,4,108,380,102,1,300
+Signature,Espresso Caribou Cooler® Blended Beverage,Small,item,caffeine is approximate (per Caribou),455,240,4,3.5,0,0,2,47,170,45,0,180
+Signature,Espresso Caribou Cooler® Blended Beverage,Medium,item,caffeine is approximate (per Caribou),578,310,5,4.5,0,0,2,61,220,57,0,220
+Signature,Espresso Caribou Cooler® Blended Beverage,Large,item,caffeine is approximate (per Caribou),700,380,6,6,0,0,3,75,260,70,0,255
+Signature,Espresso Caribou Cooler® Blended Beverage,Extra Large,item,caffeine is approximate (per Caribou),946,520,9,8,0,0,4,102,360,96,1,330
+Espresso Shakers,Cookie Butter® White Mocha Espresso Shaker,Small,item,caffeine is approximate (per Caribou),512,260,6,1.5,0,5,3,49,100,40,0,255
+Espresso Shakers,Cookie Butter® White Mocha Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),552,310,4.5,2,0,10,3,63,95,54,0,295
+Espresso Shakers,Cookie Butter® White Mocha Espresso Shaker,Large,item,caffeine is approximate (per Caribou),654,390,5,2.5,0,10,4,80,115,69,0,370
+Espresso Shakers,Cookie Butter® White Mocha Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),901,590,9,3.5,0,15,6,119,180,102,0,380
+Espresso Shakers,Cranberry Dark Chocolate Espresso Shaker,Small,item,caffeine is approximate (per Caribou),451,210,2.5,0.5,0,0,2,45,90,26,2,255
+Espresso Shakers,Cranberry Dark Chocolate Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),553,280,3,1,0,0,3,62,115,36,2,295
+Espresso Shakers,Cranberry Dark Chocolate Espresso Shaker,Large,item,caffeine is approximate (per Caribou),685,370,4,1,0,0,3,83,160,47,3,370
+Espresso Shakers,Cranberry Dark Chocolate Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),995,600,8,2,0,0,5,129,270,70,6,380
+Espresso Shakers,Ho Ho Mint Mocha® Espresso Shaker,Small,item,caffeine is approximate (per Caribou),513,270,5,1.5,0,5,3,53,105,39,2,255
+Espresso Shakers,Ho Ho Mint Mocha® Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),553,300,4,2,0,10,3,65,95,54,1,295
+Espresso Shakers,Ho Ho Mint Mocha® Espresso Shaker,Large,item,caffeine is approximate (per Caribou),654,380,5,2.5,0,10,4,82,115,69,1,370
+Espresso Shakers,Ho Ho Mint Mocha® Espresso Shaker,Extra Large,item,sugar left empty: the site lists an impossible value,920,580,8,4,0,15,6,123,180,,2,380
+Espresso Shakers,Honeycrisp Apple Caramel Espresso Shaker,Small,item,caffeine is approximate (per Caribou),426,350,4.5,1.5,0,10,3,78,210,60,1,145
+Espresso Shakers,Honeycrisp Apple Caramel Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),533,460,5,2,0,10,3,101,270,79,1,215
+Espresso Shakers,Honeycrisp Apple Caramel Espresso Shaker,Large,item,caffeine is approximate (per Caribou),640,560,6,2.5,0,15,4,125,330,99,1,290
+Espresso Shakers,Honeycrisp Apple Caramel Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),900,810,9,3.5,0,20,6,179,480,139,2,360
+Espresso Shakers,Campfire Mocha® Espresso Shaker,Small,item,caffeine is approximate (per Caribou),513,260,6,1.5,0,5,3,49,100,40,0,255
+Espresso Shakers,Campfire Mocha® Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),554,310,5,2,0,10,3,63,95,54,1,295
+Espresso Shakers,Campfire Mocha® Espresso Shaker,Large,item,caffeine is approximate (per Caribou),656,390,6,2.5,0,10,4,81,120,69,1,370
+Espresso Shakers,Campfire Mocha® Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),904,580,9,3.5,0,15,6,120,180,101,1,380
+Espresso Shakers,Malted Mocha Espresso Shaker,Small,item,caffeine is approximate (per Caribou),479,270,2,2,0,10,5,53,130,37,2,255
+Espresso Shakers,Malted Mocha Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),583,370,7,3,0,15,7,75,170,55,2,295
+Espresso Shakers,Malted Mocha Espresso Shaker,Large,item,caffeine is approximate (per Caribou),750,520,10,4,0,20,9,102,240,74,3,370
+Espresso Shakers,Malted Mocha Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),1035,780,15,6,0,25,13,155,360,111,5,380
+Espresso Shakers,Honey Lavender Espresso Shaker,Small,item,caffeine is approximate (per Caribou),359,140,2,0,0,0,2,30,45,25,1,145
+Espresso Shakers,Honey Lavender Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),442,160,2,0,0,0,2,36,55,31,1,215
+Espresso Shakers,Honey Lavender Espresso Shaker,Large,item,caffeine is approximate (per Caribou),523,180,2,0,0,0,3,40,65,37,1,290
+Espresso Shakers,Honey Lavender Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),673,240,2,0,0,0,3,55,70,49,1,360
+Espresso Shakers,Caramel Espresso Shaker,Small,item,caffeine is approximate (per Caribou),470,220,5,2,0,10,3,44,190,27,1,255
+Espresso Shakers,Caramel Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),562,280,6,2,0,10,3,55,230,35,1,295
+Espresso Shakers,Caramel Espresso Shaker,Large,item,caffeine is approximate (per Caribou),654,330,7,2.5,0,15,4,67,280,43,1,370
+Espresso Shakers,Caramel Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),914,500,11,4,0,20,5,99,410,61,2,380
+Espresso Shakers,Vanilla Espresso Shaker,Small,item,caffeine is approximate (per Caribou),446,130,3,0,0,0,2,26,60,19,1,255
+Espresso Shakers,Vanilla Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),529,160,3,0,0,0,2,32,60,25,1,295
+Espresso Shakers,Vanilla Espresso Shaker,Large,item,caffeine is approximate (per Caribou),613,180,3,0,0,0,2,38,65,31,1,370
+Espresso Shakers,Vanilla Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),888,310,6,1,0,0,3,62,125,45,3,380
+Espresso Shakers,White Chocolate Espresso Shaker,Small,item,caffeine is approximate (per Caribou),453,170,4,1.5,0,5,3,31,90,20,1,255
+Espresso Shakers,White Chocolate Espresso Shaker,Medium,item,caffeine is approximate (per Caribou),544,220,5,2,0,10,3,43,110,30,1,295
+Espresso Shakers,White Chocolate Espresso Shaker,Large,item,caffeine is approximate (per Caribou),698,320,7,3,0,10,5,60,160,40,2,370
+Espresso Shakers,White Chocolate Espresso Shaker,Extra Large,item,caffeine is approximate (per Caribou),957,490,11,4,0,15,7,91,240,61,3,380
+Refreshers,Strawberry Guava Lemonade Refresher,Small,item,,468,110,0,0,0,0,0,27,0,24,1,0
+Refreshers,Strawberry Guava Lemonade Refresher,Medium,item,,584,140,0,0,0,0,0,33,0,30,1,0
+Refreshers,Strawberry Guava Lemonade Refresher,Large,item,,701,160,0,0,0,0,0,39,0,36,1,0
+Refreshers,Strawberry Guava Lemonade Refresher,Extra Large,item,,934,220,0,0,0,0,0,52,5,48,1,0
+Refreshers,Strawberry Guava Iced Tea Refresher,Small,item,caffeine is approximate (per Caribou),466,35,0,0,0,0,0,8,0,7,1,65
+Refreshers,Strawberry Guava Iced Tea Refresher,Medium,item,caffeine is approximate (per Caribou),583,45,0,0,0,0,0,10,0,9,1,80
+Refreshers,Strawberry Guava Iced Tea Refresher,Large,item,caffeine is approximate (per Caribou),699,50,0,0,0,0,0,12,0,11,1,95
+Refreshers,Strawberry Guava Iced Tea Refresher,Extra Large,item,caffeine is approximate (per Caribou),931,70,0,0,0,0,0,17,0,14,1,125
+Refreshers,Mango Passionfruit Lemonade Refresher,Small,item,,472,130,0,0,0,0,0,31,0,28,0,0
+Refreshers,Mango Passionfruit Lemonade Refresher,Medium,item,,589,160,0,0,0,0,0,38,0,34,0,0
+Refreshers,Mango Passionfruit Lemonade Refresher,Large,item,,706,190,0,0,0,0,0,45,0,41,0,0
+Refreshers,Mango Passionfruit Lemonade Refresher,Extra Large,item,,940,240,0,0,0,0,0,59,5,54,1,0
+Refreshers,Mango Passionfruit Iced Tea Refresher,Small,item,caffeine is approximate (per Caribou),470,50,0,0,0,0,0,12,0,10,0,65
+Refreshers,Mango Passionfruit Iced Tea Refresher,Medium,item,caffeine is approximate (per Caribou),587,60,0,0,0,0,0,15,0,13,0,80
+Refreshers,Mango Passionfruit Iced Tea Refresher,Large,item,caffeine is approximate (per Caribou),704,80,0,0,0,0,0,18,0,15,0,95
+Refreshers,Mango Passionfruit Iced Tea Refresher,Extra Large,item,caffeine is approximate (per Caribou),937,100,0,0,0,0,0,24,0,20,1,125
+Refreshers,Strawberry Guava Lemonade Energy Refresher,Small,item,caffeine is approximate (per Caribou),478,180,0,0,0,0,0,42,65,40,1,135
+Refreshers,Strawberry Guava Lemonade Energy Refresher,Medium,item,caffeine is approximate (per Caribou),595,200,0,0,0,0,0,49,65,46,1,135
+Refreshers,Strawberry Guava Lemonade Energy Refresher,Large,item,caffeine is approximate (per Caribou),711,230,0,0,0,0,0,55,65,52,1,135
+Refreshers,Strawberry Guava Lemonade Energy Refresher,Extra Large,item,caffeine is approximate (per Caribou),944,290,0,0,0,0,0,68,70,63,1,135
+Refreshers,Strawberry Guava Iced Tea Energy Refresher,Small,item,caffeine is approximate (per Caribou),478,120,0,0,0,0,0,30,65,28,1,180
+Refreshers,Strawberry Guava Iced Tea Energy Refresher,Medium,item,caffeine is approximate (per Caribou),594,130,0,0,0,0,0,32,65,30,1,190
+Refreshers,Strawberry Guava Iced Tea Energy Refresher,Large,item,caffeine is approximate (per Caribou),710,140,0,0,0,0,0,34,65,32,1,210
+Refreshers,Strawberry Guava Iced Tea Energy Refresher,Extra Large,item,caffeine is approximate (per Caribou),942,160,0,0,0,0,0,38,65,35,1,240
+Refreshers,Mango Passionfruit Lemonade Energy Refresher,Small,item,caffeine is approximate (per Caribou),482,190,0,0,0,0,0,47,65,43,0,135
+Refreshers,Mango Passionfruit Lemonade Energy Refresher,Medium,item,caffeine is approximate (per Caribou),569,200,0,0,0,0,0,48,65,45,0,135
+Refreshers,Mango Passionfruit Lemonade Energy Refresher,Large,item,caffeine is approximate (per Caribou),716,250,0,0,0,0,0,61,65,56,0,135
+Refreshers,Mango Passionfruit Lemonade Energy Refresher,Extra Large,item,caffeine is approximate (per Caribou),950,310,0,0,0,0,0,75,70,68,1,135
+Refreshers,Mango Passionfruit Iced Tea Energy Refresher,Small,item,caffeine is approximate (per Caribou),482,140,0,0,0,0,0,34,65,31,0,180
+Refreshers,Mango Passionfruit Iced Tea Energy Refresher,Medium,item,caffeine is approximate (per Caribou),598,150,0,0,0,0,0,37,65,34,0,195
+Refreshers,Mango Passionfruit Iced Tea Energy Refresher,Large,item,caffeine is approximate (per Caribou),715,160,0,0,0,0,0,40,65,36,0,210
+Refreshers,Mango Passionfruit Iced Tea Energy Refresher,Extra Large,item,caffeine is approximate (per Caribou),948,190,0,0,0,0,0,45,65,41,1,240
+Matcha,Iced Mint Matcha Tea Latte,Small,item,caffeine is approximate (per Caribou),488,190,4.5,3,0,20,7,29,90,29,0,40
+Matcha,Iced Mint Matcha Tea Latte,Medium,item,caffeine is approximate (per Caribou),611,240,5,3.5,0,20,9,38,115,37,0,60
+Matcha,Iced Mint Matcha Tea Latte,Large,item,caffeine is approximate (per Caribou),734,290,7,4.5,0,25,11,46,135,46,0,80
+Matcha,Iced Mint Matcha Tea Latte,Extra Large,item,caffeine is approximate (per Caribou),980,390,9,6,0,35,14,64,180,63,0,120
+Matcha,Iced Strawberry Pineapple Matcha Tea Latte,Small,item,caffeine is approximate (per Caribou),488,170,4.5,3,0,20,7,25,100,25,0,40
+Matcha,Iced Strawberry Pineapple Matcha Tea Latte,Medium,item,caffeine is approximate (per Caribou),610,220,5,3.5,0,20,9,32,125,32,0,60
+Matcha,Iced Strawberry Pineapple Matcha Tea Latte,Large,item,caffeine is approximate (per Caribou),733,260,6,4,0,25,11,40,150,39,0,80
+Matcha,Iced Strawberry Pineapple Matcha Tea Latte,Extra Large,item,caffeine is approximate (per Caribou),978,360,9,5,0,35,14,54,200,54,0,120
+Matcha,Iced Vanilla Matcha Tea Latte,Small,item,caffeine is approximate (per Caribou),487,180,4.5,3,0,20,7,29,90,28,0,40
+Matcha,Iced Vanilla Matcha Tea Latte,Medium,item,caffeine is approximate (per Caribou),610,230,5,3.5,0,20,9,37,115,37,0,60
+Matcha,Iced Vanilla Matcha Tea Latte,Large,item,caffeine is approximate (per Caribou),732,290,6,4,0,25,11,46,135,45,0,80
+Matcha,Iced Vanilla Matcha Tea Latte,Extra Large,item,caffeine is approximate (per Caribou),977,390,9,5,0,35,14,63,180,63,0,120
+Matcha,Vanilla Matcha Tea Latte,Small,item,caffeine is approximate (per Caribou),273,200,5,3,0,20,8,30,100,30,0,40
+Matcha,Vanilla Matcha Tea Latte,Medium,item,caffeine is approximate (per Caribou),405,280,7,4.5,0,30,12,41,150,41,0,60
+Matcha,Vanilla Matcha Tea Latte,Large,item,caffeine is approximate (per Caribou),476,340,8,5,0,35,14,50,180,50,0,80
+Matcha,Vanilla Matcha Tea Latte,Extra Large,item,caffeine is approximate (per Caribou),547,390,10,6,0,40,16,59,200,59,0,100
+Matcha,Iced Lavender Matcha Tea Latte,Small,item,caffeine is approximate (per Caribou),490,190,4.5,3,0,20,7,29,95,29,0,40
+Matcha,Iced Lavender Matcha Tea Latte,Medium,item,caffeine is approximate (per Caribou),613,240,5,3.5,0,20,9,37,120,37,0,60
+Matcha,Iced Lavender Matcha Tea Latte,Large,item,caffeine is approximate (per Caribou),737,290,6,4,0,25,11,46,140,46,0,80
+Matcha,Iced Lavender Matcha Tea Latte,Extra Large,item,caffeine is approximate (per Caribou),984,390,9,5,0,35,14,63,190,63,0,120
+Matcha,Lavender Matcha Tea Latte,Small,item,caffeine is approximate (per Caribou),276,200,5,3,0,20,8,30,105,30,0,40
+Matcha,Lavender Matcha Tea Latte,Medium,item,caffeine is approximate (per Caribou),409,280,7,4.5,0,30,12,41,160,41,0,60
+Matcha,Lavender Matcha Tea Latte,Large,item,caffeine is approximate (per Caribou),481,340,8,5,0,35,14,50,180,50,0,80
+Matcha,Lavender Matcha Tea Latte,Extra Large,item,caffeine is approximate (per Caribou),552,390,10,6,0,40,16,59,210,59,0,100
+Matcha,Frozen Vanilla Matcha,Small,item,caffeine is approximate (per Caribou),428,410,20,13,0,55,5,56,140,35,5,40
+Matcha,Frozen Vanilla Matcha,Medium,item,caffeine is approximate (per Caribou),536,530,24,16,0,65,7,76,190,47,8,60
+Matcha,Frozen Vanilla Matcha,Large,item,caffeine is approximate (per Caribou),643,640,28,19,0,75,8,96,240,59,10,80
+Matcha,Frozen Vanilla Matcha,Extra Large,item,caffeine is approximate (per Caribou),858,870,36,25,0,90,10,137,340,82,15,120
+Matcha,Frozen Lavender Matcha,Small,item,caffeine is approximate (per Caribou),432,420,20,13,0,55,5,57,150,36,5,40
+Matcha,Frozen Lavender Matcha,Medium,item,caffeine is approximate (per Caribou),540,540,24,16,0,65,7,78,200,48,8,60
+Matcha,Frozen Lavender Matcha,Large,item,caffeine is approximate (per Caribou),649,650,28,19,0,75,8,98,250,60,10,80
+Matcha,Frozen Lavender Matcha,Extra Large,item,caffeine is approximate (per Caribou),866,880,36,25,0,90,10,139,350,84,15,120
+"Tea, Cocoa & More",Ho Ho Mint Hot Chocolate,Small,item,caffeine is approximate (per Caribou),328,530,28,17,0,80,9,57,110,56,0,5
+"Tea, Cocoa & More",Ho Ho Mint Hot Chocolate,Medium,item,caffeine is approximate (per Caribou),419,670,34,21,0,90,12,77,150,75,0,5
+"Tea, Cocoa & More",Ho Ho Mint Hot Chocolate,Large,item,caffeine is approximate (per Caribou),506,810,40,24,0,95,15,97,180,95,0,5
+"Tea, Cocoa & More",Ho Ho Mint Hot Chocolate,Extra Large,item,caffeine is approximate (per Caribou),610,970,46,28,0,105,19,117,230,115,9,10
+"Tea, Cocoa & More",Honeycrisp Apple Caramel Oatmilk Steamer,Small,item,,440,660,25,11,0,70,3,105,320,69,3,0
+"Tea, Cocoa & More",Honeycrisp Apple Caramel Oatmilk Steamer,Medium,item,,576,830,29,12,0,70,5,138,430,90,5,0
+"Tea, Cocoa & More",Honeycrisp Apple Caramel Oatmilk Steamer,Large,item,,724,1010,32,13,0,75,6,173,230,112,6,0
+"Tea, Cocoa & More",Honeycrisp Apple Caramel Oatmilk Steamer,Extra Large,item,,841,1160,35,13,0,75,7,204,630,133,7,0
+"Tea, Cocoa & More",Frozen Caramel Apple,Small,item,,545,930,30,18,0,100,5,161,460,116,0,0
+"Tea, Cocoa & More",Frozen Caramel Apple,Medium,item,,627,990,31,20,0,100,6,173,460,123,0,0
+"Tea, Cocoa & More",Frozen Caramel Apple,Large,item,,741,1160,33,22,0,105,6,210,560,149,0,0
+"Tea, Cocoa & More",Frozen Caramel Apple,Extra Large,item,,971,1490,38,25,0,110,8,285,750,199,0,0
+"Tea, Cocoa & More",Frozen Cookies & Cream,Small,item,,491,690,39,24,0,120,7,78,260,46,6,0
+"Tea, Cocoa & More",Frozen Cookies & Cream,Medium,item,,607,850,44,27,0,125,9,106,350,62,9,0
+"Tea, Cocoa & More",Frozen Cookies & Cream,Large,item,,663,1000,50,31,0,135,10,134,430,78,12,0
+"Tea, Cocoa & More",Frozen Cookies & Cream,Extra Large,item,,910,1270,56,34,0,140,13,187,590,110,17,0
+"Tea, Cocoa & More",Strawberry Banana Smoothie,Small,item,,469,280,0,0,0,0,1,68,25,61,5,0
+"Tea, Cocoa & More",Strawberry Banana Smoothie,Medium,item,,594,360,0,0,0,0,1,85,30,77,6,0
+"Tea, Cocoa & More",Strawberry Banana Smoothie,Large,item,,718,430,0,0,0,0,2,102,35,92,7,0
+"Tea, Cocoa & More",Strawberry Banana Smoothie,Extra Large,item,,968,570,0,0,0,0,2,136,50,123,10,0
+"Tea, Cocoa & More",Classic Black Iced Tea with Lemonade,Small,item,caffeine is approximate (per Caribou),464,45,0,0,0,0,0,11,0,11,0,40
+"Tea, Cocoa & More",Classic Black Iced Tea with Lemonade,Medium,item,caffeine is approximate (per Caribou),580,60,0,0,0,0,0,14,0,13,0,50
+"Tea, Cocoa & More",Classic Black Iced Tea with Lemonade,Large,item,caffeine is approximate (per Caribou),696,70,0,0,0,0,0,17,0,16,0,60
+"Tea, Cocoa & More",Classic Black Iced Tea with Lemonade,Extra Large,item,caffeine is approximate (per Caribou),928,90,0,0,0,0,0,23,0,21,0,80
+"Tea, Cocoa & More",Mango Black Iced Tea with Lemonade,Small,item,caffeine is approximate (per Caribou),464,45,0,0,0,0,0,11,0,11,0,40
+"Tea, Cocoa & More",Mango Black Iced Tea with Lemonade,Medium,item,caffeine is approximate (per Caribou),580,60,0,0,0,0,0,14,0,13,0,50
+"Tea, Cocoa & More",Mango Black Iced Tea with Lemonade,Large,item,caffeine is approximate (per Caribou),696,70,0,0,0,0,0,17,0,16,0,60
+"Tea, Cocoa & More",Mango Black Iced Tea with Lemonade,Extra Large,item,caffeine is approximate (per Caribou),928,90,0,0,0,0,0,23,0,21,0,80
+"Tea, Cocoa & More",Tropical Green Iced Tea with Lemonade,Small,item,caffeine is approximate (per Caribou),464,45,0,0,0,0,0,11,0,11,0,20
+"Tea, Cocoa & More",Tropical Green Iced Tea with Lemonade,Medium,item,caffeine is approximate (per Caribou),580,60,0,0,0,0,0,14,0,13,0,25
+"Tea, Cocoa & More",Tropical Green Iced Tea with Lemonade,Large,item,caffeine is approximate (per Caribou),696,70,0,0,0,0,0,17,0,16,0,30
+"Tea, Cocoa & More",Tropical Green Iced Tea with Lemonade,Extra Large,item,caffeine is approximate (per Caribou),928,90,0,0,0,0,0,23,0,21,0,40
+"Tea, Cocoa & More",Lemonade,Small,item,,435,90,0,0,0,0,0,23,0,21,0,0
+"Tea, Cocoa & More",Lemonade,Medium,item,,552,120,0,0,0,0,0,28,0,27,0,0
+"Tea, Cocoa & More",Lemonade,Large,item,,668,140,0,0,0,0,0,34,5,32,0,0
+"Tea, Cocoa & More",Lemonade,Extra Large,item,,900,190,0,0,0,0,0,45,5,43,0,0
+"Tea, Cocoa & More",Sparkling Peach Black Tea,Small,item,,460,90,0,0,0,0,0,24,0,21,0,0
+"Tea, Cocoa & More",Sparkling Peach Black Tea,Medium,item,,586,140,0,0,0,0,0,36,0,31,0,0
+"Tea, Cocoa & More",Sparkling Peach Black Tea,Large,item,,712,190,0,0,0,0,0,48,5,41,0,0
+"Tea, Cocoa & More",Sparkling Peach Black Tea,Extra Large,item,,965,280,0,0,0,0,1,72,5,62,1,0
+"Tea, Cocoa & More",Blended Peach Black Tea,Small,item,,507,380,0,0,0,0,1,96,5,83,1,0
+"Tea, Cocoa & More",Blended Peach Black Tea,Medium,item,,642,470,0,0,0,0,1,121,5,103,1,0
+"Tea, Cocoa & More",Blended Peach Black Tea,Large,item,,776,570,0,0,0,0,1,145,10,124,1,0
+"Tea, Cocoa & More",Blended Peach Black Tea,Extra Large,item,,1044,760,0,0,0,0,2,193,10,165,2,0
+"Tea, Cocoa & More",Sparkling Green Tea Lemonade,Small,item,,462,110,0,0,0,0,0,28,0,23,0,0
+"Tea, Cocoa & More",Sparkling Green Tea Lemonade,Medium,item,,589,170,0,0,0,0,0,42,0,35,0,0
+"Tea, Cocoa & More",Sparkling Green Tea Lemonade,Large,item,,716,220,0,0,0,0,0,56,10,47,0,0
+"Tea, Cocoa & More",Sparkling Green Tea Lemonade,Extra Large,item,,971,330,0,0,0,0,0,83,10,70,0,0
+"Tea, Cocoa & More",Blended Green Tea Lemonade,Small,item,,515,450,0,0,0,0,0,111,10,94,0,0
+"Tea, Cocoa & More",Blended Green Tea Lemonade,Medium,item,,652,560,0,0,0,0,0,139,15,117,1,0
+"Tea, Cocoa & More",Blended Green Tea Lemonade,Large,item,,788,670,0,0,0,0,1,167,15,140,1,0
+"Tea, Cocoa & More",Blended Green Tea Lemonade,Extra Large,item,,1060,890,0.5,0,0,0,1,222,25,187,1,0
+"Tea, Cocoa & More",Classic Black Iced Tea,Small,item,caffeine is approximate (per Caribou),463,0,0,0,0,0,0,0,0,0,0,80
+"Tea, Cocoa & More",Classic Black Iced Tea,Medium,item,caffeine is approximate (per Caribou),579,0,0,0,0,0,0,0,0,0,0,100
+"Tea, Cocoa & More",Classic Black Iced Tea,Large,item,caffeine is approximate (per Caribou),695,0,0,0,0,0,0,0,0,0,0,120
+"Tea, Cocoa & More",Classic Black Iced Tea,Extra Large,item,caffeine is approximate (per Caribou),927,0,0,0,0,0,0,0,0,0,0,160
+"Tea, Cocoa & More",Mango Black Iced Tea,Small,item,caffeine is approximate (per Caribou),463,0,0,0,0,0,0,0,0,0,0,80
+"Tea, Cocoa & More",Mango Black Iced Tea,Medium,item,caffeine is approximate (per Caribou),579,0,0,0,0,0,0,0,0,0,0,100
+"Tea, Cocoa & More",Mango Black Iced Tea,Large,item,caffeine is approximate (per Caribou),695,0,0,0,0,0,0,0,0,0,0,120
+"Tea, Cocoa & More",Mango Black Iced Tea,Extra Large,item,caffeine is approximate (per Caribou),927,0,0,0,0,0,0,0,0,0,0,160
+"Tea, Cocoa & More",Tropical Green Iced Tea,Small,item,caffeine is approximate (per Caribou),463,0,0,0,0,0,0,0,0,0,0,40
+"Tea, Cocoa & More",Tropical Green Iced Tea,Medium,item,caffeine is approximate (per Caribou),579,0,0,0,0,0,0,0,0,0,0,50
+"Tea, Cocoa & More",Tropical Green Iced Tea,Large,item,caffeine is approximate (per Caribou),695,0,0,0,0,0,0,0,0,0,0,60
+"Tea, Cocoa & More",Tropical Green Iced Tea,Extra Large,item,caffeine is approximate (per Caribou),927,0,0,0,0,0,0,0,0,0,0,80
+"Tea, Cocoa & More",Classic Chai Latte,Small,item,caffeine is approximate (per Caribou),319,220,5,3,0,20,8,35,105,32,0,75
+"Tea, Cocoa & More",Classic Chai Latte,Medium,item,caffeine is approximate (per Caribou),466,310,7,4.5,0,30,12,48,160,45,0,95
+"Tea, Cocoa & More",Classic Chai Latte,Large,item,caffeine is approximate (per Caribou),552,370,8,5,0,35,14,59,180,55,0,120
+"Tea, Cocoa & More",Classic Chai Latte,Extra Large,item,caffeine is approximate (per Caribou),638,440,10,6,0,40,16,70,210,64,0,145
+"Tea, Cocoa & More",Iced Classic Chai Latte,Small,item,caffeine is approximate (per Caribou),487,180,3.5,2,0,15,6,32,80,29,0,75
+"Tea, Cocoa & More",Iced Classic Chai Latte,Medium,item,caffeine is approximate (per Caribou),610,240,4,2.5,0,15,7,41,95,38,0,95
+"Tea, Cocoa & More",Iced Classic Chai Latte,Large,item,caffeine is approximate (per Caribou),732,290,5,3,0,20,9,51,115,46,0,120
+"Tea, Cocoa & More",Iced Classic Chai Latte,Extra Large,item,caffeine is approximate (per Caribou),977,390,6,4,0,25,11,70,150,64,0,170
+"Tea, Cocoa & More",Chamomile Mint Tea,Small,item,,355,0,0,0,0,0,0,0,0,0,0,0
+"Tea, Cocoa & More",Chamomile Mint Tea,Medium,item,,474,0,0,0,0,0,0,0,0,0,0,0
+"Tea, Cocoa & More",Chamomile Mint Tea,Large,item,,572,0,0,0,0,0,0,0,0,0,0,0
+"Tea, Cocoa & More",Chamomile Mint Tea,Extra Large,item,,719,0,0,0,0,0,0,0,0,0,0,0
+"Tea, Cocoa & More",Earl Grey Tea,Small,item,caffeine is approximate (per Caribou),355,0,0,0,0,0,0,0,0,0,0,85
+"Tea, Cocoa & More",Earl Grey Tea,Medium,item,caffeine is approximate (per Caribou),474,0,0,0,0,0,0,0,0,0,0,85
+"Tea, Cocoa & More",Earl Grey Tea,Large,item,caffeine is approximate (per Caribou),592,0,0,0,0,0,0,0,0,0,0,170
+"Tea, Cocoa & More",Earl Grey Tea,Extra Large,item,caffeine is approximate (per Caribou),719,0,0,0,0,0,0,0,0,0,0,170
+"Tea, Cocoa & More",Hot Cinnamon Spice Tea,Small,item,caffeine is approximate (per Caribou),355,0,0,0,0,0,0,0,0,0,0,85
+"Tea, Cocoa & More",Hot Cinnamon Spice Tea,Medium,item,caffeine is approximate (per Caribou),474,0,0,0,0,0,0,0,0,0,0,85
+"Tea, Cocoa & More",Hot Cinnamon Spice Tea,Large,item,caffeine is approximate (per Caribou),592,0,0,0,0,0,0,0,0,0,0,170
+"Tea, Cocoa & More",Hot Cinnamon Spice Tea,Extra Large,item,caffeine is approximate (per Caribou),719,0,0,0,0,0,0,0,0,0,0,170
+"Tea, Cocoa & More",Raspberry Hibiscus Green Tea,Small,item,caffeine is approximate (per Caribou),355,0,0,0,0,0,0,0,0,0,0,45
+"Tea, Cocoa & More",Raspberry Hibiscus Green Tea,Medium,item,caffeine is approximate (per Caribou),474,0,0,0,0,0,0,0,0,0,0,45
+"Tea, Cocoa & More",Raspberry Hibiscus Green Tea,Large,item,caffeine is approximate (per Caribou),592,0,0,0,0,0,0,0,0,0,0,90
+"Tea, Cocoa & More",Raspberry Hibiscus Green Tea,Extra Large,item,caffeine is approximate (per Caribou),719,0,0,0,0,0,0,0,0,0,0,90
+"Tea, Cocoa & More",Pup Cup,1 serving,item,,41,150,14,8,0,60,0,1,0,1,0,0
+All Day Breakfast,French Toast Sandwich,1 serving,item,,164,470,30,11,0,195,16,35,880,11,1,0
+All Day Breakfast,Denver Breakfast Bowl,1 serving,item,,203,320,21,10,0,230,20,12,1160,3,1,0
+All Day Breakfast,Lumberjack,1 serving,item,,264,630,32,12,0,300,32,57,1490,7,3,
+All Day Breakfast,"Bacon, Egg, & Cheddar Bagel",1 serving,item,,209,560,21,11,0.5,75,31,62,1220,6,2,0
+All Day Breakfast,Sausage Egg & Cheddar Biscuit,1 serving,item,,170,550,39,15,0,170,16,32,1160,3,1,0
+All Day Breakfast,"Turkey Bacon, Egg & Cheddar On Ciabatta",1 serving,item,,98,250,13,4,0,140,13,21,510,1,1,0
+All Day Breakfast,Maple Waffle Sandwich,1 serving,item,,176,500,26,12,0,100,22,41,900,15,2,
+All Day Breakfast,Spicy Chicken Burrito,1 serving,item,,220,500,22,9,0,215,22,51,1530,3,2,0
+All Day Breakfast,"Ham, Egg & Swiss Croissant",1 serving,item,,170,440,21,10,0,55,21,40,940,7,1,0
+All Day Breakfast,"JUST Egg™, Roasted Tomato & Pesto Flatbread",1 serving,item,,150,360,21,10,0,0,11,33,930,2,1,
+All Day Breakfast,Gluten-Free Bacon & Gouda Souffle,1 serving,item,,116,320,25,14,0.5,230,12,11,500,5,0,0
+Bagels,Plain Bagel,1 serving,item,,105,280,1,0,0,0,10,58,540,6,2,
+Bagels,Plain Bagel with Cream Cheese,1 serving,item,,140,499,13,7,0,40,12,68,660,13,2,
+Bagels,Asiago Bagel,1 serving,item,,105,280,2.5,1.5,0,5,12,53,590,5,2,0
+Bagels,Asiago Bagel with Cream Cheese,1 serving,item,,140,400,14.5,8.5,0,45,14,63,710,12,2,
+Bagels,Everything Bagel,1 serving,item,,105,280,1.5,0,0,0,10,58,540,6,2,
+Bagels,Everything Bagel with Cream Cheese,1 serving,item,,140,400,13,7,0,40,12,68,660,13,2,
+Bagels,Cinnamon Raisin Bagel,1 serving,item,,115,310,2,0,0,0,11,65,480,10,4,0
+Bagels,Cinnamon Raisin Bagel with Cream Cheese,1 serving,item,,158,440,13,7,0,40,14,71,605,12,4,
+Bagels,Blueberry Bagel,1 serving,item,,105,280,1,0,0,0,10,59,490,10,2,
+Bagels,Blueberry Bagel with Cream Cheese,1 serving,item,,140,400,13,7,0,40,12,69,610,17,2,
+Bakery,Blueberry Muffin,1 serving,item,,113,370,17,4,0,55,5,47,390,26,1,
+Bakery,Warm Spice Morning Bun,1 serving,item,,74,290,15,9,0.5,40,4,34,220,13,1,0
+Bakery,Chocolate Truffle Brownie,1 serving,item,,85,380,22,12,0,25,4,50,100,39,4,0
+Bakery,Pumpkin Cream Cheese Muffin,1 serving,item,,128,440,23,5,0,80,5,57,380,39,1,
+Bakery,Apple Cinnamon Pastry,1 serving,item,,99,290,15,9,0.5,40,4,35,290,14,1,0
+Bakery,Raspberry White Chocolate Scone,1 serving,item,,95,370,20,12,0.5,50,6,43,220,18,1,0
+Bakery,Chocolate Croissant,1 serving,item,,85,320,19,11,0.5,40,5,34,250,10,2,0
+Bakery,Blueberry Cream Cheese Croissant,1 serving,item,,100,320,18,11,0.5,50,5,34,270,11,1,0
+Bakery,Cinnamon Coffee Cake,1 serving,item,,117,470,19,3.5,0,65,4,61,260,42,1,0
+Bakery,Sweet Lemon Loaf,1 serving,item,,102,360,19,3.5,0,65,4,44,270,26,1,
+Bakery,Birthday Cake Pop,1 serving,item,,34,130,6,2.5,0,25,2,14,100,13,0,0
+Bakery,Chocolate Cake Pop,1 serving,item,,34,130,6,2.5,0,20,2,14,120,12,1,0
+Bakery,Cinnamon Sugar Caramel Cream Donut,1 serving,item,,85,310,14,6,0,0,3,42,290,25,1,0
+Bakery,Butter Croissant,1 serving,item,,76,270,16,10,0.5,40,5,28,260,5,0,0
+Oatmeal,Classic Oatmeal,1 serving,item,,180,230,2.5,0,0,0,15,37,210,10,0,0
+Oatmeal,Maple Brown Sugar Oatmeal,1 serving,item,,197,280,3.5,1,0,5,15,47,240,18,1,
+Oatmeal,Blueberry Almond Oatmeal,1 serving,item,,209,310,8,0,0,0,16,43,260,13,0,0
+Lunch,Grilled Cheese,1 serving,item,,201,650,30,16,1,85,31,64,1290,4,2,0
+Lunch,Ham & Swiss,1 serving,item,,154,410,24,14,0.5,90,21,29,850,6,0,
+Lunch,Turkey Provolone Sandwich,1 serving,item,,222,490,16,8,0,50,26,59,1340,8,5,0
+Lunch,Caprese Sandwich,1 serving,item,,272,640,24,12,0,65,16,63,1220,2,5,0
+Kids,Kids Ho Ho Mint Hot Chocolate,1 serving,item,,303,400,16,10,0,70,8,51,140,46,0,0
+Kids,Kids Honeycrisp Apple Caramel Oatmilk Steamer,1 serving,item,,309,500,22,10,0,65,2,72,220,47,2,0
+Kids,Kids Frozen Caramel Apple,1 serving,item,,397,650,26,16,0,95,4,98,270,72,0,0
+Kids,Kids Mango Passionfruit Lemonade Refresher,1 serving,item,,355,100,0,0,0,0,0,24,0,21,0,0
+Kids,Kids Strawberry Guava Lemonade Refresher,1 serving,item,,351,80,0,0,0,0,0,20,0,18,1,0
+Kids,Kids Lemonade,1 serving,item,,319,70,0,0,0,0,0,17,0,16,0,0
+Kids,Kids Frozen Cookies & Cream,1 serving,item,,376,530,34,20,0,110,5,50,170,30,3,0
+Kids,Kids Hot Chocolate,1 serving,item,,208,320,16,10,0,70,6,34,110,29,0,0
+Kids,Kids Steamer,1 serving,item,,248,160,4.5,3,0,20,8,23,95,23,0,0
+Kids,Kids Silly Soda,1 serving,item,,473,70,0,0,0,0,0,16,0,16,0,0
+Kids,Kids Strawberry Banana Yogurt Smoothie,1 serving,item,,344,210,0,0,0,0,1,51,20,46,4,0
+Provisions,Blueberry Almond Overnight Oats,1 serving,item,,236,260,7,0,0,0,6,43,140,19,6,0
+Provisions,Mixed Berry Yogurt Parfait,1 serving,item,,162,190,4.5,1,0,0,11,26,55,14,3,
+Provisions,Strawberry & Honey Yogurt Overnight Oats,1 serving,item,,222,250,5,2,0,10,11,41,140,18,5,0
+Snacks & Sweets,Holiday Dark Chocolate Espresso Beans,1 serving,item,,28,130,8,5,0,0,1,15,20,12,2,0
+Snacks & Sweets,Holiday Snowman Cookie,1 serving,item,,62,280,9,4.5,0,0,3,47,80,28,<1,0
+Snacks & Sweets,Holiday Snowflake Cookie,1 serving,item,,62,280,9,4.5,0,0,3,47,80,28,<1,0
+Snacks & Sweets,Shortbread Cookies,1 serving,item,,20,100,5,2.5,0,15,1,11,50,4,0,0
+Snacks & Sweets,Almond Biscotti,1 serving,item,,20,90,4.5,2,0,15,2,10,35,5,1,0
+Snacks & Sweets,Honey Barbeque Kettle Chips,1 serving,item,,57,290,16,2,0,0,3,34,290,5,2,
+Snacks & Sweets,All Mixed Up Kettle Chips,1 serving,item,,57,300,18,2.5,0,0,3,33,230,3,2,
+Snacks & Sweets,Sea Salt Kettle Chips,1 serving,item,,57,290,16,2,0,0,3,34,220,4,2,
+Snacks & Sweets,Kodiak™ Double Chocolate Chip Chewy Granola Bar,1 serving,item,,35,140,4,1,0,5,7,20,105,8,2,0
+Snacks & Sweets,Kodiak™ Peanut Butter Crunchy Granola Bar,1 serving,item,,45,220,10,1.5,0,0,10,23,170,11,2,0
+Snacks & Sweets,Kodiak™ S'mores Chewy Granola Bar,1 serving,item,,35,140,3.5,1,0,5,7,20,90,9,2,0
+Bottled Beverages,GIVN Sparkling Water,1 serving,item,,501,0,0,0,0,0,0,0,0,0,0,0
+Bottled Beverages,GIVN Spring Water,1 serving,item,,501,0,0,0,0,0,0,0,0,0,0,0
+Energy Drinks,Cranberry Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),462,170,1,0.5,0,0,0,39,85,37,0,135
+Energy Drinks,Cranberry Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),587,240,1,0.5,0,0,0,55,120,52,0,200
+Energy Drinks,Cranberry Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),712,300,1,0.5,0,0,0,71,150,67,0,270
+Energy Drinks,Cranberry Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),962,430,1,0.5,0,0,0,102,220,98,0,400
+Energy Drinks,Cranberry Energy Drink,Small,item,caffeine is approximate (per Caribou),430,150,0,0,0,0,0,36,70,35,0,135
+Energy Drinks,Cranberry Energy Drink,Medium,item,caffeine is approximate (per Caribou),555,210,0,0,0,0,0,52,100,51,0,200
+Energy Drinks,Cranberry Energy Drink,Large,item,caffeine is approximate (per Caribou),680,280,0,0,0,0,0,68,135,66,0,270
+Energy Drinks,Cranberry Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),930,410,0,0,0,0,0,99,200,96,0,400
+Energy Drinks,Cranberry Lemonade Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),465,200,1,0.5,0,0,0,46,25,43,0,135
+Energy Drinks,Cranberry Lemonade Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),591,280,1,0.5,0,0,0,65,25,62,0,200
+Energy Drinks,Cranberry Lemonade Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),717,350,1.5,0.5,0,0,0,84,25,80,1,270
+Energy Drinks,Cranberry Lemonade Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),970,510,1.5,0.5,0,0,0,122,30,117,1,400
+Energy Drinks,Cranberry Lemonade Energy Drink,Small,item,caffeine is approximate (per Caribou),433,180,0,0,0,0,0,43,5,42,0,135
+Energy Drinks,Cranberry Lemonade Energy Drink,Medium,item,caffeine is approximate (per Caribou),559,250,0,0,0,0,0,62,5,60,0,200
+Energy Drinks,Cranberry Lemonade Energy Drink,Large,item,caffeine is approximate (per Caribou),685,330,0,0,0,0,0,81,10,79,0,270
+Energy Drinks,Cranberry Lemonade Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),938,490,0,0,0,0,0,119,10,116,0,400
+Energy Drinks,Cranberry with Sugar Free Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),450,90,1,0.5,0,0,0,24,75,16,0,135
+Energy Drinks,Cranberry with Sugar Free Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),570,110,1,0.5,0,0,0,32,105,21,0,200
+Energy Drinks,Cranberry with Sugar Free Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),689,140,1,0.5,0,0,0,40,130,26,0,270
+Energy Drinks,Cranberry with Sugar Free Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),927,180,1,0.5,0,0,0,56,190,35,0,400
+Energy Drinks,Cranberry with Sugar Free Energy,Small,item,caffeine is approximate (per Caribou),418,70,0,0,0,0,0,21,60,15,0,135
+Energy Drinks,Cranberry with Sugar Free Energy,Medium,item,caffeine is approximate (per Caribou),538,90,0,0,0,0,0,29,85,19,0,200
+Energy Drinks,Cranberry with Sugar Free Energy,Large,item,caffeine is approximate (per Caribou),657,110,0,0,0,0,0,37,115,24,0,270
+Energy Drinks,Cranberry with Sugar Free Energy,Extra Large,item,caffeine is approximate (per Caribou),895,160,0,0,0,0,0,53,170,34,0,400
+Energy Drinks,Honeycrisp Apple Energy Drink,Small,item,caffeine is approximate (per Caribou),472,270,0,0,0,0,0,65,40,61,0,135
+Energy Drinks,Honeycrisp Apple Energy Drink,Medium,item,caffeine is approximate (per Caribou),601,370,0,0,0,0,0,91,50,86,0,200
+Energy Drinks,Honeycrisp Apple Energy Drink,Large,item,caffeine is approximate (per Caribou),731,480,0,0,0,0,0,118,65,111,0,270
+Energy Drinks,Honeycrisp Apple Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),990,700,0,0,0,0,0,171,90,160,1,400
+Energy Drinks,Honeycrisp Apple Lemonade Energy Drink,Small,item,caffeine is approximate (per Caribou),469,240,0,0,0,0,0,58,100,55,0,135
+Energy Drinks,Honeycrisp Apple Lemonade Energy Drink,Medium,item,caffeine is approximate (per Caribou),598,330,0,0,0,0,0,81,150,76,0,200
+Energy Drinks,Honeycrisp Apple Lemonade Energy Drink,Large,item,caffeine is approximate (per Caribou),726,430,0,0,0,0,0,105,190,98,0,270
+Energy Drinks,Honeycrisp Apple Lemonade Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),983,620,0,0,0,0,0,151,280,141,0,400
+Energy Drinks,Honeycrisp Apple Sugar-Free Energy Drink,Small,item,caffeine is approximate (per Caribou),458,160,0,0,0,0,0,43,90,34,0,135
+Energy Drinks,Honeycrisp Apple Sugar-Free Energy Drink,Medium,item,caffeine is approximate (per Caribou),580,210,0,0,0,0,0,58,130,58,0,200
+Energy Drinks,Honeycrisp Apple Sugar-Free Energy Drink,Large,item,caffeine is approximate (per Caribou),702,260,0,0,0,0,0,74,170,56,0,270
+Energy Drinks,Honeycrisp Apple Sugar-Free Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),947,370,0,0,0,0,0,104,250,79,0,400
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),456,120,0,0,0,0,0,31,100,28,0,135
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),580,180,0,0,0,0,0,45,140,41,0,200
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),704,230,0,0,0,0,0,59,190,54,0,270
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),952,340,0,0,0,0,0,87,280,79,0,400
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu Energy,Small,item,caffeine is approximate (per Caribou),456,120,0,0,0,0,0,31,100,28,0,135
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu Energy,Medium,item,caffeine is approximate (per Caribou),580,180,0,0,0,0,0,45,140,41,0,200
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu Energy,Large,item,caffeine is approximate (per Caribou),704,230,0,0,0,0,0,59,190,54,0,270
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu Energy,Extra Large,item,caffeine is approximate (per Caribou),952,340,0,0,0,0,0,87,280,79,0,400
+Energy Drinks,Lemonade Strawberry Pineapple + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),459,150,0,0,0,0,0,38,35,34,0,135
+Energy Drinks,Lemonade Strawberry Pineapple + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),584,220,0,0,0,0,0,55,50,50,0,200
+Energy Drinks,Lemonade Strawberry Pineapple + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),709,280,0,0,0,0,0,73,60,66,0,270
+Energy Drinks,Lemonade Strawberry Pineapple + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),959,420,0,0,0,0,0,107,85,99,0,400
+Energy Drinks,Lemonade Strawberry Pineapple + Passionfruit Yuzu Energy,Small,item,caffeine is approximate (per Caribou),459,150,0,0,0,0,0,38,35,34,0,135
+Energy Drinks,Lemonade Strawberry Pineapple + Passionfruit Yuzu Energy,Medium,item,caffeine is approximate (per Caribou),584,220,0,0,0,0,0,55,50,50,0,200
+Energy Drinks,Lemonade Strawberry Pineapple + Passionfruit Yuzu Energy,Large,item,caffeine is approximate (per Caribou),709,280,0,0,0,0,0,73,60,66,0,270
+Energy Drinks,Lemonade Strawberry Pineapple + Passionfruit Yuzu Energy,Extra Large,item,caffeine is approximate (per Caribou),959,420,0,0,0,0,0,107,85,99,0,400
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu with Sugar Free Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),445,40,0,0,0,0,0,16,90,7,0,135
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu with Sugar Free Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),563,50,0,0,0,0,0,22,130,10,0,200
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu with Sugar Free Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),681,70,0,0,0,0,0,29,170,12,0,270
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu with Sugar Free Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),917,100,0,0,0,0,0,41,240,17,0,400
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu with Sugar Free Energy,Small,item,caffeine is approximate (per Caribou),445,40,0,0,0,0,0,16,90,7,0,135
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu with Sugar Free Energy,Medium,item,caffeine is approximate (per Caribou),563,50,0,0,0,0,0,22,130,10,0,200
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu with Sugar Free Energy,Large,item,caffeine is approximate (per Caribou),681,70,0,0,0,0,0,29,170,12,0,270
+Energy Drinks,Strawberry Pineapple + Passionfruit Yuzu with Sugar Free Energy,Extra Large,item,caffeine is approximate (per Caribou),917,100,0,0,0,0,0,41,240,17,0,400
+Energy Drinks,Strawberry Pineapple + Peach Mango Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),459,160,0,0,0,0,0,38,70,37,0,135
+Energy Drinks,Strawberry Pineapple + Peach Mango Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),584,230,0,0,0,0,0,55,105,53,0,200
+Energy Drinks,Strawberry Pineapple + Peach Mango Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),709,290,0,0,0,0,0,71,140,69,0,270
+Energy Drinks,Strawberry Pineapple + Peach Mango Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),959,430,0,0,0,0,0,104,210,101,0,400
+Energy Drinks,Strawberry Pineapple + Peach Mango Energy,Small,item,caffeine is approximate (per Caribou),459,160,0,0,0,0,0,38,70,37,0,135
+Energy Drinks,Strawberry Pineapple + Peach Mango Energy,Medium,item,caffeine is approximate (per Caribou),584,230,0,0,0,0,0,55,105,53,0,200
+Energy Drinks,Strawberry Pineapple + Peach Mango Energy,Large,item,caffeine is approximate (per Caribou),709,290,0,0,0,0,0,71,140,69,0,270
+Energy Drinks,Strawberry Pineapple + Peach Mango Energy,Extra Large,item,caffeine is approximate (per Caribou),959,430,0,0,0,0,0,104,210,101,0,400
+Energy Drinks,Lemonade Strawberry Pineapple + Peach Mango Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),462,180,0,0,0,0,0,45,10,44,0,135
+Energy Drinks,Lemonade Strawberry Pineapple + Peach Mango Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),588,260,0,0,0,0,0,65,10,63,0,200
+Energy Drinks,Lemonade Strawberry Pineapple + Peach Mango Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),714,350,0,0,0,0,0,84,15,82,0,270
+Energy Drinks,Lemonade Strawberry Pineapple + Peach Mango Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),966,510,0,0,0,0,0,124,20,120,0,400
+Energy Drinks,Lemonade Strawberry Pineapple + Peach Mango Energy,Small,item,caffeine is approximate (per Caribou),462,180,0,0,0,0,0,45,10,44,0,135
+Energy Drinks,Lemonade Strawberry Pineapple + Peach Mango Energy,Medium,item,caffeine is approximate (per Caribou),588,260,0,0,0,0,0,65,10,63,0,200
+Energy Drinks,Lemonade Strawberry Pineapple + Peach Mango Energy,Large,item,caffeine is approximate (per Caribou),714,350,0,0,0,0,0,84,15,82,0,270
+Energy Drinks,Lemonade Strawberry Pineapple + Peach Mango Energy,Extra Large,item,caffeine is approximate (per Caribou),966,510,0,0,0,0,0,124,20,120,0,400
+Energy Drinks,Strawberry Pineapple + Peach Mango with Sugar Free Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),448,80,0,0,0,0,0,23,60,16,0,135
+Energy Drinks,Strawberry Pineapple + Peach Mango with Sugar Free Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),567,100,0,0,0,0,0,31,90,22,0,200
+Energy Drinks,Strawberry Pineapple + Peach Mango with Sugar Free Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),686,130,0,0,0,0,0,40,120,27,0,270
+Energy Drinks,Strawberry Pineapple + Peach Mango with Sugar Free Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),924,180,0,0,0,0,0,57,180,38,0,400
+Energy Drinks,Strawberry Pineapple + Peach Mango with Sugar Free Energy,Small,item,caffeine is approximate (per Caribou),448,80,0,0,0,0,0,23,60,16,0,135
+Energy Drinks,Strawberry Pineapple + Peach Mango with Sugar Free Energy,Medium,item,caffeine is approximate (per Caribou),567,100,0,0,0,0,0,31,90,22,0,200
+Energy Drinks,Strawberry Pineapple + Peach Mango with Sugar Free Energy,Large,item,caffeine is approximate (per Caribou),686,130,0,0,0,0,0,40,120,27,0,270
+Energy Drinks,Strawberry Pineapple + Peach Mango with Sugar Free Energy,Extra Large,item,caffeine is approximate (per Caribou),924,180,0,0,0,0,0,57,180,38,0,400
+Energy Drinks,Peach Mango + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),457,130,0,0,0,0,0,33,100,30,0,135
+Energy Drinks,Peach Mango + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),581,190,0,0,0,0,0,48,140,44,0,200
+Energy Drinks,Peach Mango + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),705,250,0,0,0,0,0,63,180,57,0,270
+Energy Drinks,Peach Mango + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),953,360,0,0,0,0,0,92,270,84,0,400
+Energy Drinks,Peach Mango + Passionfruit Yuzu Energy,Small,item,caffeine is approximate (per Caribou),457,130,0,0,0,0,0,33,100,30,0,135
+Energy Drinks,Peach Mango + Passionfruit Yuzu Energy,Medium,item,caffeine is approximate (per Caribou),581,190,0,0,0,0,0,48,140,44,0,200
+Energy Drinks,Peach Mango + Passionfruit Yuzu Energy,Large,item,caffeine is approximate (per Caribou),705,250,0,0,0,0,0,63,180,57,0,270
+Energy Drinks,Peach Mango + Passionfruit Yuzu Energy,Extra Large,item,caffeine is approximate (per Caribou),953,360,0,0,0,0,0,92,270,84,0,400
+Energy Drinks,Lemonade Peach Mango + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),459,160,0,0,0,0,0,40,35,36,0,135
+Energy Drinks,Lemonade Peach Mango + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),584,230,0,0,0,0,0,58,45,53,0,200
+Energy Drinks,Lemonade Peach Mango + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),710,300,0,0,0,0,0,76,60,70,0,270
+Energy Drinks,Lemonade Peach Mango + Passionfruit Yuzu Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),960,440,0,0,0,0,0,112,80,103,0,400
+Energy Drinks,Lemonade Peach Mango + Passionfruit Yuzu Energy,Small,item,caffeine is approximate (per Caribou),459,160,0,0,0,0,0,40,35,36,0,135
+Energy Drinks,Lemonade Peach Mango + Passionfruit Yuzu Energy,Medium,item,caffeine is approximate (per Caribou),584,230,0,0,0,0,0,58,45,53,0,200
+Energy Drinks,Lemonade Peach Mango + Passionfruit Yuzu Energy,Large,item,caffeine is approximate (per Caribou),710,300,0,0,0,0,0,76,60,70,0,270
+Energy Drinks,Lemonade Peach Mango + Passionfruit Yuzu Energy,Extra Large,item,caffeine is approximate (per Caribou),960,440,0,0,0,0,0,112,80,103,0,400
+Energy Drinks,Peach Mango + Passionfruit Yuzu with Sugar Free Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),445,50,0,0,0,0,0,18,85,9,0,135
+Energy Drinks,Peach Mango + Passionfruit Yuzu with Sugar Free Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),563,60,0,0,0,0,0,25,125,12,0,200
+Energy Drinks,Peach Mango + Passionfruit Yuzu with Sugar Free Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),681,80,0,0,0,0,0,32,160,15,0,270
+Energy Drinks,Peach Mango + Passionfruit Yuzu with Sugar Free Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),918,120,0,0,0,0,0,46,240,22,0,400
+Energy Drinks,Peach Mango + Passionfruit Yuzu with Sugar Free Energy,Small,item,caffeine is approximate (per Caribou),445,50,0,0,0,0,0,18,85,9,0,135
+Energy Drinks,Peach Mango + Passionfruit Yuzu with Sugar Free Energy,Medium,item,caffeine is approximate (per Caribou),563,60,0,0,0,0,0,25,125,12,0,200
+Energy Drinks,Peach Mango + Passionfruit Yuzu with Sugar Free Energy,Large,item,caffeine is approximate (per Caribou),681,80,0,0,0,0,0,32,160,15,0,270
+Energy Drinks,Peach Mango + Passionfruit Yuzu with Sugar Free Energy,Extra Large,item,caffeine is approximate (per Caribou),918,120,0,0,0,0,0,46,240,22,0,400
+Energy Drinks,Blue Raspberry + Strawberry Pineapple Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),459,150,0,0,0,0,0,36,75,35,0,135
+Energy Drinks,Blue Raspberry + Strawberry Pineapple Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),584,210,0,0,0,0,0,52,110,51,0,200
+Energy Drinks,Blue Raspberry + Strawberry Pineapple Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),709,280,0,0,0,0,0,68,150,66,0,270
+Energy Drinks,Blue Raspberry + Strawberry Pineapple Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),958,410,0,0,0,0,0,99,220,97,0,400
+Energy Drinks,Blue Raspberry + Strawberry Pineapple Energy,Small,item,caffeine is approximate (per Caribou),459,150,0,0,0,0,0,36,75,35,0,135
+Energy Drinks,Blue Raspberry + Strawberry Pineapple Energy,Medium,item,caffeine is approximate (per Caribou),584,210,0,0,0,0,0,52,110,51,0,200
+Energy Drinks,Blue Raspberry + Strawberry Pineapple Energy,Large,item,caffeine is approximate (per Caribou),709,280,0,0,0,0,0,68,150,66,0,270
+Energy Drinks,Blue Raspberry + Strawberry Pineapple Energy,Extra Large,item,caffeine is approximate (per Caribou),958,410,0,0,0,0,0,99,220,97,0,400
+Energy Drinks,Lemonade Blue Raspberry + Strawberry Pineapple Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),461,180,0,0,0,0,0,43,10,42,0,135
+Energy Drinks,Lemonade Blue Raspberry + Strawberry Pineapple Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),587,250,0,0,0,0,0,62,15,60,0,200
+Energy Drinks,Lemonade Blue Raspberry + Strawberry Pineapple Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),713,330,0,0,0,0,0,81,20,79,0,270
+Energy Drinks,Lemonade Blue Raspberry + Strawberry Pineapple Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),966,490,0,0,0,0,0,119,25,116,0,400
+Energy Drinks,Lemonade Blue Raspberry + Strawberry Pineapple Energy,Small,item,caffeine is approximate (per Caribou),461,180,0,0,0,0,0,43,10,42,0,135
+Energy Drinks,Lemonade Blue Raspberry + Strawberry Pineapple Energy,Medium,item,caffeine is approximate (per Caribou),587,250,0,0,0,0,0,62,15,60,0,200
+Energy Drinks,Lemonade Blue Raspberry + Strawberry Pineapple Energy,Large,item,caffeine is approximate (per Caribou),713,330,0,0,0,0,0,81,20,79,0,270
+Energy Drinks,Lemonade Blue Raspberry + Strawberry Pineapple Energy,Extra Large,item,caffeine is approximate (per Caribou),966,490,0,0,0,0,0,119,25,116,0,400
+Energy Drinks,Blue Raspberry + Strawberry Pineapple with Sugar Free Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),447,70,0,0,0,0,0,21,65,15,0,135
+Energy Drinks,Blue Raspberry + Strawberry Pineapple with Sugar Free Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),566,90,0,0,0,0,0,29,95,19,0,200
+Energy Drinks,Blue Raspberry + Strawberry Pineapple with Sugar Free Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),685,110,0,0,0,0,0,37,125,24,0,270
+Energy Drinks,Blue Raspberry + Strawberry Pineapple with Sugar Free Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),923,160,0,0,0,0,0,53,180,34,0,400
+Energy Drinks,Blue Raspberry + Strawberry Pineapple with Sugar Free Energy,Small,item,caffeine is approximate (per Caribou),447,70,0,0,0,0,0,21,65,15,0,135
+Energy Drinks,Blue Raspberry + Strawberry Pineapple with Sugar Free Energy,Medium,item,caffeine is approximate (per Caribou),566,90,0,0,0,0,0,29,95,19,0,200
+Energy Drinks,Blue Raspberry + Strawberry Pineapple with Sugar Free Energy,Large,item,caffeine is approximate (per Caribou),685,110,0,0,0,0,0,37,125,24,0,270
+Energy Drinks,Blue Raspberry + Strawberry Pineapple with Sugar Free Energy,Extra Large,item,caffeine is approximate (per Caribou),923,160,0,0,0,0,0,53,180,34,0,400
+Energy Drinks,Original Blue Raspberry Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),459,150,0,0,0,0,0,36,75,36,0,135
+Energy Drinks,Original Blue Raspberry Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),584,220,0,0,0,0,0,52,110,51,0,200
+Energy Drinks,Original Blue Raspberry Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),709,280,0,0,0,0,0,68,150,66,0,270
+Energy Drinks,Original Blue Raspberry Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),958,410,0,0,0,0,0,100,220,97,0,400
+Energy Drinks,Original Blue Raspberry Energy,Small,item,caffeine is approximate (per Caribou),459,150,0,0,0,0,0,36,75,36,0,135
+Energy Drinks,Original Blue Raspberry Energy,Medium,item,caffeine is approximate (per Caribou),584,220,0,0,0,0,0,52,110,51,0,200
+Energy Drinks,Original Blue Raspberry Energy,Large,item,caffeine is approximate (per Caribou),709,280,0,0,0,0,0,68,150,66,0,270
+Energy Drinks,Original Blue Raspberry Energy,Extra Large,item,caffeine is approximate (per Caribou),958,410,0,0,0,0,0,100,220,97,0,400
+Energy Drinks,Lemonade Blue Raspberry Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),461,180,0,0,0,0,0,42,15,42,0,135
+Energy Drinks,Lemonade Blue Raspberry Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),587,260,0,0,0,0,0,62,15,60,0,200
+Energy Drinks,Lemonade Blue Raspberry Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),713,330,0,0,0,0,0,81,20,79,0,270
+Energy Drinks,Lemonade Blue Raspberry Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),966,490,0,0,0,0,0,120,30,116,0,400
+Energy Drinks,Lemonade Blue Raspberry Energy,Small,item,caffeine is approximate (per Caribou),461,180,0,0,0,0,0,43,15,42,0,135
+Energy Drinks,Lemonade Blue Raspberry Energy,Medium,item,caffeine is approximate (per Caribou),587,260,0,0,0,0,0,62,15,60,0,200
+Energy Drinks,Lemonade Blue Raspberry Energy,Large,item,caffeine is approximate (per Caribou),713,330,0,0,0,0,0,81,20,79,0,270
+Energy Drinks,Lemonade Blue Raspberry Energy,Extra Large,item,caffeine is approximate (per Caribou),966,490,0,0,0,0,0,120,30,116,0,400
+Energy Drinks,Blue Raspberry with Sugar Free Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),447,70,0,0,0,0,0,21,65,15,0,135
+Energy Drinks,Blue Raspberry with Sugar Free Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),566,70,0,0,0,0,0,29,95,20,0,200
+Energy Drinks,Blue Raspberry with Sugar Free Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),685,120,0,0,0,0,0,37,125,25,0,270
+Energy Drinks,Blue Raspberry with Sugar Free Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),923,160,0,0,0,0,0,53,190,34,0,400
+Energy Drinks,Blue Raspberry with Sugar Free Energy,Small,item,caffeine is approximate (per Caribou),447,70,0,0,0,0,0,21,65,15,0,135
+Energy Drinks,Blue Raspberry with Sugar Free Energy,Medium,item,caffeine is approximate (per Caribou),566,90,0,0,0,0,0,29,95,20,0,200
+Energy Drinks,Blue Raspberry with Sugar Free Energy,Large,item,caffeine is approximate (per Caribou),685,120,0,0,0,0,0,37,125,25,0,270
+Energy Drinks,Blue Raspberry with Sugar Free Energy,Extra Large,item,caffeine is approximate (per Caribou),923,160,0,0,0,0,0,53,190,34,0,400
+Energy Drinks,Original Strawberry Pineapple Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),459,150,0,0,0,0,0,36,75,35,0,135
+Energy Drinks,Original Strawberry Pineapple Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),584,210,0,0,0,0,0,52,110,50,0,200
+Energy Drinks,Original Strawberry Pineapple Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),709,280,0,0,0,0,0,67,140,66,0,270
+Energy Drinks,Original Strawberry Pineapple Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),958,410,0,0,0,0,0,99,210,96,0,400
+Energy Drinks,Original Strawberry Pineapple Energy,Small,item,caffeine is approximate (per Caribou),459,150,0,0,0,0,0,36,75,35,0,135
+Energy Drinks,Original Strawberry Pineapple Energy,Medium,item,caffeine is approximate (per Caribou),584,210,0,0,0,0,0,52,110,50,0,200
+Energy Drinks,Original Strawberry Pineapple Energy,Large,item,caffeine is approximate (per Caribou),709,280,0,0,0,0,0,67,140,66,0,270
+Energy Drinks,Original Strawberry Pineapple Energy,Extra Large,item,caffeine is approximate (per Caribou),958,410,0,0,0,0,0,99,210,96,0,400
+Energy Drinks,Lemonade Strawberry Pineapple Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),461,180,0,0,0,0,0,43,10,42,0,135
+Energy Drinks,Lemonade Strawberry Pineapple Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),587,250,0,0,0,0,0,62,15,60,0,200
+Energy Drinks,Lemonade Strawberry Pineapple Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),713,330,0,0,0,0,0,81,15,78,0,270
+Energy Drinks,Lemonade Strawberry Pineapple Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),966,490,0,0,0,0,0,119,25,115,0,400
+Energy Drinks,Lemonade Strawberry Pineapple Energy,Small,item,caffeine is approximate (per Caribou),461,180,0,0,0,0,0,43,10,42,0,135
+Energy Drinks,Lemonade Strawberry Pineapple Energy,Medium,item,caffeine is approximate (per Caribou),587,250,0,0,0,0,0,62,15,60,0,200
+Energy Drinks,Lemonade Strawberry Pineapple Energy,Large,item,caffeine is approximate (per Caribou),713,330,0,0,0,0,0,81,15,78,0,270
+Energy Drinks,Lemonade Strawberry Pineapple Energy,Extra Large,item,caffeine is approximate (per Caribou),966,490,0,0,0,0,0,119,25,115,0,400
+Energy Drinks,Strawberry Pineapple with Sugar Free Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),447,70,0,0,0,0,0,21,65,14,0,135
+Energy Drinks,Strawberry Pineapple with Sugar Free Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),566,90,0,0,0,0,0,29,90,19,0,200
+Energy Drinks,Strawberry Pineapple with Sugar Free Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),685,110,0,0,0,0,0,37,120,24,0,270
+Energy Drinks,Strawberry Pineapple with Sugar Free Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),923,160,0,0,0,0,0,52,180,34,0,400
+Energy Drinks,Strawberry Pineapple with Sugar Free Energy,Small,item,caffeine is approximate (per Caribou),447,70,0,0,0,0,0,21,65,14,0,135
+Energy Drinks,Strawberry Pineapple with Sugar Free Energy,Medium,item,caffeine is approximate (per Caribou),566,90,0,0,0,0,0,29,90,19,0,200
+Energy Drinks,Strawberry Pineapple with Sugar Free Energy,Large,item,caffeine is approximate (per Caribou),685,110,0,0,0,0,0,37,120,24,0,270
+Energy Drinks,Strawberry Pineapple with Sugar Free Energy,Extra Large,item,caffeine is approximate (per Caribou),923,160,0,0,0,0,0,52,180,34,0,400
+Energy Drinks,Original Peach Mango Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),460,170,0,0,0,0,0,40,70,39,0,135
+Energy Drinks,Original Peach Mango Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),585,240,0,0,0,0,0,57,105,56,0,200
+Energy Drinks,Original Peach Mango Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),710,310,0,0,0,0,0,74,135,72,0,270
+Energy Drinks,Original Peach Mango Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),960,450,0,0,0,0,0,108,200,105,0,400
+Energy Drinks,Original Peach Mango Energy,Small,item,caffeine is approximate (per Caribou),460,170,0,0,0,0,0,40,70,39,0,135
+Energy Drinks,Original Peach Mango Energy,Medium,item,caffeine is approximate (per Caribou),585,240,0,0,0,0,0,57,105,56,0,200
+Energy Drinks,Original Peach Mango Energy,Large,item,caffeine is approximate (per Caribou),710,310,0,0,0,0,0,74,135,72,0,270
+Energy Drinks,Original Peach Mango Energy,Extra Large,item,caffeine is approximate (per Caribou),960,450,0,0,0,0,0,108,200,105,0,400
+Energy Drinks,Lemonade Peach Mango Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),462,190,0,0,0,0,0,47,5,46,0,135
+Energy Drinks,Lemonade Peach Mango Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),588,280,0,0,0,0,0,67,10,65,0,200
+Energy Drinks,Lemonade Peach Mango Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),715,360,0,0,0,0,0,88,10,85,0,270
+Energy Drinks,Lemonade Peach Mango Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),967,530,0,0,0,0,0,128,15,125,0,400
+Energy Drinks,Lemonade Peach Mango Energy,Small,item,caffeine is approximate (per Caribou),462,190,0,0,0,0,0,47,5,46,0,135
+Energy Drinks,Lemonade Peach Mango Energy,Medium,item,caffeine is approximate (per Caribou),588,280,0,0,0,0,0,67,10,65,0,200
+Energy Drinks,Lemonade Peach Mango Energy,Large,item,caffeine is approximate (per Caribou),715,360,0,0,0,0,0,88,10,85,0,270
+Energy Drinks,Lemonade Peach Mango Energy,Extra Large,item,caffeine is approximate (per Caribou),967,530,0,0,0,0,0,128,15,125,0,400
+Energy Drinks,Peach Mango with Sugar Free Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),448,80,0,0,0,0,0,25,60,18,0,135
+Energy Drinks,Peach Mango with Sugar Free Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),567,110,0,0,0,0,0,34,85,25,0,200
+Energy Drinks,Peach Mango with Sugar Free Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),686,140,0,0,0,0,0,43,115,31,0,270
+Energy Drinks,Peach Mango with Sugar Free Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),925,200,0,0,0,0,0,62,170,43,0,400
+Energy Drinks,Peach Mango with Sugar Free Energy,Small,item,caffeine is approximate (per Caribou),448,80,0,0,0,0,0,25,60,18,0,135
+Energy Drinks,Peach Mango with Sugar Free Energy,Medium,item,caffeine is approximate (per Caribou),567,110,0,0,0,0,0,34,85,25,0,200
+Energy Drinks,Peach Mango with Sugar Free Energy,Large,item,caffeine is approximate (per Caribou),686,140,0,0,0,0,0,43,115,31,0,270
+Energy Drinks,Peach Mango with Sugar Free Energy,Extra Large,item,caffeine is approximate (per Caribou),925,200,0,0,0,0,0,62,170,43,0,400
+Energy Drinks,Original Lavender Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),461,160,0,0,0,0,0,40,70,39,0,135
+Energy Drinks,Original Lavender Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),587,230,0,0,0,0,0,56,105,56,0,200
+Energy Drinks,Original Lavender Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),712,300,0,0,0,0,0,74,140,72,0,270
+Energy Drinks,Original Lavender Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),963,440,0,0,0,0,0,107,210,105,0,400
+Energy Drinks,Original Lavender Energy,Small,item,caffeine is approximate (per Caribou),461,160,0,0,0,0,0,40,70,39,0,135
+Energy Drinks,Original Lavender Energy,Medium,item,caffeine is approximate (per Caribou),587,230,0,0,0,0,0,56,105,56,0,200
+Energy Drinks,Original Lavender Energy,Large,item,caffeine is approximate (per Caribou),712,300,0,0,0,0,0,74,140,72,0,270
+Energy Drinks,Original Lavender Energy,Extra Large,item,caffeine is approximate (per Caribou),963,440,0,0,0,0,0,107,210,105,0,400
+Energy Drinks,Lemonade Lavender Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),464,190,0,0,0,0,0,46,10,45,0,135
+Energy Drinks,Lemonade Lavender Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),590,190,0,0,0,0,0,67,10,65,0,200
+Energy Drinks,Lemonade Lavender Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),717,360,0,0,0,0,0,87,10,85,0,270
+Energy Drinks,Lemonade Lavender Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),971,520,0,0,0,0,0,127,15,124,0,400
+Energy Drinks,Lemonade Lavender Energy,Small,item,caffeine is approximate (per Caribou),464,190,0,0,0,0,0,46,10,45,0,135
+Energy Drinks,Lemonade Lavender Energy,Medium,item,caffeine is approximate (per Caribou),590,190,0,0,0,0,0,67,10,65,0,200
+Energy Drinks,Lemonade Lavender Energy,Large,item,caffeine is approximate (per Caribou),717,360,0,0,0,0,0,87,10,85,0,270
+Energy Drinks,Lemonade Lavender Energy,Extra Large,item,caffeine is approximate (per Caribou),971,520,0,0,0,0,0,127,15,124,0,400
+Energy Drinks,Lavender Energy with SF Energy and Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),449,80,0,0,0,0,0,24,60,18,0,135
+Energy Drinks,Lavender Energy with SF Energy and Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),569,110,0,0,0,0,0,34,90,24,0,200
+Energy Drinks,Lavender Energy with SF Energy and Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),689,140,0,0,0,0,0,43,15,30,0,270
+Energy Drinks,Lavender Energy with SF Energy and Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),928,200,0,0,0,0,0,61,170,43,0,400
+Energy Drinks,Lavender Energy with SF Energy,Small,item,caffeine is approximate (per Caribou),449,80,0,0,0,0,0,24,60,18,0,135
+Energy Drinks,Lavender Energy with SF Energy,Medium,item,caffeine is approximate (per Caribou),569,110,0,0,0,0,0,34,90,24,0,200
+Energy Drinks,Lavender Energy with SF Energy,Large,item,caffeine is approximate (per Caribou),689,140,0,0,0,0,0,43,15,30,0,270
+Energy Drinks,Lavender Energy with SF Energy,Extra Large,item,caffeine is approximate (per Caribou),928,200,0,0,0,0,0,61,170,43,0,400
+Energy Drinks,Original Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),454,90,0,0,0,0,0,27,125,21,0,135
+Energy Drinks,Original Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),577,140,0,0,0,0,0,39,180,31,0,200
+Energy Drinks,Original Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),700,190,0,0,0,0,0,51,230,42,0,270
+Energy Drinks,Original Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),946,280,0,0,0,0,0,76,340,0,0,400
+Energy Drinks,Original Passionfruit Yuzu Energy Drink,Small,item,caffeine is approximate (per Caribou),454,90,0,0,0,0,0,27,125,21,0,135
+Energy Drinks,Original Passionfruit Yuzu Energy Drink,Medium,item,caffeine is approximate (per Caribou),577,140,0,0,0,0,0,39,180,31,0,200
+Energy Drinks,Original Passionfruit Yuzu Energy Drink,Large,item,caffeine is approximate (per Caribou),700,190,0,0,0,0,0,51,230,42,0,270
+Energy Drinks,Original Passionfruit Yuzu Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),946,280,0,0,0,0,0,76,340,0,0,400
+Energy Drinks,Lemonade Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),456,120,0,0,0,0,0,33,65,27,0,135
+Energy Drinks,Lemonade Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),580,180,0,0,0,0,0,49,85,41,0,200
+Energy Drinks,Lemonade Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),704,240,0,0,0,0,0,65,105,55,0,270
+Energy Drinks,Lemonade Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),953,360,0,0,0,0,0,96,150,82,1,400
+Energy Drinks,Lemonade Passionfruit Yuzu Energy Drink,Small,item,caffeine is approximate (per Caribou),456,120,0,0,0,0,0,33,65,27,0,135
+Energy Drinks,Lemonade Passionfruit Yuzu Energy Drink,Medium,item,caffeine is approximate (per Caribou),580,180,0,0,0,0,0,49,85,41,0,200
+Energy Drinks,Lemonade Passionfruit Yuzu Energy Drink,Large,item,caffeine is approximate (per Caribou),704,240,0,0,0,0,0,65,105,55,0,270
+Energy Drinks,Lemonade Passionfruit Yuzu Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),953,360,0,0,0,0,0,96,150,82,1,400
+Energy Drinks,Sugar-Free Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),442,10,0,0,0,0,0,11,230,0,0,135
+Energy Drinks,Sugar-Free Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),559,15,0,0,0,0,0,16,160,0,0,200
+Energy Drinks,Sugar-Free Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),676,20,0,0,0,0,0,21,210,0,0,270
+Energy Drinks,Sugar-Free Passionfruit Yuzu Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),911,30,0,0,0,0,0,30,310,0,0,400
+Energy Drinks,Sugar-Free Passionfruit Yuzu Energy Drink,Small,item,caffeine is approximate (per Caribou),442,10,0,0,0,0,0,11,230,0,0,135
+Energy Drinks,Sugar-Free Passionfruit Yuzu Energy Drink,Medium,item,caffeine is approximate (per Caribou),559,15,0,0,0,0,0,16,160,0,0,200
+Energy Drinks,Sugar-Free Passionfruit Yuzu Energy Drink,Large,item,caffeine is approximate (per Caribou),676,20,0,0,0,0,0,21,210,0,0,270
+Energy Drinks,Sugar-Free Passionfruit Yuzu Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),911,30,0,0,0,0,0,30,310,0,0,400
+Energy Drinks,Original Salted Watermelon Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),454,90,0,0,0,0,0,27,240,0,0,135
+Energy Drinks,Original Salted Watermelon Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),577,140,0,0,0,0,0,39,330,32,0,200
+Energy Drinks,Original Salted Watermelon Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),700,190,0,0,0,0,0,52,420,42,0,270
+Energy Drinks,Original Salted Watermelon Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),946,280,0,0,0,0,0,77,600,63,0,400
+Energy Drinks,Original Salted Watermelon Energy Drink,Small,item,caffeine is approximate (per Caribou),454,90,0,0,0,0,0,27,240,0,0,135
+Energy Drinks,Original Salted Watermelon Energy Drink,Medium,item,caffeine is approximate (per Caribou),577,140,0,0,0,0,0,39,330,32,0,200
+Energy Drinks,Original Salted Watermelon Energy Drink,Large,item,caffeine is approximate (per Caribou),700,190,0,0,0,0,0,52,420,42,0,270
+Energy Drinks,Original Salted Watermelon Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),946,280,0,0,0,0,0,77,600,63,0,400
+Energy Drinks,Lemonade Salted Watermelon Energy with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),456,120,0,0,0,0,0,33,180,27,0,135
+Energy Drinks,Lemonade Salted Watermelon Energy with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),580,180,0,0,0,0,0,49,230,41,0,200
+Energy Drinks,Lemonade Salted Watermelon Energy with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),704,240,0,0,0,0,0,65,290,55,0,270
+Energy Drinks,Lemonade Salted Watermelon Energy with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),953,360,0,0,0,0,0,97,410,82,1,400
+Energy Drinks,Lemonade Salted Watermelon Energy,Small,item,caffeine is approximate (per Caribou),456,120,0,0,0,0,0,33,180,27,0,135
+Energy Drinks,Lemonade Salted Watermelon Energy,Medium,item,caffeine is approximate (per Caribou),580,180,0,0,0,0,0,49,230,41,0,200
+Energy Drinks,Lemonade Salted Watermelon Energy,Large,item,caffeine is approximate (per Caribou),704,240,0,0,0,0,0,65,290,55,0,270
+Energy Drinks,Lemonade Salted Watermelon Energy,Extra Large,item,caffeine is approximate (per Caribou),953,360,0,0,0,0,0,97,410,82,1,400
+Energy Drinks,Sugar-Free Salted Watermelon Energy Drink with Coconutmilk Cold Foam,Small,item,caffeine is approximate (per Caribou),442,10,0,0,0,0,0,11,230,0,0,135
+Energy Drinks,Sugar-Free Salted Watermelon Energy Drink with Coconutmilk Cold Foam,Medium,item,caffeine is approximate (per Caribou),559,15,0,0,0,0,0,16,310,0,0,200
+Energy Drinks,Sugar-Free Salted Watermelon Energy Drink with Coconutmilk Cold Foam,Large,item,caffeine is approximate (per Caribou),676,20,0,0,0,0,0,21,400,0,0,270
+Energy Drinks,Sugar-Free Salted Watermelon Energy Drink with Coconutmilk Cold Foam,Extra Large,item,caffeine is approximate (per Caribou),911,30,0,0,0,0,0,30,560,0,0,400
+Energy Drinks,Sugar-Free Salted Watermelon Energy Drink,Small,item,caffeine is approximate (per Caribou),442,10,0,0,0,0,0,11,230,0,0,135
+Energy Drinks,Sugar-Free Salted Watermelon Energy Drink,Medium,item,caffeine is approximate (per Caribou),559,15,0,0,0,0,0,16,310,0,0,200
+Energy Drinks,Sugar-Free Salted Watermelon Energy Drink,Large,item,caffeine is approximate (per Caribou),676,20,0,0,0,0,0,21,400,0,0,270
+Energy Drinks,Sugar-Free Salted Watermelon Energy Drink,Extra Large,item,caffeine is approximate (per Caribou),911,30,0,0,0,0,0,30,560,0,0,400
+Everyday Value Menu,Bacon Breakfast Sandwich,1 serving,item,,118,260,12,5,0,135,13,25,590,2,1,0

@@ -1,0 +1,23 @@
+{
+ "chain": "Caribou Coffee",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://order.cariboucoffee.com/",
+   "what": "Caribou Coffee's official ordering site (linked as Menu from cariboucoffee.com). Every item page has a 'View Nutrition & Allergens' panel with serving size in grams, calories, total fat, saturated fat, trans fat, cholesterol, protein, total carbohydrates, sodium, sugars, fiber and caffeine; the page holds these values for every size (Small, Medium, Large, Extra Large) and every preparation (hot, iced, blended, nitro).",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every item in 18 menu categories was opened on the ordering site (national menu 'catalog-lodge') and the nutrition it holds for each size and preparation was copied (171 item pages plus the 72 finished drinks behind the 12 build-your-own energy drinks). Whole beans, merchandise and the Featured list (repeats) were skipped; 'For the Group' carafes show no nutrition and are left out. Repeats across categories with the same values are kept once. Serving size is the drink or food weight in grams. One value is left empty: the site lists 1010 g sugar for an Extra Large Ho Ho Mint Mocha Espresso Shaker, which can't be right. Some values are printed oddly on the site and kept as shown (for example the Medium Lemonade Lavender Energy lists 190 calories, same as the Small). Caribou says values are for standard recipes and caffeine is approximate.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sizes",
+  "component_sections": [],
+  "note": "Drinks come in Small, Medium, Large and Extra Large, and in hot, iced, blended or nitro versions, each listed as its own row. The site doesn't publish per-pump, per-shot or per-milk values, so a changed drink can only be logged as the listed drink. Energy drinks are built from a flavor, a base (original, lemonade or sugar-free) and optional coconutmilk cold foam; every finished combination is listed."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official cup or receipt code glossary found."
+ },
+ "default_kind": "item"
+}

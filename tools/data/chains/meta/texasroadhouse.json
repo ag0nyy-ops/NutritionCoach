@@ -1,0 +1,30 @@
+{
+ "chain": "Texas Roadhouse",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://www.nutritionix.com/texas-roadhouse/menu/premium",
+   "what": "Texas Roadhouse's Interactive Nutrition Menu (last updated 12/17/2026), run by Nutritionix and reached from the 'Nutrition & Allergens' link in the texasroadhouse.com footer (nutritionix.com/texas-roadhouse/portal). Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the menu table was copied and checksummed. Entrées and appetizers are shown without sides, sauces or toppings, as the menu states; those are their own rows. Sauce, dressing and smother values change with the dish (2 oz vs 3 oz, steaks under vs over 11 oz), so each portion is kept under its context. 'In selected stores only' is moved to the note. Serving weights are not published.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "sauces, dressings and toppings by dish",
+   "Smother Options (by steak size, chicken, pork chop)",
+   "Legendary Sides & Extras and their toppings",
+   "Combo Appetizer picks",
+   "Sidekicks",
+   "Kickers"
+  ],
+  "note": "A Texas Roadhouse dinner is the entrée plus side choices, an optional smother and sauces, each logged as its own row. The Combo Appetizer is 3 picks plus a sauce."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

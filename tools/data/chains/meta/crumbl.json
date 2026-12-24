@@ -1,0 +1,28 @@
+{
+ "chain": "Crumbl",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://crumblcookies.com/flavors",
+   "what": "Crumbl's official flavor list. Each flavor has a profile page at crumblcookies.com/profiles/<flavor> whose product data lists calories, fat, saturated fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein for the whole dessert.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://crumblcookies.com/stores/mn/minneapolis-area/mnardenhills",
+   "what": "Arden Hills, MN store page with that week's menu and calories per serving and in total for each dessert on it.",
+   "used_for": "this week's flavors, and checking that one dessert is one serving"
+  }
+ ],
+ "extraction_note": "Crumbl rotates its menu every week, so this is the 50 flavors on its flavor page plus that week's menu at one Minnesota store (56 flavors), not every flavor it has ever sold. Nutrition is per whole dessert as published in each profile page's product data; the store menu lists calories per serving equal to the whole dessert for this week's flavors. Trans fat and serving weight are not published. A few cakes and pies have no fiber value. Mini desserts and drinks (sodas) are not included because no nutrition is published for them.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [],
+  "note": "Desserts are sold whole (single, 4-pack, 6-pack, 12-pack); log one row per dessert."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No customization."
+ },
+ "default_kind": "item"
+}

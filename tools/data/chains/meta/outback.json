@@ -1,0 +1,31 @@
+{
+ "chain": "Outback Steakhouse",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://edge.sitecorecloud.io/osirestaurantpartners-piq24hos/media/Project/BBI/outback/files/obs-full-nutrition-information.pdf",
+   "what": "Outback's full nutrition information PDF ('Created: September 2026', 19 pages), the 'Download our nutrition information' link on outback.com/nutrition. Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein per serving.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer and checksummed. The PDF covers the dine-in menu, lunch, the kids (Joey) menu, Aussie 3 Course, take home meals, catering (buffet pans and individual meals), an airport menu (marked '(airport)'), the Amalie Arena stand (marked '(Amalie Arena)') and drinks. Items marked Regional are only at some restaurants (note 'regional'). Values are kept as printed, including '<1'; '--' is left blank. A few printed values look like typos in the source (Green Beans sodium 9330 mg on the airport menu, Cherry Berry Shine 118 g sugar on 46 g carbs, 'Rita sodium near 2000-5800 mg); they are kept as published. One beer row has no name in the PDF and was left out. Three dishes listed twice with different values are kept as '(second listing)'. Serving weights are not published.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "Plus It Up toppings and sauces",
+   "Steakhouse Potatoes and Sides",
+   "side and entrée salad dressings",
+   "Add-on proteins",
+   "take home bowl parts",
+   "kids meal sides",
+   "breakfast sides (airport)"
+  ],
+  "note": "A steak dinner is the steak plus two side choices and any Plus It Up topping, each logged as its own row. Big Bowl salads are listed without protein or dressing; add both."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

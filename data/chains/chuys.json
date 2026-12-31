@@ -1,0 +1,1789 @@
+{
+ "chain": "Chuy's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://media.chuys.com/images/site/pages/faqs/chy-faqs-nutritional-chart-071325.pdf",
+   "what": "Chuy's nutritional chart, 'Updated for 12.29 Menu' (3 pages), linked as 'Nutritional Information' from https://www.chuys.com/faqs.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every line was read from the PDF's text layer with its position and checksummed. Where a category label and the first item name ran together in the text layer they were split by hand (for example 'AppetizerQsueso' = Appetizers / Queso). 'Torilla Soup' is printed that way and is spelled 'Tortilla Soup' here. The chart says what each dish leaves out: salads are without dressing, burritos without rice and sauce, tacos and house specialties without rice and beans, enchiladas without rice, beans and sauce, kids' plates without their side; those notes are on the rows, and the dressings, sauces, sides and kids' sides are listed so they can be added. Relleno & Enchilada Combo is built from any two of its listed pieces. Chips and salsa are not in the chart.",
+ "ordering_model": {
+  "type": "plate_with_sides",
+  "component_sections": [
+   "Salad Dressings (4 oz)",
+   "Sauces (4 oz)",
+   "Kids Sides",
+   "Relleno & Enchilada Combo pieces"
+  ],
+  "note": "Add rice, beans or sides from the Sides rows where a dish's note says they are not included."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Appetizers",
+   "name": "Queso",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 22,
+    "trans_fat_g": 2,
+    "chol_mg": 105,
+    "sodium_mg": 1940,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Queso Compuesto",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 410,
+    "fat_g": 46,
+    "sat_fat_g": 24,
+    "trans_fat_g": 2,
+    "chol_mg": 125,
+    "sodium_mg": 2440,
+    "carb_g": 18,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Cheese Quesadilla",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 1260,
+    "cal_from_fat": 760,
+    "fat_g": 84,
+    "sat_fat_g": 47,
+    "trans_fat_g": 3,
+    "chol_mg": 230,
+    "sodium_mg": 2320,
+    "carb_g": 74,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Quesadilla",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 650,
+    "fat_g": 73,
+    "sat_fat_g": 37,
+    "trans_fat_g": 2,
+    "chol_mg": 250,
+    "sodium_mg": 2130,
+    "carb_g": 74,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 71
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Steak Quesadilla",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 1340,
+    "cal_from_fat": 770,
+    "fat_g": 86,
+    "sat_fat_g": 42,
+    "trans_fat_g": 3,
+    "chol_mg": 255,
+    "sodium_mg": 2190,
+    "carb_g": 74,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 67
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Fajita Panchos",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 1780,
+    "cal_from_fat": 900,
+    "fat_g": 100,
+    "sat_fat_g": 33,
+    "trans_fat_g": 2,
+    "chol_mg": 235,
+    "sodium_mg": 3610,
+    "carb_g": 140,
+    "fiber_g": 26,
+    "sugar_g": 11,
+    "protein_g": 84
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Fajita Beef Panchos",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 1880,
+    "cal_from_fat": 1010,
+    "fat_g": 113,
+    "sat_fat_g": 38,
+    "trans_fat_g": 3,
+    "chol_mg": 235,
+    "sodium_mg": 3670,
+    "carb_g": 140,
+    "fiber_g": 26,
+    "sugar_g": 12,
+    "protein_g": 81
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Ground Beef Panchos",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 1780,
+    "cal_from_fat": 950,
+    "fat_g": 106,
+    "sat_fat_g": 36,
+    "trans_fat_g": 3,
+    "chol_mg": 200,
+    "sodium_mg": 4140,
+    "carb_g": 142,
+    "fiber_g": 26,
+    "sugar_g": 13,
+    "protein_g": 68
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Bean & Cheese Panchos",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 1590,
+    "cal_from_fat": 840,
+    "fat_g": 94,
+    "sat_fat_g": 32,
+    "trans_fat_g": 2,
+    "chol_mg": 145,
+    "sodium_mg": 3430,
+    "carb_g": 139,
+    "fiber_g": 26,
+    "sugar_g": 11,
+    "protein_g": 51
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "App Plate",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 2020,
+    "cal_from_fat": 1070,
+    "fat_g": 119,
+    "sat_fat_g": 52,
+    "trans_fat_g": 3,
+    "chol_mg": 335,
+    "sodium_mg": 4700,
+    "carb_g": 141,
+    "fiber_g": 19,
+    "sugar_g": 13,
+    "protein_g": 98
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Guacamole",
+   "kind": "item",
+   "serving": "1 appetizer",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 590,
+    "carb_g": 10,
+    "fiber_g": 7,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Taco Salad",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 580,
+    "carb_g": 30,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 18
+   },
+   "note": "salad dressing not included; add a dressing row"
+  },
+  {
+   "section": "Salads",
+   "name": "Mexi-Cobb Salad",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 820,
+    "cal_from_fat": 480,
+    "fat_g": 53,
+    "sat_fat_g": 25,
+    "trans_fat_g": 2,
+    "chol_mg": 230,
+    "sodium_mg": 1000,
+    "carb_g": 26,
+    "fiber_g": 10,
+    "sugar_g": 9,
+    "protein_g": 64
+   },
+   "note": "salad dressing not included; add a dressing row"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Creamy Jalapeno",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1340,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 2
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 440,
+    "fat_g": 48,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 820,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 3
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Cilantro Vinaigrette",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Soups",
+   "name": "Tortilla Soup Cup",
+   "kind": "item",
+   "serving": "1 cup",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 800,
+    "carb_g": 18,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Soups",
+   "name": "Tortilla Soup Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1600,
+    "carb_g": 36,
+    "fiber_g": 8,
+    "sugar_g": 6,
+    "protein_g": 42
+   }
+  },
+  {
+   "section": "Fajitas",
+   "name": "Combo Fajitas for 1",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 480,
+    "fat_g": 54,
+    "sat_fat_g": 24,
+    "trans_fat_g": 2,
+    "chol_mg": 230,
+    "sodium_mg": 1830,
+    "carb_g": 74,
+    "fiber_g": 9,
+    "sugar_g": 13,
+    "protein_g": 72
+   }
+  },
+  {
+   "section": "Fajitas",
+   "name": "Combo Fajitas for 2",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 2020,
+    "cal_from_fat": 910,
+    "fat_g": 102,
+    "sat_fat_g": 45,
+    "trans_fat_g": 3,
+    "chol_mg": 435,
+    "sodium_mg": 3640,
+    "carb_g": 136,
+    "fiber_g": 16,
+    "sugar_g": 21,
+    "protein_g": 142
+   }
+  },
+  {
+   "section": "Fajitas",
+   "name": "Chicken Fajitas for 1",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 990,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1,
+    "chol_mg": 225,
+    "sodium_mg": 1790,
+    "carb_g": 73,
+    "fiber_g": 9,
+    "sugar_g": 13,
+    "protein_g": 75
+   }
+  },
+  {
+   "section": "Fajitas",
+   "name": "Chicken Fajitas for 2",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 1880,
+    "cal_from_fat": 740,
+    "fat_g": 82,
+    "sat_fat_g": 38,
+    "trans_fat_g": 2,
+    "chol_mg": 430,
+    "sodium_mg": 3550,
+    "carb_g": 136,
+    "fiber_g": 16,
+    "sugar_g": 21,
+    "protein_g": 147
+   }
+  },
+  {
+   "section": "Fajitas",
+   "name": "Beef Fajitas for 1",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 1130,
+    "cal_from_fat": 570,
+    "fat_g": 64,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2,
+    "chol_mg": 230,
+    "sodium_mg": 1870,
+    "carb_g": 74,
+    "fiber_g": 10,
+    "sugar_g": 13,
+    "protein_g": 69
+   }
+  },
+  {
+   "section": "Fajitas",
+   "name": "Beef Fajitas for 2",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 2160,
+    "cal_from_fat": 1090,
+    "fat_g": 121,
+    "sat_fat_g": 52,
+    "trans_fat_g": 5,
+    "chol_mg": 445,
+    "sodium_mg": 3720,
+    "carb_g": 137,
+    "fiber_g": 17,
+    "sugar_g": 21,
+    "protein_g": 136
+   }
+  },
+  {
+   "section": "Burritos",
+   "name": "Bean & Cheese Burrito",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 430,
+    "fat_g": 48,
+    "sat_fat_g": 20,
+    "trans_fat_g": 2,
+    "chol_mg": 90,
+    "sodium_mg": 1720,
+    "carb_g": 79,
+    "fiber_g": 12,
+    "sugar_g": 4,
+    "protein_g": 36
+   },
+   "note": "rice and sauce not included"
+  },
+  {
+   "section": "Burritos",
+   "name": "Ground Beef Burrito",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 75,
+    "sodium_mg": 2070,
+    "carb_g": 81,
+    "fiber_g": 13,
+    "sugar_g": 5,
+    "protein_g": 40
+   },
+   "note": "rice and sauce not included"
+  },
+  {
+   "section": "Burritos",
+   "name": "Roasted Chicken Burrito",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1430,
+    "carb_g": 78,
+    "fiber_g": 12,
+    "sugar_g": 3,
+    "protein_g": 55
+   },
+   "note": "rice and sauce not included"
+  },
+  {
+   "section": "Burritos",
+   "name": "Fajita Chicken Burrito",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 920,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 125,
+    "sodium_mg": 1620,
+    "carb_g": 78,
+    "fiber_g": 12,
+    "sugar_g": 4,
+    "protein_g": 59
+   },
+   "note": "rice and sauce not included"
+  },
+  {
+   "section": "Burritos",
+   "name": "Fajita Beef Burrito",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 1020,
+    "cal_from_fat": 480,
+    "fat_g": 54,
+    "sat_fat_g": 17,
+    "trans_fat_g": 2,
+    "chol_mg": 130,
+    "sodium_mg": 1680,
+    "carb_g": 79,
+    "fiber_g": 12,
+    "sugar_g": 4,
+    "protein_g": 55
+   },
+   "note": "rice and sauce not included"
+  },
+  {
+   "section": "Bowl",
+   "name": "Tex-Mex Bowl",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 2900,
+    "carb_g": 100,
+    "fiber_g": 12,
+    "sugar_g": 13,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Tacos",
+   "name": "Guacamole Soft Tacos",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1410,
+    "carb_g": 48,
+    "fiber_g": 11,
+    "sugar_g": 4,
+    "protein_g": 15
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "Tacos",
+   "name": "Chicken Soft Tacos",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 125,
+    "sodium_mg": 980,
+    "carb_g": 38,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 46
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "Tacos",
+   "name": "Seasoned Ground Beef Soft Tacos",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 80,
+    "sodium_mg": 1350,
+    "carb_g": 40,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 27
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "Tacos",
+   "name": "Fajita Beef Soft Tacos",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 14,
+    "trans_fat_g": 2,
+    "chol_mg": 130,
+    "sodium_mg": 1030,
+    "carb_g": 39,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 42
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "Tacos",
+   "name": "Crispy Beef Tacos",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 460,
+    "fat_g": 51,
+    "sat_fat_g": 24,
+    "trans_fat_g": 2,
+    "chol_mg": 175,
+    "sodium_mg": 1430,
+    "carb_g": 33,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 43
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "Tacos",
+   "name": "Steak Tacos Al Carbon",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 14,
+    "trans_fat_g": 2,
+    "chol_mg": 130,
+    "sodium_mg": 1040,
+    "carb_g": 43,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 43
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "Tacos",
+   "name": "Chicken Tacos Al Carbon",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 125,
+    "sodium_mg": 980,
+    "carb_g": 43,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 47
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "Tacos",
+   "name": "Combo Tacos Al Carbon",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 125,
+    "sodium_mg": 1010,
+    "carb_g": 43,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 45
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "Tacos",
+   "name": "Baja Shrimp Tacos",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 2270,
+    "carb_g": 53,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 24
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "House Specialties",
+   "name": "King Memorial Combo",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 1210,
+    "cal_from_fat": 590,
+    "fat_g": 66,
+    "sat_fat_g": 30,
+    "trans_fat_g": 3,
+    "chol_mg": 215,
+    "sodium_mg": 2890,
+    "carb_g": 96,
+    "fiber_g": 13,
+    "sugar_g": 14,
+    "protein_g": 59
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Comida Deluxe",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 1190,
+    "cal_from_fat": 620,
+    "fat_g": 68,
+    "sat_fat_g": 29,
+    "trans_fat_g": 2,
+    "chol_mg": 200,
+    "sodium_mg": 2520,
+    "carb_g": 92,
+    "fiber_g": 13,
+    "sugar_g": 8,
+    "protein_g": 56
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Green Chile Fried Chicken",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 430,
+    "fat_g": 48,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 1040,
+    "carb_g": 47,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 45
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Chuychanga",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": 510,
+    "fat_g": 57,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1,
+    "chol_mg": 150,
+    "sodium_mg": 1380,
+    "carb_g": 46,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 43
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Chicken Flautas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 700,
+    "carb_g": 46,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 42
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Taco & Enchilada Combo",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 260,
+    "fat_g": 28,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 95,
+    "sodium_mg": 1090,
+    "carb_g": 33,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 25
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Steak Burrito",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 420,
+    "fat_g": 47,
+    "sat_fat_g": 20,
+    "trans_fat_g": 2,
+    "chol_mg": 195,
+    "sodium_mg": 2150,
+    "carb_g": 47,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 60
+   },
+   "note": "rice and beans not included"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Chicken Relleno",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 420,
+    "fat_g": 47,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 1050,
+    "carb_g": 46,
+    "fiber_g": 7,
+    "sugar_g": 9,
+    "protein_g": 34
+   },
+   "used_in": "Relleno & Enchilada Combo: choose any two (rice and beans not included)"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Cheese Relleno",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": 540,
+    "fat_g": 59,
+    "sat_fat_g": 24,
+    "trans_fat_g": 2,
+    "chol_mg": 120,
+    "sodium_mg": 1430,
+    "carb_g": 47,
+    "fiber_g": 7,
+    "sugar_g": 9,
+    "protein_g": 28
+   },
+   "used_in": "Relleno & Enchilada Combo: choose any two (rice and beans not included)"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Roasted Chicken Enchilada",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 55,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 130,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 17
+   },
+   "used_in": "Relleno & Enchilada Combo: choose any two (rice and beans not included)"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Cheese Enchilada",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 265,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 375,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 14
+   },
+   "used_in": "Relleno & Enchilada Combo: choose any two (rice and beans not included)"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Seasoned Ground Beef Enchilada",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 85,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 1,
+    "chol_mg": 40,
+    "sodium_mg": 380,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 11
+   },
+   "used_in": "Relleno & Enchilada Combo: choose any two (rice and beans not included)"
+  },
+  {
+   "section": "House Specialties",
+   "name": "Veggie Enchilada",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 18,
+    "sodium_mg": 485,
+    "carb_g": 22,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 7
+   },
+   "used_in": "Relleno & Enchilada Combo: choose any two (rice and beans not included)"
+  },
+  {
+   "section": "Enchiladas",
+   "name": "Tex-Mex Enchiladas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 360,
+    "fat_g": 40,
+    "sat_fat_g": 23,
+    "trans_fat_g": 2,
+    "chol_mg": 150,
+    "sodium_mg": 1350,
+    "carb_g": 37,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 32
+   },
+   "note": "rice, beans and sauce not included"
+  },
+  {
+   "section": "Enchiladas",
+   "name": "Chicka-Chicka Boom-Boom Enchiladas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 260,
+    "fat_g": 28,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 150,
+    "sodium_mg": 1130,
+    "carb_g": 26,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 43
+   },
+   "note": "rice, beans and sauce not included"
+  },
+  {
+   "section": "Enchiladas",
+   "name": "Veggie Enchiladas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 1,
+    "chol_mg": 35,
+    "sodium_mg": 970,
+    "carb_g": 43,
+    "fiber_g": 7,
+    "sugar_g": 10,
+    "protein_g": 13
+   },
+   "note": "rice, beans and sauce not included"
+  },
+  {
+   "section": "Enchiladas",
+   "name": "Deluxe Chicken Enchiladas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 125,
+    "sodium_mg": 820,
+    "carb_g": 32,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 35
+   },
+   "note": "rice, beans and sauce not included"
+  },
+  {
+   "section": "Enchiladas",
+   "name": "Custom Beef Enchiladas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 80,
+    "sodium_mg": 760,
+    "carb_g": 25,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 22
+   },
+   "note": "rice, beans and sauce not included"
+  },
+  {
+   "section": "Enchiladas",
+   "name": "Custom Cheese Enchiladas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 320,
+    "fat_g": 35,
+    "sat_fat_g": 22,
+    "trans_fat_g": 2,
+    "chol_mg": 140,
+    "sodium_mg": 750,
+    "carb_g": 24,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "note": "rice, beans and sauce not included"
+  },
+  {
+   "section": "Enchiladas",
+   "name": "Custom Roasted Chicken Enchiladas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 260,
+    "carb_g": 23,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 33
+   },
+   "note": "rice, beans and sauce not included"
+  },
+  {
+   "section": "Enchiladas",
+   "name": "Custom Creamy Green Chile Chicken Enchiladas",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": 420,
+    "fat_g": 47,
+    "sat_fat_g": 26,
+    "trans_fat_g": 2,
+    "chol_mg": 205,
+    "sodium_mg": 1630,
+    "carb_g": 37,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 40
+   },
+   "note": "rice, beans and sauce not included"
+  },
+  {
+   "section": "Desserts",
+   "name": "Tres Leches",
+   "kind": "item",
+   "serving": "1 plated dessert",
+   "nutrients": {
+    "cal": 1290,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 39,
+    "trans_fat_g": 2,
+    "chol_mg": 350,
+    "sodium_mg": 520,
+    "carb_g": 153,
+    "fiber_g": 1,
+    "sugar_g": 127,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Churro Bites",
+   "kind": "item",
+   "serving": "1 plated dessert",
+   "nutrients": {
+    "cal": 1200,
+    "cal_from_fat": 490,
+    "fat_g": 54,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1130,
+    "carb_g": 170,
+    "fiber_g": 4,
+    "sugar_g": 85,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Burger",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1,
+    "chol_mg": 90,
+    "sodium_mg": 900,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 28
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Chicken Fingers",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 720,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 31
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Enchilada",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 160,
+    "fat_g": 17,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 560,
+    "carb_g": 16,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 13
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Burrito",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 45,
+    "sodium_mg": 1840,
+    "carb_g": 80,
+    "fiber_g": 12,
+    "sugar_g": 6,
+    "protein_g": 27
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Cheese Quesadilla",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 21,
+    "trans_fat_g": 2,
+    "chol_mg": 85,
+    "sodium_mg": 1770,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 21
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Chicken Quesadilla",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 360,
+    "fat_g": 40,
+    "sat_fat_g": 22,
+    "trans_fat_g": 2,
+    "chol_mg": 130,
+    "sodium_mg": 1870,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 38
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Soft Tacos",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 160,
+    "sodium_mg": 1010,
+    "carb_g": 32,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 51
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Crispy Tacos",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 16,
+    "trans_fat_g": 2,
+    "chol_mg": 115,
+    "sodium_mg": 950,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 28
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Mac & Cheese",
+   "kind": "item",
+   "serving": "1 entrée",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 170,
+    "fat_g": 18,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1,
+    "chol_mg": 55,
+    "sodium_mg": 780,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 17
+   },
+   "note": "kids side not included; add a kids side row"
+  },
+  {
+   "section": "Kids Sides",
+   "name": "Mac & Cheese",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 390,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "used_in": "kids side"
+  },
+  {
+   "section": "Kids Sides",
+   "name": "French Fries",
+   "kind": "component",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 37,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "kids side"
+  },
+  {
+   "section": "Kids Sides",
+   "name": "Mexican Rice & Beans",
+   "kind": "component",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 60,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 630,
+    "carb_g": 35,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "used_in": "kids side"
+  },
+  {
+   "section": "Sides",
+   "name": "Mexican Rice",
+   "kind": "item",
+   "serving": "5 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 680,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Green Chile Rice",
+   "kind": "item",
+   "serving": "5 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 21,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Refried Beans",
+   "kind": "item",
+   "serving": "5 oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 750,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sauces",
+   "name": "Queso",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 970,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 10
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Boom-Boom",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 860,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 10
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Creamy Green Chile",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 620,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Ranchero",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 470,
+    "carb_g": 9,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 1
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Hatch Green Chile",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Tex Mex",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 40,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 600,
+    "carb_g": 13,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Deluxe Tomatillo",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 440,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 2
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Green Chile",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 40,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Creamy Jalapeno",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1340,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 2
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Fresca",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 900,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 1
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Tomatillo",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 490,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "enchilada or burrito sauce"
+  },
+  {
+   "section": "Sauces",
+   "name": "Red Chile",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 670,
+    "carb_g": 14,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "enchilada or burrito sauce"
+  }
+ ],
+ "counts": {
+  "items": 65,
+  "components": 24
+ }
+}

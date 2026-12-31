@@ -1,0 +1,3213 @@
+{
+ "chain": "Waffle House",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.wafflehouse.com/wp-content/uploads/2026/08/Nutritionals-Allergens-2026-08-27.pdf",
+   "what": "Waffle House's Nutritionals & Allergens PDF, updated 08/27/26, linked from wafflehouse.com/nutrition: calories, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the 10-page PDF was read from its text layer. Dishes are rows at the left margin; indented rows under them (toast, hashbrowns, eggs, toppings) are kept once each as components.",
+ "ordering_model": {
+  "type": "plates_plus_choices",
+  "component_sections": [
+   "Sides & Choices"
+  ],
+  "note": "A plate is the dish row plus the sides chosen with it."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Breakfast All-Star Special",
+   "name": "2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 338,
+    "sodium_mg": 176,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Classic Waffle",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 18,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 870,
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 15,
+    "protein_g": 8
+   },
+   "used_in": "2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "White Toast - 2 Slices",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 4
+   },
+   "used_in": "2 Eggs - Scrambled; 2 Egg Breakfast: 2 Eggs - Scrambled; Cheese 'N Eggs: 2 Scrambled Eggs with Cheese; T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled; Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled; Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled; Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Wheat Toast - 2 Slices",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 26,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "used_in": "2 Eggs - Scrambled; 2 Egg Breakfast: 2 Eggs - Scrambled; Cheese 'N Eggs: 2 Scrambled Eggs with Cheese; T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled; Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled; Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled; Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Raisin Toast - 2 Slices",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "protein_g": 6
+   },
+   "used_in": "2 Eggs - Scrambled; 2 Egg Breakfast: 2 Eggs - Scrambled; Cheese 'N Eggs: 2 Scrambled Eggs with Cheese; T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled; Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled; Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled; Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Grilled Biscuit",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 800,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 5
+   },
+   "used_in": "2 Eggs - Scrambled; 2 Egg Breakfast: 2 Eggs - Scrambled; Cheese 'N Eggs: 2 Scrambled Eggs with Cheese; T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled; Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled; Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled; Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Texas Toast - 1 Slice",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "used_in": "2 Eggs - Scrambled; 2 Egg Breakfast: 2 Eggs - Scrambled; Cheese 'N Eggs: 2 Scrambled Eggs with Cheese; T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled; Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled; Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled; Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Grits",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "used_in": "2 Eggs - Scrambled; 2 Egg Breakfast: 2 Eggs - Scrambled; Cheese 'N Eggs: 2 Scrambled Eggs with Cheese; T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled; Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled; Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled; Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Regular Hashbrowns",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 29,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "used_in": "2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Sliced Tomatoes",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "used_in": "2 Eggs - Scrambled; 2 Egg Breakfast: 2 Eggs - Scrambled; Cheese 'N Eggs: 2 Scrambled Eggs with Cheese; T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled; Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled; Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled; Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Bacon - 3 Slices",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 135,
+    "fat_g": 12,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 375,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "used_in": "2 Eggs - Scrambled; Bacon Egg & Cheese Hashbrown Bowl"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Sausage - 2 patties",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 24,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 510,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "2 Eggs - Scrambled; Sausage Egg & Cheese Hashbrown Bowl"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Chicken Sausage - 2 patties",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 13,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 700,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 14
+   },
+   "used_in": "2 Eggs - Scrambled; Chicken Sausage Egg & Cheese Hashbrown Bowl"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "City Ham - 1 Slice",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 850,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 14
+   },
+   "used_in": "2 Eggs - Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Country Ham - 1 Slice",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2110,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 25
+   },
+   "used_in": "2 Eggs - Scrambled"
+  },
+  {
+   "section": "Breakfast Hashbrown Bowls",
+   "name": "Sausage Egg & Cheese Hashbrown Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 920,
+    "fat_g": 62,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1,
+    "chol_mg": 414,
+    "sodium_mg": 1666,
+    "carb_g": 63,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Large Hashbrowns",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 58,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "Sausage Egg & Cheese Hashbrown Bowl; Chicken Sausage Egg & Cheese Hashbrown Bowl; Bacon Egg & Cheese Hashbrown Bowl; Ham Egg & Cheese Hashbrown Bowl; Cheesesteak Melt Hashbrown Bowl; Chicken Melt Hashbrown Bowl"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "2 Eggs - Scrambled",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 338,
+    "sodium_mg": 176,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 12
+   },
+   "used_in": "Sausage Egg & Cheese Hashbrown Bowl; Chicken Sausage Egg & Cheese Hashbrown Bowl; Bacon Egg & Cheese Hashbrown Bowl; Ham Egg & Cheese Hashbrown Bowl"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "American Cheese (2 Slices)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 26,
+    "sodium_mg": 500,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "used_in": "Sausage Egg & Cheese Hashbrown Bowl; Chicken Sausage Egg & Cheese Hashbrown Bowl; Bacon Egg & Cheese Hashbrown Bowl; Ham Egg & Cheese Hashbrown Bowl"
+  },
+  {
+   "section": "Breakfast Hashbrown Bowls",
+   "name": "Chicken Sausage Egg & Cheese Hashbrown Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 51,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 439,
+    "sodium_mg": 1856,
+    "carb_g": 62,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Breakfast Hashbrown Bowls",
+   "name": "Bacon Egg & Cheese Hashbrown Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 795,
+    "fat_g": 50,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "chol_mg": 394,
+    "sodium_mg": 1531,
+    "carb_g": 62,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Breakfast Hashbrown Bowls",
+   "name": "Ham Egg & Cheese Hashbrown Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 800,
+    "fat_g": 44,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 414,
+    "sodium_mg": 2416,
+    "carb_g": 66,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 42
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Diced Ham - 1.5-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1260,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 18
+   },
+   "used_in": "Ham Egg & Cheese Hashbrown Bowl"
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "2 Egg Breakfast: 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 338,
+    "sodium_mg": 176,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Hashbrowns",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 29,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "used_in": "2 Egg Breakfast: 2 Eggs - Scrambled; Cheese 'N Eggs: 2 Scrambled Eggs with Cheese; T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled; Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled; Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled; Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled; Grits"
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Cheese 'N Eggs: 2 Scrambled Eggs with Cheese",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 24,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 364,
+    "sodium_mg": 676,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "T-Bone & Eggs: T-Bone Steak and 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 43,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 453,
+    "sodium_mg": 436,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Steak & Eggs: Delmonico Steak and 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 28,
+    "sat_fat_g": 9,
+    "trans_fat_g": 2,
+    "chol_mg": 473,
+    "sodium_mg": 636,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Country Ham & Eggs: Country Ham and 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 23,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 433,
+    "sodium_mg": 2286,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Chicken & Eggs: Grilled Chicken and 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 15,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 418,
+    "sodium_mg": 1106,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Meat Lover's Chicken & Eggs: 2 Pieces of Grilled Chicken and 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 16,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 498,
+    "sodium_mg": 2036,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 70
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Raisin Toast - 2 Slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Grits",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Pork Chops & Eggs: 2 Grilled Pork Chops and 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 28,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 478,
+    "sodium_mg": 1216,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 64
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Meat Lover's Pork Chops & Eggs: 3 Grilled Pork Chops and 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 35,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 548,
+    "sodium_mg": 1736,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 90
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Cheesesteak & Eggs: Cheesesteak and 2 Eggs - Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 21,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 388,
+    "sodium_mg": 476,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Egg Breakfasts",
+   "name": "Fiesta Protein Bowl: Grilled Chicken, 3 Eggs - Scrambled, 2 Cheese, 1 OPT",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 535,
+    "fat_g": 32,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1,
+    "chol_mg": 613,
+    "sodium_mg": 2279,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Waffles",
+   "name": "Classic Waffle House Waffle",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 18,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 870,
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 15,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Pecans - 0.75-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 15,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "Classic Waffle House Waffle"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Chocolate Chips - 0.75-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 95,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 1
+   },
+   "used_in": "Classic Waffle House Waffle"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Blueberry Nougat - 1-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 98,
+    "fat_g": 2,
+    "sat_fat_g": 3,
+    "trans_fat_g": 1,
+    "chol_mg": 0,
+    "sodium_mg": 8,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 1
+   },
+   "used_in": "Classic Waffle House Waffle"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Peanut Butter Chips - 0.75-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 113,
+    "fat_g": 6,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 71,
+    "carb_g": 13,
+    "fiber_g": 1,
+    "sugar_g": 12,
+    "protein_g": 2
+   },
+   "used_in": "Classic Waffle House Waffle"
+  },
+  {
+   "section": "Hashbrowns And Toppings",
+   "name": "Waffle House Regular",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 29,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Hashbrowns: Large - 2 orders",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 58,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "Waffle House Regular"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Triple - 3 orders",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 720,
+    "carb_g": 87,
+    "fiber_g": 9,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "used_in": "Waffle House Regular"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Sautéed Onions - 1.5-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "Waffle House Regular; Grits"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Melted American Cheese - 1 slice",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 13,
+    "sodium_mg": 250,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 3
+   },
+   "used_in": "Waffle House Regular"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Hickory Smoked Ham - 1.5-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 630,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "used_in": "Waffle House Regular"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Grilled Tomatoes - 1.5-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "Waffle House Regular; Grits"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Jalapeno Peppers - 1.5-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 585,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "Waffle House Regular; Grits"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Grilled Mushrooms - 1.5-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "Waffle House Regular; Grits"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Bert's Chili - 3 oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 530,
+    "carb_g": 11,
+    "fiber_g": 4,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "used_in": "Waffle House Regular"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Sausage Gravy - 3 oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 75,
+    "fat_g": 18,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 4,
+    "sodium_mg": 385,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "Waffle House Regular"
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Bacon - 3 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 135,
+    "fat_g": 12,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 375,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Large Bacon - 5 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 225,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 625,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Sausage - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 24,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 510,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Large Sausage - 3 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 36,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 765,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Chicken Sausage - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 13,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 700,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "City Ham - 1 slice (3-oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 850,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Country Ham - 1 slice (5-oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2110,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Biscuit & Sausage Gravy - 3-oz",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 375,
+    "fat_g": 33,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 4,
+    "sodium_mg": 1185,
+    "carb_g": 42,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Cheese Grits",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 13,
+    "sodium_mg": 550,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Breakfast Sides",
+   "name": "Tomatoes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Grits Bowls",
+   "name": "Sausage Egg & Cheese Grits Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 53,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 414,
+    "sodium_mg": 1786,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Grits Bowls",
+   "name": "Chicken Sausage Egg & Cheese Grits Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 42,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 439,
+    "sodium_mg": 1976,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Grits Bowls",
+   "name": "Bacon Egg & Cheese Grits Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 595,
+    "fat_g": 41,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 394,
+    "sodium_mg": 1651,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Grits Bowls",
+   "name": "Ham Egg & Cheese Grits Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 35,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 414,
+    "sodium_mg": 2536,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 42
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Grilled Biscuit",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 800,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Sausage Egg & Cheese Biscuit - 1 patty",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 39,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 207,
+    "sodium_mg": 1393,
+    "carb_g": 37,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Chicken Sausage Egg & Cheese Biscuit - 1 patty",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 34,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 1488,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Bacon Egg & Cheese Biscuit - 2 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 35,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 202,
+    "sodium_mg": 1388,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Chicken Biscuit",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 16,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1730,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Bacon Biscuit - 2 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 23,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1050,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Sausage Biscuit - 1 patty",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 27,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1055,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Chicken Sausage Biscuit - 1 patty",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 22,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 38,
+    "sodium_mg": 1150,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "City Ham Biscuit (1)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 33,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 2450,
+    "carb_g": 75,
+    "fiber_g": 2,
+    "sugar_g": 10,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "American Cheese - 1 slice",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 13,
+    "sodium_mg": 250,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 3
+   },
+   "used_in": "City Ham Biscuit (1)"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "1 Egg - Fried",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 169,
+    "sodium_mg": 88,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 6
+   },
+   "used_in": "City Ham Biscuit (1)"
+  },
+  {
+   "section": "Grilled Biscuits",
+   "name": "Country Ham Biscuits (2)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 39,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 3710,
+    "carb_g": 69,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "American Cheese - 2 slices",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 26,
+    "sodium_mg": 500,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "used_in": "Country Ham Biscuits (2); Cheesesteak Melt Hashbrown Bowl; Chicken Melt Hashbrown Bowl"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "2 Eggs - Fried",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 338,
+    "sodium_mg": 176,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 12
+   },
+   "used_in": "Country Ham Biscuits (2)"
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Egg Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 169,
+    "sodium_mg": 348,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Egg & Cheese Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 182,
+    "sodium_mg": 598,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Texas Egg & Cheese Melt",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 195,
+    "sodium_mg": 968,
+    "carb_g": 41,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Sausage Sandwich - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 26,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 770,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Sausage & Egg Sandwich - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 33,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 219,
+    "sodium_mg": 858,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Sausage, Egg & Cheese Sandwich - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 38,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 232,
+    "sodium_mg": 1108,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Texas Sausage, Egg & Cheese Melt - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 650,
+    "fat_g": 43,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 245,
+    "sodium_mg": 1478,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Chicken Sausage Sandwich - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 15,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 960,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Chicken Sausage & Egg Sandwich - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 22,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 244,
+    "sodium_mg": 1048,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Chicken Sausage, Egg & Cheese Sandwich - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 27,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 257,
+    "sodium_mg": 1298,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Texas Chicken Sausage, Egg & Cheese Melt - 2 patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 32,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 270,
+    "sodium_mg": 1668,
+    "carb_g": 41,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Bacon Sandwich - 3 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 265,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 635,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Bacon & Egg Sandwich - 3 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 355,
+    "fat_g": 21,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 199,
+    "sodium_mg": 723,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Bacon, Egg & Cheese Sandwich - 3 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 405,
+    "fat_g": 26,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 212,
+    "sodium_mg": 973,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Texas Bacon, Egg & Cheese Melt - 3 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 525,
+    "fat_g": 31,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 225,
+    "sodium_mg": 1343,
+    "carb_g": 41,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Grilled Ham Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1110,
+    "carb_g": 32,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Ham & Egg Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 11,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 209,
+    "sodium_mg": 1198,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 10,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Ham, Egg & Cheese Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 16,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 222,
+    "sodium_mg": 1448,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Breakfast Sandwiches And Melts",
+   "name": "Texas Ham, Egg & Cheese Melt",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 22,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 235,
+    "sodium_mg": 1818,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Kids Waffle with Bacon or Sausage: Waffle",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 18,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 870,
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 15,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Kid's Bacon",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 250,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "Kids Waffle with Bacon or Sausage: Waffle; Kid's 1 Egg Breakfast with Bacon or Sausage: 1 Egg Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Kid's Sausage",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 255,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "Kids Waffle with Bacon or Sausage: Waffle; Kid's 1 Egg Breakfast with Bacon or Sausage: 1 Egg Scrambled"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Kid's Chicken Sausage",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 38,
+    "sodium_mg": 350,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "Kids Waffle with Bacon or Sausage: Waffle; Kid's 1 Egg Breakfast with Bacon or Sausage: 1 Egg Scrambled"
+  },
+  {
+   "section": "Kids Meals",
+   "name": "Kid's 1 Egg Breakfast with Bacon or Sausage: 1 Egg Scrambled",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 169,
+    "sodium_mg": 88,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Sliced Tomatoes (Kid's 1 Egg Breakfast with Bacon or Sausage: 1 Egg Scrambled)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "Kid's 1 Egg Breakfast with Bacon or Sausage: 1 Egg Scrambled; Cheese Omelet Breakfast: 2 Egg Cheese Omelet; Ham & Cheese Omelet Breakfast: 2 Egg Ham & Cheese Omelet; Cheesesteak Omelet Breakfast: 2 Egg Cheesesteak Omelet; Fiesta Omelet Breakfast: 2 Egg Fiesta Omelet; Grits; Chicken Filet (1); Chicken Filet (2)"
+  },
+  {
+   "section": "Toddle House© Omelet Breakfasts",
+   "name": "Cheese Omelet Breakfast: 2 Egg Cheese Omelet",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 24,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 364,
+    "sodium_mg": 676,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Toddle House© Omelet Breakfasts",
+   "name": "Ham & Cheese Omelet Breakfast: 2 Egg Ham & Cheese Omelet",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 27,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 389,
+    "sodium_mg": 1306,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Toddle House© Omelet Breakfasts",
+   "name": "Cheesesteak Omelet Breakfast: 2 Egg Cheesesteak Omelet",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 31,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 414,
+    "sodium_mg": 976,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Toddle House© Omelet Breakfasts",
+   "name": "Fiesta Omelet Breakfast: 2 Egg Fiesta Omelet",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 385,
+    "fat_g": 27,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 389,
+    "sodium_mg": 1891,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Toddle House© Omelet Breakfasts",
+   "name": "2 Egg Omelet",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 338,
+    "sodium_mg": 176,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Bacon - 2 slices",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 250,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "Grits"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Sausage - 1 patty",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 255,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "Grits"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Chicken Sausage - 1 patty",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 38,
+    "sodium_mg": 350,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "Grits"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Grilled Chicken - 1 breast",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 930,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 29
+   },
+   "used_in": "Grits; Chicken Melt Hashbrown Bowl"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Cheesesteak - 1 serving",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 300,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "used_in": "Grits; Cheesesteak Melt Hashbrown Bowl"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Melted American Cheese - 2 slices",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 26,
+    "sodium_mg": 500,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "used_in": "Grits"
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Add- Hickory Smoked Ham - 1.5-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 630,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "used_in": "Grits"
+  },
+  {
+   "section": "Lunch/Dinner Hashbrown Bowls",
+   "name": "Cheesesteak Melt Hashbrown Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 625,
+    "fat_g": 31,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 76,
+    "sodium_mg": 1280,
+    "carb_g": 63,
+    "fiber_g": 7,
+    "sugar_g": 3,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Grilled Onions - 1.5-oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "Cheesesteak Melt Hashbrown Bowl; Chicken Melt Hashbrown Bowl"
+  },
+  {
+   "section": "Lunch/Dinner Hashbrown Bowls",
+   "name": "Chicken Melt Hashbrown Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 625,
+    "fat_g": 25,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 106,
+    "sodium_mg": 1910,
+    "carb_g": 65,
+    "fiber_g": 7,
+    "sugar_g": 3,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Classic Dinners",
+   "name": "Chicken Filet (1)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 930,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Sides & Choices",
+   "name": "Grits (Chicken Filet (1))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "Chicken Filet (1); Chicken Filet (2); Country Ham (1); Pork Chops (2); Pork Chops (3)"
+  },
+  {
+   "section": "Classic Dinners",
+   "name": "Chicken Filet (2)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 1860,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 58
+   }
+  },
+  {
+   "section": "Classic Dinners",
+   "name": "Country Ham (1)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2110,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Classic Dinners",
+   "name": "Pork Chops (2)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 1040,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Classic Dinners",
+   "name": "Pork Chops (3)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 210,
+    "sodium_mg": 1560,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 78
+   }
+  },
+  {
+   "section": "Usda Choice Steak Dinners",
+   "name": "T-Bone Steak (1)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 29,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 260,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Usda Choice Steak Dinners",
+   "name": "Grits",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Usda Choice Steak Dinners",
+   "name": "Delmonico Steak (1)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 1,
+    "chol_mg": 135,
+    "sodium_mg": 460,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Texas Melts",
+   "name": "Texas Grilled Chicken Melt",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 445,
+    "fat_g": 13,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 106,
+    "sodium_mg": 1810,
+    "carb_g": 45,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Texas Melts",
+   "name": "Texas Cheesesteak Melt",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 445,
+    "fat_g": 19,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 76,
+    "sodium_mg": 1180,
+    "carb_g": 43,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Texas Melts",
+   "name": "Texas Angus Patty Melt",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 535,
+    "fat_g": 29,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 86,
+    "sodium_mg": 935,
+    "carb_g": 43,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Texas Melts",
+   "name": "Add Bacon - 2 slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 250,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Regular Bert's Chili",
+   "name": "Bert's Chili as a Topping (3 oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 530,
+    "carb_g": 11,
+    "fiber_g": 4,
+    "sugar_g": 1,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Regular Bert's Chili",
+   "name": "Regular Bert's Chili (6 oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1060,
+    "carb_g": 22,
+    "fiber_g": 8,
+    "sugar_g": 2,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Regular Bert's Chili",
+   "name": "Large Bert's Chili (9 oz)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1590,
+    "carb_g": 33,
+    "fiber_g": 12,
+    "sugar_g": 3,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "100% Angus Beef Hamburgers",
+   "name": "Angus 1/4 LB Hamburger Deluxe",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 295,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "100% Angus Beef Hamburgers",
+   "name": "Angus 1/4 LB Cheeseburger Deluxe",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 24,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 73,
+    "sodium_mg": 545,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "100% Angus Beef Hamburgers",
+   "name": "Double Angus 1/4 LB Cheeseburger Deluxe",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 46,
+    "sat_fat_g": 19,
+    "trans_fat_g": 2,
+    "chol_mg": 146,
+    "sodium_mg": 850,
+    "carb_g": 32,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "100% Angus Beef Hamburgers",
+   "name": "Angus Patty",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 17,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "100% Angus Beef Hamburgers",
+   "name": "Bun",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Grilled Chicken Sandwich Deluxe",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1170,
+    "carb_g": 32,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Grilled Chicken Bacon Cheese Sandwich Deluxe",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 113,
+    "sodium_mg": 1670,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 42
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Grilled Cheese Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 12,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 26,
+    "sodium_mg": 760,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Waffle Sandwich (Ham and Cheese on Wheat)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 10,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 53,
+    "sodium_mg": 1350,
+    "carb_g": 34,
+    "fiber_g": 4,
+    "sugar_g": 9,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Ham & Cheese Sandwich (Lettuce & Tomato)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 285,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 53,
+    "sodium_mg": 1360,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "BLT Sandwich - 3 bacon slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 275,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 635,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Texas Bacon Lover's BLT Sandwich - 5 bacon slices",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 435,
+    "fat_g": 22,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1005,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Pies",
+   "name": "Regular Slice Southern Pecan Pie",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 26,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 66,
+    "sodium_mg": 610,
+    "carb_g": 66,
+    "fiber_g": 1,
+    "sugar_g": 28,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Pies",
+   "name": "Small Slice Southern Pecan Pie",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 255,
+    "fat_g": 13,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 33,
+    "sodium_mg": 305,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 14,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Pies",
+   "name": "Regular Slice Triple Chocolate Pie",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 26,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 64,
+    "sodium_mg": 270,
+    "carb_g": 60,
+    "fiber_g": 2,
+    "sugar_g": 40,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Pies",
+   "name": "Small Slice Triple Chocolate Pie",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 245,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 32,
+    "sodium_mg": 135,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 20,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Dark Roast Coffee",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Coffee - Decaf",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Pibb-Xtra",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Hi-C Fruit Punch",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Simply Lemonade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Alice's Iced Tea - Unsweet",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Alice's Iced Tea - Sweet",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Alice's Iced Tea-Monade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Simply Orange Juice",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Simply Apple Juice",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Honest Kids Apple Juice",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Regular Milk",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 5,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 125,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Large Milk",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 10,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 230,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Large Chocolate Milk",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 360,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Regular Chocolate Milk",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 190,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Hot Tea",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 124,
+  "components": 50
+ }
+}

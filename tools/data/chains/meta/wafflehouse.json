@@ -1,0 +1,25 @@
+{
+ "chain": "Waffle House",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.wafflehouse.com/wp-content/uploads/2026/08/Nutritionals-Allergens-2026-08-27.pdf",
+   "what": "Waffle House's Nutritionals & Allergens PDF, updated 08/27/26, linked from wafflehouse.com/nutrition: calories, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the 10-page PDF was read from its text layer. Dishes are rows at the left margin; indented rows under them (toast, hashbrowns, eggs, toppings) are kept once each as components.",
+ "ordering_model": {
+  "type": "plates_plus_choices",
+  "component_sections": [
+   "Sides & Choices"
+  ],
+  "note": "A plate is the dish row plus the sides chosen with it."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

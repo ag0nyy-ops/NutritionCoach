@@ -1,0 +1,16 @@
+{
+ "chain": "The Habit Burger Grill",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.habitburger.com/nutritional-information/", "what": "The Habit Burger Grill 'Nutrition & Allergen Information' page (two HTML tables, page modified 2026-12-02), linked as 'Nutritional Information' from https://www.habitburger.com/.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied cell by cell from the page's two HTML tables and checksummed (the page also repeats the same values as mobile cards, not used). Names are upper case on the page and were title-cased; a trailing portion such as (1 OZ), (5PC), (2TBS) or (1 SLICE) moved to serving. 'Classic Ranch (1 OZ)' was named Classic Ranch Dressing to match its 2 oz row, and 'Egg, Hardboiled' became Hardboiled Egg. Salads include dressing and shakes/sundaes include whipped cream, per the section headings. Kid's meal rows are the entrée only. The beverage list has near-duplicates with different values (Mug Root Beer 110 cal and Mug Rootbeer 100 cal; Pepsi Zero and Pepsi Zero Sugar) and gives no cup size; all are kept as printed. The page has no calories-from-fat column. Allergen columns are kept in raw only. Values are as printed ('<1', '<2').",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Bread Options", "Dressings & Sauces", "Optional Items"],
+  "note": "Burgers, sandwiches and salads are listed whole on their standard bread/dressing; sides and drinks are separate rows. Bread Options, Dressings & Sauces and Optional Items (patties, cheeses, avocado, bacon, toppings) are for swaps and add-ons."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

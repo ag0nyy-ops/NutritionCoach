@@ -20,8 +20,12 @@ CHAINS = {
                    {'GLUTEN FREE GLAMBURGERS®': 'gluten free'}),
     'seasons52': ({'ENTRÉE & SALAD ACCOMPANIMENTS': 'side or add-on', 'CATERING SALAD ADD-ONS (SERVES 4-6)': 'catering salad add-on'},
                   {'HAPPY HOUR SMALL PLATES': 'happy hour', 'HAPPY HOUR': 'happy hour', 'LUNCH FEATURES': 'lunch', 'KIDS': 'kids'}),
+    'friendlys': ({'Sides': 'side', 'Breakfast Side Items': 'breakfast side'}, {'Senior Meals': 'senior', 'Kids Menu Items': 'kids'}),
+    'krystal': ({'SIDES': 'side', 'BREAKFAST SIDES': 'breakfast side'}, {}),
+    'logans': ({'dressings': 'salad dressing', 'sides': 'side', 'steak toppers': 'steak topper'}, {"kids' meals": 'kids'}),
 }
 def title(s):
+    if s.islower(): return s.title().replace("'S", "'s")
     if not (s.isupper()): return s
     return ' '.join(w.lower() if w in ('&', 'OF', 'AND', 'THE') else w if w.startswith('(') else w.capitalize() for w in s.split()).replace('Gf ', 'GF ').replace('Ltos', 'Limited Time')
 def main(src, out):
@@ -33,8 +37,11 @@ def main(src, out):
         c = line.split('|'); assert len(c) == len(cols) + 1, line
         name, v = c[0].strip(), dict(zip(cols, ('' if x in ('--', '-') else x for x in c[1:])))
         servings = v.pop('servings', '1')
+        if name.startswith('- '): name = '3 Egg Breakfast Plate: ' + name[2:]          # Krystal prints these as dash rows under that dish
+        if sec in ('DRINKS', 'ICEES'): name = re.sub(r' (small|medium|large|roadie)$', r', \1', name, flags=re.I)
         serving = '1 fl oz' if sec and re.search(r'1 fl\. oz', sec, re.I) else '1 tbsp' if sec and 'Per Tbl' in sec else ('1 serving' if servings == '1' else f'1 of {servings} servings')
         kind, used, note = 'item', '', ''
+        if re.match(r'(Toast|Egg|Jam and Jelly|Mix In) Choice ', name): kind, used = 'component', 'choice within a dish'
         m = re.match(r'^(.*?) \{(\S+)\}(.*)$', name)   # a shared dish: the guide also prints calories per serving
         if m: name, note = (m.group(1) + m.group(3)).strip(), f'{m.group(2)} calories per serving as printed; values are for the whole dish'
         if sec in comp: kind, used = 'component', comp[sec]

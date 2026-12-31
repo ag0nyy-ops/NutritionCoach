@@ -97,6 +97,31 @@
    "serving_g": 102
   },
   {
+   "section": "LTO Pre-Packed Quarts",
+   "name": "Pumpkin Cheesecake Pre-Packed Quart",
+   "kind": "item",
+   "serving": "2/3 Cups",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 10,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 115,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "added_sugar_g": 21,
+    "sugar_alcohol_g": null,
+    "protein_g": 4,
+    "vitamin_d_mcg": 0,
+    "calcium_mg": 115,
+    "iron_mg": 0,
+    "potassium_mg": 167
+   },
+   "serving_g": 98
+  },
+  {
    "section": "Boxed Novelty Bars",
    "name": "Chocolate Chip Boxed Novelty Bars",
    "kind": "item",
@@ -7594,8 +7619,7 @@
     "calcium_mg": 107,
     "iron_mg": 2,
     "potassium_mg": 210
-   },
-   "serving_g": 895
+   }
   },
   {
    "section": "Handmade Novelties",
@@ -8112,7 +8136,7 @@
   }
  ],
  "counts": {
-  "items": 327,
+  "items": 328,
   "components": 0
  }
 }

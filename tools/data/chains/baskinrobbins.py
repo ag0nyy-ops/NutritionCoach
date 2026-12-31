@@ -20,7 +20,7 @@ def main(src, out):
         m = ROW.match(t)
         if not m:
             if t in SECTIONS and not (buf and t in ('Cake in a Box', 'Flavors', 'Sundaes', 'Cones', 'Milkshakes')): sec, buf = t.rstrip(' -'), []
-            elif NOISE.match(t) and not re.match(r'^1/\d+$', t): buf = []
+            elif NOISE.match(t) and not re.match(r'^(1|2|3)/(2|3|4|8|10)$', t): buf = []
             else: buf.append(t)
             continue
         text = ' '.join(buf + [m.group(1).strip()]).strip(); buf = []
@@ -31,6 +31,7 @@ def main(src, out):
         name, serving = text[:sv.start()].strip(' -'), re.sub(r'^1 - (?=\d)', '', sv.group(1))
         serving = serving.replace('grams)', 'g)').replace('gram)', 'g)')
         g = re.search(r'\((\d+(?:\.\d+)?) ?g\)', serving)
+        if g and float(g.group(1)) > 800: g = None          # the guide prints 895 g for one ice cream bar (a typo); left empty
         vals = ['' if v == '-' else v.replace(',', '') for v in m.group(2).split()]
         assert name, line
         key = (sec, name, serving)

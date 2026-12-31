@@ -51,8 +51,18 @@ final class RestaurantTests: XCTestCase {
         XCTAssertEqual(e.local("baconator").ranked.first?.row.brand, "Wendy's", "an item name alone finds its chain")
     }
 
+    func test_sizesOfOneItemStayTogetherSmallestFirst() throws {
+        // Jay's report: Dairy Queen had no Snickers Blizzard, and the Large Blizzards sat apart from the other sizes
+        let blizzards = index.menuItems(chain: "Dairy Queen", category: "Blizzard Treats")
+        let snickers = try XCTUnwrap(blizzards.first { $0.name == "Snickers Blizzard" })
+        XCTAssertEqual(snickers.sizes.map(\.label), ["Mini", "Small", "Medium", "Large"])
+        XCTAssertFalse(blizzards.contains { $0.name.hasSuffix(", Large") }, "a Large never stands alone as its own item")
+        XCTAssertEqual(LocalFoodIndex.sizeRank("12 fl oz cup") < LocalFoodIndex.sizeRank("22 fl oz cup"), true)
+    }
+
     func test_menuDataIsAttributed() {
         XCTAssertTrue(index.sources.contains { $0.name.contains("MenuStat") && $0.detail.contains("2018") })
+        XCTAssertTrue(index.sources.contains { $0.name.contains("chains' own") })
         XCTAssertFalse(index.sources.contains { $0.name.contains("Open Food Facts") })
     }
 }

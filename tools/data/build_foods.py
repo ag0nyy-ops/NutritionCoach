@@ -7,7 +7,10 @@ Inputs are bulk downloads kept OUTSIDE the repo (pass the folder that holds them
   optional: menustat.csv (NYC Open Data qgc5-ecnb), only with --menustat
 
 Output: raw-deflate JSON (NSData.decompressed(using: .zlib) reads it). No Open Food Facts data is ever bundled (ODbL share-alike).
-usage: build_foods.py <downloads folder> [--menustat <menustat.csv>]   |   build_foods.py --clean-existing
+usage: build_foods.py <downloads folder> [--menustat <menustat.csv>] [--chains data/chains]
+       build_foods.py --clean-existing   |   build_foods.py --chains-existing data/chains
+--chains adds the chains' own published menus (data/chains/*.json, see data/chains/COVERAGE.md) and drops the older MenuStat rows
+for every chain those files cover. --chains-existing does the same to the data file already here (no downloads needed).
 """
 import sys, os, json, zlib, zipfile, io, glob, re, csv, datetime, collections, html
 
@@ -205,6 +208,120 @@ def menustat(path):
                     [[None, None, None, house, r3(grams) if grams else 0, 0]], None, [base, variant, 1 if r["Kids_Meal"] == "1" else 0]])
     return out
 
+# MenuStat's names for chains that data/chains spells differently
+CHAIN_ALIAS = {"church's chicken": "church's texas chicken", "dunkin' donuts": "dunkin'", "jamba juice": "jamba", "potbelly sandwich shop": "potbelly",
+               "sonic": "sonic drive-in", "papa john's": "papa johns", "freddy's": "freddy's frozen custard & steakburgers"}
+# chains whose file lists one size per item (the default size only): the app keeps MenuStat's rows, which have every size, until a fuller pass
+CHAIN_KEEP_MENUSTAT = {"McDonald's", "Starbucks", "Wendy's"}
+SIZE_WORD = r"(?:Cup|Bowl|Bread Bowl|Half|Whole|Kids?'?|Junior|Jr\.?|Mini|Snack|Small|Regular|Medium|Large|Extra Large|X-?Large|Giant|Short|Tall|Grande|Venti|Trenta|Single|Double|Triple|" \
+            r"\d+(?:\.\d+)? ?(?:fl\.? ?oz|oz|pc|piece|count|ct)\.?)"
+NAME_SIZE = [re.compile(r"^(?P<base>.+?)\s*(?:-|,|–)\s*(?P<size>%s)$" % SIZE_WORD, re.I), re.compile(r"^(?P<base>.+?)\s*\((?P<size>%s)\)$" % SIZE_WORD, re.I),
+             re.compile(r"^(?P<size>%s)\s+(?P<base>.+)$" % SIZE_WORD, re.I)]
+CHAIN_CORE = ["cal", "protein_g", "carb_g", "fat_g", "fiber_g", "sugar_g", "sodium_mg", "sat_fat_g", "chol_mg"]
+
+def _chain_num(v):
+    """A published value as a number: '<1' counts as 0.5, a range ('88-95') as its middle, anything else unreadable as missing."""
+    if v is None or isinstance(v, (int, float)): return v
+    t = str(v).strip().lstrip("~").replace(",", "")
+    if t.startswith("<"):
+        try: return float(t[1:]) / 2
+        except ValueError: return None
+    m = re.match(r"^(\d+(?:\.\d+)?)\s*[-/]\s*(\d+(?:\.\d+)?)$", t)
+    if m: return (float(m.group(1)) + float(m.group(2))) / 2
+    try: return float(t)
+    except ValueError: return None
+
+def _chain_title(s):
+    if not (s.isupper() or s.islower()): return s
+    def word(w):
+        if w.lower() in ("and", "or", "of", "with", "&"): return w.lower()
+        if s.isupper() and len(w) <= 2 and w.isalpha() and w.lower() not in ("on", "in", "to", "a", "an", "at", "by"): return w   # DQ, BK
+        return re.sub(r"^(\W*)(\w)", lambda m: m.group(1) + m.group(2).upper(), w.lower())
+    return " ".join(word(w) for w in s.split())
+
+def chains(folder):
+    """Every row of every data/chains/*.json as a menu item (kind 3). Rows that share a name in one section are sizes of one item
+    (group = the name, variant = the size), so the app lists 'Snickers Blizzard' once with Mini, Small, Medium and Large under it.
+    Nutrition is per item; when the chain published a weight, it is scaled to per 100 g and the weight kept as the serving."""
+    out, covered = [], set()
+    for path in sorted(glob.glob(os.path.join(folder, "*.json"))):
+        d = json.load(open(path, encoding="utf-8"))
+        brand, key0 = d["chain"], os.path.splitext(os.path.basename(path))[0]
+        brand_out = {v: k for k, v in CHAIN_ALIAS.items()}.get(brand.lower())          # keep the name the app already uses for this chain
+        brand_out = next((b for b in ("Church's Chicken", "Dunkin' Donuts", "Jamba Juice", "Potbelly Sandwich Shop", "Sonic", "Papa John's") if brand_out and b.lower() == brand_out), brand)
+        if brand in CHAIN_KEEP_MENUSTAT: continue
+        covered.add(brand.lower())
+        rows = d["rows"]
+        def size_of(r): return (r.get("size") or r.get("serving") or "").strip()
+        # a size written into the name ("Glazed Coffee Chiller - Large", "Medium Coke") is moved out of it when two or more sizes of that name exist
+        split = {}
+        for r in rows:
+            for rx in NAME_SIZE:
+                m = rx.match(r["name"].strip())
+                if m: split[id(r)] = (m.group("base").strip(), m.group("size").strip()); break
+        bases = collections.defaultdict(set)
+        for r in rows:
+            if id(r) in split: bases[(r.get("section") or "", split[id(r)][0].lower())].add(split[id(r)][1].lower())
+        sizes = collections.defaultdict(set)
+        names = {}
+        for r in rows:
+            sec = r.get("section") or ""
+            if id(r) in split and len(bases[(sec, split[id(r)][0].lower())]) > 1: names[id(r)] = (split[id(r)][0], split[id(r)][1])
+            else: names[id(r)] = (r["name"].strip(), None)
+            sizes[(sec, names[id(r)][0].lower())].add(names[id(r)][1] or size_of(r))
+        for i, r in enumerate(rows):
+            n = r["nutrients"]
+            vals = [_chain_num(n.get(k)) for k in CHAIN_CORE]
+            if vals[0] is None or sum(v is None for v in vals[1:4]) > 1: continue
+            vals = [v or 0 for v in vals]
+            section = r.get("section") or ""
+            name, size = names[id(r)]
+            size = size or size_of(r)
+            variant = size if len(sizes[(section, name.lower())]) > 1 else ""
+            label = r.get("serving") or ""
+            label = label if re.match(r"^[\d½¼¾]", label) else ("1 " + label.lower() if label else "1 serving")
+            grams = _chain_num(r.get("serving_g")) or 0
+            if grams and grams < 5: grams = 0
+            core = [r3(v * 100 / grams) for v in vals] if grams else [r3(v) for v in vals]
+            kids = 1 if re.search(r"\bkids?'?\b|\bjr\.?\b|\bjunior\b", (section + " " + name).lower()) else 0
+            out.append([3, "ch-%s-%d" % (key0, i), name + (", " + variant if variant else ""), brand_out, _chain_title(section) or "Menu", core,
+                        [[None, None, None, label, r3(grams) if grams else 0, 0]], None, [name, variant, kids]])
+    return out, covered
+
+def regroup_menustat(foods):
+    """MenuStat rows whose size stayed in the name ("Banana Split Blizzard, Large" next to "Banana Split Blizzard Treat" in Mini, Small, Medium)
+    join the item they are a size of, so the app lists one item with every size."""
+    key = lambda b, c, n: (b, c, re.sub(r"\s+treat$", "", n.lower().strip()))
+    groups = {}
+    for f in foods:
+        if f[0] == 3 and str(f[1]).startswith("ms") and isinstance(f[8], list) and f[8][1]: groups.setdefault(key(f[3], f[4], f[8][0]), f[8][0])
+    loose = collections.defaultdict(list)
+    for f in foods:
+        if not (f[0] == 3 and str(f[1]).startswith("ms") and isinstance(f[8], list) and not f[8][1]): continue
+        for rx in NAME_SIZE[:2]:
+            m = rx.match(f[2])
+            if m: loose[key(f[3], f[4], m.group("base"))].append((f, m.group("base").strip(), m.group("size").strip())); break
+    moved = 0
+    for k, items in loose.items():
+        if k not in groups and len(items) < 2: continue
+        base = groups.get(k, items[0][1])
+        for f, _, size in items: f[8][0], f[8][1] = base, size; f[2] = base + ", " + size; moved += 1
+    print("menustat: joined", moved, "sizes to their items")
+    return foods
+
+def with_chains(foods, folder):
+    foods = regroup_menustat(foods)
+    rows, covered = chains(folder)
+    def is_covered(b):
+        b = b.lower(); return b in covered or CHAIN_ALIAS.get(b) in covered
+    kept = [f for f in foods if not (f[0] == 3 and str(f[1]).startswith("ms") and is_covered(f[3]))]
+    print("chains: dropped", len(foods) - len(kept), "MenuStat rows for", len(covered), "chains; added", len(rows), "rows")
+    return kept + rows
+
+CHAIN_SOURCE = {"name": "Restaurant chains' own published nutrition",
+                "detail": "Each chain's official nutrition guide, PDF, interactive menu or nutrition pages, one file per chain in data/chains (source URL and retrieval date in each file, list in data/chains/COVERAGE.md). Modified: sizes grouped under one item, values scaled to per 100 g where the chain gave a weight, '<1' read as 0.5.",
+                "license": "Facts published by each chain", "url": "https://github.com/ag0nyy-ops/NutritionCoach/tree/main/data/chains", "year": 2026}
+
 def clean(foods):
     """Rows whose source weight is plainly wrong (a 170 g yogurt entered as 0.67 g is 22,400 kcal per 100 g). Per-serving numbers were right,
     but anything logged by weight was not. Branded: dropped. MenuStat: kept as a per-item food with no weight; drinks published in "g" too (fl oz mislabelled)."""
@@ -234,10 +351,16 @@ def write(head, foods):
     print("foods", len(foods), "raw", len(raw), "compressed", len(data), "->", OUT)
 
 def main():
-    if sys.argv[1] == "--clean-existing":          # apply clean() to the data file already here (no downloads needed)
+    if sys.argv[1] in ("--clean-existing", "--chains-existing"):   # rework the data file already here (no downloads needed)
         lines = zlib.decompress(open(OUT, "rb").read(), -15).decode("utf8").split("\n")
         head = json.loads(lines[0]); head["version"] = int(datetime.datetime.now().timestamp())
-        return write(head, clean([json.loads(l) for l in lines[1:] if l]))
+        foods = [json.loads(l) for l in lines[1:] if l]
+        if sys.argv[1] == "--chains-existing":
+            foods = [f for f in foods if not str(f[1]).startswith("ch-")]          # rerunnable: the previous chain rows go first
+            foods = with_chains(foods, sys.argv[2])
+            head["sources"] = [s for s in head["sources"] if s.get("name") != CHAIN_SOURCE["name"]]
+            head["sources"].insert(1, CHAIN_SOURCE)
+        return write(head, clean(foods))
     folder = sys.argv[1]
     foods, sources = [], []
     for kind, pattern, key, label in [(0, "FoodData_Central_foundation_food_json_*.zip", "FoundationFoods", "Foundation Foods"),
@@ -266,6 +389,9 @@ def main():
         attribution.append({"name": "MenuStat, NYC Department of Health and Mental Hygiene",
                             "detail": "DOHMH MenuStat (Historical), 2018 menu year, NYC Open Data dataset qgc5-ecnb. Modified: items without calories dropped, sizes grouped under one item, values scaled to per 100 g where the chain gave a weight.",
                             "license": "NYC Open Data (public data set, no license stated)", "url": "https://data.cityofnewyork.us/d/qgc5-ecnb", "year": 2018})
+    if "--chains" in sys.argv:
+        foods = with_chains(foods, sys.argv[sys.argv.index("--chains") + 1])
+        attribution.insert(1, CHAIN_SOURCE)
     # one JSON value per line: a header, then one food per line (so the app can read a row without parsing the rest)
     head = {"version": int(datetime.datetime.now().timestamp()),   # any rebuild is a new version, so the app re-indexes
              "micros": [m[0] for m in MICROS], "sources": attribution, "count": len(foods)}

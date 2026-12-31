@@ -210,7 +210,7 @@ final class FoodSearchEngineTests: XCTestCase {
                        "App/Resources/foods.sqlite is older than tools/data/foods.bin: BUILD_INDEX=1 swift test --filter test_buildBundledIndex")
         XCTAssertTrue(SearchFixture.index.sources.contains { $0.name.contains("USDA") && $0.license.contains("Public domain") })
         XCTAssertFalse(SearchFixture.index.sources.contains { $0.name.contains("Open Food Facts") }, "Open Food Facts data is never bundled")
-        XCTAssertEqual(SearchFixture.index.menuDataYear, 2018)
+        XCTAssertEqual(SearchFixture.index.menuDataYear, 2026)   // the chains' own menus come first; MenuStat (2018) is kept for chains they do not cover
         // the shipped file is never written: caching into it directly changes nothing, and nothing appears beside it
         let shipped = try LocalFoodIndex(readOnly: SearchFixture.shipped.path)
         let before = shipped.count

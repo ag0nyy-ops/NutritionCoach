@@ -1,0 +1,16 @@
+{
+ "chain": "Bonchon",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://bonchon-brand.files.svdcdn.com/production/Downloads/Nutrition-Facts_2026-july-2026.pdf", "what": "Bonchon 'Nutritional Information' PDF (9 pages, file 'Nutrition-Facts_2026-july-2026'; pages 2-6 nutrition, 7-9 allergens), linked as 'Download' from https://www.bonchon.com/downloads/nutritional-information.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were rebuilt from the PDF text layer (two tables per page, names wrapped around the value line). Fried chicken is listed per flavor (Spicy, Soy Garlic, Korean BBQ, Yangnyeom, Classic Crunch), cut (wings, drumsticks, strips, boneless, combo) and size; the guide prints two piece counts for each size (e.g. small wings 8 and 10 pcs) with no label telling them apart, so both are kept with the piece count in serving. Other tables give ounces. Versions printed as '+ X' or '-X' under an item are named 'Item + X' / 'Item - X'. 'Potsickers' was corrected to 'Potstickers'. Miso Soup is printed in both Salads and Sides with the same values and kept once under Sides. Dessert rows are listed by flavor, per piece. Obvious misprints are kept as printed (e.g. Classic Crunch large combo 23 pcs protein 1881 g, Soy Garlic medium strips protein 9 g, strips' fat calories equal to fat grams).",
+ "ordering_model": {
+  "type": "a_la_carte",
+  "component_sections": ["Sides"],
+  "note": "Fried chicken orders are listed whole by flavor, cut and size (piece count in serving). Bowls, rice, noodles and salads are listed per add-on protein. Sides are separate rows."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

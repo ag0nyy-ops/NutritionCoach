@@ -134,3 +134,4 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Slim Chickens | 103 | 67 | yes: per-piece tenders/wings/bites, sides, sauces, waffle parts | https://www.slimchickens.com/nutritional-and-allergen-info | 2026-12-31 | Done: full HTML nutrition table |
 | MISSION BBQ | 42 | 33 | yes: sides, seasonal sides, sauces and dressings | https://mission-bbq.com/menu-b/ | 2026-12-31 | Done: full 'Nutritional Info' PDF linked there (updated 8.2025, one label per item, values to two decimals) |
 | Huey Magoo's | 66 | 48 | yes: per-piece tenders/bites (breaded and grilled), sides, dips, dressings | https://hueymagoos.com/nutritional-allergen-information/ | 2026-12-31 | Done: full HTML nutrition tables |
+| Golden Chick | 7 | 42 | yes: per-piece chicken/tenders/wings/catfish, sides, dressings, sauces | https://goldenchick.com/nutrition/ | 2026-12-31 | Done: site tables (modified Oct 2022); one copied-row glitch dropped |

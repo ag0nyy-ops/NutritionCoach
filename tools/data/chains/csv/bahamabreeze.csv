@@ -1,151 +1,155 @@
-section,name,serving,kind,used_in,note,cal,fat_g,sat_fat_g,trans_fat_g,sodium_mg,carb_g,protein_g,fiber_g,cal_from_fat,chol_mg,sugar_g
-Appetizers,Beef Empanadas,1 serving,item,,,1140,62,25,1,1540,119,27,5,560,110,34
-Appetizers,Creamy Spinach Dip,1 serving,item,,,1350,94,34,0,2170,103,25,13,850,15,8
-Appetizers,Yuca Cheese Sticks,1 serving,item,,,1240,91,20,1.5,2030,93,13,8,820,80,5
-Appetizers,Chicken Tostones,1 serving,item,,,960,52,16,1,1870,85,39,8,460,120,6
-Appetizers,Whole Jamaican Jerk Wings,1 serving,item,,,1020,66,19,0,3450,25,82,0,600,495,22
-Appetizers,Classic Chicken Wings - Spicy Habanero BBQ,1 serving,item,,,790,38,12,0.5,1830,55,58,0,350,355,47
-Appetizers,Classic Chicken Wings - Buffalo,1 serving,item,,,850,65,14,1,4640,7,59,3,590,345,2
-Appetizers,Crab and Three Cheese Dip,1 serving,item,,,1190,80,24,1.5,1500,78,41,9,720,190,7
-Appetizers,Crispy Conch Fritters,1 serving,item,,,850,33,4.5,0,2410,114,27,7,290,90,50
-Appetizers,Coconut Shrimp,1 serving,item,,,610,36,8,0,1250,53,19,4,320,105,19
-Appetizers,Firecracker Shrimp,1 serving,item,,,1350,99,12,0,2690,76,39,3,890,320,8
-Soup & Salad,Bahamian Seafood Chowder (Cup),1 serving,item,,,230,21,13,0,630,7,5,<1,190,75,3
-Soup & Salad,Bahamian Seafood Chowder (Bowl),1 serving,item,,,470,42,26,0,1260,15,9,1,380,150,6
-Soup & Salad,Oyster Crackers,1 serving,item,,,60,2,0,0,50,11,1,<1,15,0,0
-Soup & Salad,Cuban Black Bean Soup (Cup),1 serving,item,,,220,11,1.5,0,1030,24,7,8,100,5,2
-Soup & Salad,Cuban Black Bean Soup (Bowl),1 serving,item,,,440,22,3.5,0,2070,48,14,17,200,15,4
-Soup & Salad,House Salad with Island Vinaigrette,1 serving,item,,,240,14,4,0,1150,26,6,4,120,10,15
-Light & Breezy Salads,Salmon Tostada Salad,1 serving,item,,,760,45,9,0,1890,52,39,11,410,95,18
-Light & Breezy Salads,Chicken Tostada Salad,1 serving,item,,,680,34,7,0.5,1970,53,45,11,310,130,19
-Light & Breezy Salads,Island Grille Steak Salad,1 serving,item,,,900,71,19,1,1440,26,45,11,640,270,5
-Light & Breezy Salads,Tropical Chicken Salad,1 serving,item,,,630,26,8,0.5,1720,63,42,8,230,140,41
-Light & Breezy Salads,Tropical Salad,Vegetarian,item,,,430,22,7,0,1300,55,9,7,200,25,34
-Handhelds,Applewood Bacon & Cheddar Burger,1 serving,item,,,1010,61,28,2,1390,53,63,4,540,245,13
-Handhelds,Grilled Burger (choice of cheese not included),1 serving,item,,,680,36,16,1.5,730,44,45,3,320,180,9
-Handhelds,American cheese,1 serving,component,cheese choice for a burger,,150,12,7,0,480,2,8,0,110,25,<1
-Handhelds,Cheddar cheese,1 serving,component,cheese choice for a burger,,180,15,9,0.5,270,<1,11,0,130,45,0
-Handhelds,Swiss cheese,1 serving,component,cheese choice for a burger,,170,12,8,0,85,2,12,0,110,40,<1
-Handhelds,Pepper-Jack cheese,1 serving,component,cheese choice for a burger,,160,13,8,0.5,260,0,11,0,120,40,0
-Handhelds,Goat Cheese,1 serving,component,cheese choice for a burger,,30,2.5,1.5,0,40,<1,2,0,25,10,0
-Handhelds,Black Bean BBQ Burger,Vegetarian,item,,,660,30,12,0,1240,77,23,19,270,75,15
-Handhelds,Honey Butter Crispy Chicken Sandwich,1 serving,item,,,970,50,12,0,1750,81,51,3,450,185,19
-Handhelds,Coconut Shrimp Tacos (2),1 serving,item,,,950,67,12,0,1760,72,17,7,600,80,18
-Handhelds,Coconut Shrimp Tacos (3),1 serving,item,,,1330,88,17,0,2580,110,27,10,790,115,26
-Handhelds,Blackened Mahi Tacos (2),1 serving,item,,,560,29,5,0,1630,47,29,8,260,85,4
-Handhelds,Blackened Mahi Tacos (3),1 serving,item,,,820,42,7,0,2420,69,43,10,370,130,7
-Handhelds,Black Bean & Guac Tacos (2),Vegetarian,item,,,770,49,7,0,1520,71,16,23,430,0,5
-Handhelds,Cuban Sandwich,1 serving,item,,,1010,47,23,0,2320,85,60,3,420,150,6
-Sides Choices for Handhelds,French Fries,1 serving,component,side for a handheld,,520,24,2,0,1330,70,6,6,220,0,<1
-Sides Choices for Handhelds,Yuca Frites,1 serving,component,side for a handheld,,450,28,3,0,400,48,1,3,250,<5,10
-Sides Choices for Handhelds,Fresh Fruit with Mango Sorbet,1 serving,component,side for a handheld,,120,0,0,0,0,32,<1,2,0,0,27
-Sides Choices for Handhelds,Cup of Black Bean Soup,1 serving,component,side for a handheld,,220,11,1.5,0,1030,24,7,8,100,5,2
-Sides Choices for Handhelds,Cup of Bahamian Seafood Chowder,1 serving,component,side for a handheld,,230,21,13,0,630,7,5,<1,190,75,3
-Sides Choices for Handhelds,Black Beans and Yellow Rice,1 serving,component,side for a handheld,,230,2.5,0,0,1070,43,7,4,20,0,2
-Create A Combo,Coconut Shrimp (4),1 serving,item,,,450,25,6,0,920,41,13,3,230,75,18
-Create A Combo,Half Cuban Sandwich,1 serving,item,,,500,23,12,0,1160,43,30,2,210,75,3
-Create A Combo,Beef Empanadas (4),1 serving,item,,,1140,62,25,1,1540,119,27,5,560,110,34
-Island Pastas,Jerk Chicken Pasta (Light),1 serving,item,,,700,35,17,0,1200,65,31,4,310,145,4
-Island Pastas,Jerk Chicken Pasta (Full),1 serving,item,,,1300,68,35,0,2340,112,58,7,620,285,7
-Island Pastas,Jerk Shrimp Pasta (Light),1 serving,item,,,680,33,17,0,1600,64,33,4,300,290,3
-Island Pastas,Jerk Shrimp Pasta (Full),1 serving,item,,,1270,65,34,0.5,3130,109,62,8,590,575,6
-Island Pastas,Rasta Pasta,1 serving,item,,,1520,84,42,1,3390,122,67,7,760,420,10
-Seaside,Island Snapper,1 serving,item,,,620,29,13,0,1920,39,50,6,260,140,6
-Seaside,Jerk Mahi Mahi,1 serving,item,,,780,46,10,0,2150,45,46,2,410,190,8
-Seaside,Tequila Sunburn Glazed Salmon,1 serving,item,,,840,34,8,0,1650,87,47,9,310,130,53
-Seaside,Grilled Salmon,1 serving,item,,,870,55,24,1,1390,43,51,5,490,195,4
-Seaside,Shrimp Pineapple Bowl,1 serving,item,,,730,17,1.5,0,3800,91,56,6,150,505,44
-Seaside,Seafood Paella,1 serving,item,,,920,36,6,1,3080,71,77,3,330,315,7
-Seaside,Coconut Shrimp (Seaside),1 serving,item,,,1160,67,20,0.5,2550,106,35,9,600,195,23
-From the Mainland,Jamaican Curry Pork Chop,1 serving,item,,,810,29,10,0,3100,76,67,10,260,135,45
-From the Mainland,Filet and Yuca Frites,1 serving,item,,,820,49,10,1,2550,56,43,6,440,110,13
-From the Mainland,Filet Mignon and Coconut Shrimp,1 serving,item,,,1270,74,16,1,3470,98,56,10,670,185,31
-From the Mainland,Skirt Steak Churrasco,1 serving,item,,,1060,53,17,1.5,2050,91,54,9,470,180,34
-From the Mainland,Stuffed Plantain Bowl,1 serving,item,,,1140,56,14,0.5,2470,118,39,11,510,115,48
-From the Mainland,Black Bean Stuffed Plantain Bowl,Vegetarian,item,,,1010,44,9,0,1380,135,23,23,390,25,51
-From the Mainland,Grilled Chicken with Cilantro-Crema (Light),1 serving,item,,,1020,57,19,1,1790,81,49,8,510,205,11
-From the Mainland,Grilled Chicken with Cilantro-Crema (Full),1 serving,item,,,1220,61,20,1,2200,88,81,9,550,315,17
-From the Mainland,Chicken Pineapple Bowl,1 serving,item,,,790,24,3,0,1540,90,53,5,220,160,43
-From the Mainland,Steak Pineapple Bowl,1 serving,item,,,730,22,4,0.5,2110,91,44,5,200,95,44
-From the Mainland,Jamaican Jerk Chicken,1 serving,item,,,1490,66,19,0,2670,118,100,10,600,305,57
-the Sweet Life,Rebecca's Key Lime Pie,1 serving,item,,,1050,38,20,1,670,164,16,3,340,265,134
-the Sweet Life,Chocolate Island,1 serving,item,,,1040,56,28,0,800,128,15,7,500,220,86
-the Sweet Life,Flaming Pineapple Butter Cake,1 serving,item,,,1380,72,44,2.5,800,160,11,1,640,270,133
-the Sweet Life,Strawberry Guava Shortcake,1 serving,item,,,580,27,11,0,460,78,7,4,250,120,55
-Kid's Menu,Bowtie Mac 'n Cheese (includes fresh fruit),1 serving,item,,,680,36,20,0.5,1190,67,20,3,330,100,7
-Kid's Menu,Grilled Chicken Breast (includes fresh fruit),1 serving,item,,,340,18,9,0.5,600,14,36,4,160,145,8
-Kid's Menu,Crispy Chicken Fingers (includes fresh fruit),1 serving,item,,,540,35,10,0.5,1200,34,25,4,310,85,7
-Kid's Menu,Burger Sliders (includes fresh fruit),1 serving,item,,,460,21,8,1,800,43,25,2,190,60,11
-Kid's Side & Beverage Choices,Broccoli,1 serving,component,kids meal side or drink,,140,13,8,0.5,200,5,3,2,120,35,1
-Kid's Side & Beverage Choices,Milk 1%,1 serving,component,kids meal side or drink,,130,3,2,0,135,15,10,0,25,15,15
-Kid's Side & Beverage Choices,Honest Super Fruit Punch,1 serving,component,kids meal side or drink,,40,0,0,0,15,10,0,0,0,0,9
-Kid's Side & Beverage Choices,Honest Appley Ever After,1 serving,component,kids meal side or drink,,40,0,0,0,15,10,0,0,0,0,9
-Gluten-sensitive (GS) Soup,GS Cuban Black Bean Soup (Cup),1 serving,item,,,220,11,1.5,0,1030,24,7,8,100,5,2
-Gluten-sensitive (GS) Soup,GS Cuban Black Bean Soup (Bowl),1 serving,item,,,440,22,3.5,0,2070,48,14,17,200,15,4
-Gluten-sensitive (GS) Salads,GS House Salad with Island Vinaigrette,1 serving,item,,,190,11,2,0,1070,21,4,4,100,0,14
-Gluten-sensitive (GS) Salads,GS Tropical Chicken Salad,1 serving,item,,,500,20,4,0,1560,47,40,7,180,125,35
-Gluten-sensitive (GS) Salads,GS Tropical Salad,Vegetarian,item,,,330,15,3,0,1150,46,7,6,140,10,34
-Gluten-sensitive (GS) Salads,GS Chicken Salad,1 serving,item,,,530,25,4,0,1850,41,40,10,230,115,17
-Gluten-sensitive (GS) Salads,GS Salmon Salad,1 serving,item,,,620,36,6,0,1780,40,34,9,330,75,17
-Gluten-sensitive (GS) Salads,GS Island Grille Steak Salad,1 serving,item,,,900,71,19,1,1440,26,45,11,640,270,5
-Gluten-sensitive (GS) Entrées,GS Jamaican Curry Pork Chop,1 serving,item,,,810,29,10,0,3100,76,67,10,260,135,45
-Gluten-sensitive (GS) Entrées,GS Grilled Chicken with Cilantro-Crema (Light),1 serving,item,,,950,53,18,1,1790,70,49,7,480,205,10
-Gluten-sensitive (GS) Entrées,GS Grilled Chicken with Cilantro-Crema (Full),1 serving,item,,,1150,58,19,1.5,2200,78,82,8,520,320,17
-Gluten-sensitive (GS) Entrées,GS Grilled Salmon with Lemon Butter,1 serving,item,,,870,55,24,1,1390,43,51,5,490,195,4
-Gluten-sensitive (GS) Entrées,GS Tequila Sunburn Glazed Salmon,1 serving,item,,,840,34,8,0,1650,87,47,9,310,130,53
-Gluten-sensitive (GS) Entrées,GS Seafood Paella,1 serving,item,,,920,36,6,1,3080,71,77,3,330,315,7
-Gluten-sensitive (GS) Entrées,GS Island Snapper,1 serving,item,,,620,29,13,0,1920,39,50,6,260,140,6
-Gluten-sensitive (GS) Entrées,GS Jerk Mahi Mahi,1 serving,item,,,780,46,10,0,2150,45,46,2,410,190,8
-Gluten-sensitive (GS) Dessert,GS Fresh Fruit with Mango Sorbet,1 serving,item,,,260,0,0,0,0,67,1,2,0,0,59
-Non-alc Beverages,Lemon Breeze,1 serving,item,,,220,0,0,0,25,57,0,1,0,0,56
-Non-alc Beverages,Strawberry Lemon Breeze,1 serving,item,,,270,0,0,0,25,70,<1,2,0,0,67
-Non-alc Beverages,Raspberry Lemon Breeze,1 serving,item,,,260,0,0,0,25,67,<1,1,0,0,66
-Non-alc Beverages,Virgin Pina Colada,1 serving,item,,,520,18,15,0,65,81,2,4,160,0,75
-Non-alc Beverages,Virgin Ultimate Pina Colada,1 serving,item,,,380,14,11,0,45,61,1,3,120,0,56
-Non-alc Beverages,Virgin Bahamarita,1 serving,item,,,120,0,0,0,15,31,0,<1,0,0,30
-Non-alc Beverages,Tropical Ice - Mango,1 serving,item,,,190,0,0,0,15,48,0,1,0,0,45
-Non-alc Beverages,Tropical Ice - Strawberry,1 serving,item,,,210,0,0,0,10,52,<1,3,0,0,47
-Non-alc Beverages,Tropical Ice - Kiwi Melon,1 serving,item,,,340,2,2,0,40,83,0,<1,20,0,79
-Non-alc Beverages,Fresh Brewed Iced Tea,1 serving,item,,,0,0,0,0,10,1,0,0,0,0,0
-Non-alc Beverages,Coke,1 serving,item,,,140,0,0,0,45,39,0,0,0,0,39
-Non-alc Beverages,Diet Coke/Coke Zero,1 serving,item,,,0,0,0,0,40,0,0,0,0,0,0
-Non-alc Beverages,Sprite,1 serving,item,,,140,0,0,0,65,38,0,0,0,0,38
-Non-alc Beverages,Dr. Pepper,1 serving,item,,,150,0,0,0,50,41,0,0,0,0,41
-Non-alc Beverages,Ginger Ale,1 serving,item,,,120,0,0,0,40,33,0,0,0,0,33
-Non-alc Beverages,Fanta Orange,1 serving,item,,,160,0,0,0,60,45,0,0,0,0,44
-Non-alc Beverages,Limeade Minutemaid,1 serving,item,,,180,0,0,0,20,50,0,0,0,0,47
-Frozen Tracks,Ultimate Pineapple,1 serving,item,,,550,10,8,0,45,86,2,4,90,0,79
-Frozen Tracks,Bahamarita,1 serving,item,,,430,0,0,0,85,71,0,<1,0,0,65
-Frozen Tracks,Ultimate Pina Colada,1 serving,item,,,610,12,10,0,55,87,2,4,110,0,80
-It's Margarita Time,Dragon Fruit Margarita,1 serving,item,,,250,0,0,0,10,35,0,0,0,0,34
-It's Margarita Time,Hot Honey Mango Margarita,1 serving,item,,,410,0,0,0,750,63,0,<1,0,0,58
-It's Margarita Time,Cocorita,1 serving,item,,,490,12,11,0,45,58,1,2,110,0,53
-It's Margarita Time,Classic Margarita,1 serving,item,,,210,0,0,0,5,21,0,0,0,0,21
-It's Margarita Time,The Ultimate Margarita,1 serving,item,,,250,0,0,0,10,25,0,0,0,0,25
-Boozy Beats,King Carnival,1 serving,item,,,300,0,0,0,10,42,0,0,0,0,40
-Boozy Beats,Guava Goose Cosmo,1 serving,item,,,160,0,0,0,5,13,0,0,0,0,12
-Boozy Beats,Rum Runner,1 serving,item,,,220,0,0,0,15,29,<1,0,0,0,28
-Fresh Hits,Mojito Cubano,1 serving,item,,,200,0,0,0,15,19,0,0,0,0,16
-Fresh Hits,Strawberry Mojito,1 serving,item,,,250,0,0,0,10,28,0,1,0,0,25
-Fresh Hits,Coconut Mojito,1 serving,item,,,260,5,4.5,0,25,35,<1,<1,50,0,31
-Juicy Jams,Bahama Mama,1 serving,item,,,240,0,0,0,15,32,<1,0,0,0,29
-Juicy Jams,Pineapple-Coconut Martini,1 serving,item,,,160,0,0,0,10,23,0,0,0,0,20
-Juicy Jams,Painkiller,1 serving,item,,,290,4.5,4,0,20,32,<1,<1,40,0,29
-Juicy Jams,Tito's Beachside Strawberry Breeze,1 serving,item,,,200,0,0,0,5,27,0,1,0,0,25
-Wines,White Wine - 6 oz.,1 serving,item,,,150,0,0,0,10,4,0,0,0,0,2
-Wines,White Wine - 9 oz.,1 serving,item,,,220,0,0,0,15,6,0,0,0,0,3
-Wines,White Wine - Bottle,1 serving,item,,,630,0,0,0,35,16,<1,0,0,0,7
-Wines,Red Wine - 6 oz.,1 serving,item,,,160,0,0,0,0,5,0,0,0,0,1
-Wines,Red Wine - 9 oz.,1 serving,item,,,230,0,0,0,0,8,0,0,0,0,2
-Wines,Red Wine - Bottle,1 serving,item,,,660,0,0,0,0,21,<1,0,0,0,5
-Beers & Ciders,Light Beer (example: Miller Light) - 12 oz.,1 serving,item,,,100,0,0,0,15,6,<1,0,0,0,0
-Beers & Ciders,Light Beer (example: Miller Light) - 20 oz.,1 serving,item,,,170,0,0,0,25,10,1,0,0,0,<1
-Beers & Ciders,Regular Beer (under 6% ABV /example: Budweiser) - 12 oz.,1 serving,item,,,150,0,0,0,15,13,2,0,0,0,0
-Beers & Ciders,Regular Beer (under 6% ABV /example: Budweiser) - 20 oz.,1 serving,item,,,260,0,0,0,25,21,3,0,0,0,0
-Beers & Ciders,High Alcohol Beer (6% ABV and up /example: Lagunitas IPA) - 12 oz.,1 serving,item,,,210,0,0,0,15,15,3,0,0,0,0
-Beers & Ciders,High Alcohol Beer (6% ABV and up /example: Lagunitas IPA) - 20 oz.,1 serving,item,,,340,0,0,0,25,25,5,0,0,0,0
-Beers & Ciders,Non-Alcoholic Beer (example: O'Douls) - 12 oz.,1 serving,item,,,130,0,0,0,45,29,<1,0,0,0,29
-Beers & Ciders,Non-Alcoholic Beer (example: O'Douls) - 20 oz.,1 serving,item,,,220,0.5,0,0,75,48,1,0,5,0,48
-Beers & Ciders,Hard Ciders (example: Angry Orchard) - 12 oz.,1 serving,item,,,200,0,0,0,15,21,0,0,0,0,21
-Beers & Ciders,Hard Ciders (example: Angry Orchard) - 20 oz.,1 serving,item,,,330,0,0,0,25,35,0,0,0,0,35
-Beers & Ciders,Hard Seltzer (White Claw) - 12 oz.,1 serving,item,,,100,0,0,0,20,2,0,0,0,0,2
+section,name,serving,kind,used_in,note,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g
+Appetizers,Beef Empanadas,,item,,,1140,560,62,25,1,110,1540,119,5,34,27
+Appetizers,Creamy Spinach Dip,,item,,,1350,850,94,34,0,15,2170,103,13,8,25
+Appetizers,Yuca Cheese Sticks,,item,,,1240,820,91,20,1.5,80,2030,93,8,5,13
+Appetizers,Chicken Tostones,,item,,,960,460,52,16,1,120,1870,85,8,6,39
+Appetizers,Whole Jamaican Jerk Wings,,item,,,1020,600,66,19,0,495,3450,25,0,22,82
+Appetizers,Classic Chicken Wings - Spicy Habanero BBQ,,item,,,790,350,38,12,0.5,355,1830,55,0,47,58
+Appetizers,Classic Chicken Wings - Buffalo,,item,,,850,590,65,14,1,345,4640,7,3,2,59
+Appetizers,Crab and Three Cheese Dip,,item,,,1190,720,80,24,1.5,190,1500,78,9,7,41
+Appetizers,Crispy Conch Fritters,,item,,,850,290,33,4.5,0,90,2410,114,7,50,27
+Appetizers,Coconut Shrimp,,item,,,610,320,36,8,0,105,1250,53,4,19,19
+Appetizers,Firecracker Shrimp,,item,,,1350,890,99,12,0,320,2690,76,3,8,39
+Soup & Salad,Bahamian Seafood Chowder,cup,item,,,230,190,21,13,0,75,630,7,<1,3,5
+Soup & Salad,Bahamian Seafood Chowder,bowl,item,,,470,380,42,26,0,150,1260,15,1,6,9
+Soup & Salad,Oyster Crackers,,component,served with soup,,60,15,2,0,0,0,50,11,<1,0,1
+Soup & Salad,Cuban Black Bean Soup,cup,item,,,220,100,11,1.5,0,5,1030,24,8,2,7
+Soup & Salad,Cuban Black Bean Soup,bowl,item,,,440,200,22,3.5,0,15,2070,48,17,4,14
+Soup & Salad,House Salad with Island Vinaigrette,,item,,,240,120,14,4,0,10,1150,26,4,15,6
+Light & Breezy Salads,Salmon Tostada Salad,,item,,,760,410,45,9,0,95,1890,52,11,18,39
+Light & Breezy Salads,Chicken Tostada Salad,,item,,,680,310,34,7,0.5,130,1970,53,11,19,45
+Light & Breezy Salads,Island Grille Steak Salad,,item,,,900,640,71,19,1,270,1440,26,11,5,45
+Light & Breezy Salads,Tropical Chicken Salad,,item,,,630,230,26,8,0.5,140,1720,63,8,41,42
+Light & Breezy Salads,Tropical Salad,,item,,vegetarian,430,200,22,7,0,25,1300,55,7,34,9
+Handhelds,Applewood Bacon & Cheddar Burger,,item,,Side choice NOT included,1010,540,61,28,2,245,1390,53,4,13,63
+Handhelds,Grilled Burger (choice of cheese not included),,item,,Side choice NOT included,680,320,36,16,1.5,180,730,44,3,9,45
+Handhelds,American (burger cheese),,component,cheese for the Grilled Burger,,150,110,12,7,0,25,480,2,0,<1,8
+Handhelds,Cheddar (burger cheese),,component,cheese for the Grilled Burger,,180,130,15,9,0.5,45,270,<1,0,0,11
+Handhelds,Swiss (burger cheese),,component,cheese for the Grilled Burger,,170,110,12,8,0,40,85,2,0,<1,12
+Handhelds,Pepper-Jack (burger cheese),,component,cheese for the Grilled Burger,,160,120,13,8,0.5,40,260,0,0,0,11
+Handhelds,Goat Cheese (burger cheese),,component,cheese for the Grilled Burger,,30,25,2.5,1.5,0,10,40,<1,0,0,2
+Handhelds,Black Bean BBQ Burger,,item,,Side choice NOT included; vegetarian,660,270,30,12,0,75,1240,77,19,15,23
+Handhelds,Honey Butter Crispy Chicken Sandwich,,item,,Side choice NOT included,970,450,50,12,0,185,1750,81,3,19,51
+Handhelds,Coconut Shrimp Tacos (2),,item,,Side choice NOT included,950,600,67,12,0,80,1760,72,7,18,17
+Handhelds,Coconut Shrimp Tacos (3),,item,,Side choice NOT included,1330,790,88,17,0,115,2580,110,10,26,27
+Handhelds,Blackened Mahi Tacos (2),,item,,Side choice NOT included,560,260,29,5,0,85,1630,47,8,4,29
+Handhelds,Blackened Mahi Tacos (3),,item,,Side choice NOT included,820,370,42,7,0,130,2420,69,10,7,43
+Handhelds,Black Bean & Guac Tacos (2),,item,,Side choice NOT included; vegetarian,770,430,49,7,0,0,1520,71,23,5,16
+Handhelds,Cuban Sandwich,,item,,Side choice NOT included,1010,420,47,23,0,150,2320,85,3,6,60
+Side Choices,French Fries,,component,side choice for a handheld or combo,,520,220,24,2,0,0,1330,70,6,<1,6
+Side Choices,Yuca Frites,,component,side choice for a handheld or combo,,450,250,28,3,0,<5,400,48,3,10,1
+Side Choices,Fresh Fruit with Mango Sorbet,,component,side choice for a handheld or combo,,120,0,0,0,0,0,0,32,2,27,<1
+Side Choices,Cup of Black Bean Soup,,component,side choice for a handheld or combo,,220,100,11,1.5,0,5,1030,24,8,2,7
+Side Choices,Cup of Bahamian Seafood Chowder,,component,side choice for a handheld or combo,,230,190,21,13,0,75,630,7,<1,3,5
+Side Choices,Black Beans and Yellow Rice,,component,side choice for a handheld or combo,,230,20,2.5,0,0,0,1070,43,4,2,7
+Create A Combo,Coconut Shrimp (4) (combo),,component,Create a Combo piece (side choice not included),,450,230,25,6,0,75,920,41,3,18,13
+Create A Combo,Half Cuban Sandwich (combo),,component,Create a Combo piece (side choice not included),,500,210,23,12,0,75,1160,43,2,3,30
+Create A Combo,Honey Butter Crispy Chicken Sandwich (combo),,component,Create a Combo piece (side choice not included),,970,450,50,12,0,185,1750,81,3,19,51
+Create A Combo,Coconut Shrimp Tacos (2) (combo),,component,Create a Combo piece (side choice not included),,950,600,67,12,0,80,1760,72,7,18,17
+Create A Combo,Grilled Burger (choice of cheese not included) (combo),,component,Create a Combo piece (side choice not included),,680,320,36,16,1.5,180,730,44,3,9,45
+Create A Combo,Beef Empanadas (4) (combo),,component,Create a Combo piece (side choice not included),,1140,560,62,25,1,110,1540,119,5,34,27
+Create A Combo,Blackened Mahi Tacos (2) (combo),,component,Create a Combo piece (side choice not included),,560,260,29,5,0,85,1630,47,8,4,29
+Island Pastas,Jerk Chicken Pasta,light,item,,,700,310,35,17,0,145,1200,65,4,4,31
+Island Pastas,Jerk Chicken Pasta,full,item,,,1300,620,68,35,0,285,2340,112,7,7,58
+Island Pastas,Jerk Shrimp Pasta,light,item,,,680,300,33,17,0,290,1600,64,4,3,33
+Island Pastas,Jerk Shrimp Pasta,full,item,,,1270,590,65,34,0.5,575,3130,109,8,6,62
+Island Pastas,Rasta Pasta,,item,,,1520,760,84,42,1,420,3390,122,7,10,67
+Seaside,Island Snapper,,item,,,620,260,29,13,0,140,1920,39,6,6,50
+Seaside,Jerk Mahi Mahi,,item,,,780,410,46,10,0,190,2150,45,2,8,46
+Seaside,Tequila Sunburn Glazed Salmon,,item,,,840,310,34,8,0,130,1650,87,9,53,47
+Seaside,Grilled Salmon,,item,,,870,490,55,24,1,195,1390,43,5,4,51
+Seaside,Shrimp Pineapple Bowl,,item,,,730,150,17,1.5,0,505,3800,91,6,44,56
+Seaside,Seafood Paella,,item,,,920,330,36,6,1,315,3080,71,3,7,77
+Seaside,Coconut Shrimp (entrée),,item,,,1160,600,67,20,0.5,195,2550,106,9,23,35
+From The Mainland,Jamaican Curry Pork Chop,,item,,,810,260,29,10,0,135,3100,76,10,45,67
+From The Mainland,Filet and Yuca Frites,,item,,,820,440,49,10,1,110,2550,56,6,13,43
+From The Mainland,Filet Mignon and Coconut Shrimp,,item,,,1270,670,74,16,1,185,3470,98,10,31,56
+From The Mainland,Skirt Steak Churrasco,,item,,,1060,470,53,17,1.5,180,2050,91,9,34,54
+From The Mainland,Stuffed Plantain Bowl,,item,,,1140,510,56,14,0.5,115,2470,118,11,48,39
+From The Mainland,Black Bean Stuffed Plantain Bowl,,item,,vegetarian,1010,390,44,9,0,25,1380,135,23,51,23
+From The Mainland,Grilled Chicken with Cilantro-Crema,light,item,,,1020,510,57,19,1,205,1790,81,8,11,49
+From The Mainland,Grilled Chicken with Cilantro-Crema,full,item,,,1220,550,61,20,1,315,2200,88,9,17,81
+From The Mainland,Chicken Pineapple Bowl,,item,,,790,220,24,3,0,160,1540,90,5,43,53
+From The Mainland,Steak Pineapple Bowl,,item,,,730,200,22,4,0.5,95,2110,91,5,44,44
+From The Mainland,Jamaican Jerk Chicken,,item,,,1490,600,66,19,0,305,2670,118,10,57,100
+The Sweet Life,Rebecca's Key Lime Pie,,item,,,1050,340,38,20,1,265,670,164,3,134,16
+The Sweet Life,Chocolate Island,,item,,,1040,500,56,28,0,220,800,128,7,86,15
+The Sweet Life,Flaming Pineapple Butter Cake,,item,,,1380,640,72,44,2.5,270,800,160,1,133,11
+The Sweet Life,Strawberry Guava Shortcake,,item,,,580,250,27,11,0,120,460,78,4,55,7
+Kid's Menu,Bowtie Mac 'n Cheese (includes fresh fruit),,item,,,680,330,36,20,0.5,100,1190,67,3,7,20
+Kid's Menu,Grilled Chicken Breast (includes fresh fruit),,item,,,340,160,18,9,0.5,145,600,14,4,8,36
+Kid's Menu,Crispy Chicken Fingers (includes fresh fruit),,item,,,540,310,35,10,0.5,85,1200,34,4,7,25
+Kid's Menu,Burger Sliders (includes fresh fruit),,item,,,460,190,21,8,1,60,800,43,2,11,25
+Kid's Side & Beverage Choices,Broccoli,,component,kids meal side or drink,,140,120,13,8,0.5,35,200,5,2,1,3
+Kid's Side & Beverage Choices,Milk 1%,,component,kids meal side or drink,,130,25,3,2,0,15,135,15,0,15,10
+Kid's Side & Beverage Choices,Honest Super Fruit Punch,,component,kids meal side or drink,,40,0,0,0,0,0,15,10,0,9,0
+Kid's Side & Beverage Choices,Honest Appley Ever After,,component,kids meal side or drink,,40,0,0,0,0,0,15,10,0,9,0
+Gluten-Sensitive Soup,Cuban Black Bean Soup (gluten sensitive),cup,item,,,220,100,11,1.5,0,5,1030,24,8,2,7
+Gluten-Sensitive Soup,Cuban Black Bean Soup (gluten sensitive),bowl,item,,,440,200,22,3.5,0,15,2070,48,17,4,14
+Gluten-Sensitive Salads,House Salad with Island Vinaigrette (gluten sensitive),,item,,,190,100,11,2,0,0,1070,21,4,14,4
+Gluten-Sensitive Salads,Tropical Chicken Salad (gluten sensitive),,item,,,500,180,20,4,0,125,1560,47,7,35,40
+Gluten-Sensitive Salads,Tropical Salad (gluten sensitive),,item,,vegetarian,330,140,15,3,0,10,1150,46,6,34,7
+Gluten-Sensitive Salads,Chicken Salad (gluten sensitive),,item,,,530,230,25,4,0,115,1850,41,10,17,40
+Gluten-Sensitive Salads,Salmon Salad (gluten sensitive),,item,,,620,330,36,6,0,75,1780,40,9,17,34
+Gluten-Sensitive Salads,Island Grille Steak Salad (gluten sensitive),,item,,,900,640,71,19,1,270,1440,26,11,5,45
+Gluten-Sensitive Entrées,Jamaican Curry Pork Chop (gluten sensitive),,item,,,810,260,29,10,0,135,3100,76,10,45,67
+Gluten-Sensitive Entrées,Grilled Chicken with Cilantro-Crema (gluten sensitive),light,item,,,950,480,53,18,1,205,1790,70,7,10,49
+Gluten-Sensitive Entrées,Grilled Chicken with Cilantro-Crema (gluten sensitive),full,item,,,1150,520,58,19,1.5,320,2200,78,8,17,82
+Gluten-Sensitive Entrées,Grilled Salmon with Lemon Butter (gluten sensitive),,item,,,870,490,55,24,1,195,1390,43,5,4,51
+Gluten-Sensitive Entrées,Tequila Sunburn Glazed Salmon (gluten sensitive),,item,,,840,310,34,8,0,130,1650,87,9,53,47
+Gluten-Sensitive Entrées,Seafood Paella (gluten sensitive),,item,,,920,330,36,6,1,315,3080,71,3,7,77
+Gluten-Sensitive Entrées,Island Snapper (gluten sensitive),,item,,,620,260,29,13,0,140,1920,39,6,6,50
+Gluten-Sensitive Entrées,Jerk Mahi Mahi (gluten sensitive),,item,,,780,410,46,10,0,190,2150,45,2,8,46
+Gluten-Sensitive Dessert,Fresh Fruit with Mango Sorbet (gluten sensitive),,item,,,260,0,0,0,0,0,0,67,2,59,1
+Non-Alcoholic Beverages,Lemon Breeze,,item,,,220,0,0,0,0,0,25,57,1,56,0
+Non-Alcoholic Beverages,Strawberry Lemon Breeze,,item,,,270,0,0,0,0,0,25,70,2,67,<1
+Non-Alcoholic Beverages,Raspberry Lemon Breeze,,item,,,260,0,0,0,0,0,25,67,1,66,<1
+Non-Alcoholic Beverages,Virgin Pina Colada,,item,,,520,160,18,15,0,0,65,81,4,75,2
+Non-Alcoholic Beverages,Virgin Ultimate Pina Colada,,item,,,380,120,14,11,0,0,45,61,3,56,1
+Non-Alcoholic Beverages,Virgin Bahamarita,,item,,,120,0,0,0,0,0,15,31,<1,30,0
+Non-Alcoholic Beverages,Tropical Ice - Mango,,item,,,190,0,0,0,0,0,15,48,1,45,0
+Non-Alcoholic Beverages,Tropical Ice - Strawberry,,item,,,210,0,0,0,0,0,10,52,3,47,<1
+Non-Alcoholic Beverages,Tropical Ice - Kiwi Melon,,item,,,340,20,2,2,0,0,40,83,<1,79,0
+Non-Alcoholic Beverages,Fresh Brewed Iced Tea,,item,,,0,0,0,0,0,0,10,1,0,0,0
+Non-Alcoholic Beverages,Coke,,item,,,140,0,0,0,0,0,45,39,0,39,0
+Non-Alcoholic Beverages,Diet Coke/Coke Zero,,item,,,0,0,0,0,0,0,40,0,0,0,0
+Non-Alcoholic Beverages,Sprite,,item,,,140,0,0,0,0,0,65,38,0,38,0
+Non-Alcoholic Beverages,Dr. Pepper,,item,,,150,0,0,0,0,0,50,41,0,41,0
+Non-Alcoholic Beverages,Ginger Ale,,item,,,120,0,0,0,0,0,40,33,0,33,0
+Non-Alcoholic Beverages,Fanta Orange,,item,,,160,0,0,0,0,0,60,45,0,44,0
+Non-Alcoholic Beverages,Limeade Minutemaid,,item,,,180,0,0,0,0,0,20,50,0,47,0
+Frozen Tracks,Ultimate Pineapple,,item,,,550,90,10,8,0,0,45,86,4,79,2
+Frozen Tracks,Bahamarita,,item,,,430,0,0,0,0,0,85,71,<1,65,0
+Frozen Tracks,Ultimate Pina Colada,,item,,,610,110,12,10,0,0,55,87,4,80,2
+It's Margarita Time,Dragon Fruit Margarita,,item,,,250,0,0,0,0,0,10,35,0,34,0
+It's Margarita Time,Hot Honey Mango Margarita,,item,,,410,0,0,0,0,0,750,63,<1,58,0
+It's Margarita Time,Cocorita,,item,,,490,110,12,11,0,0,45,58,2,53,1
+It's Margarita Time,Classic Margarita,,item,,,210,0,0,0,0,0,5,21,0,21,0
+It's Margarita Time,The Ultimate Margarita,,item,,,250,0,0,0,0,0,10,25,0,25,0
+Boozy Beats,King Carnival,,item,,,300,0,0,0,0,0,10,42,0,40,0
+Boozy Beats,Guava Goose Cosmo,,item,,,160,0,0,0,0,0,5,13,0,12,0
+Boozy Beats,Rum Runner,,item,,,220,0,0,0,0,0,15,29,0,28,<1
+Fresh Hits,Mojito Cubano,,item,,,200,0,0,0,0,0,15,19,0,16,0
+Fresh Hits,Strawberry Mojito,,item,,,250,0,0,0,0,0,10,28,1,25,0
+Fresh Hits,Coconut Mojito,,item,,,260,50,5,4.5,0,0,25,35,<1,31,<1
+Juicy Jams,Bahama Mama,,item,,,240,0,0,0,0,0,15,32,0,29,<1
+Juicy Jams,Pineapple-Coconut Martini,,item,,,160,0,0,0,0,0,10,23,0,20,0
+Juicy Jams,Painkiller,,item,,,290,40,4.5,4,0,0,20,32,<1,29,<1
+Juicy Jams,Tito's Beachside Strawberry Breeze,,item,,,200,0,0,0,0,0,5,27,1,25,0
+Wines,White Wine,6 oz,item,,,150,0,0,0,0,0,10,4,0,2,0
+Wines,White Wine,9 oz,item,,,220,0,0,0,0,0,15,6,0,3,0
+Wines,White Wine,bottle,item,,,630,0,0,0,0,0,35,16,0,7,<1
+Wines,Red Wine,6 oz,item,,,160,0,0,0,0,0,0,5,0,1,0
+Wines,Red Wine,9 oz,item,,,230,0,0,0,0,0,0,8,0,2,0
+Wines,Red Wine,bottle,item,,,660,0,0,0,0,0,0,21,0,5,<1
+Beers & Ciders,Light Beer,12 oz,item,,,100,0,0,0,0,0,15,6,0,0,<1
+Beers & Ciders,Light Beer,20 oz,item,,,170,0,0,0,0,0,25,10,0,<1,1
+Beers & Ciders,Regular Beer (under 6% ABV),12 oz,item,,,150,0,0,0,0,0,15,13,0,0,2
+Beers & Ciders,Regular Beer (under 6% ABV),20 oz,item,,,260,0,0,0,0,0,25,21,0,0,3
+Beers & Ciders,High Alcohol Beer (6% ABV and up),12 oz,item,,,210,0,0,0,0,0,15,15,0,0,3
+Beers & Ciders,High Alcohol Beer (6% ABV and up),20 oz,item,,,340,0,0,0,0,0,25,25,0,0,5
+Beers & Ciders,Non-Alcoholic Beer,12 oz,item,,,130,0,0,0,0,0,45,29,0,29,<1
+Beers & Ciders,Non-Alcoholic Beer,20 oz,item,,,220,5,0.5,0,0,0,75,48,0,48,1
+Beers & Ciders,Hard Ciders,12 oz,item,,,200,0,0,0,0,0,15,21,0,21,0
+Beers & Ciders,Hard Ciders,20 oz,item,,,330,0,0,0,0,0,25,35,0,35,0
+Beers & Ciders,Hard Seltzer,12 oz,item,,,100,0,0,0,0,0,20,2,0,2,0

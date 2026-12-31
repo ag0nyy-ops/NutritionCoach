@@ -1,0 +1,16 @@
+{
+ "chain": "Torchy's Tacos",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://deo-tenant-media.s3.bhs.io.cloud.ovh.net/36d14d49db95a7ed2965f3a28f7c9755/media/9a0f7e0a-7ed9-45fd-aa86-6b96e489b850.pdf", "what": "Torchy's Tacos '2026 Nutritional Evaluations' (6 pages, (c)2026), linked as 'Nutrition' from https://torchystacos.com/.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed; the vertical column header was read letter by letter (its column order differs from the usual label: calories, protein, carbs, calories from fat, fat, cholesterol, saturated fat, sodium, vitamin A, vitamin C, calcium, iron, fiber, sugars, trans fat). Vitamin A/C, calcium and iron are printed as percentages (header 'VITAMIN A (IU)%' etc.) and kept in their own columns. Tacos are listed as built ('on flour with poblano sauce' etc.); that part of the name moved to the note. ' - regular'/' - small' moved to serving. Fountain drinks are a 22 oz cup per the section heading, which also gives a 32 oz range of 0-340 cal. Kids meals include bottled water. 'champagne vinn' was spelled out. Values are as printed; the guide says calories are calculated as published on the menu.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Tortillas"],
+  "note": "Tacos, bowls, burritos and salads are listed whole as built; sides, chips and queso are their own rows. Tortilla rows are for swaps."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

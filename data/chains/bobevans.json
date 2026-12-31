@@ -5133,6 +5133,26 @@
   },
   {
    "section": "Kids' Menu: Pick A Side",
+   "name": "Kids' French Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 47,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "listed again in the source with different values"
+  },
+  {
+   "section": "Kids' Menu: Pick A Side",
    "name": "Kids' Carrots",
    "kind": "item",
    "serving": "1 serving",
@@ -5877,6 +5897,26 @@
   },
   {
    "section": "Farmhouse Sides",
+   "name": "French Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 47,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "listed again in the source with different values"
+  },
+  {
+   "section": "Farmhouse Sides",
    "name": "Golden Brown Home Fries",
    "kind": "item",
    "serving": "1 serving",
@@ -5893,6 +5933,26 @@
     "sugar_g": 2,
     "protein_g": 2
    }
+  },
+  {
+   "section": "Farmhouse Sides",
+   "name": "Bread & Celery Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1000,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 7
+   },
+   "note": "listed again in the source with different values"
   },
   {
    "section": "Farmhouse Sides",
@@ -6601,7 +6661,7 @@
   }
  ],
  "counts": {
-  "items": 222,
+  "items": 225,
   "components": 113
  }
 }

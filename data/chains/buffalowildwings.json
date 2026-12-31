@@ -8627,6 +8627,26 @@
   },
   {
    "section": "Appetizers",
+   "name": "Add Chili",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 24,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1380,
+    "carb_g": 21,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 30
+   },
+   "used_in": "add-on for Ultimate Nachos",
+   "note": "listed again in the source with different values"
+  },
+  {
+   "section": "Appetizers",
    "name": "Add Chicken",
    "kind": "component",
    "serving": null,
@@ -8643,6 +8663,26 @@
     "protein_g": 21
    },
    "used_in": "add-on for Ultimate Nachos"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Add House-made Guacamole",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 5,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "add-on for Ultimate Nachos",
+   "note": "listed again in the source with different values"
   },
   {
    "section": "Appetizers",
@@ -13819,6 +13859,6 @@
  ],
  "counts": {
   "items": 217,
-  "components": 498
+  "components": 500
  }
 }

@@ -1585,6 +1585,27 @@
   },
   {
    "section": "Appetizers",
+   "name": "Sweet Chili Ginger Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 670,
+    "carb_g": 32,
+    "fiber_g": "<1",
+    "sugar_g": 30,
+    "protein_g": 1
+   },
+   "used_in": "comes with Spicy Chicken Bites - Larger Portion",
+   "note": "listed again in the source with different values"
+  },
+  {
+   "section": "Appetizers",
    "name": "Texas Brisket Queso",
    "kind": "item",
    "serving": "1 serving",
@@ -3872,6 +3893,6 @@
  ],
  "counts": {
   "items": 163,
-  "components": 36
+  "components": 37
  }
 }

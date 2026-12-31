@@ -8961,6 +8961,26 @@
   },
   {
    "section": "Buffet (participating locations)",
+   "name": "(Zesty Red Sauce)",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 500,
+    "carb_g": 19,
+    "fiber_g": "<1",
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "note": "listed again in the source with different values"
+  },
+  {
+   "section": "Buffet (participating locations)",
    "name": "Montague’s All Meat Marvel®",
    "kind": "item",
    "serving": "1 slice",
@@ -9512,7 +9532,7 @@
   }
  ],
  "counts": {
-  "items": 216,
+  "items": 217,
   "components": 269
  }
 }

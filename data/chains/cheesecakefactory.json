@@ -13025,6 +13025,26 @@
    }
   },
   {
+   "section": "Create an Omelette",
+   "name": "Spinach, Mushroom, Bacon and Cheese Omelette",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 950,
+    "cal_from_fat": 720,
+    "fat_g": 80,
+    "sat_fat_g": 40,
+    "trans_fat_g": 2,
+    "chol_mg": 795,
+    "sodium_mg": 1460,
+    "carb_g": 12,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 46
+   },
+   "note": "listed again in the source with different values"
+  },
+  {
    "section": "Kids' Menu",
    "name": "Kids' Pasta with Butter and Parmesan (gluten-free)",
    "kind": "item",
@@ -13102,7 +13122,7 @@
   }
  ],
  "counts": {
-  "items": 623,
+  "items": 624,
   "components": 58
  }
 }

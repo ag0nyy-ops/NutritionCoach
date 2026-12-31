@@ -1,0 +1,16 @@
+{
+ "chain": "Twin Peaks",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://api.twinpeaksrestaurant.com/wp-content/uploads/TP-ANI-MASTER-Sent-07.06.2026.pdf", "what": "Twin Peaks 'Nutrition and Allergen Information as of July 6, 2026' (pages 1-4 of a 16-page file), linked as 'Download Guide' under 'Nutrition & Allergen Guide' from https://twinpeaksrestaurant.com/menu.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed; allergen and cross-contact marks were dropped. Only pages 1-4 (dated July 6, 2026) were used: the same file continues with older-dated copies of the guide (May 30, May 29 and March 4, 2026). Indented rows were joined to their heading (Double Stacked Nachos, Street Tacos, Southwest Salad, Twice Baked Potato, Kids Chicken Timbers); rib rack sizes, chili bowl/cup, dressing pours, wing counts and fountain sizes (10 fl oz) are in serving. Each section's 'Listed without ...' text is kept as a note. The repeated 'Add Entrée Side' fries rows (identical values in several sections) are kept once. '--'/'---' (info not available: American and Provolone trans fat) are blank. The table has no calories-from-fat column. Values are as printed, including 159.5 mg cholesterol (Sweet Heat Shrimp Tacos) and 29.7 g sugar (Mango Margarita).",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Wing Sauces & Rubs", "Wings Add-Ons", "Salad Dressings", "Sides"],
+  "note": "Wings are listed per 6 without sauce/rub, dressing or celery: add a Wing Sauces & Rubs row (per 6 wings) and a dressing row. Burgers, sandwiches and tacos are listed without fries/chips: add an entrée side row. Salads are listed without dressing. Kids meals are listed without the kids side. Chicken & Shrimp Combo items are listed separately (one row per protein)."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

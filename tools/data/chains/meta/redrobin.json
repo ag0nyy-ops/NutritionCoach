@@ -1,0 +1,26 @@
+{
+ "chain": "Red Robin",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.redrobin.com/sites/default/files/2023-12/0124_NS_US-ALL.pdf",
+   "what": "Red Robin's Nutritional Guide (U.S., 'Live Date: 10/02/2023', footer US-ALL_0124), linked as 'download a PDF here' from redrobin.com/nutrition-information. Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the 10-page guide was read from the PDF's text layer and checksummed. It is the newest PDF Red Robin links (Oct 2023); the site also links a location-based calculator that needs a restaurant picked, which was not used. Some rows look like printing errors and are kept as printed: kids burgers list 10-11 g trans fat, and Root Beer Float, Sundae and Gooey Chocolate Brownie Cake list more saturated fat than total fat. Two entrées are printed as a high and low end of a range (Tsunami Shrimp, Whiskey River BBQ Ribs); both rows are kept.",
+ "ordering_model": {
+  "type": "build_your_own_burger_plus_fixed_menu",
+  "component_sections": [
+   "Fun With Buns (bun choice) and Pick Your Protein (patty choice)",
+   "Cheeses",
+   "Substitutions & Sides (fries, onion rings, toppings, avocado, bacon)",
+   "Dipping Sauces",
+   "Salad Dressings in 2 oz and 3 oz"
+  ],
+  "note": "Burgers, sandwiches, wraps and kids meals are listed without sides. Bottomless Steak Fries are listed per serving and per 8 oz."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

@@ -1,0 +1,16 @@
+{
+ "chain": "Rubio's Coastal Grill",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://rubios.com/nutrition-allergen/", "what": "Rubio's Coastal Grill 'Nutrition & Allergen Info' page, 'Nutrition Guide' HTML table (171 items; page modified 2026-08-06, allergen chart 'Updated June 2026'), linked as 'Nutrition & Allergens' from https://www.rubios.com/.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied cell by cell from the page's Nutrition Guide table and checksummed. One-cell rows are section headings (their notes, e.g. taco plates add chips and pinto beans for +320 kcal, kids meals exclude sides and drinks, salads and bowls include dressings) or drink-size headings (regular 22 oz, large 30 oz, kids 12 oz, no ice), which went to serving. Numeric serving sizes are ounces. Burrito, salad and bowl bases are listed without protein and are components; 'Add ...' protein rows and kids sides are components. Exact repeats (the kids sides listed under both kids sections) were dropped. 'Add French Fries 1 Serving' had its serving in the name cell. The two alcohol rows print text ('Calories: 110-150 kcal'); the beer range is shown as its highest value with the range in the note. Norwegian Lobster has no values and was skipped. Typos fixed: 'Grilled FIsh', 'Beer -Battered', 'Pomegrante'. Values are as printed.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["Burritos", "Salads & Bowls", "Shareables", "Kids Meals", "Sauces, Dressings & Salsas"],
+  "note": "Signature tacos, burritos and plates are listed whole. Burrito/salad/bowl 'Base, no protein' rows need a protein row ('Add Grilled Shrimp', 'Add All Natural Steak' etc.). Kids entrees need two kids side rows. Taco plates add chips and pinto beans (+320 kcal)."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

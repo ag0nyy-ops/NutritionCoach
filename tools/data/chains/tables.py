@@ -26,6 +26,7 @@ CHAINS = {
     'schlotzskys': ({'Dressings': 'salad dressing', 'Sides': 'side', 'Buns Tortillas': 'bread'}, {'Catering': 'catering', "Kids' Menu": 'kids'}),
     'ljs': ({'ADD A PIECE': 'add a piece to a meal', 'SAUCES & CONDIMENTS': 'sauce or condiment', 'SIDES': 'side', 'A&W Sides': 'side'}, {}),
     'cinnabon': ({'Add Ons': 'add-on'}, {}),
+    'auntieannes': ({'Dips': 'dip'}, {}),
 }
 def title(s):
     if s.islower(): return s.title().replace("'S", "'s")

@@ -4,22 +4,27 @@
  "retrieved": "2026-12-31",
  "sources": [
   {
-   "url": "https://bjsrestaurants.scene7.com/is/content/bjsrestaurants/0426_BJS_NUTRIpdf",
-   "what": "BJ's Nutritional Guide (November 2026), linked from bjsrestaurants.com/marketing-pages/allergen-and-nutritional-guides: calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "url": "https://services1.bjsrestaurants.com/BJSS/images/BJsNutritionInfo.pdf",
+   "what": "BJ's Nutritional Guide, June 2026 (footer code 0626_BJS_NUTRI, 31 pages; nutrition on pages 1-15, the allergen menu after), on BJ's own services1.bjsrestaurants.com host. Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein. Its fine print still says 'updated as of April 2025'.",
    "used_for": "every row"
+  },
+  {
+   "url": "https://www.bjsrestaurants.com/marketing-pages/allergen-and-nutritional-guides",
+   "what": "BJ's Allergen & Nutritional Guides page; on 2026-12-31 its 'NUTRITIONAL GUIDE (PDF)' link pointed to an April 2026 edition (0426_BJS_NUTRI on bjsrestaurants.scene7.com). The June 2026 edition above is newer and was used instead.",
+   "used_for": "where the guide is linked"
   }
  ],
- "extraction_note": "Every row of the guide was read from the PDF's text layer; names wrapped over several lines are joined. Pizzas are per slice or square where the guide says so; beers carry their fluid ounces. Test items are left out.",
+ "extraction_note": "Every row was read from the PDF's text layer and checksummed; names that wrap over two or three lines were joined. The Brewhouse Bites Sampler is printed once for every wing, dip and sauce combination and each combination is kept. Pizzas are per slice (deep dish, gluten-free thin crust) or per square (tavern-cut), as printed. Beers are 16 fl oz unless the name says 12 oz, plus a 22 oz section. Rows repeated in the limited-time pages are dropped. Kids' entrees are listed without their side. Kept as printed and noted: seven pizza toppings print saturated fat above total fat or sugars above carbohydrates.",
  "ordering_model": {
-  "type": "fixed_menu",
+  "type": "fixed_menu_with_build_your_own_pizza",
   "component_sections": [
-   "Add-Ons",
-   "Burger Add-Ons",
-   "Signature Dressings",
-   "Signature Dry Rubs And Sauces",
-   "Steak Toppers"
+   "wing sauces and dry rubs (3 fl oz)",
+   "steak toppers, protein add-ons, burger add-ons and cheese choices",
+   "salad dressings",
+   "pizza toppings per slice by size (personal, shareable, large deep dish), per slice on gluten-free thin crust, per square on tavern-cut",
+   "kids' pasta build (pasta, sauce, add), catering salad add-ons"
   ],
-  "note": "Dishes are listed as published."
+  "note": "Build-your-own pizza: start from Classic Cheese Deep Dish (same size) per slice and add each topping row for that size. Wings are listed without sauce; add a sauce or rub row."
  },
  "modifier_vocabulary": {
   "confirmed": [],
@@ -44,6 +49,25 @@
     "fiber_g": 4,
     "sugar_g": 3,
     "protein_g": 34
+   }
+  },
+  {
+   "section": "Shareable Appetizers",
+   "name": "Ahi Poke (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 155,
+    "fat_g": 17,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 51,
+    "sodium_mg": 1552,
+    "carb_g": 41,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 36
    }
   },
   {
@@ -86,7 +110,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Housemade Guacamole, Wing Rub Choice Dill Pickle Ranch Dry Rub",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Housemade Guacamole and Dill Pickle Ranch Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -105,7 +129,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Housemade Guacamole, Wing Rub Choice Lemon Pepper Sesame Dry Rub",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Housemade Guacamole and Lemon Pepper Sesame Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -124,7 +148,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice BJ's Peppered BBQ",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Housemade Guacamole and BJ's Peppered BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -143,7 +167,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Honey BBQ",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Housemade Guacamole and Honey BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -162,7 +186,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Hot Honey Buffalo",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Housemade Guacamole and Hot Honey Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -181,7 +205,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Nashville Hot",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Housemade Guacamole and Nashville Hot",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -200,7 +224,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Sweet & Spicy Asian Glaze",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Housemade Guacamole and Sweet & Spicy Asian Glaze",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -219,7 +243,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Tatonka Stout Buffalo",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Housemade Guacamole and Tatonka Stout Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -238,7 +262,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Spinach and Artichoke Dip, Wing Rub Choice Dill Pickle Ranch Dry Rub",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Spinach and Artichoke Dip and Dill Pickle Ranch Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -257,7 +281,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Spinach and Artichoke Dip, Wing Rub Choice Lemon Pepper Sesame Dry Rub",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Spinach and Artichoke Dip and Lemon Pepper Sesame Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -276,7 +300,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice BJ's Peppered BBQ",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Spinach and Artichoke Dip and BJ's Peppered BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -295,7 +319,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Honey BBQ",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Spinach and Artichoke Dip and Honey BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -314,7 +338,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Hot Honey Buffalo",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Spinach and Artichoke Dip and Hot Honey Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -333,7 +357,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Nashville Hot",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Spinach and Artichoke Dip and Nashville Hot",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -352,7 +376,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Sweet & Spicy Asian Glaze",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Spinach and Artichoke Dip and Sweet & Spicy Asian Glaze",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -371,7 +395,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Tatonka Stout Buffalo",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Spinach and Artichoke Dip and Tatonka Stout Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -390,7 +414,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Sriracha Queso Dip, Wing Rub Choice Dill Pickle Ranch Dry Rub",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Sriracha Queso Dip and Dill Pickle Ranch Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -409,7 +433,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Sriracha Queso Dip, Wing Rub Choice Lemon Pepper Sesame Dry Rub",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Sriracha Queso Dip and Lemon Pepper Sesame Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -428,7 +452,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice BJ's Peppered BBQ",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Sriracha Queso Dip and BJ's Peppered BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -447,7 +471,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Honey BBQ",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Sriracha Queso Dip and Honey BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -466,7 +490,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Hot Honey Buffalo",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Sriracha Queso Dip and Hot Honey Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -485,7 +509,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Nashville Hot",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Sriracha Queso Dip and Nashville Hot",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -504,7 +528,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Sweet & Spicy Asian Glaze",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Sriracha Queso Dip and Sweet & Spicy Asian Glaze",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -523,7 +547,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Bone-In Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Tatonka Stout Buffalo",
+   "name": "Brewhouse Bites Sampler with Bone-In Wings with Sriracha Queso Dip and Tatonka Stout Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -542,7 +566,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Housemade Guacamole, Wing Rub Choice Dill Pickle Ranch Dry Rub",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Housemade Guacamole and Dill Pickle Ranch Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -561,7 +585,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Housemade Guacamole, Wing Rub Choice Lemon Pepper Sesame Dry Rub",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Housemade Guacamole and Lemon Pepper Sesame Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -580,7 +604,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice BJ's Peppered BBQ",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Housemade Guacamole and BJ's Peppered BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -599,7 +623,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Honey BBQ",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Housemade Guacamole and Honey BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -618,7 +642,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Hot Honey Buffalo",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Housemade Guacamole and Hot Honey Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -637,7 +661,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Nashville Hot",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Housemade Guacamole and Nashville Hot",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -656,7 +680,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Sweet & Spicy Asian Glaze",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Housemade Guacamole and Sweet & Spicy Asian Glaze",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -675,7 +699,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Housemade Guacamole, Wing Sauce Choice Tatonka Stout Buffalo",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Housemade Guacamole and Tatonka Stout Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -694,7 +718,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Spinach and Artichoke Dip, Wing Rub Choice Dill Pickle Ranch Dry Rub",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Spinach and Artichoke Dip and Dill Pickle Ranch Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -713,7 +737,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Spinach and Artichoke Dip, Wing Rub Choice Lemon Pepper Sesame Dry Rub",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Spinach and Artichoke Dip and Lemon Pepper Sesame Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -732,7 +756,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice BJ's Peppered BBQ",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Spinach and Artichoke Dip and BJ's Peppered BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -751,7 +775,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Honey BBQ",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Spinach and Artichoke Dip and Honey BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -770,7 +794,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Hot Honey Buffalo",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Spinach and Artichoke Dip and Hot Honey Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -789,7 +813,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Nashville Hot",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Spinach and Artichoke Dip and Nashville Hot",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -808,7 +832,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Sweet & Spicy Asian Glaze",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Spinach and Artichoke Dip and Sweet & Spicy Asian Glaze",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -827,7 +851,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Spinach and Artichoke Dip, Wing Sauce Choice Tatonka Stout Buffalo",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Spinach and Artichoke Dip and Tatonka Stout Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -846,7 +870,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Sriracha Queso Dip, Wing Rub Choice Dill Pickle Ranch Dry Rub",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Sriracha Queso Dip and Dill Pickle Ranch Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -865,7 +889,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Sriracha Queso Dip, Wing Rub Choice Lemon Pepper Sesame Dry Rub",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Sriracha Queso Dip and Lemon Pepper Sesame Dry Rub",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -884,7 +908,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice BJ's Peppered BBQ",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Sriracha Queso Dip and BJ's Peppered BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -903,7 +927,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Honey BBQ",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Sriracha Queso Dip and Honey BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -922,7 +946,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Hot Honey Buffalo",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Sriracha Queso Dip and Hot Honey Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -941,7 +965,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Nashville Hot",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Sriracha Queso Dip and Nashville Hot",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -960,7 +984,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Sweet & Spicy Asian Glaze",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Sriracha Queso Dip and Sweet & Spicy Asian Glaze",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -979,7 +1003,7 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Brewhouse Bites Sampler with Boneless Wings with Dip Choice Sriracha Queso Dip, Wing Sauce Choice Tatonka Stout Buffalo",
+   "name": "Brewhouse Bites Sampler with Boneless Wings with Sriracha Queso Dip and Tatonka Stout Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -998,9 +1022,9 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "California Club Flatbread Pizza (Per Slice)",
+   "name": "California Club Flatbread Pizza",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "1 slice",
    "nutrients": {
     "cal": 110,
     "cal_from_fat": 48,
@@ -1188,9 +1212,9 @@
   },
   {
    "section": "Shareable Appetizers",
-   "name": "Pepperoni Extreme Flatbread Pizza (Per Slice)",
+   "name": "Pepperoni Extreme Flatbread Pizza",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "1 slice",
    "nutrients": {
     "cal": 130,
     "cal_from_fat": 71,
@@ -1320,10 +1344,10 @@
    }
   },
   {
-   "section": "Signature Dry Rubs And Sauces",
-   "name": "Wing Sauce Choice BJ's Peppered BBQ",
+   "section": "Wing Sauces & Dry Rubs",
+   "name": "BJ's Peppered BBQ",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "3 fl oz",
    "nutrients": {
     "cal": 240,
     "cal_from_fat": 0,
@@ -1336,13 +1360,14 @@
     "fiber_g": 0,
     "sugar_g": 54,
     "protein_g": 0
-   }
+   },
+   "used_in": "wing sauce or dry rub"
   },
   {
-   "section": "Signature Dry Rubs And Sauces",
-   "name": "Wing Sauce Choice Honey BBQ",
+   "section": "Wing Sauces & Dry Rubs",
+   "name": "Honey BBQ",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "3 fl oz",
    "nutrients": {
     "cal": 210,
     "cal_from_fat": 0,
@@ -1355,13 +1380,14 @@
     "fiber_g": 0,
     "sugar_g": 45,
     "protein_g": 0
-   }
+   },
+   "used_in": "wing sauce or dry rub"
   },
   {
-   "section": "Signature Dry Rubs And Sauces",
-   "name": "Wing Sauce Choice Hot Honey Buffalo",
+   "section": "Wing Sauces & Dry Rubs",
+   "name": "Hot Honey Buffalo",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "3 fl oz",
    "nutrients": {
     "cal": 250,
     "cal_from_fat": 3,
@@ -1374,13 +1400,14 @@
     "fiber_g": 0,
     "sugar_g": 57,
     "protein_g": 0
-   }
+   },
+   "used_in": "wing sauce or dry rub"
   },
   {
-   "section": "Signature Dry Rubs And Sauces",
-   "name": "Wing Sauce Choice Nashville Hot Sauce",
+   "section": "Wing Sauces & Dry Rubs",
+   "name": "Nashville Hot Sauce",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "3 fl oz",
    "nutrients": {
     "cal": 490,
     "cal_from_fat": 381,
@@ -1393,13 +1420,14 @@
     "fiber_g": 3,
     "sugar_g": 6,
     "protein_g": 3
-   }
+   },
+   "used_in": "wing sauce or dry rub"
   },
   {
-   "section": "Signature Dry Rubs And Sauces",
-   "name": "Wing Sauce Choice Sweet & Spicy Asian Glaze",
+   "section": "Wing Sauces & Dry Rubs",
+   "name": "Sweet & Spicy Asian Glaze",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "3 fl oz",
    "nutrients": {
     "cal": 180,
     "cal_from_fat": 27,
@@ -1412,13 +1440,14 @@
     "fiber_g": 0,
     "sugar_g": 33,
     "protein_g": 3
-   }
+   },
+   "used_in": "wing sauce or dry rub"
   },
   {
-   "section": "Signature Dry Rubs And Sauces",
-   "name": "Wing Sauce Choice Tatonka Stout Buffalo",
+   "section": "Wing Sauces & Dry Rubs",
+   "name": "Tatonka Stout Buffalo",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "3 fl oz",
    "nutrients": {
     "cal": 20,
     "cal_from_fat": 3,
@@ -1431,13 +1460,14 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "wing sauce or dry rub"
   },
   {
-   "section": "Signature Dry Rubs And Sauces",
-   "name": "Wing Seasoning Choice Dill Pickle Ranch Dry Rub",
+   "section": "Wing Sauces & Dry Rubs",
+   "name": "Dill Pickle Ranch Dry Rub",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "3 fl oz",
    "nutrients": {
     "cal": 40,
     "cal_from_fat": 3,
@@ -1450,13 +1480,14 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "wing sauce or dry rub"
   },
   {
-   "section": "Signature Dry Rubs And Sauces",
-   "name": "Wing Seasoning Choice Lemon Pepper Sesame Dry Rub",
+   "section": "Wing Sauces & Dry Rubs",
+   "name": "Lemon Pepper Sesame Dry Rub",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "3 fl oz",
    "nutrients": {
     "cal": 0,
     "cal_from_fat": 0,
@@ -1469,7 +1500,8 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "wing sauce or dry rub"
   },
   {
    "section": "Starter Salads",
@@ -1625,6 +1657,25 @@
   },
   {
    "section": "Starter Salads",
+   "name": "House Starter Salad, No Dressing (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 19,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 4,
+    "sodium_mg": 91,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Starter Salads",
    "name": "Caesar Starter Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -1640,6 +1691,25 @@
     "fiber_g": 3,
     "sugar_g": 3,
     "protein_g": 10
+   }
+  },
+  {
+   "section": "Starter Salads",
+   "name": "Caesar Starter Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 275,
+    "fat_g": 31,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1002,
+    "carb_g": 20,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 11
    }
   },
   {
@@ -1676,6 +1746,25 @@
     "sodium_mg": 630,
     "carb_g": 6,
     "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Starter Salads",
+   "name": "Wedge Starter Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 252,
+    "fat_g": 28,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 14,
+    "sodium_mg": 610,
+    "carb_g": 7,
+    "fiber_g": 2,
     "sugar_g": 5,
     "protein_g": 6
    }
@@ -1853,7 +1942,7 @@
   },
   {
    "section": "Steak Toppers",
-   "name": "Bleu Cheese Crumbles, Add On",
+   "name": "Bleu Cheese Crumbles",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -1868,11 +1957,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 9
-   }
+   },
+   "used_in": "steak topper"
   },
   {
    "section": "Steak Toppers",
-   "name": "Garlic Butter, Add On",
+   "name": "Garlic Butter",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -1887,11 +1977,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "steak topper"
   },
   {
    "section": "Steak Toppers",
-   "name": "Mushrooms + Onions, Add On",
+   "name": "Mushrooms + Onions",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -1906,45 +1997,8 @@
     "fiber_g": 1,
     "sugar_g": 4,
     "protein_g": 3
-   }
-  },
-  {
-   "section": "Shareable Sides",
-   "name": "Loaded Mashed Potatoes, Shareable Side",
-   "kind": "item",
-   "serving": "1 serving",
-   "nutrients": {
-    "cal": 1380,
-    "cal_from_fat": 864,
-    "fat_g": 96,
-    "sat_fat_g": 54,
-    "trans_fat_g": 0,
-    "chol_mg": 283,
-    "sodium_mg": 3576,
-    "carb_g": 74,
-    "fiber_g": 8,
-    "sugar_g": 15,
-    "protein_g": 53
-   }
-  },
-  {
-   "section": "Shareable Sides",
-   "name": "Truffle Mac & Cheese, Shareable Side",
-   "kind": "item",
-   "serving": "1 serving",
-   "nutrients": {
-    "cal": 1020,
-    "cal_from_fat": 491,
-    "fat_g": 55,
-    "sat_fat_g": 30,
-    "trans_fat_g": 0,
-    "chol_mg": 143,
-    "sodium_mg": 2148,
-    "carb_g": 81,
-    "fiber_g": 3,
-    "sugar_g": 11,
-    "protein_g": 48
-   }
+   },
+   "used_in": "steak topper"
   },
   {
    "section": "Signature Sides",
@@ -2119,6 +2173,25 @@
   },
   {
    "section": "Premium Sides",
+   "name": "Loaded Mashed Potatoes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": 633,
+    "fat_g": 70,
+    "sat_fat_g": 36,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 2122,
+    "carb_g": 37,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Premium Sides",
    "name": "Sweet Potato Fries",
    "kind": "item",
    "serving": "1 serving",
@@ -2138,7 +2211,7 @@
   },
   {
    "section": "Add-Ons",
-   "name": "Blackened Chicken, Add On",
+   "name": "Blackened Chicken",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2153,11 +2226,12 @@
     "fiber_g": 1,
     "sugar_g": 0,
     "protein_g": 40
-   }
+   },
+   "used_in": "protein add-on"
   },
   {
    "section": "Add-Ons",
-   "name": "Blackened Salmon, Add On",
+   "name": "Blackened Salmon",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2172,11 +2246,12 @@
     "fiber_g": 1,
     "sugar_g": 0,
     "protein_g": 40
-   }
+   },
+   "used_in": "protein add-on"
   },
   {
    "section": "Add-Ons",
-   "name": "Blackened Shrimp, Add On",
+   "name": "Blackened Shrimp",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2191,11 +2266,12 @@
     "fiber_g": 1,
     "sugar_g": 0,
     "protein_g": 35
-   }
+   },
+   "used_in": "protein add-on"
   },
   {
    "section": "Add-Ons",
-   "name": "Grilled Shrimp, Add On",
+   "name": "Grilled Shrimp",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2210,11 +2286,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 35
-   }
+   },
+   "used_in": "protein add-on"
   },
   {
    "section": "Add-Ons",
-   "name": "Oven-Roasted Chicken, Add On",
+   "name": "Oven-Roasted Chicken",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2229,11 +2306,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 39
-   }
+   },
+   "used_in": "protein add-on"
   },
   {
    "section": "Add-Ons",
-   "name": "Oven-Roasted Salmon, Add On",
+   "name": "Oven-Roasted Salmon",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2248,7 +2326,8 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 40
-   }
+   },
+   "used_in": "protein add-on"
   },
   {
    "section": "Specialty Entrees",
@@ -2537,9 +2616,9 @@
   },
   {
    "section": "Signature Pastas & More",
-   "name": "Garlic Knot Rolls (2 pieces)",
+   "name": "Garlic Knot Rolls",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "2 pieces",
    "nutrients": {
     "cal": 240,
     "cal_from_fat": 63,
@@ -2636,17 +2715,17 @@
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 1190,
-    "cal_from_fat": 657,
-    "fat_g": 73,
-    "sat_fat_g": 25,
+    "cal": 1170,
+    "cal_from_fat": 608,
+    "fat_g": 68,
+    "sat_fat_g": 22,
     "trans_fat_g": 0,
-    "chol_mg": 146,
-    "sodium_mg": 4416,
-    "carb_g": 88,
-    "fiber_g": 8,
-    "sugar_g": 12,
-    "protein_g": 40
+    "chol_mg": 152,
+    "sodium_mg": 4426,
+    "carb_g": 86,
+    "fiber_g": 7,
+    "sugar_g": 11,
+    "protein_g": 48
    }
   },
   {
@@ -2860,7 +2939,7 @@
   },
   {
    "section": "Burger Add-Ons",
-   "name": "Avocado, Add On",
+   "name": "Avocado",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2875,11 +2954,12 @@
     "fiber_g": 4,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
-   "name": "Cheese Choice American Cheese",
+   "name": "American Cheese",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2894,11 +2974,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 4
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
-   "name": "Cheese Choice Cheddar Cheese",
+   "name": "Cheddar Cheese",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2913,11 +2994,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 5
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
-   "name": "Cheese Choice Pepper Jack Cheese",
+   "name": "Pepper Jack Cheese",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2932,11 +3014,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 5
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
-   "name": "Cheese Choice Provolone Cheese",
+   "name": "Provolone Cheese",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2951,11 +3034,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 5
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
-   "name": "Cheese Choice Swiss Cheese",
+   "name": "Swiss Cheese",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -2970,7 +3054,8 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 7
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
@@ -2989,11 +3074,12 @@
     "fiber_g": 5,
     "sugar_g": 6,
     "protein_g": 6
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
-   "name": "Housemade Guacamole, Add On",
+   "name": "Housemade Guacamole",
    "kind": "component",
    "serving": "1 serving",
    "nutrients": {
@@ -3008,7 +3094,8 @@
     "fiber_g": 4,
     "sugar_g": 1,
     "protein_g": 1
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
@@ -3027,7 +3114,8 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 5
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Burger Add-Ons",
@@ -3046,7 +3134,8 @@
     "fiber_g": 3,
     "sugar_g": 1,
     "protein_g": 7
-   }
+   },
+   "used_in": "burger add-on"
   },
   {
    "section": "Handhelds",
@@ -3069,7 +3158,7 @@
   },
   {
    "section": "Handhelds",
-   "name": "BJ's Classic Crispy Chicken Sandwich with Wing Sauce Choice Honey BBQ",
+   "name": "BJ's Classic Crispy Chicken Sandwich with Honey BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -3088,7 +3177,7 @@
   },
   {
    "section": "Handhelds",
-   "name": "BJ's Classic Crispy Chicken Sandwich with Wing Sauce Choice Hot Honey Buffalo",
+   "name": "BJ's Classic Crispy Chicken Sandwich with Hot Honey Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -3107,7 +3196,7 @@
   },
   {
    "section": "Handhelds",
-   "name": "BJ's Classic Crispy Chicken Sandwich with Wing Sauce Choice Nashville Hot Sauce",
+   "name": "BJ's Classic Crispy Chicken Sandwich with Nashville Hot Sauce",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -3126,7 +3215,7 @@
   },
   {
    "section": "Handhelds",
-   "name": "BJ's Classic Crispy Chicken Sandwich with Wing Sauce Choice Peppered BBQ",
+   "name": "BJ's Classic Crispy Chicken Sandwich with Peppered BBQ",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -3145,7 +3234,7 @@
   },
   {
    "section": "Handhelds",
-   "name": "BJ's Classic Crispy Chicken Sandwich with Wing Sauce Choice Tatonka Stout Buffalo",
+   "name": "BJ's Classic Crispy Chicken Sandwich with Tatonka Stout Buffalo",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -3373,6 +3462,25 @@
   },
   {
    "section": "Chef-Crafted Salads",
+   "name": "Chicken Caesar Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 880,
+    "cal_from_fat": 577,
+    "fat_g": 64,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 99,
+    "sodium_mg": 2429,
+    "carb_g": 41,
+    "fiber_g": 6,
+    "sugar_g": 8,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Chef-Crafted Salads",
    "name": "Enlightened Asian Chopped Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -3392,6 +3500,25 @@
   },
   {
    "section": "Chef-Crafted Salads",
+   "name": "Enlightened Asian Chopped Salad (Cerritos, Irvine, and Manchester)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 187,
+    "fat_g": 21,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 114,
+    "sodium_mg": 1298,
+    "carb_g": 40,
+    "fiber_g": 5,
+    "sugar_g": 15,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Chef-Crafted Salads",
    "name": "Enlightened Seared Ahi Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -3407,6 +3534,25 @@
     "fiber_g": 8,
     "sugar_g": 25,
     "protein_g": 30
+   }
+  },
+  {
+   "section": "Chef-Crafted Salads",
+   "name": "Enlightened Seared Ahi Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1196,
+    "carb_g": 41,
+    "fiber_g": 11,
+    "sugar_g": 19,
+    "protein_g": 33
    }
   },
   {
@@ -3464,6 +3610,25 @@
     "fiber_g": 14,
     "sugar_g": 9,
     "protein_g": 55
+   }
+  },
+  {
+   "section": "Chef-Crafted Salads",
+   "name": "Santa Fe Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1110,
+    "cal_from_fat": 563,
+    "fat_g": 63,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 139,
+    "sodium_mg": 2328,
+    "carb_g": 75,
+    "fiber_g": 16,
+    "sugar_g": 9,
+    "protein_g": 53
    }
   },
   {
@@ -3581,6 +3746,25 @@
    }
   },
   {
+   "section": "Chef-Crafted Salads",
+   "name": "Steakhouse Wedge Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1270,
+    "cal_from_fat": 808,
+    "fat_g": 90,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 151,
+    "sodium_mg": 3389,
+    "carb_g": 62,
+    "fiber_g": 4,
+    "sugar_g": 49,
+    "protein_g": 50
+   }
+  },
+  {
    "section": "Signature Dressings",
    "name": "Balsamic Vinaigrette",
    "kind": "component",
@@ -3597,7 +3781,8 @@
     "fiber_g": 0,
     "sugar_g": 5,
     "protein_g": 0
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3616,7 +3801,8 @@
     "fiber_g": 0,
     "sugar_g": 2,
     "protein_g": 2
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3635,7 +3821,8 @@
     "fiber_g": 0,
     "sugar_g": 2,
     "protein_g": 3
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3654,7 +3841,8 @@
     "fiber_g": 0,
     "sugar_g": 8,
     "protein_g": 0
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3673,7 +3861,8 @@
     "fiber_g": 0,
     "sugar_g": 2,
     "protein_g": 0
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3692,7 +3881,8 @@
     "fiber_g": 0,
     "sugar_g": 5,
     "protein_g": 0
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3711,7 +3901,8 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3730,7 +3921,8 @@
     "fiber_g": 0,
     "sugar_g": 8,
     "protein_g": 1
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3749,7 +3941,8 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Dressings",
@@ -3768,7 +3961,8 @@
     "fiber_g": 0,
     "sugar_g": 5,
     "protein_g": 0
-   }
+   },
+   "used_in": "salad dressing (one side portion; the guide gives no size)"
   },
   {
    "section": "Signature Soups",
@@ -3961,7 +4155,7 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Broccoli Cheddar Soup, Salad Choice Caesar Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -3980,7 +4174,26 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Broccoli Cheddar Soup, Salad Choice Caesar Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 505,
+    "fat_g": 57,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 2847,
+    "carb_g": 43,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Broccoli Cheddar Soup, Salad Choice Fresh Mozzarella and Tomato Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -3999,7 +4212,7 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Broccoli Cheddar Soup, Salad Choice House Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4018,7 +4231,26 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Broccoli Cheddar Soup, Salad Choice House Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 249,
+    "fat_g": 28,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 79,
+    "sodium_mg": 1936,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Broccoli Cheddar Soup, Salad Choice Wedge Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4037,7 +4269,26 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Broccoli Cheddar Soup, Salad Choice Wedge Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 482,
+    "fat_g": 54,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 89,
+    "sodium_mg": 2455,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 14,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Chicken Tortilla Soup, Salad Choice Caesar Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4056,7 +4307,26 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Chicken Tortilla Soup, Salad Choice Caesar Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 386,
+    "fat_g": 43,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 2855,
+    "carb_g": 50,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Chicken Tortilla Soup, Salad Choice Fresh Mozzarella and Tomato Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4075,7 +4345,7 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Chicken Tortilla Soup, Salad Choice House Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4094,7 +4364,26 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Chicken Tortilla Soup, Salad Choice House Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 29,
+    "sodium_mg": 1944,
+    "carb_g": 34,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Chicken Tortilla Soup, Salad Choice Wedge Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4113,7 +4402,26 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Chicken Tortilla Soup, Salad Choice Wedge Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 363,
+    "fat_g": 40,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 39,
+    "sodium_mg": 2463,
+    "carb_g": 37,
+    "fiber_g": 6,
+    "sugar_g": 9,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Clam Chowder, Salad Choice Caesar Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4132,7 +4440,26 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Clam Chowder, Salad Choice Caesar Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 453,
+    "fat_g": 51,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 123,
+    "sodium_mg": 2198,
+    "carb_g": 56,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Clam Chowder, Salad Choice Fresh Mozzarella and Tomato Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4151,7 +4478,7 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Clam Chowder, Salad Choice House Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4170,7 +4497,26 @@
    }
   },
   {
-   "section": "Soup And Salad Combo",
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Clam Chowder, Salad Choice House Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 197,
+    "fat_g": 22,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 102,
+    "sodium_mg": 1287,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
    "name": "Soup and Salad Combo with Bowl of Clam Chowder, Salad Choice Wedge Salad",
    "kind": "item",
    "serving": "1 serving",
@@ -4185,6 +4531,25 @@
     "carb_g": 42,
     "fiber_g": 3,
     "sugar_g": 7,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Soup and Salad Combo",
+   "name": "Soup and Salad Combo with Bowl of Clam Chowder, Salad Choice Wedge Salad (Cerritos and Irvine)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 430,
+    "fat_g": 48,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 112,
+    "sodium_mg": 1806,
+    "carb_g": 43,
+    "fiber_g": 3,
+    "sugar_g": 8,
     "protein_g": 20
    }
   },
@@ -4646,8 +5011,8 @@
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Anchovies",
-   "kind": "item",
+   "name": "Anchovies topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 15,
@@ -4661,12 +5026,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Black Olives",
-   "kind": "item",
+   "name": "Black Olives topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 50,
@@ -4680,12 +5046,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Chicken",
-   "kind": "item",
+   "name": "Chicken topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 60,
@@ -4699,12 +5066,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 10
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Cup & Char Pepperoni",
-   "kind": "item",
+   "name": "Cup & Char Pepperoni topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 60,
@@ -4718,12 +5086,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Fresh Basil",
-   "kind": "item",
+   "name": "Fresh Basil topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 0,
@@ -4737,12 +5106,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Fresh Tomatoes",
-   "kind": "item",
+   "name": "Fresh Tomatoes topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -4756,12 +5126,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Green Bell Peppers",
-   "kind": "item",
+   "name": "Green Bell Peppers topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 10,
@@ -4775,12 +5146,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Housemade Meatballs",
-   "kind": "item",
+   "name": "Housemade Meatballs topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 160,
@@ -4794,12 +5166,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 7
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Italian Sausage",
-   "kind": "item",
+   "name": "Italian Sausage topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 60,
@@ -4813,12 +5186,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 6
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Jalapenos",
-   "kind": "item",
+   "name": "Jalapenos topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -4832,12 +5206,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Mushrooms",
-   "kind": "item",
+   "name": "Mushrooms topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -4851,12 +5226,14 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza",
+   "note": "sugars printed above carbohydrates; kept as printed"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Onions",
-   "kind": "item",
+   "name": "Onions topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 20,
@@ -4870,12 +5247,13 @@
     "fiber_g": 0,
     "sugar_g": 2,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Pineapple",
-   "kind": "item",
+   "name": "Pineapple topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 30,
@@ -4889,12 +5267,13 @@
     "fiber_g": 0,
     "sugar_g": 7,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Roasted Garlic",
-   "kind": "item",
+   "name": "Roasted Garlic topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -4908,12 +5287,14 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, personal deep dish pizza",
+   "note": "sugars printed above carbohydrates; kept as printed"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Smoked Bacon",
-   "kind": "item",
+   "name": "Smoked Bacon topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 45,
@@ -4927,12 +5308,14 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, personal deep dish pizza",
+   "note": "sugars printed above carbohydrates; kept as printed"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Personal Topping with Smoked Ham",
-   "kind": "item",
+   "name": "Smoked Ham topping (Personal deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 15,
@@ -4946,12 +5329,14 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, personal deep dish pizza",
+   "note": "sugars printed above carbohydrates; kept as printed"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Anchovies",
-   "kind": "item",
+   "name": "Anchovies topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 10,
@@ -4965,12 +5350,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Black Olives",
-   "kind": "item",
+   "name": "Black Olives topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 35,
@@ -4984,12 +5370,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Chicken",
-   "kind": "item",
+   "name": "Chicken topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 40,
@@ -5003,12 +5390,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 7
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Cup & Char Pepperoni",
-   "kind": "item",
+   "name": "Cup & Char Pepperoni topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 40,
@@ -5022,12 +5410,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Fresh Basil",
-   "kind": "item",
+   "name": "Fresh Basil topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 0,
@@ -5041,12 +5430,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Fresh Tomatoes",
-   "kind": "item",
+   "name": "Fresh Tomatoes topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5060,12 +5450,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Green Bell Peppers",
-   "kind": "item",
+   "name": "Green Bell Peppers topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5079,12 +5470,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Housemade Meatballs",
-   "kind": "item",
+   "name": "Housemade Meatballs topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 100,
@@ -5098,12 +5490,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 5
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Italian Sausage",
-   "kind": "item",
+   "name": "Italian Sausage topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 35,
@@ -5117,12 +5510,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 4
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Jalapenos",
-   "kind": "item",
+   "name": "Jalapenos topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5136,12 +5530,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Mushrooms",
-   "kind": "item",
+   "name": "Mushrooms topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5155,12 +5550,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Onions",
-   "kind": "item",
+   "name": "Onions topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 10,
@@ -5174,12 +5570,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Pineapple",
-   "kind": "item",
+   "name": "Pineapple topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 20,
@@ -5193,12 +5590,13 @@
     "fiber_g": 0,
     "sugar_g": 4,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Roasted Garlic",
-   "kind": "item",
+   "name": "Roasted Garlic topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 0,
@@ -5212,12 +5610,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Smoked Bacon",
-   "kind": "item",
+   "name": "Smoked Bacon topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 35,
@@ -5231,12 +5630,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Shareable Topping with Smoked Ham",
-   "kind": "item",
+   "name": "Smoked Ham topping (Shareable deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 10,
@@ -5250,12 +5650,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, shareable deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Anchovies",
-   "kind": "item",
+   "name": "Anchovies topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 15,
@@ -5269,12 +5670,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Black Olives",
-   "kind": "item",
+   "name": "Black Olives topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 40,
@@ -5288,12 +5690,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Chicken",
-   "kind": "item",
+   "name": "Chicken topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 50,
@@ -5307,12 +5710,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 8
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Cup & Char Pepperoni",
-   "kind": "item",
+   "name": "Cup & Char Pepperoni topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 50,
@@ -5326,12 +5730,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Fresh Basil",
-   "kind": "item",
+   "name": "Fresh Basil topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 0,
@@ -5345,12 +5750,14 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza",
+   "note": "saturated fat printed above total fat; kept as printed"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Fresh Tomatoes",
-   "kind": "item",
+   "name": "Fresh Tomatoes topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5364,12 +5771,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Green Bell Peppers",
-   "kind": "item",
+   "name": "Green Bell Peppers topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5383,12 +5791,13 @@
     "fiber_g": 1,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Housemade Meatballs",
-   "kind": "item",
+   "name": "Housemade Meatballs topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 130,
@@ -5402,12 +5811,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 6
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Italian Sausage",
-   "kind": "item",
+   "name": "Italian Sausage topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 45,
@@ -5421,12 +5831,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 5
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Jalapenos",
-   "kind": "item",
+   "name": "Jalapenos topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5440,12 +5851,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Mushrooms",
-   "kind": "item",
+   "name": "Mushrooms topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5459,12 +5871,14 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza",
+   "note": "saturated fat printed above total fat; kept as printed"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Onions",
-   "kind": "item",
+   "name": "Onions topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 15,
@@ -5478,12 +5892,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Pineapple",
-   "kind": "item",
+   "name": "Pineapple topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 25,
@@ -5497,12 +5912,13 @@
     "fiber_g": 0,
     "sugar_g": 5,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Roasted Garlic",
-   "kind": "item",
+   "name": "Roasted Garlic topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 0,
@@ -5516,12 +5932,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Smoked Bacon",
-   "kind": "item",
+   "name": "Smoked Bacon topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 45,
@@ -5535,12 +5952,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Build Your Own Deep Dish Pizzas",
-   "name": "Large Topping with Smoked Ham",
-   "kind": "item",
+   "name": "Smoked Ham topping (Large deep dish)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 15,
@@ -5554,7 +5972,8 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, large deep dish pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
@@ -5691,8 +6110,8 @@
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Anchovies",
-   "kind": "item",
+   "name": "Anchovies topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 15,
@@ -5706,12 +6125,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Black Olives",
-   "kind": "item",
+   "name": "Black Olives topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 35,
@@ -5725,12 +6145,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Chicken",
-   "kind": "item",
+   "name": "Chicken topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 40,
@@ -5744,12 +6165,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 7
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Cup & Char Pepperoni",
-   "kind": "item",
+   "name": "Cup & Char Pepperoni topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 30,
@@ -5763,12 +6185,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Fresh Basil",
-   "kind": "item",
+   "name": "Fresh Basil topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 0,
@@ -5782,12 +6205,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Green Bell Peppers",
-   "kind": "item",
+   "name": "Green Bell Peppers topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5801,12 +6225,13 @@
     "fiber_g": 1,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Italian Sausage",
-   "kind": "item",
+   "name": "Italian Sausage topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 100,
@@ -5820,12 +6245,13 @@
     "fiber_g": 1,
     "sugar_g": 0,
     "protein_g": 3
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Jalapenos",
-   "kind": "item",
+   "name": "Jalapenos topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 0,
@@ -5839,12 +6265,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Mushrooms",
-   "kind": "item",
+   "name": "Mushrooms topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 5,
@@ -5858,12 +6285,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Onions",
-   "kind": "item",
+   "name": "Onions topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 10,
@@ -5877,12 +6305,13 @@
     "fiber_g": 1,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Pineapple",
-   "kind": "item",
+   "name": "Pineapple topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 20,
@@ -5896,12 +6325,13 @@
     "fiber_g": 1,
     "sugar_g": 4,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Roasted Garlic",
-   "kind": "item",
+   "name": "Roasted Garlic topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 0,
@@ -5915,12 +6345,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Smoked Bacon",
-   "kind": "item",
+   "name": "Smoked Bacon topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 35,
@@ -5934,12 +6365,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza"
   },
   {
    "section": "Gluten-Free Thin-Crust Pizzas",
-   "name": "Add Smoked Ham",
-   "kind": "item",
+   "name": "Smoked Ham topping (gluten-free thin crust)",
+   "kind": "component",
    "serving": "1 slice",
    "nutrients": {
     "cal": 10,
@@ -5953,7 +6385,9 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, gluten-free thin-crust pizza",
+   "note": "saturated fat printed above total fat; kept as printed"
   },
   {
    "section": "Tavern-Cut Pizzas",
@@ -6014,8 +6448,8 @@
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Anchovies",
-   "kind": "item",
+   "name": "Anchovies topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 10,
@@ -6029,12 +6463,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Black Olives",
-   "kind": "item",
+   "name": "Black Olives topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 20,
@@ -6048,12 +6483,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Chicken",
-   "kind": "item",
+   "name": "Chicken topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 20,
@@ -6067,12 +6503,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 4
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Cup & Char Pepperoni",
-   "kind": "item",
+   "name": "Cup & Char Pepperoni topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 10,
@@ -6086,12 +6523,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Fresh Basil",
-   "kind": "item",
+   "name": "Fresh Basil topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 0,
@@ -6105,12 +6543,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Green Bell Peppers",
-   "kind": "item",
+   "name": "Green Bell Peppers topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 5,
@@ -6124,12 +6563,13 @@
     "fiber_g": 1,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Housemade Meatballs",
-   "kind": "item",
+   "name": "Housemade Meatballs topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 50,
@@ -6143,12 +6583,13 @@
     "fiber_g": 1,
     "sugar_g": 1,
     "protein_g": 3
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Italian Sausage",
-   "kind": "item",
+   "name": "Italian Sausage topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 50,
@@ -6162,12 +6603,13 @@
     "fiber_g": 1,
     "sugar_g": 0,
     "protein_g": 2
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Jalapenos",
-   "kind": "item",
+   "name": "Jalapenos topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 0,
@@ -6181,12 +6623,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Mushrooms",
-   "kind": "item",
+   "name": "Mushrooms topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 0,
@@ -6200,12 +6643,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Onions",
-   "kind": "item",
+   "name": "Onions topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 10,
@@ -6219,12 +6663,13 @@
     "fiber_g": 1,
     "sugar_g": 1,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Pineapple",
-   "kind": "item",
+   "name": "Pineapple topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 10,
@@ -6238,12 +6683,13 @@
     "fiber_g": 1,
     "sugar_g": 2,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Roasted Garlic",
-   "kind": "item",
+   "name": "Roasted Garlic topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 0,
@@ -6257,12 +6703,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 0
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Smoked Bacon",
-   "kind": "item",
+   "name": "Smoked Bacon topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 20,
@@ -6276,12 +6723,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Tavern-Cut Pizzas",
-   "name": "Add Smoked Ham",
-   "kind": "item",
+   "name": "Smoked Ham topping (tavern-cut)",
+   "kind": "component",
    "serving": "1 square",
    "nutrients": {
     "cal": 10,
@@ -6295,7 +6743,8 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "topping, tavern-cut pizza"
   },
   {
    "section": "Desserts",
@@ -6337,9 +6786,9 @@
   },
   {
    "section": "Desserts",
-   "name": "Ghirardelli Double Chocolate Chip Ice Cream (1 scoop)",
+   "name": "Ghirardelli Double Chocolate Chip Ice Cream",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "1 scoop",
    "nutrients": {
     "cal": 220,
     "cal_from_fat": 105,
@@ -6356,9 +6805,9 @@
   },
   {
    "section": "Desserts",
-   "name": "Ghirardelli Double Chocolate Chip Ice Cream (2 scoops)",
+   "name": "Ghirardelli Double Chocolate Chip Ice Cream",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "2 scoops",
    "nutrients": {
     "cal": 430,
     "cal_from_fat": 209,
@@ -6641,9 +7090,9 @@
   },
   {
    "section": "Desserts",
-   "name": "Vanilla Bean Ice Cream (1 scoop)",
+   "name": "Vanilla Bean Ice Cream",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "1 scoop",
    "nutrients": {
     "cal": 210,
     "cal_from_fat": 86,
@@ -6660,9 +7109,9 @@
   },
   {
    "section": "Desserts",
-   "name": "Vanilla Bean Ice Cream (2 scoops)",
+   "name": "Vanilla Bean Ice Cream",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "2 scoops",
    "nutrients": {
     "cal": 420,
     "cal_from_fat": 172,
@@ -7291,16 +7740,16 @@
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 210,
-    "cal_from_fat": 0,
+    "cal": 220,
+    "cal_from_fat": 1,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
-    "sodium_mg": 0,
-    "carb_g": 24,
-    "fiber_g": 0,
-    "sugar_g": 22,
+    "sodium_mg": 9,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 24,
     "protein_g": 0
    }
   },
@@ -7310,36 +7759,36 @@
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 150,
-    "cal_from_fat": 1,
+    "cal": 200,
+    "cal_from_fat": 2,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
     "sodium_mg": 17,
-    "carb_g": 37,
-    "fiber_g": 1,
-    "sugar_g": 32,
+    "carb_g": 50,
+    "fiber_g": 2,
+    "sugar_g": 42,
     "protein_g": 1
    }
   },
   {
    "section": "BJ's Signature Cocktails & Mocktails",
-   "name": "Cosmopolitan",
+   "name": "Casamigos Watermelon Margarita",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 200,
-    "cal_from_fat": 0,
+    "cal": 300,
+    "cal_from_fat": 2,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
-    "sodium_mg": 5,
-    "carb_g": 15,
-    "fiber_g": 0,
-    "sugar_g": 5,
-    "protein_g": 0
+    "sodium_mg": 204,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 38,
+    "protein_g": 1
    }
   },
   {
@@ -7367,16 +7816,16 @@
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 240,
-    "cal_from_fat": 0,
+    "cal": 310,
+    "cal_from_fat": 1,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
-    "sodium_mg": 162,
-    "carb_g": 21,
-    "fiber_g": 0,
-    "sugar_g": 12,
+    "sodium_mg": 303,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 14,
     "protein_g": 0
    }
   },
@@ -7386,16 +7835,16 @@
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 300,
-    "cal_from_fat": 0,
+    "cal": 370,
+    "cal_from_fat": 1,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
-    "sodium_mg": 162,
-    "carb_g": 25,
-    "fiber_g": 0,
-    "sugar_g": 12,
+    "sodium_mg": 303,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 14,
     "protein_g": 0
    }
   },
@@ -7405,16 +7854,16 @@
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 240,
-    "cal_from_fat": 0,
+    "cal": 310,
+    "cal_from_fat": 1,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
-    "sodium_mg": 162,
-    "carb_g": 21,
-    "fiber_g": 0,
-    "sugar_g": 12,
+    "sodium_mg": 303,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 14,
     "protein_g": 0
    }
   },
@@ -7443,16 +7892,73 @@
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 290,
+    "cal": 310,
     "cal_from_fat": 0,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
-    "sodium_mg": 115,
-    "carb_g": 39,
+    "sodium_mg": 207,
+    "carb_g": 44,
+    "fiber_g": 1,
+    "sugar_g": 36,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BJ's Signature Cocktails & Mocktails",
+   "name": "Hot Honeybee",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1,
+    "carb_g": 45,
     "fiber_g": 0,
-    "sugar_g": 33,
+    "sugar_g": 41,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BJ's Signature Cocktails & Mocktails",
+   "name": "Lucky Ducky Gone Wild",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BJ's Signature Cocktails & Mocktails",
+   "name": "Make it a Strawberry Rita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 1,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 23,
+    "carb_g": 31,
+    "fiber_g": 1,
+    "sugar_g": 22,
     "protein_g": 0
    }
   },
@@ -7477,44 +7983,6 @@
   },
   {
    "section": "BJ's Signature Cocktails & Mocktails",
-   "name": "Paradise Pomegranate Margarita",
-   "kind": "item",
-   "serving": "1 serving",
-   "nutrients": {
-    "cal": 310,
-    "cal_from_fat": 0,
-    "fat_g": 0,
-    "sat_fat_g": 0,
-    "trans_fat_g": 0,
-    "chol_mg": 0,
-    "sodium_mg": 294,
-    "carb_g": 45,
-    "fiber_g": 0,
-    "sugar_g": 43,
-    "protein_g": 0
-   }
-  },
-  {
-   "section": "BJ's Signature Cocktails & Mocktails",
-   "name": "Red Sangria",
-   "kind": "item",
-   "serving": "1 serving",
-   "nutrients": {
-    "cal": 310,
-    "cal_from_fat": 0,
-    "fat_g": 0,
-    "sat_fat_g": 0,
-    "trans_fat_g": 0,
-    "chol_mg": 0,
-    "sodium_mg": 8,
-    "carb_g": 30,
-    "fiber_g": 1,
-    "sugar_g": 23,
-    "protein_g": 0
-   }
-  },
-  {
-   "section": "BJ's Signature Cocktails & Mocktails",
    "name": "Sparkling Sangria",
    "kind": "item",
    "serving": "1 serving",
@@ -7534,59 +8002,21 @@
   },
   {
    "section": "BJ's Signature Cocktails & Mocktails",
-   "name": "Strawberry Rita",
+   "name": "Strawberry Rose Lemon Drop",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 230,
+    "cal": 250,
     "cal_from_fat": 1,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
     "sodium_mg": 1,
-    "carb_g": 26,
-    "fiber_g": 1,
-    "sugar_g": 19,
-    "protein_g": 0
-   }
-  },
-  {
-   "section": "BJ's Signature Cocktails & Mocktails",
-   "name": "Strawberry Rose Lemon Drop",
-   "kind": "item",
-   "serving": "1 serving",
-   "nutrients": {
-    "cal": 270,
-    "cal_from_fat": 0,
-    "fat_g": 0,
-    "sat_fat_g": 0,
-    "trans_fat_g": 0,
-    "chol_mg": 0,
-    "sodium_mg": 0,
-    "carb_g": 34,
-    "fiber_g": 0,
-    "sugar_g": 31,
-    "protein_g": 0
-   }
-  },
-  {
-   "section": "BJ's Signature Cocktails & Mocktails",
-   "name": "The Lucky Ducky",
-   "kind": "item",
-   "serving": "1 serving",
-   "nutrients": {
-    "cal": 350,
-    "cal_from_fat": 0,
-    "fat_g": 0,
-    "sat_fat_g": 0,
-    "trans_fat_g": 0,
-    "chol_mg": 0,
-    "sodium_mg": 35,
-    "carb_g": 56,
-    "fiber_g": 0,
-    "sugar_g": 35,
-    "protein_g": 0
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 25,
+    "protein_g": 1
    }
   },
   {
@@ -7629,20 +8059,39 @@
   },
   {
    "section": "BJ's Signature Cocktails & Mocktails",
-   "name": "White Peach Boba-Rita",
+   "name": "Watermelon Mojito",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
     "cal": 270,
-    "cal_from_fat": 0,
+    "cal_from_fat": 2,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
-    "sodium_mg": 26,
-    "carb_g": 34,
-    "fiber_g": 0,
-    "sugar_g": 28,
+    "sodium_mg": 19,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 32,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "BJ's Signature Cocktails & Mocktails",
+   "name": "White Peach Boba-Rita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 1,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 31,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 31,
     "protein_g": 0
    }
   },
@@ -7666,7 +8115,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Berry Burst Cider",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7685,7 +8134,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Brewhouse Blonde",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7704,7 +8153,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Committed Double IPA",
    "kind": "item",
    "serving": "12 fl oz",
@@ -7723,7 +8172,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Hard Root Beer",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7742,7 +8191,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Harvest Hefeweizen",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7761,7 +8210,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Hopstorm IPA",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7780,7 +8229,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Jeremiah Red",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7799,7 +8248,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's LightSwitch Lager",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7818,7 +8267,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Nutty Brewnette",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7837,7 +8286,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Oasis Amber",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7856,7 +8305,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Piranha Pale Ale",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7875,7 +8324,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Prickly Pear Hard Lemonade",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7894,7 +8343,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Sweet Sin Chocolate Porter",
    "kind": "item",
    "serving": "16 fl oz",
@@ -7913,7 +8362,7 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
+   "section": "BJ's Handcrafted Beers",
    "name": "BJ's Tatonka Stout",
    "kind": "item",
    "serving": "12 fl oz",
@@ -7932,8 +8381,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Berry Burst Cider",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Berry Burst Cider (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -7951,8 +8400,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Brewhouse Blonde",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Brewhouse Blonde (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -7970,8 +8419,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Hard Root Beer",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Hard Root Beer (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -7989,8 +8438,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Harvest Hefeweizen",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Harvest Hefeweizen (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8008,8 +8457,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Hopstorm IPA",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Hopstorm IPA (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8027,8 +8476,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Jeremiah Red",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Jeremiah Red (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8046,8 +8495,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's LightSwitch Lager",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's LightSwitch Lager (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8065,8 +8514,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Nutty Brewnette",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Nutty Brewnette (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8084,8 +8533,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Oasis Amber",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Oasis Amber (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8103,8 +8552,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Piranha Pale Ale",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Piranha Pale Ale (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8122,8 +8571,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Prickly Pear Hard Lemonade",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Prickly Pear Hard Lemonade (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8141,8 +8590,8 @@
    }
   },
   {
-   "section": "BJ's Signature Handcrafted Beers",
-   "name": "BJ's Sweet Sin Chocolate Porter",
+   "section": "BJ's Handcrafted Beers",
+   "name": "BJ's Sweet Sin Chocolate Porter (22 oz)",
    "kind": "item",
    "serving": "22 fl oz",
    "nutrients": {
@@ -8255,8 +8704,8 @@
    }
   },
   {
-   "section": "Combo",
-   "name": "Barbeque Chicken Deep Dish Pizza, Mini with Salad Choice House Salad",
+   "section": "Pizookie Meal Deal",
+   "name": "Barbeque Chicken Deep Dish Pizza, Mini with House Salad",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8274,8 +8723,8 @@
    }
   },
   {
-   "section": "Combo",
-   "name": "BJ's Classic Combo Deep Dish Pizza, Mini with Salad Choice House Salad",
+   "section": "Pizookie Meal Deal",
+   "name": "BJ's Classic Combo Deep Dish Pizza, Mini with House Salad",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8293,8 +8742,8 @@
    }
   },
   {
-   "section": "Combo",
-   "name": "BJ's Favorite Deep Dish Pizza, Mini with Salad Choice House Salad",
+   "section": "Pizookie Meal Deal",
+   "name": "BJ's Favorite Deep Dish Pizza, Mini with House Salad",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8312,8 +8761,8 @@
    }
   },
   {
-   "section": "Combo",
-   "name": "Chicken Bacon Ranch Deep Dish Pizza, Mini with Salad Choice House Salad",
+   "section": "Pizookie Meal Deal",
+   "name": "Chicken Bacon Ranch Deep Dish Pizza, Mini with House Salad",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8331,8 +8780,8 @@
    }
   },
   {
-   "section": "Combo",
-   "name": "Classic Cheese Deep Dish Pizza, Mini with Salad Choice House Salad",
+   "section": "Pizookie Meal Deal",
+   "name": "Classic Cheese Deep Dish Pizza, Mini with House Salad",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8350,8 +8799,8 @@
    }
   },
   {
-   "section": "Pizookie Meal Deal - Mini Deep Dish Pizza & House Salad",
-   "name": "Epic Five Meat Deep Dish Pizza, Mini with Salad Choice House Salad",
+   "section": "Pizookie Meal Deal",
+   "name": "Epic Five Meat Deep Dish Pizza, Mini with House Salad",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8369,8 +8818,8 @@
    }
   },
   {
-   "section": "Pizookie Meal Deal - Mini Deep Dish Pizza & House Salad",
-   "name": "Pepperoni Extreme Deep Dish Pizza, Mini with Salad Choice House Salad",
+   "section": "Pizookie Meal Deal",
+   "name": "Pepperoni Extreme Deep Dish Pizza, Mini with House Salad",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8388,8 +8837,8 @@
    }
   },
   {
-   "section": "Pizookie Meal Deal - Mini Deep Dish Pizza & House Salad",
-   "name": "Vegetarian Deep Dish Pizza, Mini with Salad Choice House Salad",
+   "section": "Pizookie Meal Deal",
+   "name": "Vegetarian Deep Dish Pizza, Mini with House Salad",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8407,48 +8856,48 @@
    }
   },
   {
-   "section": "Limited Time Only - Food",
-   "name": "16 oz. Hawaiian-Glazed Rib-eye Steak",
+   "section": "Limited Time Only: Food",
+   "name": "Graham Cracker S'mores Pizookie",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 1390,
-    "cal_from_fat": 735,
-    "fat_g": 82,
-    "sat_fat_g": 32,
+    "cal": 1680,
+    "cal_from_fat": 563,
+    "fat_g": 63,
+    "sat_fat_g": 29,
     "trans_fat_g": 0,
-    "chol_mg": 579,
-    "sodium_mg": 2256,
-    "carb_g": 30,
-    "fiber_g": 1,
-    "sugar_g": 25,
-    "protein_g": 123
+    "chol_mg": 125,
+    "sodium_mg": 771,
+    "carb_g": 257,
+    "fiber_g": 9,
+    "sugar_g": 166,
+    "protein_g": 23
    }
   },
   {
-   "section": "Limited Time Only - Food",
-   "name": "Biscoff Brown Butter Pizookie",
+   "section": "Limited Time Only: Food",
+   "name": "Korean Sweet & Spicy Chicken Sandwich",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 1650,
-    "cal_from_fat": 683,
-    "fat_g": 76,
-    "sat_fat_g": 34,
+    "cal": 1200,
+    "cal_from_fat": 404,
+    "fat_g": 45,
+    "sat_fat_g": 11,
     "trans_fat_g": 0,
-    "chol_mg": 195,
-    "sodium_mg": 684,
-    "carb_g": 223,
-    "fiber_g": 1,
-    "sugar_g": 140,
-    "protein_g": 22
+    "chol_mg": 112,
+    "sodium_mg": 4277,
+    "carb_g": 155,
+    "fiber_g": 7,
+    "sugar_g": 49,
+    "protein_g": 48
    }
   },
   {
-   "section": "Limited Time Only - Food",
-   "name": "Mike's Hot Honey Pizza, Large (per slice)",
+   "section": "Limited Time Only: Food",
+   "name": "Mike's Hot Honey Pizza, Large",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "1 slice",
    "nutrients": {
     "cal": 390,
     "cal_from_fat": 153,
@@ -8464,10 +8913,10 @@
    }
   },
   {
-   "section": "Limited Time Only - Food",
-   "name": "Mike's Hot Honey Pizza, Personal (per slice)",
+   "section": "Limited Time Only: Food",
+   "name": "Mike's Hot Honey Pizza, Personal",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "1 slice",
    "nutrients": {
     "cal": 390,
     "cal_from_fat": 127,
@@ -8483,10 +8932,10 @@
    }
   },
   {
-   "section": "Limited Time Only - Food",
-   "name": "Mike's Hot Honey Pizza, Shareable (per slice)",
+   "section": "Limited Time Only: Food",
+   "name": "Mike's Hot Honey Pizza, Shareable",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "1 slice",
    "nutrients": {
     "cal": 310,
     "cal_from_fat": 89,
@@ -8502,65 +8951,46 @@
    }
   },
   {
-   "section": "Limited Time Only - Food",
-   "name": "Nutella Gone Bananas Pizookie",
+   "section": "Limited Time Only: Beverages",
+   "name": "Firework Fizz NAB",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 1560,
-    "cal_from_fat": 694,
-    "fat_g": 77,
-    "sat_fat_g": 38,
-    "trans_fat_g": 0,
-    "chol_mg": 140,
-    "sodium_mg": 837,
-    "carb_g": 203,
-    "fiber_g": 5,
-    "sugar_g": 147,
-    "protein_g": 18
-   }
-  },
-  {
-   "section": "Limited Time Only - Beverages",
-   "name": "Caramel Macchiato Martini",
-   "kind": "item",
-   "serving": "1 serving",
-   "nutrients": {
-    "cal": 340,
+    "cal": 220,
     "cal_from_fat": 64,
     "fat_g": 7,
-    "sat_fat_g": 2,
+    "sat_fat_g": 5,
     "trans_fat_g": 0,
-    "chol_mg": 2,
-    "sodium_mg": 116,
-    "carb_g": 42,
+    "chol_mg": 0,
+    "sodium_mg": 29,
+    "carb_g": 43,
     "fiber_g": 0,
-    "sugar_g": 39,
-    "protein_g": 1
+    "sugar_g": 43,
+    "protein_g": 0
    }
   },
   {
-   "section": "Limited Time Only - Beverages",
-   "name": "Glittery Goose Sangria",
+   "section": "Limited Time Only: Beverages",
+   "name": "Hugo Spritz",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
-    "cal": 310,
+    "cal": 190,
     "cal_from_fat": 0,
     "fat_g": 0,
     "sat_fat_g": 0,
     "trans_fat_g": 0,
     "chol_mg": 0,
-    "sodium_mg": 7,
-    "carb_g": 31,
-    "fiber_g": 1,
-    "sugar_g": 22,
+    "sodium_mg": 1,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 18,
     "protein_g": 0
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Apple Juice",
+   "section": "Kids' Menu",
+   "name": "Kids' Apple Juice",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8578,8 +9008,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids BJ's Handcrafted Root Beer",
+   "section": "Kids' Menu",
+   "name": "Kids' BJ's Handcrafted Root Beer",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8597,8 +9027,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Boneless Chicken Wings with Honey BBQ Sauce",
+   "section": "Kids' Menu",
+   "name": "Kids' Boneless Chicken Wings with Honey BBQ Sauce",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8613,13 +9043,14 @@
     "fiber_g": 0,
     "sugar_g": 23,
     "protein_g": 33
-   }
+   },
+   "note": "entree only; the guide lists it without the side"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Cheese Pizza (4 pieces)",
+   "section": "Kids' Menu",
+   "name": "Kids' Cheese Pizza",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "4 pieces",
    "nutrients": {
     "cal": 560,
     "cal_from_fat": 206,
@@ -8632,11 +9063,12 @@
     "fiber_g": 3,
     "sugar_g": 4,
     "protein_g": 23
-   }
+   },
+   "note": "entree only; the guide lists it without the side"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Chicken Breast",
+   "section": "Kids' Menu",
+   "name": "Kids' Chicken Breast",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8651,11 +9083,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 39
-   }
+   },
+   "note": "entree only; the guide lists it without the side"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Chicken Tenders with Ranch Dressing",
+   "section": "Kids' Menu",
+   "name": "Kids' Chicken Tenders with Ranch Dressing",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8670,11 +9103,12 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 27
-   }
+   },
+   "note": "entree only; the guide lists it without the side"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Chocolate Milk",
+   "section": "Kids' Menu",
+   "name": "Kids' Chocolate Milk",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8692,8 +9126,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Cranberry Juice",
+   "section": "Kids' Menu",
+   "name": "Kids' Cranberry Juice",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8711,8 +9145,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Diet Dr Pepper",
+   "section": "Kids' Menu",
+   "name": "Kids' Diet Dr Pepper",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8730,8 +9164,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Diet Pepsi",
+   "section": "Kids' Menu",
+   "name": "Kids' Diet Pepsi",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8749,8 +9183,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Dr Pepper",
+   "section": "Kids' Menu",
+   "name": "Kids' Dr Pepper",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8768,8 +9202,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Fresh Fruit",
+   "section": "Kids' Menu",
+   "name": "Kids' Fresh Fruit",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8787,8 +9221,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Fries",
+   "section": "Kids' Menu",
+   "name": "Kids' Fries",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8806,8 +9240,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Happy Face Potatoes",
+   "section": "Kids' Menu",
+   "name": "Kids' Happy Face Potatoes",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8825,8 +9259,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Lemonade",
+   "section": "Kids' Menu",
+   "name": "Kids' Lemonade",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8844,8 +9278,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Mac 'n' Cheese",
+   "section": "Kids' Menu",
+   "name": "Kids' Mac 'n' Cheese",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8860,11 +9294,12 @@
     "fiber_g": 2,
     "sugar_g": 11,
     "protein_g": 12
-   }
+   },
+   "note": "entree only; the guide lists it without the side"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Milk",
+   "section": "Kids' Menu",
+   "name": "Kids' Milk",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8882,8 +9317,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Mini Burgers",
+   "section": "Kids' Menu",
+   "name": "Kids' Mini Burgers",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8898,11 +9333,12 @@
     "fiber_g": 1,
     "sugar_g": 7,
     "protein_g": 24
-   }
+   },
+   "note": "entree only; the guide lists it without the side"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Mini Corn Dogs",
+   "section": "Kids' Menu",
+   "name": "Kids' Mini Corn Dogs",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8917,11 +9353,12 @@
     "fiber_g": 0,
     "sugar_g": 8,
     "protein_g": 14
-   }
+   },
+   "note": "entree only; the guide lists it without the side"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Mountain Dew",
+   "section": "Kids' Menu",
+   "name": "Kids' Mountain Dew",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8939,8 +9376,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Orange Juice",
+   "section": "Kids' Menu",
+   "name": "Kids' Orange Juice",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -8958,9 +9395,9 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pasta, Add Chicken",
-   "kind": "item",
+   "section": "Kids' Menu",
+   "name": "Kids' Pasta, Add Chicken",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 110,
@@ -8974,12 +9411,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 20
-   }
+   },
+   "used_in": "Kids' pasta build: pick a pasta, a sauce and an optional add"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pasta, Add Meatball",
-   "kind": "item",
+   "section": "Kids' Menu",
+   "name": "Kids' Pasta, Add Meatball",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 150,
@@ -8993,12 +9431,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 7
-   }
+   },
+   "used_in": "Kids' pasta build: pick a pasta, a sauce and an optional add"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pasta, Alfredo Sauce",
-   "kind": "item",
+   "section": "Kids' Menu",
+   "name": "Kids' Pasta, Alfredo Sauce",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 230,
@@ -9012,12 +9451,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 6
-   }
+   },
+   "used_in": "Kids' pasta build: pick a pasta, a sauce and an optional add"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pasta, Butter and Parmesan Sauce",
-   "kind": "item",
+   "section": "Kids' Menu",
+   "name": "Kids' Pasta, Butter and Parmesan Sauce",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 210,
@@ -9031,12 +9471,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 1
-   }
+   },
+   "used_in": "Kids' pasta build: pick a pasta, a sauce and an optional add"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pasta, Fettuccini",
-   "kind": "item",
+   "section": "Kids' Menu",
+   "name": "Kids' Pasta, Fettuccini",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 240,
@@ -9050,12 +9491,13 @@
     "fiber_g": 2,
     "sugar_g": 3,
     "protein_g": 8
-   }
+   },
+   "used_in": "Kids' pasta build: pick a pasta, a sauce and an optional add"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pasta, Marinara Sauce",
-   "kind": "item",
+   "section": "Kids' Menu",
+   "name": "Kids' Pasta, Marinara Sauce",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 70,
@@ -9069,12 +9511,13 @@
     "fiber_g": 2,
     "sugar_g": 6,
     "protein_g": 2
-   }
+   },
+   "used_in": "Kids' pasta build: pick a pasta, a sauce and an optional add"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pasta, Penne",
-   "kind": "item",
+   "section": "Kids' Menu",
+   "name": "Kids' Pasta, Penne",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 170,
@@ -9088,12 +9531,13 @@
     "fiber_g": 2,
     "sugar_g": 2,
     "protein_g": 5
-   }
+   },
+   "used_in": "Kids' pasta build: pick a pasta, a sauce and an optional add"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pasta, Spaghetti",
-   "kind": "item",
+   "section": "Kids' Menu",
+   "name": "Kids' Pasta, Spaghetti",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 230,
@@ -9107,13 +9551,14 @@
     "fiber_g": 2,
     "sugar_g": 1,
     "protein_g": 8
-   }
+   },
+   "used_in": "Kids' pasta build: pick a pasta, a sauce and an optional add"
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pepperoni Pizza (4 pieces)",
+   "section": "Kids' Menu",
+   "name": "Kids' Pepperoni Pizza",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "4 pieces",
    "nutrients": {
     "cal": 680,
     "cal_from_fat": 309,
@@ -9129,8 +9574,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Pepsi",
+   "section": "Kids' Menu",
+   "name": "Kids' Pepsi",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -9148,8 +9593,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Starry",
+   "section": "Kids' Menu",
+   "name": "Kids' Starry",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -9167,8 +9612,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Steamed Broccoli",
+   "section": "Kids' Menu",
+   "name": "Kids' Steamed Broccoli",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -9186,8 +9631,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids Sundae",
+   "section": "Kids' Menu",
+   "name": "Kids' Sundae",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -9205,8 +9650,8 @@
    }
   },
   {
-   "section": "Kids Menu Items",
-   "name": "Kids White Cheddar Mashed Potatoes",
+   "section": "Kids' Menu",
+   "name": "Kids' White Cheddar Mashed Potatoes",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -9377,9 +9822,9 @@
   },
   {
    "section": "Catering Sandwiches",
-   "name": "California Chicken Club Mini Sandwiches (6 servings)",
+   "name": "California Chicken Club Mini Sandwiches",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "6 servings (whole tray)",
    "nutrients": {
     "cal": 3690,
     "cal_from_fat": 1681,
@@ -9396,9 +9841,9 @@
   },
   {
    "section": "Catering Sandwiches",
-   "name": "Greek Veggie Mini Sandwiches (6 servings)",
+   "name": "Greek Veggie Mini Sandwiches",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "6 servings (whole tray)",
    "nutrients": {
     "cal": 2060,
     "cal_from_fat": 909,
@@ -9415,9 +9860,9 @@
   },
   {
    "section": "Catering Sandwiches",
-   "name": "Roast Beef Mini Sandwiches (6 servings)",
+   "name": "Roast Beef Mini Sandwiches",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "6 servings (whole tray)",
    "nutrients": {
     "cal": 3250,
     "cal_from_fat": 1497,
@@ -9434,9 +9879,9 @@
   },
   {
    "section": "Catering Sandwiches",
-   "name": "Smoked Ham & Swiss Mini Sandwiches (6 servings)",
+   "name": "Smoked Ham & Swiss Mini Sandwiches",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "6 servings (whole tray)",
    "nutrients": {
     "cal": 2650,
     "cal_from_fat": 980,
@@ -9548,8 +9993,8 @@
   },
   {
    "section": "Catering Garden Fresh Salads",
-   "name": "Add Avocado, Catering",
-   "kind": "item",
+   "name": "Avocado add-on (catering salad)",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 400,
@@ -9563,12 +10008,13 @@
     "fiber_g": 15,
     "sugar_g": 1,
     "protein_g": 5
-   }
+   },
+   "used_in": "catering salad add-on"
   },
   {
    "section": "Catering Garden Fresh Salads",
-   "name": "Add Chicken, Catering",
-   "kind": "item",
+   "name": "Chicken add-on (catering salad)",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 900,
@@ -9582,12 +10028,13 @@
     "fiber_g": 0,
     "sugar_g": 1,
     "protein_g": 157
-   }
+   },
+   "used_in": "catering salad add-on"
   },
   {
    "section": "Catering Garden Fresh Salads",
-   "name": "Add Salmon, Catering",
-   "kind": "item",
+   "name": "Salmon add-on (catering salad)",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 1560,
@@ -9601,12 +10048,13 @@
     "fiber_g": 0,
     "sugar_g": 0,
     "protein_g": 158
-   }
+   },
+   "used_in": "catering salad add-on"
   },
   {
    "section": "Catering Garden Fresh Salads",
-   "name": "Add Shrimp, Catering",
-   "kind": "item",
+   "name": "Shrimp add-on (catering salad)",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 810,
@@ -9620,12 +10068,13 @@
     "fiber_g": 2,
     "sugar_g": 0,
     "protein_g": 116
-   }
+   },
+   "used_in": "catering salad add-on"
   },
   {
    "section": "Catering Garden Fresh Salads",
-   "name": "Add Tri-Tip, Catering",
-   "kind": "item",
+   "name": "Tri-Tip add-on (catering salad)",
+   "kind": "component",
    "serving": "1 serving",
    "nutrients": {
     "cal": 2140,
@@ -9639,7 +10088,8 @@
     "fiber_g": 2,
     "sugar_g": 156,
     "protein_g": 144
-   }
+   },
+   "used_in": "catering salad add-on"
   },
   {
    "section": "Catering Pasta Favorites",
@@ -9833,7 +10283,7 @@
   },
   {
    "section": "Catering Specialty Entrees",
-   "name": "BJ's Brewhouse Protein Bowl, Catering with Slow- Roasted Tri-tip",
+   "name": "BJ's Brewhouse Protein Bowl, Catering with Slow-Roasted Tri-tip",
    "kind": "item",
    "serving": "1 serving",
    "nutrients": {
@@ -10023,9 +10473,9 @@
   },
   {
    "section": "Catering Desserts",
-   "name": "Chocolate Chunk Cookies, Catering (1 cookie)",
+   "name": "Chocolate Chunk Cookies, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "1 cookie",
    "nutrients": {
     "cal": 380,
     "cal_from_fat": 118,
@@ -10042,9 +10492,9 @@
   },
   {
    "section": "Catering Desserts",
-   "name": "Chocolate Chunk Cookies, Catering (12 cookies)",
+   "name": "Chocolate Chunk Cookies, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "12 cookies",
    "nutrients": {
     "cal": 4520,
     "cal_from_fat": 1420,
@@ -10196,7 +10646,7 @@
    "section": "Catering Beverages",
    "name": "BJ's Handcrafted Black Cherry Soda, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "64 fl oz growler",
    "nutrients": {
     "cal": 860,
     "cal_from_fat": 0,
@@ -10215,7 +10665,7 @@
    "section": "Catering Beverages",
    "name": "BJ's Handcrafted Orange Cream Soda, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "64 fl oz growler",
    "nutrients": {
     "cal": 950,
     "cal_from_fat": 0,
@@ -10234,7 +10684,7 @@
    "section": "Catering Beverages",
    "name": "BJ's Handcrafted Root Beer, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "64 fl oz growler",
    "nutrients": {
     "cal": 1090,
     "cal_from_fat": 0,
@@ -10253,7 +10703,7 @@
    "section": "Catering Beverages",
    "name": "BJ's Handcrafted Vanilla Cream Soda, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "64 fl oz growler",
    "nutrients": {
     "cal": 870,
     "cal_from_fat": 0,
@@ -10272,7 +10722,7 @@
    "section": "Catering Beverages",
    "name": "Lemonade, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "64 fl oz growler",
    "nutrients": {
     "cal": 1130,
     "cal_from_fat": 0,
@@ -10291,7 +10741,7 @@
    "section": "Catering Beverages",
    "name": "Strawberry Lemonade, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "64 fl oz growler",
    "nutrients": {
     "cal": 1200,
     "cal_from_fat": 3,
@@ -10310,7 +10760,7 @@
    "section": "Catering Beverages",
    "name": "Unsweetened Black Tea, Catering",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "64 fl oz growler",
    "nutrients": {
     "cal": 0,
     "cal_from_fat": 0,
@@ -10327,7 +10777,7 @@
   }
  ],
  "counts": {
-  "items": 505,
-  "components": 37
+  "items": 431,
+  "components": 127
  }
 }

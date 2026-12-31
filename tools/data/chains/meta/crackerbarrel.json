@@ -1,0 +1,30 @@
+{
+ "chain": "Cracker Barrel",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://app.everybite.com/widget/c8c10a83",
+   "what": "Cracker Barrel's Nutrition & Allergen Guide, an EveryBite nutrition widget linked as 'Nutrition & Allergen Guide' from crackerbarrel.com/nutrition. Per dish: serving weight in grams, calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://www.crackerbarrel.com/nutrition",
+   "what": "Cracker Barrel's nutrition page, which links the guide.",
+   "used_for": "finding the guide"
+  }
+ ],
+ "extraction_note": "All 460 dishes the widget lists were read in one pass from the widget's own data (the same numbers it shows per dish) and checksummed. Pick-your-own plates listed with all zeros (Country Vegetable Plate, Classics Sampler, Pick 2 Country Combos) are left out; build them from the side rows. A dish that appears in a second menu category with the same numbers is kept once. Catering and family meal rows are whole pans or baskets. Serving weights under 20 g on drinks (Dr. Pepper) look like data errors in the widget and are left out; some calories-from-fat values (90 on several pancake platters) look off too and are kept as published.",
+ "ordering_model": {
+  "type": "plates_with_sides",
+  "component_sections": [
+   "Sauces, Salad Dressing (2 and 2.5 oz), Syrups",
+   "Add-Ons (half portions, meats for the egg sandwich, cheese, gravy)",
+   "Breads (biscuit, corn muffin, hushpuppy, bread slices)",
+   "Extras (butter, jam, apple butter, gravy cups)"
+  ],
+  "note": "Entrées are listed without their sides and bread; add Classic Sides or Premium Sides rows and a Breads row. The Country Vegetable Plate is 3 or 4 side rows."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

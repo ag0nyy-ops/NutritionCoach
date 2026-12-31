@@ -1,0 +1,16 @@
+{
+ "chain": "Pei Wei",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.peiwei.com/nutritional-information/", "what": "Pei Wei Asian Kitchen 'Nutritional Information' page (HTML tables, undated), linked as 'Nutritional Info' in the site menu and 'Nutritional Information' in the footer of https://www.peiwei.com/.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied cell by cell from the page's HTML tables and checksummed. Values are per serving: entrées, bowls, the chopped salad, rice and noodles list 2 servings per portion, so those rows are a half portion (a full portion is double). The Gluten-Free and Tofu Entrées tables repeat rows from other tables; repeats were dropped and the kept rows carry a 'gluten-free menu' note. Fixes: two dumpling calorie cells read '60 (1 pc)' and '70 (1pc)' (1-piece servings), one sodium cell read '300mg', and 'Mixes Salad Greens' was corrected to Mixed. Fountain Drink is printed as ranges; the highest value is shown and the ranges are in its note. Wagyu Spring Rolls has a blank calories-from-fat cell. Dan Dan Chicken Noodles' calories from fat (12) and Thai Coconut Curry Chicken's (310, equal to calories) are kept as printed. Values are as printed ('<1', '<5').",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Grains", "Greens", "Noodles"],
+  "note": "Entrées are listed without their base: add a rice, noodle or greens row (each also per serving, half a regular portion). Double half-portion rows for a full portion."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

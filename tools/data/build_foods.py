@@ -272,7 +272,7 @@ def chains(folder):
         for i, r in enumerate(rows):
             n = r["nutrients"]
             vals = [_chain_num(n.get(k)) for k in CHAIN_CORE]
-            if vals[0] is None or sum(v is None for v in vals[1:4]) > 1: continue
+            if vals[0] is None or vals[0] < 0 or sum(v is None for v in vals[1:4]) > 1: continue      # negative: a substitution delta, not a food
             vals = [v or 0 for v in vals]
             section = r.get("section") or ""
             name, size = names[id(r)]

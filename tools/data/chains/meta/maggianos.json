@@ -1,0 +1,12 @@
+{
+ "chain": "Maggiano's Little Italy",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://cdn.builder.io/o/assets%2Fd80894dbb7e449539fe3384e280a2583%2F3264676e2c1e460db16d60f2bdd972d7?alt=media", "what": "Maggiano's Nutrition Guide PDF (11 pages, 'Nutrition Data Effective 3/17/26'), the file behind the 'Nutrition Guide' button on https://www.maggianos.com/faq.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer (pdftotext -raw) and are kept as printed, including spelling. Columns: calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars, protein. Family style rows are one person's portion and party platters are whole platters (small serves about 8, large about 16). The gluten-free dishes are served with gluten-free fusilli.",
+ "ordering_model": {"type": "entree_with_sides", "component_sections": [], "note": "Salads can take an added protein (the 'Add ...' rows)."},
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

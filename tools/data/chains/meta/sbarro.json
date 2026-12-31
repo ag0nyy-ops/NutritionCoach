@@ -1,0 +1,16 @@
+{
+ "chain": "Sbarro",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://sbarro.com/wp-content/uploads/2022/10/Sbarro-Nutrition-and-Allergen-Info-10.12.22.pdf", "what": "Sbarro 'USA Nutritional Guide and allergen statement' (4 pages, dated 10/12/22), linked as 'Ingredients and Allergy Sheet - USA' from https://sbarro.com/us-nutritional-information/ (reached from https://sbarro.com/nutritional-information/). This is the guide Sbarro's site links today; it is from October 2022.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer; allergen and ingredient columns were left out. The guide prints each item's weight in grams (kept as serving_g) and a calories-from-fat column. Pizzas are printed per full pizza only (17 in or 14 in NY, Roman, Pan, Sicilian, Stuffed) and strombolis per full log of 4 pieces; there are no per-slice figures and no separate crust, sauce or topping rows, so pizzas are whole items. Sizes in names (10oz, 12 fl oz, Large/Reg Side, Side/Entree) were moved into the serving. Mixed Vegetables is printed as 1 serving at 2703 g, kept as printed with a note. The guide is dated October 2022, the newest the site links.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sizes",
+  "component_sections": [],
+  "note": "Pizzas and strombolis are whole (divide by slices eaten). Steam-table and salad sides are component rows that are also sold on their own; pasta sauce and meatballs are add-ons."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

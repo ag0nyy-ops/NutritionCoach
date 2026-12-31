@@ -1,0 +1,23 @@
+{
+ "chain": "Eddie V's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://media.eddiev.com/en_us/pdf/nutrition-guide-lunch-locations.pdf",
+   "what": "Eddie V's Menu Nutrition Guide for lunch locations, valid October 17, 2022: calories, fat, saturated and trans fat, sodium, carbohydrates, protein, fiber, calories from fat, cholesterol and sugar.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row with printed values was read from the PDF's text layer; wrapped names are joined. Rows without values are left out. This is an older guide (2022); values may be out of date.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [],
+  "note": "Dishes are listed as published."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

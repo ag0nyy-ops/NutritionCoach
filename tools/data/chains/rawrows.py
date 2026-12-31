@@ -11,7 +11,17 @@ CHAINS = {
              section=lambda t: bool(re.fullmatch(r"[A-Z0-9 &,'+\-]{5,}", t)) and not t.startswith(('1126', 'NOVEMBER', 'NUTRITIONAL'))),
  'firstwatch': dict(cols=BASE + ['sodium_mg', 'carb_g', 'fiber_g', 'sugar_g', 'added_sugar_g', 'protein_g'], start='2026 HOLIDAY SEASONAL LTO MENU',
                     section=lambda t: bool(re.fullmatch(r"[A-Z0-9 &,'’+\-()/.]{4,}", t)) and t not in ('ALLERGEN GUIDE', 'TREE NUTS', 'PEANUTS', 'EGGS SOY', 'MILK SHELLFISH GLUTEN', 'CELERY', 'SESAME') and 'ALLERGEN' not in t),
+ 'cheddars': dict(cols=BASE + ['protein_g', 'sodium_mg', 'carb_g', 'fiber_g', 'sugar_g'], start='APPETIZERS', section=lambda t: caps(t)),
+ 'ocharleys': dict(cols=BASE + ['sodium_mg', 'carb_g', 'fiber_g', 'sugar_g', 'protein_g'], start='APPETIZERS', section=lambda t: caps(t)),
+ 'captainds': dict(cols=BASE[:5] + ['poly_fat_g', 'mono_fat_g', 'chol_mg', 'sodium_mg', 'potassium_mg', 'carb_g', 'fiber_g', 'sugar_g', 'added_sugar_g', 'protein_g'],
+                   start='Core - Add Ons & Appetizers', section=lambda t: bool(re.match(r'(Core|LTO|Limited|Catering|Family|Beverage|Regional|Test)\b[^0-9]*$', t))),
+ 'capitalgrille': dict(cols=['cal', 'fat_g', 'sat_fat_g', 'trans_fat_g', 'sodium_mg', 'carb_g', 'protein_g', 'fiber_g', 'cal_from_fat', 'chol_mg', 'sugar_g'],
+                       start='APPETIZERS', section=lambda t: caps(t)),
+ 'eddiev': dict(cols=['cal', 'fat_g', 'sat_fat_g', 'trans_fat_g', 'sodium_mg', 'carb_g', 'protein_g', 'fiber_g', 'cal_from_fat', 'chol_mg', 'sugar_g'],
+                start='OYSTER BAR', section=lambda t: caps(t)),
 }
+PER = r'\(nutritionals listed are[^)]*\)'      # a note printed inside or beside dish names
+def caps(t): return bool(re.fullmatch(r"[A-ZÉ0-9 &,'’+\-()/.:]{4,}", t)) and bool(re.search('[A-Z]{3}', t))
 def value(v):
     m = re.match(r'(?:less than |<\s?)([\d.]+)', v)
     return '<' + m.group(1) if m else ('' if v == '-' else v.replace(',', ''))
@@ -21,7 +31,10 @@ def main(key, src, out):
     rows, seen, sec, group, buf, on = [], set(), None, None, [], False
     skip, size = False, '1 serving'
     sec = c.get('first')
-    for line in open(src, encoding='utf-8').read().split('\n'):
+    text = open(src, encoding='utf-8').read()
+    text = re.sub(r'\s*\bless than\s+(\d+)\s+(m?g)\b', r' less than \1 \2', text)      # '< 1 g' wrapped onto its own lines
+    text = re.sub(r'(less than \d+ m?g)[ ]*\n(?=(?:\d[\d.]*(?: \d| less|$)|less than))', r'\1 ', text, flags=re.M)
+    for line in text.split('\n'):
         t = re.sub(r'\s+', ' ', line.replace('\f', '').replace('®', '').replace('™', '')).strip()
         if not on:
             if t != c['start']: continue
@@ -47,14 +60,17 @@ def main(key, src, out):
             elif t.endswith('#N/A') or re.search(r'\((g|mg|kcal|Grams|Milligrams|cal)\)|^(Page \d|Menu Item|Calories|Total |from Fat|Added |Dietary |1126_)|calories a day', t): buf = []
             else: buf.append(t)
             continue
-        name = m.group(1).strip()
+        name = re.sub(PER, '', m.group(1)).strip()
         vals = [value(v) for v in re.findall(r'(?:^|\s)(%s)' % N, m.group(2))]
         assert len(vals) == n, line
         if not name:                       # the name is on the line(s) above
-            name = ' '.join(buf[-3:]).strip()
+            name = re.sub(PER, '', ' '.join(buf[-3:])).strip()
             if not name: continue
-        buf = []
-        name = re.sub(r'^COMBO cont\. ', '', name).strip(' *')
+        prev, buf = buf, []
+        if key == 'ocharleys' and prev and (name[:1].islower() or name in ('Ribs', 'Boom') or prev[-1].endswith((',', ' w/', ' &', ' and', ' with', ' no'))):
+            name = prev[-1] + ' ' + name                        # the name's first line is above the values
+        name = re.sub(r'^COMBO cont\. |\(nutritionals listed are[^)]*\)', '', name).strip(' *')
+        name = re.sub(r'\s+', ' ', name)
         serving, m3 = size, re.match(r'^(.*?) \((\d+ oz)\)$', name)
         if m3 and key == 'bjs': name, serving = m3.group(1), m3.group(2).replace(' oz', ' fl oz')
         if '(TEST)' in name or name.startswith('GS ') and key == 'bjs': continue

@@ -1,0 +1,2794 @@
+{
+ "chain": "Cinnabon",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/zqt8tllj2cy0/3HxHxw2WutdoYyzmfl7Xfe/a610cd26ba1f31721f764fbdba705b1d/Nutritional_Guide_DOMESTIC_W3_2026.pdf",
+   "what": "Cinnabon's domestic Nutritional Guide (W3 2026), linked from cinnabon.com. Serving size, calories, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, total sugars, added sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF text layer and checked for a full set of columns. Values are as printed, likely typos included. Serving weights are not published. Rows that did not print all eleven values are left out.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "add-ons"
+  ],
+  "note": "Items are listed whole."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Classic Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 37,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1150,
+    "carb_g": 129,
+    "fiber_g": 2,
+    "sugar_g": 61,
+    "added_sugar_g": 59,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Caramel Pecanbon®",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 1090,
+    "fat_g": 51,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.5,
+    "chol_mg": 65,
+    "sodium_mg": 1280,
+    "carb_g": 149,
+    "fiber_g": 4,
+    "sugar_g": 77,
+    "added_sugar_g": 75,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "TurtleBon Classic Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 53,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0.5,
+    "chol_mg": 60,
+    "sodium_mg": 1270,
+    "carb_g": 149,
+    "fiber_g": 5,
+    "sugar_g": 76,
+    "added_sugar_g": 74,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Caramel Lover's Classic Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 1000,
+    "fat_g": 41,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0.5,
+    "chol_mg": 65,
+    "sodium_mg": 1230,
+    "carb_g": 147,
+    "fiber_g": 2,
+    "sugar_g": 76,
+    "added_sugar_g": 74,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "OREO®Bon Classic Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 1080,
+    "fat_g": 44,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 1260,
+    "carb_g": 162,
+    "fiber_g": 4,
+    "sugar_g": 81,
+    "added_sugar_g": 79,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Apple Crumble Topped Classic Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 1140,
+    "fat_g": 43,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0.5,
+    "chol_mg": 70,
+    "sodium_mg": 1260,
+    "carb_g": 174,
+    "fiber_g": 5,
+    "sugar_g": 94,
+    "added_sugar_g": 88,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Minibon® Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 350,
+    "carb_g": 52,
+    "fiber_g": 1,
+    "sugar_g": 24,
+    "added_sugar_g": 24,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Caramel Pecanbon MiniBon® Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 22,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 400,
+    "carb_g": 62,
+    "fiber_g": 2,
+    "sugar_g": 33,
+    "added_sugar_g": 31,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "TurtleBon MiniBon® Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 390,
+    "carb_g": 62,
+    "fiber_g": 2,
+    "sugar_g": 32,
+    "added_sugar_g": 31,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Caramel Lover's MiniBon® Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 370,
+    "carb_g": 61,
+    "fiber_g": 1,
+    "sugar_g": 32,
+    "added_sugar_g": 31,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "OREO®Bon MiniBon® Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 390,
+    "carb_g": 68,
+    "fiber_g": 2,
+    "sugar_g": 34,
+    "added_sugar_g": 34,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Apple Crumble Topped MiniBon® Roll",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 390,
+    "carb_g": 74,
+    "fiber_g": 2,
+    "sugar_g": 41,
+    "added_sugar_g": 38,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "BonBites™, 4ct",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 480,
+    "carb_g": 58,
+    "fiber_g": 2,
+    "sugar_g": 27,
+    "added_sugar_g": 25,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Caramel Pecanbon® BonBites™, 4ct",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 30,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 570,
+    "carb_g": 67,
+    "fiber_g": 2,
+    "sugar_g": 34,
+    "added_sugar_g": 32,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "TurtleBon BonBites™, 4ct",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 33,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 580,
+    "carb_g": 69,
+    "fiber_g": 4,
+    "sugar_g": 35,
+    "added_sugar_g": 33,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Caramel Lover's BonBites™, 4ct",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 20,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 520,
+    "carb_g": 67,
+    "fiber_g": 2,
+    "sugar_g": 34,
+    "added_sugar_g": 33,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "OREOBon BonBites™, 4ct",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 22,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 560,
+    "carb_g": 78,
+    "fiber_g": 3,
+    "sugar_g": 39,
+    "added_sugar_g": 38,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Cinnamon Rolls",
+   "name": "Apple Crumble Topped BonBites™, 4ct",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 21,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 540,
+    "carb_g": 84,
+    "fiber_g": 2,
+    "sugar_g": 45,
+    "added_sugar_g": 41,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "Center of the Roll - Classic",
+   "kind": "item",
+   "serving": "1 Bowl",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 34,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 870,
+    "carb_g": 106,
+    "fiber_g": 2,
+    "sugar_g": 60,
+    "added_sugar_g": 58,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "Center of the Roll - Caramel Pecanbon®",
+   "kind": "item",
+   "serving": "1 Bowl",
+   "nutrients": {
+    "cal": 860,
+    "fat_g": 44,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 890,
+    "carb_g": 108,
+    "fiber_g": 3,
+    "sugar_g": 60,
+    "added_sugar_g": 59,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "Center of the Roll - TurtleBon",
+   "kind": "item",
+   "serving": "1 Bowl",
+   "nutrients": {
+    "cal": 990,
+    "fat_g": 51,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 960,
+    "carb_g": 126,
+    "fiber_g": 4,
+    "sugar_g": 76,
+    "added_sugar_g": 74,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "Center of the Roll - Caramel Lover's",
+   "kind": "item",
+   "serving": "1 Bowl",
+   "nutrients": {
+    "cal": 870,
+    "fat_g": 38,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 910,
+    "carb_g": 124,
+    "fiber_g": 2,
+    "sugar_g": 75,
+    "added_sugar_g": 74,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "Center of the Roll - OREO®Bon",
+   "kind": "item",
+   "serving": "1 Bowl",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 41,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 950,
+    "carb_g": 137,
+    "fiber_g": 3,
+    "sugar_g": 80,
+    "added_sugar_g": 79,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "Center of the Roll - Apple Crumble Topped",
+   "kind": "item",
+   "serving": "1 Bowl",
+   "nutrients": {
+    "cal": 1000,
+    "fat_g": 40,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 940,
+    "carb_g": 151,
+    "fiber_g": 4,
+    "sugar_g": 93,
+    "added_sugar_g": 88,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "Churro Stick, unfilled, 1 ct",
+   "kind": "item",
+   "serving": "1 Stick",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "added_sugar_g": 4,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "CinnaSweeties™ 5 ct",
+   "kind": "item",
+   "serving": "5 Sweeties",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 13,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 32,
+    "fiber_g": 1,
+    "sugar_g": 13,
+    "added_sugar_g": 11,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Quick Bites",
+   "name": "CinnaSweeties™ 10 ct",
+   "kind": "item",
+   "serving": "10 Sweeties",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 25,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 380,
+    "carb_g": 63,
+    "fiber_g": 2,
+    "sugar_g": 27,
+    "added_sugar_g": 21,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Add Ons",
+   "name": "Frosting pint",
+   "kind": "component",
+   "serving": "1 fl. oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 60,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "added_sugar_g": 11,
+    "protein_g": 0
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Add Ons",
+   "name": "Topping Cup ,Cinnabon® Cream Cheese Frosting 1",
+   "kind": "component",
+   "serving": "Container",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 14,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 130,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "added_sugar_g": 23,
+    "protein_g": 1
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Add Ons",
+   "name": "Topping Cup, Cinnabon® Caramel Frosting 1",
+   "kind": "component",
+   "serving": "Container",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 150,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "added_sugar_g": 27,
+    "protein_g": 1
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Add Ons",
+   "name": "Topping Cup, Cinnabon® Caramel Topping 1",
+   "kind": "component",
+   "serving": "Container",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 180,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "added_sugar_g": 36,
+    "protein_g": 1
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Add Ons",
+   "name": "Topping Cup, Cinnabon® Chocolate Sauce 1",
+   "kind": "component",
+   "serving": "Container",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 33,
+    "fiber_g": 3,
+    "sugar_g": 28,
+    "added_sugar_g": 27,
+    "protein_g": 2
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Add Ons",
+   "name": "Topping Cup, Cinnabon® Pecans 1",
+   "kind": "component",
+   "serving": "Container",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 17,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Add Ons",
+   "name": "Topping Cup, OREO® Cookie Pieces 1",
+   "kind": "component",
+   "serving": "Container",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 9,
+    "protein_g": 1
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Add Ons",
+   "name": "Topping Cup, Strawberry Puree 1",
+   "kind": "component",
+   "serving": "Container",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "added_sugar_g": 35,
+    "protein_g": 0
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Classic CinnaPack® 1",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 940,
+    "fat_g": 41,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0.5,
+    "chol_mg": 60,
+    "sodium_mg": 1180,
+    "carb_g": 136,
+    "fiber_g": 2,
+    "sugar_g": 68,
+    "added_sugar_g": 66,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Caramel Pecanbon® Classic CinnaPack® 1",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 1160,
+    "fat_g": 55,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 1320,
+    "carb_g": 156,
+    "fiber_g": 4,
+    "sugar_g": 84,
+    "added_sugar_g": 81,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "TurtleBon Classic CinnaPack® 1",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 1160,
+    "fat_g": 55,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0.5,
+    "chol_mg": 25,
+    "sodium_mg": 970,
+    "carb_g": 156,
+    "fiber_g": 6,
+    "sugar_g": 81,
+    "added_sugar_g": 78,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Caramel Lover's Classic CinnaPack® 1",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 1050,
+    "fat_g": 43,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0.5,
+    "chol_mg": 30,
+    "sodium_mg": 920,
+    "carb_g": 154,
+    "fiber_g": 3,
+    "sugar_g": 81,
+    "added_sugar_g": 78,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Oreo®Bon Classic CinnaPack® 1",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 1130,
+    "fat_g": 45,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.5,
+    "chol_mg": 20,
+    "sodium_mg": 970,
+    "carb_g": 169,
+    "fiber_g": 5,
+    "sugar_g": 87,
+    "added_sugar_g": 84,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Minibon® CinnaPack® 1",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 350,
+    "carb_g": 55,
+    "fiber_g": 1,
+    "sugar_g": 28,
+    "added_sugar_g": 27,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Caramel Pecanbon® MiniBon® CinnaPack®",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 24,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 410,
+    "carb_g": 65,
+    "fiber_g": 2,
+    "sugar_g": 36,
+    "added_sugar_g": 35,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "TurtleBon MiniBon® CinnaPack®",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 24,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 400,
+    "carb_g": 65,
+    "fiber_g": 3,
+    "sugar_g": 35,
+    "added_sugar_g": 33,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Caramel Lover's MiniBon® CinnaPack®",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 380,
+    "carb_g": 64,
+    "fiber_g": 1,
+    "sugar_g": 34,
+    "added_sugar_g": 33,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Oreo®Bon MiniBon® CinnaPack®",
+   "kind": "item",
+   "serving": "1 Roll",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 19,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 400,
+    "carb_g": 71,
+    "fiber_g": 2,
+    "sugar_g": 37,
+    "added_sugar_g": 36,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "BonBites™ CinnaPack®",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 21,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 510,
+    "carb_g": 63,
+    "fiber_g": 2,
+    "sugar_g": 32,
+    "added_sugar_g": 32,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Caramel Pecanbon® BonBites™ CinnaPack®",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 32,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 600,
+    "carb_g": 73,
+    "fiber_g": 2,
+    "sugar_g": 37,
+    "added_sugar_g": 36,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "TurtleBon BonBites™ CinnaPack®",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 36,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 610,
+    "carb_g": 74,
+    "fiber_g": 4,
+    "sugar_g": 39,
+    "added_sugar_g": 37,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Caramel Lover's BonBites™ CinnaPack®",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 540,
+    "carb_g": 72,
+    "fiber_g": 2,
+    "sugar_g": 39,
+    "added_sugar_g": 37,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "CinnaPacks™: Pre-Packed & Ready to Heat",
+   "name": "Oreo®Bon BonBites™ CinnaPack®",
+   "kind": "item",
+   "serving": "4 Rolls",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 27,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 630,
+    "carb_g": 92,
+    "fiber_g": 3,
+    "sugar_g": 48,
+    "added_sugar_g": 47,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "MegaBon™",
+   "name": "Classic MegaBon™ 1/6th",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 23,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 460,
+    "carb_g": 73,
+    "fiber_g": 2,
+    "sugar_g": 39,
+    "added_sugar_g": 38,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "MegaBon™",
+   "name": "Turtle MegaBon™ 1/6th",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 27,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 490,
+    "carb_g": 80,
+    "fiber_g": 3,
+    "sugar_g": 43,
+    "added_sugar_g": 41,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "MegaBon™",
+   "name": "Caramel Lover's MegaBon™ 1/6th",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 23,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 480,
+    "carb_g": 79,
+    "fiber_g": 2,
+    "sugar_g": 43,
+    "added_sugar_g": 41,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "MegaBon™",
+   "name": "OREO® MegaBon™ 1/6th",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 23,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 480,
+    "carb_g": 81,
+    "fiber_g": 3,
+    "sugar_g": 43,
+    "added_sugar_g": 42,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "MegaBon™",
+   "name": "Caramel Pecan MegaBon™ 1/6th",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 28,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 500,
+    "carb_g": 80,
+    "fiber_g": 3,
+    "sugar_g": 43,
+    "added_sugar_g": 41,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "MegaBon™",
+   "name": "Birthday MegaBon™ 1/6th",
+   "kind": "item",
+   "serving": "Roll",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 23,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 460,
+    "carb_g": 74,
+    "fiber_g": 2,
+    "sugar_g": 39,
+    "added_sugar_g": 38,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "MochaLatta Chill®, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 170,
+    "carb_g": 50,
+    "fiber_g": 1,
+    "sugar_g": 43,
+    "added_sugar_g": 33,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "MochaLatta Chill®, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 16,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 280,
+    "carb_g": 69,
+    "fiber_g": 2,
+    "sugar_g": 61,
+    "added_sugar_g": 46,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Classic Iced Lemonade, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "added_sugar_g": 23,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Classic Iced Lemonade, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 34,
+    "added_sugar_g": 34,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Raspberry Iced Lemonade, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "added_sugar_g": 36,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Raspberry Iced Lemonade, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 51,
+    "added_sugar_g": 50,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Cotton Candy Iced Lemonade, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 3,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 57,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "added_sugar_g": 52,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Cotton Candy Iced Lemonade, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 4,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "added_sugar_g": 68,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Classic Sparkling Lemonade, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "added_sugar_g": 29,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Classic Sparkling Lemonade, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "added_sugar_g": 36,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Raspberry Sparkling Lemonade, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "added_sugar_g": 39,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Raspberry Sparkling Lemonade, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "added_sugar_g": 49,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Vanilla Iced Cold Brew, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 40,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "added_sugar_g": 18,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Vanilla Iced Cold Brew, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 55,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "added_sugar_g": 27,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Cinnamon Roll Iced Cold Brew, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 65,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "added_sugar_g": 17,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Cinnamon Roll Iced Cold Brew, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 95,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "added_sugar_g": 26,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Caramel Iced Cold Brew, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 9,
+    "sodium_mg": 45,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 27,
+    "added_sugar_g": 23,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Caramel Iced Cold Brew, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 50,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "added_sugar_g": 35,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Beverages (Over Ice)",
+   "name": "Cold Foam Topping",
+   "kind": "item",
+   "serving": "1 Serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 25,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Classic Frozen Lemonade, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "added_sugar_g": 56,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Classic Frozen Lemonade, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 77,
+    "fiber_g": 0,
+    "sugar_g": 71,
+    "added_sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Raspberry Frozen Lemonade, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 68,
+    "added_sugar_g": 67,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Raspberry Frozen Lemonade, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 96,
+    "fiber_g": 0,
+    "sugar_g": 92,
+    "added_sugar_g": 91,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Vanilla Frozen Cold Brew, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 15,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 180,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "added_sugar_g": 56,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Vanilla Frozen Cold Brew, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 19,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 250,
+    "carb_g": 105,
+    "fiber_g": 0,
+    "sugar_g": 96,
+    "added_sugar_g": 81,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Cinnamon Roll Frozen Cold Brew, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 15,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 200,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "added_sugar_g": 55,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Cinnamon Roll Frozen Cold Brew, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 19,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 290,
+    "carb_g": 105,
+    "fiber_g": 0,
+    "sugar_g": 95,
+    "added_sugar_g": 80,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Strawberries & Cream Chillattas®, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 16,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 190,
+    "carb_g": 101,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "added_sugar_g": 81,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Strawberries & Cream Chillattas®, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 770,
+    "fat_g": 21,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 280,
+    "carb_g": 137,
+    "fiber_g": 0,
+    "sugar_g": 127,
+    "added_sugar_g": 109,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Double Chocolate Mocha Chilllattas®, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 13,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 160,
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 48,
+    "added_sugar_g": 38,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "Double Chocolate Mocha Chillattas®, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 15,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 200,
+    "carb_g": 77,
+    "fiber_g": 3,
+    "sugar_g": 68,
+    "added_sugar_g": 55,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "OREO® Cookies & Cream Chilllattas®, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 25,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 350,
+    "carb_g": 96,
+    "fiber_g": 1,
+    "sugar_g": 75,
+    "added_sugar_g": 63,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Beverages (Frozen)",
+   "name": "OREO® Cookies & Cream Chilllattas®, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 850,
+    "fat_g": 32,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 480,
+    "carb_g": 130,
+    "fiber_g": 1,
+    "sugar_g": 102,
+    "added_sugar_g": 85,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "at Carvel co-branded locations*",
+   "name": "Vanilla Frozen Cold Brew, 16 oz (at Carvel co-branded locations*)",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 27,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0.5,
+    "chol_mg": 100,
+    "sodium_mg": 200,
+    "carb_g": 82,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "added_sugar_g": 65,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "at Carvel co-branded locations*",
+   "name": "Vanilla Frozen Cold Brew, 24 oz (at Carvel co-branded locations*)",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 33,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 280,
+    "carb_g": 106,
+    "fiber_g": 0,
+    "sugar_g": 97,
+    "added_sugar_g": 85,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "at Carvel co-branded locations*",
+   "name": "Cinnamon Roll Frozen Cold Brew, 16 oz (at Carvel co-branded locations*)",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 30,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 270,
+    "carb_g": 81,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "added_sugar_g": 60,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "at Carvel co-branded locations*",
+   "name": "Cinnamon Roll Frozen Cold Brew, 24 oz (at Carvel co-branded locations*)",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 740,
+    "fat_g": 33,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 320,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 87,
+    "added_sugar_g": 74,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "at Carvel co-branded locations*",
+   "name": "Strawberries & Cream Chillattas®, 16 oz (at Carvel co-branded locations*)",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 25,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 95,
+    "sodium_mg": 190,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "added_sugar_g": 78,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "at Carvel co-branded locations*",
+   "name": "Strawberries & Cream Chillattas®, 24 oz (at Carvel co-branded locations*)",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 810,
+    "fat_g": 28,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 105,
+    "sodium_mg": 240,
+    "carb_g": 127,
+    "fiber_g": 0,
+    "sugar_g": 121,
+    "added_sugar_g": 101,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "at Carvel co-branded locations*",
+   "name": "OREO® Cookies & Cream Chilllattas®, 16 oz (at Carvel co-branded locations*)",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 35,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 105,
+    "sodium_mg": 340,
+    "carb_g": 97,
+    "fiber_g": 1,
+    "sugar_g": 79,
+    "added_sugar_g": 67,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "at Carvel co-branded locations*",
+   "name": "OREO® Cookies & Cream Chilllattas®, 24 oz (at Carvel co-branded locations*)",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 43,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1,
+    "chol_mg": 125,
+    "sodium_mg": 430,
+    "carb_g": 122,
+    "fiber_g": 1,
+    "sugar_g": 99,
+    "added_sugar_g": 84,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Coffee, 12 oz",
+   "kind": "item",
+   "serving": "12 fl. oz (Small)",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Coffee, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Coffee, 20 oz",
+   "kind": "item",
+   "serving": "20 fl. oz (Large)",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Hot Cocoa, 12 oz with Whipped Cream",
+   "kind": "item",
+   "serving": "12 fl. oz (Small)",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 11,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 370,
+    "carb_g": 54,
+    "fiber_g": 2,
+    "sugar_g": 49,
+    "added_sugar_g": 35,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Hot Cocoa, 16 oz with Whipped Cream",
+   "kind": "item",
+   "serving": "16 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 370,
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 49,
+    "added_sugar_g": 36,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Americano, 12 oz",
+   "kind": "item",
+   "serving": "12 fl. oz (Small)",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Americano, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Americano, 20 oz",
+   "kind": "item",
+   "serving": "20 fl. oz (Large)",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Cappuccino, 12 oz",
+   "kind": "item",
+   "serving": "12 fl. oz (Small)",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 85,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Cappuccino, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 100,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Cappuccino, 20 oz",
+   "kind": "item",
+   "serving": "20 fl. oz (Large)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 25,
+    "sodium_mg": 120,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Cinnamon Roll Latte, 12 oz",
+   "kind": "item",
+   "serving": "12 fl. oz (Small)",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 100,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 22,
+    "added_sugar_g": 13,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Cinnamon Roll Latte, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 120,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "added_sugar_g": 17,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Cinnamon Roll Latte, 20 oz",
+   "kind": "item",
+   "serving": "20 fl. oz (Large)",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 25,
+    "sodium_mg": 140,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "added_sugar_g": 21,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Latte, 12 oz",
+   "kind": "item",
+   "serving": "12 fl. oz (Small)",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 85,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Latte, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 100,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Latte, 20 oz",
+   "kind": "item",
+   "serving": "20 fl. oz (Large)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 25,
+    "sodium_mg": 120,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Macchiato, 12 oz",
+   "kind": "item",
+   "serving": "12 fl. oz (Small)",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 85,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Macchiato, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 100,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Macchiato, 20 oz",
+   "kind": "item",
+   "serving": "20 fl. oz (Large)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 25,
+    "sodium_mg": 120,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Mocha, 12 oz",
+   "kind": "item",
+   "serving": "12 fl. oz (Small)",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 85,
+    "carb_g": 44,
+    "fiber_g": 3,
+    "sugar_g": 39,
+    "added_sugar_g": 29,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Mocha, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 105,
+    "carb_g": 57,
+    "fiber_g": 4,
+    "sugar_g": 50,
+    "added_sugar_g": 38,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Mocha, 20 oz",
+   "kind": "item",
+   "serving": "20 fl. oz (Large)",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 25,
+    "sodium_mg": 120,
+    "carb_g": 71,
+    "fiber_g": 5,
+    "sugar_g": 62,
+    "added_sugar_g": 48,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Iced Americano, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Iced Americano, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Iced Latte, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 80,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Iced Latte, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 25,
+    "sodium_mg": 125,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Iced Macchiato, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 80,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Iced Macchiato, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 25,
+    "sodium_mg": 125,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Iced Mocha, 16 oz",
+   "kind": "item",
+   "serving": "16 fl. oz (Small)",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0.0,
+    "chol_mg": 10,
+    "sodium_mg": 70,
+    "carb_g": 41,
+    "fiber_g": 3,
+    "sugar_g": 36,
+    "added_sugar_g": 29,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Beverages (Hot + Espresso)",
+   "name": "Iced Mocha, 24 oz",
+   "kind": "item",
+   "serving": "24 fl. oz (Reg)",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 105,
+    "carb_g": 56,
+    "fiber_g": 4,
+    "sugar_g": 49,
+    "added_sugar_g": 38,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Egg & Cheese Sandwich-with Cheese Roll",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 15,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 870,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "added_sugar_g": 6,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Sausage, Egg & Cheese Sandwich-with Cheese Roll",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 33,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 1100,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "added_sugar_g": 6,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Bacon, Egg & Cheese Sandwich-with Cheese Roll",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 21,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1340,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "added_sugar_g": 6,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Egg & Cheese Sandwich-on Croissant",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 28,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 360,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "added_sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Sausage, Egg & Cheese Sandwich-On Croissant",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 46,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 590,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "added_sugar_g": 4,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Bacon, Egg & Cheese Sandwich-on Croissant",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 32,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 530,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "added_sugar_g": 4,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Smoked Turkey Panini Sandwich -with Cheese Roll",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 24,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1650,
+    "carb_g": 49,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "added_sugar_g": 6,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Black Forest Ham Panini Sandwich -with Cheese Roll",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 25,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1410,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "added_sugar_g": 6,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Smoked Turkey Club Panini Sandwich -with Cheese Roll",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 24,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1650,
+    "carb_g": 49,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "added_sugar_g": 6,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Smoked Turkey Panini Sandwich -with Croissant",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 30,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1090,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "added_sugar_g": 4,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Black Forest Ham Panini Sandwich -with Croissant",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 31,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 850,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "added_sugar_g": 4,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Smoked Turkey Club Panini Sandwich -with Croissant",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 33,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1520,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "added_sugar_g": 4,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Grilled Cheese Panini Sandwich -with Croissant",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 36,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.5,
+    "chol_mg": 75,
+    "sodium_mg": 760,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "added_sugar_g": 4,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Grilled Cheese Panini Sandwich -with Cheese Roll",
+   "kind": "item",
+   "serving": "1 Sandwich",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 24,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1370,
+    "carb_g": 46,
+    "fiber_g": 2,
+    "sugar_g": 10,
+    "added_sugar_g": 6,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Maple Sausage Bites, 3 ct",
+   "kind": "item",
+   "serving": "3 Bites",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 35,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 880,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "added_sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Maple Sausage Bites, 5 ct",
+   "kind": "item",
+   "serving": "5 Bites",
+   "nutrients": {
+    "cal": 800,
+    "fat_g": 58,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1460,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "added_sugar_g": 7,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Savory Snacks",
+   "name": "Maple Syrup",
+   "kind": "item",
+   "serving": "1.5 fl. oz.",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "added_sugar_g": 14,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 137,
+  "components": 8
+ }
+}

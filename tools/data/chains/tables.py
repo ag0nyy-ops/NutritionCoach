@@ -23,23 +23,28 @@ CHAINS = {
     'friendlys': ({'Sides': 'side', 'Breakfast Side Items': 'breakfast side'}, {'Senior Meals': 'senior', 'Kids Menu Items': 'kids'}),
     'krystal': ({'SIDES': 'side', 'BREAKFAST SIDES': 'breakfast side'}, {}),
     'logans': ({'dressings': 'salad dressing', 'sides': 'side', 'steak toppers': 'steak topper'}, {"kids' meals": 'kids'}),
+    'schlotzskys': ({'Dressings': 'salad dressing', 'Sides': 'side', 'Buns Tortillas': 'bread'}, {'Catering': 'catering', "Kids' Menu": 'kids'}),
+    'ljs': ({'ADD A PIECE': 'add a piece to a meal', 'SAUCES & CONDIMENTS': 'sauce or condiment', 'SIDES': 'side', 'A&W Sides': 'side'}, {}),
+    'cinnabon': ({'Add Ons': 'add-on'}, {}),
 }
 def title(s):
     if s.islower(): return s.title().replace("'S", "'s")
     if not (s.isupper()): return s
-    return ' '.join(w.lower() if w in ('&', 'OF', 'AND', 'THE') else w if w.startswith('(') else w.capitalize() for w in s.split()).replace('Gf ', 'GF ').replace('Ltos', 'Limited Time')
+    return ' '.join(w.lower() if w in ('&', 'OF', 'AND', 'THE') else w if re.fullmatch(r'\([A-Z]{2,3}\)', w) else w.capitalize() for w in s.split()).replace('Gf ', 'GF ').replace('Ltos', 'Limited Time')
 def main(src, out):
     comp, suffix = CHAINS[os.path.splitext(os.path.basename(src))[0]]
     rows, sec, cols, seen, names = [], None, None, set(), set()
     for line in open(src, encoding='utf-8').read().rstrip('\n').split('\n'):
         if line.startswith('## '): cols = line[3:].split(','); continue
         if line.startswith('# '): sec = line[2:]; continue
-        c = line.split('|'); assert len(c) == len(cols) + 1, line
-        name, v = c[0].strip(), dict(zip(cols, ('' if x in ('--', '-') else x for x in c[1:])))
+        c = line.split('|'); assert len(c) in (len(cols) + 1, len(cols) + 2), line
+        printed = c[1].strip() if len(c) == len(cols) + 2 else ''          # raw rows with a serving column: name|serving|values
+        name, v = c[0].strip(), dict(zip(cols, ('' if x in ('--', '-') else x for x in c[1 + bool(printed):])))
         servings = v.pop('servings', '1')
         if name.startswith('- '): name = '3 Egg Breakfast Plate: ' + name[2:]          # Krystal prints these as dash rows under that dish
         if sec in ('DRINKS', 'ICEES'): name = re.sub(r' (small|medium|large|roadie)$', r', \1', name, flags=re.I)
         serving = '1 fl oz' if sec and re.search(r'1 fl\. oz', sec, re.I) else '1 tbsp' if sec and 'Per Tbl' in sec else ('1 serving' if servings == '1' else f'1 of {servings} servings')
+        if printed: serving = re.sub(r'^(Regular \d+)$', r'\1 oz.', printed)          # the unit wraps to the next line
         kind, used, note = 'item', '', ''
         if re.match(r'(Toast|Egg|Jam and Jelly|Mix In) Choice ', name): kind, used = 'component', 'choice within a dish'
         m = re.match(r'^(.*?) \{(\S+)\}(.*)$', name)   # a shared dish: the guide also prints calories per serving
@@ -50,10 +55,10 @@ def main(src, out):
         key = (name.lower(), serving, tuple(v.values()))
         if key in seen: continue
         seen.add(key)
-        if name.lower() in names: name += f' ({suffix.get(sec) or label})'
+        if (name.lower(), serving) in names: name += f' ({suffix.get(sec) or label})'
         base, n = name, 2
-        while name.lower() in names: name = f'{base} #{n}'; n += 1   # printed more than once with different values
-        names.add(name.lower())
+        while (name.lower(), serving) in names: name = f'{base} #{n}'; n += 1   # printed more than once with different values
+        names.add((name.lower(), serving))
         rows.append(dict(section=label, name=name, serving=serving, kind=kind, used_in=used, note=note, **v))
     head = ['section', 'name', 'serving', 'kind', 'used_in', 'note'] + [c for c in cols if c != 'servings']
     with open(out, 'w', newline='', encoding='utf-8') as f:

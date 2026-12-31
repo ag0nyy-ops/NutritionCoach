@@ -1,0 +1,4673 @@
+{
+ "chain": "Famous Dave's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.famousdaves.com/NutritionInfo",
+   "what": "Famous Dave's nutrition page, which links the guide below.",
+   "used_for": "where the guide is linked"
+  },
+  {
+   "url": "https://www.famousdaves.com/FamousDaves/media/File-Attachments/Nutrition%20and%20Allergen%20Guide/Nutrition-Guide_Summer-and-Farmhouse-Menu.pdf",
+   "what": "Nutrition Guide, Summer and Farmhouse menu, version 07.07.2020.",
+   "used_for": "all rows"
+  }
+ ],
+ "extraction_note": "Read from the PDF's text layer, values as printed (the guide labels sodium in grams; the figures are milligrams). The guide is version 07.07.2020, so values may be out of date. The one row printed as two values separated by slashes was left out.",
+ "ordering_model": {
+  "type": "items_with_choices",
+  "component_sections": [
+   "sauces, dressings and choices of meat"
+  ],
+  "note": "Dishes that come with a choice of sides are listed without them; add a side row."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Starters",
+   "name": "Burnt Ends with Onion Strings",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 940,
+    "fat_g": 57,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1.5,
+    "chol_mg": 135,
+    "sodium_mg": 1700,
+    "carb_g": 56,
+    "fiber_g": 7,
+    "sugar_g": 30,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Cheese Curds with Dave’s Ranch & Sassy Sauce",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1260,
+    "fat_g": 103,
+    "sat_fat_g": 29,
+    "trans_fat_g": 7,
+    "chol_mg": 190,
+    "sodium_mg": 2010,
+    "carb_g": 43,
+    "fiber_g": 2,
+    "sugar_g": 19,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Dave’s Sampler Platter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 2720,
+    "fat_g": 183,
+    "sat_fat_g": 45,
+    "trans_fat_g": 1,
+    "chol_mg": 520,
+    "sodium_mg": 7360,
+    "carb_g": 113,
+    "fiber_g": 7,
+    "sugar_g": 46,
+    "protein_g": 154
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Buffalo Sauce (with Dave’s Sampler Platter)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 790,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "used_in": "choice with Dave’s Sampler Platter"
+  },
+  {
+   "section": "Starters",
+   "name": "Rich & Sassy (with Dave’s Sampler Platter)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "used_in": "choice with Dave’s Sampler Platter"
+  },
+  {
+   "section": "Starters",
+   "name": "Devil’s Spit (with Dave’s Sampler Platter)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 10,
+    "protein_g": 1
+   },
+   "used_in": "choice with Dave’s Sampler Platter"
+  },
+  {
+   "section": "Starters",
+   "name": "Wilbur’s Revenge (with Dave’s Sampler Platter)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 580,
+    "carb_g": 11,
+    "fiber_g": 1,
+    "sugar_g": 10,
+    "protein_g": 0
+   },
+   "used_in": "choice with Dave’s Sampler Platter"
+  },
+  {
+   "section": "Starters",
+   "name": "Deviled Eggs (at select locations)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 33,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 400,
+    "sodium_mg": 950,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 26,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Farmhouse Boneless Wings - 1/2 lb (wings only)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 19,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1850,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Buffalo Sauce (with Farmhouse Boneless Wings - 1/2 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 7,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1590,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Rich & Sassy (with Farmhouse Boneless Wings - 1/2 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 700,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 23,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Devil’s Spit (with Farmhouse Boneless Wings - 1/2 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 690,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Wilbur’s Revenge (with Farmhouse Boneless Wings - 1/2 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1160,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Celery Sticks",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 25,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 180,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Farmhouse Boneless Wings - 1 lb (wings only)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 960,
+    "fat_g": 39,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 3700,
+    "carb_g": 55,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 98
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Buffalo Sauce (with Farmhouse Boneless Wings - 1 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 3170,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Rich & Sassy (with Farmhouse Boneless Wings - 1 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1390,
+    "carb_g": 59,
+    "fiber_g": 1,
+    "sugar_g": 46,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Devil’s Spit (with Farmhouse Boneless Wings - 1 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1380,
+    "carb_g": 48,
+    "fiber_g": 3,
+    "sugar_g": 39,
+    "protein_g": 3
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Wilbur’s Revenge (with Farmhouse Boneless Wings - 1 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2320,
+    "carb_g": 46,
+    "fiber_g": 3,
+    "sugar_g": 38,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Boneless Wings - 1 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Farmhouse Platter w/ Boneless Wings",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3540,
+    "fat_g": 257,
+    "sat_fat_g": 58,
+    "trans_fat_g": 8,
+    "chol_mg": 345,
+    "sodium_mg": 7470,
+    "carb_g": 198,
+    "fiber_g": 13,
+    "sugar_g": 55,
+    "protein_g": 110
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Buffalo Sauce (with Farmhouse Platter w/ Boneless Wings)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1190,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Platter w/ Boneless Wings"
+  },
+  {
+   "section": "Starters",
+   "name": "Rich & Sassy (with Farmhouse Platter w/ Boneless Wings)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 17,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Platter w/ Boneless Wings"
+  },
+  {
+   "section": "Starters",
+   "name": "Devil’s Spit (with Farmhouse Platter w/ Boneless Wings)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Platter w/ Boneless Wings"
+  },
+  {
+   "section": "Starters",
+   "name": "Wilbur’s Revenge (with Farmhouse Platter w/ Boneless Wings)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 870,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 14,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Platter w/ Boneless Wings"
+  },
+  {
+   "section": "Starters",
+   "name": "Farmhouse Platter w/ Traditional Wings",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3420,
+    "fat_g": 262,
+    "sat_fat_g": 59,
+    "trans_fat_g": 8,
+    "chol_mg": 440,
+    "sodium_mg": 6260,
+    "carb_g": 170,
+    "fiber_g": 13,
+    "sugar_g": 54,
+    "protein_g": 96
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Buffalo Sauce (with Farmhouse Platter w/ Traditional Wings)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 790,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Platter w/ Traditional Wings"
+  },
+  {
+   "section": "Starters",
+   "name": "Rich & Sassy (with Farmhouse Platter w/ Traditional Wings)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Platter w/ Traditional Wings"
+  },
+  {
+   "section": "Starters",
+   "name": "Devil’s Spit (with Farmhouse Platter w/ Traditional Wings)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 10,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Platter w/ Traditional Wings"
+  },
+  {
+   "section": "Starters",
+   "name": "Wilbur’s Revenge (with Farmhouse Platter w/ Traditional Wings)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 580,
+    "carb_g": 11,
+    "fiber_g": 1,
+    "sugar_g": 10,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Platter w/ Traditional Wings"
+  },
+  {
+   "section": "Starters",
+   "name": "Farmhouse Traditional Wings - 1/2 lb (wings only)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 24,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 640,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Buffalo Sauce (with Farmhouse Traditional Wings - 1/2 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 7,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1590,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Traditional Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Rich & Sassy (with Farmhouse Traditional Wings - 1/2 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 700,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 23,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Traditional Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Devil’s Spit (with Farmhouse Traditional Wings - 1/2 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 690,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Traditional Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Wilbur’s Revenge (with Farmhouse Traditional Wings - 1/2 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1160,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Traditional Wings - 1/2 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Farmhouse Traditional Wings - 1 lb (wings only)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 48,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 345,
+    "sodium_mg": 1280,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 70
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Buffalo Sauce (with Farmhouse Traditional Wings - 1 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 3170,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Traditional Wings - 1 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Rich & Sassy (with Farmhouse Traditional Wings - 1 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1390,
+    "carb_g": 59,
+    "fiber_g": 1,
+    "sugar_g": 46,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Traditional Wings - 1 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Devil’s Spit (with Farmhouse Traditional Wings - 1 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1380,
+    "carb_g": 48,
+    "fiber_g": 3,
+    "sugar_g": 39,
+    "protein_g": 3
+   },
+   "used_in": "choice with Farmhouse Traditional Wings - 1 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Wilbur’s Revenge (with Farmhouse Traditional Wings - 1 lb (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2320,
+    "carb_g": 46,
+    "fiber_g": 3,
+    "sugar_g": 38,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Traditional Wings - 1 lb (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Fried Green Tomatoes with Comeback Sauce",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1080,
+    "fat_g": 82,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1950,
+    "carb_g": 76,
+    "fiber_g": 5,
+    "sugar_g": 10,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Fried Pickles with Comeback Sauce",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 860,
+    "fat_g": 47,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 2870,
+    "carb_g": 97,
+    "fiber_g": 6,
+    "sugar_g": 29,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Grilled Shrimp Skewers",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 790,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 23,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Hand-Breaded Crispy Chicken Strips",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 15,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1550,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Onion Strings with Remoulade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1510,
+    "fat_g": 127,
+    "sat_fat_g": 25,
+    "trans_fat_g": 1,
+    "chol_mg": 45,
+    "sodium_mg": 960,
+    "carb_g": 79,
+    "fiber_g": 10,
+    "sugar_g": 13,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Southside Rib Tips",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1540,
+    "fat_g": 98,
+    "sat_fat_g": 37,
+    "trans_fat_g": 1,
+    "chol_mg": 430,
+    "sodium_mg": 4700,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 30,
+    "protein_g": 139
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Stack of Chicken Sliders",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1170,
+    "fat_g": 52,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 2730,
+    "carb_g": 133,
+    "fiber_g": 11,
+    "sugar_g": 22,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Stack of Beef Sliders",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1120,
+    "fat_g": 57,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1.5,
+    "chol_mg": 125,
+    "sodium_mg": 2040,
+    "carb_g": 108,
+    "fiber_g": 11,
+    "sugar_g": 14,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Sweetwater Catfish Fingers with Remoulade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 52,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1510,
+    "carb_g": 31,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Traditional Wing Basket (wings only)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 42,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 300,
+    "sodium_mg": 1120,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 62
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Buffalo Sauce (with Traditional Wing Basket (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 7,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1590,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "choice with Traditional Wing Basket (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Rich & Sassy (with Traditional Wing Basket (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 700,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 23,
+    "protein_g": 1
+   },
+   "used_in": "choice with Traditional Wing Basket (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Devil’s Spit (with Traditional Wing Basket (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 690,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   },
+   "used_in": "choice with Traditional Wing Basket (wings only)"
+  },
+  {
+   "section": "Starters",
+   "name": "Wilbur’s Revenge (with Traditional Wing Basket (wings only))",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1160,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   },
+   "used_in": "choice with Traditional Wing Basket (wings only)"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Alfredo Pasta",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 39,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 2400,
+    "carb_g": 76,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "protein_g": 25
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Georgia Chopped Pork (with Alfredo Pasta)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 830,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 34
+   },
+   "used_in": "choice with Alfredo Pasta"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Texas Beef Brisket (with Alfredo Pasta)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 690,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 37
+   },
+   "used_in": "choice with Alfredo Pasta"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "BBQ Pulled Chicken (with Alfredo Pasta)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 11,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 710,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 13,
+    "protein_g": 20
+   },
+   "used_in": "choice with Alfredo Pasta"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Hand-Breaded Chicken",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1160,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 30
+   },
+   "used_in": "choice with Alfredo Pasta"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Grilled Chicken",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 560,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 25
+   },
+   "used_in": "choice with Alfredo Pasta"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Grilled Shrimp Skewers",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 790,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 23
+   },
+   "used_in": "choice with Alfredo Pasta"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Grilled Skirt Steak",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 450,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 37
+   },
+   "used_in": "choice with Alfredo Pasta"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "BBQ Stuffed Baked Potato",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 33,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 65,
+    "sodium_mg": 1550,
+    "carb_g": 66,
+    "fiber_g": 7,
+    "sugar_g": 4,
+    "protein_g": 20
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Georgia Chopped Pork (with BBQ Stuffed Baked Potato)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 470,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 17
+   },
+   "used_in": "choice with BBQ Stuffed Baked Potato"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Texas Beef Brisket (with BBQ Stuffed Baked Potato)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 9,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 420,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 18
+   },
+   "used_in": "choice with BBQ Stuffed Baked Potato"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "BBQ Pulled Chicken (with BBQ Stuffed Baked Potato)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 310,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 10
+   },
+   "used_in": "choice with BBQ Stuffed Baked Potato"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Caesar Salad with Caesar Dressing and Choice of Meat",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 39,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 40,
+    "sodium_mg": 1170,
+    "carb_g": 20,
+    "fiber_g": 3,
+    "sugar_g": 8,
+    "protein_g": 9
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Georgia Chopped Pork (with Caesar Salad with Caesar Dressing and Choice of Meat)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 830,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 34
+   },
+   "used_in": "choice with Caesar Salad with Caesar Dressing and Choice of Meat"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Texas Beef Brisket (with Caesar Salad with Caesar Dressing and Choice of Meat)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 690,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 37
+   },
+   "used_in": "choice with Caesar Salad with Caesar Dressing and Choice of Meat"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "BBQ Pulled Chicken (with Caesar Salad with Caesar Dressing and Choice of Meat)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 11,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 710,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 13,
+    "protein_g": 20
+   },
+   "used_in": "choice with Caesar Salad with Caesar Dressing and Choice of Meat"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Chicken Caesar Salad with Caesar Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 41,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 120,
+    "sodium_mg": 2000,
+    "carb_g": 23,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 46
+   },
+   "used_in": "choice with Caesar Salad with Caesar Dressing and Choice of Meat"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Dave's Award-Winning Chili",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 36,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1.5,
+    "chol_mg": 90,
+    "sodium_mg": 1330,
+    "carb_g": 41,
+    "fiber_g": 11,
+    "sugar_g": 12,
+    "protein_g": 31
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Dave's Sassy BBQ Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 21,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 490,
+    "carb_g": 16,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 15
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Honey BBQ Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 490,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Bacon Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 28,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 370,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 3
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Georgia Chopped Pork (with Dave's Sassy BBQ Salad)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 830,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 34
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "Texas Beef Brisket (with Dave's Sassy BBQ Salad)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 690,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 37
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad"
+  },
+  {
+   "section": "Salads, Pasta & Potatoes",
+   "name": "BBQ Pulled Chicken (with Dave's Sassy BBQ Salad)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 11,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 710,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 13,
+    "protein_g": 20
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Rich & Sassy®, 1 bone",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 11,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 320,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 12
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Rich & Sassy®, 4 bones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 46,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 1300,
+    "carb_g": 9,
+    "fiber_g": 3,
+    "sugar_g": 12,
+    "protein_g": 47
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Rich & Sassy®, 6 bones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 960,
+    "fat_g": 69,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 250,
+    "sodium_mg": 1940,
+    "carb_g": 13,
+    "fiber_g": 4,
+    "sugar_g": 18,
+    "protein_g": 71
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Rich & Sassy®, 9 bones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1430,
+    "fat_g": 103,
+    "sat_fat_g": 39,
+    "trans_fat_g": 0,
+    "chol_mg": 375,
+    "sodium_mg": 2920,
+    "carb_g": 20,
+    "fiber_g": 6,
+    "sugar_g": 26,
+    "protein_g": 106
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Rich & Sassy®, 12 bones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1910,
+    "fat_g": 138,
+    "sat_fat_g": 51,
+    "trans_fat_g": 0,
+    "chol_mg": 500,
+    "sodium_mg": 3890,
+    "carb_g": 26,
+    "fiber_g": 8,
+    "sugar_g": 35,
+    "protein_g": 142
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Naked, 4 bones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 40,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1200,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 54
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Naked, 6 bones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 60,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 255,
+    "sodium_mg": 1800,
+    "carb_g": 2,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 81
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Naked, 9 bones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1310,
+    "fat_g": 90,
+    "sat_fat_g": 34,
+    "trans_fat_g": 0.5,
+    "chol_mg": 385,
+    "sodium_mg": 2690,
+    "carb_g": 3,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 122
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "St. Louis-Style Spareribs, Naked, 12 bones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1750,
+    "fat_g": 120,
+    "sat_fat_g": 45,
+    "trans_fat_g": 1,
+    "chol_mg": 515,
+    "sodium_mg": 3590,
+    "carb_g": 4,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 163
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "Baby Back Ribs, Original-style, Half Baby",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 37,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 1180,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 50
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "Baby Back Ribs, Original-style, Big Baby",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1120,
+    "fat_g": 74,
+    "sat_fat_g": 27,
+    "trans_fat_g": 0.5,
+    "chol_mg": 335,
+    "sodium_mg": 2360,
+    "carb_g": 14,
+    "fiber_g": 4,
+    "sugar_g": 22,
+    "protein_g": 100
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "Baby Back Ribs, Memphis-style, Half Baby",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 45,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 1040,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 53
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "Ribs",
+   "name": "Baby Back Ribs, Memphis-style, Big Baby",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1230,
+    "fat_g": 90,
+    "sat_fat_g": 28,
+    "trans_fat_g": 0.5,
+    "chol_mg": 395,
+    "sodium_mg": 2080,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 107
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "BBQ Pulled Chicken with Texas Toast (4 oz)",
+   "kind": "item",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 18,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 950,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "protein_g": 23
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "BBQ Roasted Chicken (1/4 ea)",
+   "kind": "item",
+   "serving": "1/4 ea",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 28,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 210,
+    "sodium_mg": 1560,
+    "carb_g": 31,
+    "fiber_g": 1,
+    "sugar_g": 25,
+    "protein_g": 51
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Burnt Ends (6 oz)",
+   "kind": "item",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 25,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1.5,
+    "chol_mg": 130,
+    "sodium_mg": 1340,
+    "carb_g": 17,
+    "fiber_g": 4,
+    "sugar_g": 15,
+    "protein_g": 45
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Cedar Plank Salmon (1 ea)",
+   "kind": "item",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 25,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 520,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 35
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Country-Roasted Chicken (1/4 ea)",
+   "kind": "item",
+   "serving": "1/4 ea",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 27,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 210,
+    "sodium_mg": 870,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 50
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Georgia Chopped Pork with Texas Toast (4 oz)",
+   "kind": "item",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 30,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1160,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 37
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Hand-Breaded Chicken Strips (3 ea)",
+   "kind": "item",
+   "serving": "3 ea",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1160,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 30
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Jalapeño Cheddar Sausage (1 ea)",
+   "kind": "item",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 36,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1000,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 21
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Shrimp Skewer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 790,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 23
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Southside Rib Tips with Pickled Onions and Hellfire Pickles (6 oz)",
+   "kind": "item",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 38,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 2150,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 21,
+    "protein_g": 52
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "St. Louis-Style Spareribs (3 ea)",
+   "kind": "item",
+   "serving": "3 ea",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 34,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 970,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 35
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Sweetwater Catfish Fingers with Remoulade (4 ea)",
+   "kind": "item",
+   "serving": "4 ea",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 44,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1110,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 21
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Meats",
+   "name": "Texas Beef Brisket with Texas Toast (4 oz)",
+   "kind": "item",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 26,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 970,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 40
+   },
+   "note": "sides and corn bread muffin not included"
+  },
+  {
+   "section": "The Farmhouse",
+   "name": "Skirt Steak with Onion Strings",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1060,
+    "fat_g": 61,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "chol_mg": 145,
+    "sodium_mg": 1280,
+    "carb_g": 79,
+    "fiber_g": 9,
+    "sugar_g": 23,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "The Farmhouse",
+   "name": "Country Fried Pork Chop",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 860,
+    "fat_g": 40,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1900,
+    "carb_g": 76,
+    "fiber_g": 7,
+    "sugar_g": 21,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "The Farmhouse",
+   "name": "Grilled Chicken Breast",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 19,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 1790,
+    "carb_g": 64,
+    "fiber_g": 7,
+    "sugar_g": 23,
+    "protein_g": 57
+   }
+  },
+  {
+   "section": "The Farmhouse",
+   "name": "Cedar Plank Salmon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 830,
+    "fat_g": 41,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1200,
+    "carb_g": 70,
+    "fiber_g": 7,
+    "sugar_g": 28,
+    "protein_g": 42
+   }
+  },
+  {
+   "section": "The Farmhouse",
+   "name": "Skirt Steak & Shrimp",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1020,
+    "fat_g": 51,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 265,
+    "sodium_mg": 1840,
+    "carb_g": 88,
+    "fiber_g": 9,
+    "sugar_g": 31,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "The Farmhouse",
+   "name": "Skirt Steak & Chicken",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 990,
+    "fat_g": 51,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 135,
+    "sodium_mg": 1610,
+    "carb_g": 80,
+    "fiber_g": 9,
+    "sugar_g": 24,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "The Farmhouse",
+   "name": "Skirt Steak & Ribs",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1350,
+    "fat_g": 84,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1,
+    "chol_mg": 210,
+    "sodium_mg": 2030,
+    "carb_g": 85,
+    "fiber_g": 11,
+    "sugar_g": 32,
+    "protein_g": 64
+   }
+  },
+  {
+   "section": "The Farmhouse",
+   "name": "Chicken & Shrimp",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 19,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 250,
+    "sodium_mg": 2020,
+    "carb_g": 72,
+    "fiber_g": 7,
+    "sugar_g": 29,
+    "protein_g": 55
+   }
+  },
+  {
+   "section": "Famous Feasts",
+   "name": "All-American BBQ Feast with Texas Beef Brisket",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 8390,
+    "fat_g": 441,
+    "sat_fat_g": 130,
+    "trans_fat_g": 4.5,
+    "chol_mg": 1685,
+    "sodium_mg": 14980,
+    "carb_g": 623,
+    "fiber_g": 93,
+    "sugar_g": 231,
+    "protein_g": 488
+   }
+  },
+  {
+   "section": "Famous Feasts",
+   "name": "All-American BBQ Feast with Georgia Chopped Pork",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 8450,
+    "fat_g": 448,
+    "sat_fat_g": 132,
+    "trans_fat_g": 3.5,
+    "chol_mg": 1675,
+    "sodium_mg": 15240,
+    "carb_g": 625,
+    "fiber_g": 93,
+    "sugar_g": 235,
+    "protein_g": 483
+   }
+  },
+  {
+   "section": "Famous Feasts",
+   "name": "Feast For 2 with Texas Beef Brisket",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 4570,
+    "fat_g": 238,
+    "sat_fat_g": 69,
+    "trans_fat_g": 2.5,
+    "chol_mg": 895,
+    "sodium_mg": 8290,
+    "carb_g": 347,
+    "fiber_g": 52,
+    "sugar_g": 132,
+    "protein_g": 264
+   }
+  },
+  {
+   "section": "Famous Feasts",
+   "name": "Feast For 2 with Georgia Chopped Pork",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 4610,
+    "fat_g": 243,
+    "sat_fat_g": 71,
+    "trans_fat_g": 2,
+    "chol_mg": 890,
+    "sodium_mg": 8500,
+    "carb_g": 350,
+    "fiber_g": 52,
+    "sugar_g": 136,
+    "protein_g": 261
+   }
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Beef Burger",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 39,
+    "sat_fat_g": 15,
+    "trans_fat_g": 2,
+    "chol_mg": 115,
+    "sodium_mg": 1000,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 40
+   },
+   "used_in": "build your own: burger/sandwich"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Grilled Chicken Breast Sandwich",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1120,
+    "carb_g": 43,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 31
+   },
+   "used_in": "build your own: burger/sandwich"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Hand-Breaded Chicken Sandwich",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 19,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1110,
+    "carb_g": 50,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "protein_g": 32
+   },
+   "used_in": "build your own: burger/sandwich"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Beyond Meat Burger",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 30,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1600,
+    "carb_g": 47,
+    "fiber_g": 5,
+    "sugar_g": 12,
+    "protein_g": 26
+   },
+   "used_in": "build your own: burger/sandwich"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Georgia Chopped Pork Sandwich",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 38,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 1660,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 21,
+    "protein_g": 49
+   },
+   "used_in": "build your own: burger/sandwich"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Texas Beef Brisket Sandwich",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 33,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 140,
+    "sodium_mg": 1450,
+    "carb_g": 49,
+    "fiber_g": 2,
+    "sugar_g": 17,
+    "protein_g": 52
+   },
+   "used_in": "build your own: burger/sandwich"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "BBQ Pulled Chicken Sandwich",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 23,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1520,
+    "carb_g": 66,
+    "fiber_g": 3,
+    "sugar_g": 31,
+    "protein_g": 31
+   },
+   "used_in": "build your own: burger/sandwich"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Lettuce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Tomato",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Red Onion",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Jalapeños",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Spicy Hell-Fire Pickles",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 25,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "American Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 690,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Monterey Jack Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 17,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 340,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 14
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Cheddar Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 19,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 55,
+    "sodium_mg": 370,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Pepper-Jack Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 14,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 300,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Comeback Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 15,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 240,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Memphis-Style (Creamy Coleslaw)",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Dave's Cheesy Mac & Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 2.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 120,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 3
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Candied Bacon",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 640,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 13
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Onion Strings",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 32,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 220,
+    "carb_g": 26,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 4
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Texas Beef Brisket",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 9,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 320,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 18
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Georgia Chopped Pork",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 370,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 17
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Smoked Bacon",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 630,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Hot Link Sausage",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 52,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1380,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 26
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Cheese Curds",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 20,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1,
+    "chol_mg": 55,
+    "sodium_mg": 600,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 14
+   },
+   "used_in": "build your own: toppings"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Cajun Chicken Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1190,
+    "fat_g": 78,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 3010,
+    "carb_g": 76,
+    "fiber_g": 8,
+    "sugar_g": 19,
+    "protein_g": 46
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Dave's Favorite Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 72,
+    "sat_fat_g": 32,
+    "trans_fat_g": 2,
+    "chol_mg": 195,
+    "sodium_mg": 2320,
+    "carb_g": 58,
+    "fiber_g": 3,
+    "sugar_g": 25,
+    "protein_g": 67
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Iris’ Comeback Chicken Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 33,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1280,
+    "carb_g": 51,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "protein_g": 32
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Ultimate Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1240,
+    "fat_g": 78,
+    "sat_fat_g": 32,
+    "trans_fat_g": 2,
+    "chol_mg": 230,
+    "sodium_mg": 3170,
+    "carb_g": 70,
+    "fiber_g": 3,
+    "sugar_g": 36,
+    "protein_g": 78
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Sides",
+   "name": "Brussels Sprouts",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1060,
+    "carb_g": 9,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Caesar Side Salad with Caesar Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 18,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 530,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Corn Muﬃn",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 310,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Creamy Coleslaw",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 230,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Dave's Award-Winning Chili",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 28,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 970,
+    "carb_g": 29,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Dave's Cheesy Mac & Cheese",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 11,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 540,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Famous Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 630,
+    "carb_g": 52,
+    "fiber_g": 8,
+    "sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Add Comeback Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 28,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 430,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 0
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Sides",
+   "name": "Farmhouse Side Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 24,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 600,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Ranch Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 23,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 160,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Side Salad"
+  },
+  {
+   "section": "Sides",
+   "name": "Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 25,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 180,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "choice with Farmhouse Side Salad"
+  },
+  {
+   "section": "Sides",
+   "name": "Italian Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Side Salad"
+  },
+  {
+   "section": "Sides",
+   "name": "Honey Mustard Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 21,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 240,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Side Salad"
+  },
+  {
+   "section": "Sides",
+   "name": "Fresh-Steamed Broccoli",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 60,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Garden Side Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 140,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Fat Free Italian Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "choice with Garden Side Salad"
+  },
+  {
+   "section": "Sides",
+   "name": "Garlic Red-Skin Mashed Potatoes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 320,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Loaded Baked Potato",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 33,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 65,
+    "sodium_mg": 1550,
+    "carb_g": 66,
+    "fiber_g": 7,
+    "sugar_g": 4,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Peach Cobbler",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 27,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 460,
+    "carb_g": 77,
+    "fiber_g": 2,
+    "sugar_g": 35,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Potato Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 500,
+    "carb_g": 18,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Sweet Corn",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 23,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Sweet Potato Souﬄé",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 280,
+    "carb_g": 54,
+    "fiber_g": 2,
+    "sugar_g": 43,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Watermelon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Wilbur Beans",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 550,
+    "carb_g": 32,
+    "fiber_g": 8,
+    "sugar_g": 16,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "BBQ Pulled Chicken with Texas Toast (4 oz)",
+   "kind": "item",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 18,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 950,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "BBQ Roasted Chicken (1/4 ea)",
+   "kind": "item",
+   "serving": "1/4 ea",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 28,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 210,
+    "sodium_mg": 1560,
+    "carb_g": 31,
+    "fiber_g": 1,
+    "sugar_g": 25,
+    "protein_g": 51
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Burnt Ends (6 oz)",
+   "kind": "item",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 25,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1.5,
+    "chol_mg": 130,
+    "sodium_mg": 1340,
+    "carb_g": 17,
+    "fiber_g": 4,
+    "sugar_g": 15,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Cedar Plank Salmon (1 ea)",
+   "kind": "item",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 25,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 520,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Country-Roasted Chicken (1/4 ea)",
+   "kind": "item",
+   "serving": "1/4 ea",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 27,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 210,
+    "sodium_mg": 870,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Georgia Chopped Pork with Texas Toast (4 oz)",
+   "kind": "item",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 30,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1160,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Hand-Breaded Chicken Strips (3 ea)",
+   "kind": "item",
+   "serving": "3 ea",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1160,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Jalapeño Cheddar Sausage (1 ea)",
+   "kind": "item",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 36,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1000,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Shrimp Skewer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 790,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Southside Rib Tips with Pickled Onions and Hellfire Pickles (6 oz)",
+   "kind": "item",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 38,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 2150,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 21,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "St. Louis-Style Spareribs (3 ea)",
+   "kind": "item",
+   "serving": "3 ea",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 34,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 970,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Sweetwater Catfish Fingers with Remoulade (4 ea)",
+   "kind": "item",
+   "serving": "4 ea",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 44,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1110,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Texas Beef Brisket with Texas Toast (4 oz)",
+   "kind": "item",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 26,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 970,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "BBQ Sandwich with BBQ Pulled Chicken",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 29,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1530,
+    "carb_g": 63,
+    "fiber_g": 3,
+    "sugar_g": 28,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "BBQ Sandwich with Georgia Chopped Pork",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 32,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1480,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 20,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "BBQ Sandwich with Texas Beef Brisket",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 28,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 1290,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 17,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Caesar Side Salad with Caesar Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 18,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 530,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Dave's Award-Winning Chili",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 28,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 970,
+    "carb_g": 29,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Dave's Sassy BBQ Salad with Honey BBQ Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 190,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Honey BBQ Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 250,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Bacon Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 14,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 190,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Georgia Chopped Pork",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 370,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 17
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Texas Beef Brisket",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 9,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 370,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 18
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "BBQ Pulled Chicken",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 490,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 10
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Hand-Breaded Chicken",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 7,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 780,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 20
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Grilled Chicken",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 280,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 12
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Grilled Shrimp Skewers",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 390,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 12
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Grilled Skirt Steak",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 220,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 19
+   },
+   "used_in": "choice with Dave's Sassy BBQ Salad with Honey BBQ Dressing"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Double Stack Cheese Burger with Cheddar",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1020,
+    "fat_g": 68,
+    "sat_fat_g": 31,
+    "trans_fat_g": 2.5,
+    "chol_mg": 205,
+    "sodium_mg": 1760,
+    "carb_g": 43,
+    "fiber_g": 3,
+    "sugar_g": 12,
+    "protein_g": 62
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Farmhouse Fresh Garden Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 24,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 600,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Ranch Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 23,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 160,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "choice with Farmhouse Fresh Garden Salad"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 25,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 180,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "choice with Farmhouse Fresh Garden Salad"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Italian Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Fresh Garden Salad"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Honey Mustard Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 21,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 240,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "used_in": "choice with Farmhouse Fresh Garden Salad"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Garden Side Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 140,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Fat Free Italian Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "choice with Garden Side Salad"
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Grilled Chicken Breast",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 560,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Loaded Baked Potato",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 33,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 65,
+    "sodium_mg": 1550,
+    "carb_g": 66,
+    "fiber_g": 7,
+    "sugar_g": 4,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Lunch & Early Diners",
+   "name": "Skirt Steak",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 220,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kid's Rib Dinner",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 23,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 650,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kid's Cheeseburger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 32,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 80,
+    "sodium_mg": 1130,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kid's Hand-Breaded Crispy Chicken Strips",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1160,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kid’s Mac & Cheese",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 9,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 650,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Apple Crisp with Vanilla Ice Cream",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 22,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 65,
+    "sodium_mg": 180,
+    "carb_g": 78,
+    "fiber_g": 4,
+    "sugar_g": 57,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Cookies and Cream Cake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1060,
+    "fat_g": 46,
+    "sat_fat_g": 31,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 610,
+    "carb_g": 152,
+    "fiber_g": 5,
+    "sugar_g": 108,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Add a scoop of vanilla ice cream",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 5,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 25,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 2
+   },
+   "used_in": "add-on"
+  },
+  {
+   "section": "Desserts",
+   "name": "Dave's Award-Winning Bread Pudding with Vanilla Ice Cream",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1330,
+    "fat_g": 74,
+    "sat_fat_g": 39,
+    "trans_fat_g": 2,
+    "chol_mg": 370,
+    "sodium_mg": 570,
+    "carb_g": 150,
+    "fiber_g": 2,
+    "sugar_g": 126,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Down Home Banana Pudding",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 31,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 760,
+    "carb_g": 193,
+    "fiber_g": 6,
+    "sugar_g": 145,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Lemon Cream Cake with Triple Berry Sauce",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 47,
+    "sat_fat_g": 32,
+    "trans_fat_g": 1,
+    "chol_mg": 255,
+    "sodium_mg": 430,
+    "carb_g": 159,
+    "fiber_g": 2,
+    "sugar_g": 133,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "NY Cheesecake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 910,
+    "fat_g": 55,
+    "sat_fat_g": 33,
+    "trans_fat_g": 2.5,
+    "chol_mg": 260,
+    "sodium_mg": 560,
+    "carb_g": 90,
+    "fiber_g": 2,
+    "sugar_g": 76,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Peach Cobbler",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1100,
+    "fat_g": 53,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 920,
+    "carb_g": 153,
+    "fiber_g": 4,
+    "sugar_g": 69,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Fresh-Brewed Iced Tea",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Mountain Dew",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Mug Root Beer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Sierra Mist",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Tropicana Lemonade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Blackberry BBQ Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 470,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 29,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Buffalo Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 7,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1590,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Comeback Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 28,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 430,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 0
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Devil’s Spit",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 690,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Georgia Mustard",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Remoulade Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 40,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 380,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Rich & Sassy",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 700,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 23,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Southside BBQ Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1340,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 15,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Spicy Pickle Tartar Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 30,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 290,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Sweet & Zesty",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 620,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 29,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Texas Pit",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 670,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 14,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "White BBQ Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 36,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 230,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Wilbur’s Revenge",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1160,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 25,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 180,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Caesar Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 460,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Fat Free Italian Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Honey BBQ Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 10,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 370,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Honey Mustard Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 21,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 240,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Ranch & Sassy",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 19,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 240,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  },
+  {
+   "section": "Sauces & Dressings",
+   "name": "Ranch Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 23,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 160,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "sauces and dressings"
+  }
+ ],
+ "counts": {
+  "items": 129,
+  "components": 120
+ }
+}

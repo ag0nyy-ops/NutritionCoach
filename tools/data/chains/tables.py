@@ -27,6 +27,10 @@ CHAINS = {
     'ljs': ({'ADD A PIECE': 'add a piece to a meal', 'SAUCES & CONDIMENTS': 'sauce or condiment', 'SIDES': 'side', 'A&W Sides': 'side'}, {}),
     'cinnabon': ({'Add Ons': 'add-on'}, {}),
     'auntieannes': ({'Dips': 'dip'}, {}),
+    'mcalisters': ({**{n: 'soup garnish or cracker' for n in ('Soup Garnishes - Cup', 'Soup Crackers - Cup', 'Soup Garnishes - Bowl', 'Soup Bread & Crackers - Bowl')},
+                    **{f'Sandwich {p}{h}': 'sandwich or spud part' for p in ('Bread', 'Cheeses', 'Condiments', 'Meats', 'Toppings') for h in ('', ' (Choose 2 Portion)')},
+                    'Salad Dressings - 2 oz': 'salad dressing', 'Salad Dressings - 3 oz': 'salad dressing', 'Flavor Shots': 'drink flavor shot',
+                    'For the Family - Add Ons': 'add-on'}, {}),
     'bahamabreeze': ({'Sides Choices for Handhelds': 'side for a handheld', 'Side Choices for Combos': 'side for a combo',
                       "Kid's Side & Beverage Choices": "kids meal side or drink"}, {"KID'S MENU": 'kids'}),
 }

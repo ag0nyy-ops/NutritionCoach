@@ -1,0 +1,25 @@
+{
+ "chain": "First Watch",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://fw-nutrition-info.s3.amazonaws.com/allergenguide.pdf",
+   "what": "First Watch's Nutrition Guide & Allergen PDF, linked from firstwatch.com/nutrition-and-allergens (prepared for First Watch by a third party): calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars, added sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows of the core menu (August 2026), holiday limited-time and Sun on the Run menus were read from the PDF's text layer. 'Choice of' rows under a dish are components. Test menus are left out.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [
+   "Choice of rows"
+  ],
+  "note": "Dishes are listed as published."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

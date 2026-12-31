@@ -1,0 +1,26 @@
+{
+ "chain": "Yard House",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://media.yardhouse.com/en_us/pdf/Nutrition_Dietary_Allergen_Guide.pdf",
+   "what": "Yard House's Nutrition, Dietary & Allergen Guide, valid November 16, 2026, linked from yardhouse.com/nutrition: calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, protein, sodium, carbohydrates, fiber and sugars.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the nutrition pages with printed values was read from the PDF's text layer. Rows printed as #N/A (headings and some dishes) have no values and are left out. 'less than' values are kept as '<'. GS rows are the gluten-sensitive menu.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [
+   "Salad Add-Ons",
+   "Gs Dressings & Sauces"
+  ],
+  "note": "Dishes are listed as published."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

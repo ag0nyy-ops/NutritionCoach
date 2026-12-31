@@ -1,0 +1,4600 @@
+{
+ "chain": "First Watch",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://fw-nutrition-info.s3.amazonaws.com/allergenguide.pdf",
+   "what": "First Watch's Nutrition Guide & Allergen PDF, linked from firstwatch.com/nutrition-and-allergens (prepared for First Watch by a third party): calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars, added sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows of the core menu (August 2026), holiday limited-time and Sun on the Run menus were read from the PDF's text layer. 'Choice of' rows under a dish are components. Test menus are left out.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [
+   "Choice of rows"
+  ],
+  "note": "Dishes are listed as published."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Red Remedy",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "added_sugar_g": 11,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Brown Butter Holey Donuts with Biscoff Cookie Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1040,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 30,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1190,
+    "carb_g": 102,
+    "fiber_g": 3,
+    "sugar_g": 50,
+    "added_sugar_g": 49,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Carne Asada Ranchero Breakfast Burrito",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1280,
+    "cal_from_fat": 700,
+    "fat_g": 79,
+    "sat_fat_g": 31,
+    "trans_fat_g": 0,
+    "chol_mg": 615,
+    "sodium_mg": 3460,
+    "carb_g": 86,
+    "fiber_g": 8,
+    "sugar_g": 6,
+    "added_sugar_g": 0,
+    "protein_g": 54
+   }
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Bacon Brie Croissant Breakfast Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 830,
+    "fat_g": 93,
+    "sat_fat_g": 38,
+    "trans_fat_g": 0,
+    "chol_mg": 635,
+    "sodium_mg": 1900,
+    "carb_g": 61,
+    "fiber_g": 4,
+    "sugar_g": 21,
+    "added_sugar_g": 14,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Cinnamon Chip Pancake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 970,
+    "cal_from_fat": 460,
+    "fat_g": 52,
+    "sat_fat_g": 33,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 1050,
+    "carb_g": 109,
+    "fiber_g": 2,
+    "sugar_g": 72,
+    "added_sugar_g": 59,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Bacon",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 370,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "Choice of Meat for Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Chicken Apple Sausage Patties",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 560,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 2,
+    "protein_g": 16
+   },
+   "used_in": "Choice of Meat for Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Pork Sausage Links",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 400,
+    "fat_g": 46,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 680,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "Choice of Meat for Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Turkey Sausage Links",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 780,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 18
+   },
+   "used_in": "Choice of Meat for Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Smoked Ham",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1060,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 20
+   },
+   "used_in": "Choice of Meat for Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Cage-free Whole Eggs",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 425,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   },
+   "used_in": "Choice of Eggs for Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Scrambled Eggs",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 515,
+    "sodium_mg": 230,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 15
+   },
+   "used_in": "Choice of Eggs for Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "Egg Whites",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   },
+   "used_in": "Choice of Eggs for Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Holiday Seasonal LTO Menu: November 2026",
+   "name": "House Syrup",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "added_sugar_g": 39,
+    "protein_g": 0
+   },
+   "used_in": "comes with Cinnamon Chip Pancake Breakfast"
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "A.M. Superfoods Bowl w/ Toast for Four",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3620,
+    "cal_from_fat": 1830,
+    "fat_g": 207,
+    "sat_fat_g": 86,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 9250,
+    "carb_g": 381,
+    "fiber_g": 73,
+    "sugar_g": 191,
+    "added_sugar_g": 124,
+    "protein_g": 90
+   }
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "Blueberry Muffins for Four",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1840,
+    "cal_from_fat": 850,
+    "fat_g": 96,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1.5,
+    "chol_mg": 330,
+    "sodium_mg": 1440,
+    "carb_g": 218,
+    "fiber_g": 3,
+    "sugar_g": 130,
+    "added_sugar_g": 120,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "Bowl of Fruit for Four",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 83,
+    "fiber_g": 9,
+    "sugar_g": 65,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "Coffee Tote",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "Continental Breakfast for Eight",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 4340,
+    "cal_from_fat": 1720,
+    "fat_g": 195,
+    "sat_fat_g": 33,
+    "trans_fat_g": 2.5,
+    "chol_mg": 655,
+    "sodium_mg": 2950,
+    "carb_g": 601,
+    "fiber_g": 23,
+    "sugar_g": 389,
+    "added_sugar_g": 239,
+    "protein_g": 63
+   }
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "Iced Tea Tote",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "OJ Gallon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1790,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 413,
+    "fiber_g": 8,
+    "sugar_g": 333,
+    "added_sugar_g": 0,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "Sunrise Granola Bowl w/ Muffins for Four",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3730,
+    "cal_from_fat": 1250,
+    "fat_g": 141,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1.5,
+    "chol_mg": 370,
+    "sodium_mg": 1840,
+    "carb_g": 492,
+    "fiber_g": 28,
+    "sugar_g": 314,
+    "added_sugar_g": 194,
+    "protein_g": 118
+   }
+  },
+  {
+   "section": "2026 Sun On The Run Menu: July 2026",
+   "name": "Sweet Iced Tea Tote",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 145,
+    "fiber_g": 0,
+    "sugar_g": 138,
+    "added_sugar_g": 138,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Cage-Free Whole Eggs",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 425,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Cage-Free Scrambled Eggs",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 515,
+    "sodium_mg": 230,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Cage-Free Egg Whites",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Bacon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 370,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Chicken Apple Sausage Patties",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 560,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 2,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Pork Sausage",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 400,
+    "fat_g": 46,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 680,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Turkey Sausage",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 780,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Smoked Ham",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2.0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1060,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Fresh, Seasoned Potatoes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 1.0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1340,
+    "carb_g": 40,
+    "fiber_g": 4,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "Whole Grain Artisan Toast with Preserves & Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 340,
+    "carb_g": 38,
+    "fiber_g": 4,
+    "sugar_g": 20,
+    "added_sugar_g": 19,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Traditional Breakfast",
+   "name": "UPGRADE to Million Dollar Bacon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 380,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "added_sugar_g": 20,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Tri-Fecta",
+   "name": "Multigrain Pancake (No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 850,
+    "carb_g": 53,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "added_sugar_g": 13,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Core Menu: Tri-Fecta",
+   "name": "Belgian Waffle (No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 170,
+    "fat_g": 20,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 990,
+    "carb_g": 57,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "added_sugar_g": 15,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: Biscuits & Turkey Sausage Gravy With Eggs",
+   "name": "Biscuit and Turkey Sausage Gravy (No Eggs or Potatoes)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 170,
+    "fat_g": 20,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 1340,
+    "carb_g": 56,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "added_sugar_g": 4,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Core Menu: Biscuits & Turkey Sausage Gravy With Eggs",
+   "name": "Side of Cage-Free Whole Eggs",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 425,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Core Menu: Biscuits & Turkey Sausage Gravy With Eggs",
+   "name": "Side of Cage-Free Scrambled Eggs",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 515,
+    "sodium_mg": 230,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Core Menu: Biscuits & Turkey Sausage Gravy With Eggs",
+   "name": "Side of Cage-Free Egg Whites",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Core Menu: Biscuits & Turkey Sausage Gravy With Eggs",
+   "name": "Side of Fresh, Seasoned Potatoes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 1.0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1340,
+    "carb_g": 40,
+    "fiber_g": 4,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: The Hits",
+   "name": "Chickichanga (No Fruit or Potatoes)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 520,
+    "fat_g": 59,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 365,
+    "sodium_mg": 1590,
+    "carb_g": 39,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "added_sugar_g": 1,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Core Menu: The Hits",
+   "name": "Side of Fresh Fruit",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: The Hits",
+   "name": "Barbacoa Breakfast Tacos",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 970,
+    "cal_from_fat": 550,
+    "fat_g": 63,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 535,
+    "sodium_mg": 1730,
+    "carb_g": 53,
+    "fiber_g": 7,
+    "sugar_g": 5,
+    "added_sugar_g": 1,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Core Menu: The Hits",
+   "name": "Side of Black Beans",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 400,
+    "carb_g": 17,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Core Menu: The Hits",
+   "name": "Farm Stand Breakfast Tacos (No Black Beans)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 470,
+    "fat_g": 53,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 605,
+    "sodium_mg": 1890,
+    "carb_g": 53,
+    "fiber_g": 8,
+    "sugar_g": 4,
+    "added_sugar_g": 1,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Core Menu: The Hits",
+   "name": "Elevated Egg Sandwich (No Potatoes)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 490,
+    "fat_g": 56,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 255,
+    "sodium_mg": 1110,
+    "carb_g": 46,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "added_sugar_g": 5,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Core Menu: The Hits",
+   "name": "UPGRADE to Million Dollar Bacon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 70,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 190,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "added_sugar_g": 6,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Plain Multigrain Pancake (1 Pancake, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 850,
+    "carb_g": 53,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "added_sugar_g": 13,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Plain Multigrain Pancakes (2 Pancakes, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 970,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 1630,
+    "carb_g": 105,
+    "fiber_g": 3,
+    "sugar_g": 32,
+    "added_sugar_g": 26,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Chocolate Chip Pancake (1 Pancake, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 850,
+    "carb_g": 66,
+    "fiber_g": 3,
+    "sugar_g": 28,
+    "added_sugar_g": 24,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Chocolate Chip Pancakes (2 Pancakes, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1190,
+    "cal_from_fat": 560,
+    "fat_g": 63,
+    "sat_fat_g": 29,
+    "trans_fat_g": 0,
+    "chol_mg": 265,
+    "sodium_mg": 1630,
+    "carb_g": 131,
+    "fiber_g": 5,
+    "sugar_g": 55,
+    "added_sugar_g": 49,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Banana Granola Almond Crunch Pancake (1 Pancake, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 870,
+    "carb_g": 74,
+    "fiber_g": 4,
+    "sugar_g": 26,
+    "added_sugar_g": 18,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Banana Granola Almond Crunch Pancakes (2 Pancakes, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1260,
+    "cal_from_fat": 550,
+    "fat_g": 62,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 1660,
+    "carb_g": 149,
+    "fiber_g": 9,
+    "sugar_g": 51,
+    "added_sugar_g": 36,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Blueberry Pancake (1 Pancake, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 260,
+    "fat_g": 30,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 870,
+    "carb_g": 67,
+    "fiber_g": 3,
+    "sugar_g": 28,
+    "added_sugar_g": 19,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Blueberry Pancakes (2 Pancakes, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1080,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 1660,
+    "carb_g": 135,
+    "fiber_g": 6,
+    "sugar_g": 56,
+    "added_sugar_g": 39,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Carrot Cake & Pecan Pancake (1 Pancake, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 260,
+    "fat_g": 30,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 860,
+    "carb_g": 80,
+    "fiber_g": 3,
+    "sugar_g": 39,
+    "added_sugar_g": 14,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Carrot Cake & Pecan Pancakes (2 Pancakes, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1160,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 1650,
+    "carb_g": 156,
+    "fiber_g": 6,
+    "sugar_g": 74,
+    "added_sugar_g": 26,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Lemon Ricotta Pancakes (2 Mid-Stack Pancakes, No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1100,
+    "cal_from_fat": 470,
+    "fat_g": 53,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 335,
+    "sodium_mg": 1620,
+    "carb_g": 131,
+    "fiber_g": 5,
+    "sugar_g": 53,
+    "added_sugar_g": 41,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Strawberry Tres Leches French Toast",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 400,
+    "sodium_mg": 830,
+    "carb_g": 129,
+    "fiber_g": 5,
+    "sugar_g": 80,
+    "added_sugar_g": 66,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Floridian French Toast (No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 170,
+    "fat_g": 20,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 390,
+    "sodium_mg": 570,
+    "carb_g": 103,
+    "fiber_g": 8,
+    "sugar_g": 46,
+    "added_sugar_g": 20,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "French Toast (No Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 390,
+    "sodium_mg": 640,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 24,
+    "added_sugar_g": 20,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Regular Syrup",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "added_sugar_g": 39,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Maple Syrup",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "added_sugar_g": 43,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: The Sweet Side",
+   "name": "Sugar-Free Syrup",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Hashes",
+   "name": "Farmhouse Hash (No Eggs or Toast)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1970,
+    "carb_g": 51,
+    "fiber_g": 8,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Core Menu: Hashes",
+   "name": "Market Hash (No Eggs or Toast)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 2330,
+    "carb_g": 46,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Core Menu: Bowls",
+   "name": "Power Breakfast Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 550,
+    "fat_g": 63,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 470,
+    "sodium_mg": 1340,
+    "carb_g": 42,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "added_sugar_g": 1,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Core Menu: Bowls",
+   "name": "Pesto Chicken Power Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 330,
+    "fat_g": 38,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1350,
+    "carb_g": 52,
+    "fiber_g": 7,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Core Menu: Bowls",
+   "name": "Barbacoa Chilaquiles Breakfast Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1290,
+    "cal_from_fat": 700,
+    "fat_g": 80,
+    "sat_fat_g": 29,
+    "trans_fat_g": 1.5,
+    "chol_mg": 540,
+    "sodium_mg": 2750,
+    "carb_g": 89,
+    "fiber_g": 17,
+    "sugar_g": 12,
+    "added_sugar_g": 2,
+    "protein_g": 54
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Avocado Toast (No Eggs)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1090,
+    "carb_g": 37,
+    "fiber_g": 14,
+    "sugar_g": 6,
+    "added_sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Cage-Free Basted Whole Eggs",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 425,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Add Million Dollar Bacon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 70,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 190,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 10,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Add Smoked Salmon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 650,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Sunrise Granola Bowl (No Muffin)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 100,
+    "carb_g": 69,
+    "fiber_g": 6,
+    "sugar_g": 46,
+    "added_sugar_g": 19,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Steel-cut Oatmeal w/ Pecans (No Muffin, Milk or Brown Sugar)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 72,
+    "fiber_g": 11,
+    "sugar_g": 12,
+    "added_sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "A.M. Superfoods Bowl (No Toast or Granola)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 51,
+    "fiber_g": 9,
+    "sugar_g": 36,
+    "added_sugar_g": 22,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Add Granola w/ Almonds",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 15,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "added_sugar_g": 5,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Whole Grain Artisan Toast w/ Almond Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 910,
+    "carb_g": 29,
+    "fiber_g": 7,
+    "sugar_g": 6,
+    "added_sugar_g": 4,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Power Wrap (No Fruit)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 950,
+    "carb_g": 42,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Healthy Turkey (No Toast or Sliced Tomatoes)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1350,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Sliced Tomatoes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Whole Grain Artisan Toast w/ Preserves (No Butter)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 25,
+    "fat_g": 3.0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 38,
+    "fiber_g": 4,
+    "sugar_g": 20,
+    "added_sugar_g": 19,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Tri-Athlete (No Fruit or Toast)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 600,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "added_sugar_g": 0,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Core Menu: Healthier Side",
+   "name": "Fresh Fruit",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Omelets",
+   "name": "Bacado Omelet (No Toast or Dressed Greens)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 740,
+    "cal_from_fat": 540,
+    "fat_g": 61,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 835,
+    "sodium_mg": 880,
+    "carb_g": 10,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "added_sugar_g": 0,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Core Menu: Omelets",
+   "name": "Chile Chorizo Omelet (No Toast or Dressed Greens)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": 520,
+    "fat_g": 59,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 835,
+    "sodium_mg": 1040,
+    "carb_g": 13,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "added_sugar_g": 1,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Core Menu: Omelets",
+   "name": "The Works Omelet (No Toast or Dressed Greens)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 510,
+    "fat_g": 58,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 855,
+    "sodium_mg": 1050,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "added_sugar_g": 0,
+    "protein_g": 39
+   }
+  },
+  {
+   "section": "Core Menu: Omelets",
+   "name": "Side of Whole Grain Artisan Toast w/ Preserves & Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 340,
+    "carb_g": 38,
+    "fiber_g": 4,
+    "sugar_g": 20,
+    "added_sugar_g": 19,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Omelets",
+   "name": "Side of Lemon-Dressed Greens",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Frittatas",
+   "name": "Frittata Rustica (No Ciabatta Crisp or Dressed Greens)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 810,
+    "sodium_mg": 890,
+    "carb_g": 15,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Core Menu: Frittatas",
+   "name": "Smoked Salmon & Roasted Veggie Frittata (No Ciabatta Crisp or Dressed Greens)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 320,
+    "fat_g": 37,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 810,
+    "sodium_mg": 950,
+    "carb_g": 9,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "added_sugar_g": 0,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Core Menu: Frittatas",
+   "name": "Side of Ciabatta Crisp with Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: Benedicts",
+   "name": "Classic Benedict (No Dressed Greens)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 260,
+    "fat_g": 30,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 530,
+    "sodium_mg": 1970,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "added_sugar_g": 3,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Core Menu: Benedicts",
+   "name": "BLT Benedict (No Dressed Greens)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 455,
+    "sodium_mg": 1000,
+    "carb_g": 37,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "added_sugar_g": 0,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Core Menu: Benedicts",
+   "name": "Smoked Salmon Benedict (No Dressed Greens)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 455,
+    "sodium_mg": 1430,
+    "carb_g": 38,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "added_sugar_g": 0,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Core Menu: Share",
+   "name": "Million Dollar Bacon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 380,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "added_sugar_g": 20,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Share",
+   "name": "Holey Donuts",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1120,
+    "carb_g": 132,
+    "fiber_g": 7,
+    "sugar_g": 82,
+    "added_sugar_g": 80,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Core Menu: Juice & Sips",
+   "name": "Morning Meditation",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "added_sugar_g": 20,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Juice & Sips",
+   "name": "Kale Tonic",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 32,
+    "fiber_g": 2,
+    "sugar_g": 20,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Core Menu: Juice & Sips",
+   "name": "Purple Haze",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 61,
+    "fiber_g": 1,
+    "sugar_g": 54,
+    "added_sugar_g": 53,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Juice & Sips",
+   "name": "Blood Orange Citrus Sparkler",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Juice & Sips",
+   "name": "Berry Lime Sparkler",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "added_sugar_g": 11,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Juice & Sips",
+   "name": "Passion Fruit Mint Sparkler",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "added_sugar_g": 12,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Juice & Sips",
+   "name": "Add Immunity Boost",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Cinnamon Toast Cereal Milk",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "added_sugar_g": 32,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Cold Brew \"Tini\"",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 35,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "added_sugar_g": 11,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Million Dollar Bloody Mary",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 35,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 860,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "added_sugar_g": 5,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Classic Orange Mimosa",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "added_sugar_g": 14,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Lavender Lemon Mimosa",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "added_sugar_g": 22,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Pomegranate Mimosa",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "added_sugar_g": 14,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Spiked Lavender Lemonade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "added_sugar_g": 27,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Pomegranate Sunrise",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "added_sugar_g": 22,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Blackberry Bramble Sangria - Individual",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 32,
+    "fiber_g": 1,
+    "sugar_g": 25,
+    "added_sugar_g": 15,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Boozy",
+   "name": "Blackberry Bramble Sangria - Pitcher",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 53,
+    "fiber_g": 2,
+    "sugar_g": 40,
+    "added_sugar_g": 26,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Iced Coffee",
+   "name": "Original Iced Coffee",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 130,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "added_sugar_g": 14,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Core Menu: Iced Coffee",
+   "name": "Mint Mocha",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 130,
+    "carb_g": 54,
+    "fiber_g": 2,
+    "sugar_g": 50,
+    "added_sugar_g": 38,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Iced Coffee",
+   "name": "Honey Caramel Crunch",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 270,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "added_sugar_g": 57,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Project Sunrise Regular Coffee (Single Serving)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Decaf Coffee (Single Serving)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Project Sunrise Regular Coffee (Full Pot)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Decaf Coffee (Full Pot)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "96 fl oz Project Sunrise Coffee",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "96 fl oz Decaf Coffee",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Cold Brew Coffee",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Hot Herbal Tea",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Fresh-Brewed Iced Tea - Unsweetened",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Fresh-Brewed Iced Tea - Sweetened",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "added_sugar_g": 14,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Fresh-Brewed Iced Tea - Seasonal Blackberry",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "added_sugar_g": 17,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Reduced-Fat Milk - Small",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 115,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Reduced-Fat Milk - Large",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 220,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "added_sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Oat Milk - Small",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "added_sugar_g": 7,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Oat Milk - Large",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "added_sugar_g": 13,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Chocolate Milk - Small",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 100,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 34,
+    "added_sugar_g": 23,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Chocolate Milk - Large",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 190,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 43,
+    "added_sugar_g": 23,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Hot Chocolate",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 50,
+    "fat_g": 5,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 310,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "added_sugar_g": 42,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "San Pellegrino",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Coke",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 27,
+    "added_sugar_g": 27,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Coke Zero",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 26,
+    "added_sugar_g": 26,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "added_sugar_g": 25,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 26,
+    "added_sugar_g": 26,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "100% Cold Squeezed Orange Juice - Small",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "100% Cold Squeezed Orange Juice - Large",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Grapefruit - Small",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Grapefruit - Large",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Apple Juice - Small",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Apple Juice - Large",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Cranberry Juice - Small",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: More Drinks",
+   "name": "Cranberry Juice - Large",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Sandwiches",
+   "name": "Monterey Club (No Dressed Greens or Soup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 530,
+    "fat_g": 61,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 2360,
+    "carb_g": 67,
+    "fiber_g": 8,
+    "sugar_g": 5,
+    "added_sugar_g": 1,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Core Menu: Sandwiches",
+   "name": "Market Veggie (No Dressed Greens or Soup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1020,
+    "carb_g": 52,
+    "fiber_g": 9,
+    "sugar_g": 12,
+    "added_sugar_g": 8,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Core Menu: Sandwiches",
+   "name": "Roast Beef & Havarti (No Dressed Greens or Soup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1100,
+    "cal_from_fat": 620,
+    "fat_g": 70,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 2770,
+    "carb_g": 70,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "added_sugar_g": 7,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Core Menu: Sandwiches",
+   "name": "Ham & Gruyère Melt (No Dressed Greens or Soup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 2350,
+    "carb_g": 53,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "added_sugar_g": 11,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Core Menu: Sandwiches",
+   "name": "BLTE (No Dressed Greens or Soup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 610,
+    "fat_g": 69,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 505,
+    "sodium_mg": 1380,
+    "carb_g": 53,
+    "fiber_g": 11,
+    "sugar_g": 14,
+    "added_sugar_g": 8,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Core Menu: Sandwiches",
+   "name": "Baja Turkey Burger (No Dressed Greens or Soup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 480,
+    "fat_g": 54,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1220,
+    "carb_g": 55,
+    "fiber_g": 8,
+    "sugar_g": 9,
+    "added_sugar_g": 5,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Core Menu: Sandwiches",
+   "name": "Veggie Burger (No Dressed Greens or Soup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 330,
+    "fat_g": 38,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 1460,
+    "carb_g": 80,
+    "fiber_g": 11,
+    "sugar_g": 10,
+    "added_sugar_g": 5,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Kale & Berry Salad (No Ciabatta Crisp or Dressing)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 580,
+    "carb_g": 41,
+    "fiber_g": 12,
+    "sugar_g": 11,
+    "added_sugar_g": 0,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Side of Lemon Vinaigrette Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 360,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Cobb Salad (No Ciabatta Crisp or Dressing)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 265,
+    "sodium_mg": 750,
+    "carb_g": 21,
+    "fiber_g": 11,
+    "sugar_g": 8,
+    "added_sugar_g": 0,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Side of Ranch Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 380,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Sweet Honey Pecan Salad (No Ciabatta Crisp or Dressing)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 400,
+    "fat_g": 45,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 760,
+    "carb_g": 31,
+    "fiber_g": 14,
+    "sugar_g": 9,
+    "added_sugar_g": 0,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Side of Honey Dijon Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 410,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "added_sugar_g": 39,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Chicken Avocado Chop Salad (No Ciabatta Crisp or Dressing)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 180,
+    "fat_g": 21,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 990,
+    "carb_g": 36,
+    "fiber_g": 10,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Side of Citrus Chipotle Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "added_sugar_g": 6,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Salads",
+   "name": "Side of Ciabatta Crisp with Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: Soups (Bowl)",
+   "name": "Broccoli Cheddar (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1410,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "added_sugar_g": 1,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Core Menu: Soups (Bowl)",
+   "name": "Clam Chowder (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1470,
+    "carb_g": 32,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Core Menu: Soups (Bowl)",
+   "name": "Market Vegetable (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1430,
+    "carb_g": 27,
+    "fiber_g": 6,
+    "sugar_g": 9,
+    "added_sugar_g": 1,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Core Menu: Soups (Bowl)",
+   "name": "Italian Wedding (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 990,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "added_sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Soups (Bowl)",
+   "name": "Tomato Basil (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 840,
+    "carb_g": 22,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "added_sugar_g": 1,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Core Menu: Soups (Bowl)",
+   "name": "Chicken and Wild Rice (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1120,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "added_sugar_g": 1,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Core Menu: Soups (Bowl)",
+   "name": "Side of Crackers with Bowl of Soup",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Monterey Club Half Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1180,
+    "carb_g": 34,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 1,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Market Veggie Half Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 180,
+    "fat_g": 21,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 510,
+    "carb_g": 26,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "added_sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Roast Beef & Havarti Half Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1380,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "added_sugar_g": 3,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Ham & Gruyère Melt Half Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1180,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "added_sugar_g": 6,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Kale & Berry Half Salad with Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 270,
+    "fat_g": 31,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 470,
+    "carb_g": 22,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "added_sugar_g": 0,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Cobb Half Salad with Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 560,
+    "carb_g": 13,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "added_sugar_g": 0,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Sweet Honey Pecan Half Salad with Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 580,
+    "carb_g": 36,
+    "fiber_g": 7,
+    "sugar_g": 24,
+    "added_sugar_g": 20,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Chicken Avocado Chop Half Salad with Dressing",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 500,
+    "carb_g": 25,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "added_sugar_g": 3,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Tomato Basil - Cup (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 420,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "added_sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Broccoli Cheddar - Cup (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 710,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "added_sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Clam Chowder - Cup (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 90,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 730,
+    "carb_g": 16,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Market Vegetable Soup - Cup (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 710,
+    "carb_g": 14,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "added_sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Italian Wedding Soup - Cup (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 500,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 1,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Chicken and Wild Rice - Cup (No Crackers)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 35,
+    "fat_g": 4.0,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 560,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",
+   "name": "Side of Crackers with Cup of Soup",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Million Dollar Potatoes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 260,
+    "fat_g": 30,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1750,
+    "carb_g": 48,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "added_sugar_g": 3,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Buttered Grits",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 3.0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 780,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Cheesy Grits",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 60,
+    "fat_g": 6,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 890,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Fresh, Seasonal Fruit (Cup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Fresh, Seasonal Fruit (Bowl)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 41,
+    "fiber_g": 4,
+    "sugar_g": 32,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Sliced Avocado",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 1.0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Biscuit & Gravy",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 170,
+    "fat_g": 20,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 1340,
+    "carb_g": 56,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "added_sugar_g": 4,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Whole Grain Toast with Preserves & Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 340,
+    "carb_g": 38,
+    "fiber_g": 4,
+    "sugar_g": 20,
+    "added_sugar_g": 19,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "English Muffin with Preserves & Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 45,
+    "fiber_g": 1,
+    "sugar_g": 16,
+    "added_sugar_g": 16,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Gluten-Free Toast with Preserves (No Butter)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 32,
+    "fiber_g": 2,
+    "sugar_g": 17,
+    "added_sugar_g": 17,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Banana Nut Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 270,
+    "fat_g": 31,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 360,
+    "carb_g": 59,
+    "fiber_g": 2,
+    "sugar_g": 34,
+    "added_sugar_g": 30,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Blueberry Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 360,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "added_sugar_g": 30,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Carrot Pecan Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 370,
+    "carb_g": 68,
+    "fiber_g": 1,
+    "sugar_g": 44,
+    "added_sugar_g": 30,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Chocolate Chip Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 360,
+    "carb_g": 67,
+    "fiber_g": 2,
+    "sugar_g": 44,
+    "added_sugar_g": 44,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Chocolate Chocolate Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": 310,
+    "fat_g": 36,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 450,
+    "carb_g": 88,
+    "fiber_g": 3,
+    "sugar_g": 62,
+    "added_sugar_g": 60,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Cinnamon Chip Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 280,
+    "fat_g": 32,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 420,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "added_sugar_g": 43,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Cinnamon Oatmeal Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 390,
+    "carb_g": 69,
+    "fiber_g": 1,
+    "sugar_g": 36,
+    "added_sugar_g": 35,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Lemon Coconut Chia Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 370,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "added_sugar_g": 31,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Lemon Ricotta Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 5.0,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 390,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "added_sugar_g": 30,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Sea Salt Toffee Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 690,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "added_sugar_g": 48,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Pumpkin Muffin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 380,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "added_sugar_g": 30,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Hardwood Smoked Bacon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 370,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Pork Sausage Links",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 400,
+    "fat_g": 46,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 680,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Turkey Sausage Links",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 780,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Roasted Onions",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Core Menu: Sides",
+   "name": "Lemon-Dressed Organic Mixed Greens",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Kid's Bacon and Egg with Toast & Fruit",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 225,
+    "sodium_mg": 580,
+    "carb_g": 47,
+    "fiber_g": 3,
+    "sugar_g": 17,
+    "added_sugar_g": 1,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Kid's Grilled Cheese with Fresh Fruit",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 810,
+    "cal_from_fat": 400,
+    "fat_g": 45,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1130,
+    "carb_g": 75,
+    "fiber_g": 4,
+    "sugar_g": 18,
+    "added_sugar_g": 1,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Kid's Granola Bowl with Toast",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 360,
+    "carb_g": 81,
+    "fiber_g": 7,
+    "sugar_g": 30,
+    "added_sugar_g": 15,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Kid’s Oatmeal with Chicken Apple Sausage",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 290,
+    "carb_g": 45,
+    "fiber_g": 6,
+    "sugar_g": 11,
+    "added_sugar_g": 1,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Kid's Chocolate Chip Pancakes (No Meat or Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 850,
+    "carb_g": 66,
+    "fiber_g": 3,
+    "sugar_g": 28,
+    "added_sugar_g": 24,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Kid's French Toast with Fresh Fruit (No Meat or Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 195,
+    "sodium_mg": 350,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "added_sugar_g": 7,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Kid's Half Waffle with Fresh Fruit (No Meat or Syrup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 560,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "added_sugar_g": 4,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Side of Bacon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 190,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Core Menu: Kids’ Meals",
+   "name": "Side of Pork Sausage",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 340,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Core Menu: Good Morning Packs And Retail",
+   "name": "First Watch Multigrain Bread (1 Slice)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 40,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 28,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "added_sugar_g": 5,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Core Menu: Good Morning Packs And Retail",
+   "name": "First Watch Granola (Retail Bag)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1440,
+    "cal_from_fat": 600,
+    "fat_g": 66,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 180,
+    "fiber_g": 32,
+    "sugar_g": 72,
+    "added_sugar_g": 60,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Core Menu: Good Morning Packs And Retail",
+   "name": "Good Morning 12-pack For 4",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3820,
+    "cal_from_fat": 2000,
+    "fat_g": 226,
+    "sat_fat_g": 68,
+    "trans_fat_g": 0,
+    "chol_mg": 2620,
+    "sodium_mg": 6330,
+    "carb_g": 300,
+    "fiber_g": 30,
+    "sugar_g": 136,
+    "added_sugar_g": 77,
+    "protein_g": 137
+   }
+  },
+  {
+   "section": "Core Menu: Good Morning Packs And Retail",
+   "name": "Good Morning 6-pack For 2",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1910,
+    "cal_from_fat": 1000,
+    "fat_g": 113,
+    "sat_fat_g": 34,
+    "trans_fat_g": 0,
+    "chol_mg": 1310,
+    "sodium_mg": 3160,
+    "carb_g": 150,
+    "fiber_g": 15,
+    "sugar_g": 68,
+    "added_sugar_g": 38,
+    "protein_g": 68
+   }
+  }
+ ],
+ "counts": {
+  "items": 219,
+  "components": 9
+ }
+}

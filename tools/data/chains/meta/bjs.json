@@ -1,0 +1,29 @@
+{
+ "chain": "BJ's Restaurant & Brewhouse",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://bjsrestaurants.scene7.com/is/content/bjsrestaurants/0426_BJS_NUTRIpdf",
+   "what": "BJ's Nutritional Guide (November 2026), linked from bjsrestaurants.com/marketing-pages/allergen-and-nutritional-guides: calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the guide was read from the PDF's text layer; names wrapped over several lines are joined. Pizzas are per slice or square where the guide says so; beers carry their fluid ounces. Test items are left out.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [
+   "Add-Ons",
+   "Burger Add-Ons",
+   "Signature Dressings",
+   "Signature Dry Rubs And Sauces",
+   "Steak Toppers"
+  ],
+  "note": "Dishes are listed as published."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

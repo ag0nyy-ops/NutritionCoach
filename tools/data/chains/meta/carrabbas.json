@@ -3,25 +3,14 @@
  "country": "US",
  "retrieved": "2026-12-31",
  "sources": [
-  {
-   "url": "https://edge.sitecorecloud.io/osirestaurantpartners-piq24hos/media/Project/BBI/carrabbas/Nutrition-Images/CIG_Nutrition_September_2026.pdf",
-   "what": "Carrabba's Italian Grill's nutrition PDF, 'Created: September 2026', linked from https://www.carrabbas.com/nutrition. Quantity, calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
-   "used_for": "every row"
-  }
+  {"url": "https://edge.sitecorecloud.io/osirestaurantpartners-piq24hos/media/Project/BBI/carrabbas/Nutrition-Images/CIG_Nutrition_September_2026.pdf", "what": "Carrabba's Italian Grill Nutrition, 'Created: September 2026' (12 pages), linked as 'View nutritional menu PDF' from https://www.carrabbas.com/nutrition.", "used_for": "every row"}
  ],
- "extraction_note": "Every row of the PDF was read from its text layer and checked for a full set of columns. Wrapped names are joined. A name printed more than once with different values gets a menu or section suffix. Values are as printed, likely typos included. Serving weights are not published.",
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed. Four long dish names wrap onto a second line that the text layer placed after the row; they were joined back by hand (the Classic Combo appetizers, Linguine Positano with Grilled Chicken and Gluten-Free Pasta, Calabrian Wings with Gorgonzola Cheese or Ranch Sauce). Obvious misspellings in the PDF were corrected (Salald, Largel, Sandwhich, Ravoli, Sparking, Almalfi, Capperi, and two unclosed brackets). Lunch, happy hour, catering, airport and Delta catering rows carry that menu in brackets so they are not mixed up with the dinner menu; exact duplicates within a menu were dropped. Entrée sides and steak toppings are listed as components; lunch protein add-ons too. Values are as printed.",
  "ordering_model": {
-  "type": "fixed_menu_with_sides",
-  "component_sections": [
-   "side choices",
-   "sauces and dressings",
-   "add-ons"
-  ],
-  "note": "Dishes are listed whole; add sides, add-ons and sauces as their own rows."
+  "type": "entree_with_sides",
+  "component_sections": ["Sides (entrée side choices)", "Steak and chop toppings", "Lunch salad and pasta combo protein add-ons"],
+  "note": "Entrées are listed as plated in the PDF; add a side row when the dish comes with a side choice."
  },
- "modifier_vocabulary": {
-  "confirmed": [],
-  "note": "No official receipt code glossary found."
- },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
  "default_kind": "item"
 }

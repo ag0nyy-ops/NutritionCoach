@@ -128,7 +128,9 @@ struct FoodDetailView: View {
                     Section {
                         if !isEdit { Button("Edit Values as My Food", systemImage: "square.and.pencil") { editAsCustom = true } }
                     } footer: {
-                        Text((menuYear.map { "Menu data from \(String($0)), may differ. " } ?? "Menu data may differ from today's menu. ")
+                        Text(food.externalID?.hasPrefix("ch-est-") == true
+                             ? "Estimated values, not published by the restaurant."
+                             : (menuYear.map { "Menu data from \(String($0)), may differ. " } ?? "Menu data may differ from today's menu. ")
                              + (isEdit ? "" : "If the restaurant lists different numbers now, edit them and the item is saved to My Foods."))
                     }
                 }

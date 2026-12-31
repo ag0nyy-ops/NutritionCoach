@@ -1,6 +1,6 @@
 # Chain nutrition coverage
 
-Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Empty fields mean the chain didn't publish the value; nothing is estimated.
+Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Empty fields mean the chain didn't publish the value. Values are official unless marked as estimates (`"estimate": true` in the chain file or row, with `estimate_method`); estimates are used only where a chain publishes nothing.
 
 | chain | items | components | has per-component data | source | date | status |
 |---|---|---|---|---|---|---|

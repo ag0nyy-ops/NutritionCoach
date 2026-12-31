@@ -250,8 +250,8 @@ def chains(folder):
         brand_out = {v: k for k, v in CHAIN_ALIAS.items()}.get(brand.lower())          # keep the name the app already uses for this chain
         brand_out = next((b for b in ("Church's Chicken", "Dunkin' Donuts", "Jamba Juice", "Potbelly Sandwich Shop", "Sonic", "Papa John's") if brand_out and b.lower() == brand_out), brand)
         if brand in CHAIN_KEEP_MENUSTAT: continue
-        covered.add(brand.lower())
         rows = d["rows"]
+        if not all(r.get("estimate") for r in rows): covered.add(brand.lower())        # estimates never replace MenuStat's published rows
         def size_of(r): return (r.get("size") or r.get("serving") or "").strip()
         # a size written into the name ("Glazed Coffee Chiller - Large", "Medium Coke") is moved out of it when two or more sizes of that name exist
         split = {}
@@ -284,7 +284,8 @@ def chains(folder):
             if grams and grams < 5: grams = 0
             core = [r3(v * 100 / grams) for v in vals] if grams else [r3(v) for v in vals]
             kids = 1 if re.search(r"\bkids?'?\b|\bjr\.?\b|\bjunior\b", (section + " " + name).lower()) else 0
-            out.append([3, "ch-%s-%d" % (key0, i), name + (", " + variant if variant else ""), brand_out, _chain_title(section) or "Menu", core,
+            out.append([3, "ch-%s%s-%d" % ("est-" if r.get("estimate") else "", key0, i),   # the app labels "ch-est-" rows as estimates
+                         name + (", " + variant if variant else ""), brand_out, _chain_title(section) or "Menu", core,
                         [[None, None, None, label, r3(grams) if grams else 0, 0]], None, [name, variant, kids]])
     return out, covered
 
@@ -319,7 +320,7 @@ def with_chains(foods, folder):
     return kept + rows
 
 CHAIN_SOURCE = {"name": "Restaurant chains' own published nutrition",
-                "detail": "Each chain's official nutrition guide, PDF, interactive menu or nutrition pages, one file per chain in data/chains (source URL and retrieval date in each file, list in data/chains/COVERAGE.md). Modified: sizes grouped under one item, values scaled to per 100 g where the chain gave a weight, '<1' read as 0.5.",
+                "detail": "Each chain's official nutrition guide, PDF, interactive menu or nutrition pages, one file per chain in data/chains (source URL and retrieval date in each file, list in data/chains/COVERAGE.md). Modified: sizes grouped under one item, values scaled to per 100 g where the chain gave a weight, '<1' read as 0.5. Items marked as estimates in the app are not published by the chain; the method is noted in that chain's file.",
                 "license": "Facts published by each chain", "url": "https://github.com/ag0nyy-ops/NutritionCoach/tree/main/data/chains", "year": 2026}
 
 def clean(foods):

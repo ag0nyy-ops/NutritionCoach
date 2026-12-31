@@ -1,0 +1,16 @@
+{
+ "chain": "Corner Bakery Cafe",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://cornerbakerycafe.com/wp-content/uploads/2025/06/CB_Nutrition_Allergen_Info.pdf", "what": "'Corner Bakery Menu Nutrition Information' (11 pages: nutrition on pages 1-5 and 11, allergen grid on pages 6-10; 'correct as of June 29, 2026'), linked as 'Nutrition' from https://cornerbakerycafe.com/.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer (nutrition pages only). Cells printed as 'whole/skim', 'entree/cafe' or per-size pairs ('16oz / 24oz', '12z /16z /20z') were split into one row per variant; a single value in such a row applies to every variant. Diet tags (V, VG, GC, GC*) are kept as notes, and section notes such as 'nutrition does not include bread' or 'Add Bakery Chips for full nutritionals' are kept on each item. Text-layer fixes: the three Truffle Hot Chocolate rows had calories (and, for 20 oz, fat) overprinted on 'Cream' and were read back as 350/280, 480/390 and 610/490 cal and 24/7 g fat; the 12 oz Chai Tea Latte's sat fat '60' was read as 6/0. Printed oddities are kept as printed with a row note: BELT protein 345 / cholesterol 36 (look swapped), sugar '36/378' on the 20 oz Vanilla Latte and 24 oz Iced Vanilla Latte, sodium '220/22' on the 12 oz Truffle Mocha Latte, and Vanilla Sweet Cream Cold Brew's two values under whole/skim. Syrup and milk rows give the amount for a given drink size. The guide has no calories-from-fat column.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Breakfast Sides"],
+  "note": "Scramblers exclude sides; sandwiches exclude Bakery Chips; soups and pastas exclude bread: add those component rows. Salads include their dressing; the dressing rows are for subtracting or swapping. Bagels exclude spreads. Coffee drinks are listed with whole or skim milk; syrups, sauces, milks, cold foam and whipped cream are separate add-in rows by drink size."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

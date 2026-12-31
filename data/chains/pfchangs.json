@@ -4,21 +4,24 @@
  "retrieved": "2026-12-31",
  "sources": [
   {
-   "url": "https://www.pfchangs.com/docs/default-source/pdf/pfc-national-menu-nutrition-holiday-2026.pdf?sfvrsn=c1edf3f2_14",
-   "what": "P.F. Chang's national menu nutrition PDF (holiday 2026, 'Revised October, 2026'), linked from pfchangs.com/nutrition. Servings, calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugar and protein.",
+   "url": "https://www.pfchangs.com/docs/default-source/pdf/pfc-national-menu-nutrition-holiday-2026.pdf",
+   "what": "P.F. Chang's national menu nutrition, 'Revised October, 2026' (9 pages), linked as \"View P.F. Chang's Nutritionals\" from https://www.pfchangs.com/nutrition.",
    "used_for": "every row"
   }
  ],
- "extraction_note": "Every row of the PDF was read from its text layer and checked for a full set of columns. Wrapped names are joined, printed g / mg units dropped, and a name printed more than once with different values gets a section suffix. Values are as printed, likely typos included. Serving weights are not published. Kids Soda is printed as ranges with a column missing and is left out.",
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed. Chef's Feast (medium) sizes, lunch specials, gluten-free lunch and gluten-free menu rows carry that size or menu in brackets; regular entrées are the traditional size. House Specials and lunch plates exclude rice, which is listed as its own rows. Asterisks (raw or undercooked) became a note. Half orders, cup/bowl and salad sizes are in serving. Two typos were corrected (Risooto, Brussel). Kids Soda is printed as ranges with two cells missing; the highest value is shown and the range is in its note. Exact duplicates within a section were dropped. Values are as printed. The To Go nutrition page was not used.",
  "ordering_model": {
-  "type": "fixed_menu_with_sides",
+  "type": "entree_with_sides",
   "component_sections": [
-   "rice and noodle choices",
-   "proteins for salads and soups",
-   "extra protein",
-   "sides"
+   "Sides",
+   "Add Extra Protein",
+   "Protein Options",
+   "House Specials: Served With Choice Of",
+   "Lunch: Served With Choice Of",
+   "Lunch: Starter",
+   "Lunch: Add A Half Appetizer"
   ],
-  "note": "Many entrée values do not include rice; add the rice row chosen."
+  "note": "Add a rice or noodle row to House Specials and lunch plates; add extra protein rows to entrées, noodles or fried rice."
  },
  "modifier_vocabulary": {
   "confirmed": [],
@@ -30,7 +33,7 @@
    "section": "Appetizers",
    "name": "Chang's Chicken Lettuce Wraps",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 660,
     "cal_from_fat": 240,
@@ -49,7 +52,7 @@
    "section": "Appetizers",
    "name": "Veggie Lettuce Wraps",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 640,
     "cal_from_fat": 300,
@@ -68,7 +71,7 @@
    "section": "Appetizers",
    "name": "Pork Belly Bao Buns (2)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1000,
     "cal_from_fat": 700,
@@ -87,7 +90,7 @@
    "section": "Appetizers",
    "name": "Japanese Wok Fired Calamari",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 780,
     "cal_from_fat": 560,
@@ -106,7 +109,7 @@
    "section": "Appetizers",
    "name": "BBQ Pork Spare Ribs (6)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 840,
     "cal_from_fat": 200,
@@ -125,7 +128,7 @@
    "section": "Appetizers",
    "name": "Northern Style Spare Ribs (6)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 680,
     "cal_from_fat": 200,
@@ -144,7 +147,7 @@
    "section": "Appetizers",
    "name": "Crispy Green Beans",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1000,
     "cal_from_fat": 700,
@@ -163,7 +166,7 @@
    "section": "Appetizers",
    "name": "Duck Wings",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 880,
     "cal_from_fat": 430,
@@ -182,7 +185,7 @@
    "section": "Appetizers",
    "name": "Edamame",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 400,
     "cal_from_fat": 160,
@@ -201,7 +204,7 @@
    "section": "Appetizers",
    "name": "Dynamite Shrimp",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 710,
     "cal_from_fat": 490,
@@ -218,9 +221,9 @@
   },
   {
    "section": "Appetizers",
-   "name": "Chang's Chicken Lettuce Wraps Half Order",
+   "name": "Chang's Chicken Lettuce Wraps",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 440,
     "cal_from_fat": 210,
@@ -237,9 +240,9 @@
   },
   {
    "section": "Appetizers",
-   "name": "Veggie Lettuce Wraps half order",
+   "name": "Veggie Lettuce Wraps",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 500,
     "cal_from_fat": 270,
@@ -256,9 +259,9 @@
   },
   {
    "section": "Appetizers",
-   "name": "BBQ Pork Spare Ribs (3) Half Order",
+   "name": "BBQ Pork Spare Ribs (3)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 420,
     "cal_from_fat": 100,
@@ -275,9 +278,9 @@
   },
   {
    "section": "Appetizers",
-   "name": "Northern Style Spare Ribs (3) half order",
+   "name": "Northern Style Spare Ribs (3)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 340,
     "cal_from_fat": 100,
@@ -296,7 +299,7 @@
    "section": "Dim Sum",
    "name": "Vegetable Spring Rolls (1)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 350,
     "cal_from_fat": 150,
@@ -315,7 +318,7 @@
    "section": "Dim Sum",
    "name": "Vegetable Spring Rolls (3)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 720,
     "cal_from_fat": 330,
@@ -334,7 +337,7 @@
    "section": "Dim Sum",
    "name": "Pork Dumplings Pan Fried (6)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 540,
     "cal_from_fat": 270,
@@ -351,9 +354,9 @@
   },
   {
    "section": "Dim Sum",
-   "name": "Pork Dumplings Pan Fried (3) half order",
+   "name": "Pork Dumplings Pan Fried (3)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 270,
     "cal_from_fat": 135,
@@ -372,7 +375,7 @@
    "section": "Dim Sum",
    "name": "Pork Dumpling Steamed (6)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 480,
     "cal_from_fat": 180,
@@ -389,9 +392,9 @@
   },
   {
    "section": "Dim Sum",
-   "name": "Pork Dumpling Steamed (3) half order",
+   "name": "Pork Dumpling Steamed (3)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 240,
     "cal_from_fat": 90,
@@ -410,7 +413,7 @@
    "section": "Dim Sum",
    "name": "Shrimp Dumplings Pan Fried (6)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 360,
     "cal_from_fat": 150,
@@ -427,9 +430,9 @@
   },
   {
    "section": "Dim Sum",
-   "name": "Shrimp Dumplings Pan Fried (3) half order",
+   "name": "Shrimp Dumplings Pan Fried (3)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 210,
     "cal_from_fat": 75,
@@ -448,7 +451,7 @@
    "section": "Dim Sum",
    "name": "Shrimp Dumplings Steamed (6)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 300,
     "cal_from_fat": 60,
@@ -465,9 +468,9 @@
   },
   {
    "section": "Dim Sum",
-   "name": "Shrimp Dumplings Steamed (3)half order",
+   "name": "Shrimp Dumplings Steamed (3)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 180,
     "cal_from_fat": 30,
@@ -486,7 +489,7 @@
    "section": "Dim Sum",
    "name": "King Crab Gyoza (4)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 300,
     "cal_from_fat": 150,
@@ -505,7 +508,7 @@
    "section": "Dim Sum",
    "name": "Wagyu Egg Rolls (2)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1610,
     "cal_from_fat": 1210,
@@ -524,7 +527,7 @@
    "section": "Dim Sum",
    "name": "Pork Egg Rolls (2)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 700,
     "cal_from_fat": 340,
@@ -543,7 +546,7 @@
    "section": "Dim Sum",
    "name": "Crab Wontons (6)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 600,
     "cal_from_fat": 270,
@@ -560,9 +563,9 @@
   },
   {
    "section": "Dim Sum",
-   "name": "Crab Wontons (3) half order",
+   "name": "Crab Wontons (3)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "half order",
    "nutrients": {
     "cal": 210,
     "cal_from_fat": 90,
@@ -579,9 +582,9 @@
   },
   {
    "section": "Market Sides",
-   "name": "Kung Pao Brussel Sprouts",
-   "kind": "component",
-   "serving": "1 serving",
+   "name": "Kung Pao Brussels Sprouts",
+   "kind": "item",
+   "serving": null,
    "nutrients": {
     "cal": 480,
     "cal_from_fat": 220,
@@ -594,14 +597,13 @@
     "fiber_g": 8,
     "sugar_g": 46,
     "protein_g": 8
-   },
-   "used_in": "side"
+   }
   },
   {
    "section": "Market Sides",
    "name": "Garlic Noodles",
-   "kind": "component",
-   "serving": "1 serving",
+   "kind": "item",
+   "serving": null,
    "nutrients": {
     "cal": 680,
     "cal_from_fat": 180,
@@ -614,14 +616,13 @@
     "fiber_g": 4,
     "sugar_g": 18,
     "protein_g": 16
-   },
-   "used_in": "side"
+   }
   },
   {
    "section": "Market Sides",
    "name": "Cold Cucumber Salad",
-   "kind": "component",
-   "serving": "1 serving",
+   "kind": "item",
+   "serving": null,
    "nutrients": {
     "cal": 520,
     "cal_from_fat": 400,
@@ -634,14 +635,13 @@
     "fiber_g": 2,
     "sugar_g": 20,
     "protein_g": 4
-   },
-   "used_in": "side"
+   }
   },
   {
    "section": "Market Sides",
    "name": "Chili Garlic Green Beans",
-   "kind": "component",
-   "serving": "1 serving",
+   "kind": "item",
+   "serving": null,
    "nutrients": {
     "cal": 520,
     "cal_from_fat": 360,
@@ -654,14 +654,13 @@
     "fiber_g": 10,
     "sugar_g": 24,
     "protein_g": 8
-   },
-   "used_in": "side"
+   }
   },
   {
    "section": "Salads & Soup",
-   "name": "Wonton Soup Bowl",
+   "name": "Wonton Soup",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "bowl",
    "nutrients": {
     "cal": 480,
     "cal_from_fat": 120,
@@ -678,9 +677,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Wonton Soup Cup",
+   "name": "Wonton Soup",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "cup",
    "nutrients": {
     "cal": 130,
     "cal_from_fat": 30,
@@ -697,9 +696,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Egg Drop Soup Bowl",
+   "name": "Egg Drop Soup",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "bowl",
    "nutrients": {
     "cal": 280,
     "cal_from_fat": 60,
@@ -716,9 +715,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Egg Drop Soup Cup",
+   "name": "Egg Drop Soup",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "cup",
    "nutrients": {
     "cal": 40,
     "cal_from_fat": 10,
@@ -735,9 +734,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Hot & Sour Soup Bowl",
+   "name": "Hot & Sour Soup",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "bowl",
    "nutrients": {
     "cal": 480,
     "cal_from_fat": 120,
@@ -754,9 +753,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Hot & Sour Soup Cup",
+   "name": "Hot & Sour Soup",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "cup",
    "nutrients": {
     "cal": 70,
     "cal_from_fat": 15,
@@ -773,9 +772,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Thai Peanut Salad To Share",
+   "name": "Thai Peanut Salad",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "to share",
    "nutrients": {
     "cal": 580,
     "cal_from_fat": 300,
@@ -792,9 +791,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Thai Peanut Salad For One",
+   "name": "Thai Peanut Salad",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "for one",
    "nutrients": {
     "cal": 280,
     "cal_from_fat": 160,
@@ -811,9 +810,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Asian Caesar Salad To Share",
+   "name": "Asian Caesar Salad",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "to share",
    "nutrients": {
     "cal": 420,
     "cal_from_fat": 260,
@@ -830,9 +829,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Asian Caesar Salad For One",
+   "name": "Asian Caesar Salad",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "for one",
    "nutrients": {
     "cal": 220,
     "cal_from_fat": 160,
@@ -849,9 +848,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Mandarin Crunch Salad To Share",
+   "name": "Mandarin Crunch Salad",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "to share",
    "nutrients": {
     "cal": 700,
     "cal_from_fat": 360,
@@ -868,9 +867,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "Mandarin Crunch Salad For One",
+   "name": "Mandarin Crunch Salad",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "for one",
    "nutrients": {
     "cal": 360,
     "cal_from_fat": 180,
@@ -887,9 +886,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "House Salad To Share",
+   "name": "House Salad",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "to share",
    "nutrients": {
     "cal": 220,
     "cal_from_fat": 90,
@@ -906,9 +905,9 @@
   },
   {
    "section": "Salads & Soup",
-   "name": "House Salad For One",
+   "name": "House Salad",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "for one",
    "nutrients": {
     "cal": 160,
     "cal_from_fat": 70,
@@ -927,7 +926,7 @@
    "section": "Protein Options",
    "name": "Chicken",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 220,
     "cal_from_fat": 120,
@@ -941,13 +940,13 @@
     "sugar_g": 2,
     "protein_g": 24
    },
-   "used_in": "protein for a salad or soup"
+   "used_in": "add to a salad"
   },
   {
    "section": "Protein Options",
-   "name": "Salmon*",
+   "name": "Salmon",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 320,
     "cal_from_fat": 240,
@@ -961,13 +960,14 @@
     "sugar_g": 0,
     "protein_g": 22
    },
-   "used_in": "protein for a salad or soup"
+   "used_in": "add to a salad",
+   "note": "raw or undercooked item"
   },
   {
    "section": "Sushi",
-   "name": "Dynamite Roll*",
+   "name": "Dynamite Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 780,
     "cal_from_fat": 370,
@@ -980,13 +980,14 @@
     "fiber_g": 5,
     "sugar_g": 25,
     "protein_g": 19
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
    "section": "Sushi",
-   "name": "California Roll*",
+   "name": "California Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 400,
     "cal_from_fat": 120,
@@ -999,13 +1000,14 @@
     "fiber_g": 4,
     "sugar_g": 19,
     "protein_g": 11
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
    "section": "Sushi",
-   "name": "Shrimp Tempura Roll*",
+   "name": "Shrimp Tempura Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 500,
     "cal_from_fat": 170,
@@ -1018,13 +1020,14 @@
     "fiber_g": 4,
     "sugar_g": 21,
     "protein_g": 13
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
    "section": "Sushi",
-   "name": "Spicy Tuna Roll*",
+   "name": "Spicy Tuna Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 480,
     "cal_from_fat": 180,
@@ -1037,13 +1040,14 @@
     "fiber_g": 4,
     "sugar_g": 19,
     "protein_g": 19
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
    "section": "Sushi",
-   "name": "Spicy Tuna Crispy Rice*",
+   "name": "Spicy Tuna Crispy Rice",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 570,
     "cal_from_fat": 300,
@@ -1056,13 +1060,14 @@
     "fiber_g": 6,
     "sugar_g": 15,
     "protein_g": 17
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
    "section": "Sushi",
-   "name": "Tiger Roll*",
+   "name": "Tiger Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 740,
     "cal_from_fat": 380,
@@ -1075,13 +1080,14 @@
     "fiber_g": 7,
     "sugar_g": 20,
     "protein_g": 19
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
    "section": "Sushi",
-   "name": "Japanese Philly Roll*",
+   "name": "Japanese Philly Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 950,
     "cal_from_fat": 530,
@@ -1094,13 +1100,14 @@
     "fiber_g": 6,
     "sugar_g": 13,
     "protein_g": 19
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
    "section": "Sushi",
-   "name": "Kung Pao Dragon Roll*",
+   "name": "Kung Pao Dragon Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 490,
     "cal_from_fat": 170,
@@ -1113,13 +1120,14 @@
     "fiber_g": 4,
     "sugar_g": 14,
     "protein_g": 21
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
-   "section": "House Specials- Values Do Not Include Rice",
+   "section": "House Specials",
    "name": "Hong Kong Beef",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 350,
     "cal_from_fat": 150,
@@ -1132,13 +1140,14 @@
     "fiber_g": 3,
     "sugar_g": 13,
     "protein_g": 24
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "House Specials- Values Do Not Include Rice",
+   "section": "House Specials",
    "name": "Korean Sesame Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 550,
     "cal_from_fat": 240,
@@ -1151,13 +1160,14 @@
     "fiber_g": 3,
     "sugar_g": 27,
     "protein_g": 23
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "House Specials- Values Do Not Include Rice",
+   "section": "House Specials",
    "name": "Chicken with Broccoli",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 350,
     "cal_from_fat": 90,
@@ -1170,13 +1180,14 @@
     "fiber_g": 3,
     "sugar_g": 25,
     "protein_g": 34
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "House Specials- Values Do Not Include Rice",
+   "section": "House Specials",
    "name": "Mongolian Tofu",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 550,
     "cal_from_fat": 340,
@@ -1189,13 +1200,14 @@
     "fiber_g": 2,
     "sugar_g": 23,
     "protein_g": 13
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Served With Choice Of…",
-   "name": "White Rice - individual serving (6oz)",
+   "section": "House Specials: Served With Choice Of",
+   "name": "White Rice",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "6 oz",
    "nutrients": {
     "cal": 220,
     "cal_from_fat": 0,
@@ -1209,13 +1221,13 @@
     "sugar_g": 1,
     "protein_g": 4
    },
-   "used_in": "rice or noodles with an entrée"
+   "used_in": "rice or noodle choice for a House Special"
   },
   {
-   "section": "Served With Choice Of…",
-   "name": "Brown Rice - individual serving (6oz)",
+   "section": "House Specials: Served With Choice Of",
+   "name": "Brown Rice",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "6 oz",
    "nutrients": {
     "cal": 190,
     "cal_from_fat": 15,
@@ -1229,13 +1241,13 @@
     "sugar_g": 0,
     "protein_g": 4
    },
-   "used_in": "rice or noodles with an entrée"
+   "used_in": "rice or noodle choice for a House Special"
   },
   {
-   "section": "Starter",
+   "section": "House Specials: Starter",
    "name": "House Side Salad",
-   "kind": "item",
-   "serving": "1 serving",
+   "kind": "component",
+   "serving": null,
    "nutrients": {
     "cal": 100,
     "cal_from_fat": 45,
@@ -1248,13 +1260,54 @@
     "fiber_g": 2,
     "sugar_g": 6,
     "protein_g": 2
-   }
+   },
+   "used_in": "starter choice for a House Special"
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Mongolian Beef",
+   "section": "House Specials: Starter",
+   "name": "Hot & Sour Soup",
+   "kind": "component",
+   "serving": "cup",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 580,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "used_in": "starter choice for a House Special"
+  },
+  {
+   "section": "House Specials: Starter",
+   "name": "Egg Drop Soup",
+   "kind": "component",
+   "serving": "cup",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 560,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "starter choice for a House Special"
+  },
+  {
+   "section": "Chef's Feast Entrées",
+   "name": "Mongolian Beef (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 510,
     "cal_from_fat": 220,
@@ -1270,10 +1323,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Beef with Broccoli",
+   "section": "Chef's Feast Entrées",
+   "name": "Beef with Broccoli (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 260,
     "cal_from_fat": 100,
@@ -1289,10 +1342,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Teriyaki Beef",
+   "section": "Chef's Feast Entrées",
+   "name": "Teriyaki Beef (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 720,
     "cal_from_fat": 220,
@@ -1308,10 +1361,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Pepper Steak",
+   "section": "Chef's Feast Entrées",
+   "name": "Pepper Steak (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 400,
     "cal_from_fat": 170,
@@ -1327,10 +1380,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Sesame Beef",
+   "section": "Chef's Feast Entrées",
+   "name": "Sesame Beef (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 650,
     "cal_from_fat": 210,
@@ -1346,10 +1399,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Kung Pao Beef",
+   "section": "Chef's Feast Entrées",
+   "name": "Kung Pao Beef (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 770,
     "cal_from_fat": 420,
@@ -1365,10 +1418,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Chang's Spicy Chicken",
+   "section": "Chef's Feast Entrées",
+   "name": "Chang's Spicy Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 800,
     "cal_from_fat": 320,
@@ -1384,10 +1437,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Crispy Honey Chicken",
+   "section": "Chef's Feast Entrées",
+   "name": "Crispy Honey Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1180,
     "cal_from_fat": 610,
@@ -1403,10 +1456,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Sesame Chicken",
+   "section": "Chef's Feast Entrées",
+   "name": "Sesame Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 860,
     "cal_from_fat": 370,
@@ -1422,10 +1475,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Orange Chicken",
+   "section": "Chef's Feast Entrées",
+   "name": "Orange Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1060,
     "cal_from_fat": 540,
@@ -1441,10 +1494,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Chicken with Broccoli (medium)",
+   "section": "Chef's Feast Entrées",
+   "name": "Chicken with Broccoli (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 410,
     "cal_from_fat": 100,
@@ -1460,10 +1513,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Sweet & Sour Chicken",
+   "section": "Chef's Feast Entrées",
+   "name": "Sweet & Sour Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 730,
     "cal_from_fat": 300,
@@ -1479,10 +1532,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Teriyaki Chicken",
+   "section": "Chef's Feast Entrées",
+   "name": "Teriyaki Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 850,
     "cal_from_fat": 330,
@@ -1498,10 +1551,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Kung Pao Chicken",
+   "section": "Chef's Feast Entrées",
+   "name": "Kung Pao Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 850,
     "cal_from_fat": 510,
@@ -1517,10 +1570,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Black Pepper Chicken",
+   "section": "Chef's Feast Entrées",
+   "name": "Black Pepper Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 760,
     "cal_from_fat": 350,
@@ -1536,10 +1589,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Firecracker Shrimp",
+   "section": "Chef's Feast Entrées",
+   "name": "Firecracker Shrimp (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 530,
     "cal_from_fat": 280,
@@ -1555,10 +1608,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Crispy Honey Shrimp",
+   "section": "Chef's Feast Entrées",
+   "name": "Crispy Honey Shrimp (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 980,
     "cal_from_fat": 580,
@@ -1574,10 +1627,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Kung Pao Shrimp",
+   "section": "Chef's Feast Entrées",
+   "name": "Kung Pao Shrimp (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 680,
     "cal_from_fat": 430,
@@ -1593,10 +1646,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Stir-Fried Eggplant",
+   "section": "Chef's Feast Entrées",
+   "name": "Stir-Fried Eggplant (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 400,
     "cal_from_fat": 220,
@@ -1612,10 +1665,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Mongolian Tofu (medium)",
+   "section": "Chef's Feast Entrées",
+   "name": "Mongolian Tofu (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 750,
     "cal_from_fat": 480,
@@ -1631,10 +1684,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Buddha's Feast",
+   "section": "Chef's Feast Entrées",
+   "name": "Buddha's Feast (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 400,
     "cal_from_fat": 210,
@@ -1650,10 +1703,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Ma Po Tofu",
+   "section": "Chef's Feast Entrées",
+   "name": "Ma Po Tofu (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 730,
     "cal_from_fat": 380,
@@ -1669,10 +1722,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Mongolian Trio",
+   "section": "Chef's Feast Entrées",
+   "name": "Mongolian Trio (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 700,
     "cal_from_fat": 280,
@@ -1688,10 +1741,10 @@
    }
   },
   {
-   "section": "Chef's Feast/medium Sized/meal Deals Entrees",
-   "name": "Teriyaki Trio",
+   "section": "Chef's Feast Entrées",
+   "name": "Teriyaki Trio (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 930,
     "cal_from_fat": 320,
@@ -1708,9 +1761,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Pad Thai chefs feast",
+   "name": "Pad Thai (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1320,
     "cal_from_fat": 420,
@@ -1727,9 +1780,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Chicken Pad Thai chefs feast",
+   "name": "Chicken Pad Thai (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1450,
     "cal_from_fat": 470,
@@ -1746,9 +1799,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Tofu Pad Thai chefs feast",
+   "name": "Tofu Pad Thai (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1590,
     "cal_from_fat": 630,
@@ -1765,9 +1818,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Beef Pad Thai chefs feast",
+   "name": "Beef Pad Thai (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1450,
     "cal_from_fat": 480,
@@ -1784,9 +1837,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Shrimp Pad Thai chefs feast",
+   "name": "Shrimp Pad Thai (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1400,
     "cal_from_fat": 440,
@@ -1803,9 +1856,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Fried Rice with Vegetable Chefs Feast",
+   "name": "Fried Rice with Vegetable (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 940,
     "cal_from_fat": 140,
@@ -1822,9 +1875,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Fried Rice with Beef Chefs Feast",
+   "name": "Fried Rice with Beef (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 970,
     "cal_from_fat": 200,
@@ -1841,9 +1894,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Fried Rice with Chicken Chefs feast",
+   "name": "Fried Rice with Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 970,
     "cal_from_fat": 190,
@@ -1860,9 +1913,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Fried Rice with Shrimp chefs feast",
+   "name": "Fried Rice with Shrimp (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 890,
     "cal_from_fat": 140,
@@ -1879,9 +1932,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Fried Rice with Tofu chefs feast",
+   "name": "Fried Rice with Tofu (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1060,
     "cal_from_fat": 300,
@@ -1898,9 +1951,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Lo Mein Vegetable Chefs feast",
+   "name": "Lo Mein Vegetable (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 710,
     "cal_from_fat": 120,
@@ -1917,9 +1970,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Lo Mein Beef Chefs feast",
+   "name": "Lo Mein Beef (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 780,
     "cal_from_fat": 180,
@@ -1936,9 +1989,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Lo Mein Chicken Chefs Feast",
+   "name": "Lo Mein Chicken (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 780,
     "cal_from_fat": 170,
@@ -1955,9 +2008,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Lo Mein Shrimp Chefs Feast",
+   "name": "Lo Mein Shrimp (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 730,
     "cal_from_fat": 140,
@@ -1974,9 +2027,9 @@
   },
   {
    "section": "Noodles & Rice Chef's Feast",
-   "name": "Lo Mein Tofu Chefs feast",
+   "name": "Lo Mein Tofu (Chef's Feast size)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 870,
     "cal_from_fat": 280,
@@ -1992,10 +2045,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Mongolian Beef (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Mongolian Beef",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 680,
     "cal_from_fat": 300,
@@ -2011,10 +2064,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "NY Prime Strip Steak Tataki*",
+   "section": "Main Entrées",
+   "name": "NY Prime Strip Steak Tataki",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1100,
     "cal_from_fat": 730,
@@ -2027,13 +2080,14 @@
     "fiber_g": 5,
     "sugar_g": 34,
     "protein_g": 41
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
-   "section": "Main Entrées / Traditional Sized",
+   "section": "Main Entrées",
    "name": "Crispy Roasted Duck",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 2980,
     "cal_from_fat": 1810,
@@ -2049,10 +2103,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Dashi Risooto w/ Scallops",
+   "section": "Main Entrées",
+   "name": "Dashi Risotto w/ Scallops",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1110,
     "cal_from_fat": 590,
@@ -2068,10 +2122,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Beef with Broccoli (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Beef with Broccoli",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 600,
     "cal_from_fat": 240,
@@ -2087,10 +2141,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Teriyaki Beef (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Teriyaki Beef",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 800,
     "cal_from_fat": 260,
@@ -2106,10 +2160,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Pepper Steak (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Pepper Steak",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 600,
     "cal_from_fat": 280,
@@ -2125,10 +2179,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Black Pepper Filet*",
+   "section": "Main Entrées",
+   "name": "Black Pepper Filet",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1240,
     "cal_from_fat": 660,
@@ -2141,13 +2195,14 @@
     "fiber_g": 12,
     "sugar_g": 68,
     "protein_g": 46
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Sesame Beef (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Sesame Beef",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 820,
     "cal_from_fat": 300,
@@ -2163,10 +2218,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Kung Pao Beef (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Kung Pao Beef",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 900,
     "cal_from_fat": 480,
@@ -2182,10 +2237,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Chang's Spicy Chicken (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Chang's Spicy Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1060,
     "cal_from_fat": 460,
@@ -2201,10 +2256,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Crispy Honey Chicken (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Crispy Honey Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1380,
     "cal_from_fat": 740,
@@ -2220,10 +2275,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Sesame Chicken (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Sesame Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 980,
     "cal_from_fat": 440,
@@ -2239,10 +2294,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Orange Chicken (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Orange Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1260,
     "cal_from_fat": 680,
@@ -2258,10 +2313,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Chicken with Broccoli (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Chicken with Broccoli",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 480,
     "cal_from_fat": 120,
@@ -2277,10 +2332,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Sweet & Sour Chicken (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Sweet & Sour Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 880,
     "cal_from_fat": 380,
@@ -2296,10 +2351,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Teriyaki Chicken (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Teriyaki Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 980,
     "cal_from_fat": 400,
@@ -2315,10 +2370,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Kung Pao Chicken (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Kung Pao Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1040,
     "cal_from_fat": 620,
@@ -2334,10 +2389,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Black Pepper Chicken (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Black Pepper Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 880,
     "cal_from_fat": 440,
@@ -2353,10 +2408,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Firecracker Shrimp (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Firecracker Shrimp",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 580,
     "cal_from_fat": 300,
@@ -2372,10 +2427,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Miso Glazed Salmon*",
+   "section": "Main Entrées",
+   "name": "Miso Glazed Salmon",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 680,
     "cal_from_fat": 340,
@@ -2388,13 +2443,14 @@
     "fiber_g": 4,
     "sugar_g": 20,
     "protein_g": 52
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Crispy Honey Shrimp (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Crispy Honey Shrimp",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1180,
     "cal_from_fat": 720,
@@ -2410,10 +2466,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Kung Pao Shrimp (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Kung Pao Shrimp",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1020,
     "cal_from_fat": 620,
@@ -2429,10 +2485,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Stir-Fried Eggplant (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Stir-Fried Eggplant",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 530,
     "cal_from_fat": 320,
@@ -2448,10 +2504,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Mongolian Tofu (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Mongolian Tofu",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 900,
     "cal_from_fat": 580,
@@ -2467,10 +2523,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Buddha's Feast (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Buddha's Feast",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 480,
     "cal_from_fat": 260,
@@ -2486,10 +2542,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Ma Po Tofu (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Ma Po Tofu",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 980,
     "cal_from_fat": 540,
@@ -2505,10 +2561,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Oolong Chilean Seabass*",
+   "section": "Main Entrées",
+   "name": "Oolong Chilean Seabass",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 900,
     "cal_from_fat": 550,
@@ -2521,13 +2577,14 @@
     "fiber_g": 13,
     "sugar_g": 27,
     "protein_g": 39
-   }
+   },
+   "note": "raw or undercooked item"
   },
   {
-   "section": "Main Entrées / Traditional Sized",
+   "section": "Main Entrées",
    "name": "Salt & Pepper Prawns",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 660,
     "cal_from_fat": 420,
@@ -2543,10 +2600,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Mongolian Trio (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Mongolian Trio",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 980,
     "cal_from_fat": 440,
@@ -2562,10 +2619,10 @@
    }
   },
   {
-   "section": "Main Entrées / Traditional Sized",
-   "name": "Teriyaki Trio (Main Entrées / Traditional Sized)",
+   "section": "Main Entrées",
+   "name": "Teriyaki Trio",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1200,
     "cal_from_fat": 480,
@@ -2581,10 +2638,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Pad Thai",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1320,
     "cal_from_fat": 420,
@@ -2600,10 +2657,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Chicken Pad Thai",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1480,
     "cal_from_fat": 460,
@@ -2619,10 +2676,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Tofu Pad Thai",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1680,
     "cal_from_fat": 680,
@@ -2638,10 +2695,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Beef Pad Thai",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1520,
     "cal_from_fat": 520,
@@ -2657,10 +2714,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Shrimp Pad Thai",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1440,
     "cal_from_fat": 460,
@@ -2676,10 +2733,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Combo Pad Thai",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1600,
     "cal_from_fat": 540,
@@ -2695,10 +2752,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Fried Rice with Vegetables",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 900,
     "cal_from_fat": 140,
@@ -2714,10 +2771,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Fried Rice Combo",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1100,
     "cal_from_fat": 240,
@@ -2733,10 +2790,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Fried Rice with Beef",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1040,
     "cal_from_fat": 240,
@@ -2752,10 +2809,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Fried Rice with Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1020,
     "cal_from_fat": 180,
@@ -2771,10 +2828,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Fried Rice with Shrimp",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 920,
     "cal_from_fat": 140,
@@ -2790,10 +2847,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Fried Rice with Tofu",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1200,
     "cal_from_fat": 400,
@@ -2809,10 +2866,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Duck Fried Rice",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1660,
     "cal_from_fat": 810,
@@ -2828,10 +2885,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Lobster & Prawn Fried Rice",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1280,
     "cal_from_fat": 660,
@@ -2847,10 +2904,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Longlife Noodles & Prawns",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1270,
     "cal_from_fat": 530,
@@ -2866,10 +2923,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Singapore Street Noodles",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1220,
     "cal_from_fat": 120,
@@ -2885,10 +2942,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Lo Mein Vegetables",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 720,
     "cal_from_fat": 120,
@@ -2904,10 +2961,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Lo Mein Combo",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 920,
     "cal_from_fat": 240,
@@ -2923,10 +2980,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Lo Mein Beef",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 860,
     "cal_from_fat": 220,
@@ -2942,10 +2999,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Lo Mein Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 860,
     "cal_from_fat": 200,
@@ -2961,10 +3018,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Lo Mein Shrimp",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 780,
     "cal_from_fat": 160,
@@ -2980,10 +3037,10 @@
    }
   },
   {
-   "section": "Noodles & Rice Traditional Sized",
+   "section": "Noodles & Rice",
    "name": "Lo Mein Tofu",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1000,
     "cal_from_fat": 380,
@@ -3002,7 +3059,7 @@
    "section": "Add Extra Protein",
    "name": "Chicken - steamed",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 100,
     "cal_from_fat": 20,
@@ -3016,13 +3073,13 @@
     "sugar_g": 0,
     "protein_g": 18
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Chicken - wok fried",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 120,
     "cal_from_fat": 50,
@@ -3036,13 +3093,13 @@
     "sugar_g": 0,
     "protein_g": 16
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Chicken - wok fried w/ starch",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 200,
     "cal_from_fat": 100,
@@ -3056,13 +3113,13 @@
     "sugar_g": 0,
     "protein_g": 12
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Chicken - Crispy",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 240,
     "cal_from_fat": 120,
@@ -3076,13 +3133,13 @@
     "sugar_g": 0,
     "protein_g": 12
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Tofu",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 120,
     "cal_from_fat": 100,
@@ -3096,13 +3153,13 @@
     "sugar_g": 0,
     "protein_g": 5
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Beef - wok fried",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 120,
     "cal_from_fat": 60,
@@ -3116,13 +3173,13 @@
     "sugar_g": 0,
     "protein_g": 12
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Beef - wok fried w/ starch",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 140,
     "cal_from_fat": 60,
@@ -3136,13 +3193,13 @@
     "sugar_g": 0,
     "protein_g": 12
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Shrimp - Steamed",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 40,
     "cal_from_fat": 0,
@@ -3156,13 +3213,13 @@
     "sugar_g": 0,
     "protein_g": 8
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Shrimp - wok fried",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 80,
     "cal_from_fat": 30,
@@ -3176,13 +3233,13 @@
     "sugar_g": 0,
     "protein_g": 12
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
   },
   {
    "section": "Add Extra Protein",
    "name": "Shrimp - wok fried w/ starch",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 120,
     "cal_from_fat": 70,
@@ -3196,13 +3253,53 @@
     "sugar_g": 0,
     "protein_g": 6
    },
-   "used_in": "add-on"
+   "used_in": "extra protein for an entrée, noodles or fried rice"
+  },
+  {
+   "section": "Sides",
+   "name": "White Rice",
+   "kind": "component",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "used_in": "side"
+  },
+  {
+   "section": "Sides",
+   "name": "Brown Rice",
+   "kind": "component",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "used_in": "side"
   },
   {
    "section": "Sides",
    "name": "Fried Rice",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 430,
     "cal_from_fat": 130,
@@ -3222,7 +3319,7 @@
    "section": "Sides",
    "name": "Lo Mein Noodles",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 310,
     "cal_from_fat": 70,
@@ -3239,10 +3336,10 @@
    "used_in": "side"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Mongolian Beef (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 360,
     "cal_from_fat": 160,
@@ -3255,13 +3352,14 @@
     "fiber_g": 1,
     "sugar_g": 18,
     "protein_g": 27
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Mongolian Tofu (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 500,
     "cal_from_fat": 310,
@@ -3274,13 +3372,14 @@
     "fiber_g": 2,
     "sugar_g": 23,
     "protein_g": 11
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Chang's Spicy Chicken (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 550,
     "cal_from_fat": 250,
@@ -3293,13 +3392,14 @@
     "fiber_g": 1,
     "sugar_g": 32,
     "protein_g": 25
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Firecracker Shrimp (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 430,
     "cal_from_fat": 260,
@@ -3312,13 +3412,14 @@
     "fiber_g": 4,
     "sugar_g": 14,
     "protein_g": 22
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
-   "name": "Miso Glazed Salmon",
+   "section": "Lunch Specials",
+   "name": "Miso Glazed Salmon (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 410,
     "cal_from_fat": 200,
@@ -3331,13 +3432,14 @@
     "fiber_g": 2,
     "sugar_g": 19,
     "protein_g": 26
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Sesame Chicken (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 580,
     "cal_from_fat": 250,
@@ -3350,13 +3452,14 @@
     "fiber_g": 4,
     "sugar_g": 34,
     "protein_g": 26
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
-   "name": "Beef & Broccoli",
+   "section": "Lunch Specials",
+   "name": "Beef & Broccoli (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 390,
     "cal_from_fat": 150,
@@ -3369,13 +3472,14 @@
     "fiber_g": 3,
     "sugar_g": 24,
     "protein_g": 26
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Teriyaki Beef (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 470,
     "cal_from_fat": 160,
@@ -3388,13 +3492,14 @@
     "fiber_g": 1,
     "sugar_g": 46,
     "protein_g": 19
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Teriyaki Chicken (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 610,
     "cal_from_fat": 260,
@@ -3407,13 +3512,14 @@
     "fiber_g": 1,
     "sugar_g": 46,
     "protein_g": 22
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Crispy Honey Chicken (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 720,
     "cal_from_fat": 340,
@@ -3426,13 +3532,14 @@
     "fiber_g": 3,
     "sugar_g": 38,
     "protein_g": 22
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Orange Chicken (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 680,
     "cal_from_fat": 310,
@@ -3445,13 +3552,14 @@
     "fiber_g": 3,
     "sugar_g": 31,
     "protein_g": 34
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Lunch Specials- Values Do Not Include Rice",
+   "section": "Lunch Specials",
    "name": "Kung Pao Chicken (lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 590,
     "cal_from_fat": 350,
@@ -3464,13 +3572,14 @@
     "fiber_g": 3,
     "sugar_g": 13,
     "protein_g": 29
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Served With Choice Of…",
-   "name": "White Rice (8oz)",
+   "section": "Lunch: Served With Choice Of",
+   "name": "White Rice (lunch)",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "8 oz",
    "nutrients": {
     "cal": 290,
     "cal_from_fat": 0,
@@ -3484,13 +3593,13 @@
     "sugar_g": 1,
     "protein_g": 5
    },
-   "used_in": "rice or noodles with an entrée"
+   "used_in": "rice or noodle choice for a lunch special"
   },
   {
-   "section": "Served With Choice Of…",
-   "name": "Brown Rice (8oz)",
+   "section": "Lunch: Served With Choice Of",
+   "name": "Brown Rice (lunch)",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "8 oz",
    "nutrients": {
     "cal": 250,
     "cal_from_fat": 20,
@@ -3504,13 +3613,13 @@
     "sugar_g": 0,
     "protein_g": 5
    },
-   "used_in": "rice or noodles with an entrée"
+   "used_in": "rice or noodle choice for a lunch special"
   },
   {
-   "section": "Served With Choice Of…",
-   "name": "Fried Rice (Served With Choice Of…)",
+   "section": "Lunch: Served With Choice Of",
+   "name": "Fried Rice (lunch)",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 500,
     "cal_from_fat": 130,
@@ -3524,13 +3633,13 @@
     "sugar_g": 9,
     "protein_g": 13
    },
-   "used_in": "rice or noodles with an entrée"
+   "used_in": "rice or noodle choice for a lunch special"
   },
   {
-   "section": "Served With Choice Of…",
-   "name": "Lo Mein Noodles (Served With Choice Of…)",
+   "section": "Lunch: Served With Choice Of",
+   "name": "Lo Mein Noodles (lunch)",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 560,
     "cal_from_fat": 110,
@@ -3544,13 +3653,73 @@
     "sugar_g": 12,
     "protein_g": 15
    },
-   "used_in": "rice or noodles with an entrée"
+   "used_in": "rice or noodle choice for a lunch special"
   },
   {
-   "section": "Starter",
-   "name": "Vegetable Spring Roll (1)",
-   "kind": "item",
-   "serving": "1 serving",
+   "section": "Lunch: Starter",
+   "name": "House Side Salad (lunch)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 2
+   },
+   "used_in": "starter choice for a lunch special"
+  },
+  {
+   "section": "Lunch: Starter",
+   "name": "Hot & Sour Soup (lunch)",
+   "kind": "component",
+   "serving": "cup",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 580,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "used_in": "starter choice for a lunch special"
+  },
+  {
+   "section": "Lunch: Starter",
+   "name": "Egg Drop Soup (lunch)",
+   "kind": "component",
+   "serving": "cup",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 560,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "starter choice for a lunch special"
+  },
+  {
+   "section": "Lunch: Starter",
+   "name": "Vegetable Spring Roll (1) (lunch)",
+   "kind": "component",
+   "serving": null,
    "nutrients": {
     "cal": 310,
     "cal_from_fat": 120,
@@ -3563,13 +3732,14 @@
     "fiber_g": 2,
     "sugar_g": 20,
     "protein_g": 3
-   }
+   },
+   "used_in": "starter choice for a lunch special"
   },
   {
-   "section": "Starter",
-   "name": "Pork Egg Rolls (1)",
-   "kind": "item",
-   "serving": "1 serving",
+   "section": "Lunch: Starter",
+   "name": "Pork Egg Rolls (1) (lunch)",
+   "kind": "component",
+   "serving": null,
    "nutrients": {
     "cal": 370,
     "cal_from_fat": 180,
@@ -3582,13 +3752,294 @@
     "fiber_g": 3,
     "sugar_g": 9,
     "protein_g": 9
-   }
+   },
+   "used_in": "starter choice for a lunch special"
   },
   {
-   "section": "Gluten-free Lunch - (values Do Not Include Rice)",
-   "name": "GF Mongolian Beef",
+   "section": "Lunch: Add A Half Appetizer",
+   "name": "Shrimp Dumplings Steamed (3) (lunch)",
+   "kind": "component",
+   "serving": "half order",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 30,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 900,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 12
+   },
+   "used_in": "half appetizer added to a lunch special"
+  },
+  {
+   "section": "Lunch: Add A Half Appetizer",
+   "name": "Shrimp Dumplings Pan Fried (3) (lunch)",
+   "kind": "component",
+   "serving": "half order",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 75,
+    "fat_g": 9,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 900,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 12
+   },
+   "used_in": "half appetizer added to a lunch special"
+  },
+  {
+   "section": "Lunch: Add A Half Appetizer",
+   "name": "Pork Dumpling Steamed (3) (lunch)",
+   "kind": "component",
+   "serving": "half order",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 90,
+    "fat_g": 10.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 780,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 9
+   },
+   "used_in": "half appetizer added to a lunch special"
+  },
+  {
+   "section": "Lunch: Add A Half Appetizer",
+   "name": "Pork Dumplings Pan Fried (3) (lunch)",
+   "kind": "component",
+   "serving": "half order",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 135,
+    "fat_g": 15,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 780,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 9
+   },
+   "used_in": "half appetizer added to a lunch special"
+  },
+  {
+   "section": "Lunch: Add A Half Appetizer",
+   "name": "Chang's Chicken Lettuce Wraps (lunch)",
+   "kind": "component",
+   "serving": "half order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1170,
+    "carb_g": 38,
+    "fiber_g": 4,
+    "sugar_g": 17,
+    "protein_g": 19
+   },
+   "used_in": "half appetizer added to a lunch special"
+  },
+  {
+   "section": "Lunch: Add A Half Appetizer",
+   "name": "Veggie Lettuce Wraps (lunch)",
+   "kind": "component",
+   "serving": "half order",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 270,
+    "fat_g": 29,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1290,
+    "carb_g": 52,
+    "fiber_g": 5,
+    "sugar_g": 24,
+    "protein_g": 10
+   },
+   "used_in": "half appetizer added to a lunch special"
+  },
+  {
+   "section": "Lunch: Add A Half Appetizer",
+   "name": "BBQ Pork Spare Ribs (3) (lunch)",
+   "kind": "component",
+   "serving": "half order",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 600,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 19
+   },
+   "used_in": "half appetizer added to a lunch special"
+  },
+  {
+   "section": "Lunch: Add A Half Appetizer",
+   "name": "Northern Style Spare Ribs (3) (lunch)",
+   "kind": "component",
+   "serving": "half order",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 710,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 18
+   },
+   "used_in": "half appetizer added to a lunch special"
+  },
+  {
+   "section": "Lunch: Soup & Salad Combo",
+   "name": "Hot & Sour Soup (lunch)",
+   "kind": "component",
+   "serving": "cup",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 580,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "used_in": "part of the lunch soup and salad combo"
+  },
+  {
+   "section": "Lunch: Soup & Salad Combo",
+   "name": "Egg Drop Soup (lunch)",
+   "kind": "component",
+   "serving": "cup",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 560,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "part of the lunch soup and salad combo"
+  },
+  {
+   "section": "Lunch: Soup & Salad Combo",
+   "name": "House Salad (lunch)",
+   "kind": "component",
+   "serving": "for one",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 20,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 4
+   },
+   "used_in": "part of the lunch soup and salad combo"
+  },
+  {
+   "section": "Lunch: Soup & Salad Combo",
+   "name": "Thai Peanut Salad (lunch)",
+   "kind": "component",
+   "serving": "for one",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 160,
+    "fat_g": 16,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 900,
+    "carb_g": 28,
+    "fiber_g": 4,
+    "sugar_g": 14,
+    "protein_g": 12
+   },
+   "used_in": "part of the lunch soup and salad combo"
+  },
+  {
+   "section": "Lunch: Soup & Salad Combo",
+   "name": "Asian Caesar Salad (lunch)",
+   "kind": "component",
+   "serving": "for one",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 160,
+    "fat_g": 16,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 480,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 8
+   },
+   "used_in": "part of the lunch soup and salad combo"
+  },
+  {
+   "section": "Lunch: Soup & Salad Combo",
+   "name": "Mandarin Crunch Salad (lunch)",
+   "kind": "component",
+   "serving": "for one",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 760,
+    "carb_g": 38,
+    "fiber_g": 4,
+    "sugar_g": 20,
+    "protein_g": 6
+   },
+   "used_in": "part of the lunch soup and salad combo"
+  },
+  {
+   "section": "Gluten-Free Lunch",
+   "name": "Mongolian Beef (gluten-free lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 350,
     "cal_from_fat": 160,
@@ -3601,13 +4052,14 @@
     "fiber_g": 1,
     "sugar_g": 18,
     "protein_g": 26
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Gluten-free Lunch - (values Do Not Include Rice)",
-   "name": "GF Beef with Broccoli",
+   "section": "Gluten-Free Lunch",
+   "name": "Beef with Broccoli (gluten-free lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 380,
     "cal_from_fat": 170,
@@ -3620,13 +4072,14 @@
     "fiber_g": 3,
     "sugar_g": 24,
     "protein_g": 22
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Gluten-free Lunch - (values Do Not Include Rice)",
-   "name": "GF Chang's Spicy Chicken",
+   "section": "Gluten-Free Lunch",
+   "name": "Chang's Spicy Chicken (gluten-free lunch)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 550,
     "cal_from_fat": 250,
@@ -3639,13 +4092,14 @@
     "fiber_g": 1,
     "sugar_g": 32,
     "protein_g": 25
-   }
+   },
+   "note": "values do not include rice"
   },
   {
-   "section": "Choose Your Rice",
-   "name": "GF White Rice (8oz)",
+   "section": "Gluten-Free Lunch: Choose Your Rice",
+   "name": "White Rice (gluten-free lunch)",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "8 oz",
    "nutrients": {
     "cal": 290,
     "cal_from_fat": 0,
@@ -3659,13 +4113,13 @@
     "sugar_g": 1,
     "protein_g": 5
    },
-   "used_in": "rice with an entrée"
+   "used_in": "rice or noodle choice for a gluten-free lunch"
   },
   {
-   "section": "Choose Your Rice",
-   "name": "GF Brown Rice (8oz)",
+   "section": "Gluten-Free Lunch: Choose Your Rice",
+   "name": "Brown Rice (gluten-free lunch)",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "8 oz",
    "nutrients": {
     "cal": 250,
     "cal_from_fat": 20,
@@ -3679,13 +4133,13 @@
     "sugar_g": 0,
     "protein_g": 5
    },
-   "used_in": "rice with an entrée"
+   "used_in": "rice or noodle choice for a gluten-free lunch"
   },
   {
-   "section": "Choose Your Rice",
-   "name": "GF Fried Rice (8oz)",
+   "section": "Gluten-Free Lunch: Choose Your Rice",
+   "name": "Fried Rice (gluten-free lunch)",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": "8 oz",
    "nutrients": {
     "cal": 420,
     "cal_from_fat": 130,
@@ -3699,13 +4153,13 @@
     "sugar_g": 7,
     "protein_g": 11
    },
-   "used_in": "rice with an entrée"
+   "used_in": "rice or noodle choice for a gluten-free lunch"
   },
   {
    "section": "Kids Menu",
    "name": "Kids Honey Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 420,
     "cal_from_fat": 180,
@@ -3724,7 +4178,7 @@
    "section": "Kids Menu",
    "name": "Kids Orange Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 640,
     "cal_from_fat": 330,
@@ -3743,7 +4197,7 @@
    "section": "Kids Menu",
    "name": "Kids Sweet & Sour Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 390,
     "cal_from_fat": 180,
@@ -3762,7 +4216,7 @@
    "section": "Kids Menu",
    "name": "Kids Teriyaki Chicken",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 470,
     "cal_from_fat": 180,
@@ -3781,7 +4235,7 @@
    "section": "Kids Menu",
    "name": "Kids Teriyaki Beef",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 380,
     "cal_from_fat": 120,
@@ -3800,7 +4254,7 @@
    "section": "Kids Menu",
    "name": "Kids Chicken Lo Mein",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 400,
     "cal_from_fat": 110,
@@ -3819,7 +4273,7 @@
    "section": "Kids Menu",
    "name": "Kids Chicken Fried Rice",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 570,
     "cal_from_fat": 170,
@@ -3838,7 +4292,7 @@
    "section": "Kids Menu",
    "name": "Baby Buddha's Feast Stir Fried",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 150,
     "cal_from_fat": 50,
@@ -3857,7 +4311,7 @@
    "section": "Kids Menu",
    "name": "Baby Buddha's Feast Steamed",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 90,
     "cal_from_fat": 5,
@@ -3876,7 +4330,7 @@
    "section": "Kids Menu",
    "name": "Kids California Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 400,
     "cal_from_fat": 130,
@@ -3893,9 +4347,9 @@
   },
   {
    "section": "Kids Menu",
-   "name": "GF Kids Chicken Fried Rice",
+   "name": "Kids Chicken Fried Rice (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 570,
     "cal_from_fat": 170,
@@ -3914,7 +4368,7 @@
    "section": "Kids Menu",
    "name": "Kids Avocado Roll",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 280,
     "cal_from_fat": 80,
@@ -3933,7 +4387,7 @@
    "section": "Kids Sides",
    "name": "Kids Steamed Snap Peas",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 10,
     "cal_from_fat": 0,
@@ -3953,7 +4407,7 @@
    "section": "Kids Sides",
    "name": "Kids Steamed Carrots",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 10,
     "cal_from_fat": 0,
@@ -3973,7 +4427,7 @@
    "section": "Kids Sides",
    "name": "Kids Fruit Cup",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 30,
     "cal_from_fat": 0,
@@ -3993,7 +4447,7 @@
    "section": "Kids Sides",
    "name": "Kids Steamed Broccoli",
    "kind": "component",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 10,
     "cal_from_fat": 0,
@@ -4013,7 +4467,7 @@
    "section": "Kids Drinks",
    "name": "Kids Milk 2%",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 180,
     "cal_from_fat": 70,
@@ -4032,7 +4486,7 @@
    "section": "Kids Drinks",
    "name": "Kids Apple Juice",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 170,
     "cal_from_fat": 5,
@@ -4051,7 +4505,7 @@
    "section": "Kids Drinks",
    "name": "Kids Orange Juice",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 170,
     "cal_from_fat": 5,
@@ -4070,7 +4524,7 @@
    "section": "Kids Drinks",
    "name": "Kids Lemonade",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 120,
     "cal_from_fat": 0,
@@ -4089,7 +4543,7 @@
    "section": "Kids Drinks",
    "name": "Kids Strawberry Lemonade",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 110,
     "cal_from_fat": 0,
@@ -4105,10 +4559,30 @@
    }
   },
   {
+   "section": "Kids Drinks",
+   "name": "Kids Soda",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": 35,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 0
+   },
+   "note": "varies by soda: the PDF gives ranges (0-80 cal, 0-35 mg sodium, 0-25 g carbs and sugar); the highest value is shown"
+  },
+  {
    "section": "Kids Desserts",
    "name": "Kids Coconut Pineapple Ice Cream",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 250,
     "cal_from_fat": 110,
@@ -4127,7 +4601,7 @@
    "section": "Kids Desserts",
    "name": "Kids Vanilla Ice Cream",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 230,
     "cal_from_fat": 120,
@@ -4146,7 +4620,7 @@
    "section": "Desserts",
    "name": "The Great Wall of Chocolate",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1940,
     "cal_from_fat": 720,
@@ -4165,7 +4639,7 @@
    "section": "Desserts",
    "name": "Banana Spring Rolls",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 940,
     "cal_from_fat": 320,
@@ -4184,7 +4658,7 @@
    "section": "Desserts",
    "name": "New York-Style Cheesecake",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 960,
     "cal_from_fat": 560,
@@ -4203,7 +4677,7 @@
    "section": "Desserts",
    "name": "Chocolate Souffle",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 800,
     "cal_from_fat": 460,
@@ -4222,7 +4696,7 @@
    "section": "Desserts",
    "name": "Butter Cake",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 670,
     "cal_from_fat": 210,
@@ -4241,7 +4715,7 @@
    "section": "Desserts",
    "name": "Honey Sesame Crème Brulee",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 580,
     "cal_from_fat": 310,
@@ -4260,7 +4734,7 @@
    "section": "Desserts",
    "name": "Red Velvet Cake",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 240,
     "cal_from_fat": 130,
@@ -4279,7 +4753,7 @@
    "section": "Desserts",
    "name": "Key Lime Pie",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 270,
     "cal_from_fat": 120,
@@ -4298,7 +4772,7 @@
    "section": "Desserts",
    "name": "Chocolate Peanut Butter Cream Pie",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 360,
     "cal_from_fat": 190,
@@ -4314,10 +4788,10 @@
    }
   },
   {
-   "section": "Gluten-free Appetizers",
-   "name": "GF Chang's Chicken Lettuce Wraps",
+   "section": "Gluten-Free Appetizers",
+   "name": "Chang's Chicken Lettuce Wraps (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 480,
     "cal_from_fat": 180,
@@ -4333,10 +4807,10 @@
    }
   },
   {
-   "section": "Gluten-free Soup",
-   "name": "GF Egg Drop Soup cup",
+   "section": "Gluten-Free Soup",
+   "name": "Egg Drop Soup (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "cup",
    "nutrients": {
     "cal": 40,
     "cal_from_fat": 10,
@@ -4352,10 +4826,10 @@
    }
   },
   {
-   "section": "Gluten-free Soup",
-   "name": "GF Egg Drop Soup Bowl",
+   "section": "Gluten-Free Soup",
+   "name": "Egg Drop Soup (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": "bowl",
    "nutrients": {
     "cal": 280,
     "cal_from_fat": 60,
@@ -4371,10 +4845,10 @@
    }
   },
   {
-   "section": "Gluten-free Entrées",
-   "name": "GF Chang's Spicy Chicken (Gluten-free Entrées)",
+   "section": "Gluten-Free Entrées",
+   "name": "Chang's Spicy Chicken (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1160,
     "cal_from_fat": 540,
@@ -4390,10 +4864,10 @@
    }
   },
   {
-   "section": "Gluten-free Entrées",
-   "name": "GF Mongolian Beef (Gluten-free Entrées)",
+   "section": "Gluten-Free Entrées",
+   "name": "Mongolian Beef (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 740,
     "cal_from_fat": 360,
@@ -4409,10 +4883,10 @@
    }
   },
   {
-   "section": "Gluten-free Entrées",
-   "name": "GF Beef with Broccoli (Gluten-free Entrées)",
+   "section": "Gluten-Free Entrées",
+   "name": "Beef with Broccoli (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 680,
     "cal_from_fat": 300,
@@ -4428,10 +4902,10 @@
    }
   },
   {
-   "section": "Gluten-free Entrées",
-   "name": "GF Ginger Chicken with Broccoli",
+   "section": "Gluten-Free Entrées",
+   "name": "Ginger Chicken with Broccoli (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 500,
     "cal_from_fat": 120,
@@ -4447,10 +4921,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Pad Thai Combo",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Pad Thai Combo (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1220,
     "cal_from_fat": 280,
@@ -4466,10 +4940,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Pad Thai Chicken",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Pad Thai Chicken (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1260,
     "cal_from_fat": 300,
@@ -4485,10 +4959,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Pad Thai Shrimp",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Pad Thai Shrimp (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1180,
     "cal_from_fat": 280,
@@ -4504,10 +4978,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Pad Thai",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Pad Thai (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1080,
     "cal_from_fat": 240,
@@ -4523,10 +4997,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Singapore Street Noodles",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Singapore Street Noodles (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1220,
     "cal_from_fat": 120,
@@ -4542,10 +5016,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Fried Rice Combo",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Fried Rice Combo (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1200,
     "cal_from_fat": 300,
@@ -4561,10 +5035,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Fried Rice with Beef",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Fried Rice with Beef (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1100,
     "cal_from_fat": 280,
@@ -4580,10 +5054,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Fried Rice with Shrimp",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Fried Rice with Shrimp (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 960,
     "cal_from_fat": 160,
@@ -4599,10 +5073,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Fried Rice with Vegetables",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Fried Rice with Vegetables (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 900,
     "cal_from_fat": 140,
@@ -4618,10 +5092,10 @@
    }
   },
   {
-   "section": "Gluten-free Noodles & Rice",
-   "name": "GF Fried Rice with Chicken",
+   "section": "Gluten-Free Noodles & Rice",
+   "name": "Fried Rice with Chicken (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 1080,
     "cal_from_fat": 200,
@@ -4637,10 +5111,10 @@
    }
   },
   {
-   "section": "Gluten-free Sides",
-   "name": "GF Fried Rice",
-   "kind": "item",
-   "serving": "1 serving",
+   "section": "Gluten-Free Sides",
+   "name": "Fried Rice (gluten-free)",
+   "kind": "component",
+   "serving": null,
    "nutrients": {
     "cal": 510,
     "cal_from_fat": 130,
@@ -4653,13 +5127,14 @@
     "fiber_g": 2,
     "sugar_g": 10,
     "protein_g": 13
-   }
+   },
+   "used_in": "side"
   },
   {
-   "section": "GF Dessert",
-   "name": "GF Chocolate Souffle",
+   "section": "Gluten-Free Dessert",
+   "name": "Chocolate Souffle (gluten-free)",
    "kind": "item",
-   "serving": "1 serving",
+   "serving": null,
    "nutrients": {
     "cal": 800,
     "cal_from_fat": 460,
@@ -4676,7 +5151,7 @@
   }
  ],
  "counts": {
-  "items": 212,
-  "components": 31
+  "items": 213,
+  "components": 52
  }
 }

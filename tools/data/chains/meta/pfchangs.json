@@ -3,26 +3,14 @@
  "country": "US",
  "retrieved": "2026-12-31",
  "sources": [
-  {
-   "url": "https://www.pfchangs.com/docs/default-source/pdf/pfc-national-menu-nutrition-holiday-2026.pdf?sfvrsn=c1edf3f2_14",
-   "what": "P.F. Chang's national menu nutrition PDF (holiday 2026, 'Revised October, 2026'), linked from pfchangs.com/nutrition. Servings, calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugar and protein.",
-   "used_for": "every row"
-  }
+  {"url": "https://www.pfchangs.com/docs/default-source/pdf/pfc-national-menu-nutrition-holiday-2026.pdf", "what": "P.F. Chang's national menu nutrition, 'Revised October, 2026' (9 pages), linked as \"View P.F. Chang's Nutritionals\" from https://www.pfchangs.com/nutrition.", "used_for": "every row"}
  ],
- "extraction_note": "Every row of the PDF was read from its text layer and checked for a full set of columns. Wrapped names are joined, printed g / mg units dropped, and a name printed more than once with different values gets a section suffix. Values are as printed, likely typos included. Serving weights are not published. Kids Soda is printed as ranges with a column missing and is left out.",
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed. Chef's Feast (medium) sizes, lunch specials, gluten-free lunch and gluten-free menu rows carry that size or menu in brackets; regular entrées are the traditional size. House Specials and lunch plates exclude rice, which is listed as its own rows. Asterisks (raw or undercooked) became a note. Half orders, cup/bowl and salad sizes are in serving. Two typos were corrected (Risooto, Brussel). Kids Soda is printed as ranges with two cells missing; the highest value is shown and the range is in its note. Exact duplicates within a section were dropped. Values are as printed. The To Go nutrition page was not used.",
  "ordering_model": {
-  "type": "fixed_menu_with_sides",
-  "component_sections": [
-   "rice and noodle choices",
-   "proteins for salads and soups",
-   "extra protein",
-   "sides"
-  ],
-  "note": "Many entrée values do not include rice; add the rice row chosen."
+  "type": "entree_with_sides",
+  "component_sections": ["Sides", "Add Extra Protein", "Protein Options", "House Specials: Served With Choice Of", "Lunch: Served With Choice Of", "Lunch: Starter", "Lunch: Add A Half Appetizer"],
+  "note": "Add a rice or noodle row to House Specials and lunch plates; add extra protein rows to entrées, noodles or fried rice."
  },
- "modifier_vocabulary": {
-  "confirmed": [],
-  "note": "No official receipt code glossary found."
- },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
  "default_kind": "item"
 }

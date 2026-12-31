@@ -1,229 +1,482 @@
-section,name,serving,kind,used_in,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,added_sugar_g,protein_g
-2026 Holiday Seasonal LTO Menu: November 2026,Red Remedy,1 serving,item,,140,0,0,0,0,0,15,36,0,31,11,0
-2026 Holiday Seasonal LTO Menu: November 2026,Brown Butter Holey Donuts with Biscoff Cookie Butter,1 serving,item,,1040,580,65,30,0,65,1190,102,3,50,49,10
-2026 Holiday Seasonal LTO Menu: November 2026,Carne Asada Ranchero Breakfast Burrito,1 serving,item,,1280,700,79,31,0,615,3460,86,8,6,0,54
-2026 Holiday Seasonal LTO Menu: November 2026,Bacon Brie Croissant Breakfast Sandwich,1 serving,item,,1240,830,93,38,0,635,1900,61,4,21,14,37
-2026 Holiday Seasonal LTO Menu: November 2026,Cinnamon Chip Pancake,1 serving,item,,970,460,52,33,0,135,1050,109,2,72,59,16
-2026 Holiday Seasonal LTO Menu: November 2026,Bacon,1 serving,component,Choice of Meat for Cinnamon Chip Pancake Breakfast,160,130,15,5,0,30,370,0,0,0,0,6
-2026 Holiday Seasonal LTO Menu: November 2026,Chicken Apple Sausage Patties,1 serving,component,Choice of Meat for Cinnamon Chip Pancake Breakfast,180,110,12,4,0,70,560,4,0,2,2,16
-2026 Holiday Seasonal LTO Menu: November 2026,Pork Sausage Links,1 serving,component,Choice of Meat for Cinnamon Chip Pancake Breakfast,460,400,46,16,0,80,680,0,0,0,0,12
-2026 Holiday Seasonal LTO Menu: November 2026,Turkey Sausage Links,1 serving,component,Choice of Meat for Cinnamon Chip Pancake Breakfast,220,140,16,4,0,80,780,0,0,0,0,18
-2026 Holiday Seasonal LTO Menu: November 2026,Smoked Ham,1 serving,component,Choice of Meat for Cinnamon Chip Pancake Breakfast,160,50,6,2,0,80,1060,3,0,3,3,20
-2026 Holiday Seasonal LTO Menu: November 2026,Cage-free Whole Eggs,1 serving,component,Choice of Eggs for Cinnamon Chip Pancake Breakfast,190,140,15,6,0,425,200,1,0,1,0,13
-2026 Holiday Seasonal LTO Menu: November 2026,Scrambled Eggs,1 serving,component,Choice of Eggs for Cinnamon Chip Pancake Breakfast,220,160,18,6,0,515,230,1,0,1,0,15
-2026 Holiday Seasonal LTO Menu: November 2026,Egg Whites,1 serving,component,Choice of Eggs for Cinnamon Chip Pancake Breakfast,60,0,0.5,0,0,0,200,1,0,1,0,13
-2026 Holiday Seasonal LTO Menu: November 2026,House Syrup,1 serving,component,comes with Cinnamon Chip Pancake Breakfast,150,0,0,0,0,0,10,39,0,39,39,0
-2026 Sun On The Run Menu: July 2026,A.M. Superfoods Bowl w/ Toast for Four,1 serving,item,,3620,1830,207,86,0,0,9250,381,73,191,124,90
-2026 Sun On The Run Menu: July 2026,Blueberry Muffins for Four,1 serving,item,,1840,850,96,16,1.5,330,1440,218,3,130,120,26
-2026 Sun On The Run Menu: July 2026,Bowl of Fruit for Four,1 serving,item,,320,10,1,0,0,0,10,83,9,65,0,4
-2026 Sun On The Run Menu: July 2026,Coffee Tote,1 serving,item,,30,5,0.5,0,0,0,55,0,0,0,0,3
-2026 Sun On The Run Menu: July 2026,Continental Breakfast for Eight,1 serving,item,,4340,1720,195,33,2.5,655,2950,601,23,389,239,63
-2026 Sun On The Run Menu: July 2026,Iced Tea Tote,1 serving,item,,30,0,0,0,0,0,85,9,0,0,0,0
-2026 Sun On The Run Menu: July 2026,OJ Gallon,1 serving,item,,1790,70,8,1,0,0,40,413,8,333,0,28
-2026 Sun On The Run Menu: July 2026,Sunrise Granola Bowl w/ Muffins for Four,1 serving,item,,3730,1250,141,23,1.5,370,1840,492,28,314,194,118
-2026 Sun On The Run Menu: July 2026,Sweet Iced Tea Tote,1 serving,item,,560,0,0,0,0,0,80,145,0,138,138,0
-Core Menu: Traditional Breakfast,Cage-Free Whole Eggs,1 serving,item,,190,140,15,6,0,425,200,1,0,1,0,13
-Core Menu: Traditional Breakfast,Cage-Free Scrambled Eggs,1 serving,item,,220,160,18,6,0,515,230,1,0,1,0,15
-Core Menu: Traditional Breakfast,Cage-Free Egg Whites,1 serving,item,,60,0,0.5,0,0,0,200,1,0,1,0,13
-Core Menu: Traditional Breakfast,Bacon,1 serving,item,,160,130,15,5,0,30,370,0,0,0,0,6
-Core Menu: Traditional Breakfast,Chicken Apple Sausage Patties,1 serving,item,,180,110,12,4.0,0,70,560,4,0,2,2,16
-Core Menu: Traditional Breakfast,Pork Sausage,1 serving,item,,460,400,46,16,0,80,680,0,0,0,0,12
-Core Menu: Traditional Breakfast,Turkey Sausage,1 serving,item,,220,140,16,4.0,0,80,780,0,0,0,0,18
-Core Menu: Traditional Breakfast,Smoked Ham,1 serving,item,,160,50,6,2.0,0,80,1060,3,0,3,3,20
-Core Menu: Traditional Breakfast,"Fresh, Seasoned Potatoes",1 serving,item,,310,130,14,1.0,0,0,1340,40,4,1,0,3
-Core Menu: Traditional Breakfast,Whole Grain Artisan Toast with Preserves & Butter,1 serving,item,,330,130,15,4.0,0,0,340,38,4,20,19,8
-Core Menu: Traditional Breakfast,UPGRADE to Million Dollar Bacon,1 serving,item,,250,130,15,5,0,30,380,22,0,21,20,7
-Core Menu: Tri-Fecta,Multigrain Pancake (No Syrup),1 serving,item,,520,260,29,12,0,130,850,53,2,16,13,10
-Core Menu: Tri-Fecta,Belgian Waffle (No Syrup),1 serving,item,,440,170,20,9,0,35,990,57,2,16,15,2
-Core Menu: Biscuits & Turkey Sausage Gravy With Eggs,Biscuit and Turkey Sausage Gravy (No Eggs or Potatoes),1 serving,item,,440,170,20,12,0,10,1340,56,2,5,4,9
-Core Menu: Biscuits & Turkey Sausage Gravy With Eggs,Side of Cage-Free Whole Eggs,1 serving,item,,190,140,15,6,0,425,200,1,0,1,0,13
-Core Menu: Biscuits & Turkey Sausage Gravy With Eggs,Side of Cage-Free Scrambled Eggs,1 serving,item,,220,160,18,6,0,515,230,1,0,1,0,15
-Core Menu: Biscuits & Turkey Sausage Gravy With Eggs,Side of Cage-Free Egg Whites,1 serving,item,,60,0,0.5,0,0,0,200,1,0,1,0,13
-Core Menu: Biscuits & Turkey Sausage Gravy With Eggs,"Side of Fresh, Seasoned Potatoes",1 serving,item,,310,130,14,1.0,0,0,1340,40,4,1,0,3
-Core Menu: The Hits,Chickichanga (No Fruit or Potatoes),1 serving,item,,830,520,59,26,0,365,1590,39,6,5,1,35
-Core Menu: The Hits,Side of Fresh Fruit,1 serving,item,,40,0,0,0,0,0,0,10,1,8,0,1
-Core Menu: The Hits,Barbacoa Breakfast Tacos,1 serving,item,,970,550,63,25,0,535,1730,53,7,5,1,43
-Core Menu: The Hits,Side of Black Beans,1 serving,item,,110,0,0.5,0,0,0,400,17,5,1,0,6
-Core Menu: The Hits,Farm Stand Breakfast Tacos (No Black Beans),1 serving,item,,890,470,53,19,0,605,1890,53,8,4,1,46
-Core Menu: The Hits,Elevated Egg Sandwich (No Potatoes),1 serving,item,,770,490,56,18,0,255,1110,46,4,7,5,23
-Core Menu: The Hits,UPGRADE to Million Dollar Bacon,1 serving,item,,110,70,7,2.5,0,15,190,6,0,6,6,3
-Core Menu: The Sweet Side,"Plain Multigrain Pancake (1 Pancake, No Syrup)",1 serving,item,,520,260,29,12,0,130,850,53,2,16,13,10
-Core Menu: The Sweet Side,"Plain Multigrain Pancakes (2 Pancakes, No Syrup)",1 serving,item,,970,450,50,21,0,260,1630,105,3,32,26,20
-Core Menu: The Sweet Side,"Chocolate Chip Pancake (1 Pancake, No Syrup)",1 serving,item,,640,320,36,16,0,130,850,66,3,28,24,11
-Core Menu: The Sweet Side,"Chocolate Chip Pancakes (2 Pancakes, No Syrup)",1 serving,item,,1190,560,63,29,0,265,1630,131,5,55,49,22
-Core Menu: The Sweet Side,"Banana Granola Almond Crunch Pancake (1 Pancake, No Syrup)",1 serving,item,,670,310,35,13,0,130,870,74,4,26,18,13
-Core Menu: The Sweet Side,"Banana Granola Almond Crunch Pancakes (2 Pancakes, No Syrup)",1 serving,item,,1260,550,62,23,0,260,1660,149,9,51,36,27
-Core Menu: The Sweet Side,"Blueberry Pancake (1 Pancake, No Syrup)",1 serving,item,,580,260,30,12,0,130,870,67,3,28,19,10
-Core Menu: The Sweet Side,"Blueberry Pancakes (2 Pancakes, No Syrup)",1 serving,item,,1080,450,51,21,0,260,1660,135,6,56,39,21
-Core Menu: The Sweet Side,"Carrot Cake & Pecan Pancake (1 Pancake, No Syrup)",1 serving,item,,630,260,30,12,0,130,860,80,3,39,14,11
-Core Menu: The Sweet Side,"Carrot Cake & Pecan Pancakes (2 Pancakes, No Syrup)",1 serving,item,,1160,450,51,21,0,260,1650,156,6,74,26,22
-Core Menu: The Sweet Side,"Lemon Ricotta Pancakes (2 Mid-Stack Pancakes, No Syrup)",1 serving,item,,1100,470,53,25,0,335,1620,131,5,53,41,23
-Core Menu: The Sweet Side,Strawberry Tres Leches French Toast,1 serving,item,,840,220,25,11,0,400,830,129,5,80,66,22
-Core Menu: The Sweet Side,Floridian French Toast (No Syrup),1 serving,item,,670,170,20,6,0,390,570,103,8,46,20,21
-Core Menu: The Sweet Side,French Toast (No Syrup),1 serving,item,,590,240,27,9,0,390,640,64,3,24,20,19
-Core Menu: The Sweet Side,Regular Syrup,1 serving,item,,150,0,0,0,0,0,10,39,0,39,39,0
-Core Menu: The Sweet Side,Maple Syrup,1 serving,item,,190,0,0,0,0,0,0,48,0,43,43,0
-Core Menu: The Sweet Side,Sugar-Free Syrup,1 serving,item,,20,0,0,0,0,0,150,8,0,0,0,0
-Core Menu: Hashes,Farmhouse Hash (No Eggs or Toast),1 serving,item,,720,450,50,13,0,45,1970,51,8,3,0,15
-Core Menu: Hashes,Market Hash (No Eggs or Toast),1 serving,item,,650,390,44,14,0,35,2330,46,5,3,0,11
-Core Menu: Bowls,Power Breakfast Bowl,1 serving,item,,860,550,63,16,0,470,1340,42,5,4,1,33
-Core Menu: Bowls,Pesto Chicken Power Bowl,1 serving,item,,650,330,38,6,0,90,1350,52,7,3,0,32
-Core Menu: Bowls,Barbacoa Chilaquiles Breakfast Bowl,1 serving,item,,1290,700,80,29,1.5,540,2750,89,17,12,2,54
-Core Menu: Healthier Side,Avocado Toast (No Eggs),1 serving,item,,390,220,24,3,0,0,1090,37,14,6,4,11
-Core Menu: Healthier Side,Cage-Free Basted Whole Eggs,1 serving,item,,190,140,15,6,0,425,200,1,0,1,0,13
-Core Menu: Healthier Side,Add Million Dollar Bacon,1 serving,item,,120,70,7,2.5,0,15,190,11,0,10,10,3
-Core Menu: Healthier Side,Add Smoked Salmon,1 serving,item,,80,10,1,0,0,15,650,2,1,0,0,12
-Core Menu: Healthier Side,Sunrise Granola Bowl (No Muffin),1 serving,item,,470,100,11,1.5,0,10,100,69,6,46,19,23
-Core Menu: Healthier Side,"Steel-cut Oatmeal w/ Pecans (No Muffin, Milk or Brown Sugar)",1 serving,item,,410,100,11,1.5,0,0,15,72,11,12,0,12
-Core Menu: Healthier Side,A.M. Superfoods Bowl (No Toast or Granola),1 serving,item,,430,220,25,18,0,0,160,51,9,36,22,5
-Core Menu: Healthier Side,Add Granola w/ Almonds,1 serving,item,,120,50,6,0.5,0,0,15,15,2,6,5,3
-Core Menu: Healthier Side,Whole Grain Artisan Toast w/ Almond Butter,1 serving,item,,350,190,21,2.5,0,0,910,29,7,6,4,14
-Core Menu: Healthier Side,Power Wrap (No Fruit),1 serving,item,,420,100,11,2.5,0,25,950,42,3,3,0,36
-Core Menu: Healthier Side,Healthy Turkey (No Toast or Sliced Tomatoes),1 serving,item,,260,80,9,3.5,0,50,1350,7,0,2,0,40
-Core Menu: Healthier Side,Sliced Tomatoes,1 serving,item,,10,0,0,0,0,0,0,2,0,2,0,1
-Core Menu: Healthier Side,Whole Grain Artisan Toast w/ Preserves (No Butter),1 serving,item,,210,25,3.0,0,0,0,240,38,4,20,19,8
-Core Menu: Healthier Side,Tri-Athlete (No Fruit or Toast),1 serving,item,,160,40,4.5,0,0,0,600,8,1,5,0,22
-Core Menu: Healthier Side,Fresh Fruit,1 serving,item,,80,0,0,0,0,0,0,21,2,16,0,1
-Core Menu: Omelets,Bacado Omelet (No Toast or Dressed Greens),1 serving,item,,740,540,61,24,0,835,880,10,4,4,0,36
-Core Menu: Omelets,Chile Chorizo Omelet (No Toast or Dressed Greens),1 serving,item,,730,520,59,23,0,835,1040,13,5,5,1,36
-Core Menu: Omelets,The Works Omelet (No Toast or Dressed Greens),1 serving,item,,720,510,58,24,0,855,1050,7,0,4,0,39
-Core Menu: Omelets,Side of Whole Grain Artisan Toast w/ Preserves & Butter,1 serving,item,,330,130,15,4.0,0,0,340,38,4,20,19,8
-Core Menu: Omelets,Side of Lemon-Dressed Greens,1 serving,item,,70,40,4.5,0.5,0,0,65,5,2,2,0,1
-Core Menu: Frittatas,Frittata Rustica (No Ciabatta Crisp or Dressed Greens),1 serving,item,,570,360,41,16,0,810,890,15,2,3,0,38
-Core Menu: Frittatas,Smoked Salmon & Roasted Veggie Frittata (No Ciabatta Crisp or Dressed Greens),1 serving,item,,520,320,37,14,0,810,950,9,2,4,0,35
-Core Menu: Frittatas,Side of Ciabatta Crisp with Butter,1 serving,item,,120,45,5,1.5,0,0,290,14,0,0,0,3
-Core Menu: Benedicts,Classic Benedict (No Dressed Greens),1 serving,item,,590,260,30,11,0,530,1970,37,2,7,3,41
-Core Menu: Benedicts,BLT Benedict (No Dressed Greens),1 serving,item,,570,330,37,12,0,455,1000,37,4,4,0,23
-Core Menu: Benedicts,Smoked Salmon Benedict (No Dressed Greens),1 serving,item,,500,210,24,8,0,455,1430,38,3,5,0,31
-Core Menu: Share,Million Dollar Bacon,1 serving,item,,250,130,15,5,0,30,380,22,0,21,20,7
-Core Menu: Share,Holey Donuts,1 serving,item,,1000,450,51,24,0,25,1120,132,7,82,80,9
-Core Menu: Juice & Sips,Morning Meditation,1 serving,item,,140,0,0,0,0,0,20,36,0,30,20,1
-Core Menu: Juice & Sips,Kale Tonic,1 serving,item,,130,0,0,0,0,0,30,32,2,20,0,4
-Core Menu: Juice & Sips,Purple Haze,1 serving,item,,230,0,0,0,0,0,10,61,1,54,53,0
-Core Menu: Juice & Sips,Blood Orange Citrus Sparkler,1 serving,item,,40,0,0,0,0,0,10,10,0,10,9,0
-Core Menu: Juice & Sips,Berry Lime Sparkler,1 serving,item,,50,0,0,0,0,0,10,12,0,11,11,0
-Core Menu: Juice & Sips,Passion Fruit Mint Sparkler,1 serving,item,,50,0,0,0,0,0,10,13,0,12,12,0
-Core Menu: Juice & Sips,Add Immunity Boost,1 serving,item,,60,0,0,0,0,0,0,13,0,0,0,0
-Core Menu: Boozy,Cinnamon Toast Cereal Milk,1 serving,item,,230,10,1,0,0,0,20,37,0,33,32,1
-Core Menu: Boozy,"Cold Brew ""Tini""",1 serving,item,,230,70,8,7,0,5,35,15,0,12,11,1
-Core Menu: Boozy,Million Dollar Bloody Mary,1 serving,item,,220,35,3.5,1.5,0,5,860,11,0,7,5,4
-Core Menu: Boozy,Classic Orange Mimosa,1 serving,item,,220,0,0,0,0,0,0,27,0,21,14,0
-Core Menu: Boozy,Lavender Lemon Mimosa,1 serving,item,,230,0,0,0,0,0,0,30,0,24,22,0
-Core Menu: Boozy,Pomegranate Mimosa,1 serving,item,,240,0,0,0,0,0,0,31,0,24,14,0
-Core Menu: Boozy,Spiked Lavender Lemonade,1 serving,item,,250,0,0,0,0,0,0,32,0,28,27,0
-Core Menu: Boozy,Pomegranate Sunrise,1 serving,item,,340,0,0,0,0,0,0,37,0,31,22,0
-Core Menu: Boozy,Blackberry Bramble Sangria - Individual,1 serving,item,,300,0,0,0,0,0,15,32,1,25,15,1
-Core Menu: Boozy,Blackberry Bramble Sangria - Pitcher,1 serving,item,,490,0,0,0,0,0,25,53,2,40,26,1
-Core Menu: Iced Coffee,Original Iced Coffee,1 serving,item,,210,50,6,3.5,0,20,130,29,0,28,14,9
-Core Menu: Iced Coffee,Mint Mocha,1 serving,item,,370,120,14,11,0,20,130,54,2,50,38,8
-Core Menu: Iced Coffee,Honey Caramel Crunch,1 serving,item,,450,130,14,11,0,25,270,74,0,70,57,8
-Core Menu: More Drinks,Project Sunrise Regular Coffee (Single Serving),1 serving,item,,0,0,0,0,0,0,0,0,0,0,0,0
-Core Menu: More Drinks,Decaf Coffee (Single Serving),1 serving,item,,0,0,0,0,0,0,0,0,0,0,0,0
-Core Menu: More Drinks,Project Sunrise Regular Coffee (Full Pot),1 serving,item,,10,0,0,0,0,0,20,0,0,0,0,1
-Core Menu: More Drinks,Decaf Coffee (Full Pot),1 serving,item,,0,0,0,0,0,0,20,0,0,0,0,1
-Core Menu: More Drinks,96 fl oz Project Sunrise Coffee,1 serving,item,,30,5,0.5,0,0,0,55,0,0,0,0,3
-Core Menu: More Drinks,96 fl oz Decaf Coffee,1 serving,item,,0,0,0,0,0,0,55,0,0,0,0,3
-Core Menu: More Drinks,Cold Brew Coffee,1 serving,item,,15,0,0,0,0,0,10,3,0,0,0,1
-Core Menu: More Drinks,Hot Herbal Tea,1 serving,item,,0,0,0,0,0,0,0,0,0,0,0,0
-Core Menu: More Drinks,Fresh-Brewed Iced Tea - Unsweetened,1 serving,item,,0,0,0,0,0,0,5,1,0,0,0,0
-Core Menu: More Drinks,Fresh-Brewed Iced Tea - Sweetened,1 serving,item,,60,0,0,0,0,0,10,15,0,14,14,0
-Core Menu: More Drinks,Fresh-Brewed Iced Tea - Seasonal Blackberry,1 serving,item,,80,0,0,0,0,0,10,19,0,17,17,0
-Core Menu: More Drinks,Reduced-Fat Milk - Small,1 serving,item,,120,45,5,3,0,20,115,12,0,12,0,8
-Core Menu: More Drinks,Reduced-Fat Milk - Large,1 serving,item,,230,80,9,6,0,35,220,22,0,23,0,15
-Core Menu: More Drinks,Oat Milk - Small,1 serving,item,,150,80,9,1,0,0,105,16,1,7,7,2
-Core Menu: More Drinks,Oat Milk - Large,1 serving,item,,280,150,17,2,0,0,200,30,2,13,13,4
-Core Menu: More Drinks,Chocolate Milk - Small,1 serving,item,,200,40,4.5,3,0,15,100,36,2,34,23,8
-Core Menu: More Drinks,Chocolate Milk - Large,1 serving,item,,290,70,8,5,0,30,190,44,2,43,23,14
-Core Menu: More Drinks,Hot Chocolate,1 serving,item,,250,50,5,5,0,15,310,51,0,46,42,1
-Core Menu: More Drinks,San Pellegrino,1 serving,item,,0,0,0,0,0,0,10,0,0,0,0,0
-Core Menu: More Drinks,Coke,1 serving,item,,100,0,0,0,0,0,30,27,0,27,27,0
-Core Menu: More Drinks,Coke Zero,1 serving,item,,0,0,0,0,0,0,30,0,0,0,0,0
-Core Menu: More Drinks,Diet Coke,1 serving,item,,0,0,0,0,0,0,30,0,0,0,0,0
-Core Menu: More Drinks,Dr Pepper,1 serving,item,,100,0,0,0,0,0,40,26,0,26,26,0
-Core Menu: More Drinks,Minute Maid Lemonade,1 serving,item,,100,0,0,0,0,0,65,25,0,25,25,0
-Core Menu: More Drinks,Sprite,1 serving,item,,90,0,0,0,0,0,45,26,0,26,26,0
-Core Menu: More Drinks,100% Cold Squeezed Orange Juice - Small,1 serving,item,,110,0,0,0,0,0,0,26,0,21,0,2
-Core Menu: More Drinks,100% Cold Squeezed Orange Juice - Large,1 serving,item,,210,10,1,0,0,0,0,48,0,39,0,3
-Core Menu: More Drinks,Grapefruit - Small,1 serving,item,,100,0,0,0,0,0,35,25,0,25,0,0
-Core Menu: More Drinks,Grapefruit - Large,1 serving,item,,190,0,0,0,0,0,70,46,0,46,0,0
-Core Menu: More Drinks,Apple Juice - Small,1 serving,item,,110,0,0,0,0,0,35,28,0,28,0,0
-Core Menu: More Drinks,Apple Juice - Large,1 serving,item,,210,0,0,0,0,0,65,53,0,53,0,0
-Core Menu: More Drinks,Cranberry Juice - Small,1 serving,item,,110,0,0,0,0,0,15,28,0,28,0,0
-Core Menu: More Drinks,Cranberry Juice - Large,1 serving,item,,210,0,0,0,0,0,30,53,0,53,0,0
-Core Menu: Sandwiches,Monterey Club (No Dressed Greens or Soup),1 serving,item,,1000,530,61,17,0,125,2360,67,8,5,1,49
-Core Menu: Sandwiches,Market Veggie (No Dressed Greens or Soup),1 serving,item,,650,360,41,10,0,25,1020,52,9,12,8,22
-Core Menu: Sandwiches,Roast Beef & Havarti (No Dressed Greens or Soup),1 serving,item,,1100,620,70,26,0,120,2770,70,4,10,7,46
-Core Menu: Sandwiches,Ham & Gruyère Melt (No Dressed Greens or Soup),1 serving,item,,840,450,51,18,0,215,2350,53,3,13,11,43
-Core Menu: Sandwiches,BLTE (No Dressed Greens or Soup),1 serving,item,,1000,610,69,20,0,505,1380,53,11,14,8,45
-Core Menu: Sandwiches,Baja Turkey Burger (No Dressed Greens or Soup),1 serving,item,,850,480,54,18,0,105,1220,55,8,9,5,45
-Core Menu: Sandwiches,Veggie Burger (No Dressed Greens or Soup),1 serving,item,,750,330,38,10,0,10,1460,80,11,10,5,26
-Core Menu: Salads,Kale & Berry Salad (No Ciabatta Crisp or Dressing),1 serving,item,,500,250,28,6,0,75,580,41,12,11,0,27
-Core Menu: Salads,Side of Lemon Vinaigrette Dressing,1 serving,item,,320,300,34,5,0,0,360,4,0,2,0,0
-Core Menu: Salads,Cobb Salad (No Ciabatta Crisp or Dressing),1 serving,item,,480,290,33,11,0,265,750,21,11,8,0,26
-Core Menu: Salads,Side of Ranch Dressing,1 serving,item,,220,190,22,4,0,20,380,4,0,2,0,2
-Core Menu: Salads,Sweet Honey Pecan Salad (No Ciabatta Crisp or Dressing),1 serving,item,,620,400,45,10,0,85,760,31,14,9,0,30
-Core Menu: Salads,Side of Honey Dijon Dressing,1 serving,item,,240,50,6,0,0,0,410,42,0,39,39,0
-Core Menu: Salads,Chicken Avocado Chop Salad (No Ciabatta Crisp or Dressing),1 serving,item,,410,180,21,5,0,70,990,36,10,3,0,25
-Core Menu: Salads,Side of Citrus Chipotle Dressing,1 serving,item,,240,180,20,3,0,0,20,14,0,6,6,0
-Core Menu: Salads,Side of Ciabatta Crisp with Butter,1 serving,item,,120,30,3.5,0.5,0,0,350,18,0,0,0,3
-Core Menu: Soups (Bowl),Broccoli Cheddar (No Crackers),1 serving,item,,280,160,18,10,0,55,1410,21,1,6,1,12
-Core Menu: Soups (Bowl),Clam Chowder (No Crackers),1 serving,item,,370,190,21,12,0,75,1470,32,3,3,0,11
-Core Menu: Soups (Bowl),Market Vegetable (No Crackers),1 serving,item,,150,25,3,0,0,0,1430,27,6,9,1,4
-Core Menu: Soups (Bowl),Italian Wedding (No Crackers),1 serving,item,,190,60,7,3,0,15,990,26,1,3,1,8
-Core Menu: Soups (Bowl),Tomato Basil (No Crackers),1 serving,item,,270,160,18,8,0,30,840,22,4,10,1,4
-Core Menu: Soups (Bowl),Chicken and Wild Rice (No Crackers),1 serving,item,,240,70,8,3,0,35,1120,33,1,3,1,9
-Core Menu: Soups (Bowl),Side of Crackers with Bowl of Soup,1 serving,item,,50,10,1,0,0,0,180,10,0,0,0,2
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Monterey Club Half Sandwich,1 serving,item,,500,270,30,8,0,65,1180,34,4,3,1,25
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Market Veggie Half Sandwich,1 serving,item,,330,180,21,5,0,10,510,26,5,6,4,11
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Roast Beef & Havarti Half Sandwich,1 serving,item,,550,310,35,13,0,60,1380,35,2,5,3,23
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Ham & Gruyère Melt Half Sandwich,1 serving,item,,420,230,26,9,0,110,1180,26,1,6,6,21
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Kale & Berry Half Salad with Dressing,1 serving,item,,410,270,31,5,0,35,470,22,6,6,0,14
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Cobb Half Salad with Dressing,1 serving,item,,350,240,27,8,0,145,560,13,5,5,0,14
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Sweet Honey Pecan Half Salad with Dressing,1 serving,item,,430,220,25,5,0,40,580,36,7,24,20,15
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Chicken Avocado Chop Half Salad with Dressing,1 serving,item,,330,180,20,4.0,0,35,500,25,5,5,3,12
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Tomato Basil - Cup (No Crackers),1 serving,item,,140,80,9,4.0,0,15,420,11,2,5,1,2
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Broccoli Cheddar - Cup (No Crackers),1 serving,item,,140,80,9,5,0,25,710,10,0,3,1,6
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Clam Chowder - Cup (No Crackers),1 serving,item,,180,90,11,6,0,40,730,16,2,2,0,5
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Market Vegetable Soup - Cup (No Crackers),1 serving,item,,80,15,1.5,0,0,0,710,14,3,5,1,2
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Italian Wedding Soup - Cup (No Crackers),1 serving,item,,100,30,3.5,1.5,0,10,500,13,0,1,1,4
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Chicken and Wild Rice - Cup (No Crackers),1 serving,item,,120,35,4.0,1.5,0,20,560,17,0,1,1,5
-"Core Menu: 2 For You (1/2 Sandwich, 1/2 Salad, Or Cup Of Soup)",Side of Crackers with Cup of Soup,1 serving,item,,25,0,0.5,0,0,0,90,5,0,0,0,1
-Core Menu: Sides,Million Dollar Potatoes,1 serving,item,,500,260,30,6,0,25,1750,48,4,6,3,8
-Core Menu: Sides,Buttered Grits,1 serving,item,,190,80,9,3.0,0,0,780,24,0,0,0,2
-Core Menu: Sides,Cheesy Grits,1 serving,item,,190,60,6,4.0,0,20,890,25,0,0,0,8
-Core Menu: Sides,"Fresh, Seasonal Fruit (Cup)",1 serving,item,,80,0,0,0,0,0,0,21,2,16,0,1
-Core Menu: Sides,"Fresh, Seasonal Fruit (Bowl)",1 serving,item,,160,5,0.5,0,0,0,0,41,4,32,0,2
-Core Menu: Sides,Sliced Avocado,1 serving,item,,90,70,8,1.0,0,0,0,5,4,0,0,1
-Core Menu: Sides,Biscuit & Gravy,1 serving,item,,440,170,20,12,0,10,1340,56,2,5,4,9
-Core Menu: Sides,Whole Grain Toast with Preserves & Butter,1 serving,item,,330,130,15,4.0,0,0,340,38,4,20,19,8
-Core Menu: Sides,English Muffin with Preserves & Butter,1 serving,item,,290,90,10,4.0,0,0,270,45,1,16,16,5
-Core Menu: Sides,Gluten-Free Toast with Preserves (No Butter),1 serving,item,,150,15,1.5,0,0,0,125,32,2,17,17,0
-Core Menu: Sides,Banana Nut Muffin,1 serving,item,,530,270,31,4.5,0,80,360,59,2,34,30,7
-Core Menu: Sides,Blueberry Muffin,1 serving,item,,460,210,24,4.0,0,80,360,54,0,32,30,6
-Core Menu: Sides,Carrot Pecan Muffin,1 serving,item,,510,210,24,4.0,0,80,370,68,1,44,30,7
-Core Menu: Sides,Chocolate Chip Muffin,1 serving,item,,590,290,33,10,0,85,360,67,2,44,44,8
-Core Menu: Sides,Chocolate Chocolate Muffin,1 serving,item,,710,310,36,12,0,85,450,88,3,62,60,9
-Core Menu: Sides,Cinnamon Chip Muffin,1 serving,item,,580,280,32,11,0,85,420,67,0,46,43,8
-Core Menu: Sides,Cinnamon Oatmeal Muffin,1 serving,item,,520,220,24,4.0,0,80,390,69,1,36,35,7
-Core Menu: Sides,Lemon Coconut Chia Muffin,1 serving,item,,470,230,25,5,0,80,370,53,0,31,31,7
-Core Menu: Sides,Lemon Ricotta Muffin,1 serving,item,,470,220,25,5.0,0,85,390,53,0,31,30,7
-Core Menu: Sides,Sea Salt Toffee Muffin,1 serving,item,,590,280,31,8,0,90,690,71,0,50,48,7
-Core Menu: Sides,Pumpkin Muffin,1 serving,item,,470,220,25,4.5,0,80,380,55,0,31,30,7
-Core Menu: Sides,Hardwood Smoked Bacon,1 serving,item,,160,130,15,5,0,30,370,0,0,0,0,6
-Core Menu: Sides,Pork Sausage Links,1 serving,item,,460,400,46,16,0,80,680,0,0,0,0,12
-Core Menu: Sides,Turkey Sausage Links,1 serving,item,,220,140,16,4.0,0,80,780,0,0,0,0,18
-Core Menu: Sides,Roasted Onions,1 serving,item,,10,0,0,0,0,0,30,2,0,1,0,0
-Core Menu: Sides,Lemon-Dressed Organic Mixed Greens,1 serving,item,,70,40,4.5,0.5,0,0,65,5,2,2,0,1
-Core Menu: Kids’ Meals,Kid's Bacon and Egg with Toast & Fruit,1 serving,item,,400,150,17,6,0,225,580,47,3,17,1,15
-Core Menu: Kids’ Meals,Kid's Grilled Cheese with Fresh Fruit,1 serving,item,,810,400,45,19,0,50,1130,75,4,18,1,22
-Core Menu: Kids’ Meals,Kid's Granola Bowl with Toast,1 serving,item,,520,120,13,2,0,5,360,81,7,30,15,19
-Core Menu: Kids’ Meals,Kid’s Oatmeal with Chicken Apple Sausage,1 serving,item,,300,80,9,2.5,0,35,290,45,6,11,1,14
-Core Menu: Kids’ Meals,Kid's Chocolate Chip Pancakes (No Meat or Syrup),1 serving,item,,640,320,36,16,0,130,850,66,3,28,24,11
-Core Menu: Kids’ Meals,Kid's French Toast with Fresh Fruit (No Meat or Syrup),1 serving,item,,360,160,18,6,0,195,350,37,2,16,7,10
-Core Menu: Kids’ Meals,Kid's Half Waffle with Fresh Fruit (No Meat or Syrup),1 serving,item,,290,130,15,6,0,20,560,36,2,12,4,2
-Core Menu: Kids’ Meals,Side of Bacon,1 serving,item,,80,60,7,2.5,0,15,190,0,0,0,0,3
-Core Menu: Kids’ Meals,Side of Pork Sausage,1 serving,item,,230,200,23,8,0,40,340,0,0,0,0,6
-Core Menu: Good Morning Packs And Retail,First Watch Multigrain Bread (1 Slice),1 serving,item,,180,40,4,0.5,0,0,300,28,5,6,5,8
-Core Menu: Good Morning Packs And Retail,First Watch Granola (Retail Bag),1 serving,item,,1440,600,66,9,0,0,180,180,32,72,60,36
-Core Menu: Good Morning Packs And Retail,Good Morning 12-pack For 4,1 serving,item,,3820,2000,226,68,0,2620,6330,300,30,136,77,137
-Core Menu: Good Morning Packs And Retail,Good Morning 6-pack For 2,1 serving,item,,1910,1000,113,34,0,1310,3160,150,15,68,38,68
+section,name,serving,kind,used_in,note,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,added_sugar_g,protein_g
+Seasonal Items,Truffle Bacon & Brie Hash,1 serving,item,,,1150,700,80,28,0,510,3000,74,5,19,15,35
+Seasonal Items,Double Crunch Breakfast Tacos,1 serving,item,,,1010,530,60,24,0,600,2180,72,10,20,0,44
+Seasonal Items,Cinnamon Chip Pancake Breakfast,1 serving,item,,,1527,778,88,46,0,590,1678,149,2,112,98,35
+Seasonal Items,Prickly Paradise,1 serving,item,,,150,0,0,0,0,0,10,41,0,30,11,0
+Seasonal Items,Caramel Apple Cinnamon Roll,1 serving,item,,,1390,570,64,29,0,45,660,190,5,130,122,12
+Seasonal Items,Million Dollar Bacon,1 serving,item,,"also listed under Share, Sides",250,130,15,5,0,30,380,22,0,21,20,7
+Classic Favorites,The Traditional Breakfast,1 serving,item,,,1000,530,59,16,0,455,2630,81,8,23,19,30
+Classic Favorites,Tri-Fecta,1 serving,item,,,940,440,50,20,0,490,1570,97,2,56,54,21
+Classic Favorites,Biscuits & Turkey Sausage Gravy with Eggs,1 serving,item,,,950,440,49,19,0,435,3260,99,6,8,4,25
+The Hits,Chickichanga,1 serving,item,,,1150,650,73,27,0,365,3310,81,10,7,1,38
+The Hits,Elevated Egg Sandwich,1 serving,item,,,1060,600,67,17,0,255,2780,88,8,9,5,26
+The Hits,Farm Stand Breakfast Tacos,1 serving,item,,,1000,470,54,19,0,605,2290,70,13,5,1,52
+The Hits,Barbacoa Breakfast Tacos,1 serving,item,,,1080,550,64,25,0,535,2130,70,12,6,1,49
+The Sweet Side,Multigrain Pancake,1 serving,item,,,670,260,29,12,0,130,860,92,2,55,52,10
+The Sweet Side,Lemon Ricotta Pancakes,1 serving,item,,,1250,470,53,25,0,335,1630,170,5,92,80,23
+The Sweet Side,Belgian Waffle,1 serving,item,,,590,170,20,9,0,35,1000,96,2,55,54,2
+The Sweet Side,French Toast,1 serving,item,,,740,240,27,9,0,390,650,103,3,63,59,19
+The Sweet Side,Floridian French Toast,1 serving,item,,,820,170,20,6,0,390,580,142,8,85,59,21
+The Sweet Side,Strawberry Tres Leches French Toast,1 serving,item,,,750,220,25,11,0,400,830,108,3,62,52,21
+The Healthier Side,Avocado Toast,1 serving,item,,,580,360,39,9,0,425,1290,38,14,7,4,24
+The Healthier Side,Healthy Turkey,1 serving,item,,,480,105,12,4,0,50,1590,47,4,24,19,49
+The Healthier Side,A.M. Superfoods Bowl,1 serving,item,,,900,460,52,22,0,0,1085,95,18,48,31,22
+The Healthier Side,Sunrise Granola Bowl,1 serving,item,,,930,310,35,6,0,90,460,123,6,78,49,29
+The Healthier Side,Steel-Cut Oatmeal,1 serving,item,,,995,320,36,7,0,84,405,155,11,73,57,20
+The Healthier Side,Tri-Athlete,1 serving,item,,,450,65,8,0,0,0,840,67,7,41,19,31
+The Healthier Side,Power Wrap,1 serving,item,,,500,100,11,3,0,25,950,63,5,19,0,37
+Hashes,Farmhouse Hash,1 serving,item,,,1250,710,80,23,0,470,2890,92,13,25,19,37
+Hashes,Market Hash,1 serving,item,,,1180,660,74,24,0,460,2870,87,9,25,19,33
+Bowls,Power Breakfast Bowl,1 serving,item,,,860,550,63,16,0,470,1340,42,5,4,1,33
+Bowls,Pesto Chicken Power Bowl,1 serving,item,,,650,330,38,6,0,90,1350,52,7,3,0,31
+Bowls,Barbacoa Chilaquiles Breakfast Bowl,1 serving,item,,,1290,700,79,29,0,540,3300,91,14,8,3,52
+Omelets,Bacado Omelet,1 serving,item,,,1140,710,81,29,0,835,1285,53,10,26,19,45
+Omelets,Chile Chorizo Omelet,1 serving,item,,,1130,690,79,28,0,835,1445,56,11,27,20,45
+Omelets,The Works Omelet,1 serving,item,,,1120,680,78,29,0,855,1455,50,6,26,19,48
+Frittatas,Frittata Rustica,1 serving,item,,,760,430,50,18,0,810,1305,38,4,5,0,42
+Frittatas,Smoked Salmon and Roasted Vegetable Frittata,1 serving,item,,,710,390,46,16,0,810,1365,32,4,6,0,39
+Benedicts,Classic Benedict,1 serving,item,,,660,300,35,12,0,530,2035,42,4,9,3,42
+Benedicts,BLT Benedict,1 serving,item,,,640,370,42,13,0,455,1065,42,6,6,0,24
+Benedicts,Smoked Salmon Benedict,1 serving,item,,,570,250,29,9,0,455,1495,43,5,7,0,32
+Share,Holey Donuts,1 serving,item,,,1000,450,51,24,0,25,1120,132,7,82,80,9
+Sandwiches,Monterey Club,1 serving,item,,,1070,570,66,18,0,125,2425,72,10,7,1,50
+Sandwiches,BLTE,1 serving,item,,,1070,650,74,21,0,505,1445,58,13,16,8,46
+Sandwiches,Baja Turkey Burger,1 serving,item,,,900,490,56,17,0,105,1245,60,10,11,5,46
+Sandwiches,Roast Beef & Havarti,1 serving,item,,,1120,600,68,23,0,120,2745,75,6,12,7,47
+Sandwiches,Ham and Gruyere Melt,1 serving,item,,,890,470,53,17,0,215,2375,58,5,15,11,44
+Sandwiches,Veggie Burger,1 serving,item,,,800,350,40,9,0,10,1485,85,13,12,5,27
+Sandwiches,Market Veggie,1 serving,item,,,700,380,43,9,0,25,1045,57,11,14,8,23
+Salads,Sweet Honey Pecan Salad,1 serving,item,,,980,480,55,11,0,85,1520,91,14,48,39,33
+Salads,Kale & Berry Salad,1 serving,item,,,620,280,32,7,0,75,930,59,12,11,0,30
+Salads,Cobb Salad,1 serving,item,,,820,510,59,16,0,285,1480,43,11,10,0,31
+Salads,Chicken Avocado Chop Salad,1 serving,item,,,770,390,45,9,0,70,1360,68,10,9,6,28
+Soups,Chicken and Wild Rice Soup - Bowl,bowl,item,,,160,45,5,2,0,25,750,22,0,2,1,6
+Soups,Chicken and Wild Rice Soup - Cup,cup,item,,,120,35,4,2,0,20,560,17,0,1,1,5
+Soups,Clam Chowder - Bowl,bowl,item,,,370,190,21,12,0,75,1470,32,3,3,0,11
+Soups,Clam Chowder - Cup,cup,item,,,180,90,11,6,0,40,730,16,2,2,0,5
+Soups,Broccoli Cheddar - Bowl,bowl,item,,,240,170,19,11,1,60,990,10,0,4,1,6
+Soups,Broccoli Cheddar - Cup,cup,item,,,180,130,14,8,0,45,740,8,0,3,1,5
+Soups,Market Vegetable Soup - Bowl,bowl,item,,,100,20,2,0,0,0,910,17,3,6,0,3
+Soups,Market Vegetable Soup - Cup,cup,item,,,80,15,2,0,0,0,680,13,2,5,0,2
+Soups,Italian Wedding Soup - Bowl,bowl,item,,,130,40,5,2,0,10,1100,12,1,2,1,5
+Soups,Italian Wedding Soup - Cup,cup,item,,,100,30,4,2,0,10,830,9,0,1,1,4
+Two For You Menu,Monterey Club Sandwich (Half),half,item,,,500,270,30,8,0,65,1180,34,4,3,1,25
+Two For You Menu,Market Veggie Sandwich (Half),half,item,,,320,170,19,4,0,10,490,26,5,6,4,11
+Two For You Menu,Roast Beef & Havarti Sandwich (Half),half,item,,,530,280,32,11,0,60,1330,35,2,5,3,23
+Two For You Menu,Ham & Gruyere Melt (Half),half,item,,,410,210,24,8,0,110,1150,26,1,6,6,21
+Two For You Menu,Kale & Berry Salad (Half Salad with Dressing),half,item,,,410,270,31,5,0,35,470,22,6,6,0,14
+Two For You Menu,Cobb Salad (Half Salad with Dressing),half,item,,,350,240,27,8,0,145,560,13,5,5,0,14
+Two For You Menu,Sweet Honey Pecan Salad (Half Salad with Dressing),half,item,,,430,220,25,5,0,40,580,36,7,24,20,15
+Two For You Menu,Chicken Avocado Chop Salad (Half Salad with Dressing),half,item,,,330,180,20,4,0,35,500,25,5,5,3,12
+Kid's Menu,Kids' Bacon & Egg,1 serving,item,,,400,150,17,6,0,225,580,47,3,17,1,15
+Kid's Menu,Kids' Chocolate Chip Pancake,1 serving,item,,,870,380,43,19,0,145,1050,105,3,67,63,14
+Kid's Menu,Kids' Half Waffle,1 serving,item,,,520,190,22,9,0,35,760,75,2,51,43,5
+Kid's Menu,Kids' French Toast,1 serving,item,,,590,220,25,9,0,210,550,76,2,55,46,13
+Kid's Menu,Kids' Grilled Cheese,1 serving,item,,,810,400,45,19,0,50,1130,75,4,18,1,22
+Kid's Menu,Kids' Steel-Cut Oatmeal,1 serving,item,,,300,80,9,3,0,35,290,45,6,11,1,14
+Kid's Menu,Kids' Granola Bowl,1 serving,item,,,520,120,13,2,0,5,360,81,7,30,15,19
+Juice & Sips,Morning Meditation,1 serving,item,,,140,0,0,0,0,0,20,36,0,30,20,1
+Juice & Sips,Kale Tonic,1 serving,item,,,130,0,0,0,0,0,30,32,2,20,0,4
+Juice & Sips,Purple Haze,1 serving,item,,,230,0,0,0,0,0,10,61,1,54,53,0
+Iced Coffee,Iced Coffee,1 serving,item,,,210,50,6,4,0,20,130,29,0,28,14,9
+Iced Coffee,Mint Mocha Iced Coffee,1 serving,item,,,370,120,14,11,0,20,130,54,2,50,38,8
+Iced Coffee,Honey Caramel Crunch Iced Coffee,1 serving,item,,,440,130,14,11,0,25,270,73,0,70,57,8
+Sparklers,Blood Orange Citrus Sparkler,1 serving,item,,,40,0,0,0,0,0,10,10,0,10,9,0
+Sparklers,Passion Fruit Mint Sparkler,1 serving,item,,,50,0,0,0,0,0,10,13,0,12,12,0
+Sparklers,Berry Lime Sparkler,1 serving,item,,,50,0,0,0,0,0,10,12,0,11,11,0
+Boozy,Mimosa,1 serving,item,,,260,0,0,0,0,0,0,38,0,29,12,1
+Boozy,Spiked Lavender Lemonade,1 serving,item,,,250,0,0,0,0,0,0,32,0,28,27,0
+Boozy,Pomegranate Sunrise,1 serving,item,,,340,0,0,0,0,0,0,37,0,31,22,0
+Boozy,Cinnamon Toast Cereal Milk,1 serving,item,,,230,10,1,0,0,0,20,37,0,33,32,1
+Boozy,Pitcher of Blackberry Bramble Sangria,1 serving,item,,,490,0,0,0,0,0,25,53,2,40,26,1
+Boozy,Million Dollar Bloody Mary,1 serving,item,,,220,35,4,2,0,5,860,11,0,7,5,4
+Boozy,Classic Mimosa,1 serving,item,,,220,0,0,0,0,0,0,27,0,21,14,0
+Boozy,Pomegranate Mimosa,1 serving,item,,,240,0,0,0,0,0,0,31,0,24,14,0
+Boozy,Lavender Lemon Mimosa,1 serving,item,,,230,0,0,0,0,0,0,30,0,24,22,0
+Boozy,Cold Brew Tini,1 serving,item,,,230,70,8,7,0,5,35,15,0,12,11,1
+Sides,Million Dollar Potatoes,1 serving,item,,,510,260,30,6,0,25,1740,49,4,7,3,8
+Sides,Bob's Red Mill Buttered Grits,1 serving,item,,,180,80,9,3,0,0,790,21,1,0,0,2
+Sides,Bob's Red Mill Cheesy Grits,1 serving,item,,,180,60,7,4,0,20,910,22,1,0,0,8
+Sides,"Cup of Fresh, Seasonal Fruit",1 serving,item,,,80,0,0,0,0,0,0,21,2,16,0,1
+Sides,"Fresh, Seasoned Potatoes",1 serving,item,,,320,130,14,1,0,0,1720,42,4,2,0,3
+Sides,Hardwood Smoked Bacon,1 serving,item,,,160,130,15,5,0,30,370,0,0,0,0,6
+Sides,Pork Sausage Links,1 serving,item,,,460,400,46,16,0,80,680,0,0,0,0,12
+Sides,Turkey Sausage Links,1 serving,item,,,220,140,16,4,0,80,780,0,0,0,0,18
+Sides,Chicken Apple Sausage Patties,1 serving,item,,,180,110,12,4,0,70,560,4,0,2,2,16
+Sides,Smoked Ham,1 serving,item,,,160,50,6,2,0,80,1060,3,0,3,3,20
+Sides,Biscuits & Turkey Sausage Gravy,1 serving,item,,,440,170,20,12,0,10,1340,56,2,5,4,9
+Sides,One Cage-Free Egg,1 serving,item,,,120,90,10,4,0,210,125,0,0,0,0,6
+Sides,Two Cage-Free Eggs,1 serving,item,,,190,140,15,6,0,425,200,1,0,1,0,13
+Sides,Whole Grain Artisan Toast with All-Natural House Preserves & Whipped Butter,1 serving,item,,,330,130,15,4,0,0,340,38,4,20,19,8
+Sides,English Muffin,1 serving,item,,,330,110,13,4,0,0,280,45,1,16,16,5
+Sides,Gluten-Free Toast with All-Natural House Preserves,1 serving,item,,,150,15,2,0,0,0,125,32,2,17,17,0
+Sides,Freshly Baked Blueberry Muffin,1 serving,item,,,460,210,24,4,0,80,360,54,0,32,30,6
+Sides,Lemon-Dressed Organic Mixed Greens,1 serving,item,,,70,40,5,1,0,0,65,5,2,2,0,1
+Sides,Bowl of Tomato Basil Soup,1 serving,item,,,180,110,12,5,0,20,840,15,3,9,1,3
+Sides,Cup of Tomato Basil Soup,1 serving,item,,,140,80,9,4,0,15,630,11,2,6,1,2
+Sides,"Biscuit with Butter, Honey and Preserves",1 serving,item,,,630,260,30,16,0,0,1300,82,2,32,31,6
+Sides,Sliced Avocado,1 serving,item,,,90,70,8,1,0,0,0,5,4,0,0,1
+Sides,Grab N Go GF Marshmallow Treat,1 serving,item,,,250,45,5,3,0,15,240,49,0,26,26,2
+Sides,Grab N Go GF Brownie,1 serving,item,,,330,150,17,9,0,65,135,40,3,30,28,4
+Sides,Grab N Go Salted Caramel Cookie,1 serving,item,,,350,140,16,11,0,45,390,49,1,30,29,4
+More Drinks,Project Sunrise Coffee,1 serving,item,,,0,0,0,0,0,0,0,0,0,0,0,0
+More Drinks,Decaf Coffee,1 serving,item,,,0,0,0,0,0,0,0,0,0,0,0,0
+More Drinks,Herbal Teas,1 serving,item,,,0,0,0,0,0,0,0,0,0,0,0,0
+More Drinks,Fresh-Brewed Iced Tea (Unsweetened),1 serving,item,,,0,0,0,0,0,0,5,1,0,0,0,0
+More Drinks,Fresh-Brewed Iced Tea (Sweetened),1 serving,item,,,60,0,0,0,0,0,10,15,0,14,14,0
+More Drinks,Fresh-Brewed Iced Tea (Blackberry),1 serving,item,,,80,0,0,0,0,0,10,19,0,17,17,0
+More Drinks,Hot Chocolate,1 serving,item,,sugars above carbohydrates; kept as published,250,50,5,5,0,15,310,23,0,46,42,1
+More Drinks,Reduced-Fat Milk (Small),small,item,,,120,45,5,3,0,20,115,12,0,12,0,8
+More Drinks,Reduced-fat Milk (Large),large,item,,sugars above carbohydrates; kept as published,230,80,9,6,0,35,220,22,0,23,0,15
+More Drinks,Oat Milk (Small),small,item,,,150,80,9,1,0,0,105,16,1,7,7,2
+More Drinks,Oat Milk (Large),large,item,,,280,150,17,2,0,0,200,30,2,13,13,4
+More Drinks,Chocolate Milk (Small),small,item,,,200,40,5,3,0,15,100,36,2,34,23,8
+More Drinks,Chocolate Milk (Large),large,item,,,290,70,8,5,0,30,190,44,2,43,23,14
+More Drinks,100% Cold Squeezed Orange Juice (Small),small,item,,,110,0,0,0,0,0,0,26,0,21,0,2
+More Drinks,100% Cold Squeezed Orange Juice (Large),large,item,,,210,10,1,0,0,0,0,48,0,39,0,3
+More Drinks,Grapefruit Juice (Small),small,item,,,100,0,0,0,0,0,35,25,0,25,0,0
+More Drinks,Grapefruit Juice (Large),large,item,,,190,0,0,0,0,0,70,46,0,46,0,0
+More Drinks,Apple Juice (Small),small,item,,,110,0,0,0,0,0,35,28,0,28,0,0
+More Drinks,Apple Juice (Large),large,item,,,210,0,0,0,0,0,65,53,0,53,0,0
+More Drinks,Cranberry Juice (Small),small,item,,,110,0,0,0,0,0,15,28,0,28,0,0
+More Drinks,Cranberry Juice (Large),large,item,,,210,0,0,0,0,0,30,53,0,53,0,0
+More Drinks,Coke,1 serving,item,,,100,0,0,0,0,0,30,27,0,27,27,0
+More Drinks,Diet Coke,1 serving,item,,,0,0,0,0,0,0,30,0,0,0,0,0
+More Drinks,Coke Zero,1 serving,item,,,0,0,0,0,0,0,30,0,0,0,0,0
+More Drinks,Sprite,1 serving,item,,,90,0,0,0,0,0,45,26,0,26,26,0
+More Drinks,Minute Maid Lemonade,1 serving,item,,,100,0,0,0,0,0,65,25,0,25,25,0
+More Drinks,San Pellegrino (Sparkling),1 serving,item,,,0,0,0,0,0,0,0,0,0,0,0,0
+Ingredients,Wheat-Corn Tortillas,portion as used,component,Double Crunch Breakfast Tacos (included),,160,27,3,0,0,0,380,26,2,0,0,4
+Ingredients,Refried Black Beans,portion as used,component,Double Crunch Breakfast Tacos (included),,40,7,1,0,0,0,109,6,2,0,0,2
+Ingredients,Cheddar and Monterey Jack (as in Double Crunch Breakfast Tacos),portion as used,component,Double Crunch Breakfast Tacos (included); Barbacoa Breakfast Tacos (included),,110,80,9,5,0,25,170,1,0,0,0,6
+Ingredients,Corn Tortilla Shells,portion as used,component,Double Crunch Breakfast Tacos (included),,100,47,5,2,0,0,0,12,2,1,0,1
+Ingredients,Cage-Free Eggs (as in Double Crunch Breakfast Tacos),portion as used,component,Double Crunch Breakfast Tacos (included); Farm Stand Breakfast Tacos (included),,174,107,12,4,0,514,170,1,0,1,0,15
+Ingredients,Hardwood-Smoked Bacon (as in Double Crunch Breakfast Tacos),portion as used,component,Double Crunch Breakfast Tacos (included),,81,65,7,3,0,14,186,0,0,0,0,3
+Ingredients,Pork Carnitas,portion as used,component,Double Crunch Breakfast Tacos (included),,68,30,3,2,0,34,338,0,0,0,0,9
+Ingredients,Lime Crema (as in Double Crunch Breakfast Tacos),portion as used,component,Double Crunch Breakfast Tacos (included); Barbacoa Chilaquiles Breakfast Bowl (included),,39,29,3,2,0,13,61,1,0,1,0,1
+Ingredients,Housemade Pico de Gallo (as in Double Crunch Breakfast Tacos),portion as used,component,Double Crunch Breakfast Tacos (included); Power Wrap (included); Tri-Athlete (included); Bacado Omelet (included); Chile Chorizo Omelet (included); Baja Turkey Burger (included),,7,1,0,0,0,0,81,2,1,1,0,0
+Ingredients,Avocado (as in Double Crunch Breakfast Tacos),portion as used,component,Double Crunch Breakfast Tacos (included); BLT Benedict (included); Cobb Salad (Half Salad with Dressing) (included); Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,46,37,4,1,0,0,2,3,2,0,0,1
+Ingredients,Cilantro,portion as used,component,Double Crunch Breakfast Tacos (included),,0,0,0,0,0,0,0,0,0,0,0,0
+Ingredients,Cooking Oil (as in Double Crunch Breakfast Tacos),portion as used,component,Double Crunch Breakfast Tacos (included); Truffle Bacon & Brie Hash (included); Cinnamon Chip Pancake Breakfast (included); Chickichanga (included); Barbacoa Breakfast Tacos (included); Bacado Omelet (included); Chile Chorizo Omelet (included); The Works Omelet (included); Holey Donuts (included),,100,97,11,5,0,0,110,0,0,0,0,0
+Ingredients,Tajin Fruit Cup,portion as used,component,Double Crunch Breakfast Tacos (included),,87,3,0,0,0,0,576,21,2,16,0,1
+Ingredients,Creamy Brie,portion as used,component,Truffle Bacon & Brie Hash (included),,120,106,12,7,0,40,540,0,0,0,0,5
+Ingredients,Monterey Jack,portion as used,component,Truffle Bacon & Brie Hash (included),,110,80,9,5,0,25,170,1,0,0,0,6
+Ingredients,Hardwood-Smoked Bacon (as in Truffle Bacon & Brie Hash),portion as used,component,Truffle Bacon & Brie Hash (included),,122,98,11,4,0,21,278,0,0,0,0,5
+Ingredients,Roasted Onions (as in Truffle Bacon & Brie Hash),portion as used,component,Truffle Bacon & Brie Hash (included),,10,4,0,0,0,0,32,2,0,1,0,0
+Ingredients,Roasted Crimini Mushrooms (as in Truffle Bacon & Brie Hash),portion as used,component,Truffle Bacon & Brie Hash (included); Power Wrap (included); Market Hash (included); Power Breakfast Bowl (included); The Works Omelet (included); Market Veggie Sandwich (Half) (included),,18,11,1,0,0,0,53,1,0,1,0,1
+Ingredients,"Fresh, Seasoned Potatoes (as in Truffle Bacon & Brie Hash)",portion as used,component,Truffle Bacon & Brie Hash (included); Farmhouse Hash (included); Market Hash (included); Million Dollar Potatoes (included),,312,127,14,1,0,0,1343,40,4,1,0,3
+Ingredients,Cage-Free Eggs (as in Truffle Bacon & Brie Hash),portion as used,component,Truffle Bacon & Brie Hash (included),,193,137,15,6,0,423,195,1,0,1,0,13
+Ingredients,Lemon Dressed Arugula (as in Truffle Bacon & Brie Hash),portion as used,component,Truffle Bacon & Brie Hash (included),,23,20,2,0,0,0,26,1,0,0,0,0
+Ingredients,Black Pepper,portion as used,component,Truffle Bacon & Brie Hash (included),,0,0,0,0,0,0,0,0,0,0,0,0
+Ingredients,Truffle Honey,portion as used,component,Truffle Bacon & Brie Hash (included),,70,14,2,0,0,0,1,15,0,15,15,0
+Ingredients,Brie Ciabatta Toast,portion as used,component,Truffle Bacon & Brie Hash (included),,75,11,1,0,0,0,250,14,1,0,0,3
+Ingredients,Million Dollar Bacon (as in Million Dollar Bacon),portion as used,component,Million Dollar Bacon (included),,211,131,15,5,0,28,378,12,0,11,11,7
+Ingredients,Syrup (as in Million Dollar Bacon),portion as used,component,Million Dollar Bacon (included),,36,0,0,0,0,0,3,9,0,9,9,0
+Ingredients,Fresh Herbs (as in Million Dollar Bacon),portion as used,component,Million Dollar Bacon (included); Avocado Toast (included); Pesto Chicken Power Bowl (included); Smoked Salmon and Roasted Vegetable Frittata (included); Frittata Rustica (included); BLT Benedict (included); Smoked Salmon Benedict (included); Classic Benedict (included); Chicken Avocado Chop Salad (included); One Cage-Free Egg (included),,1,0,0,0,0,0,1,0,0,0,0,0
+Ingredients,Multigrain Pancake (as in Cinnamon Chip Pancake Breakfast),portion as used,component,Cinnamon Chip Pancake Breakfast (included); Multigrain Pancake (included); Kids' Chocolate Chip Pancake (included),,441,185,21,9,0,131,781,53,2,16,13,10
+Ingredients,Cinnamon Chips,portion as used,component,Cinnamon Chip Pancake Breakfast (included),,449,202,23,20,0,6,197,57,0,56,47,6
+Ingredients,Powdered Cinnamon Sugar,portion as used,component,Cinnamon Chip Pancake Breakfast (included); Lemon Ricotta Pancakes (included); Floridian French Toast (included); Belgian Waffle (included); French Toast (included); Strawberry Tres Leches French Toast (included); Sunrise Granola Bowl (included); Holey Donuts (included); Kids' Half Waffle (included); Kids' French Toast (included); Kids' Granola Bowl (included),,0,0,0,0,0,0,0,0,0,0,0,0
+Ingredients,Whipped Butter (as in Cinnamon Chip Pancake Breakfast),portion as used,component,Cinnamon Chip Pancake Breakfast (included); Multigrain Pancake (included); Belgian Waffle (included); French Toast (included); Kids' Half Waffle (included); Kids' Chocolate Chip Pancake (included); Kids' French Toast (included); Bob's Red Mill Buttered Grits (included),,83,75,9,3,0,0,69,0,0,0,0,0
+Ingredients,Cage-Free Eggs (as in Cinnamon Chip Pancake Breakfast),portion as used,component,Cinnamon Chip Pancake Breakfast (included); Barbacoa Breakfast Tacos (included); Power Breakfast Bowl (included); Barbacoa Chilaquiles Breakfast Bowl (included); BLT Benedict (included); Smoked Salmon Benedict (included); BLTE (included); Classic Benedict (included),,143,88,10,3,0,423,140,1,0,1,0,13
+Ingredients,Herb Mix,portion as used,component,Cinnamon Chip Pancake Breakfast (included),,1,0,0,0,0,0,1,0,0,0,0,0
+Ingredients,Hardwood-Smoked Bacon (as in Cinnamon Chip Pancake Breakfast),portion as used,component,Cinnamon Chip Pancake Breakfast (included),,160,130,15,5,0,30,370,0,0,0,0,6
+Ingredients,Syrup (as in Cinnamon Chip Pancake Breakfast),portion as used,component,Cinnamon Chip Pancake Breakfast (included); Tri-Fecta (included); Lemon Ricotta Pancakes (included); Multigrain Pancake (included); Floridian French Toast (included); Belgian Waffle (included); French Toast (included); Kids' Half Waffle (included); Kids' Chocolate Chip Pancake (included); Kids' French Toast (included),,150,0,0,0,0,0,10,39,0,39,39,0
+Ingredients,Scrambled Egg Whites,portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Chickichanga (substitution); Elevated Egg Sandwich (substitution); Farm Stand Breakfast Tacos (substitution); The Traditional Breakfast (substitution); Biscuits & Turkey Sausage Gravy with Eggs (substitution); Tri-Fecta (substitution); Barbacoa Breakfast Tacos (substitution); Avocado Toast (substitution); Farmhouse Hash (substitution); Market Hash (substitution); BLT Benedict (substitution); Smoked Salmon Benedict (substitution); Classic Benedict (substitution),,60,0,1,0,0,0,200,1,0,1,0,13
+Ingredients,"Cup of Fresh, Seasonal Fruit",portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Chickichanga (substitution); Elevated Egg Sandwich (substitution); Farm Stand Breakfast Tacos (substitution); The Traditional Breakfast (substitution); Biscuits & Turkey Sausage Gravy with Eggs (substitution); Tri-Fecta (substitution); Barbacoa Breakfast Tacos (substitution); Healthy Turkey (substitution); Avocado Toast (substitution); Power Wrap (included); Farmhouse Hash (substitution); Market Hash (substitution); Tri-Athlete (included); Bacado Omelet (substitution); Chile Chorizo Omelet (substitution); Smoked Salmon and Roasted Vegetable Frittata (substitution); Frittata Rustica (substitution); The Works Omelet (substitution); Monterey Club (substitution); BLT Benedict (substitution); Smoked Salmon Benedict (substitution); BLTE (substitution); Classic Benedict (substitution); Baja Turkey Burger (substitution); Market Veggie (substitution); Roast Beef & Havarti (substitution); Ham and Gruyere Melt (substitution); Veggie Burger (substitution),,80,0,0,0,0,0,0,21,2,16,0,1
+Ingredients,"Fresh, Seasoned Potatoes (as in Cinnamon Chip Pancake Breakfast)",portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Chickichanga (included); Elevated Egg Sandwich (included); Farm Stand Breakfast Tacos (substitution); The Traditional Breakfast (included); Biscuits & Turkey Sausage Gravy with Eggs (included); Tri-Fecta (substitution); Barbacoa Breakfast Tacos (substitution); Healthy Turkey (substitution); Avocado Toast (substitution); Power Wrap (substitution); Tri-Athlete (substitution); Bacado Omelet (substitution); Chile Chorizo Omelet (substitution); Smoked Salmon and Roasted Vegetable Frittata (substitution); Frittata Rustica (substitution); The Works Omelet (substitution); Monterey Club (substitution); BLT Benedict (substitution); Smoked Salmon Benedict (substitution); BLTE (substitution); Classic Benedict (substitution); Baja Turkey Burger (substitution); Market Veggie (substitution); Roast Beef & Havarti (substitution); Ham and Gruyere Melt (substitution); Veggie Burger (substitution),,320,130,14,1,0,0,1720,42,4,2,0,3
+Ingredients,Pork Sausage Links,portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); The Traditional Breakfast (substitution); Tri-Fecta (substitution),,460,400,46,16,0,80,680,0,0,0,0,12
+Ingredients,Smoked Ham (as in Cinnamon Chip Pancake Breakfast),portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); The Traditional Breakfast (substitution); Tri-Fecta (substitution),,160,50,6,2,0,80,1060,3,0,3,3,20
+Ingredients,Whole Grain Artisan Toast with All-Natural House Preserves & Whipped Butter,portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Chickichanga (substitution); Elevated Egg Sandwich (substitution); Farm Stand Breakfast Tacos (substitution); The Traditional Breakfast (included); Biscuits & Turkey Sausage Gravy with Eggs (substitution); Tri-Fecta (substitution); Barbacoa Breakfast Tacos (substitution); Farmhouse Hash (included); Market Hash (included); Bacado Omelet (included); Chile Chorizo Omelet (included); Smoked Salmon and Roasted Vegetable Frittata (substitution); Frittata Rustica (substitution); The Works Omelet (included); BLT Benedict (substitution); Smoked Salmon Benedict (substitution); Classic Benedict (substitution),,330,130,15,4,0,0,340,38,4,20,19,8
+Ingredients,Gluten-Free Toast with All-Natural House Preserves,portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Chickichanga (substitution); Elevated Egg Sandwich (substitution); Farm Stand Breakfast Tacos (substitution); The Traditional Breakfast (substitution); Biscuits & Turkey Sausage Gravy with Eggs (substitution); Tri-Fecta (substitution); Barbacoa Breakfast Tacos (substitution); Healthy Turkey (substitution); Steel-Cut Oatmeal (substitution); Farmhouse Hash (substitution); Market Hash (substitution); Tri-Athlete (substitution); Bacado Omelet (substitution); Chile Chorizo Omelet (substitution); Smoked Salmon and Roasted Vegetable Frittata (substitution); Frittata Rustica (substitution); The Works Omelet (substitution); BLT Benedict (substitution); Smoked Salmon Benedict (substitution); Classic Benedict (substitution),,150,15,2,0,0,0,125,32,2,17,17,0
+Ingredients,Hardwood Smoked Bacon (as in Cinnamon Chip Pancake Breakfast),portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Kids' Half Waffle (included); Kids' Chocolate Chip Pancake (included); Kids' French Toast (included),,80,60,7,3,0,15,190,0,0,0,0,3
+Ingredients,100% Pure Maple Syrup,portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Tri-Fecta (substitution); Lemon Ricotta Pancakes (substitution); Multigrain Pancake (substitution); Floridian French Toast (substitution); Belgian Waffle (substitution); French Toast (substitution); Kids' Half Waffle (substitution); Kids' Chocolate Chip Pancake (substitution); Kids' French Toast (substitution),,190,0,0,0,0,0,0,48,0,43,43,0
+Ingredients,Sugar-Free Syrup,portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Tri-Fecta (substitution); Lemon Ricotta Pancakes (substitution); Multigrain Pancake (substitution); Floridian French Toast (substitution); Belgian Waffle (substitution); French Toast (substitution); Kids' Half Waffle (substitution); Kids' Chocolate Chip Pancake (substitution); Kids' French Toast (substitution),,20,0,0,0,0,0,150,8,0,0,0,0
+Ingredients,Scrambled Eggs (as in Cinnamon Chip Pancake Breakfast),portion as used,component,Cinnamon Chip Pancake Breakfast (substitution); Kids' Bacon & Egg (substitution),,110,80,9,3,0,255,115,0,0,0,0,8
+Ingredients,Freshly Baked Cinnamon Roll,portion as used,component,Caramel Apple Cinnamon Roll (included),,947,411,47,20,0,33,320,120,4,63,61,11
+Ingredients,Cream Cheese Icing,portion as used,component,Caramel Apple Cinnamon Roll (included),,272,141,16,8,0,8,80,32,0,32,32,0
+Ingredients,Spiced Apple Compote,portion as used,component,Caramel Apple Cinnamon Roll (included),,55,0,0,0,0,0,10,14,1,13,10,0
+Ingredients,Salted Caramel Sauce (as in Caramel Apple Cinnamon Roll),portion as used,component,Caramel Apple Cinnamon Roll (included); Strawberry Tres Leches French Toast (included),,120,17,2,1,0,6,249,25,0,23,19,1
+Ingredients,Prickly Paradise Juice,portion as used,component,Prickly Paradise (included),,149,0,0,0,0,0,10,39,0,30,11,0
+Ingredients,Lemon Wedge,portion as used,component,Prickly Paradise (included),,4,1,0,0,0,0,1,2,1,0,0,0
+Ingredients,Cage-Free Eggs (as in Chickichanga),portion as used,component,Chickichanga (included),,87,53,6,2,0,257,85,1,0,1,0,8
+Ingredients,Roasted Onions (as in Chickichanga),portion as used,component,Chickichanga (included); Chile Chorizo Omelet (included); The Works Omelet (included),,4,2,0,0,0,0,13,1,0,0,0,0
+Ingredients,Cajun Chicken,portion as used,component,Chickichanga (included); Farm Stand Breakfast Tacos (included),,49,11,1,0,0,25,272,3,0,0,0,7
+Ingredients,Chorizo (as in Chickichanga),portion as used,component,Chickichanga (included),,86,58,7,3,0,18,279,2,1,1,1,5
+Ingredients,Flour Tortilla,portion as used,component,Chickichanga (included),,130,31,4,2,0,0,250,22,1,0,0,4
+Ingredients,Vera Cruz Sauce,portion as used,component,Chickichanga (included),,42,28,3,2,0,9,192,3,0,1,0,1
+Ingredients,All-Natural Sour Cream,portion as used,component,Chickichanga (included); Bacado Omelet (included); Chile Chorizo Omelet (included); Smoked Salmon and Roasted Vegetable Frittata (included); The Works Omelet (included),,60,44,5,4,0,20,15,1,0,1,0,1
+Ingredients,Green Chilies (as in Chickichanga),portion as used,component,Chickichanga (included); Chile Chorizo Omelet (included),,9,1,0,0,0,0,113,1,0,1,0,0
+Ingredients,Avocado (as in Chickichanga),portion as used,component,Chickichanga (included); Farmhouse Hash (included); Chile Chorizo Omelet (included); Monterey Club (included); Baja Turkey Burger (included); Sweet Honey Pecan Salad (included); Cobb Salad (included); Chicken Avocado Chop Salad (included),,92,75,8,1,0,0,4,5,4,0,0,1
+Ingredients,Cheddar and Monterey Jack (as in Chickichanga),portion as used,component,Chickichanga (included); Farm Stand Breakfast Tacos (included),,167,121,14,8,0,38,258,2,0,0,0,9
+Ingredients,Lemon-Dressed Organic Mixed Greens,portion as used,component,Chickichanga (substitution); Elevated Egg Sandwich (substitution); Farm Stand Breakfast Tacos (substitution); The Traditional Breakfast (substitution); Biscuits & Turkey Sausage Gravy with Eggs (substitution); Barbacoa Breakfast Tacos (substitution); Healthy Turkey (substitution); Avocado Toast (substitution); Power Wrap (substitution); Farmhouse Hash (substitution); Market Hash (substitution); Tri-Athlete (substitution); Bacado Omelet (included); Chile Chorizo Omelet (included); Smoked Salmon and Roasted Vegetable Frittata (included); Frittata Rustica (included); The Works Omelet (included); Monterey Club (included); BLT Benedict (included); Smoked Salmon Benedict (included); BLTE (included); Classic Benedict (included); Baja Turkey Burger (included); Market Veggie (included); Roast Beef & Havarti (included); Ham and Gruyere Melt (included); Veggie Burger (included),,70,40,5,1,0,0,65,5,2,2,0,1
+Ingredients,Hardwood Smoked Bacon (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (included); BLT Benedict (included); Kids' Bacon & Egg (included),,81,65,7,3,0,14,185,0,0,0,0,3
+Ingredients,Cage-Free Eggs (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (included); Kids' Bacon & Egg (included); One Cage-Free Egg (included),,72,44,5,2,0,212,70,0,0,0,0,6
+Ingredients,Cooking Oil (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (included); Kids' Bacon & Egg (included),,25,24,3,1,0,0,28,0,0,0,0,0
+Ingredients,Fresh Smashed Avocado (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (included); Veggie Burger (included),,56,45,5,1,0,0,76,3,2,0,0,1
+Ingredients,Gruyere Cheese (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (included); Ham & Gruyere Melt (Half) (included),,70,53,6,4,0,20,105,1,0,0,0,5
+Ingredients,Lemon Dressed Arugula (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (included); BLT Benedict (included); Roast Beef & Havarti Sandwich (Half) (included),,28,24,3,0,0,0,31,1,0,0,0,0
+Ingredients,Mayonnaise (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (included); Baja Turkey Burger (included); Market Veggie (included); Monterey Club Sandwich (Half) (included),,100,106,12,2,0,10,75,0,0,0,0,0
+Ingredients,Whipped Butter (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (included); Baja Turkey Burger (included); Market Veggie (included); Ham and Gruyere Melt (included); Veggie Burger (included),,100,97,11,5,0,0,110,0,0,0,0,0
+Ingredients,Brioche Bun,portion as used,component,Elevated Egg Sandwich (included); Baja Turkey Burger (included); Veggie Burger (included),,235,35,4,2,0,0,429,41,1,6,5,8
+Ingredients,Scrambled Eggs (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (substitution); The Traditional Breakfast (substitution); Biscuits & Turkey Sausage Gravy with Eggs (substitution); Tri-Fecta (substitution); Avocado Toast (substitution); Farmhouse Hash (substitution); Market Hash (substitution),,220,160,18,6,0,515,230,1,0,1,0,15
+Ingredients,Million Dollar Bacon (as in Elevated Egg Sandwich),portion as used,component,Elevated Egg Sandwich (substitution),,110,70,7,3,0,15,190,6,0,6,6,3
+Ingredients,Cooking Oil (as in Farm Stand Breakfast Tacos),portion as used,component,Farm Stand Breakfast Tacos (included); Farmhouse Hash (included); Power Breakfast Bowl (included); Smoked Salmon and Roasted Vegetable Frittata (included); Barbacoa Chilaquiles Breakfast Bowl (included); Frittata Rustica (included); BLTE (included); One Cage-Free Egg (included),,50,49,6,3,0,0,55,0,0,0,0,0
+Ingredients,Chorizo (as in Farm Stand Breakfast Tacos),portion as used,component,Farm Stand Breakfast Tacos (included),,129,87,10,4,0,26,417,2,1,1,1,7
+Ingredients,Corn Tortillas,portion as used,component,Farm Stand Breakfast Tacos (included); Barbacoa Breakfast Tacos (included),,240,40,5,0,0,0,570,39,3,0,0,6
+Ingredients,Housemade Pico de Gallo (as in Farm Stand Breakfast Tacos),portion as used,component,Farm Stand Breakfast Tacos (included),,13,1,0,0,0,0,142,3,1,2,0,1
+Ingredients,Avocado (as in Farm Stand Breakfast Tacos),portion as used,component,Farm Stand Breakfast Tacos (included); Barbacoa Breakfast Tacos (included); Barbacoa Chilaquiles Breakfast Bowl (included),,69,56,6,1,0,0,3,4,3,0,0,1
+Ingredients,Black Beans (as in Farm Stand Breakfast Tacos),portion as used,component,Farm Stand Breakfast Tacos (included); Barbacoa Breakfast Tacos (included),,110,0,1,0,0,0,400,17,5,1,0,6
+Ingredients,Cage-Free Whole Eggs,portion as used,component,The Traditional Breakfast (included); Biscuits & Turkey Sausage Gravy with Eggs (included); Tri-Fecta (included); Farmhouse Hash (included); Market Hash (included),,190,140,15,6,0,425,200,1,0,1,0,13
+Ingredients,Hardwood Smoked Bacon (as in The Traditional Breakfast),portion as used,component,The Traditional Breakfast (included); Tri-Fecta (included),,160,130,15,5,0,30,370,0,0,0,0,6
+Ingredients,Turkey Sausage Links,portion as used,component,The Traditional Breakfast (substitution),,220,140,16,4,0,80,780,0,0,0,0,18
+Ingredients,Turkey Sausage Gravy,portion as used,component,Biscuits & Turkey Sausage Gravy with Eggs (included); Biscuits & Turkey Sausage Gravy (included),,31,15,2,0,0,11,138,1,0,0,0,3
+Ingredients,Buttermilk Biscuit,portion as used,component,"Biscuits & Turkey Sausage Gravy with Eggs (included); Biscuits & Turkey Sausage Gravy (included); Biscuit with Butter, Honey and Preserves (included)",,408,158,18,11,0,0,1199,55,2,5,4,6
+Ingredients,Poached Cage-Free Eggs,portion as used,component,Biscuits & Turkey Sausage Gravy with Eggs (substitution); Avocado Toast (substitution); Farmhouse Hash (substitution); Market Hash (substitution),,140,90,10,3,0,425,140,1,0,1,0,13
+Ingredients,Belgian Waffle (as in Tri-Fecta),portion as used,component,Tri-Fecta (included),,440,170,20,9,0,35,990,57,2,16,15,2
+Ingredients,Multigrain Pancake (as in Tri-Fecta),portion as used,component,Tri-Fecta (substitution),,520,260,29,12,0,130,850,53,2,16,13,10
+Ingredients,Blueberry Pancake,portion as used,component,Tri-Fecta (substitution); Multigrain Pancake (substitution),,580,260,30,12,0,130,870,67,3,28,19,10
+Ingredients,Chocolate Chip Pancake,portion as used,component,Tri-Fecta (substitution); Multigrain Pancake (substitution),,640,320,36,16,0,130,850,66,3,28,24,11
+Ingredients,Carrot Cake Pecan Pancake,portion as used,component,Tri-Fecta (substitution); Multigrain Pancake (substitution),,630,260,30,12,0,130,860,80,3,39,14,11
+Ingredients,Banana Granola Almond Crunch Pancake,portion as used,component,Tri-Fecta (substitution); Multigrain Pancake (substitution),,670,310,35,13,0,130,870,74,4,26,18,13
+Ingredients,Pumpkin Pancake w/ Butter,portion as used,component,Tri-Fecta (substitution); Multigrain Pancake (substitution),,478,236,27,11,0,114,748,49,2,15,11,9
+Ingredients,Multigrain Pancake (as in Lemon Ricotta Pancakes),portion as used,component,Lemon Ricotta Pancakes (included),,883,371,42,18,0,262,1562,105,3,32,26,20
+Ingredients,Lemon Curd,portion as used,component,Lemon Ricotta Pancakes (included),,175,90,10,6,0,72,40,19,0,17,16,2
+Ingredients,Strawberries (as in Lemon Ricotta Pancakes),portion as used,component,Lemon Ricotta Pancakes (included),,27,2,0,0,0,0,1,6,2,4,0,1
+Ingredients,Ricotta Cream,portion as used,component,Lemon Ricotta Pancakes (included),,11,7,1,1,0,3,16,0,0,0,0,1
+Ingredients,French Toast Custard (as in Floridian French Toast),portion as used,component,Floridian French Toast (included); French Toast (included),,175,93,11,5,0,316,129,8,0,8,6,10
+Ingredients,Banana (as in Floridian French Toast),portion as used,component,Floridian French Toast (included),,105,3,0,0,0,0,1,27,3,14,0,1
+Ingredients,Strawberries (as in Floridian French Toast),portion as used,component,Floridian French Toast (included),,12,1,0,0,0,0,0,3,1,2,0,0
+Ingredients,Mixed Berry Compote (as in Floridian French Toast),portion as used,component,Floridian French Toast (included); Belgian Waffle (included); French Toast (included); A.M. Superfoods Bowl (included); Pitcher of Blackberry Bramble Sangria (included),,39,1,0,0,0,0,15,9,1,8,7,0
+Ingredients,Kiwi,portion as used,component,Floridian French Toast (included),,42,3,0,0,0,0,2,10,2,6,0,1
+Ingredients,Challah Bread (as in Floridian French Toast),portion as used,component,Floridian French Toast (included); French Toast (included); Strawberry Tres Leches French Toast (included); Ham and Gruyere Melt (included),,296,72,8,2,0,76,426,46,2,8,8,9
+Ingredients,Belgian Waffle (as in Belgian Waffle),portion as used,component,Belgian Waffle (included),,315,99,11,7,0,33,906,48,1,8,8,2
+Ingredients,Housemade Pico de Gallo (as in Barbacoa Breakfast Tacos),portion as used,component,Barbacoa Breakfast Tacos (included),,11,1,0,0,0,0,122,2,1,1,0,1
+Ingredients,Lime Crema (as in Barbacoa Breakfast Tacos),portion as used,component,Barbacoa Breakfast Tacos (included),,79,57,7,5,0,26,123,2,0,1,0,1
+Ingredients,Scallions (as in Barbacoa Breakfast Tacos),portion as used,component,Barbacoa Breakfast Tacos (included),,3,0,0,0,0,0,1,1,0,0,0,0
+Ingredients,Beef Barbacoa,portion as used,component,Barbacoa Breakfast Tacos (included); Barbacoa Chilaquiles Breakfast Bowl (included),,198,124,14,6,1,58,432,4,1,1,1,15
+Ingredients,Cotija Cheese (as in Barbacoa Breakfast Tacos),portion as used,component,Barbacoa Breakfast Tacos (included),,14,11,1,1,0,4,62,0,0,0,0,1
+Ingredients,Roasted Onions (as in Healthy Turkey),portion as used,component,Healthy Turkey (included),,5,2,0,0,0,0,16,1,0,0,0,0
+Ingredients,Spinach (as in Healthy Turkey),portion as used,component,Healthy Turkey (included); Power Wrap (included); Market Hash (included),,3,1,0,0,0,0,11,1,0,0,0,0
+Ingredients,Feta Cheese (as in Healthy Turkey),portion as used,component,Healthy Turkey (included),,70,53,6,4,0,20,320,1,0,0,0,4
+Ingredients,Turkey Breast (as in Healthy Turkey),portion as used,component,Healthy Turkey (included),,76,7,1,0,0,30,699,3,0,0,0,15
+Ingredients,Egg Whites (as in Healthy Turkey),portion as used,component,Healthy Turkey (included); Power Wrap (included); Tri-Athlete (included),,88,3,0,0,0,0,303,1,0,1,0,20
+Ingredients,Cooking Spray,portion as used,component,Healthy Turkey (included); Power Wrap (included); Tri-Athlete (included),,12,11,1,0,0,0,1,0,0,0,0,0
+Ingredients,Tomatoes (as in Healthy Turkey),portion as used,component,Healthy Turkey (included),,2,0,0,0,0,0,1,0,0,0,0,0
+Ingredients,Whole Grain Artisan Toast with All-Natural House Preserves,portion as used,component,Healthy Turkey (included); Steel-Cut Oatmeal (substitution); Tri-Athlete (included),,210,25,3,0,0,0,240,38,4,20,19,8
+Ingredients,Tomato Slices,portion as used,component,Healthy Turkey (included),,10,0,0,0,0,0,0,2,0,2,0,1
+Ingredients,Whole Egg Omelet,portion as used,component,Healthy Turkey (substitution); Power Wrap (substitution); Tri-Athlete (substitution),,360,260,29,11,0,770,370,2,0,1,0,23
+Ingredients,Strawberries (as in A.M. Superfoods Bowl),portion as used,component,A.M. Superfoods Bowl (included); Kale & Berry Salad (included),,8,1,0,0,0,0,0,2,1,1,0,0
+Ingredients,Blueberries (as in A.M. Superfoods Bowl),portion as used,component,A.M. Superfoods Bowl (included); Kale & Berry Salad (included),,21,1,0,0,0,0,0,5,1,4,0,0
+Ingredients,Coconut Milk Chia Seed Pudding,portion as used,component,A.M. Superfoods Bowl (included),,313,218,25,18,0,0,147,21,5,15,15,4
+Ingredients,Banana (as in A.M. Superfoods Bowl),portion as used,component,A.M. Superfoods Bowl (included); Steel-Cut Oatmeal (included); Kids' Steel-Cut Oatmeal (included); Kids' Granola Bowl (included),,53,2,0,0,0,0,1,14,2,7,0,1
+Ingredients,Housemade Granola (as in A.M. Superfoods Bowl),portion as used,component,A.M. Superfoods Bowl (included),,120,50,6,1,0,0,15,15,2,6,5,3
+Ingredients,Whole Grain Artisan Toast with Almond Butter & Maldon Sea Salt,portion as used,component,A.M. Superfoods Bowl (included),,350,190,21,3,0,0,910,29,7,6,4,14
+Ingredients,Biscoff Cookie Crumbles,portion as used,component,Strawberry Tres Leches French Toast (included),,35,11,1,1,0,0,24,5,0,3,3,0
+Ingredients,French Toast,portion as used,component,Strawberry Tres Leches French Toast (included),,175,93,11,5,0,316,129,8,0,8,6,10
+Ingredients,Glazed Strawberries,portion as used,component,Strawberry Tres Leches French Toast (included),,85,2,0,0,0,0,1,21,2,19,15,1
+Ingredients,Whipped Topping,portion as used,component,Strawberry Tres Leches French Toast (included),,40,27,3,3,0,1,5,3,0,2,2,0
+Ingredients,Sea Salt,portion as used,component,Avocado Toast (included),,0,0,0,0,0,0,560,0,0,0,0,0
+Ingredients,Lemon (as in Avocado Toast),portion as used,component,Avocado Toast (included); Purple Haze (included),,4,1,0,0,0,0,1,2,1,0,0,0
+Ingredients,Fresh Smashed Avocado (as in Avocado Toast),portion as used,component,Avocado Toast (included),,211,169,19,3,0,0,285,12,9,1,0,3
+Ingredients,Whole Grain Artisan Bread (as in Avocado Toast),portion as used,component,Avocado Toast (included); Market Veggie Sandwich (Half) (included),,150,27,3,0,0,0,240,23,4,5,4,8
+Ingredients,Extra Virgin Olive Oil (as in Avocado Toast),portion as used,component,Avocado Toast (included),,20,20,2,0,0,0,0,0,0,0,0,0
+Ingredients,Cage-Free Basted Eggs,portion as used,component,Avocado Toast (included),,190,140,15,6,0,425,200,1,0,1,0,13
+Ingredients,Million Dollar Bacon (as in Avocado Toast),portion as used,component,Avocado Toast (add-on),,120,70,7,3,0,15,190,11,0,10,10,3
+Ingredients,Smoked Salmon,portion as used,component,Avocado Toast (add-on),,80,10,1,0,0,15,660,4,2,1,0,13
+Ingredients,Vanilla Greek Yogurt (as in Sunrise Granola Bowl),portion as used,component,Sunrise Granola Bowl (included),,152,0,0,0,0,11,69,18,0,18,9,16
+Ingredients,Housemade Granola (as in Sunrise Granola Bowl),portion as used,component,Sunrise Granola Bowl (included); Kids' Granola Bowl (included),,240,97,11,2,0,0,30,30,4,12,10,6
+Ingredients,Seasonal Fruit (as in Sunrise Granola Bowl),portion as used,component,Sunrise Granola Bowl (included),,81,3,0,0,0,0,2,21,2,16,0,1
+Ingredients,Freshly Baked Blueberry Muffin,portion as used,component,Sunrise Granola Bowl (included); Steel-Cut Oatmeal (included),,460,210,24,4,0,80,360,54,0,32,30,6
+Ingredients,Steel-Cut Oatmeal (as in Steel-Cut Oatmeal),portion as used,component,Steel-Cut Oatmeal (included),,300,53,6,1,0,0,5,54,8,2,0,10
+Ingredients,Pecans (as in Steel-Cut Oatmeal),portion as used,component,Steel-Cut Oatmeal (included),,48,44,5,0,0,0,0,1,1,0,0,1
+Ingredients,Strawberries (as in Steel-Cut Oatmeal),portion as used,component,Steel-Cut Oatmeal (included),,13,1,0,0,0,0,0,3,1,2,0,0
+Ingredients,Brown Sugar,portion as used,component,Steel-Cut Oatmeal (included),,100,0,0,0,0,0,10,27,0,27,27,0
+Ingredients,Reduced-fat Milk,portion as used,component,Steel-Cut Oatmeal (included),,25,10,1,1,0,4,20,2,0,2,0,2
+Ingredients,Lemon (as in Pesto Chicken Power Bowl),portion as used,component,Pesto Chicken Power Bowl (included),,7,1,0,0,0,0,1,4,2,0,0,0
+Ingredients,Chicken Stock (as in Pesto Chicken Power Bowl),portion as used,component,Pesto Chicken Power Bowl (included),,7,3,0,0,0,1,51,1,0,0,0,0
+Ingredients,Feta Cheese (as in Pesto Chicken Power Bowl),portion as used,component,Pesto Chicken Power Bowl (included),,18,13,2,1,0,5,81,0,0,0,0,1
+Ingredients,Roasted Tomatoes (as in Pesto Chicken Power Bowl),portion as used,component,Pesto Chicken Power Bowl (included),,19,13,1,0,0,0,53,1,0,0,0,0
+Ingredients,All-Natural Chicken Breast (as in Pesto Chicken Power Bowl),portion as used,component,Pesto Chicken Power Bowl (included),,150,33,4,1,0,75,615,9,1,0,0,21
+Ingredients,Lemon White Balsamic Vinaigrette,portion as used,component,Pesto Chicken Power Bowl (included); Power Breakfast Bowl (included); Kale & Berry Salad (Half Salad with Dressing) (included),,160,150,17,3,0,0,180,2,0,1,0,0
+Ingredients,Shredded Carrots (as in Pesto Chicken Power Bowl),portion as used,component,Pesto Chicken Power Bowl (included); Sweet Honey Pecan Salad (included); Kale & Berry Salad (included),,6,0,0,0,0,0,10,1,0,1,0,0
+Ingredients,Basil Pesto Sauce,portion as used,component,Pesto Chicken Power Bowl (included),,104,93,11,2,0,7,183,2,0,1,0,1
+Ingredients,Kale (as in Pesto Chicken Power Bowl),portion as used,component,Pesto Chicken Power Bowl (included); Power Breakfast Bowl (included),,17,2,0,0,0,0,14,3,1,0,0,1
+Ingredients,Quinoa,portion as used,component,Pesto Chicken Power Bowl (included); Power Breakfast Bowl (included),,167,24,3,0,0,0,160,29,3,0,0,6
+Ingredients,Mozzarella Cheese (as in Power Wrap),portion as used,component,Power Wrap (included); Market Hash (included); Market Veggie (included),,45,31,4,2,0,13,85,0,0,0,0,3
+Ingredients,Tomato Basil Tortilla,portion as used,component,Power Wrap (included),,220,40,5,0,0,0,180,36,2,0,0,7
+Ingredients,Turkey Breast (as in Power Wrap),portion as used,component,Power Wrap (included); Cobb Salad (included),,25,2,0,0,0,10,233,1,0,0,0,5
+Ingredients,Roasted Onions (as in Farmhouse Hash),portion as used,component,Farmhouse Hash (included); Market Hash (included); Smoked Salmon and Roasted Vegetable Frittata (included); Market Veggie (included); Market Veggie Sandwich (Half) (included),,17,6,1,0,0,0,54,3,1,1,0,0
+Ingredients,Roasted Tomatoes (as in Farmhouse Hash),portion as used,component,Farmhouse Hash (included); Power Breakfast Bowl (included); Frittata Rustica (included); Roast Beef & Havarti Sandwich (Half) (included),,38,25,3,0,0,0,107,3,1,1,0,1
+Ingredients,Hardwood Smoked Bacon (as in Farmhouse Hash),portion as used,component,Farmhouse Hash (included); Cobb Salad (included),,104,83,9,3,0,18,238,0,0,0,0,4
+Ingredients,Cheddar and Monterey Jack (as in Farmhouse Hash),portion as used,component,Farmhouse Hash (included); Bacado Omelet (included); Chile Chorizo Omelet (included); The Works Omelet (included); Sweet Honey Pecan Salad (included),,112,81,9,5,0,25,172,1,0,0,0,6
+Ingredients,Herbed Goat Cheese (as in Market Hash),portion as used,component,Market Hash (included); Kale & Berry Salad (included),,65,41,5,3,0,23,70,1,0,0,0,4
+Ingredients,Cooking Oil (as in Market Hash),portion as used,component,Market Hash (included),,150,146,17,8,0,0,165,0,0,0,0,0
+Ingredients,Roasted Red Bell Peppers,portion as used,component,Market Hash (included),,40,30,3,0,0,0,553,1,0,1,0,0
+Ingredients,Parmesan Cheese (as in Power Breakfast Bowl),portion as used,component,Power Breakfast Bowl (included),,28,18,2,1,0,6,71,0,0,0,0,2
+Ingredients,Extra Virgin Olive Oil (as in Power Breakfast Bowl),portion as used,component,Power Breakfast Bowl (included),,40,40,5,1,0,0,0,0,0,0,0,0
+Ingredients,Fresh Herbs (as in Power Breakfast Bowl),portion as used,component,Power Breakfast Bowl (included); Million Dollar Potatoes (included),,2,0,0,0,0,0,2,0,0,0,0,0
+Ingredients,Chicken Stock (as in Power Breakfast Bowl),portion as used,component,Power Breakfast Bowl (included),,5,2,0,0,0,1,34,1,0,0,0,0
+Ingredients,Italian Sausage,portion as used,component,Power Breakfast Bowl (included),,192,143,16,5,0,41,527,2,0,1,1,9
+Ingredients,Tomatoes (as in Tri-Athlete),portion as used,component,Tri-Athlete (included); The Works Omelet (included); Chicken Avocado Chop Salad (included); Cobb Salad (Half Salad with Dressing) (included); Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,5,1,0,0,0,0,1,1,0,1,0,0
+Ingredients,Roasted Crimini Mushrooms (as in Tri-Athlete),portion as used,component,Tri-Athlete (included); Frittata Rustica (included); Market Veggie (included),,35,22,3,0,0,0,106,2,0,1,0,1
+Ingredients,Roasted Onions (as in Tri-Athlete),portion as used,component,Tri-Athlete (included); Frittata Rustica (included); Roast Beef & Havarti Sandwich (Half) (included),,9,3,0,0,0,0,27,1,0,1,0,0
+Ingredients,Green Chilies (as in Tri-Athlete),portion as used,component,Tri-Athlete (included),,7,1,0,0,0,0,85,1,0,1,0,0
+Ingredients,Cage-Free Eggs (as in Bacado Omelet),portion as used,component,Bacado Omelet (included); Chile Chorizo Omelet (included); Smoked Salmon and Roasted Vegetable Frittata (included); Frittata Rustica (included); The Works Omelet (included),,261,160,18,6,0,771,255,1,0,1,0,23
+Ingredients,Hardwood Smoked Bacon (as in Bacado Omelet),portion as used,component,Bacado Omelet (included),,104,84,9,3,0,18,238,0,0,0,0,4
+Ingredients,Avocado (as in Bacado Omelet),portion as used,component,Bacado Omelet (included),,92,74,8,1,0,0,4,5,4,0,0,1
+Ingredients,Egg Whites (as in Bacado Omelet),portion as used,component,Bacado Omelet (substitution); Chile Chorizo Omelet (substitution); Smoked Salmon and Roasted Vegetable Frittata (substitution); Frittata Rustica (substitution); The Works Omelet (substitution),,100,15,2,0,0,0,300,1,0,1,0,20
+Ingredients,Chorizo (as in Chile Chorizo Omelet),portion as used,component,Chile Chorizo Omelet (included),,86,58,7,3,0,17,278,2,1,1,1,5
+Ingredients,Roasted Tomatoes (as in Smoked Salmon and Roasted Vegetable Frittata),portion as used,component,Smoked Salmon and Roasted Vegetable Frittata (included),,38,25,3,0,0,0,106,3,1,1,0,1
+Ingredients,Wild Alaska Smoked Sockeye (as in Smoked Salmon and Roasted Vegetable Frittata),portion as used,component,Smoked Salmon and Roasted Vegetable Frittata (included),,35,4,1,0,0,8,325,1,1,0,0,6
+Ingredients,Parmesan Cheese (as in Smoked Salmon and Roasted Vegetable Frittata),portion as used,component,Smoked Salmon and Roasted Vegetable Frittata (included); Frittata Rustica (included),,56,36,4,3,0,13,142,0,0,0,0,5
+Ingredients,Artisan Ciabatta Toast with Whipped Butter,portion as used,component,Smoked Salmon and Roasted Vegetable Frittata (included); Frittata Rustica (included); Sweet Honey Pecan Salad (included); Kale & Berry Salad (included); Cobb Salad (included); Chicken Avocado Chop Salad (included),,120,30,4,1,0,0,350,18,0,0,0,3
+Ingredients,Black Beans (as in Barbacoa Chilaquiles Breakfast Bowl),portion as used,component,Barbacoa Chilaquiles Breakfast Bowl (included),,111,4,1,0,0,0,360,16,5,1,0,6
+Ingredients,Cheddar and Monterey Jack (as in Barbacoa Chilaquiles Breakfast Bowl),portion as used,component,Barbacoa Chilaquiles Breakfast Bowl (included),,165,119,14,8,0,38,255,2,0,0,0,9
+Ingredients,Cotija Cheese (as in Barbacoa Chilaquiles Breakfast Bowl),portion as used,component,Barbacoa Chilaquiles Breakfast Bowl (included),,28,22,3,2,0,7,125,1,0,0,0,2
+Ingredients,Lime (as in Barbacoa Chilaquiles Breakfast Bowl),portion as used,component,Barbacoa Chilaquiles Breakfast Bowl (included); Pomegranate Sunrise (included),,3,0,0,0,0,0,0,1,0,0,0,0
+Ingredients,Scallions (as in Barbacoa Chilaquiles Breakfast Bowl),portion as used,component,Barbacoa Chilaquiles Breakfast Bowl (included),,2,0,0,0,0,0,1,0,0,0,0,0
+Ingredients,Housemade Pico de Gallo (as in Barbacoa Chilaquiles Breakfast Bowl),portion as used,component,Barbacoa Chilaquiles Breakfast Bowl (included),,4,0,0,0,0,0,41,1,0,1,0,0
+Ingredients,Ranchero Sauce,portion as used,component,Barbacoa Chilaquiles Breakfast Bowl (included),,74,8,1,0,0,0,1031,15,2,8,1,3
+Ingredients,Tortilla Chips,portion as used,component,Barbacoa Chilaquiles Breakfast Bowl (included),,350,155,18,3,0,0,188,45,5,0,0,5
+Ingredients,Kale (as in Frittata Rustica),portion as used,component,Frittata Rustica (included); Kale & Berry Salad (Half Salad with Dressing) (included),,34,4,1,0,0,0,29,7,1,0,0,2
+Ingredients,Mozzarella Cheese (as in Frittata Rustica),portion as used,component,Frittata Rustica (included),,90,62,7,5,0,25,170,0,0,0,0,6
+Ingredients,Hardwood Smoked Bacon (as in The Works Omelet),portion as used,component,The Works Omelet (included); Sweet Honey Pecan Salad (included); Cobb Salad (Half Salad with Dressing) (included),,52,42,5,2,0,9,119,0,0,0,0,2
+Ingredients,Smoked Ham (as in The Works Omelet),portion as used,component,The Works Omelet (included),,20,7,1,0,0,10,133,0,0,0,0,3
+Ingredients,Sausage,portion as used,component,The Works Omelet (included),,86,68,8,3,0,20,183,0,0,0,0,4
+Ingredients,Cinnamon Sugar,portion as used,component,Holey Donuts (included),,46,0,0,0,0,0,0,12,0,12,12,0
+Ingredients,Chocolate Sauce (as in Holey Donuts),portion as used,component,Holey Donuts (included),,142,5,1,0,0,0,1,38,3,35,35,1
+Ingredients,Mixed Berry Compote (as in Holey Donuts),portion as used,component,Holey Donuts (included),,58,1,0,0,0,0,22,14,1,12,10,0
+Ingredients,Donut Holes,portion as used,component,Holey Donuts (included),,650,345,39,18,0,26,988,68,3,23,23,8
+Ingredients,Turkey Breast (as in Monterey Club),portion as used,component,Monterey Club (included),,114,10,1,0,0,46,1048,5,0,0,0,23
+Ingredients,Tomatoes (as in Monterey Club),portion as used,component,Monterey Club (included); BLT Benedict (included); Smoked Salmon Benedict (included); BLTE (included); Classic Benedict (included); Ham and Gruyere Melt (included),,7,1,0,0,0,0,2,2,1,1,0,0
+Ingredients,Organic Mixed Greens (as in Monterey Club),portion as used,component,Monterey Club (included); BLTE (included); Baja Turkey Burger (included); Veggie Burger (included); Kale & Berry Salad (Half Salad with Dressing) (included); Cobb Salad (Half Salad with Dressing) (included); Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,20,0,0,0,0,0,15,4,2,2,0,1
+Ingredients,Sourdough (as in Monterey Club),portion as used,component,Monterey Club (included); Kids' Grilled Cheese (included),,282,34,4,1,0,0,598,52,2,1,1,9
+Ingredients,Mayonnaise (as in Monterey Club),portion as used,component,Monterey Club (included); BLTE (included),,200,212,24,4,0,20,150,0,0,0,0,0
+Ingredients,Hardwood Smoked Bacon (as in Monterey Club),portion as used,component,Monterey Club (included); BLTE (included),,122,98,11,4,0,21,279,0,0,0,0,5
+Ingredients,Monterey Jack Cheese (as in Monterey Club),portion as used,component,Monterey Club (included); BLTE (included),,160,106,12,7,0,40,260,0,0,0,0,10
+Ingredients,Bowl of Tomato Basil Soup,portion as used,component,Monterey Club (substitution); BLTE (substitution); Baja Turkey Burger (substitution); Market Veggie (substitution); Roast Beef & Havarti (substitution); Ham and Gruyere Melt (substitution); Veggie Burger (substitution),,180,110,12,5,0,20,840,15,3,9,1,3
+Ingredients,Hollandaise,portion as used,component,BLT Benedict (included); Smoked Salmon Benedict (included); Classic Benedict (included),,74,55,6,4,0,17,283,4,0,1,0,1
+Ingredients,Toasted Ciabatta,portion as used,component,BLT Benedict (included); Smoked Salmon Benedict (included); Classic Benedict (included),,150,22,3,0,0,0,320,27,1,1,0,5
+Ingredients,Whipped Butter (as in BLT Benedict),portion as used,component,BLT Benedict (included); Smoked Salmon Benedict (included); Classic Benedict (included),,39,35,4,1,0,0,33,0,0,0,0,0
+Ingredients,Wild Alaska Smoked Sockeye (as in Smoked Salmon Benedict),portion as used,component,Smoked Salmon Benedict (included),,70,9,1,0,0,15,650,2,1,0,0,12
+Ingredients,Onions (as in Smoked Salmon Benedict),portion as used,component,Smoked Salmon Benedict (included),,11,0,0,0,0,0,1,3,1,1,0,0
+Ingredients,Whole Grain Artisan Bread (as in BLTE),portion as used,component,BLTE (included); Market Veggie (included),,300,53,6,0,0,0,480,46,8,10,8,16
+Ingredients,Smoked Ham (as in Classic Benedict),portion as used,component,Classic Benedict (included); Ham and Gruyere Melt (included),,180,60,7,2,0,90,1193,3,0,3,3,23
+Ingredients,Turkey Patty,portion as used,component,Baja Turkey Burger (included),,220,106,12,4,0,75,400,3,0,0,0,31
+Ingredients,Horseradish Havarti Cheese (as in Baja Turkey Burger),portion as used,component,Baja Turkey Burger (included); Roast Beef & Havarti Sandwich (Half) (included),,80,62,7,4,0,20,110,0,0,0,0,4
+Ingredients,Basil Pesto,portion as used,component,Market Veggie (included); Market Veggie Sandwich (Half) (included),,50,46,5,1,0,1,93,0,0,0,0,1
+Ingredients,Spinach (as in Market Veggie),portion as used,component,Market Veggie (included); Market Veggie Sandwich (Half) (included),,7,1,0,0,0,0,22,1,1,0,0,1
+Ingredients,Roasted Onions (as in Roast Beef & Havarti),portion as used,component,Roast Beef & Havarti (included),,20,7,1,0,0,0,64,3,1,1,0,0
+Ingredients,Roasted Tomatoes (as in Roast Beef & Havarti),portion as used,component,Roast Beef & Havarti (included),,76,50,6,0,0,0,213,6,1,1,0,1
+Ingredients,Lemon Dressed Arugula (as in Roast Beef & Havarti),portion as used,component,Roast Beef & Havarti (included),,56,48,5,1,0,0,62,2,0,1,0,1
+Ingredients,Parmesan Crusted Sourdough Bread (as in Roast Beef & Havarti),portion as used,component,Roast Beef & Havarti (included),,551,276,31,14,0,13,973,52,2,1,1,14
+Ingredients,Horseradish Sauce (as in Roast Beef & Havarti),portion as used,component,Roast Beef & Havarti (included),,90,71,8,1,0,10,220,5,0,4,4,0
+Ingredients,Roast Beef (as in Roast Beef & Havarti),portion as used,component,Roast Beef & Havarti (included),,150,40,5,2,0,60,1020,3,0,1,1,23
+Ingredients,Horseradish Havarti Cheese (as in Roast Beef & Havarti),portion as used,component,Roast Beef & Havarti (included),,160,124,14,8,0,40,220,0,0,0,0,8
+Ingredients,Gruyere Cheese (as in Ham and Gruyere Melt),portion as used,component,Ham and Gruyere Melt (included),,140,106,12,7,0,40,210,1,0,0,0,10
+Ingredients,Dijonnaise (as in Ham and Gruyere Melt),portion as used,component,Ham and Gruyere Melt (included); Veggie Burger (included),,119,117,13,2,0,10,412,1,1,0,0,1
+Ingredients,Onions (as in Veggie Burger),portion as used,component,Veggie Burger (included),,6,0,0,0,0,0,1,1,0,1,0,0
+Ingredients,Veggie Burger,portion as used,component,Veggie Burger (included),,210,40,5,1,0,0,420,28,4,1,0,15
+Ingredients,Tomatoes (as in Veggie Burger),portion as used,component,Veggie Burger (included); Monterey Club Sandwich (Half) (included); Ham & Gruyere Melt (Half) (included),,4,0,0,0,0,0,1,1,0,1,0,0
+Ingredients,Organic Mixed Greens (as in Sweet Honey Pecan Salad),portion as used,component,Sweet Honey Pecan Salad (included); Kale & Berry Salad (included); Cobb Salad (included),,41,0,0,0,0,0,30,8,4,4,0,2
+Ingredients,Pecans (as in Sweet Honey Pecan Salad),portion as used,component,Sweet Honey Pecan Salad (included); Kale & Berry Salad (included),,188,173,20,2,0,0,0,4,3,1,0,3
+Ingredients,Romaine Lettuce (as in Sweet Honey Pecan Salad),portion as used,component,Sweet Honey Pecan Salad (included); Cobb Salad (included),,16,3,0,0,0,0,8,3,2,1,0,1
+Ingredients,All-Natural Chicken Breast (as in Sweet Honey Pecan Salad),portion as used,component,Sweet Honey Pecan Salad (included); Kale & Berry Salad (included); Chicken Avocado Chop Salad (included),,100,22,3,1,0,50,410,6,1,0,0,14
+Ingredients,Tomatoes (as in Sweet Honey Pecan Salad),portion as used,component,Sweet Honey Pecan Salad (included); Cobb Salad (included),,10,1,0,0,0,0,3,2,1,2,0,1
+Ingredients,Honey Dijon Dressing (as in Sweet Honey Pecan Salad),portion as used,component,Sweet Honey Pecan Salad (included),,240,50,6,0,0,0,410,42,0,39,39,0
+Ingredients,Kale (as in Kale & Berry Salad),portion as used,component,Kale & Berry Salad (included),,67,8,1,0,0,0,58,13,3,0,0,4
+Ingredients,Hard Boiled Cage-Free Eggs (as in Cobb Salad),portion as used,component,Cobb Salad (included),,78,47,5,2,0,212,62,1,0,1,0,6
+Ingredients,Cheddar and Monterey Jack (as in Cobb Salad),portion as used,component,Cobb Salad (included),,111,81,9,5,0,25,172,1,0,0,0,6
+Ingredients,Buttermilk Ranch Dressing,portion as used,component,Cobb Salad (included),,220,190,22,4,0,20,380,4,0,2,0,2
+Ingredients,Crunchy Corn,portion as used,component,Chicken Avocado Chop Salad (included),,90,27,3,0,0,0,143,15,2,0,0,2
+Ingredients,Black Beans (as in Chicken Avocado Chop Salad),portion as used,component,Chicken Avocado Chop Salad (included),,26,1,0,0,0,0,85,4,1,0,0,1
+Ingredients,Feta Cheese (as in Chicken Avocado Chop Salad),portion as used,component,Chicken Avocado Chop Salad (included),,71,54,6,4,0,20,324,1,0,0,0,4
+Ingredients,Arugula,portion as used,component,Chicken Avocado Chop Salad (included),,10,2,0,0,0,0,11,2,1,1,0,1
+Ingredients,Citrus Chipotle Dressing,portion as used,component,Chicken Avocado Chop Salad (included),,240,180,20,3,0,0,20,14,0,6,6,0
+Ingredients,Horseradish Sauce (as in Roast Beef & Havarti Sandwich (Half)),portion as used,component,Roast Beef & Havarti Sandwich (Half) (included),,45,35,4,1,0,5,110,3,0,2,2,0
+Ingredients,Roast Beef (as in Roast Beef & Havarti Sandwich (Half)),portion as used,component,Roast Beef & Havarti Sandwich (Half) (included),,75,20,2,1,0,30,510,2,0,1,1,11
+Ingredients,Parmesan Crusted Sourdough Bread (as in Roast Beef & Havarti Sandwich (Half)),portion as used,component,Roast Beef & Havarti Sandwich (Half) (included),,275,138,16,7,0,6,487,26,1,1,1,7
+Ingredients,Whipped Butter (as in Market Veggie Sandwich (Half)),portion as used,component,Market Veggie Sandwich (Half) (included); Ham & Gruyere Melt (Half) (included),,50,49,6,3,0,0,55,0,0,0,0,0
+Ingredients,Mayonnaise (as in Market Veggie Sandwich (Half)),portion as used,component,Market Veggie Sandwich (Half) (included),,50,53,6,1,0,5,38,0,0,0,0,0
+Ingredients,Mozzarella Cheese (as in Market Veggie Sandwich (Half)),portion as used,component,Market Veggie Sandwich (Half) (included),,23,16,2,1,0,6,43,0,0,0,0,2
+Ingredients,Organic Mixed Greens (as in Monterey Club Sandwich (Half)),portion as used,component,Monterey Club Sandwich (Half) (included),,10,0,0,0,0,0,8,2,1,1,0,1
+Ingredients,Turkey Breast (as in Monterey Club Sandwich (Half)),portion as used,component,Monterey Club Sandwich (Half) (included),,57,5,1,0,0,23,524,2,0,0,0,11
+Ingredients,Sourdough (as in Monterey Club Sandwich (Half)),portion as used,component,Monterey Club Sandwich (Half) (included); Kids' Bacon & Egg (included); Kids' Granola Bowl (included),,141,17,2,0,0,0,299,26,1,1,1,5
+Ingredients,Avocado (as in Monterey Club Sandwich (Half)),portion as used,component,Monterey Club Sandwich (Half) (included),,46,37,4,1,0,0,2,2,2,0,0,1
+Ingredients,Hardwood Smoked Bacon (as in Monterey Club Sandwich (Half)),portion as used,component,Monterey Club Sandwich (Half) (included),,61,49,6,2,0,11,139,0,0,0,0,2
+Ingredients,Monterey Jack Cheese (as in Monterey Club Sandwich (Half)),portion as used,component,Monterey Club Sandwich (Half) (included),,80,53,6,4,0,20,130,0,0,0,0,5
+Ingredients,Challah Bread (as in Ham & Gruyere Melt (Half)),portion as used,component,Ham & Gruyere Melt (Half) (included); Kids' French Toast (included),,148,36,4,1,0,38,213,23,1,4,4,5
+Ingredients,Smoked Ham (as in Ham & Gruyere Melt (Half)),portion as used,component,Ham & Gruyere Melt (Half) (included),,90,30,3,1,0,45,596,2,0,2,2,11
+Ingredients,Dijonnaise (as in Ham & Gruyere Melt (Half)),portion as used,component,Ham & Gruyere Melt (Half) (included),,59,58,7,1,0,5,206,1,0,0,0,1
+Ingredients,All-Natural Chicken Breast (as in Kale & Berry Salad (Half Salad with Dressing)),portion as used,component,Kale & Berry Salad (Half Salad with Dressing) (included); Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,50,11,1,0,0,25,205,3,0,0,0,7
+Ingredients,Shredded Carrots (as in Kale & Berry Salad (Half Salad with Dressing)),portion as used,component,Kale & Berry Salad (Half Salad with Dressing) (included); Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,3,0,0,0,0,0,5,1,0,0,0,0
+Ingredients,Strawberries (as in Kale & Berry Salad (Half Salad with Dressing)),portion as used,component,Kale & Berry Salad (Half Salad with Dressing) (included); Kids' Steel-Cut Oatmeal (included); Kids' Granola Bowl (included),,4,0,0,0,0,0,0,1,0,1,0,0
+Ingredients,Pecans (as in Kale & Berry Salad (Half Salad with Dressing)),portion as used,component,Kale & Berry Salad (Half Salad with Dressing) (included); Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,94,87,10,1,0,0,0,2,1,1,0,1
+Ingredients,Herbed Goat Cheese (as in Kale & Berry Salad (Half Salad with Dressing)),portion as used,component,Kale & Berry Salad (Half Salad with Dressing) (included),,33,20,2,2,0,12,35,1,0,0,0,2
+Ingredients,Blueberries (as in Kale & Berry Salad (Half Salad with Dressing)),portion as used,component,Kale & Berry Salad (Half Salad with Dressing) (included),,11,1,0,0,0,0,0,3,0,2,0,0
+Ingredients,Belgian Waffle (as in Kids' Half Waffle),portion as used,component,Kids' Half Waffle (included),,169,53,6,4,0,18,485,26,1,4,4,1
+Ingredients,Seasonal Fruit (as in Kids' Half Waffle),portion as used,component,Kids' Half Waffle (included); Kids' French Toast (included),,40,1,0,0,0,0,1,10,1,8,0,1
+Ingredients,Pork Sausage Link,portion as used,component,Kids' Half Waffle (substitution); Kids' Chocolate Chip Pancake (substitution); Kids' Bacon & Egg (substitution); Kids' French Toast (substitution),,230,200,23,8,0,40,340,0,0,0,0,6
+Ingredients,Turkey Sausage,portion as used,component,Kids' Half Waffle (substitution); Kids' Chocolate Chip Pancake (substitution); Kids' Bacon & Egg (substitution); Kids' French Toast (substitution),,110,70,8,2,0,40,390,0,0,0,0,9
+Ingredients,Hard Boiled Cage-Free Eggs (as in Cobb Salad (Half Salad with Dressing)),portion as used,component,Cobb Salad (Half Salad with Dressing) (included),,39,23,3,1,0,106,31,0,0,0,0,3
+Ingredients,Turkey Breast (as in Cobb Salad (Half Salad with Dressing)),portion as used,component,Cobb Salad (Half Salad with Dressing) (included),,13,1,0,0,0,5,116,1,0,0,0,3
+Ingredients,Ranch Dressing,portion as used,component,Cobb Salad (Half Salad with Dressing) (included),,110,97,11,2,0,10,190,2,0,1,0,1
+Ingredients,Romaine Lettuce (as in Cobb Salad (Half Salad with Dressing)),portion as used,component,Cobb Salad (Half Salad with Dressing) (included); Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,8,1,0,0,0,0,4,2,1,1,0,1
+Ingredients,Cheddar and Monterey Jack (as in Cobb Salad (Half Salad with Dressing)),portion as used,component,Cobb Salad (Half Salad with Dressing) (included); Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,56,40,5,3,0,13,86,1,0,0,0,3
+Ingredients,Chocolate Chips,portion as used,component,Kids' Chocolate Chip Pancake (included),,113,55,6,4,0,1,1,13,1,12,12,1
+Ingredients,Seasonal Fruit (as in Kids' Bacon & Egg),portion as used,component,Kids' Bacon & Egg (included); Kids' Grilled Cheese (included),,80,3,0,0,0,0,2,21,2,16,0,1
+Ingredients,Honey Dijon Dressing (as in Sweet Honey Pecan Salad (Half Salad with Dressing)),portion as used,component,Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,120,27,3,0,0,0,203,21,0,20,20,0
+Ingredients,Hardwood Smoked Bacon (as in Sweet Honey Pecan Salad (Half Salad with Dressing)),portion as used,component,Sweet Honey Pecan Salad (Half Salad with Dressing) (included),,26,21,2,1,0,5,60,0,0,0,0,1
+Ingredients,French Toast Custard (as in Kids' French Toast),portion as used,component,Kids' French Toast (included),,88,46,5,2,0,158,65,4,0,4,3,5
+Ingredients,Chicken Apple Sausage Patty,portion as used,component,Kids' Steel-Cut Oatmeal (included),,90,53,6,2,0,35,280,2,0,1,1,8
+Ingredients,Steel-Cut Oatmeal (as in Kids' Steel-Cut Oatmeal),portion as used,component,Kids' Steel-Cut Oatmeal (included),,150,27,3,0,0,0,2,27,4,1,0,5
+Ingredients,Blueberries (as in Kids' Steel-Cut Oatmeal),portion as used,component,Kids' Steel-Cut Oatmeal (included); Kids' Granola Bowl (included),,5,0,0,0,0,0,0,1,0,1,0,0
+Ingredients,Vanilla Greek Yogurt (as in Kids' Granola Bowl),portion as used,component,Kids' Granola Bowl (included),,76,0,0,0,0,5,35,9,0,9,4,8
+Ingredients,Whipped Butter (as in Kids' Grilled Cheese),portion as used,component,Kids' Grilled Cheese (included),,221,201,23,8,0,0,184,0,0,0,0,0
+Ingredients,Cheddar and Monterey Jack (as in Kids' Grilled Cheese),portion as used,component,Kids' Grilled Cheese (included),,223,161,18,10,0,51,344,2,0,0,0,12
+Ingredients,Beet Juice,portion as used,component,Morning Meditation (included),,6,0,0,0,0,0,10,1,0,1,0,0
+Ingredients,Morning Meditation,portion as used,component,Morning Meditation (included),,138,2,0,0,0,0,5,35,0,29,21,1
+Ingredients,Butterfly Flower Tea (as in Purple Haze),portion as used,component,Purple Haze (included),,0,0,0,0,0,0,1,0,0,0,0,0
+Ingredients,Purple Haze Lemonade (as in Purple Haze),portion as used,component,Purple Haze (included),,225,0,0,0,0,0,8,59,0,54,53,0
+Ingredients,Passion Fruit Sparkler,portion as used,component,Passion Fruit Mint Sparkler (included),,50,0,0,0,0,0,0,13,0,13,13,0
+Ingredients,Fresh Mint,portion as used,component,Passion Fruit Mint Sparkler (included); Mint Mocha Iced Coffee (included),,0,0,0,0,0,0,0,0,0,0,0,0
+Ingredients,Dried Blood Orange,portion as used,component,Blood Orange Citrus Sparkler (included),,5,0,0,0,0,0,0,1,0,1,0,0
+Ingredients,Blood Orange Sparkler,portion as used,component,Blood Orange Citrus Sparkler (included),,35,0,0,0,0,0,0,9,0,9,9,0
+Ingredients,Peppermint Iced Coffee,portion as used,component,Mint Mocha Iced Coffee (included),,196,37,4,3,0,17,99,32,0,31,20,7
+Ingredients,Sweet Cream,portion as used,component,Mint Mocha Iced Coffee (included); Honey Caramel Crunch Iced Coffee (included); Cold Brew Tini (included),,98,68,8,7,0,5,30,7,0,5,4,1
+Ingredients,Dark Chocolate Chips,portion as used,component,Mint Mocha Iced Coffee (included),,25,14,2,1,0,0,0,3,0,2,2,0
+Ingredients,Chocolate Sauce (as in Mint Mocha Iced Coffee),portion as used,component,Mint Mocha Iced Coffee (included),,47,2,0,0,0,0,0,13,1,12,12,0
+Ingredients,Honey Iced Coffee,portion as used,component,Honey Caramel Crunch Iced Coffee (included),,260,35,4,3,0,16,95,52,0,50,40,7
+Ingredients,Salted Caramel Sauce (as in Honey Caramel Crunch Iced Coffee),portion as used,component,Honey Caramel Crunch Iced Coffee (included),,60,8,1,1,0,3,125,12,0,11,10,1
+Ingredients,Heath Bar,portion as used,component,Honey Caramel Crunch Iced Coffee (included),,27,15,2,1,0,1,25,3,0,3,3,0
+Ingredients,Sparkling Wine,portion as used,component,Mimosa (included); Classic Mimosa (included),,197,0,0,0,0,0,0,21,0,15,14,0
+Ingredients,Orange Juice,portion as used,component,Mimosa (included); Classic Mimosa (included),,28,1,0,0,0,0,1,6,0,5,0,0
+Ingredients,Oranges,portion as used,component,Pitcher of Blackberry Bramble Sangria (included),,5,0,0,0,0,0,0,1,0,1,0,0
+Ingredients,Blackberry Bramble,portion as used,component,Pitcher of Blackberry Bramble Sangria (included),,441,1,0,0,0,0,9,40,0,31,19,0
+Ingredients,Lime (as in Pitcher of Blackberry Bramble Sangria),portion as used,component,Pitcher of Blackberry Bramble Sangria (included),,7,0,0,0,0,0,0,2,1,0,0,0
+Ingredients,Cinnamon Toast Cereal Milk,portion as used,component,Cinnamon Toast Cereal Milk (included),,228,8,1,0,0,0,19,37,0,33,32,1
+Ingredients,Cinnamon,portion as used,component,Cinnamon Toast Cereal Milk (included),,3,0,0,0,0,0,0,1,1,0,0,0
+Ingredients,Pomegranate Sunrise,portion as used,component,Pomegranate Sunrise (included),,333,0,0,0,0,0,4,35,0,31,22,0
+Ingredients,Million Dollar Bloody Mary,portion as used,component,Million Dollar Bloody Mary (included),,162,0,0,0,0,0,761,8,0,4,2,2
+Ingredients,Million Dollar Bacon (as in Million Dollar Bloody Mary),portion as used,component,Million Dollar Bloody Mary (included); Million Dollar Potatoes (included),,53,33,4,1,0,7,95,3,0,3,3,2
+Ingredients,Pomegranate Juice,portion as used,component,Pomegranate Mimosa (included),,40,0,0,0,0,0,1,10,0,9,0,0
+Ingredients,Barefoot Bubbly Brut Cuvée,portion as used,component,Pomegranate Mimosa (included); Lavender Lemon Mimosa (included),,197,0,0,0,0,0,0,21,0,15,14,0
+Ingredients,Purple Haze Lemonade (as in Lavender Lemon Mimosa),portion as used,component,Lavender Lemon Mimosa (included),,37,0,0,0,0,0,1,10,0,9,9,0
+Ingredients,Butterfly Flower Tea (as in Lavender Lemon Mimosa),portion as used,component,Lavender Lemon Mimosa (included),,0,0,0,0,0,0,0,0,0,0,0,0
+Ingredients,Cold Brew Tini,portion as used,component,Cold Brew Tini (included),,129,0,0,0,0,0,6,8,0,7,7,0
+Ingredients,Hot Chocolate (as in Cold Brew Tini),portion as used,component,Cold Brew Tini (included),,0,0,0,0,0,0,1,0,0,0,0,0
+Ingredients,Parmesan Cream Sauce,portion as used,component,Million Dollar Potatoes (included),,133,105,12,4,0,16,308,4,0,3,0,3
+Ingredients,Grits,portion as used,component,Bob's Red Mill Buttered Grits (included),,94,3,0,0,0,0,720,21,1,0,0,2
+Ingredients,Gluten-Free Bread,portion as used,component,Gluten-Free Toast with All-Natural House Preserves (included),,85,16,2,0,0,0,125,18,2,3,2,1
+Ingredients,Strawberry Fruit Spread,portion as used,component,"Gluten-Free Toast with All-Natural House Preserves (included); English Muffin (included); Biscuit with Butter, Honey and Preserves (included)",,60,0,0,0,0,0,0,15,0,15,15,0
+Ingredients,Whipped Butter (as in English Muffin),portion as used,component,"English Muffin (included); Biscuit with Butter, Honey and Preserves (included)",,117,106,12,4,0,0,98,0,0,0,0,0
+Ingredients,English Muffin,portion as used,component,English Muffin (included),,150,9,1,0,0,0,180,30,1,1,1,5
+Ingredients,Honey,portion as used,component,"Biscuit with Butter, Honey and Preserves (included)",,43,0,0,0,0,0,1,12,0,12,12,0
+Ingredients,Blackberry Syrup,portion as used,component,Fresh-Brewed Iced Tea (Blackberry) (included),,75,0,0,0,0,0,0,18,0,17,17,0
+Ingredients,Tea,portion as used,component,Fresh-Brewed Iced Tea (Blackberry) (included),,3,0,0,0,0,0,9,1,0,0,0,0
+Ingredients,Whipped Cream,portion as used,component,Hot Chocolate (included),,50,30,3,3,0,17,0,3,0,3,3,0
+Ingredients,Hot Chocolate (as in Hot Chocolate),portion as used,component,Hot Chocolate (included),sugars above carbohydrates; kept as published,181,18,2,2,0,0,309,16,1,40,35,1
+Ingredients,Chocolate Sauce (as in Hot Chocolate),portion as used,component,Hot Chocolate (included),,14,1,0,0,0,0,0,4,0,4,4,0
+Ingredients,Chocolate Sauce (as in Chocolate Milk (Small)),portion as used,component,Chocolate Milk (Small) (included); Chocolate Milk (Large) (included),,95,3,0,0,0,0,1,25,2,23,23,1
+Ingredients,2% Milk (as in Chocolate Milk),portion as used,component,Chocolate Milk (Small) (included),sugars above carbohydrates; kept as published,107,37,4,3,0,17,100,10,0,11,0,7
+Ingredients,2% Milk (as in Chocolate Milk (Large)),portion as used,component,Chocolate Milk (Large) (included),sugars above carbohydrates; kept as published,198,69,8,5,0,32,186,19,0,20,0,13

@@ -3,23 +3,15 @@
  "country": "US",
  "retrieved": "2026-12-31",
  "sources": [
-  {
-   "url": "https://fw-nutrition-info.s3.amazonaws.com/allergenguide.pdf",
-   "what": "First Watch's Nutrition Guide & Allergen PDF, linked from firstwatch.com/nutrition-and-allergens (prepared for First Watch by a third party): calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars, added sugars and protein.",
-   "used_for": "every row"
-  }
+  {"url": "https://firstwatch.com/nutrition-and-allergens", "what": "First Watch Nutrition & Allergens page: one table per menu category with each item's full nutrition.", "used_for": "item rows"},
+  {"url": "https://firstwatch.com/menu/the-traditional", "what": "Example item page; every item page under firstwatch.com/menu/ (linked from the nutrition table) lists 'The fresh ingredients' and 'Substitutions' with each ingredient's nutrition in the page's own data.", "used_for": "ingredient (component) rows, read from all 146 linked item pages"}
  ],
- "extraction_note": "Rows of the core menu (August 2026), holiday limited-time and Sun on the Run menus were read from the PDF's text layer. 'Choice of' rows under a dish are components. Test menus are left out.",
+ "extraction_note": "Item rows come straight from the nutrition tables. Ingredient rows come from each item page's ingredient checkboxes: 'included' ingredients make up the dish as served, 'substitution' and 'add-on' ingredients are swaps or extras offered on that page. An ingredient's numbers are for the portion used in that dish, so the same ingredient appears more than once when portions differ, named with the dish it is from ('as in ...'); identical portions are merged and list every dish they are used in. Ingredient numbers are as the site publishes them (some are not rounded). Items listed in more than one category are kept once with a note. Kids' items carry a \"Kids'\" prefix. Added sugars are included as added_sugar_g. A few drinks list sugars slightly above carbohydrates; kept as published and noted. Allergens are on the source page but not copied here.",
  "ordering_model": {
-  "type": "fixed_menu",
-  "component_sections": [
-   "Choice of rows"
-  ],
-  "note": "Dishes are listed as published."
+  "type": "dish_with_ingredient_swaps",
+  "component_sections": ["Ingredients: per-dish ingredients, substitutions and add-ons"],
+  "note": "To log a changed dish, start from the item row, subtract the removed ingredient (its row for that dish) and add the substitution's row."
  },
- "modifier_vocabulary": {
-  "confirmed": [],
-  "note": "No official receipt code glossary found."
- },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
  "default_kind": "item"
 }

@@ -1,0 +1,25 @@
+{
+ "chain": "LongHorn Steakhouse",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://media.longhornsteakhouse.com/en_us/pdf/nutrition_allergen_guide.pdf",
+   "what": "LongHorn Steakhouse's Nutrition & Allergen Guide, 'valid as of 11/24/26', linked from longhornsteakhouse.com/nutrition. Nutrition pages: calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every nutrition row (pages 3-15) was read from the PDF's text layer and checksummed. Values printed beside the grid ('< 1 g', '< 5' mg cholesterol, '.5') were put back in the empty column they belong to. Rows starting with '+' in the guide (sauces, rice, fries, butter) are what an item comes with and are kept as components. The lunch pages repeat most dinner rows; only lunch rows whose numbers differ are kept, marked '(lunch)'. '-' is left blank. Grilled Jalapeños is printed with the same fat, cholesterol, sodium and protein as the lobster tail row above it, which looks like a mistake in the guide; it is kept as printed.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "Served With Entrées: rice, garlic butter, fries, mashed potatoes, gravy, BBQ sauce and other things an entrée comes with, printed under it",
+   "Dressings & Dipping Sauces in 1.5 oz and 3 oz",
+   "Great Steak Additions",
+   "Appetizer sauces"
+  ],
+  "note": "Steaks and entrées are printed without their sides; add a Steakhouse Sides row and anything printed under the entrée."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

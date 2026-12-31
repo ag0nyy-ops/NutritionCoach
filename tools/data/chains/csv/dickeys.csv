@@ -1,0 +1,736 @@
+section,name,serving,kind,used_in,note,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g
+Limited Time Only Items,Barbecue Ranch Bird Sandwich,1 serving,item,,,572,228,25,7.1,0,92,2013,53,1.5,18,31
+Limited Time Only Items,Birthday Cake Crispy Treat,1 serving,item,,,250,45,5,3,0,15,230,48,0,23,2
+Limited Time Only Items,Brisket Chili Walking Taco,1 serving,item,,,904,509,57,17,0,72,1998,72,6,6,24
+Limited Time Only Items,Brisket Double Cheese Sandwich,1 serving,item,,,656,355,39,15,0,118,1078,40,1.7,6.8,36
+Limited Time Only Items,Carolina Style Sandwich,1 serving,item,,default build without choices; add the chosen meat choice rows,343,115,13,2.3,0,7.5,867,48,2.1,17,6.8
+Limited Time Only Items,Dickey's 80th Anniversary Combo Meal,1 serving,item,,,712,253,28,9.5,0,95,1144,85,1,30,28
+Limited Time Only Items,Kickin' Buffalo Chicken Sandwich,1 serving,item,,,535,202,22,6.8,0,87,2384,49,1.9,16,32
+Limited Time Only Items,Poblano Queso,1 serving,item,,,189,119,13,7.9,0,45,847,9.5,0,3.8,7.6
+Limited Time Only Items,Texas Hot Style Sandwich,1 serving,item,,default build without choices; add the chosen meat choice rows,271,76,8.4,1.6,0,5,1339,41,1.2,10,6.2
+Limited Time Only Items,Wild Westerner Sandwich,1 serving,item,,,865,452,50,18,0,129,2655,59,1.3,11,41
+Deal of the Day Items,"Friday Deal of the Day, 3 Rib Plate",1 serving,item,,default build without choices; add the chosen sauce choice rows,776,386,43,15,0,120,3082,66,2.7,22,31
+Deal of the Day Items,"Monday Deal of the Day, Jalapeno Cheddar Kielbasa",1 serving,item,,default build without choices; add the chosen sauce choice rows,878,517,57,20,0,114,2367,57,2.7,13,31
+Deal of the Day Items,"Saturday Deal of the Day, Chopped Brisket",1 serving,item,,default build without choices; add the chosen sauce choice rows,749,348,39,14,0,121,1714,57,4.5,18,40
+Deal of the Day Items,"Thursday Deal of the Day, Smoked Chicken Breast",1 serving,item,,default build without choices; add the chosen sauce choice rows,419,111,12,3.2,0,95,2107,43,2.2,13,35
+Deal of the Day Items,"Tuesday Deal of the Day, Westerner Sandwich",1 serving,item,,default build without choices; add the chosen sauce choice rows,909,459,51,17,0,139,2136,64,3.3,17,46
+Deal of the Day Items,"Wednesday Deal of the Day, Pulled Pork Sandwich",1 serving,item,,default build without choices; add the chosen sauce choice rows,596,237,26,6.9,0,84,1684,60,3.7,12,29
+Sandwiches,Buffalo Sandwich,1 serving,item,,,859,504,56,8.4,0,60,3755,59,1.1,9,27
+Sandwiches,Burnt Ends Sandwich,1 serving,item,,default build without choices; add the chosen meat choice rows,367,136,15,5.5,0,25,1100,46,1.3,14,11
+Sandwiches,Classic Sandwich,1 serving,item,,default build without choices; add the chosen meat choice rows,241,73,8.1,1.5,0,5,366,35,1,6,6
+Sandwiches,Classic Sandwich with Cheese,1 serving,item,,default build without choices; add the chosen meat choice rows,321,136,15,5.5,0,25,501,35,1,6,11
+Sandwiches,Cueban Sandwich,1 serving,item,,,764,390,43,14,0,109,2391,53,1.9,6.3,37
+Sandwiches,Grilled Cheese Sandwich,1 serving,item,,,661,370,41,18,0,80,1111,46,2,6,28
+Sandwiches,"Jalapeno Cheese Trail Boss, Fried Steak",1 serving,item,,,658,283,36,8.5,1.4,55,1696,65,2,10,26
+Sandwiches,Nashville Sandwich,1 serving,item,,,965,577,64,8.2,0,60,2906,68,1.3,17,26
+Sandwiches,Pit Dip Sandwich,1 serving,item,,,730,351,39,15,0,100,1953,57,2,8.3,36
+Sandwiches,"Ranch Boss, Crispy Chicken",1 serving,item,,,645,271,30,7.6,0,99,1453,54,1.1,6,37
+Sandwiches,"Ranch Hand, Crispy Chicken",1 serving,item,,,845,496,55,8.2,0,60,2286,58,1.3,8.7,26
+Sandwiches,Slider,1 serving,item,,default build without choices; add the chosen meat choice rows,174,56,6.2,1.5,0,5,247,27,0,6,4
+Sandwiches,Sweet Kings Hawaiian Pulled Pork Sandwich,1 serving,item,,,581,239,27,9.5,0,110,1284,58,1,28,27
+Sandwiches,The Dickey Dog,1 serving,item,,,874,490,54,21,0,140,2036,57,2.3,5.4,40
+Sandwiches,"The Dickey Dog, Spicy",1 serving,item,,,934,526,58,23,0,130,2156,59,2.3,7.4,40
+Sandwiches,"Trail Boss, Fried Steak",1 sandwich,item,,,601,247,32,7.8,0,55,1276,62,2,10,23
+Sandwiches,"Westerner, Choose Two Meats",1 serving,item,,"default build without choices; add the chosen add-on, meat choice rows",301,68,7.6,1,0,0,576,48,1,4,9
+Plates,Crispy Chicken Plate,1 serving,item,,,501,201,22,3.8,0,60,1486,47,1,6,26
+Plates,Fried Steak Plate,1 serving,item,,,531,233,30,7.3,0,50,1196,50,2,7,21
+Plates,"One Meat Plate, Choose One Meat and Two Sides",1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",174,56,6.2,1.5,0,5,247,27,0,6,4
+Plates,"Pork Rib Plate, Choose Two Sides",1 serving,item,,default build without choices; add the chosen side choice rows,1133,658,73,27,0,226,4444,63,0,33,52
+Plates,Asiago Cheese Creamed Spinach,side for a meat plate,item,,,155,102,11,6.7,0,31,628,7.4,1.7,3.5,5.8
+Plates,Bacon and Onion Green Beans,side for a meat plate,item,,,43,21,2.4,0.9,0,0,595,5.7,1.9,0.9,0.9
+Plates,Baked Potato Casserole,side for a meat plate,item,,,147,60,6.7,2.7,0,15,484,18,2,1,3.7
+Plates,Barbecue Beans,side for a meat plate,item,,,140,0,0,0,0,0,540,28,4,12,4
+Plates,Buttery Texas Toast,side for a meat plate,item,,,171,59,6.6,1,0,0,286,23,1,3,4
+Plates,Cabbage Slaw,side for a meat plate,item,,,143,80,8.9,1.5,0,4.9,412,14,1.9,12,1.1
+Plates,Dickey's Potato Salad,side for a meat plate,item,,,130,29,3.2,0.4,0,4.1,494,23,2.4,4.1,2.4
+Plates,Dinner Roll,side for a meat plate,item,,,174,56,6.2,1.5,0,5,247,27,0,6,4
+Plates,Fried Okra,side for a meat plate,item,,,152,38,4.3,0.5,0,0,782,40,3.5,3.4,5.2
+Plates,Jalapeno Beans,side for a meat plate,item,,,113,3.9,0.4,0,0,0,384,20,5.2,0.9,7
+Plates,Mac and Cheese,side for a meat plate,item,,,96,50,5.5,2.5,0,33,287,9.6,1,1.5,8.6
+Plates,Waffle Fries,side for a meat plate,item,,,352,157,17,3.5,0,0,909,44,6,0,6
+Plates,"Three Meat Plate, Choose Three Meats and Two Sides",1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",174,56,6.2,1.5,0,5,247,27,0,6,4
+Plates,"Two Meat Plate, Choose Two Meats and Two Sides",1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",174,56,6.2,1.5,0,5,247,27,0,6,4
+Packs,Classic Family Pack,1 serving,item,,default build without choices; add the chosen sauce choice rows,730,333,37,12,0,111,1737,62,4.6,21,35
+Packs,Classic Family Pack,6 servings,item,,default build without choices; add the chosen sauce choice rows,4377,1995,222,69,0,666,10421,373,28,128,212
+Packs,Classic Sandwich Party Pack,1 serving,item,,default build without choices; add the chosen meat choice rows,605,230,26,5,0,24,1900,79,5.4,21,12
+Packs,Classic Sandwich Party Pack,12 servings,item,,default build without choices; add the chosen meat choice rows,7256,2763,307,59,0,287,22797,953,64,258,150
+Packs,Asiago Cheese Creamed Spinach,extra large side,item,,,155,102,11,6.7,0,31,628,7.4,1.7,3.5,5.8
+Packs,Bacon and Onion Green Beans,extra large side,item,,,43,21,2.4,0.9,0,0,595,5.7,1.9,0.9,0.9
+Packs,Baked Potato Casserole,extra large side,item,,,147,60,6.7,2.7,0,15,484,18,2,1,3.7
+Packs,Barbecue Beans,extra large side,item,,,140,0,0,0,0,0,540,28,4,12,4
+Packs,Cabbage Slaw,extra large side,item,,,143,80,8.9,1.5,0,4.9,412,14,1.9,12,1.1
+Packs,Dickey's Potato Salad,extra large side,item,,,130,29,3.2,0.4,0,4.1,494,23,2.4,4.1,2.4
+Packs,Fried Okra,extra large side,item,,,101,26,2.8,0.3,0,0,521,26,2.3,2.3,3.5
+Packs,Jalapeno Beans,extra large side,item,,,113,3.9,0.4,0,0,0,384,20,5.2,0.9,7
+Packs,Mac and Cheese,extra large side,item,,,96,50,5.5,2.5,0,33,287,9.6,1,1.5,8.6
+Packs,Waffle Fries,extra large side,item,,,234,105,12,2.3,0,0,606,29,4,0,4
+Packs,Family Pack,1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",238,56,6.2,1.5,0,5,765,42,0.5,17,4.3
+Packs,Family Pack,6 servings,item,,"default build without choices; add the chosen meat choice, side choice rows",1427,335,37,9,0,30,4591,250,3.1,103,26
+Packs,Family Pack,"extra large, 1 serving",item,,"default build without choices; add the chosen meat choice, side choice rows",225,56,6.2,1.5,0,5,682,39,0.5,15,4.3
+Packs,Family Pack,"extra large, 8 servings",item,,"default build without choices; add the chosen meat choice, side choice rows",1803,447,50,12,0,40,5454,310,4.1,118,34
+Packs,Party Pack,1 serving,item,,,1144,422,47,13,0,118,3445,133,11,60,42
+Packs,Party Pack,12 servings,item,,,13734,5059,562,156,0,1420,41340,1597,137,719,498
+Packs,Picnic Pack,1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",233,56,6.2,1.5,0,5,732,41,0.5,16,4.3
+Packs,Picnic Pack,4 servings,item,,"default build without choices; add the chosen meat choice, side choice rows",932,224,25,6,0,20,2927,162,2.1,65,17
+Packs,Pulled Pork Party Platter,1 serving,item,,,1099,382,42,11,0,117,3419,133,11,61,41
+Packs,Pulled Pork Party Platter,12 servings,item,,,13191,4583,509,128,0,1403,41025,1602,135,726,490
+Packs,Sliced Turkey Holiday Pack,1 serving,item,,,737,274,30,7.2,0,112,4088,81,5.1,18,36
+Packs,Sliced Turkey Holiday Pack,12 servings,item,,,8848,3289,365,86,0,1340,49051,971,61,218,428
+Packs,"Texas Brisket Party Pack, Choose Three Sides",1 serving,item,,default build without choices; add the chosen side choice rows,640,315,35,13,0,108,1543,47,0.4,22,32
+Packs,"Texas Brisket Party Pack, Choose Three Sides",12 servings,item,,default build without choices; add the chosen side choice rows,7680,3782,420,154,0,1293,18519,563,5,267,386
+Packs,"Wing Family Pack, Choose Two Different Sauces or Rubs",1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",661,283,31,6.5,0,65,1697,72,5.7,26,20
+Packs,"Wing Family Pack, Choose Two Different Sauces or Rubs",6 servings,item,,"default build without choices; add the chosen rub choice, sauce choice rows",3968,1696,188,39,0,388,10183,432,34,157,122
+Packs,Wings and Ribs Party Pack,1 serving,item,,"default build without choices; add the chosen sauce choice, wing rub choice, wing sauce choice rows",909,489,54,16,0,140,2899,77,4.1,39,35
+Packs,Wings and Ribs Party Pack,12 servings,item,,"default build without choices; add the chosen sauce choice, wing rub choice, wing sauce choice rows",10914,5873,653,186,0,1686,34788,922,49,470,416
+Fall Off The Bone Ribs,12 Piece Rib Platter,1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",1869,1200,133,50,0,440,9330,61,0.7,47,97
+Fall Off The Bone Ribs,18 Piece Rib Platter,1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",2804,1800,200,76,0,661,13995,91,1.1,70,145
+Fall Off The Bone Ribs,24 Piece Rib Platter,1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",3736,2400,267,101,0,881,18107,121,1.1,94,193
+Fall Off The Bone Ribs,"24 Piece Rib Platter, Choose Two Different Sauces or Rubs",1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",3736,2400,267,101,0,881,18107,121,1.1,94,193
+Fall Off The Bone Ribs,6 Piece Rib Platter,1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",935,600,67,25,0,220,4665,30,0.4,23,48
+Fall Off The Bone Ribs,9 Piece Rib Platter,1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",1402,900,100,38,0,330,6997,46,0.5,35,72
+Pit Smoked Wings,"Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs",1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",853,660,73,14,0,181,2552,9.1,0.7,8.1,34
+Pit Smoked Wings,"Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",1059,793,88,18,0,252,3288,9.6,1.1,8.1,51
+Pit Smoked Wings,"Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",1703,1320,147,29,0,362,4551,18,1.1,16,67
+Pit Smoked Wings,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",426,330,37,7.1,0,91,1276,4.5,0.4,4,17
+Pit Smoked Wings,"Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs",1 serving,item,,"default build without choices; add the chosen rub choice, sauce choice rows",530,396,44,9.2,0,126,1644,4.8,0.6,4.1,25
+Smoke Stacks,Brisket and Mac Stack,1 serving,item,,,479,294,33,14,0,143,1009,20,2.2,3,38
+Smoke Stacks,Buffalo Chicken Mac Stack,1 serving,item,,,337,127,14,5.6,0,126,2108,27,2.4,7.5,38
+Smoke Stacks,Fritos Chili Pie Stack,1 serving,item,,,620,330,37,9.9,0,54,1449,48,6.3,3.8,23
+Smoke Stacks,Texas Frito Pie Stack,1 serving,item,,,932,406,45,14,0,87,2075,88,10,25,36
+Combos,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice rows",466,300,33,13,0,110,2056,15,0,12,24
+Combos,"3 Rib Combo, Choose One Side and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice rows",466,300,33,13,0,110,2056,15,0,12,24
+Combos,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, dipping sauce choice, side choice, wing rub choice, wing sauce choice rows",504,349,39,9.8,0,150,637,0.7,0.1,0,36
+Combos,"6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice, wing rub choice, wing sauce choice rows",504,349,39,9.8,0,150,637,0.7,0.1,0,36
+Combos,"Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice rows",528,267,30,10,0,82,800,35,1.2,6,27
+Combos,"Brisket Sandwich Combo, Choose One Side and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice rows",528,267,30,10,0,82,800,35,1.2,6,27
+Combos,"Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice rows",460,208,23,6.5,0,80,760,36,1,6.9,26
+Combos,"Pulled Pork Sandwich Combo, Choose One Side and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice rows",460,208,23,6.5,0,80,760,36,1,6.9,26
+Combos,"Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, meat choice, side choice rows",241,73,8.1,1.5,0,5,366,35,1,6,6
+Combos,"Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, meat choice, side choice rows",241,73,8.1,1.5,0,5,366,35,1,6,6
+Combos,"Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice rows",373,95,11,2,0,65,1025,41,1,10,26
+Combos,"Smoked Chicken Sandwich Combo, Choose One Side and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, side choice rows",373,95,11,2,0,65,1025,41,1,10,26
+Combos,"Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, meat choice, side choice rows",301,68,7.6,1,0,0,576,48,1,4,9
+Combos,"Westerner Combo, Choose One Meat, One Side, and One Beverage",1 serving,item,,"default build without choices; add the chosen beverage choice, meat choice, side choice rows",301,68,7.6,1,0,0,576,48,1,4,9
+Side Items,Baked Beans,"extra large, 1 serving",item,,,187,0,0,0,0,0,720,37,5.3,16,5.3
+Side Items,Baked Beans,"extra large, 18 servings",item,,,3360,0,0,0,0,0,12960,672,96,288,96
+Side Items,Baked Beans,"individual, 1 serving",item,,,140,0,0,0,0,0,540,28,4,12,4
+Side Items,Baked Beans,"large, 1 serving",item,,,140,0,0,0,0,0,540,28,4,12,4
+Side Items,Baked Beans,"large, 12 servings",item,,,1680,0,0,0,0,0,6480,336,48,144,48
+Side Items,Baked Beans,"medium, 1 serving",item,,,146,0,0,0,0,0,563,29,4.2,13,4.2
+Side Items,Baked Beans,"medium, 3 servings",item,,,438,0,0,0,0,0,1688,88,13,38,13
+Side Items,Baked Potato Casserole,"extra large, 1 serving",item,,,367,150,17,6.7,0,38,1209,44,5,2.5,9.2
+Side Items,Baked Potato Casserole,"extra large, 18 servings",item,,,6604,2702,300,120,0,675,21762,795,90,45,165
+Side Items,Baked Potato Casserole,"individual, 1 serving",item,,,147,60,6.7,2.7,0,15,484,18,2,1,3.7
+Side Items,Baked Potato Casserole,"large, 1 serving",item,,,147,60,6.7,2.7,0,15,484,18,2,1,3.7
+Side Items,Baked Potato Casserole,"large, 12 servings",item,,,1761,720,80,32,0,180,5803,212,24,12,44
+Side Items,Baked Potato Casserole,"medium, 1 serving",item,,,153,63,6.9,2.8,0,16,504,18,2.1,1,3.8
+Side Items,Baked Potato Casserole,"medium, 3 servings",item,,,459,188,21,8.3,0,47,1511,55,6.3,3.1,11
+Side Items,Brisket Chili Mac,1 serving,item,,,102,51,5.7,2.4,0,29,343,9.4,1.3,1.6,8.3
+Side Items,Brisket Chili Mac,"medium, 1 serving",item,,,271,135,15,6.4,0,76,921,24,3.5,4.2,22
+Side Items,Brisket Chili,"extra large, 1 serving",item,,,2440,1094,122,44,0,390,10186,174,42,37,153
+Side Items,Brisket Chili,"individual, 1 serving",item,,,122,55,6.1,2.2,0,19,509,8.7,2.1,1.8,7.6
+Side Items,Brisket Chili,"large, 1 serving",item,,,1464,657,73,26,0,234,6112,104,25,22,92
+Side Items,Brisket Chili,"medium, 1 serving",item,,,366,164,18,6.6,0,58,1528,26,6.3,5.5,23
+Side Items,Cabbage Slaw,"extra large, 1 serving",item,,,178,101,11,1.9,0,6.1,515,17,2.4,15,1.4
+Side Items,Cabbage Slaw,"extra large, 18 servings",item,,,3210,1811,201,33,0,110,9269,308,43,266,25
+Side Items,Cabbage Slaw,"individual, 1 serving",item,,,143,80,8.9,1.5,0,4.9,412,14,1.9,12,1.1
+Side Items,Cabbage Slaw,"large, 1 serving",item,,,143,80,8.9,1.5,0,4.9,412,14,1.9,12,1.1
+Side Items,Cabbage Slaw,"large, 12 servings",item,,,1712,966,107,18,0,59,4943,164,23,142,14
+Side Items,Cabbage Slaw,"medium, 1 serving",item,,,149,84,9.3,1.6,0,5.1,429,14,2,12,1.2
+Side Items,Cabbage Slaw,"medium, 3 servings",item,,,446,251,28,4.6,0,15,1287,43,5.9,37,3.5
+Side Items,Caesar Salad,1 serving,item,,,133,102,11,2.2,0,8.8,368,5.8,1.1,2.1,2.2
+Side Items,Creamed Spinach,"extra large, 1 serving",item,,,451,297,33,20,0,89,1831,21,5,10,17
+Side Items,Creamed Spinach,"extra large, 18 servings",item,,,8114,5354,595,351,0,1606,32958,387,89,184,303
+Side Items,Creamed Spinach,"individual, 1 serving",item,,,155,102,11,6.7,0,31,628,7.4,1.7,3.5,5.8
+Side Items,Creamed Spinach,"large, 1 serving",item,,,155,102,11,6.7,0,31,628,7.4,1.7,3.5,5.8
+Side Items,Creamed Spinach,"large, 12 servings",item,,,1855,1224,136,80,0,367,7533,88,20,42,69
+Side Items,Creamed Spinach,"medium, 1 serving",item,,,161,106,12,7,0,32,654,7.7,1.8,3.7,6
+Side Items,Creamed Spinach,"medium, 3 servings",item,,,483,319,35,21,0,96,1962,23,5.3,11,18
+Side Items,Fried Okra,"extra large, 1 serving",item,,,101,26,2.8,0.3,0,0,521,26,2.3,2.3,3.5
+Side Items,Fried Okra,"extra large, 18 servings",item,,,1821,461,51,5.8,0,0,9383,476,41,41,62
+Side Items,Fried Okra,"individual, 1 serving",item,,,101,26,2.8,0.3,0,0,521,26,2.3,2.3,3.5
+Side Items,Fried Okra,"large, 1 serving",item,,,101,26,2.8,0.3,0,0,521,26,2.3,2.3,3.5
+Side Items,Fried Okra,"large, 12 servings",item,,,1214,307,34,3.9,0,0,6255,318,28,28,41
+Side Items,Fried Okra,"medium, 1 serving",item,,,105,27,3,0.3,0,0,543,28,2.4,2.4,3.6
+Side Items,Fried Okra,"medium, 3 servings",item,,,316,80,8.9,1,0,0,1629,83,7.2,7.2,11
+Side Items,Green Beans,"extra large, 1 serving",item,,,43,21,2.4,0.9,0,0,595,5.7,1.9,0.9,0.9
+Side Items,Green Beans,"extra large, 18 servings",item,,,765,383,43,17,0,0,10716,102,34,17,17
+Side Items,Green Beans,"individual, 1 serving",item,,,43,21,2.4,0.9,0,0,595,5.7,1.9,0.9,0.9
+Side Items,Green Beans,"large, 1 serving",item,,,43,21,2.4,0.9,0,0,595,5.7,1.9,0.9,0.9
+Side Items,Green Beans,"large, 12 servings",item,,,510,255,28,11,0,0,7144,68,23,11,11
+Side Items,Green Beans,"medium, 1 serving",item,,,44,22,2.5,1,0,0,620,5.9,2,1,1
+Side Items,Green Beans,"medium, 3 servings",item,,,133,66,7.4,3,0,0,1860,18,5.9,3,3
+Side Items,Hand Cut Fries,"large, 1 serving",item,,default build without choices; add the chosen seasoning choice rows,478,91,10,1.5,0,0,22,91,8.1,3.9,7.8
+Side Items,Hand Cut Fries,"regular, 1 serving",item,,default build without choices; add the chosen seasoning choice rows,239,45,5.1,0.7,0,0,11,45,4.1,1.9,3.9
+Side Items,Jalapeno Beans,"extra large, 1 serving",item,,,151,5.2,0.6,0,0,0,512,27,7,1.2,9.3
+Side Items,Jalapeno Beans,"extra large, 18 servings",item,,,2722,94,10,0,0,0,9211,482,126,21,167
+Side Items,Jalapeno Beans,"individual, 1 serving",item,,,113,3.9,0.4,0,0,0,384,20,5.2,0.9,7
+Side Items,Jalapeno Beans,"large, 1 serving",item,,,113,3.9,0.4,0,0,0,384,20,5.2,0.9,7
+Side Items,Jalapeno Beans,"large, 12 servings",item,,,1361,47,5.2,0,0,0,4606,241,63,10,84
+Side Items,Jalapeno Beans,"medium, 1 serving",item,,,118,4.1,0.5,0,0,0,400,21,5.5,0.9,7.3
+Side Items,Jalapeno Beans,"medium, 3 servings",item,,,354,12,1.4,0,0,0,1199,63,16,2.7,22
+Side Items,Loaded Fries,1 serving,item,,,832,309,34,14,0,80,901,104,11,6.4,30
+Side Items,Loaded Tots,1 serving,item,,,1289,731,81,27,0,80,2639,104,14,2.5,33
+Side Items,Mac and Cheese,"extra large, 1 serving",item,,,239,125,14,6.3,0,82,718,24,2.5,3.8,21
+Side Items,Mac and Cheese,"extra large, 18 servings",item,,,4309,2245,249,113,0,1474,12927,431,45,68,386
+Side Items,Mac and Cheese,"individual, 1 serving",item,,,96,50,5.5,2.5,0,33,287,9.6,1,1.5,8.6
+Side Items,Mac and Cheese,"large, 1 serving",item,,,96,50,5.5,2.5,0,33,287,9.6,1,1.5,8.6
+Side Items,Mac and Cheese,"large, 12 servings",item,,,1149,599,67,30,0,393,3447,115,12,18,103
+Side Items,Mac and Cheese,"medium, 1 serving",item,,,100,52,5.8,2.6,0,34,299,10,1.1,1.6,8.9
+Side Items,Mac and Cheese,"medium, 3 servings",item,,,299,156,17,7.9,0,102,898,30,3.2,4.7,27
+Side Items,Onion Tanglers,"extra large, 1 serving",item,,,381,224,25,4.3,0,0,446,36,4,4,4
+Side Items,Onion Tanglers,"extra large, 18 servings",item,,,6858,4040,449,78,0,0,8028,650,72,72,72
+Side Items,Onion Tanglers,"individual, 1 serving",item,,,381,224,25,4.3,0,0,446,36,4,4,4
+Side Items,Onion Tanglers,"large, 1 serving",item,,,381,224,25,4.3,0,0,446,36,4,4,4
+Side Items,Onion Tanglers,"large, 12 servings",item,,,4572,2694,299,52,0,0,5352,433,48,48,48
+Side Items,Onion Tanglers,"medium, 1 serving",item,,,397,234,26,4.5,0,0,465,38,4.2,4.2,4.2
+Side Items,Onion Tanglers,"medium, 3 servings",item,,,1191,701,78,14,0,0,1394,113,13,13,13
+Side Items,Potato Salad,"extra large, 1 serving",item,,,216,49,5.4,0.7,0,6.8,823,38,4.1,6.8,4.1
+Side Items,Potato Salad,"extra large, 18 servings",item,,,3888,875,97,12,0,121,14823,680,73,121,73
+Side Items,Potato Salad,"individual, 1 serving",item,,,130,29,3.2,0.4,0,4.1,494,23,2.4,4.1,2.4
+Side Items,Potato Salad,"large, 1 serving",item,,,130,29,3.2,0.4,0,4.1,494,23,2.4,4.1,2.4
+Side Items,Potato Salad,"large, 12 servings",item,,,1555,350,39,4.9,0,49,5929,272,29,49,29
+Side Items,Potato Salad,"medium, 1 serving",item,,,135,30,3.4,0.4,0,4.2,515,24,2.5,4.2,2.5
+Side Items,Potato Salad,"medium, 3 servings",item,,,405,91,10,1.3,0,13,1544,71,7.6,13,7.6
+Side Items,Texas Sweet Corn,1 serving,item,,,124,51,5.7,2.3,0,9.1,399,15,1.1,2.3,3.4
+Drinks,Barq's Root Beer,16 fluid ounces,item,,,133,0,0,0,0,0,29,36,0,36,0
+Drinks,Barq's Root Beer,32 fluid ounces,item,,,266,0,0,0,0,0,58,72,0,72,0
+Drinks,Chocolate Handspun Milkshake,1 milkshake,item,,,928,379,42,25,0,156,415,127,0,93,19
+Drinks,Coke,16 fluid ounces,item,,,119,0,0,0,0,0,7.2,32,0,32,0
+Drinks,Coke,32 fluid ounces,item,,,238,0,0,0,0,0,14,65,0,65,0
+Drinks,Coke Zero,16 fluid ounces,item,,,0.8,0,0,0,0,0,34,0.1,0,0,0
+Drinks,Coke Zero,32 fluid ounces,item,,,1.7,0,0,0,0,0,67,0.2,0,0,0
+Drinks,Diet Coke,16 fluid ounces,item,,,0,0,0,0,0,0,12,0,0,0,0
+Drinks,Diet Coke,32 fluid ounces,item,,,0,0,0,0,0,0,24,0,0,0,0
+Drinks,Dr Pepper,16 fluid ounces,item,,,132,0,0,0,0,0,42,32,0,32,0
+Drinks,Dr Pepper,32 fluid ounces,item,,,264,0,0,0,0,0,84,65,0,65,0
+Drinks,Fanta Orange Soda,16 fluid ounces,item,,,141,0,0,0,0,0,44,35,0,35,0
+Drinks,Fanta Orange Soda,32 fluid ounces,item,,,282,0,0,0,0,0,88,70,0,70,0
+Drinks,Hi-C Fruit Punch,16 fluid ounces,item,,,125,0,0,0,0,0,11,34,0,34,0
+Drinks,Hi-C Fruit Punch,32 fluid ounces,item,,,250,0,0,0,0,0,22,67,0,67,0
+Drinks,Iced Tea,16 fluid ounces,item,,,0,0,0,0,0,0,6,0,0,0,0
+Drinks,Iced Tea,32 fluid ounces,item,,,0,0,0,0,0,0,12,0,0,0,0
+Drinks,Lemonade,16 fluid ounces,item,,,44,0,0,0,0,0,4,11,0,11,0
+Drinks,Lemonade,32 fluid ounces,item,,,88,0,0,0,0,0,8,22,0,22,0
+Drinks,Sprite,16 fluid ounces,item,,,116,0,0,0,0,0,26,31,0,31,0
+Drinks,Sprite,32 fluid ounces,item,,,233,0,0,0,0,0,53,62,0,62,0
+Drinks,Strawberry Handspun Milkshake,1 milkshake,item,,,932,378,42,25,0,156,404,125,2.6,93,19
+Drinks,Sweet Tea,16 fluid ounces,item,,,117,0,0,0,0,0,5.7,29,0,29,0
+Drinks,Sweet Tea,32 fluid ounces,item,,,233,0,0,0,0,0,11,58,0,58,0
+Drinks,Vanilla Handspun Milkshake,1 milkshake,item,,,804,393,44,26,0,163,415,93,0,66,21
+Kids Meal Items,Kids Chicken Nuggets,1 serving,item,,default build without choices; add the chosen side choice rows,512,234,26,5.8,0,68,736,44,3.2,7.6,25
+Kids Meal Items,"Kids Plate, Choose One Meat and Two Sides",1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",174,56,6.2,1.5,0,5,247,27,0,6,4
+Kids Meal Items,Kids Slider,1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",174,56,6.2,1.5,0,5,247,27,0,6,4
+Desserts,Blondie Brownie,1 serving,item,,,400,162,18,7,0,65,180,56,1,35,5
+Desserts,Caramel Crunch Brownie,1 serving,item,,,350,135,15,8,0,70,160,47,0,34,5
+Desserts,Chocolate Chunk Cookie,1 cookie,item,,,300,126,14,6,0,0,160,44,2,27,4
+Desserts,Ice Cream,1 serving,item,,,168,30,3.3,3.3,0,0,128,35,0,26,0
+Desserts,Pecan Pie,1 serving,item,,,520,225,25,8,0,75,530,70,1,29,5
+Meats by the Pound Items,Chopped Beef Brisket,1 Lb (1 pound),item,,,1149,778,86,34,0,308,1737,2,0.7,0,84
+Meats by the Pound Items,Ham,1 Lb (1 pound),item,,,640,240,27,11,0,240,4640,21,0,16,69
+Meats by the Pound Items,Jalapeno Cheddar Kielbasa,1 Lb (1 pound),item,,,1520,1152,128,48,0,280,3600,16,0,8,64
+Meats by the Pound Items,Polish Style Kielbasa,1 Lb (1 pound),item,,,1280,1008,112,40,0,320,3120,8,0,0,64
+Meats by the Pound Items,Pork Ribs,1 Lb (1 pound),item,,,1498,963,107,41,0,354,6606,48,0,38,78
+Meats by the Pound Items,Red Hot Pork and Beef Sausage,1 Lb (1 pound),item,,,1520,1152,128,48,0,280,2800,8,0,8,64
+Meats by the Pound Items,Smoked Beef Brisket,1 Lb (1 pound),item,,,1149,778,86,34,0,308,1737,2,0.7,0,84
+Meats by the Pound Items,Smoked Chicken,1 Lb (1 pound),item,,,529,90,10,2,0,240,2636,26,0,16,80
+Meats by the Pound Items,Smoked Pork Butt,1 Lb (1 pound),item,,,878,540,60,20,0,300,1579,4.2,0,3.5,80
+Meats by the Pound Items,Smoked Turkey,1 Lb (1 pound),item,,,480,144,16,0,0,200,4080,8,0,0,72
+Meats by the Pound Items,Chopped Beef Brisket,1/2 Lb (0.5 pounds),item,,,574,389,43,17,0,154,868,1,0.3,0,42
+Meats by the Pound Items,Ham,1/2 Lb (0.5 pounds),item,,,320,120,13,5.3,0,120,2320,11,0,8,35
+Meats by the Pound Items,Jalapeno Cheddar Kielbasa,1/2 Lb (0.5 pounds),item,,,760,576,64,24,0,140,1800,8,0,4,32
+Meats by the Pound Items,Polish Style Kielbasa,1/2 Lb (0.5 pounds),item,,,640,504,56,20,0,160,1560,4,0,0,32
+Meats by the Pound Items,Pork Ribs,1/2 Lb (0.5 pounds),item,,,749,482,54,20,0,177,3303,24,0,19,39
+Meats by the Pound Items,Red Hot Pork and Beef Sausage,1/2 Lb (0.5 pounds),item,,,760,576,64,24,0,140,1400,4,0,4,32
+Meats by the Pound Items,Smoked Beef Brisket,1/2 Lb (0.5 pounds),item,,,574,389,43,17,0,154,868,1,0.3,0,42
+Meats by the Pound Items,Smoked Chicken,1/2 Lb (0.5 pounds),item,,,265,45,5,1,0,120,1318,13,0,8,40
+Meats by the Pound Items,Smoked Pork Butt,1/2 Lb (0.5 pounds),item,,,439,270,30,10,0,150,789,2.1,0,1.8,40
+Meats by the Pound Items,Smoked Turkey,1/2 Lb (0.5 pounds),item,,,240,72,8,0,0,100,2040,4,0,0,36
+Meats by the Pound Items,Chopped Beef Brisket,1/4 Lb,item,,,287,195,22,8.5,0,77,434,0.5,0.2,0,21
+Meats by the Pound Items,Ham,1/4 Lb,item,,,160,60,6.7,2.7,0,60,1160,5.3,0,4,17
+Meats by the Pound Items,Jalapeno Cheddar Kielbasa,1/4 Lb,item,,,380,288,32,12,0,70,900,4,0,2,16
+Meats by the Pound Items,Polish Style Kielbasa,1/4 Lb,item,,,320,252,28,10,0,80,780,2,0,0,16
+Meats by the Pound Items,Pork Ribs,1/4 Lb,item,,,374,241,27,10,0,88,1651,12,0,9.4,19
+Meats by the Pound Items,Red Hot Pork and Beef Sausage,1/4 Lb,item,,,380,288,32,12,0,70,700,2,0,2,16
+Meats by the Pound Items,Smoked Beef Brisket,1/4 Lb,item,,,287,195,22,8.5,0,77,434,0.5,0.2,0,21
+Meats by the Pound Items,Smoked Chicken,1/4 Lb,item,,,132,23,2.5,0.5,0,60,659,6.4,0,4,20
+Meats by the Pound Items,Smoked Pork Butt,1/4 Lb,item,,,219,135,15,5,0,75,395,1.1,0,0.9,20
+Meats by the Pound Items,Smoked Turkey,1/4 Lb,item,,,120,36,4,0,0,50,1020,2,0,0,18
+Meats by the Pound Items,Chopped Beef Brisket,3/4 Lb (0.75 pounds),item,,,862,584,65,26,0,231,1302,1.5,0.5,0,63
+Meats by the Pound Items,Ham,3/4 Lb (0.75 pounds),item,,,480,180,20,8,0,180,3480,16,0,12,52
+Meats by the Pound Items,Jalapeno Cheddar Kielbasa,3/4 Lb (0.75 pounds),item,,,1140,864,96,36,0,210,2700,12,0,6,48
+Meats by the Pound Items,Polish Style Kielbasa,3/4 Lb (0.75 pounds),item,,,960,756,84,30,0,240,2340,6,0,0,48
+Meats by the Pound Items,Pork Ribs,3/4 Lb (0.75 pounds),item,,,1123,723,80,30,0,265,4954,36,0,28,58
+Meats by the Pound Items,Red Hot Pork and Beef Sausage,3/4 Lb (0.75 pounds),item,,,1140,864,96,36,0,210,2100,6,0,6,48
+Meats by the Pound Items,Smoked Beef Brisket,3/4 Lb (0.75 pounds),item,,,862,584,65,26,0,231,1302,1.5,0.5,0,63
+Meats by the Pound Items,Smoked Chicken,3/4 Lb (0.75 pounds),item,,,397,68,7.5,1.5,0,180,1977,19,0,12,60
+Meats by the Pound Items,Smoked Pork Butt,3/4 Lb (0.75 pounds),item,,,658,405,45,15,0,225,1184,3.2,0,2.6,60
+Meats by the Pound Items,Smoked Turkey,3/4 Lb (0.75 pounds),item,,,360,108,12,0,0,150,3060,6,0,0,54
+Extras and Add Ons,Add A Rib,1 rib,item,,,155,100,11,4.2,0,37,685,5,0,3.9,8
+Extras and Add Ons,Buffalo Barbecue Sauce,2 fluid ounces,item,,,15,8,0.9,0.1,0,0,1745,1.4,0,0.3,0.4
+Extras and Add Ons,Buffalo Hot Barbecue Sauce,2 fluid ounces,item,,,19,9.4,1,0.1,0,0,1746,2,0.4,0.3,0.4
+Extras and Add Ons,Carolina Barbecue Sauce,2 fluid ounces,item,,,48,2.7,0.3,0,0,0,456,10,0.3,8.3,0.4
+Extras and Add Ons,Original Barbecue Sauce,2 fluid ounces,item,,,60,0,0,0,0,0,400,14,0,12,0
+Extras and Add Ons,Spicy Barbecue Sauce,2 fluid ounces,item,,,64,1.4,0.2,0,0,0,400,15,0.4,12,0.1
+Extras and Add Ons,Sweet Barbecue Sauce,2 fluid ounces,item,,,100,0,0,0,0,0,311,24,0,18,0
+Extras and Add Ons,Texas Hot Barbecue Sauce,2 fluid ounces,item,,,41,4.7,0.5,0.1,0,0,1218,8.2,0.3,6.2,0.3
+Extras and Add Ons,Buffalo Barbecue Sauce,4 fluid ounces,item,,,30,16,1.8,0.3,0,0,3490,2.8,0,0.7,0.7
+Extras and Add Ons,Buffalo Hot Barbecue Sauce,4 fluid ounces,item,,,39,19,2.1,0.3,0,0,3491,3.9,0.9,0.7,0.8
+Extras and Add Ons,Carolina Barbecue Sauce,4 fluid ounces,item,,,96,5.4,0.6,0,0,0,912,20,0.6,17,0.8
+Extras and Add Ons,Original Barbecue Sauce,4 fluid ounces,item,,,120,0,0,0,0,0,800,28,0,24,0
+Extras and Add Ons,Spicy Barbecue Sauce,4 fluid ounces,item,,,129,2.8,0.3,0,0,0,801,29,0.9,24,0.1
+Extras and Add Ons,Sweet Barbecue Sauce,4 fluid ounces,item,,,201,0,0,0,0,0,621,48,0,36,0
+Extras and Add Ons,Texas Hot Barbecue Sauce,4 fluid ounces,item,,,81,9.4,1,0.1,0,0,2436,16,0.6,12,0.5
+Extras and Add Ons,Buffalo Barbecue Sauce,2 ounces,item,,,15,8,0.9,0.1,0,0,1745,1.4,0,0.3,0.4
+Extras and Add Ons,Buffalo Barbecue Sauce,4.5 ounces,item,,,34,18,2,0.3,0,0,3927,3.1,0,0.8,0.8
+Extras and Add Ons,Buffalo Barbecue Sauce,15 ounces,item,,,112,60,6.7,1,0.1,0,13088,10,0,2.5,2.7
+Extras and Add Ons,Buffalo Hot Barbecue Sauce,2 ounces,item,,,19,9.3,1,0.1,0,0,1715,1.9,0.4,0.3,0.4
+Extras and Add Ons,Buffalo Hot Barbecue Sauce,4.5 ounces,item,,,43,21,2.3,0.3,0,0,3859,4.3,1,0.7,0.9
+Extras and Add Ons,Buffalo Hot Barbecue Sauce,15 ounces,item,,,142,69,7.7,1,0.1,0,12862,14,3.2,2.5,3
+Extras and Add Ons,Buttery Texas Toast,1 slice,item,,,171,59,6.6,1,0,0,286,23,1,3,4
+Extras and Add Ons,Cabbage Slaw,1 serving,item,,,71,40,4.5,0.7,0,2.5,206,6.8,0.9,5.9,0.6
+Extras and Add Ons,Carolina Barbecue Sauce,2 ounces,item,,,41,2.3,0.3,0,0,0,394,8.8,0.3,7.2,0.3
+Extras and Add Ons,Carolina Barbecue Sauce,4.5 ounces,item,,,93,5.3,0.6,0,0,0,887,20,0.6,16,0.8
+Extras and Add Ons,Carolina Barbecue Sauce,15 ounces,item,,,310,18,1.9,0.1,0,0,2956,66,1.9,54,2.6
+Extras and Add Ons,Cheddar Cheese,1 slice,item,,,80,63,7,4,0,20,135,0,0,0,5
+Extras and Add Ons,Fresh Onions,1 serving,item,,,16,0.3,0,0,0,0,1,3.6,0.5,1.5,0.3
+Extras and Add Ons,Original Barbecue Sauce,2 ounces,item,,,49,0,0,0,0,0,324,11,0,9.7,0
+Extras and Add Ons,Original Barbecue Sauce,4.5 ounces,item,,,109,0,0,0,0,0,729,26,0,22,0
+Extras and Add Ons,Original Barbecue Sauce,15 ounces,item,,,364,0,0,0,0,0,2430,85,0,73,0
+Extras and Add Ons,Pickled Jalapenos,1 serving,item,,,10,0,0,0,0,0,510,2,0,0,0
+Extras and Add Ons,Pickles,1 serving,item,,,1.4,0.3,0,0,0,0,369,0.2,0.2,0,0.1
+Extras and Add Ons,Spicy Barbecue Sauce,2 ounces,item,,,54,1.2,0.1,0,0,0,339,12,0.4,10,0.1
+Extras and Add Ons,Spicy Barbecue Sauce,4.5 ounces,item,,,122,2.6,0.3,0,0,0,762,28,0.8,23,0.1
+Extras and Add Ons,Spicy Barbecue Sauce,15 ounces,item,,,408,8.7,1,0,0,0,2541,92,2.8,76,0.4
+Extras and Add Ons,Sweet Barbecue Sauce,2 ounces,item,,,89,0,0,0,0,0,276,22,0,16,0
+Extras and Add Ons,Sweet Barbecue Sauce,4.5 ounces,item,,,201,0,0,0,0,0,621,48,0,36,0
+Extras and Add Ons,Sweet Barbecue Sauce,15 ounces,item,,,670,0,0,0,0,0,2071,162,0,120,0
+Extras and Add Ons,Texas Hot Barbecue Sauce,2 ounces,item,,,37,4.3,0.5,0.1,0,0,1104,7.4,0.3,5.6,0.2
+Extras and Add Ons,Texas Hot Barbecue Sauce,4.5 ounces,item,,,83,9.6,1.1,0.1,0,0,2484,17,0.6,13,0.5
+Extras and Add Ons,Texas Hot Barbecue Sauce,15 ounces,item,,,276,32,3.6,0.4,0,0,8280,55,1.9,42,1.8
+Sandwich Plates,"Westerner Sandwich Plate, Choose Two Meats and Two Sides",1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",301,68,7.6,1,0,0,576,48,1,4,9
+Tacos,Beef and Cheese Taco,1 serving,item,,,175,84,9.3,4.4,0,24,494,14,0.5,0.1,8.5
+Tacos,Chicken and Cheese Taco,1 serving,item,,,146,51,5.7,2.9,0,21,537,15,0.5,0.8,8.4
+Bakers,Baker with Brisket,1 serving,item,,,919,419,47,18,3,102,726,86,6.5,4.1,34
+Bakers,Brisket Chili Baker,1 serving,item,,,796,314,35,13,3,59,782,92,7.9,5.5,24
+Bakers,Buffalo Chicken Baker,1 serving,item,,,914,373,41,13,3,70,1948,102,7.1,4.3,29
+Bakers,"Chicken, Spinach and Cheese Baker",1 serving,item,,,739,203,23,12,0,106,1328,96,8,9.6,38
+Bakers,Crispy Chicken Baker,1 serving,item,,,907,369,41,13,3,70,1075,101,7.1,4.1,29
+Bakers,Giant Stuffed Baker,1 serving,item,,,824,345,38,15,3,84,1200,86,6.3,4.1,30
+Bakers,Giant Stuffed Baker with Meat,1 serving,item,,default build without choices; add the chosen meat choice rows,869,345,38,15,3,84,1500,96,6.3,13,30
+Bakers,Loaded Baker with Bacon,1 serving,item,,,824,345,38,15,3,84,1200,86,6.3,4.1,30
+Bakers,Nashville Chicken Baker,1 serving,item,,,967,410,46,13,3,70,1385,106,7.1,8.1,29
+Bakers,Pork and Beans Baker,1 serving,item,,,1010,374,42,15,3,100,1351,115,10,17,37
+Bakers,Pork and Tangler Baker,1 serving,item,,,1136,500,56,15,3,86,1346,121,9.3,14,35
+Salads,Chicken Caesar Salad,1 serving,item,,,622,328,36,7.4,0,73,1637,49,5.1,15,25
+Salads,Large Salad,1 serving,item,,,460,397,44,6,0,40,1094,12,1.5,10,1
+Salads,Small Salad,1 serving,item,,,230,199,22,3,0,20,547,5.8,0.7,5,0.5
+Catering Items,Baker Bar,1 serving,item,,"default build without choices; add the chosen meat choice, topping choice rows",370,3.3,0.4,0.1,0,0,23,82,6,2.8,9.7
+Catering Items,Chicken Caesar Salad Box Lunch,1 serving,item,,,622,328,36,7.4,0,73,1637,49,5.1,15,25
+Catering Items,Chicken Taco Platter,1 taco,item,,,146,51,5.7,2.9,0,21,537,15,0.5,0.8,8.4
+Catering Items,Chicken Taco Platter,12 tacos,item,,,1752,618,69,35,0,255,6438,182,6,9.6,100
+Catering Items,Classic Sandwich Platter,1 sandwich,item,,default build without choices; add the chosen meat choice rows,241,73,8.1,1.5,0,5,366,35,1,6,6
+Catering Items,Classic Sandwich Platter,12 sandwiches,item,,default build without choices; add the chosen meat choice rows,2887,871,97,18,0,60,4388,420,12,72,72
+Catering Items,"Delivery Buffet, Choose Two Meats and Three Sides",1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",174,56,6.2,1.5,0,5,247,27,0,6,4
+Catering Items,Deluxe Sandwich Box Lunch,1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",541,199,22,7.5,0,5,526,79,3,33,10
+Catering Items,"Deluxe Sandwich Box Lunch, Choose Two Sides",1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",541,199,22,7.5,0,5,526,79,3,33,10
+Catering Items,Deluxe Westerner Box Lunch,1 serving,item,,"default build without choices; add the chosen add-on, meat choice, side choice rows",601,194,22,7,0,0,736,92,3,31,13
+Catering Items,"Deluxe Westerner Box Lunch, Choose Two Sides",1 serving,item,,"default build without choices; add the chosen add-on, meat choice, side choice rows",601,194,22,7,0,0,736,92,3,31,13
+Catering Items,Dessert Tray,1 serving,item,,,407,171,19,7,0,47,290,57,1.3,30,4.7
+Catering Items,Dessert Tray,12 servings,item,,,4880,2052,228,84,0,560,3480,680,16,364,56
+Catering Items,"Full Buffet, Choose Two Meats and Three Sides",1 serving,item,,"default build without choices; add the chosen meat choice, side choice rows",174,56,6.2,1.5,0,5,247,27,0,6,4
+Catering Items,Full Rack of Ribs,1 serving,item,,,1897,1204,134,51,0,442,8335,66,0,51,97
+Catering Items,Half Rack of Ribs,1 serving,item,,,961,602,67,25,0,221,4206,36,0,28,48
+Catering Items,Holiday Deluxe Box Lunch,1 serving,item,,"default build without choices; add the chosen chip choice, sauce choice rows",853,337,37,10,0,80,2911,102,5.9,36,32
+Catering Items,Holiday Standard Box Lunch,1 serving,item,,"default build without choices; add the chosen chip choice, sauce choice rows",811,316,35,9,0,80,2316,96,4,35,31
+Catering Items,"Iced Tea, Gallon",1 serving,item,,,0,0,0,0,0,0,6.7,0,0,0,0
+Catering Items,"Iced Tea, Gallon",12 servings,item,,,0,0,0,0,0,0,80,0,0,0,0
+Catering Items,Jalapeno Cheddar Kielbasa,1 serving,item,,,380,288,32,12,0,70,900,4,0,2,16
+Catering Items,Jalapeno Cheddar Kielbasa,4 servings,item,,,1520,1152,128,48,0,280,3600,16,0,8,64
+Catering Items,"Lemonade, Gallon",1 serving,item,,,49,0,0,0,0,0,4.4,12,0,12,0
+Catering Items,"Lemonade, Gallon",12 servings,item,,,587,0,0,0,0,0,53,144,0,144,0
+Catering Items,Loaded Baker Box Lunch,1 serving,item,,default build without choices; add the chosen sauce choice rows,824,345,38,15,3,84,1200,86,6.3,4.1,30
+Catering Items,Loaded Baker with Meat Box Lunch,1 serving,item,,"default build without choices; add the chosen meat choice, sauce choice rows",824,345,38,15,3,84,1200,86,6.3,4.1,30
+Catering Items,Polish Kielbasa,1 serving,item,,,320,252,28,10,0,80,780,2,0,0,16
+Catering Items,Polish Kielbasa,4 servings,item,,,1280,1008,112,40,0,320,3120,8,0,0,64
+Catering Items,Pulled Pork Taco Platter,1 taco,item,,,160,61,6.8,2.1,0,15,676,18,1,3.6,6.1
+Catering Items,Pulled Pork Taco Platter,12 tacos,item,,,1920,734,82,25,0,183,8109,217,12,43,74
+Catering Items,Sliders Platter,1 slider,item,,default build without choices; add the chosen meat choice rows,174,56,6.2,1.5,0,5,247,27,0,6,4
+Catering Items,Sliders Platter,12 sliders,item,,default build without choices; add the chosen meat choice rows,2092,667,74,18,0,60,2961,324,0,72,48
+Catering Items,Smoked Beef Brisket,"large, 1 serving",item,,,287,195,22,8.5,0,77,434,0.5,0.2,0,21
+Catering Items,Smoked Beef Brisket,"large, 32 servings",item,,,9190,6227,692,273,0,2466,13893,16,5.5,0.2,674
+Catering Items,Smoked Beef Brisket,"small, 1 serving",item,,,287,195,22,8.5,0,77,434,0.5,0.2,0,21
+Catering Items,Smoked Beef Brisket,"small, 16 servings",item,,,4595,3113,346,137,0,1233,6947,8,2.8,0.1,337
+Catering Items,Smoked Pork Butt,1 serving,item,,,219,135,15,5,0,75,395,1.1,0,0.9,20
+Catering Items,Smoked Pork Butt,20 servings,item,,,4388,2700,300,100,0,1500,7894,21,0,18,400
+Catering Items,Smokehouse Salad Box Lunch,1 serving,item,,,952,581,65,15,0,85,1481,66,8,16,26
+Catering Items,Standard Sandwich Box Lunch,1 serving,item,,"default build without choices; add the chosen chip choice, meat choice rows",541,199,22,7.5,0,5,526,79,3,33,10
+Catering Items,Standard Westerner Box Lunch,1 serving,item,,"default build without choices; add the chosen add-on, chip choice, meat choice rows",601,194,22,7,0,0,736,92,3,31,13
+Catering Items,"Sweet Tea, Gallon",1 serving,item,,,130,0,0,0,0,0,6.3,32,0,32,0
+Catering Items,"Sweet Tea, Gallon",12 servings,item,,,1555,0,0,0,0,0,76,389,0,389,0
+Meat Choice,Chopped Beef Brisket,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,287,195,22,8.5,0,77,434,0.5,0.2,0,21
+Meat Choice,Ham,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,160,60,6.7,2.7,0,60,1160,5.3,0,4,17
+Meat Choice,Jalapeno Cheddar Kielbasa,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,380,288,32,12,0,70,900,4,0,2,16
+Meat Choice,Polish Style Kielbasa,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,320,252,28,10,0,80,780,2,0,0,16
+Meat Choice,Pork Ribs,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,374,241,27,10,0,88,1651,12,0,9.4,19
+Meat Choice,Red Hot Pork and Beef Sausage Link,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter",,380,288,32,12,0,70,700,2,0,2,16
+Meat Choice,Smoked Beef Brisket,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,287,195,22,8.5,0,77,434,0.5,0.2,0,21
+Meat Choice,Smoked Chicken,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,132,23,2.5,0.5,0,60,659,6.4,0,4,20
+Meat Choice,Smoked Pork Butt,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,219,135,15,5,0,75,395,1.1,0,0.9,20
+Meat Choice,Smoked Turkey,portion as on Carolina Style Sandwich,component,"Carolina Style Sandwich; Texas Hot Style Sandwich; Classic Sandwich; Classic Sandwich with Cheese; Classic Sandwich Party Pack; Picnic Pack; Classic Sandwich Plate, Choose One Meat and Two Sides; Classic Sandwich Platter; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,120,36,4,0,0,50,1020,2,0,0,18
+Sauce Choice,Buffalo Barbecue Sauce,"portion as on Friday Deal of the Day, 3 Rib Plate",component,"Friday Deal of the Day, 3 Rib Plate; Monday Deal of the Day, Jalapeno Cheddar Kielbasa; Saturday Deal of the Day, Chopped Brisket; Thursday Deal of the Day, Smoked Chicken Breast; Tuesday Deal of the Day, Westerner Sandwich; Wednesday Deal of the Day, Pulled Pork Sandwich; Loaded Baker Box Lunch",,15,8,0.9,0.1,0,0,1745,1.4,0,0.3,0.4
+Sauce Choice,Buffalo Hot Barbecue Sauce,"portion as on Friday Deal of the Day, 3 Rib Plate",component,"Friday Deal of the Day, 3 Rib Plate; Monday Deal of the Day, Jalapeno Cheddar Kielbasa; Saturday Deal of the Day, Chopped Brisket; Thursday Deal of the Day, Smoked Chicken Breast; Tuesday Deal of the Day, Westerner Sandwich; Wednesday Deal of the Day, Pulled Pork Sandwich; Loaded Baker Box Lunch",,19,9.4,1,0.1,0,0,1746,2,0.4,0.3,0.4
+Sauce Choice,Carolina Barbecue Sauce,"portion as on Friday Deal of the Day, 3 Rib Plate",component,"Friday Deal of the Day, 3 Rib Plate; Monday Deal of the Day, Jalapeno Cheddar Kielbasa; Saturday Deal of the Day, Chopped Brisket; Thursday Deal of the Day, Smoked Chicken Breast; Tuesday Deal of the Day, Westerner Sandwich; Wednesday Deal of the Day, Pulled Pork Sandwich; Loaded Baker Box Lunch",,48,2.7,0.3,0,0,0,456,10,0.3,8.3,0.4
+Sauce Choice,Original Barbecue Sauce,"portion as on Friday Deal of the Day, 3 Rib Plate",component,"Friday Deal of the Day, 3 Rib Plate; Monday Deal of the Day, Jalapeno Cheddar Kielbasa; Saturday Deal of the Day, Chopped Brisket; Thursday Deal of the Day, Smoked Chicken Breast; Tuesday Deal of the Day, Westerner Sandwich; Wednesday Deal of the Day, Pulled Pork Sandwich; Loaded Baker Box Lunch",,60,0,0,0,0,0,400,14,0,12,0
+Sauce Choice,Spicy Barbecue Sauce,"portion as on Friday Deal of the Day, 3 Rib Plate",component,"Friday Deal of the Day, 3 Rib Plate; Monday Deal of the Day, Jalapeno Cheddar Kielbasa; Saturday Deal of the Day, Chopped Brisket; Thursday Deal of the Day, Smoked Chicken Breast; Tuesday Deal of the Day, Westerner Sandwich; Wednesday Deal of the Day, Pulled Pork Sandwich; Loaded Baker Box Lunch",,64,1.4,0.2,0,0,0,400,15,0.4,12,0.1
+Sauce Choice,Sweet Barbecue Sauce,"portion as on Friday Deal of the Day, 3 Rib Plate",component,"Friday Deal of the Day, 3 Rib Plate; Monday Deal of the Day, Jalapeno Cheddar Kielbasa; Saturday Deal of the Day, Chopped Brisket; Thursday Deal of the Day, Smoked Chicken Breast; Tuesday Deal of the Day, Westerner Sandwich; Wednesday Deal of the Day, Pulled Pork Sandwich; Loaded Baker Box Lunch",,100,0,0,0,0,0,311,24,0,18,0
+Sauce Choice,Texas Hot Barbecue Sauce,"portion as on Friday Deal of the Day, 3 Rib Plate",component,"Friday Deal of the Day, 3 Rib Plate; Monday Deal of the Day, Jalapeno Cheddar Kielbasa; Saturday Deal of the Day, Chopped Brisket; Thursday Deal of the Day, Smoked Chicken Breast; Tuesday Deal of the Day, Westerner Sandwich; Wednesday Deal of the Day, Pulled Pork Sandwich; Loaded Baker Box Lunch",,41,4.7,0.5,0.1,0,0,1218,8.2,0.3,6.2,0.3
+Meat Choice,Brisket Burnt Ends,portion as on Burnt Ends Sandwich,component,Burnt Ends Sandwich,,287,195,22,8.5,0,77,434,0.5,0.2,0,21
+Meat Choice,Smoking Pork Burnt Ends,portion as on Burnt Ends Sandwich,component,Burnt Ends Sandwich,,207,126,14,4.7,0,70,326,1.6,0.1,1.2,19
+Meat Choice,Chopped Beef Brisket,portion as on Slider,component,Slider; Sliders Platter (1 slider),,108,73,8.1,3.2,0,29,163,0.2,0.1,0,7.9
+Meat Choice,Ham,portion as on Slider,component,Slider; Sliders Platter (1 slider),,60,23,2.5,1,0,23,435,2,0,1.5,6.5
+Meat Choice,Jalapeno Cheddar Kielbasa,portion as on Slider,component,Slider; Sliders Platter (1 slider),,143,108,12,4.5,0,26,338,1.5,0,0.8,6
+Meat Choice,Polish Style Kielbasa,portion as on Slider,component,Slider; Sliders Platter (1 slider),,120,95,11,3.8,0,30,293,0.8,0,0,6
+Meat Choice,Red Hot Pork and Beef Sausage Link,portion as on Slider,component,Slider,,143,108,12,4.5,0,26,263,0.8,0,0.8,6
+Meat Choice,Smoked Beef Brisket,portion as on Slider,component,Slider; Sliders Platter (1 slider),,108,73,8.1,3.2,0,29,163,0.2,0.1,0,7.9
+Meat Choice,Smoked Chicken,portion as on Slider,component,Slider; Sliders Platter (1 slider),,50,8.4,0.9,0.2,0,23,247,2.4,0,1.5,7.5
+Meat Choice,Smoked Pork Butt,portion as on Slider,component,Slider; Sliders Platter (1 slider),,82,51,5.6,1.9,0,28,148,0.4,0,0.3,7.5
+Meat Choice,Smoked Turkey,portion as on Slider,component,Slider; Sliders Platter (1 slider),,45,14,1.5,0,0,19,383,0.8,0,0,6.8
+Add-on,Cheese,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,80,63,7,4,0,20,135,0,0,0,5
+Meat Choice,Chopped Beef Brisket,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,215,146,16,6.4,0,58,326,0.4,0.1,0,16
+Meat Choice,Ham,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,120,45,5,2,0,45,870,4,0,3,13
+Meat Choice,Jalapeno Cheddar Kielbasa,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,285,216,24,9,0,53,675,3,0,1.5,12
+Meat Choice,Polish Style Kielbasa,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,240,189,21,7.5,0,60,585,1.5,0,0,12
+Meat Choice,Red Hot Pork and Beef Sausage,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides",,285,216,24,9,0,53,525,1.5,0,1.5,12
+Meat Choice,Smoked Beef Brisket,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,215,146,16,6.4,0,58,326,0.4,0.1,0,16
+Meat Choice,Smoked Chicken,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,99,17,1.9,0.4,0,45,494,4.8,0,3,15
+Meat Choice,Smoked Pork Butt,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,165,101,11,3.8,0,56,296,0.8,0,0.7,15
+Meat Choice,Smoked Turkey,"portion as on Westerner, Choose Two Meats",component,"Westerner, Choose Two Meats; Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,90,27,3,0,0,38,765,1.5,0,0,14
+Meat Choice,Chopped Beef Brisket,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,431,292,32,13,0,116,651,0.7,0.3,0,32
+Meat Choice,Ham,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,240,90,10,4,0,90,1740,8,0,6,26
+Meat Choice,Jalapeno Cheddar Kielbasa,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,570,432,48,18,0,105,1350,6,0,3,24
+Meat Choice,Polish Style Kielbasa,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,480,378,42,15,0,120,1170,3,0,0,24
+Meat Choice,Pork Ribs,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,562,361,40,15,0,133,2477,18,0,14,29
+Meat Choice,Red Hot Pork and Beef Sausage Link,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides",,570,432,48,18,0,105,1050,3,0,3,24
+Meat Choice,Smoked Beef Brisket,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,431,292,32,13,0,116,651,0.7,0.3,0,32
+Meat Choice,Smoked Chicken,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,198,34,3.8,0.8,0,90,989,9.6,0,6,30
+Meat Choice,Smoked Pork Butt,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,329,203,23,7.5,0,113,592,1.6,0,1.3,30
+Meat Choice,Smoked Turkey,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,180,54,6,0,0,75,1530,3,0,0,27
+Side Choice,Baked Beans,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,140,0,0,0,0,0,540,28,4,12,4
+Side Choice,Baked Potato Casserole,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Chicken Nuggets; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,147,60,6.7,2.7,0,15,484,18,2,1,3.7
+Side Choice,Buttery Texas Toast,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides",,171,59,6.6,1,0,0,286,23,1,3,4
+Side Choice,Caesar Salad,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,133,102,11,2.2,0,8.8,368,5.8,1.1,2.1,2.2
+Side Choice,Cole Slaw,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,143,80,8.9,1.5,0,4.9,412,14,1.9,12,1.1
+Side Choice,Dinner Roll,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides",,174,56,6.2,1.5,0,5,247,27,0,6,4
+Side Choice,Fritos,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,320,180,20,3,0,0,340,30,2,0,4
+Side Choice,Jalapeno Beans,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Chicken Nuggets; Kids Plate, Choose One Meat and Two Sides; Kids Slider; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,113,3.9,0.4,0,0,0,384,20,5.2,0.9,7
+Side Choice,Lays BBQ Potato Chips,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,240,135,15,1.5,0,0,225,23,1.5,3,3
+Side Choice,Lays Potato Chips,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,240,135,15,2.3,0,0,255,23,1.5,0,3
+Side Choice,Lays Sour Cream and Onion Potato Chips,"portion as on One Meat Plate, Choose One Meat and Two Sides",component,"One Meat Plate, Choose One Meat and Two Sides; Pork Rib Plate, Choose Two Sides; Three Meat Plate, Choose Three Meats and Two Sides; Two Meat Plate, Choose Two Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides; Classic Sandwich Plate, Choose One Meat and Two Sides; Westerner Sandwich Plate, Choose Two Meats and Two Sides; Delivery Buffet, Choose Two Meats and Three Sides; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Full Buffet, Choose Two Meats and Three Sides",,240,135,15,1.5,0,0,240,23,1.5,0,3
+Meat Choice,Pork Ribs,"portion as on Three Meat Plate, Choose Three Meats and Two Sides",component,"Three Meat Plate, Choose Three Meats and Two Sides; Kids Plate, Choose One Meat and Two Sides",,281,181,20,7.6,0,66,1239,9.1,0,7,15
+Meat Choice,Chopped Beef Brisket,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,233,158,18,6.9,0,63,353,0.4,0.1,0,17
+Meat Choice,Ham,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,130,49,5.4,2.2,0,49,943,4.3,0,3.3,14
+Meat Choice,Jalapeno Cheddar Kielbasa,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,309,234,26,9.8,0,57,731,3.3,0,1.6,13
+Meat Choice,Polish Style Kielbasa,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,260,205,23,8.1,0,65,634,1.6,0,0,13
+Meat Choice,Pork Ribs,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,304,196,22,8.2,0,72,1342,9.8,0,7.6,16
+Meat Choice,Red Hot Pork and Beef Sausage,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,309,234,26,9.8,0,57,569,1.6,0,1.6,13
+Meat Choice,Smoked Beef Brisket,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,233,158,18,6.9,0,63,353,0.4,0.1,0,17
+Meat Choice,Smoked Chicken,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,108,18,2,0.4,0,49,535,5.2,0,3.2,16
+Meat Choice,Smoked Pork Butt,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,178,110,12,4.1,0,61,321,0.9,0,0.7,16
+Meat Choice,Smoked Turkey,"portion as on Two Meat Plate, Choose Two Meats and Two Sides",component,"Two Meat Plate, Choose Two Meats and Two Sides",,98,29,3.3,0,0,41,829,1.6,0,0,15
+Sauce Choice,Buffalo Barbecue Sauce,portion as on Classic Family Pack,component,Classic Family Pack,,20,11,1.2,0.2,0,0,2327,1.8,0,0.4,0.5
+Sauce Choice,Buffalo Hot Barbecue Sauce,portion as on Classic Family Pack,component,Classic Family Pack,,26,13,1.4,0.2,0,0,2327,2.6,0.6,0.4,0.6
+Sauce Choice,Carolina Barbecue Sauce,portion as on Classic Family Pack,component,Classic Family Pack,,64,3.6,0.4,0,0,0,608,14,0.4,11,0.5
+Sauce Choice,Original Barbecue Sauce,portion as on Classic Family Pack,component,Classic Family Pack,,80,0,0,0,0,0,533,19,0,16,0
+Sauce Choice,Spicy Barbecue Sauce,portion as on Classic Family Pack,component,Classic Family Pack,,86,1.8,0.2,0,0,0,534,19,0.6,16,0.1
+Sauce Choice,Sweet Barbecue Sauce,portion as on Classic Family Pack,component,Classic Family Pack,,134,0,0,0,0,0,414,32,0,24,0
+Sauce Choice,Texas Hot Barbecue Sauce,portion as on Classic Family Pack,component,Classic Family Pack,,54,6.3,0.7,0.1,0,0,1624,11,0.4,8.2,0.4
+Sauce Choice,Buffalo Barbecue Sauce,portion as on Classic Family Pack (6 servings),component,Classic Family Pack (6 servings),,120,64,7.1,1.1,0.1,0,13961,11,0,2.7,2.8
+Sauce Choice,Buffalo Hot Barbecue Sauce,portion as on Classic Family Pack (6 servings),component,Classic Family Pack (6 servings),,154,75,8.4,1.1,0.1,0,13965,16,3.5,2.7,3.3
+Sauce Choice,Carolina Barbecue Sauce,portion as on Classic Family Pack (6 servings),component,Classic Family Pack (6 servings),,382,22,2.4,0.2,0,0,3646,82,2.4,66,3.2
+Sauce Choice,Original Barbecue Sauce,portion as on Classic Family Pack (6 servings),component,Classic Family Pack (6 servings),,480,0,0,0,0,0,3200,112,0,96,0
+Sauce Choice,Spicy Barbecue Sauce,portion as on Classic Family Pack (6 servings),component,Classic Family Pack (6 servings),,515,11,1.2,0,0,0,3204,117,3.5,96,0.5
+Sauce Choice,Sweet Barbecue Sauce,portion as on Classic Family Pack (6 servings),component,Classic Family Pack (6 servings),,804,0,0,0,0,0,2486,194,0,144,0
+Sauce Choice,Texas Hot Barbecue Sauce,portion as on Classic Family Pack (6 servings),component,Classic Family Pack (6 servings),,325,38,4.2,0.5,0,0,9742,65,2.3,49,2.2
+Meat Choice,Chopped Beef Brisket,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,3446,2335,259,102,0,925,5210,6,2.1,0.1,253
+Meat Choice,Ham,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,1920,720,80,32,0,720,13920,64,0,48,208
+Meat Choice,Jalapeno Cheddar Kielbasa,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,4560,3456,384,144,0,840,10800,48,0,24,192
+Meat Choice,Polish Style Kielbasa,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,3840,3024,336,120,0,960,9360,24,0,0,192
+Meat Choice,Pork Ribs,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings),,4494,2890,321,122,0,1061,19817,145,0,113,233
+Meat Choice,Red Hot Pork and Beef Sausage Link,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,4560,3456,384,144,0,840,8400,24,0,24,192
+Meat Choice,Smoked Beef Brisket,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,3446,2335,259,102,0,925,5210,6,2.1,0.1,253
+Meat Choice,Smoked Chicken,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,1588,270,30,6,0,720,7909,77,0,48,240
+Meat Choice,Smoked Pork Butt,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,2633,1620,180,60,0,900,4736,13,0,11,240
+Meat Choice,Smoked Turkey,portion as on Classic Sandwich Party Pack (12 servings),component,Classic Sandwich Party Pack (12 servings); Classic Sandwich Platter (12 sandwiches),,1440,432,48,0,0,600,12240,24,0,0,216
+Meat Choice,Chopped Beef Brisket,portion as on Family Pack,component,Family Pack,,191,130,14,5.7,0,51,289,0.3,0.1,0,14
+Meat Choice,Ham,portion as on Family Pack,component,Family Pack,,107,40,4.4,1.8,0,40,773,3.6,0,2.7,12
+Meat Choice,Jalapeno Cheddar Kielbasa,portion as on Family Pack,component,Family Pack,,253,192,21,8,0,47,600,2.7,0,1.3,11
+Meat Choice,Polish Style Kielbasa,portion as on Family Pack,component,Family Pack,,213,168,19,6.7,0,53,520,1.3,0,0,11
+Meat Choice,Pork Ribs,portion as on Family Pack,component,Family Pack,,250,161,18,6.8,0,59,1101,8,0,6.3,13
+Meat Choice,Red Hot Pork and Beef Sausage Link,portion as on Family Pack,component,Family Pack,,253,192,21,8,0,47,467,1.3,0,1.3,11
+Meat Choice,Smoked Beef Brisket,portion as on Family Pack,component,Family Pack,,191,130,14,5.7,0,51,289,0.3,0.1,0,14
+Meat Choice,Smoked Chicken,portion as on Family Pack,component,Family Pack,,88,15,1.7,0.3,0,40,439,4.3,0,2.7,13
+Meat Choice,Smoked Pork Butt,portion as on Family Pack,component,Family Pack,,146,90,10,3.3,0,50,263,0.7,0,0.6,13
+Meat Choice,Smoked Turkey,portion as on Family Pack,component,Family Pack,,80,24,2.7,0,0,33,680,1.3,0,0,12
+Side Choice,Asiago Cheese Creamed Spinach,portion as on Family Pack,component,Family Pack,,64,42,4.7,2.8,0,13,262,3.1,0.7,1.5,2.4
+Side Choice,Bacon and Onion Green Beans,portion as on Family Pack,component,Family Pack,,18,8.9,1,0.4,0,0,248,2.4,0.8,0.4,0.4
+Side Choice,Baked Potato Casserole,portion as on Family Pack,component,Family Pack,,61,25,2.8,1.1,0,6.3,202,7.4,0.8,0.4,1.5
+Side Choice,Barbecue Beans,portion as on Family Pack,component,Family Pack,,58,0,0,0,0,0,225,12,1.7,5,1.7
+Side Choice,Cabbage Slaw,portion as on Family Pack,component,Family Pack,,59,34,3.7,0.6,0,2,172,5.7,0.8,4.9,0.5
+Side Choice,Dickey's Potato Salad,portion as on Family Pack,component,Family Pack,,54,12,1.4,0.2,0,1.7,206,9.5,1,1.7,1
+Side Choice,Fried Okra,portion as on Family Pack,component,Family Pack,,42,11,1.2,0.1,0,0,217,11,1,1,1.4
+Side Choice,Jalapeno Beans,portion as on Family Pack,component,Family Pack,,47,1.6,0.2,0,0,0,160,8.4,2.2,0.4,2.9
+Side Choice,Mac and Cheese,portion as on Family Pack,component,Family Pack,,40,21,2.3,1.1,0,14,120,4,0.4,0.6,3.6
+Side Choice,Waffle Fries,portion as on Family Pack,component,Family Pack,,98,44,4.8,1,0,0,253,12,1.7,0,1.7
+Meat Choice,Chopped Beef Brisket,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,1149,778,86,34,0,308,1737,2,0.7,0,84
+Meat Choice,Ham,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,640,240,27,11,0,240,4640,21,0,16,69
+Meat Choice,Jalapeno Cheddar Kielbasa,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,1520,1152,128,48,0,280,3600,16,0,8,64
+Meat Choice,Polish Style Kielbasa,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,1280,1008,112,40,0,320,3120,8,0,0,64
+Meat Choice,Pork Ribs,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,1498,963,107,41,0,354,6606,48,0,38,78
+Meat Choice,Red Hot Pork and Beef Sausage Link,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings)",,1520,1152,128,48,0,280,2800,8,0,8,64
+Meat Choice,Smoked Beef Brisket,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,1149,778,86,34,0,308,1737,2,0.7,0,84
+Meat Choice,Smoked Chicken,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,529,90,10,2,0,240,2636,26,0,16,80
+Meat Choice,Smoked Pork Butt,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,878,540,60,20,0,300,1579,4.2,0,3.5,80
+Meat Choice,Smoked Turkey,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,480,144,16,0,0,200,4080,8,0,0,72
+Side Choice,Asiago Cheese Creamed Spinach,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,386,255,28,17,0,76,1569,18,4.2,8.8,14
+Side Choice,Bacon and Onion Green Beans,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,106,53,5.9,2.4,0,0,1488,14,4.7,2.4,2.4
+Side Choice,Baked Potato Casserole,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,367,150,17,6.7,0,38,1209,44,5,2.5,9.2
+Side Choice,Barbecue Beans,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,350,0,0,0,0,0,1350,70,10,30,10
+Side Choice,Cabbage Slaw,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,357,201,22,3.7,0,12,1030,34,4.7,30,2.8
+Side Choice,Dickey's Potato Salad,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,324,73,8.1,1,0,10,1235,57,6.1,10,6.1
+Side Choice,Fried Okra,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,253,64,7.1,0.8,0,0,1303,66,5.8,5.7,8.6
+Side Choice,Jalapeno Beans,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,283,9.8,1.1,0,0,0,960,50,13,2.2,17
+Side Choice,Mac and Cheese,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,239,125,14,6.3,0,82,718,24,2.5,3.8,21
+Side Choice,Waffle Fries,portion as on Family Pack (6 servings),component,"Family Pack (6 servings); Family Pack (extra large, 8 servings); Picnic Pack (4 servings)",,586,261,29,5.8,0,0,1516,74,10,0,10
+Meat Choice,Chopped Beef Brisket,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar; Loaded Baker with Meat Box Lunch",,144,97,11,4.3,0,39,217,0.2,0.1,0,11
+Meat Choice,Ham,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar; Loaded Baker with Meat Box Lunch",,80,30,3.3,1.3,0,30,580,2.7,0,2,8.7
+Meat Choice,Jalapeno Cheddar Kielbasa,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar; Loaded Baker with Meat Box Lunch",,190,144,16,6,0,35,450,2,0,1,8
+Meat Choice,Polish Style Kielbasa,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar; Loaded Baker with Meat Box Lunch",,160,126,14,5,0,40,390,1,0,0,8
+Meat Choice,Pork Ribs,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,187,120,13,5.1,0,44,826,6,0,4.7,9.7
+Meat Choice,Red Hot Pork and Beef Sausage Link,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar",,190,144,16,6,0,35,350,1,0,1,8
+Meat Choice,Smoked Beef Brisket,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar; Loaded Baker with Meat Box Lunch",,144,97,11,4.3,0,39,217,0.2,0.1,0,11
+Meat Choice,Smoked Chicken,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar; Loaded Baker with Meat Box Lunch",,66,11,1.3,0.3,0,30,330,3.2,0,2,10
+Meat Choice,Smoked Pork Butt,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar; Loaded Baker with Meat Box Lunch",,110,68,7.5,2.5,0,38,197,0.5,0,0.4,10
+Meat Choice,Smoked Turkey,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving); Giant Stuffed Baker with Meat; Baker Bar; Loaded Baker with Meat Box Lunch",,60,18,2,0,0,25,510,1,0,0,9
+Side Choice,Asiago Cheese Creamed Spinach,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,48,32,3.5,2.1,0,9.6,196,2.3,0.5,1.1,1.8
+Side Choice,Bacon and Onion Green Beans,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,13,6.6,0.7,0.3,0,0,186,1.8,0.6,0.3,0.3
+Side Choice,Baked Potato Casserole,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,46,19,2.1,0.8,0,4.7,151,5.5,0.6,0.3,1.1
+Side Choice,Barbecue Beans,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,44,0,0,0,0,0,169,8.8,1.3,3.8,1.3
+Side Choice,Cabbage Slaw,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,45,25,2.8,0.5,0,1.5,129,4.3,0.6,3.7,0.4
+Side Choice,Dickey's Potato Salad,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,40,9.1,1,0.1,0,1.3,154,7.1,0.8,1.3,0.8
+Side Choice,Fried Okra,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,32,8,0.9,0.1,0,0,163,8.3,0.7,0.7,1.1
+Side Choice,Jalapeno Beans,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,35,1.2,0.1,0,0,0,120,6.3,1.6,0.3,2.2
+Side Choice,Mac and Cheese,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,30,16,1.7,0.8,0,10,90,3,0.3,0.5,2.7
+Side Choice,Waffle Fries,"portion as on Family Pack (extra large, 1 serving)",component,"Family Pack (extra large, 1 serving)",,73,33,3.6,0.7,0,0,189,9.2,1.3,0,1.3
+Meat Choice,Red Hot Pork and Beef Sausage,portion as on Picnic Pack,component,"Picnic Pack; Deluxe Sandwich Box Lunch; Deluxe Sandwich Box Lunch, Choose Two Sides; Standard Sandwich Box Lunch",,380,288,32,12,0,70,700,2,0,2,16
+Side Choice,Asiago Cheese Creamed Spinach,portion as on Picnic Pack,component,Picnic Pack,,97,64,7.1,4.2,0,19,392,4.6,1.1,2.2,3.6
+Side Choice,Bacon and Onion Green Beans,portion as on Picnic Pack,component,Picnic Pack,,27,13,1.5,0.6,0,0,372,3.5,1.2,0.6,0.6
+Side Choice,Baked Potato Casserole,portion as on Picnic Pack,component,Picnic Pack,,92,38,4.2,1.7,0,9.4,302,11,1.3,0.6,2.3
+Side Choice,Barbecue Beans,portion as on Picnic Pack,component,Picnic Pack,,88,0,0,0,0,0,338,18,2.5,7.5,2.5
+Side Choice,Cabbage Slaw,portion as on Picnic Pack,component,Picnic Pack,,89,50,5.6,0.9,0,3.1,257,8.6,1.2,7.4,0.7
+Side Choice,Dickey's Potato Salad,portion as on Picnic Pack,component,Picnic Pack,,81,18,2,0.3,0,2.5,309,14,1.5,2.5,1.5
+Side Choice,Fried Okra,portion as on Picnic Pack,component,Picnic Pack,,63,16,1.8,0.2,0,0,326,17,1.4,1.4,2.2
+Side Choice,Jalapeno Beans,portion as on Picnic Pack,component,Picnic Pack,,71,2.5,0.3,0,0,0,240,13,3.3,0.5,4.4
+Side Choice,Mac and Cheese,portion as on Picnic Pack,component,Picnic Pack,,60,31,3.5,1.6,0,20,180,6,0.6,0.9,5.4
+Side Choice,Waffle Fries,portion as on Picnic Pack,component,Picnic Pack,,147,65,7.3,1.5,0,0,379,18,2.5,0,2.5
+Meat Choice,Red Hot Pork and Beef Sausage,portion as on Picnic Pack (4 servings),component,Picnic Pack (4 servings),,1520,1152,128,48,0,280,2800,8,0,8,64
+Side Choice,Asiago Cheese Creamed Spinach,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,206,136,15,8.9,0,41,837,9.8,2.3,4.7,7.7
+Side Choice,Bacon and Onion Green Beans,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,57,28,3.2,1.3,0,0,794,7.6,2.5,1.3,1.3
+Side Choice,Baked Potato Casserole,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,196,80,8.9,3.6,0,20,645,24,2.7,1.3,4.9
+Side Choice,Barbecue Beans,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,187,0,0,0,0,0,720,37,5.3,16,5.3
+Side Choice,Cabbage Slaw,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,190,107,12,2,0,6.5,549,18,2.5,16,1.5
+Side Choice,Dickey's Potato Salad,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,173,39,4.3,0.5,0,5.4,659,30,3.2,5.4,3.2
+Side Choice,Fried Okra,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,135,34,3.8,0.4,0,0,695,35,3.1,3.1,4.6
+Side Choice,Jalapeno Beans,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,151,5.2,0.6,0,0,0,512,27,7,1.2,9.3
+Side Choice,Mac and Cheese,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,128,67,7.4,3.4,0,44,383,13,1.3,2,11
+Side Choice,Waffle Fries,"portion as on Texas Brisket Party Pack, Choose Three Sides",component,"Texas Brisket Party Pack, Choose Three Sides",,313,139,15,3.1,0,0,808,39,5.4,0,5.4
+Side Choice,Asiago Cheese Creamed Spinach,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,2473,1632,181,107,0,490,10044,118,27,56,92
+Side Choice,Bacon and Onion Green Beans,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,680,340,38,15,0,0,9525,91,30,15,15
+Side Choice,Baked Potato Casserole,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,2348,961,107,43,0,240,7738,283,32,16,59
+Side Choice,Barbecue Beans,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,2240,0,0,0,0,0,8640,448,64,192,64
+Side Choice,Cabbage Slaw,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,2283,1287,143,24,0,79,6591,219,30,189,18
+Side Choice,Dickey's Potato Salad,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,2074,467,52,6.5,0,65,7905,363,39,65,39
+Side Choice,Fried Okra,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,1619,410,46,5.2,0,0,8341,423,37,37,55
+Side Choice,Jalapeno Beans,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,1814,63,7,0,0,0,6141,321,84,14,112
+Side Choice,Mac and Cheese,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,1532,798,89,40,0,524,4596,153,16,24,137
+Side Choice,Waffle Fries,"portion as on Texas Brisket Party Pack, Choose Three Sides (12 servings)",component,"Texas Brisket Party Pack, Choose Three Sides (12 servings)",,3751,1672,186,37,0,0,9701,472,64,0.1,64
+Rub Choice,Lemon Pepper,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs",component,"Wing Family Pack, Choose Two Different Sauces or Rubs",,2.2,0.4,0,0,0,0,263,0.4,0.1,0.1,0.1
+Rub Choice,Rib Rub,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs",component,"Wing Family Pack, Choose Two Different Sauces or Rubs",,4.2,0,0,0,0,0,307,1,0,0.8,0
+Sauce Choice,Buffalo,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs",component,"Wing Family Pack, Choose Two Different Sauces or Rubs",,7.5,4,0.4,0.1,0,0,873,0.7,0,0.2,0.2
+Sauce Choice,Carolina Barbecue,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs",component,"Wing Family Pack, Choose Two Different Sauces or Rubs",,24,1.3,0.2,0,0,0,228,5.1,0.2,4.1,0.2
+Sauce Choice,Hot Buffalo,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs",component,"Wing Family Pack, Choose Two Different Sauces or Rubs",,9.7,4.7,0.5,0.1,0,0,873,1,0.2,0.2,0.2
+Sauce Choice,Original Barbecue,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs",component,"Wing Family Pack, Choose Two Different Sauces or Rubs",,30,0,0,0,0,0,200,7,0,6,0
+Sauce Choice,Sweet Barbecue,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs",component,"Wing Family Pack, Choose Two Different Sauces or Rubs",,50,0,0,0,0,0,155,12,0,9,0
+Sauce Choice,Texas Hot Barbecue,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs",component,"Wing Family Pack, Choose Two Different Sauces or Rubs",,20,2.4,0.3,0,0,0,609,4.1,0.1,3.1,0.1
+Rub Choice,Lemon Pepper,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings)",component,"Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings); 18 Piece Rib Platter",,13,2.3,0.3,0.2,0,0,1576,2.3,0.6,0.4,0.3
+Rub Choice,Rib Rub,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings)",component,"Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings); 18 Piece Rib Platter",,25,0,0,0,0,0,1840,6,0,5,0
+Sauce Choice,Buffalo,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings)",component,"Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings); 12 Piece Rib Platter",,45,24,2.7,0.4,0,0,5235,4.1,0,1,1.1
+Sauce Choice,Carolina Barbecue,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings)",component,"Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings); 12 Piece Rib Platter",,143,8.1,0.9,0.1,0,0,1367,31,0.9,25,1.2
+Sauce Choice,Hot Buffalo,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings)",component,"Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings); 12 Piece Rib Platter",,58,28,3.1,0.4,0,0,5237,5.9,1.3,1,1.2
+Sauce Choice,Original Barbecue,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings)",component,"Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings); 12 Piece Rib Platter",,180,0,0,0,0,0,1200,42,0,36,0
+Sauce Choice,Sweet Barbecue,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings)",component,"Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings); 12 Piece Rib Platter",,301,0,0,0,0,0,932,73,0,54,0
+Sauce Choice,Texas Hot Barbecue,"portion as on Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings)",component,"Wing Family Pack, Choose Two Different Sauces or Rubs (6 servings); 12 Piece Rib Platter",,122,14,1.6,0.2,0,0,3653,24,0.8,19,0.8
+Sauce Choice,Buffalo Barbecue,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,2.5,1.3,0.1,0,0,0,291,0.2,0,0.1,0.1
+Sauce Choice,Buffalo Hot,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,3.2,1.6,0.2,0,0,0,291,0.3,0.1,0.1,0.1
+Sauce Choice,Carolina,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,8,0.5,0.1,0,0,0,76,1.7,0.1,1.4,0.1
+Sauce Choice,Original,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,10,0,0,0,0,0,67,2.3,0,2,0
+Sauce Choice,Spicy,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,11,0.2,0,0,0,0,67,2.4,0.1,2,0
+Sauce Choice,Sweet,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,17,0,0,0,0,0,52,4,0,3,0
+Sauce Choice,Texas Hot,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,6.8,0.8,0.1,0,0,0,203,1.4,0,1,0
+Wing Rub Choice,Lemon Pepper,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,0.5,0.1,0,0,0,0,66,0.1,0,0,0
+Wing Rub Choice,Rib Rub,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,1,0,0,0,0,0,77,0.3,0,0.2,0
+Wing Sauce Choice,Buffalo,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,3.7,2,0.2,0,0,0,436,0.3,0,0.1,0.1
+Wing Sauce Choice,Carolina Barbecue,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,12,0.7,0.1,0,0,0,114,2.6,0.1,2.1,0.1
+Wing Sauce Choice,Hot Buffalo,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,4.8,2.4,0.3,0,0,0,436,0.5,0.1,0.1,0.1
+Wing Sauce Choice,Original Barbecue,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,15,0,0,0,0,0,100,3.5,0,3,0
+Wing Sauce Choice,Spicy Barbecue,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,16,0.3,0,0,0,0,100,3.6,0.1,3,0
+Wing Sauce Choice,Sweet Barbecue,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,25,0,0,0,0,0,78,6.1,0,4.5,0
+Wing Sauce Choice,Texas Hot Barbecue,portion as on Wings and Ribs Party Pack,component,Wings and Ribs Party Pack,,10,1.2,0.1,0,0,0,304,2,0.1,1.5,0.1
+Sauce Choice,Buffalo Barbecue,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,30,16,1.8,0.3,0,0,3490,2.8,0,0.7,0.7
+Sauce Choice,Buffalo Hot,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,39,19,2.1,0.3,0,0,3491,3.9,0.9,0.7,0.8
+Sauce Choice,Carolina,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,96,5.4,0.6,0,0,0,912,20,0.6,17,0.8
+Sauce Choice,Original,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,120,0,0,0,0,0,800,28,0,24,0
+Sauce Choice,Spicy,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,129,2.8,0.3,0,0,0,801,29,0.9,24,0.1
+Sauce Choice,Sweet,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,201,0,0,0,0,0,621,48,0,36,0
+Sauce Choice,Texas Hot,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,81,9.4,1,0.1,0,0,2436,16,0.6,12,0.5
+Wing Rub Choice,Lemon Pepper,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,6.5,1.1,0.1,0.1,0,0,788,1.2,0.3,0.2,0.2
+Wing Rub Choice,Rib Rub,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,13,0,0,0,0,0,920,3,0,2.5,0
+Wing Sauce Choice,Buffalo,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,45,24,2.7,0.4,0,0,5235,4.1,0,1,1.1
+Wing Sauce Choice,Carolina Barbecue,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,143,8.1,0.9,0.1,0,0,1367,31,0.9,25,1.2
+Wing Sauce Choice,Hot Buffalo,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,58,28,3.1,0.4,0,0,5237,5.9,1.3,1,1.2
+Wing Sauce Choice,Original Barbecue,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,180,0,0,0,0,0,1200,42,0,36,0
+Wing Sauce Choice,Spicy Barbecue,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,193,4.1,0.5,0,0,0,1201,44,1.3,36,0.2
+Wing Sauce Choice,Sweet Barbecue,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,301,0,0,0,0,0,932,73,0,54,0
+Wing Sauce Choice,Texas Hot Barbecue,portion as on Wings and Ribs Party Pack (12 servings),component,Wings and Ribs Party Pack (12 servings),,122,14,1.6,0.2,0,0,3653,24,0.8,19,0.8
+Rub Choice,Lemon Pepper,portion as on 12 Piece Rib Platter,component,"12 Piece Rib Platter; 24 Piece Rib Platter, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",,8.7,1.5,0.2,0.1,0,0,1051,1.6,0.4,0.3,0.2
+Rub Choice,Rib Rub,portion as on 12 Piece Rib Platter,component,"12 Piece Rib Platter; 24 Piece Rib Platter, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",,17,0,0,0,0,0,1227,4,0,3.3,0
+Sauce Choice,Buffalo,portion as on 18 Piece Rib Platter,component,18 Piece Rib Platter,,52,28,3.1,0.5,0,0,6108,4.8,0,1.2,1.2
+Sauce Choice,Carolina Barbecue,portion as on 18 Piece Rib Platter,component,18 Piece Rib Platter,,167,9.4,1,0.1,0,0,1595,36,1,29,1.4
+Sauce Choice,Hot Buffalo,portion as on 18 Piece Rib Platter,component,18 Piece Rib Platter,,68,33,3.7,0.5,0,0,6110,6.8,1.5,1.2,1.4
+Sauce Choice,Original Barbecue,portion as on 18 Piece Rib Platter,component,18 Piece Rib Platter,,210,0,0,0,0,0,1400,49,0,42,0
+Sauce Choice,Sweet Barbecue,portion as on 18 Piece Rib Platter,component,18 Piece Rib Platter,,352,0,0,0,0,0,1088,85,0,63,0
+Sauce Choice,Texas Hot Barbecue,portion as on 18 Piece Rib Platter,component,18 Piece Rib Platter,,142,16,1.8,0.2,0,0,4262,29,1,22,0.9
+Rub Choice,Lemon Pepper,portion as on 24 Piece Rib Platter,component,24 Piece Rib Platter,,17,3,0.3,0.2,0,0,2102,3.1,0.9,0.5,0.5
+Rub Choice,Rib Rub,portion as on 24 Piece Rib Platter,component,24 Piece Rib Platter,,33,0,0,0,0,0,2453,8,0,6.7,0
+Sauce Choice,Buffalo,portion as on 24 Piece Rib Platter,component,24 Piece Rib Platter,,60,32,3.6,0.5,0,0,6981,5.5,0,1.3,1.4
+Sauce Choice,Carolina Barbecue,portion as on 24 Piece Rib Platter,component,24 Piece Rib Platter,,191,11,1.2,0.1,0,0,1823,41,1.2,33,1.6
+Sauce Choice,Hot Buffalo,portion as on 24 Piece Rib Platter,component,24 Piece Rib Platter,,77,38,4.2,0.5,0,0,6982,7.8,1.8,1.3,1.7
+Sauce Choice,Original Barbecue,portion as on 24 Piece Rib Platter,component,24 Piece Rib Platter,,240,0,0,0,0,0,1600,56,0,48,0
+Sauce Choice,Sweet Barbecue,portion as on 24 Piece Rib Platter,component,24 Piece Rib Platter,,402,0,0,0,0,0,1243,97,0,72,0
+Sauce Choice,Texas Hot Barbecue,portion as on 24 Piece Rib Platter,component,24 Piece Rib Platter,,162,19,2.1,0.3,0,0,4871,33,1.1,25,1.1
+Sauce Choice,Buffalo,"portion as on 24 Piece Rib Platter, Choose Two Different Sauces or Rubs",component,"24 Piece Rib Platter, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",,30,16,1.8,0.3,0,0,3490,2.8,0,0.7,0.7
+Sauce Choice,Carolina Barbecue,"portion as on 24 Piece Rib Platter, Choose Two Different Sauces or Rubs",component,"24 Piece Rib Platter, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",,96,5.4,0.6,0,0,0,912,20,0.6,17,0.8
+Sauce Choice,Hot Buffalo,"portion as on 24 Piece Rib Platter, Choose Two Different Sauces or Rubs",component,"24 Piece Rib Platter, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",,39,19,2.1,0.3,0,0,3491,3.9,0.9,0.7,0.8
+Sauce Choice,Original Barbecue,"portion as on 24 Piece Rib Platter, Choose Two Different Sauces or Rubs",component,"24 Piece Rib Platter, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",,120,0,0,0,0,0,800,28,0,24,0
+Sauce Choice,Sweet Barbecue,"portion as on 24 Piece Rib Platter, Choose Two Different Sauces or Rubs",component,"24 Piece Rib Platter, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",,201,0,0,0,0,0,621,48,0,36,0
+Sauce Choice,Texas Hot Barbecue,"portion as on 24 Piece Rib Platter, Choose Two Different Sauces or Rubs",component,"24 Piece Rib Platter, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 18, Choose Two Different Sauces or Rubs",,81,9.4,1,0.1,0,0,2436,16,0.6,12,0.5
+Rub Choice,Lemon Pepper,portion as on 6 Piece Rib Platter,component,"6 Piece Rib Platter; Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs",,4.3,0.8,0.1,0.1,0,0,525,0.8,0.2,0.1,0.1
+Rub Choice,Rib Rub,portion as on 6 Piece Rib Platter,component,"6 Piece Rib Platter; Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs",,8.3,0,0,0,0,0,613,2,0,1.7,0
+Sauce Choice,Buffalo,portion as on 6 Piece Rib Platter,component,"6 Piece Rib Platter; Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",,22,12,1.3,0.2,0,0,2618,2.1,0,0.5,0.5
+Sauce Choice,Carolina Barbecue,portion as on 6 Piece Rib Platter,component,"6 Piece Rib Platter; Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",,72,4,0.5,0,0,0,684,15,0.5,12,0.6
+Sauce Choice,Hot Buffalo,portion as on 6 Piece Rib Platter,component,"6 Piece Rib Platter; Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",,29,14,1.6,0.2,0,0,2618,2.9,0.7,0.5,0.6
+Sauce Choice,Original Barbecue,portion as on 6 Piece Rib Platter,component,"6 Piece Rib Platter; Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",,90,0,0,0,0,0,600,21,0,18,0
+Sauce Choice,Sweet Barbecue,portion as on 6 Piece Rib Platter,component,"6 Piece Rib Platter; Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",,151,0,0,0,0,0,466,36,0,27,0
+Sauce Choice,Texas Hot Barbecue,portion as on 6 Piece Rib Platter,component,"6 Piece Rib Platter; Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",,61,7.1,0.8,0.1,0,0,1827,12,0.4,9.3,0.4
+Rub Choice,Lemon Pepper,portion as on 9 Piece Rib Platter,component,"9 Piece Rib Platter; Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",,6.5,1.1,0.1,0.1,0,0,788,1.2,0.3,0.2,0.2
+Rub Choice,Rib Rub,portion as on 9 Piece Rib Platter,component,"9 Piece Rib Platter; Smoked Chicken Wings, 12, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 24, Choose Two Different Sauces or Rubs",,13,0,0,0,0,0,920,3,0,2.5,0
+Sauce Choice,Buffalo,portion as on 9 Piece Rib Platter,component,9 Piece Rib Platter,,26,14,1.6,0.2,0,0,3054,2.4,0,0.6,0.6
+Sauce Choice,Carolina Barbecue,portion as on 9 Piece Rib Platter,component,9 Piece Rib Platter,,84,4.7,0.5,0,0,0,798,18,0.5,15,0.7
+Sauce Choice,Hot Buffalo,portion as on 9 Piece Rib Platter,component,9 Piece Rib Platter,,34,16,1.8,0.2,0,0,3055,3.4,0.8,0.6,0.7
+Sauce Choice,Original Barbecue,portion as on 9 Piece Rib Platter,component,9 Piece Rib Platter,,105,0,0,0,0,0,700,25,0,21,0
+Sauce Choice,Sweet Barbecue,portion as on 9 Piece Rib Platter,component,9 Piece Rib Platter,,176,0,0,0,0,0,544,42,0,31,0
+Sauce Choice,Texas Hot Barbecue,portion as on 9 Piece Rib Platter,component,9 Piece Rib Platter,,71,8.2,0.9,0.1,0,0,2131,14,0.5,11,0.5
+Rub Choice,Lemon Pepper,"portion as on Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",component,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",,3.3,0.6,0.1,0,0,0,394,0.6,0.2,0.1,0.1
+Rub Choice,Rib Rub,"portion as on Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",component,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",,6.3,0,0,0,0,0,460,1.5,0,1.3,0
+Sauce Choice,Buffalo,"portion as on Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",component,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs",,15,8,0.9,0.1,0,0,1745,1.4,0,0.3,0.4
+Sauce Choice,Carolina Barbecue,"portion as on Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",component,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs; Loaded Baker with Meat Box Lunch",,48,2.7,0.3,0,0,0,456,10,0.3,8.3,0.4
+Sauce Choice,Hot Buffalo,"portion as on Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",component,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs",,19,9.4,1,0.1,0,0,1746,2,0.4,0.3,0.4
+Sauce Choice,Original Barbecue,"portion as on Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",component,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs; Loaded Baker with Meat Box Lunch",,60,0,0,0,0,0,400,14,0,12,0
+Sauce Choice,Sweet Barbecue,"portion as on Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",component,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs; Loaded Baker with Meat Box Lunch",,100,0,0,0,0,0,311,24,0,18,0
+Sauce Choice,Texas Hot Barbecue,"portion as on Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs",component,"Smoked Chicken Wings, 6, Choose Two Different Sauces or Rubs; Smoked Chicken Wings, 9, Choose Two Different Sauces or Rubs; Loaded Baker with Meat Box Lunch",,41,4.7,0.5,0.1,0,0,1218,8.2,0.3,6.2,0.3
+Beverage Choice,Barq's Root Beer,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,266,0,0,0,0,0,58,72,0,72,0
+Beverage Choice,Coke,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,238,0,0,0,0,0,14,65,0,65,0
+Beverage Choice,Coke Zero,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,1.7,0,0,0,0,0,67,0.2,0,0,0
+Beverage Choice,Diet Coke,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,0,0,0,0,0,0,24,0,0,0,0
+Beverage Choice,Dr Pepper,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,264,0,0,0,0,0,84,65,0,65,0
+Beverage Choice,Fanta Orange Soda,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,282,0,0,0,0,0,88,70,0,70,0
+Beverage Choice,Hi-C Fruit Punch,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,250,0,0,0,0,0,22,67,0,67,0
+Beverage Choice,Iced Tea,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,0,0,0,0,0,0,12,0,0,0,0
+Beverage Choice,Lemonade,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,88,0,0,0,0,0,8,22,0,22,0
+Beverage Choice,Sprite,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,233,0,0,0,0,0,53,62,0,62,0
+Beverage Choice,Sweet Tea,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage",,233,0,0,0,0,0,11,58,0,58,0
+Side Choice,Asiago Cheese Creamed Spinach,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Chicken Nuggets; Kids Slider",,155,102,11,6.7,0,31,628,7.4,1.7,3.5,5.8
+Side Choice,Bacon and Onion Green Beans,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Chicken Nuggets; Kids Slider",,43,21,2.4,0.9,0,0,595,5.7,1.9,0.9,0.9
+Side Choice,Barbecue Beans,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Chicken Nuggets; Kids Slider",,140,0,0,0,0,0,540,28,4,12,4
+Side Choice,Cabbage Slaw,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Chicken Nuggets; Kids Slider",,143,80,8.9,1.5,0,4.9,412,14,1.9,12,1.1
+Side Choice,Dickey's Potato Salad,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Chicken Nuggets; Kids Slider",,130,29,3.2,0.4,0,4.1,494,23,2.4,4.1,2.4
+Side Choice,Fried Okra,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Slider",,152,38,4.3,0.5,0,0,782,40,3.5,3.4,5.2
+Side Choice,Mac and Cheese,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Chicken Nuggets; Kids Slider",,96,50,5.5,2.5,0,33,287,9.6,1,1.5,8.6
+Side Choice,Waffle Fries,"portion as on 3 Rib Combo Texas Sized, Choose Two Sides and One Beverage",component,"3 Rib Combo Texas Sized, Choose Two Sides and One Beverage; 3 Rib Combo, Choose One Side and One Beverage; 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage; Brisket Sandwich Combo Texas Sized, Choose Two Sides and One Beverages; Brisket Sandwich Combo, Choose One Side and One Beverage; Pulled Pork Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Pulled Pork Sandwich Combo, Choose One Side and One Beverage; Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage; Smoked Chicken Sandwich Combo Texas Sized, Choose Two Sides and One Beverage; Smoked Chicken Sandwich Combo, Choose One Side and One Beverage; Westerner Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Westerner Combo, Choose One Meat, One Side, and One Beverage; Kids Slider",,352,157,17,3.5,0,0,909,44,6,0,6
+Dipping Sauce Choice,Housemade Blue Cheese,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",,314,295,33,6.1,0,11,441,0.7,0,0.6,2.9
+Dipping Sauce Choice,Housemade Ranch,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",,225,208,23,3.3,0,2.2,286,2.7,0,1.8,1.3
+Dipping Sauce Choice,Jalapeno Cheese,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",,53,36,4,0.9,0,0,400,4.4,0,0.9,0.9
+Wing Rub Choice,Lemon Pepper,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",,8.7,1.5,0.2,0.1,0,0,1051,1.6,0.4,0.3,0.2
+Wing Rub Choice,Rib Rub,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",,17,0,0,0,0,0,1227,4,0,3.3,0
+Wing Sauce Choice,Buffalo,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",,15,8,0.9,0.1,0,0,1745,1.4,0,0.3,0.4
+Wing Sauce Choice,Carolina Barbecue,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",,48,2.7,0.3,0,0,0,456,10,0.3,8.3,0.4
+Wing Sauce Choice,Hot Buffalo,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",,19,9.4,1,0.1,0,0,1746,2,0.4,0.3,0.4
+Wing Sauce Choice,Original Barbecue,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",,60,0,0,0,0,0,400,14,0,12,0
+Wing Sauce Choice,Sweet Barbecue,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage; 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",,100,0,0,0,0,0,311,24,0,18,0
+Wing Sauce Choice,Texas Hot Barbecue,"portion as on 6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",component,"6 Piece Wing Combo Texas Sized, Choose One Sauce or Rub, Two Sides, and One Beverage",,41,4.7,0.5,0.1,0,0,1218,8.2,0.3,6.2,0.3
+Wing Sauce Choice,Carolina Barbecue Sauce,"portion as on 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",component,"6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",,48,2.7,0.3,0,0,0,456,10,0.3,8.3,0.4
+Wing Sauce Choice,Texas Hot Barbecue Sauce,"portion as on 6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",component,"6 Piece Wing Combo, Choose One Sauce or Seasoning, One Side, and One Beverage",,41,4.7,0.5,0.1,0,0,1218,8.2,0.3,6.2,0.3
+Meat Choice,Jalapeno Cheddar Sausage,"portion as on Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage",component,"Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage",,380,288,32,12,0,70,900,4,0,2,16
+Meat Choice,Polish Sausage,"portion as on Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage",component,"Sausage Sandwich Combo Texas Sized, Choose One Meat, Two Sides, and One Beverage; Sausage Sandwich Combo, Choose One Meat, One Side, and One Beverage",,320,252,28,10,0,80,780,2,0,0,16
+Seasoning Choice,Cajun Spiced,"portion as on Hand Cut Fries (large, 1 serving)",component,"Hand Cut Fries (large, 1 serving)",,14,1.2,0.1,0,0,0,719,2.6,0.8,0,0.5
+Seasoning Choice,Hot,"portion as on Hand Cut Fries (large, 1 serving)",component,"Hand Cut Fries (large, 1 serving)",,10,0,0,0,0,0,1000,2,0,0,0
+Seasoning Choice,Seasoned,"portion as on Hand Cut Fries (large, 1 serving)",component,"Hand Cut Fries (large, 1 serving)",,7.2,0.6,0.1,0,0,0,1032,1.5,0.1,0.1,0.2
+Seasoning Choice,Cajun Spiced,"portion as on Hand Cut Fries (regular, 1 serving)",component,"Hand Cut Fries (regular, 1 serving)",,6.8,0.6,0.1,0,0,0,359,1.3,0.4,0,0.2
+Seasoning Choice,Hot,"portion as on Hand Cut Fries (regular, 1 serving)",component,"Hand Cut Fries (regular, 1 serving)",,5,0,0,0,0,0,500,1,0,0,0
+Seasoning Choice,Seasoned,"portion as on Hand Cut Fries (regular, 1 serving)",component,"Hand Cut Fries (regular, 1 serving)",,3.6,0.3,0,0,0,0,516,0.7,0.1,0,0.1
+Side Choice,Fried Okra,portion as on Kids Chicken Nuggets,component,Kids Chicken Nuggets,,101,26,2.8,0.3,0,0,521,26,2.3,2.3,3.5
+Side Choice,Waffle Fries,portion as on Kids Chicken Nuggets,component,Kids Chicken Nuggets,,234,105,12,2.3,0,0,606,29,4,0,4
+Meat Choice,Red Hot Pork and Beef Sausage Link,"portion as on Kids Plate, Choose One Meat and Two Sides",component,"Kids Plate, Choose One Meat and Two Sides; Kids Slider; Westerner Sandwich Plate, Choose Two Meats and Two Sides",,285,216,24,9,0,53,525,1.5,0,1.5,12
+Topping Choice,Butter,portion as on Baker Bar,component,Baker Bar,,162,146,16,3,3,0,152,0,0,0,0
+Topping Choice,Cheese,portion as on Baker Bar,component,Baker Bar,,110,81,9,5,0,30,180,1,0,0,7
+Topping Choice,Diced Bacon,portion as on Baker Bar,component,Baker Bar,,120,72,8,4,0,40,800,0,0,0,12
+Topping Choice,Green Onions,portion as on Baker Bar,component,Baker Bar,,5.4,0.2,0,0,0,0,2.3,1,0.4,0.3,0.3
+Topping Choice,Sour Cream,portion as on Baker Bar,component,Baker Bar,,57,43,4.7,3.3,0,14,43,1.9,0,0.9,0.9
+Meat Choice,Chopped Beef Brisket,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,269,182,20,8,0,72,407,0.5,0.2,0,20
+Meat Choice,Ham,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,150,56,6.3,2.5,0,56,1088,5,0,3.8,16
+Meat Choice,Jalapeno Cheddar Kielbasa,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,356,270,30,11,0,66,844,3.8,0,1.9,15
+Meat Choice,Polish Style Kielbasa,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,300,236,26,9.4,0,75,731,1.9,0,0,15
+Meat Choice,Pork Ribs,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,351,226,25,9.5,0,83,1548,11,0,8.8,18
+Meat Choice,Red Hot Pork and Beef Sausage Link,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,356,270,30,11,0,66,656,1.9,0,1.9,15
+Meat Choice,Smoked Beef Brisket,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,269,182,20,8,0,72,407,0.5,0.2,0,20
+Meat Choice,Smoked Chicken,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,124,21,2.3,0.5,0,56,618,6,0,3.7,19
+Meat Choice,Smoked Pork Butt,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,206,127,14,4.7,0,70,370,1,0,0.8,19
+Meat Choice,Smoked Turkey,"portion as on Delivery Buffet, Choose Two Meats and Three Sides",component,"Delivery Buffet, Choose Two Meats and Three Sides; Full Buffet, Choose Two Meats and Three Sides",,113,34,3.8,0,0,47,956,1.9,0,0,17
+Meat Choice,Red Hot Pork and Beef Sausage,portion as on Deluxe Westerner Box Lunch,component,"Deluxe Westerner Box Lunch; Deluxe Westerner Box Lunch, Choose Two Sides; Standard Westerner Box Lunch",,570,432,48,18,0,105,1050,3,0,3,24
+Chip Choice,BBQ,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,240,135,15,1.5,0,0,225,23,1.5,3,3
+Chip Choice,Original,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,240,135,15,2.3,0,0,255,23,1.5,0,3
+Chip Choice,Sour Cream and Onion,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,240,135,15,1.5,0,0,240,23,1.5,0,3
+Sauce Choice,Buffalo Barbecue,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch; Loaded Baker with Meat Box Lunch,,15,8,0.9,0.1,0,0,1745,1.4,0,0.3,0.4
+Sauce Choice,Buffalo Hot,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,19,9.4,1,0.1,0,0,1746,2,0.4,0.3,0.4
+Sauce Choice,Carolina,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,48,2.7,0.3,0,0,0,456,10,0.3,8.3,0.4
+Sauce Choice,Original,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,60,0,0,0,0,0,400,14,0,12,0
+Sauce Choice,Spicy,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,64,1.4,0.2,0,0,0,400,15,0.4,12,0.1
+Sauce Choice,Sweet,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,100,0,0,0,0,0,311,24,0,18,0
+Sauce Choice,Texas Hot,portion as on Holiday Deluxe Box Lunch,component,Holiday Deluxe Box Lunch; Holiday Standard Box Lunch,,41,4.7,0.5,0.1,0,0,1218,8.2,0.3,6.2,0.3
+Meat Choice,Red Hot Pork and Beef Sausage,portion as on Loaded Baker with Meat Box Lunch,component,Loaded Baker with Meat Box Lunch,,190,144,16,6,0,35,350,1,0,1,8
+Sauce Choice,Buffalo Hot Barbecue,portion as on Loaded Baker with Meat Box Lunch,component,Loaded Baker with Meat Box Lunch,,19,9.4,1,0.1,0,0,1746,2,0.4,0.3,0.4
+Sauce Choice,Spicy Barbecue,portion as on Loaded Baker with Meat Box Lunch,component,Loaded Baker with Meat Box Lunch,,64,1.4,0.2,0,0,0,400,15,0.4,12,0.1
+Meat Choice,Red Hot Pork and Beef Sausage,portion as on Sliders Platter (1 slider),component,Sliders Platter (1 slider),,143,108,12,4.5,0,26,263,0.8,0,0.8,6
+Meat Choice,Chopped Beef Brisket,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,1292,876,97,38,0,347,1954,2.2,0.8,0,95
+Meat Choice,Ham,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,720,270,30,12,0,270,5220,24,0,18,78
+Meat Choice,Jalapeno Cheddar Kielbasa,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,1710,1296,144,54,0,315,4050,18,0,9,72
+Meat Choice,Polish Style Kielbasa,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,1440,1134,126,45,0,360,3510,9,0,0,72
+Meat Choice,Red Hot Pork and Beef Sausage,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,1710,1296,144,54,0,315,3150,9,0,9,72
+Meat Choice,Smoked Beef Brisket,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,1292,876,97,38,0,347,1954,2.2,0.8,0,95
+Meat Choice,Smoked Chicken,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,595,101,11,2.3,0,270,2966,29,0,18,90
+Meat Choice,Smoked Pork Butt,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,987,608,68,23,0,338,1776,4.8,0,4,90
+Meat Choice,Smoked Turkey,portion as on Sliders Platter (12 sliders),component,Sliders Platter (12 sliders),,540,162,18,0,0,225,4590,9,0,0,81
+Chip Choice,Fritos,portion as on Standard Sandwich Box Lunch,component,Standard Sandwich Box Lunch; Standard Westerner Box Lunch,,320,180,20,3,0,0,340,30,2,0,4
+Chip Choice,Lays BBQ Potato Chips,portion as on Standard Sandwich Box Lunch,component,Standard Sandwich Box Lunch; Standard Westerner Box Lunch,,240,135,15,1.5,0,0,225,23,1.5,3,3
+Chip Choice,Lays Potato Chips,portion as on Standard Sandwich Box Lunch,component,Standard Sandwich Box Lunch; Standard Westerner Box Lunch,,240,135,15,2.3,0,0,255,23,1.5,0,3
+Chip Choice,Lays Sour Cream and Onion Potato Chips,portion as on Standard Sandwich Box Lunch,component,Standard Sandwich Box Lunch; Standard Westerner Box Lunch,,240,135,15,1.5,0,0,240,23,1.5,0,3

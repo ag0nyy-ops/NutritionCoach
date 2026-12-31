@@ -1,0 +1,28 @@
+{
+ "chain": "P.F. Chang's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.pfchangs.com/docs/default-source/pdf/pfc-national-menu-nutrition-holiday-2026.pdf?sfvrsn=c1edf3f2_14",
+   "what": "P.F. Chang's national menu nutrition PDF (holiday 2026, 'Revised October, 2026'), linked from pfchangs.com/nutrition. Servings, calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugar and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer and checked for a full set of columns. Wrapped names are joined, printed g / mg units dropped, and a name printed more than once with different values gets a section suffix. Values are as printed, likely typos included. Serving weights are not published. Kids Soda is printed as ranges with a column missing and is left out.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "rice and noodle choices",
+   "proteins for salads and soups",
+   "extra protein",
+   "sides"
+  ],
+  "note": "Many entrée values do not include rice; add the rice row chosen."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

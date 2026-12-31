@@ -1,0 +1,2898 @@
+{
+ "chain": "Bahama Breeze",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://media.bahamabreeze.com/images/site/ext/nutrition/Bahama_Breeze_Nutrition_Guide.pdf",
+   "what": "Bahama Breeze's Nutrition Guide PDF, 'Effective: May 4, 2026', linked from bahamabreeze.com/nutrition. Calories, total fat, saturated fat, trans fat, sodium, carbohydrates, protein, fiber, calories from fat, cholesterol and sugars.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer and checked for a full set of columns. 'Less than 1 g' is written <1 and 'less than 5 mg' <5. Dishes repeated with the same values are kept once. Serving weights are not published.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "side choices for handhelds and combos",
+   "kids' sides and drinks",
+   "burger cheese choices"
+  ],
+  "note": "Side choices are not included in handhelds or combos; add them."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Appetizers",
+   "name": "Beef Empanadas",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1140,
+    "fat_g": 62,
+    "sat_fat_g": 25,
+    "trans_fat_g": 1,
+    "sodium_mg": 1540,
+    "carb_g": 119,
+    "protein_g": 27,
+    "fiber_g": 5,
+    "cal_from_fat": 560,
+    "chol_mg": 110,
+    "sugar_g": 34
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Creamy Spinach Dip",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1350,
+    "fat_g": 94,
+    "sat_fat_g": 34,
+    "trans_fat_g": 0,
+    "sodium_mg": 2170,
+    "carb_g": 103,
+    "protein_g": 25,
+    "fiber_g": 13,
+    "cal_from_fat": 850,
+    "chol_mg": 15,
+    "sugar_g": 8
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Yuca Cheese Sticks",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1240,
+    "fat_g": 91,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1.5,
+    "sodium_mg": 2030,
+    "carb_g": 93,
+    "protein_g": 13,
+    "fiber_g": 8,
+    "cal_from_fat": 820,
+    "chol_mg": 80,
+    "sugar_g": 5
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Tostones",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 960,
+    "fat_g": 52,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "sodium_mg": 1870,
+    "carb_g": 85,
+    "protein_g": 39,
+    "fiber_g": 8,
+    "cal_from_fat": 460,
+    "chol_mg": 120,
+    "sugar_g": 6
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Whole Jamaican Jerk Wings",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1020,
+    "fat_g": 66,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "sodium_mg": 3450,
+    "carb_g": 25,
+    "protein_g": 82,
+    "fiber_g": 0,
+    "cal_from_fat": 600,
+    "chol_mg": 495,
+    "sugar_g": 22
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Classic Chicken Wings - Spicy Habanero BBQ",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 38,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 1830,
+    "carb_g": 55,
+    "protein_g": 58,
+    "fiber_g": 0,
+    "cal_from_fat": 350,
+    "chol_mg": 355,
+    "sugar_g": 47
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Classic Chicken Wings - Buffalo",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 850,
+    "fat_g": 65,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "sodium_mg": 4640,
+    "carb_g": 7,
+    "protein_g": 59,
+    "fiber_g": 3,
+    "cal_from_fat": 590,
+    "chol_mg": 345,
+    "sugar_g": 2
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Crab and Three Cheese Dip",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1190,
+    "fat_g": 80,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1.5,
+    "sodium_mg": 1500,
+    "carb_g": 78,
+    "protein_g": 41,
+    "fiber_g": 9,
+    "cal_from_fat": 720,
+    "chol_mg": 190,
+    "sugar_g": 7
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Crispy Conch Fritters",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 850,
+    "fat_g": 33,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 2410,
+    "carb_g": 114,
+    "protein_g": 27,
+    "fiber_g": 7,
+    "cal_from_fat": 290,
+    "chol_mg": 90,
+    "sugar_g": 50
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Coconut Shrimp",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 36,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "sodium_mg": 1250,
+    "carb_g": 53,
+    "protein_g": 19,
+    "fiber_g": 4,
+    "cal_from_fat": 320,
+    "chol_mg": 105,
+    "sugar_g": 19
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Firecracker Shrimp",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1350,
+    "fat_g": 99,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "sodium_mg": 2690,
+    "carb_g": 76,
+    "protein_g": 39,
+    "fiber_g": 3,
+    "cal_from_fat": 890,
+    "chol_mg": 320,
+    "sugar_g": 8
+   }
+  },
+  {
+   "section": "Soup & Salad",
+   "name": "Bahamian Seafood Chowder (Cup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 21,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "sodium_mg": 630,
+    "carb_g": 7,
+    "protein_g": 5,
+    "fiber_g": "<1",
+    "cal_from_fat": 190,
+    "chol_mg": 75,
+    "sugar_g": 3
+   }
+  },
+  {
+   "section": "Soup & Salad",
+   "name": "Bahamian Seafood Chowder (Bowl)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 42,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "sodium_mg": 1260,
+    "carb_g": 15,
+    "protein_g": 9,
+    "fiber_g": 1,
+    "cal_from_fat": 380,
+    "chol_mg": 150,
+    "sugar_g": 6
+   }
+  },
+  {
+   "section": "Soup & Salad",
+   "name": "Oyster Crackers",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 50,
+    "carb_g": 11,
+    "protein_g": 1,
+    "fiber_g": "<1",
+    "cal_from_fat": 15,
+    "chol_mg": 0,
+    "sugar_g": 0
+   }
+  },
+  {
+   "section": "Soup & Salad",
+   "name": "Cuban Black Bean Soup (Cup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 1030,
+    "carb_g": 24,
+    "protein_g": 7,
+    "fiber_g": 8,
+    "cal_from_fat": 100,
+    "chol_mg": 5,
+    "sugar_g": 2
+   }
+  },
+  {
+   "section": "Soup & Salad",
+   "name": "Cuban Black Bean Soup (Bowl)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 22,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 2070,
+    "carb_g": 48,
+    "protein_g": 14,
+    "fiber_g": 17,
+    "cal_from_fat": 200,
+    "chol_mg": 15,
+    "sugar_g": 4
+   }
+  },
+  {
+   "section": "Soup & Salad",
+   "name": "House Salad with Island Vinaigrette",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "sodium_mg": 1150,
+    "carb_g": 26,
+    "protein_g": 6,
+    "fiber_g": 4,
+    "cal_from_fat": 120,
+    "chol_mg": 10,
+    "sugar_g": 15
+   }
+  },
+  {
+   "section": "Light & Breezy Salads",
+   "name": "Salmon Tostada Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 45,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "sodium_mg": 1890,
+    "carb_g": 52,
+    "protein_g": 39,
+    "fiber_g": 11,
+    "cal_from_fat": 410,
+    "chol_mg": 95,
+    "sugar_g": 18
+   }
+  },
+  {
+   "section": "Light & Breezy Salads",
+   "name": "Chicken Tostada Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 34,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 1970,
+    "carb_g": 53,
+    "protein_g": 45,
+    "fiber_g": 11,
+    "cal_from_fat": 310,
+    "chol_mg": 130,
+    "sugar_g": 19
+   }
+  },
+  {
+   "section": "Light & Breezy Salads",
+   "name": "Island Grille Steak Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 71,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "sodium_mg": 1440,
+    "carb_g": 26,
+    "protein_g": 45,
+    "fiber_g": 11,
+    "cal_from_fat": 640,
+    "chol_mg": 270,
+    "sugar_g": 5
+   }
+  },
+  {
+   "section": "Light & Breezy Salads",
+   "name": "Tropical Chicken Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 26,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 1720,
+    "carb_g": 63,
+    "protein_g": 42,
+    "fiber_g": 8,
+    "cal_from_fat": 230,
+    "chol_mg": 140,
+    "sugar_g": 41
+   }
+  },
+  {
+   "section": "Light & Breezy Salads",
+   "name": "Tropical Salad",
+   "kind": "item",
+   "serving": "Vegetarian",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 22,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "sodium_mg": 1300,
+    "carb_g": 55,
+    "protein_g": 9,
+    "fiber_g": 7,
+    "cal_from_fat": 200,
+    "chol_mg": 25,
+    "sugar_g": 34
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Applewood Bacon & Cheddar Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1010,
+    "fat_g": 61,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2,
+    "sodium_mg": 1390,
+    "carb_g": 53,
+    "protein_g": 63,
+    "fiber_g": 4,
+    "cal_from_fat": 540,
+    "chol_mg": 245,
+    "sugar_g": 13
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Grilled Burger (choice of cheese not included)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 36,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1.5,
+    "sodium_mg": 730,
+    "carb_g": 44,
+    "protein_g": 45,
+    "fiber_g": 3,
+    "cal_from_fat": 320,
+    "chol_mg": 180,
+    "sugar_g": 9
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "American cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "sodium_mg": 480,
+    "carb_g": 2,
+    "protein_g": 8,
+    "fiber_g": 0,
+    "cal_from_fat": 110,
+    "chol_mg": 25,
+    "sugar_g": "<1"
+   },
+   "used_in": "cheese choice for a burger"
+  },
+  {
+   "section": "Handhelds",
+   "name": "Cheddar cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 270,
+    "carb_g": "<1",
+    "protein_g": 11,
+    "fiber_g": 0,
+    "cal_from_fat": 130,
+    "chol_mg": 45,
+    "sugar_g": 0
+   },
+   "used_in": "cheese choice for a burger"
+  },
+  {
+   "section": "Handhelds",
+   "name": "Swiss cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 12,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "sodium_mg": 85,
+    "carb_g": 2,
+    "protein_g": 12,
+    "fiber_g": 0,
+    "cal_from_fat": 110,
+    "chol_mg": 40,
+    "sugar_g": "<1"
+   },
+   "used_in": "cheese choice for a burger"
+  },
+  {
+   "section": "Handhelds",
+   "name": "Pepper-Jack cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 260,
+    "carb_g": 0,
+    "protein_g": 11,
+    "fiber_g": 0,
+    "cal_from_fat": 120,
+    "chol_mg": 40,
+    "sugar_g": 0
+   },
+   "used_in": "cheese choice for a burger"
+  },
+  {
+   "section": "Handhelds",
+   "name": "Goat Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 40,
+    "carb_g": "<1",
+    "protein_g": 2,
+    "fiber_g": 0,
+    "cal_from_fat": 25,
+    "chol_mg": 10,
+    "sugar_g": 0
+   },
+   "used_in": "cheese choice for a burger"
+  },
+  {
+   "section": "Handhelds",
+   "name": "Black Bean BBQ Burger",
+   "kind": "item",
+   "serving": "Vegetarian",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 30,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "sodium_mg": 1240,
+    "carb_g": 77,
+    "protein_g": 23,
+    "fiber_g": 19,
+    "cal_from_fat": 270,
+    "chol_mg": 75,
+    "sugar_g": 15
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Honey Butter Crispy Chicken Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 970,
+    "fat_g": 50,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "sodium_mg": 1750,
+    "carb_g": 81,
+    "protein_g": 51,
+    "fiber_g": 3,
+    "cal_from_fat": 450,
+    "chol_mg": 185,
+    "sugar_g": 19
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Coconut Shrimp Tacos (2)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 67,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "sodium_mg": 1760,
+    "carb_g": 72,
+    "protein_g": 17,
+    "fiber_g": 7,
+    "cal_from_fat": 600,
+    "chol_mg": 80,
+    "sugar_g": 18
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Coconut Shrimp Tacos (3)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1330,
+    "fat_g": 88,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "sodium_mg": 2580,
+    "carb_g": 110,
+    "protein_g": 27,
+    "fiber_g": 10,
+    "cal_from_fat": 790,
+    "chol_mg": 115,
+    "sugar_g": 26
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Blackened Mahi Tacos (2)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 29,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "sodium_mg": 1630,
+    "carb_g": 47,
+    "protein_g": 29,
+    "fiber_g": 8,
+    "cal_from_fat": 260,
+    "chol_mg": 85,
+    "sugar_g": 4
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Blackened Mahi Tacos (3)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 820,
+    "fat_g": 42,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "sodium_mg": 2420,
+    "carb_g": 69,
+    "protein_g": 43,
+    "fiber_g": 10,
+    "cal_from_fat": 370,
+    "chol_mg": 130,
+    "sugar_g": 7
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Black Bean & Guac Tacos (2)",
+   "kind": "item",
+   "serving": "Vegetarian",
+   "nutrients": {
+    "cal": 770,
+    "fat_g": 49,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "sodium_mg": 1520,
+    "carb_g": 71,
+    "protein_g": 16,
+    "fiber_g": 23,
+    "cal_from_fat": 430,
+    "chol_mg": 0,
+    "sugar_g": 5
+   }
+  },
+  {
+   "section": "Handhelds",
+   "name": "Cuban Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1010,
+    "fat_g": 47,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "sodium_mg": 2320,
+    "carb_g": 85,
+    "protein_g": 60,
+    "fiber_g": 3,
+    "cal_from_fat": 420,
+    "chol_mg": 150,
+    "sugar_g": 6
+   }
+  },
+  {
+   "section": "Sides Choices for Handhelds",
+   "name": "French Fries",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 24,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "sodium_mg": 1330,
+    "carb_g": 70,
+    "protein_g": 6,
+    "fiber_g": 6,
+    "cal_from_fat": 220,
+    "chol_mg": 0,
+    "sugar_g": "<1"
+   },
+   "used_in": "side for a handheld"
+  },
+  {
+   "section": "Sides Choices for Handhelds",
+   "name": "Yuca Frites",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 28,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "sodium_mg": 400,
+    "carb_g": 48,
+    "protein_g": 1,
+    "fiber_g": 3,
+    "cal_from_fat": 250,
+    "chol_mg": "<5",
+    "sugar_g": 10
+   },
+   "used_in": "side for a handheld"
+  },
+  {
+   "section": "Sides Choices for Handhelds",
+   "name": "Fresh Fruit with Mango Sorbet",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 0,
+    "carb_g": 32,
+    "protein_g": "<1",
+    "fiber_g": 2,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 27
+   },
+   "used_in": "side for a handheld"
+  },
+  {
+   "section": "Sides Choices for Handhelds",
+   "name": "Cup of Black Bean Soup",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 1030,
+    "carb_g": 24,
+    "protein_g": 7,
+    "fiber_g": 8,
+    "cal_from_fat": 100,
+    "chol_mg": 5,
+    "sugar_g": 2
+   },
+   "used_in": "side for a handheld"
+  },
+  {
+   "section": "Sides Choices for Handhelds",
+   "name": "Cup of Bahamian Seafood Chowder",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 21,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "sodium_mg": 630,
+    "carb_g": 7,
+    "protein_g": 5,
+    "fiber_g": "<1",
+    "cal_from_fat": 190,
+    "chol_mg": 75,
+    "sugar_g": 3
+   },
+   "used_in": "side for a handheld"
+  },
+  {
+   "section": "Sides Choices for Handhelds",
+   "name": "Black Beans and Yellow Rice",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 1070,
+    "carb_g": 43,
+    "protein_g": 7,
+    "fiber_g": 4,
+    "cal_from_fat": 20,
+    "chol_mg": 0,
+    "sugar_g": 2
+   },
+   "used_in": "side for a handheld"
+  },
+  {
+   "section": "Create A Combo",
+   "name": "Coconut Shrimp (4)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 25,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "sodium_mg": 920,
+    "carb_g": 41,
+    "protein_g": 13,
+    "fiber_g": 3,
+    "cal_from_fat": 230,
+    "chol_mg": 75,
+    "sugar_g": 18
+   }
+  },
+  {
+   "section": "Create A Combo",
+   "name": "Half Cuban Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 23,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "sodium_mg": 1160,
+    "carb_g": 43,
+    "protein_g": 30,
+    "fiber_g": 2,
+    "cal_from_fat": 210,
+    "chol_mg": 75,
+    "sugar_g": 3
+   }
+  },
+  {
+   "section": "Create A Combo",
+   "name": "Beef Empanadas (4)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1140,
+    "fat_g": 62,
+    "sat_fat_g": 25,
+    "trans_fat_g": 1,
+    "sodium_mg": 1540,
+    "carb_g": 119,
+    "protein_g": 27,
+    "fiber_g": 5,
+    "cal_from_fat": 560,
+    "chol_mg": 110,
+    "sugar_g": 34
+   }
+  },
+  {
+   "section": "Island Pastas",
+   "name": "Jerk Chicken Pasta (Light)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 35,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "sodium_mg": 1200,
+    "carb_g": 65,
+    "protein_g": 31,
+    "fiber_g": 4,
+    "cal_from_fat": 310,
+    "chol_mg": 145,
+    "sugar_g": 4
+   }
+  },
+  {
+   "section": "Island Pastas",
+   "name": "Jerk Chicken Pasta (Full)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1300,
+    "fat_g": 68,
+    "sat_fat_g": 35,
+    "trans_fat_g": 0,
+    "sodium_mg": 2340,
+    "carb_g": 112,
+    "protein_g": 58,
+    "fiber_g": 7,
+    "cal_from_fat": 620,
+    "chol_mg": 285,
+    "sugar_g": 7
+   }
+  },
+  {
+   "section": "Island Pastas",
+   "name": "Jerk Shrimp Pasta (Light)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 33,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "sodium_mg": 1600,
+    "carb_g": 64,
+    "protein_g": 33,
+    "fiber_g": 4,
+    "cal_from_fat": 300,
+    "chol_mg": 290,
+    "sugar_g": 3
+   }
+  },
+  {
+   "section": "Island Pastas",
+   "name": "Jerk Shrimp Pasta (Full)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1270,
+    "fat_g": 65,
+    "sat_fat_g": 34,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 3130,
+    "carb_g": 109,
+    "protein_g": 62,
+    "fiber_g": 8,
+    "cal_from_fat": 590,
+    "chol_mg": 575,
+    "sugar_g": 6
+   }
+  },
+  {
+   "section": "Island Pastas",
+   "name": "Rasta Pasta",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1520,
+    "fat_g": 84,
+    "sat_fat_g": 42,
+    "trans_fat_g": 1,
+    "sodium_mg": 3390,
+    "carb_g": 122,
+    "protein_g": 67,
+    "fiber_g": 7,
+    "cal_from_fat": 760,
+    "chol_mg": 420,
+    "sugar_g": 10
+   }
+  },
+  {
+   "section": "Seaside",
+   "name": "Island Snapper",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 29,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "sodium_mg": 1920,
+    "carb_g": 39,
+    "protein_g": 50,
+    "fiber_g": 6,
+    "cal_from_fat": 260,
+    "chol_mg": 140,
+    "sugar_g": 6
+   }
+  },
+  {
+   "section": "Seaside",
+   "name": "Jerk Mahi Mahi",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 780,
+    "fat_g": 46,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "sodium_mg": 2150,
+    "carb_g": 45,
+    "protein_g": 46,
+    "fiber_g": 2,
+    "cal_from_fat": 410,
+    "chol_mg": 190,
+    "sugar_g": 8
+   }
+  },
+  {
+   "section": "Seaside",
+   "name": "Tequila Sunburn Glazed Salmon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 34,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "sodium_mg": 1650,
+    "carb_g": 87,
+    "protein_g": 47,
+    "fiber_g": 9,
+    "cal_from_fat": 310,
+    "chol_mg": 130,
+    "sugar_g": 53
+   }
+  },
+  {
+   "section": "Seaside",
+   "name": "Grilled Salmon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 870,
+    "fat_g": 55,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1,
+    "sodium_mg": 1390,
+    "carb_g": 43,
+    "protein_g": 51,
+    "fiber_g": 5,
+    "cal_from_fat": 490,
+    "chol_mg": 195,
+    "sugar_g": 4
+   }
+  },
+  {
+   "section": "Seaside",
+   "name": "Shrimp Pineapple Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 17,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 3800,
+    "carb_g": 91,
+    "protein_g": 56,
+    "fiber_g": 6,
+    "cal_from_fat": 150,
+    "chol_mg": 505,
+    "sugar_g": 44
+   }
+  },
+  {
+   "section": "Seaside",
+   "name": "Seafood Paella",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 920,
+    "fat_g": 36,
+    "sat_fat_g": 6,
+    "trans_fat_g": 1,
+    "sodium_mg": 3080,
+    "carb_g": 71,
+    "protein_g": 77,
+    "fiber_g": 3,
+    "cal_from_fat": 330,
+    "chol_mg": 315,
+    "sugar_g": 7
+   }
+  },
+  {
+   "section": "Seaside",
+   "name": "Coconut Shrimp (Seaside)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1160,
+    "fat_g": 67,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 2550,
+    "carb_g": 106,
+    "protein_g": 35,
+    "fiber_g": 9,
+    "cal_from_fat": 600,
+    "chol_mg": 195,
+    "sugar_g": 23
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Jamaican Curry Pork Chop",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 810,
+    "fat_g": 29,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "sodium_mg": 3100,
+    "carb_g": 76,
+    "protein_g": 67,
+    "fiber_g": 10,
+    "cal_from_fat": 260,
+    "chol_mg": 135,
+    "sugar_g": 45
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Filet and Yuca Frites",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 820,
+    "fat_g": 49,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "sodium_mg": 2550,
+    "carb_g": 56,
+    "protein_g": 43,
+    "fiber_g": 6,
+    "cal_from_fat": 440,
+    "chol_mg": 110,
+    "sugar_g": 13
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Filet Mignon and Coconut Shrimp",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1270,
+    "fat_g": 74,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "sodium_mg": 3470,
+    "carb_g": 98,
+    "protein_g": 56,
+    "fiber_g": 10,
+    "cal_from_fat": 670,
+    "chol_mg": 185,
+    "sugar_g": 31
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Skirt Steak Churrasco",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1060,
+    "fat_g": 53,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "sodium_mg": 2050,
+    "carb_g": 91,
+    "protein_g": 54,
+    "fiber_g": 9,
+    "cal_from_fat": 470,
+    "chol_mg": 180,
+    "sugar_g": 34
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Stuffed Plantain Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1140,
+    "fat_g": 56,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 2470,
+    "carb_g": 118,
+    "protein_g": 39,
+    "fiber_g": 11,
+    "cal_from_fat": 510,
+    "chol_mg": 115,
+    "sugar_g": 48
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Black Bean Stuffed Plantain Bowl",
+   "kind": "item",
+   "serving": "Vegetarian",
+   "nutrients": {
+    "cal": 1010,
+    "fat_g": 44,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "sodium_mg": 1380,
+    "carb_g": 135,
+    "protein_g": 23,
+    "fiber_g": 23,
+    "cal_from_fat": 390,
+    "chol_mg": 25,
+    "sugar_g": 51
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Grilled Chicken with Cilantro-Crema (Light)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1020,
+    "fat_g": 57,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "sodium_mg": 1790,
+    "carb_g": 81,
+    "protein_g": 49,
+    "fiber_g": 8,
+    "cal_from_fat": 510,
+    "chol_mg": 205,
+    "sugar_g": 11
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Grilled Chicken with Cilantro-Crema (Full)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1220,
+    "fat_g": 61,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "sodium_mg": 2200,
+    "carb_g": 88,
+    "protein_g": 81,
+    "fiber_g": 9,
+    "cal_from_fat": 550,
+    "chol_mg": 315,
+    "sugar_g": 17
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Chicken Pineapple Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 24,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "sodium_mg": 1540,
+    "carb_g": 90,
+    "protein_g": 53,
+    "fiber_g": 5,
+    "cal_from_fat": 220,
+    "chol_mg": 160,
+    "sugar_g": 43
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Steak Pineapple Bowl",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 22,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 2110,
+    "carb_g": 91,
+    "protein_g": 44,
+    "fiber_g": 5,
+    "cal_from_fat": 200,
+    "chol_mg": 95,
+    "sugar_g": 44
+   }
+  },
+  {
+   "section": "From the Mainland",
+   "name": "Jamaican Jerk Chicken",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1490,
+    "fat_g": 66,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "sodium_mg": 2670,
+    "carb_g": 118,
+    "protein_g": 100,
+    "fiber_g": 10,
+    "cal_from_fat": 600,
+    "chol_mg": 305,
+    "sugar_g": 57
+   }
+  },
+  {
+   "section": "the Sweet Life",
+   "name": "Rebecca's Key Lime Pie",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1050,
+    "fat_g": 38,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "sodium_mg": 670,
+    "carb_g": 164,
+    "protein_g": 16,
+    "fiber_g": 3,
+    "cal_from_fat": 340,
+    "chol_mg": 265,
+    "sugar_g": 134
+   }
+  },
+  {
+   "section": "the Sweet Life",
+   "name": "Chocolate Island",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1040,
+    "fat_g": 56,
+    "sat_fat_g": 28,
+    "trans_fat_g": 0,
+    "sodium_mg": 800,
+    "carb_g": 128,
+    "protein_g": 15,
+    "fiber_g": 7,
+    "cal_from_fat": 500,
+    "chol_mg": 220,
+    "sugar_g": 86
+   }
+  },
+  {
+   "section": "the Sweet Life",
+   "name": "Flaming Pineapple Butter Cake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1380,
+    "fat_g": 72,
+    "sat_fat_g": 44,
+    "trans_fat_g": 2.5,
+    "sodium_mg": 800,
+    "carb_g": 160,
+    "protein_g": 11,
+    "fiber_g": 1,
+    "cal_from_fat": 640,
+    "chol_mg": 270,
+    "sugar_g": 133
+   }
+  },
+  {
+   "section": "the Sweet Life",
+   "name": "Strawberry Guava Shortcake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 27,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "sodium_mg": 460,
+    "carb_g": 78,
+    "protein_g": 7,
+    "fiber_g": 4,
+    "cal_from_fat": 250,
+    "chol_mg": 120,
+    "sugar_g": 55
+   }
+  },
+  {
+   "section": "Kid's Menu",
+   "name": "Bowtie Mac 'n Cheese (includes fresh fruit)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 36,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 1190,
+    "carb_g": 67,
+    "protein_g": 20,
+    "fiber_g": 3,
+    "cal_from_fat": 330,
+    "chol_mg": 100,
+    "sugar_g": 7
+   }
+  },
+  {
+   "section": "Kid's Menu",
+   "name": "Grilled Chicken Breast (includes fresh fruit)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 600,
+    "carb_g": 14,
+    "protein_g": 36,
+    "fiber_g": 4,
+    "cal_from_fat": 160,
+    "chol_mg": 145,
+    "sugar_g": 8
+   }
+  },
+  {
+   "section": "Kid's Menu",
+   "name": "Crispy Chicken Fingers (includes fresh fruit)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 35,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 1200,
+    "carb_g": 34,
+    "protein_g": 25,
+    "fiber_g": 4,
+    "cal_from_fat": 310,
+    "chol_mg": 85,
+    "sugar_g": 7
+   }
+  },
+  {
+   "section": "Kid's Menu",
+   "name": "Burger Sliders (includes fresh fruit)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "sodium_mg": 800,
+    "carb_g": 43,
+    "protein_g": 25,
+    "fiber_g": 2,
+    "cal_from_fat": 190,
+    "chol_mg": 60,
+    "sugar_g": 11
+   }
+  },
+  {
+   "section": "Kid's Side & Beverage Choices",
+   "name": "Broccoli",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.5,
+    "sodium_mg": 200,
+    "carb_g": 5,
+    "protein_g": 3,
+    "fiber_g": 2,
+    "cal_from_fat": 120,
+    "chol_mg": 35,
+    "sugar_g": 1
+   },
+   "used_in": "kids meal side or drink"
+  },
+  {
+   "section": "Kid's Side & Beverage Choices",
+   "name": "Milk 1%",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "sodium_mg": 135,
+    "carb_g": 15,
+    "protein_g": 10,
+    "fiber_g": 0,
+    "cal_from_fat": 25,
+    "chol_mg": 15,
+    "sugar_g": 15
+   },
+   "used_in": "kids meal side or drink"
+  },
+  {
+   "section": "Kid's Side & Beverage Choices",
+   "name": "Honest Super Fruit Punch",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 10,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 9
+   },
+   "used_in": "kids meal side or drink"
+  },
+  {
+   "section": "Kid's Side & Beverage Choices",
+   "name": "Honest Appley Ever After",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 10,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 9
+   },
+   "used_in": "kids meal side or drink"
+  },
+  {
+   "section": "Gluten-sensitive (GS) Soup",
+   "name": "GS Cuban Black Bean Soup (Cup)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 1030,
+    "carb_g": 24,
+    "protein_g": 7,
+    "fiber_g": 8,
+    "cal_from_fat": 100,
+    "chol_mg": 5,
+    "sugar_g": 2
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Soup",
+   "name": "GS Cuban Black Bean Soup (Bowl)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 22,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 2070,
+    "carb_g": 48,
+    "protein_g": 14,
+    "fiber_g": 17,
+    "cal_from_fat": 200,
+    "chol_mg": 15,
+    "sugar_g": 4
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Salads",
+   "name": "GS House Salad with Island Vinaigrette",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "sodium_mg": 1070,
+    "carb_g": 21,
+    "protein_g": 4,
+    "fiber_g": 4,
+    "cal_from_fat": 100,
+    "chol_mg": 0,
+    "sugar_g": 14
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Salads",
+   "name": "GS Tropical Chicken Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 20,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "sodium_mg": 1560,
+    "carb_g": 47,
+    "protein_g": 40,
+    "fiber_g": 7,
+    "cal_from_fat": 180,
+    "chol_mg": 125,
+    "sugar_g": 35
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Salads",
+   "name": "GS Tropical Salad",
+   "kind": "item",
+   "serving": "Vegetarian",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 15,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "sodium_mg": 1150,
+    "carb_g": 46,
+    "protein_g": 7,
+    "fiber_g": 6,
+    "cal_from_fat": 140,
+    "chol_mg": 10,
+    "sugar_g": 34
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Salads",
+   "name": "GS Chicken Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 25,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "sodium_mg": 1850,
+    "carb_g": 41,
+    "protein_g": 40,
+    "fiber_g": 10,
+    "cal_from_fat": 230,
+    "chol_mg": 115,
+    "sugar_g": 17
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Salads",
+   "name": "GS Salmon Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 36,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "sodium_mg": 1780,
+    "carb_g": 40,
+    "protein_g": 34,
+    "fiber_g": 9,
+    "cal_from_fat": 330,
+    "chol_mg": 75,
+    "sugar_g": 17
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Salads",
+   "name": "GS Island Grille Steak Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 71,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "sodium_mg": 1440,
+    "carb_g": 26,
+    "protein_g": 45,
+    "fiber_g": 11,
+    "cal_from_fat": 640,
+    "chol_mg": 270,
+    "sugar_g": 5
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Entrées",
+   "name": "GS Jamaican Curry Pork Chop",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 810,
+    "fat_g": 29,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "sodium_mg": 3100,
+    "carb_g": 76,
+    "protein_g": 67,
+    "fiber_g": 10,
+    "cal_from_fat": 260,
+    "chol_mg": 135,
+    "sugar_g": 45
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Entrées",
+   "name": "GS Grilled Chicken with Cilantro-Crema (Light)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 950,
+    "fat_g": 53,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1,
+    "sodium_mg": 1790,
+    "carb_g": 70,
+    "protein_g": 49,
+    "fiber_g": 7,
+    "cal_from_fat": 480,
+    "chol_mg": 205,
+    "sugar_g": 10
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Entrées",
+   "name": "GS Grilled Chicken with Cilantro-Crema (Full)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1150,
+    "fat_g": 58,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1.5,
+    "sodium_mg": 2200,
+    "carb_g": 78,
+    "protein_g": 82,
+    "fiber_g": 8,
+    "cal_from_fat": 520,
+    "chol_mg": 320,
+    "sugar_g": 17
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Entrées",
+   "name": "GS Grilled Salmon with Lemon Butter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 870,
+    "fat_g": 55,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1,
+    "sodium_mg": 1390,
+    "carb_g": 43,
+    "protein_g": 51,
+    "fiber_g": 5,
+    "cal_from_fat": 490,
+    "chol_mg": 195,
+    "sugar_g": 4
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Entrées",
+   "name": "GS Tequila Sunburn Glazed Salmon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 34,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "sodium_mg": 1650,
+    "carb_g": 87,
+    "protein_g": 47,
+    "fiber_g": 9,
+    "cal_from_fat": 310,
+    "chol_mg": 130,
+    "sugar_g": 53
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Entrées",
+   "name": "GS Seafood Paella",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 920,
+    "fat_g": 36,
+    "sat_fat_g": 6,
+    "trans_fat_g": 1,
+    "sodium_mg": 3080,
+    "carb_g": 71,
+    "protein_g": 77,
+    "fiber_g": 3,
+    "cal_from_fat": 330,
+    "chol_mg": 315,
+    "sugar_g": 7
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Entrées",
+   "name": "GS Island Snapper",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 29,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "sodium_mg": 1920,
+    "carb_g": 39,
+    "protein_g": 50,
+    "fiber_g": 6,
+    "cal_from_fat": 260,
+    "chol_mg": 140,
+    "sugar_g": 6
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Entrées",
+   "name": "GS Jerk Mahi Mahi",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 780,
+    "fat_g": 46,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "sodium_mg": 2150,
+    "carb_g": 45,
+    "protein_g": 46,
+    "fiber_g": 2,
+    "cal_from_fat": 410,
+    "chol_mg": 190,
+    "sugar_g": 8
+   }
+  },
+  {
+   "section": "Gluten-sensitive (GS) Dessert",
+   "name": "GS Fresh Fruit with Mango Sorbet",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 0,
+    "carb_g": 67,
+    "protein_g": 1,
+    "fiber_g": 2,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 59
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Lemon Breeze",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 25,
+    "carb_g": 57,
+    "protein_g": 0,
+    "fiber_g": 1,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 56
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Strawberry Lemon Breeze",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 25,
+    "carb_g": 70,
+    "protein_g": "<1",
+    "fiber_g": 2,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 67
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Raspberry Lemon Breeze",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 25,
+    "carb_g": 67,
+    "protein_g": "<1",
+    "fiber_g": 1,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 66
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Virgin Pina Colada",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 18,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "sodium_mg": 65,
+    "carb_g": 81,
+    "protein_g": 2,
+    "fiber_g": 4,
+    "cal_from_fat": 160,
+    "chol_mg": 0,
+    "sugar_g": 75
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Virgin Ultimate Pina Colada",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 14,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "sodium_mg": 45,
+    "carb_g": 61,
+    "protein_g": 1,
+    "fiber_g": 3,
+    "cal_from_fat": 120,
+    "chol_mg": 0,
+    "sugar_g": 56
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Virgin Bahamarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 31,
+    "protein_g": 0,
+    "fiber_g": "<1",
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 30
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Tropical Ice - Mango",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 48,
+    "protein_g": 0,
+    "fiber_g": 1,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 45
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Tropical Ice - Strawberry",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 10,
+    "carb_g": 52,
+    "protein_g": "<1",
+    "fiber_g": 3,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 47
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Tropical Ice - Kiwi Melon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 2,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "sodium_mg": 40,
+    "carb_g": 83,
+    "protein_g": 0,
+    "fiber_g": "<1",
+    "cal_from_fat": 20,
+    "chol_mg": 0,
+    "sugar_g": 79
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Fresh Brewed Iced Tea",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 10,
+    "carb_g": 1,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 0
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Coke",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 45,
+    "carb_g": 39,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 39
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Diet Coke/Coke Zero",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 0
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 65,
+    "carb_g": 38,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 38
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 50,
+    "carb_g": 41,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 41
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Ginger Ale",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 40,
+    "carb_g": 33,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 33
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 60,
+    "carb_g": 45,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 44
+   }
+  },
+  {
+   "section": "Non-alc Beverages",
+   "name": "Limeade Minutemaid",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 20,
+    "carb_g": 50,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 47
+   }
+  },
+  {
+   "section": "Frozen Tracks",
+   "name": "Ultimate Pineapple",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 10,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "sodium_mg": 45,
+    "carb_g": 86,
+    "protein_g": 2,
+    "fiber_g": 4,
+    "cal_from_fat": 90,
+    "chol_mg": 0,
+    "sugar_g": 79
+   }
+  },
+  {
+   "section": "Frozen Tracks",
+   "name": "Bahamarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 85,
+    "carb_g": 71,
+    "protein_g": 0,
+    "fiber_g": "<1",
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 65
+   }
+  },
+  {
+   "section": "Frozen Tracks",
+   "name": "Ultimate Pina Colada",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 12,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "sodium_mg": 55,
+    "carb_g": 87,
+    "protein_g": 2,
+    "fiber_g": 4,
+    "cal_from_fat": 110,
+    "chol_mg": 0,
+    "sugar_g": 80
+   }
+  },
+  {
+   "section": "It's Margarita Time",
+   "name": "Dragon Fruit Margarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 10,
+    "carb_g": 35,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 34
+   }
+  },
+  {
+   "section": "It's Margarita Time",
+   "name": "Hot Honey Mango Margarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 750,
+    "carb_g": 63,
+    "protein_g": 0,
+    "fiber_g": "<1",
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 58
+   }
+  },
+  {
+   "section": "It's Margarita Time",
+   "name": "Cocorita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 12,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "sodium_mg": 45,
+    "carb_g": 58,
+    "protein_g": 1,
+    "fiber_g": 2,
+    "cal_from_fat": 110,
+    "chol_mg": 0,
+    "sugar_g": 53
+   }
+  },
+  {
+   "section": "It's Margarita Time",
+   "name": "Classic Margarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 5,
+    "carb_g": 21,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 21
+   }
+  },
+  {
+   "section": "It's Margarita Time",
+   "name": "The Ultimate Margarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 10,
+    "carb_g": 25,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 25
+   }
+  },
+  {
+   "section": "Boozy Beats",
+   "name": "King Carnival",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 10,
+    "carb_g": 42,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 40
+   }
+  },
+  {
+   "section": "Boozy Beats",
+   "name": "Guava Goose Cosmo",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 5,
+    "carb_g": 13,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 12
+   }
+  },
+  {
+   "section": "Boozy Beats",
+   "name": "Rum Runner",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 29,
+    "protein_g": "<1",
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 28
+   }
+  },
+  {
+   "section": "Fresh Hits",
+   "name": "Mojito Cubano",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 19,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 16
+   }
+  },
+  {
+   "section": "Fresh Hits",
+   "name": "Strawberry Mojito",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 10,
+    "carb_g": 28,
+    "protein_g": 0,
+    "fiber_g": 1,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 25
+   }
+  },
+  {
+   "section": "Fresh Hits",
+   "name": "Coconut Mojito",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 5,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "sodium_mg": 25,
+    "carb_g": 35,
+    "protein_g": "<1",
+    "fiber_g": "<1",
+    "cal_from_fat": 50,
+    "chol_mg": 0,
+    "sugar_g": 31
+   }
+  },
+  {
+   "section": "Juicy Jams",
+   "name": "Bahama Mama",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 32,
+    "protein_g": "<1",
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 29
+   }
+  },
+  {
+   "section": "Juicy Jams",
+   "name": "Pineapple-Coconut Martini",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 10,
+    "carb_g": 23,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 20
+   }
+  },
+  {
+   "section": "Juicy Jams",
+   "name": "Painkiller",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 4.5,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "sodium_mg": 20,
+    "carb_g": 32,
+    "protein_g": "<1",
+    "fiber_g": "<1",
+    "cal_from_fat": 40,
+    "chol_mg": 0,
+    "sugar_g": 29
+   }
+  },
+  {
+   "section": "Juicy Jams",
+   "name": "Tito's Beachside Strawberry Breeze",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 5,
+    "carb_g": 27,
+    "protein_g": 0,
+    "fiber_g": 1,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 25
+   }
+  },
+  {
+   "section": "Wines",
+   "name": "White Wine - 6 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 10,
+    "carb_g": 4,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 2
+   }
+  },
+  {
+   "section": "Wines",
+   "name": "White Wine - 9 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 6,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 3
+   }
+  },
+  {
+   "section": "Wines",
+   "name": "White Wine - Bottle",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 35,
+    "carb_g": 16,
+    "protein_g": "<1",
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 7
+   }
+  },
+  {
+   "section": "Wines",
+   "name": "Red Wine - 6 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 1
+   }
+  },
+  {
+   "section": "Wines",
+   "name": "Red Wine - 9 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 0,
+    "carb_g": 8,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 2
+   }
+  },
+  {
+   "section": "Wines",
+   "name": "Red Wine - Bottle",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 0,
+    "carb_g": 21,
+    "protein_g": "<1",
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 5
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Light Beer (example: Miller Light) - 12 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 6,
+    "protein_g": "<1",
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 0
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Light Beer (example: Miller Light) - 20 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 25,
+    "carb_g": 10,
+    "protein_g": 1,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": "<1"
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Regular Beer (under 6% ABV /example: Budweiser) - 12 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 13,
+    "protein_g": 2,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 0
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Regular Beer (under 6% ABV /example: Budweiser) - 20 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 25,
+    "carb_g": 21,
+    "protein_g": 3,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 0
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "High Alcohol Beer (6% ABV and up /example: Lagunitas IPA) - 12 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 15,
+    "protein_g": 3,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 0
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "High Alcohol Beer (6% ABV and up /example: Lagunitas IPA) - 20 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 25,
+    "carb_g": 25,
+    "protein_g": 5,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 0
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Non-Alcoholic Beer (example: O'Douls) - 12 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 45,
+    "carb_g": 29,
+    "protein_g": "<1",
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 29
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Non-Alcoholic Beer (example: O'Douls) - 20 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 75,
+    "carb_g": 48,
+    "protein_g": 1,
+    "fiber_g": 0,
+    "cal_from_fat": 5,
+    "chol_mg": 0,
+    "sugar_g": 48
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Hard Ciders (example: Angry Orchard) - 12 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 15,
+    "carb_g": 21,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 21
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Hard Ciders (example: Angry Orchard) - 20 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 25,
+    "carb_g": 35,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 35
+   }
+  },
+  {
+   "section": "Beers & Ciders",
+   "name": "Hard Seltzer (White Claw) - 12 oz.",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "sodium_mg": 20,
+    "carb_g": 2,
+    "protein_g": 0,
+    "fiber_g": 0,
+    "cal_from_fat": 0,
+    "chol_mg": 0,
+    "sugar_g": 2
+   }
+  }
+ ],
+ "counts": {
+  "items": 135,
+  "components": 15
+ }
+}

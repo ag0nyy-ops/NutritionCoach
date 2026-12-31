@@ -1,0 +1,27 @@
+{
+ "chain": "Bahama Breeze",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://media.bahamabreeze.com/images/site/ext/nutrition/Bahama_Breeze_Nutrition_Guide.pdf",
+   "what": "Bahama Breeze's Nutrition Guide PDF, 'Effective: May 4, 2026', linked from bahamabreeze.com/nutrition. Calories, total fat, saturated fat, trans fat, sodium, carbohydrates, protein, fiber, calories from fat, cholesterol and sugars.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer and checked for a full set of columns. 'Less than 1 g' is written <1 and 'less than 5 mg' <5. Dishes repeated with the same values are kept once. Serving weights are not published.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "side choices for handhelds and combos",
+   "kids' sides and drinks",
+   "burger cheese choices"
+  ],
+  "note": "Side choices are not included in handhelds or combos; add them."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

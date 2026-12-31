@@ -27,6 +27,8 @@ CHAINS = {
     'ljs': ({'ADD A PIECE': 'add a piece to a meal', 'SAUCES & CONDIMENTS': 'sauce or condiment', 'SIDES': 'side', 'A&W Sides': 'side'}, {}),
     'cinnabon': ({'Add Ons': 'add-on'}, {}),
     'auntieannes': ({'Dips': 'dip'}, {}),
+    'bahamabreeze': ({'Sides Choices for Handhelds': 'side for a handheld', 'Side Choices for Combos': 'side for a combo',
+                      "Kid's Side & Beverage Choices": "kids meal side or drink"}, {"KID'S MENU": 'kids'}),
 }
 def title(s):
     if s.islower(): return s.title().replace("'S", "'s")
@@ -45,11 +47,13 @@ def main(src, out):
         if name.startswith('- '): name = '3 Egg Breakfast Plate: ' + name[2:]          # Krystal prints these as dash rows under that dish
         if sec in ('DRINKS', 'ICEES'): name = re.sub(r' (small|medium|large|roadie)$', r', \1', name, flags=re.I)
         serving = '1 fl oz' if sec and re.search(r'1 fl\. oz', sec, re.I) else '1 tbsp' if sec and 'Per Tbl' in sec else ('1 serving' if servings == '1' else f'1 of {servings} servings')
+        cheese = name in ('American', 'Cheddar', 'Swiss', 'Pepper-Jack', 'Goat Cheese')  # burger cheese choices (Bahama Breeze)
         if printed: serving = re.sub(r'^(Regular \d+)$', r'\1 oz.', printed)          # the unit wraps to the next line
         kind, used, note = 'item', '', ''
         if re.match(r'(Toast|Egg|Jam and Jelly|Mix In) Choice ', name): kind, used = 'component', 'choice within a dish'
         m = re.match(r'^(.*?) \{(\S+)\}(.*)$', name)   # a shared dish: the guide also prints calories per serving
         if m: name, note = (m.group(1) + m.group(3)).strip(), f'{m.group(2)} calories per serving as printed; values are for the whole dish'
+        if cheese and 'bahamabreeze' in src: kind, used, name = 'component', 'cheese choice for a burger', name + ('' if 'Cheese' in name else ' cheese')
         if sec in comp: kind, used = 'component', comp[sec]
         label = title(sec)
         if sec.startswith('GLUTEN FREE') and 'gluten' not in name.lower(): name += ' (gluten free)'

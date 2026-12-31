@@ -1,0 +1,1685 @@
+{
+ "chain": "Wetzel's Pretzels",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.wetzels.com/assets/pdf/Nutrition-Info.pdf",
+   "what": "Wetzel's Pretzels 'Nutritional Information' (2 pages, Nutrition Info Reference v.061325, (c)2025), linked as 'Nutritional Information' from https://www.wetzels.com/nutrition.",
+   "used_for": "every row except the limited-time drink"
+  },
+  {
+   "url": "https://www.wetzels.com/assets/pdf/LTO-Nutrition.pdf",
+   "what": "Wetzel's Pretzels 'Cat in the Hat Promotional Information' (1 page, Reference v.100826, (c)2026), linked as 'Limited Time Offer Nutritional Information' from https://www.wetzels.com/nutrition.",
+   "used_for": "The Things' Blue Lemonade Freeze"
+  }
+ ],
+ "extraction_note": "Rows were read from the PDFs' text layers by position and checksummed. Text-layer glitches were fixed: digits split by a space ('1 50', '2. 5', '0 .0', '11 2') were joined, and in Ranch and the fountain drinks the calorie value ran into the size cell and was moved back. Serving holds the size (Regular/Large/X-Large, fl oz, 1 each/1 bag) and the printed serving weight. Root Beer Regular's weight is printed as 924 g (kept, noted). The guide has an added-sugars column (kept) and no calories-from-fat column. Values are as printed.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": [
+   "Dips"
+  ],
+  "note": "Pretzels, bitz, dogs and drinks are listed whole; add a dip row for dips."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Pretzels",
+   "name": "Almond Crunch Pretzel",
+   "kind": "item",
+   "serving": "1 each, 185 g",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": null,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 510,
+    "carb_g": 88,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "added_sugar_g": 7,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Cheese Meltdown",
+   "kind": "item",
+   "serving": "1 each, 202 g",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.5,
+    "chol_mg": 40,
+    "sodium_mg": 710,
+    "carb_g": 84,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Grateful Garlic",
+   "kind": "item",
+   "serving": "1 each, 204 g",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.5,
+    "chol_mg": 45,
+    "sodium_mg": 730,
+    "carb_g": 84,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Jalapeno Cheese Melt",
+   "kind": "item",
+   "serving": "1 each, 238 g",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.5,
+    "chol_mg": 40,
+    "sodium_mg": 1310,
+    "carb_g": 86,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "added_sugar_g": 3,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Jalaroni",
+   "kind": "item",
+   "serving": "1 each, 228 g",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 45,
+    "sodium_mg": 1130,
+    "carb_g": 85,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "added_sugar_g": 3,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Original Pretzel (no butter, no salt)",
+   "kind": "item",
+   "serving": "1 each, 171 g",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 83,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Original Pretzel (no butter, salted)",
+   "kind": "item",
+   "serving": "1 each, 172 g",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 900,
+    "carb_g": 83,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Original Pretzel (with butter, no salt)",
+   "kind": "item",
+   "serving": "1 each, 179 g",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": null,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 510,
+    "carb_g": 83,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Original Pretzel (with butter, salted)",
+   "kind": "item",
+   "serving": "1 each, 180 g",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": null,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 900,
+    "carb_g": 83,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Pepperoni Twist",
+   "kind": "item",
+   "serving": "1 each, 217 g",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1.0,
+    "chol_mg": 55,
+    "sodium_mg": 950,
+    "carb_g": 85,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Pretzels",
+   "name": "Sinful Cinnamon Pretzel",
+   "kind": "item",
+   "serving": "1 each, 188 g",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 20,
+    "sodium_mg": 510,
+    "carb_g": 92,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "added_sugar_g": 12,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Bitz",
+   "name": "Almond Crunch Bitz",
+   "kind": "item",
+   "serving": "1 bag, 320 g",
+   "nutrients": {
+    "cal": 880,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.0,
+    "chol_mg": 30,
+    "sodium_mg": 840,
+    "carb_g": 160,
+    "fiber_g": 6,
+    "sugar_g": 23,
+    "added_sugar_g": 23,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Bitz",
+   "name": "Cin-A-Bitz",
+   "kind": "item",
+   "serving": "1 bag, 319 g",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0.0,
+    "chol_mg": 30,
+    "sodium_mg": 830,
+    "carb_g": 162,
+    "fiber_g": 6,
+    "sugar_g": 27,
+    "added_sugar_g": 27,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Bitz",
+   "name": "Pizza Bitz",
+   "kind": "item",
+   "serving": "1 bag, 220 g",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1.0,
+    "chol_mg": 60,
+    "sodium_mg": 990,
+    "carb_g": 85,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Bitz",
+   "name": "Wetzel Bitz (no butter, no salt)",
+   "kind": "item",
+   "serving": "1 bag, 284 g",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 830,
+    "carb_g": 139,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "added_sugar_g": 5,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Bitz",
+   "name": "Wetzel Bitz (no butter, salted)",
+   "kind": "item",
+   "serving": "1 bag, 286 g",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 1620,
+    "carb_g": 139,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "added_sugar_g": 5,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Bitz",
+   "name": "Wetzel Bitz (with butter, no salt)",
+   "kind": "item",
+   "serving": "1 bag, 296 g",
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0.0,
+    "chol_mg": 30,
+    "sodium_mg": 830,
+    "carb_g": 139,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "added_sugar_g": 5,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Bitz",
+   "name": "Wetzel Bitz (with butter, salted)",
+   "kind": "item",
+   "serving": "1 bag, 298 g",
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0.0,
+    "chol_mg": 30,
+    "sodium_mg": 1620,
+    "carb_g": 139,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "added_sugar_g": 5,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Loaded Bitz",
+   "name": "Bacon Ranch",
+   "kind": "item",
+   "serving": "1 serving, 410 g",
+   "nutrients": {
+    "cal": 1180,
+    "cal_from_fat": null,
+    "fat_g": 47,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0.0,
+    "chol_mg": 50,
+    "sodium_mg": 2350,
+    "carb_g": 146,
+    "fiber_g": 6,
+    "sugar_g": 9,
+    "added_sugar_g": 5,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Loaded Bitz",
+   "name": "Choco Churro Bitz",
+   "kind": "item",
+   "serving": "1 serving, 376 g",
+   "nutrients": {
+    "cal": 1030,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.0,
+    "chol_mg": 40,
+    "sodium_mg": 890,
+    "carb_g": 196,
+    "fiber_g": 8,
+    "sugar_g": 60,
+    "added_sugar_g": 57,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Loaded Bitz",
+   "name": "S'mores",
+   "kind": "item",
+   "serving": "1 serving, 387 g",
+   "nutrients": {
+    "cal": 1110,
+    "cal_from_fat": null,
+    "fat_g": 22,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 35,
+    "sodium_mg": 910,
+    "carb_g": 203,
+    "fiber_g": 10,
+    "sugar_g": 53,
+    "added_sugar_g": 52,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Dogs & Bites",
+   "name": "Cheese Dog",
+   "kind": "item",
+   "serving": "1 each, 208 g",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": null,
+    "fat_g": 42,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1.5,
+    "chol_mg": 105,
+    "sodium_mg": 1370,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "added_sugar_g": 4,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Dogs & Bites",
+   "name": "Cheesy Dog Bites",
+   "kind": "item",
+   "serving": "1 bag, 300 g",
+   "nutrients": {
+    "cal": 920,
+    "cal_from_fat": null,
+    "fat_g": 58,
+    "sat_fat_g": 27,
+    "trans_fat_g": 2.0,
+    "chol_mg": 145,
+    "sodium_mg": 1780,
+    "carb_g": 69,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "added_sugar_g": 6,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Dogs & Bites",
+   "name": "Dog Bites",
+   "kind": "item",
+   "serving": "1 bag, 259 g",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": null,
+    "fat_g": 48,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1.5,
+    "chol_mg": 110,
+    "sodium_mg": 1410,
+    "carb_g": 67,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "added_sugar_g": 6,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Dogs & Bites",
+   "name": "Wetzel Dog",
+   "kind": "item",
+   "serving": "1 each, 174 g",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 35,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1.0,
+    "chol_mg": 80,
+    "sodium_mg": 1090,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "added_sugar_g": 4,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Stickz",
+   "name": "Mozzarella Stickz",
+   "kind": "item",
+   "serving": "1 serving, 260 g",
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0.5,
+    "chol_mg": 75,
+    "sodium_mg": 1080,
+    "carb_g": 83,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "added_sugar_g": 3,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Twistz",
+   "name": "Pizza Bomb",
+   "kind": "item",
+   "serving": "1 each, 199 g",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 22,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 70,
+    "sodium_mg": 1090,
+    "carb_g": 60,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "added_sugar_g": 2,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Twistz",
+   "name": "Triple Grilled Cheese",
+   "kind": "item",
+   "serving": "1 each, 186 g",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0.0,
+    "chol_mg": 75,
+    "sodium_mg": 910,
+    "carb_g": 58,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "added_sugar_g": 2,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Dips",
+   "name": "Caramel",
+   "kind": "component",
+   "serving": "1 each, 1.5 oz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0.0,
+    "chol_mg": 5,
+    "sodium_mg": 85,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "added_sugar_g": 13,
+    "protein_g": 1
+   },
+   "used_in": "dip for pretzels and bitz"
+  },
+  {
+   "section": "Dips",
+   "name": "Cheddar Cheese",
+   "kind": "component",
+   "serving": "1 each, 1.5 oz",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 5,
+    "sodium_mg": 700,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "dip for pretzels and bitz"
+  },
+  {
+   "section": "Dips",
+   "name": "Cream Cheese",
+   "kind": "component",
+   "serving": "2 each, 2 oz",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.0,
+    "chol_mg": 30,
+    "sodium_mg": 230,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   },
+   "used_in": "dip for pretzels and bitz"
+  },
+  {
+   "section": "Dips",
+   "name": "Jalapeno Cheese",
+   "kind": "component",
+   "serving": "1 each, 1.5 oz",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 5,
+    "sodium_mg": 720,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "dip for pretzels and bitz"
+  },
+  {
+   "section": "Dips",
+   "name": "Pizza Sauce",
+   "kind": "component",
+   "serving": "1 each, 1.5 oz",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "added_sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "dip for pretzels and bitz"
+  },
+  {
+   "section": "Dips",
+   "name": "Ranch",
+   "kind": "component",
+   "serving": "1 each, 1.5 oz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 370,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "dip for pretzels and bitz"
+  },
+  {
+   "section": "Dips",
+   "name": "Sweet Glaze",
+   "kind": "component",
+   "serving": "1 each, 2 oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.0,
+    "chol_mg": 45,
+    "sodium_mg": 55,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 27,
+    "added_sugar_g": 26,
+    "protein_g": 1
+   },
+   "used_in": "dip for pretzels and bitz"
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Frozen Granita - Blue Raspberry",
+   "kind": "item",
+   "serving": "24 fl oz, 567 g",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "added_sugar_g": 47,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Frozen Granita - Kiwi Strawberry",
+   "kind": "item",
+   "serving": "24 fl oz, 567 g",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "added_sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Frozen Lemonade - Boba",
+   "kind": "item",
+   "serving": "24 fl oz, 604 g",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 82,
+    "fiber_g": 0,
+    "sugar_g": 76,
+    "added_sugar_g": 69,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Frozen Lemonade - Original",
+   "kind": "item",
+   "serving": "24 fl oz, 567 g",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "added_sugar_g": 57,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Frozen Lemonade - Strawberry",
+   "kind": "item",
+   "serving": "24 fl oz, 567 g",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "added_sugar_g": 62,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Guava Mangonada",
+   "kind": "item",
+   "serving": "24 fl oz, 629 g",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 1160,
+    "carb_g": 106,
+    "fiber_g": 1,
+    "sugar_g": 102,
+    "added_sugar_g": 94,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "ICEE - Blue Raspberry",
+   "kind": "item",
+   "serving": "regular, 22 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "added_sugar_g": 73,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "ICEE - Blue Raspberry",
+   "kind": "item",
+   "serving": "large, 32 fl oz",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 109,
+    "fiber_g": 0,
+    "sugar_g": 109,
+    "added_sugar_g": 109,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Boba",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 704 g",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 84,
+    "fiber_g": 0,
+    "sugar_g": 78,
+    "added_sugar_g": 73,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Boba",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 930 g",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 109,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "added_sugar_g": 96,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Boba",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1270 g",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 146,
+    "fiber_g": 0,
+    "sugar_g": 136,
+    "added_sugar_g": 130,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Original",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 624 g",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 68,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "added_sugar_g": 62,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Original",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 94,
+    "added_sugar_g": 91,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Original",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 136,
+    "fiber_g": 0,
+    "sugar_g": 139,
+    "added_sugar_g": 125,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Strawberry",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 624 g",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 68,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "added_sugar_g": 69,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Strawberry",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 98,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "added_sugar_g": 100,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Lemonade - Strawberry",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 135,
+    "fiber_g": 0,
+    "sugar_g": 128,
+    "added_sugar_g": 137,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Mangonada",
+   "kind": "item",
+   "serving": "24 fl oz, 626 g",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 1300,
+    "carb_g": 130,
+    "fiber_g": 1,
+    "sugar_g": 125,
+    "added_sugar_g": 109,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Mocha Chiller",
+   "kind": "item",
+   "serving": "24 fl oz, 483 g",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.0,
+    "chol_mg": 5,
+    "sodium_mg": 310,
+    "carb_g": 77,
+    "fiber_g": 2,
+    "sugar_g": 62,
+    "added_sugar_g": 61,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Peach Matcha Palmer",
+   "kind": "item",
+   "serving": "24 fl oz, 482 g",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 77,
+    "fiber_g": 1,
+    "sugar_g": 74,
+    "added_sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Granita, Lemonade, ICEE)",
+   "name": "Strawberry Coco Dream",
+   "kind": "item",
+   "serving": "24 fl oz, 666 g",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0.0,
+    "chol_mg": 5,
+    "sodium_mg": 40,
+    "carb_g": 85,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "added_sugar_g": 84,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Brisk Raspberry",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 624 g",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "added_sugar_g": 32,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Brisk Raspberry",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 48,
+    "added_sugar_g": 48,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Brisk Raspberry",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "added_sugar_g": 66,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Caramel Root Beer",
+   "kind": "item",
+   "serving": "24 fl oz, 503 g",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": null,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 81,
+    "fiber_g": 0,
+    "sugar_g": 78,
+    "added_sugar_g": 78,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 624 g",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Dr. Coco Berry",
+   "kind": "item",
+   "serving": "24 fl oz, 510 g",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 83,
+    "fiber_g": 0,
+    "sugar_g": 87,
+    "added_sugar_g": 87,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 624 g",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "added_sugar_g": 69,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 106,
+    "fiber_g": 0,
+    "sugar_g": 104,
+    "added_sugar_g": 104,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 143,
+    "fiber_g": 0,
+    "sugar_g": 143,
+    "added_sugar_g": 143,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Malibu",
+   "kind": "item",
+   "serving": "24 fl oz, 496 g",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": null,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 68,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "added_sugar_g": 66,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Mt. Dew",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 624 g",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 79,
+    "fiber_g": 0,
+    "sugar_g": 79,
+    "added_sugar_g": 79,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Mt. Dew",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 119,
+    "fiber_g": 0,
+    "sugar_g": 119,
+    "added_sugar_g": 119,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Mt. Dew",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 161,
+    "fiber_g": 0,
+    "sugar_g": 161,
+    "added_sugar_g": 161,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 624 g",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "added_sugar_g": 74,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 112,
+    "fiber_g": 0,
+    "sugar_g": 112,
+    "added_sugar_g": 112,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 152,
+    "fiber_g": 0,
+    "sugar_g": 151,
+    "added_sugar_g": 151,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Root Beer",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 924 g",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "added_sugar_g": 72,
+    "protein_g": 0
+   },
+   "note": "serving weight printed as 924 g (other 22 fl oz drinks are 624 g)"
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Root Beer",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 119,
+    "fiber_g": 0,
+    "sugar_g": 118,
+    "added_sugar_g": 118,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Root Beer",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 144,
+    "fiber_g": 0,
+    "sugar_g": 143,
+    "added_sugar_g": 143,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Starry",
+   "kind": "item",
+   "serving": "regular, 22 fl oz, 624 g",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "added_sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Starry",
+   "kind": "item",
+   "serving": "large, 32 fl oz, 907 g",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 105,
+    "fiber_g": 0,
+    "sugar_g": 105,
+    "added_sugar_g": 105,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Starry",
+   "kind": "item",
+   "serving": "x-large, 44 fl oz, 1247 g",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 143,
+    "fiber_g": 0,
+    "sugar_g": 143,
+    "added_sugar_g": 143,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages (Fountain Drinks & Dirty Sodaz)",
+   "name": "Strawberry Cream",
+   "kind": "item",
+   "serving": "24 fl oz, 489 g",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "added_sugar_g": 55,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Limited Time",
+   "name": "The Things' Blue Lemonade Freeze",
+   "kind": "item",
+   "serving": "24 fl oz, 562 g",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "added_sugar_g": 50,
+    "protein_g": 0
+   },
+   "note": "limited time: Cat in the Hat promotion"
+  }
+ ],
+ "counts": {
+  "items": 75,
+  "components": 7
+ }
+}

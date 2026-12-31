@@ -124,3 +124,4 @@ Official sources only (the chains' own sites and PDFs). Retrieved 2026-12-14. Em
 | Black Bear Diner | 250 | 28 | yes: choice of side, add-ons, condiments | https://blackbeardiner.com/nutrition/ | 2026-12-31 | Done: full EveryBite widget (289 dishes, 29 categories) incl. drinks, kids, regional, catering, family meals and holiday specials |
 | Torchy's Tacos | 120 | 3 | partial: tortillas only | https://torchystacos.com/ | 2026-12-31 | Done: whole 2026 Nutritional Evaluations PDF (linked as Nutrition), incl. kids, secret menu and drinks |
 | A&W Restaurants | 133 | 5 | yes: dipping sauces | https://awrestaurants.com/nutrition/ | 2026-12-31 | Done: full interactive nutrition menu (Nutritionix, data Nov 2026), computed default builds with label rounding |
+| Wetzel's Pretzels | 75 | 7 | yes: dips | https://www.wetzels.com/nutrition | 2026-12-31 | Done: Nutrition Info PDF (v.061325) plus the current limited-time drink, incl. drinks by size |

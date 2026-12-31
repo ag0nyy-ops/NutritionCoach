@@ -18,6 +18,8 @@ CHAINS = {
                     'SIDE DISHES': 'side', 'GLUTEN FREE SIDE DISHES': 'side', 'BREAKFAST ACCOMPANIMENTS': 'breakfast side',
                     'FACTORY CREATE AN OMELETTE': 'omelette part'},
                    {'GLUTEN FREE GLAMBURGERS®': 'gluten free'}),
+    'seasons52': ({'ENTRÉE & SALAD ACCOMPANIMENTS': 'side or add-on', 'CATERING SALAD ADD-ONS (SERVES 4-6)': 'catering salad add-on'},
+                  {'HAPPY HOUR SMALL PLATES': 'happy hour', 'HAPPY HOUR': 'happy hour', 'LUNCH FEATURES': 'lunch', 'KIDS': 'kids'}),
 }
 def title(s):
     if not (s.isupper()): return s

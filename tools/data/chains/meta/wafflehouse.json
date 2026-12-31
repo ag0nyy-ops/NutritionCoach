@@ -3,23 +3,26 @@
  "country": "US",
  "retrieved": "2026-12-31",
  "sources": [
-  {
-   "url": "https://www.wafflehouse.com/wp-content/uploads/2026/08/Nutritionals-Allergens-2026-08-27.pdf",
-   "what": "Waffle House's Nutritionals & Allergens PDF, updated 08/27/26, linked from wafflehouse.com/nutrition: calories, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
-   "used_for": "every row"
-  }
+  {"url": "https://www.wafflehouse.com/wp-content/uploads/2026/08/Nutritionals-Allergens-2026-08-27.pdf", "what": "Waffle House Nutritionals & Allergens, updated 08/27/26 (10 pages), linked as 'Full Nutritionals' from wafflehouse.com.", "used_for": "every row"},
+  {"url": "https://www.wafflehouse.com/menu_item/hashbrowns-scattered-smothered-covered/", "what": "Waffle House menu page for Hashbrowns Scattered, Smothered & Covered.", "used_for": "the meaning of 'smothered' and 'covered'"}
  ],
- "extraction_note": "Every row of the 10-page PDF was read from its text layer. Dishes are rows at the left margin; indented rows under them (toast, hashbrowns, eggs, toppings) are kept once each as components.",
+ "extraction_note": "Every line was read from the PDF's text layer with its position and checksummed. Breakfast and dinner plates print the plate's main part (eggs, steak, chicken, chops, omelet) as one row and each choice (toast or biscuit, grits/hashbrowns/sliced tomatoes, meat) as its own row, so a plate is the item row plus one row per pick; those choices are listed once under Plate Choices with every plate group they appear in. Hashbrown bowls print the whole bowl and then its parts: the bowl row already includes them. Where the text layer ran a number into the allergen words (for example '15Egg, M8ilk'), the leading digits are the sugars and the digits inside the words the protein; where a dish name ran into the calories ('Scramble3d70') the number was split out. Sprite printed carbs and fiber together as '420' and was read as 42 g carbs and 0 g fiber. Kept as printed and noted: Blueberry Nougat lists more saturated than total fat. Left blank and noted: total fat on Sausage Gravy (printed 18 g with 75 calories). Grits and sliced tomatoes print slightly different numbers on some pages; those are kept as an 'alternate listing' row. Drinks are listed without a cup size. Allergens are in the source PDF but not copied here.",
  "ordering_model": {
-  "type": "plates_plus_choices",
+  "type": "plate_with_choices",
   "component_sections": [
-   "Sides & Choices"
+   "Plate Choices: toast or biscuit, grits/hashbrowns/sliced tomatoes, meat",
+   "Hashbrowns and Toppings: per-topping add-ons for hashbrowns",
+   "Omelet Fillings: meats and add-ons for the build-your-own omelet",
+   "Waffle toppings, biscuit add-ons, burger parts"
   ],
-  "note": "A plate is the dish row plus the sides chosen with it."
+  "note": "A hashbrown order is a Hashbrowns row (regular, large = 2 orders, triple = 3 orders) plus one topping row per topping."
  },
  "modifier_vocabulary": {
-  "confirmed": [],
-  "note": "No official receipt code glossary found."
+  "confirmed": [
+   {"term": "smothered", "meaning": "hashbrowns with grilled onions", "component": "Sautéed Onions (1.5 oz)", "source": "https://www.wafflehouse.com/menu_item/hashbrowns-scattered-smothered-covered/"},
+   {"term": "covered", "meaning": "hashbrowns with a slice of melted American cheese", "component": "Melted American Cheese (1 slice)", "source": "https://www.wafflehouse.com/menu_item/hashbrowns-scattered-smothered-covered/"}
+  ],
+  "note": "Only these two words are defined on Waffle House's own pages; other hashbrown words (scattered, chunked, diced, peppered, capped, topped) were not found defined there and are not recorded."
  },
  "default_kind": "item"
 }

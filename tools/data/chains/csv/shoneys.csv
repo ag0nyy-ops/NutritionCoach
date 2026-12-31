@@ -1,0 +1,233 @@
+section,name,serving,kind,used_in,note,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g,poly_fat_g,mono_fat_g,potassium_mg
+Beverages,2% Milk,,item,,,210,70,8,5,0,35,200,20,0,22,14,0.5,4.5,600
+Beverages,Apple Juice,,item,,,190,0,0,0,0,0,35,49,0,45,0,0,0,0
+Beverages,Apple Juice,kids,item,,,110,0,0,0,0,0,20,28,0,26,0,0,0,0
+Beverages,Barq's Root Beer,,item,,,190,0,0,0,0,0,80,53,0,52,0,0,0,0
+Beverages,Cappuccino,,item,,,150,70,8,4.5,0,25,110,12,0,13,8,0.5,2,360
+Beverages,Coca-Cola,,item,,,170,0,0,0,0,0,55,47,0,47,0,0,0,0
+Beverages,Coffee (Decaf),,item,,,0,0,0,0,0,0,0,0,0,0,0,0,0,130
+Beverages,Coffee (Regular),,item,,,0,0,0,0,0,0,0,0,0,0,0,0,0,115
+Desserts,Banana Split Sundae,,item,,,550,160,18,12,0,55,180,92,2,68,6,0,0,440
+Desserts,Christy's Apple Crisp,,item,,,750,320,36,12,0,35,190,85,3,55,7,0,0,100
+Desserts,Hot Fudge Cake,,item,,,620,210,24,15,0,55,450,92,2,72,6,0,0,120
+Desserts,Ice Cream Sundae - Hot Fudge,,item,,,490,190,22,16,0,55,135,65,0,57,5,0,0,200
+Desserts,Ice Cream Sundae - Strawberry,,item,,,310,120,14,9,0,55,85,40,0,38,5,0,0,280
+Desserts,Iron Skillet Cookie,,item,,,810,340,39,20,0,70,540,109,3,70,10,0,0,100
+Desserts,Strawberry Cake,1 slice,item,,,380,130,15,7,0,40,310,55,0,39,4,0,0,200
+Desserts,Mini Strawberry Pie,1 each,item,,,350,140,16,6,0,15,220,50,2,18,4,0,0,115
+Desserts,Strawberry Pie,1 slice,item,,,280,100,11,5.0,0,0,170,42,2,24,2,0,0,130
+Desserts,Strawberry Pie,whole,item,,,2110,740,84,34,2.0,0,1360,326,15,184,19,1.0,0,950
+Sandwiches,Fish Sandwich (No Fries),,item,,,1230,570,64,10,1.0,75,2990,120,12,6,42,22,9,290
+Sandwiches,Grilled Chicken Sandwich - Blackened (No Fries),,item,,,620,290,32,5.0,0,100,1540,44,2,8,15,3.0,10,150
+Sandwiches,Grilled Chicken Sandwich - Original (No Fries),,item,,,610,290,32,5.0,0,100,1920,43,2,9,15,3.0,10,135
+Sandwiches,Patty Melt (No Fries),,item,,,770,370,42,18,1.5,145,2520,53,0,4,43,2.0,12,460
+Sandwiches,Philly Steak And Cheese Sandwich,,item,,,640,310,35,11,0,70,2590,49,2,2,33,1.5,10,35
+Sandwiches,Substitute Chicken Breast,,component,Philly Steak And Cheese Sandwich,,290,160,18,3.0,0,90,1290,0,0,0,9,1.5,10,5
+Sandwiches,Slim Jim (No Fries),,item,,,720,290,33,8,0,90,3230,61,3,14,42,1.5,10,130
+Sandwiches,Spicy Chicken Sandwich (No Fries),,item,,,1060,660,75,16,1.0,115,1390,60,3,11,17,19,26,85
+Sandwiches,Turkey Club Sandwich (No Fries),,item,,,1070,480,55,17,0,150,3460,80,0,9,67,0,0,160
+Breakfast,All-Star Breakfast w/ Biscuit & Potatoes,,item,,,750,460,52,13,5.0,445,2660,47,3,4,26,10,11,140
+Breakfast,Biscuits And Gravy,,item,,,500,230,26,7,11,0,1740,56,2,5,8,0,0,0
+Breakfast,Breakfast Potatoes,side order,component,breakfast side,,250,170,19,3.0,0,0,1490,22,2,0,2,8,3.5,10
+Breakfast,Breakfast Sandwich with Potatoes,,item,,,930,570,65,21,0,475,2780,56,3,4,32,10,12,140
+Breakfast,Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides),,item,,,1110,670,76,22,10,65,2610,81,3,7,24,13,6,0
+Breakfast,Add Breakfast Potatoes,,component,"Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides); Pancakes (No Sides), 4 each; Philly Cheesesteak Omelet (No Biscuit, Potatoes Or Grits); Slim Jim Omelet (No Biscuit, Potatoes Or Grits); Veggie Omelet (No Biscuit, Potatoes Or Grits)",,250,170,19,3.0,0,0,1490,22,2,0,2,8,3.5,10
+Breakfast,Add Grits,,component,"Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides); Pancakes (No Sides), 4 each; Philly Cheesesteak Omelet (No Biscuit, Potatoes Or Grits); Slim Jim Omelet (No Biscuit, Potatoes Or Grits); Veggie Omelet (No Biscuit, Potatoes Or Grits)",,90,45,5,1.0,1.5,0,150,10,0,0,1,0,0,0
+Breakfast,Add Over Easy Eggs,,component,"Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides); Steak & Eggs w/ Biscuit (No Eggs, Potatoes Or Grits)",,190,140,15,4.0,0,425,140,1,0,0,13,2.0,8,135
+Breakfast,Add Over Hard Eggs,,component,"Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides); Steak & Eggs w/ Biscuit (No Eggs, Potatoes Or Grits)",,190,140,15,4.0,0,425,140,1,0,0,13,2.0,8,135
+Breakfast,Add Over Medium Eggs,,component,"Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides); Steak & Eggs w/ Biscuit (No Eggs, Potatoes Or Grits)",,190,140,15,4.0,0,425,140,1,0,0,13,2.0,8,135
+Breakfast,Add Poached Eggs,,component,"Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides); Steak & Eggs w/ Biscuit (No Eggs, Potatoes Or Grits)",,140,90,10,3.0,0,420,290,1,0,0,13,1.5,4.0,135
+Breakfast,Add Scrambled Eggs,,component,"Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides); Steak & Eggs w/ Biscuit (No Eggs, Potatoes Or Grits)",,200,150,17,4.0,0,425,140,1,0,0,13,2.0,9,135
+Breakfast,Add Sunny Side Up Eggs,,component,"Country Fried Steak Breakfast w/ Biscuit (No Eggs Or Sides); Steak & Eggs w/ Biscuit (No Eggs, Potatoes Or Grits)",,190,140,15,4.0,0,425,140,1,0,0,13,2.0,8,135
+Breakfast,Crispy Southern Taters,side order,component,breakfast side,,380,250,28,5.0,0.5,0,1510,28,3,0,3,13,9,340
+Breakfast,Pancakes (No Sides),4 each,item,,,1280,320,36,15,10,205,5310,208,9,0,31,0,3.0,5
+Breakfast,Add Bacon,3 slices,component,"Pancakes (No Sides), 4 each",,110,70,7,3.0,0,25,420,2,0,2,7,0,0,0
+Breakfast,"Add Sausage (for Pancakes, 4 each)",,component,"Pancakes (No Sides), 4 each",,150,110,13,4.0,0,30,300,1,0,0,7,0,0,0
+Breakfast,Add Sausage (for Plain Omelet),,component,Plain Omelet,,210,160,18,6,0,40,0,0,0,0,10,0,0,2
+Breakfast,Pancakes Re-order,2 pancakes,item,,,590,110,12,4.0,4.5,90,2610,104,5,0,15,0,0,0
+Breakfast,Plain Omelet,,item,,,330,250,28,7,0,635,210,1,0,1,19,3.5,16,200
+Breakfast,Add American Cheese,,component,Plain Omelet,,100,80,9,5,0,25,510,0,0,0,5,0,0,0
+Breakfast,Add Bacon,,component,Plain Omelet,,140,90,10,4,0,30,560,2,0,2,10,0,0,0
+Breakfast,Add Cheddar Cheese,,component,Plain Omelet,,80,60,7,4.5,0,25,135,1,0,0,5,0,0,0
+Breakfast,Add Green Peppers,,component,Plain Omelet,,0,0,0,0,0,0,30,0,0,0,0,0,0,10
+Breakfast,Add Ham,,component,Plain Omelet,,80,10,1.5,0,0,30,1090,4,0,4,11,0,0,0
+Breakfast,Add Mushrooms,,component,Plain Omelet,,0,0,0,0,0,0,40,0,0,0,0,0,0,15
+Breakfast,Add Onions,,component,Plain Omelet,,0,0,0,0,0,0,30,0,0,0,0,0,0,5
+Breakfast,Add Spinach,,component,Plain Omelet,,0,0,0,0,0,0,5,0,0,0,0,0,0,40
+Breakfast,Add Tomatoes,,component,Plain Omelet,,10,0,0,0,0,0,0,2,0,1,0,0,0,105
+Breakfast,"Philly Cheesesteak Omelet (No Biscuit, Potatoes Or Grits)",,item,,,590,410,47,15,0,705,2110,2,0,1,42,3.5,16,220
+Breakfast,"Slim Jim Omelet (No Biscuit, Potatoes Or Grits)",,item,,,620,360,41,12,0,725,2500,12,0,11,50,3.5,16,320
+Breakfast,"Veggie Omelet (No Biscuit, Potatoes Or Grits)",,item,,,440,320,36,11,0,655,450,5,0,3,25,3.5,16,350
+Breakfast,"Steak & Eggs w/ Biscuit (No Eggs, Potatoes Or Grits)",,item,,,820,510,58,11,4.5,65,2320,27,2,3,44,4.5,30,0
+Milkshakes,Strawberry Pie Milkshake,,item,,,600,240,27,16,0,95,240,77,2,67,13,0,1.5,650
+Milkshakes,Vanilla Bean Milkshake,,item,,,590,200,23,15,0,95,160,86,0,84,11,0,1.5,470
+Milkshakes,Hot Fudge Cake Milkshake,,item,,,760,310,35,20,0,125,350,100,2,84,15,0,1.5,470
+Salads,Caesar Salad (No Protein Or Salad Dressing),,item,,,310,160,19,4.0,0,40,1180,34,4,4,10,0,0,420
+Salads,Garden Salad (No Protein Or Salad Dressing),,item,,,270,100,11,4.5,0,25,500,35,5,8,13,0,0,670
+Salads,Cobb Salad (No Protein Or Salad Dressing),,item,,,520,310,35,16,0,365,1080,20,5,8,33,1.5,3.0,700
+Salads,Add Beef Patty,,component,Cobb Salad (No Protein Or Salad Dressing),,290,170,19,7,1,95,1090,0,0,0,28,0.5,9,380
+Salads,Add Chicken,,component,Cobb Salad (No Protein Or Salad Dressing),,290,160,18,3.0,0,90,1290,0,0,0,9,1.5,10,5
+Salads,Add Grilled Shrimp,,component,Cobb Salad (No Protein Or Salad Dressing),,220,130,15,2,0,185,420,0,0,0,20,1.5,10,10
+Salads,Add Salmon,,component,Cobb Salad (No Protein Or Salad Dressing),,440,290,33,6,0,100,670,0,0,0,35,8,17,600
+Salads,Add Steak,,component,Cobb Salad (No Protein Or Salad Dressing),,250,150,17,3.0,0,35,640,1,0,0,20,1.5,10,0
+Entrées,Blackened Chicken Entree,,item,,,780,260,30,4.5,0,90,2050,88,5,4,19,2.5,17,420
+Entrées,Chicken w/ Cucumber Cranberry Relish - Blackened,,item,,,760,190,22,3,0,90,1270,103,8,16,20,1.5,10,600
+Entrées,Chicken w/ Cucumber Cranberry Relish - Original,,item,,,760,190,22,3,0,90,1660,102,8,16,20,1.5,10,580
+Entrées,Baked Spaghetti,,item,,,1210,450,51,13,1.0,60,1930,139,9,15,43,1.5,12,0
+Entrées,Add Chicken Strips,,component,Baked Spaghetti,,850,420,47,8,1,105,1570,64,1,2,17,22,10,10
+Entrées,Country Fried Steak Dinner (No Sides),,item,,,720,500,56,17,3.0,65,1950,36,1,0,17,13,5,0
+Entrées,Fish 'N' Chips Platter,,item,,,1720,970,110,19,2.0,95,4460,136,15,11,46,41,18,950
+Entrées,Grilled Chicken Entree,,item,,,780,260,30,4.5,0,90,2440,88,4,4,19,2.5,17,400
+Entrées,Grilled White Fish with Rice Pilaf (No Sides),,item,,,620,160,18,2.5,0,75,1650,82,2,2,31,3.5,10,430
+Entrées,Grilled Wild-caught Pacific Salmon,,item,,,930,390,44,7,0,100,1780,89,5,4,45,9,24,1020
+Entrées,High Range Ribeye (No Sides),,item,,,960,730,82,27,5,170,800,3,0,0,51,3.5,32,560
+Entrées,8-Oz. Steakhouse Sirloin (No Sides),,item,,,700,490,55,10,2.0,65,1650,3,0,0,40,3.0,20,0
+Entrées,Half O' Pound (HOP) Dinner (No Sides),,item,,,400,230,26,10,1.5,130,630,2,0,0,37,1.0,12,520
+Entrées,Hand-breaded Chicken Strips Dinner w/ Fries (No Sauces),,item,,,1840,950,107,20,2.5,175,4120,143,5,4,31,49,21,540
+Entrées,Add BBQ Sauce,,component,Hand-breaded Chicken Strips Dinner w/ Fries (No Sauces),,60,0,0,0,0,0,420,15,0,14,0,0,0,0
+Entrées,Add Honey Mustard,,component,Hand-breaded Chicken Strips Dinner w/ Fries (No Sauces),,190,170,19,3.0,0,15,330,6,0,6,0,0,0,0
+Entrées,Add Ranch Dressing,,component,Hand-breaded Chicken Strips Dinner w/ Fries (No Sauces),,150,150,17,2.5,0,10,300,1,0,0,0,0,0,0
+Entrées,Pie O' Shrimp Platter,,item,,,1280,660,74,14,1.5,120,3350,128,8,28,27,29,17,710
+Entrées,Shrimp & Grits,,item,,,740,410,47,11,3.5,220,1570,50,2,2,31,1.5,10,20
+Entrées,Sweet Heat Salmon,,item,,,940,390,44,7,0,100,1910,95,2,14,42,9,24,620
+Entrées,Grilled Lemon Pepper Chicken,,item,,,790,270,31,4.5,0,90,2050,90,5,5,19,2.5,17,430
+"Dressings, Sauces & Gravies",Au Jus,,component,"dressing, sauce or gravy",,5,0,0,0,0,0,160,1,0,0,0,0,0,0
+"Dressings, Sauces & Gravies",BBQ Sauce,2 fl oz,component,"dressing, sauce or gravy",,80,0,0,0,0,0,560,20,0,18,0,0,0,0
+"Dressings, Sauces & Gravies",Caesar Dressing,,component,"dressing, sauce or gravy",,120,90,10,2,0,30,720,8,0,2,2,0,0,0
+"Dressings, Sauces & Gravies",Cheese Sauce,4 fl oz,component,"dressing, sauce or gravy",,100,45,5,1.5,1.5,10,760,14,0,5,2,0,0,130
+"Dressings, Sauces & Gravies",Honey Mustard,2 fl oz,component,"dressing, sauce or gravy",,260,230,26,4.0,0,20,440,8,0,8,0,0,0,0
+"Dressings, Sauces & Gravies",Ranch Dressing,2 fl oz,component,"dressing, sauce or gravy",,200,190,22,3.0,0,10,400,2,0,0,0,0,0,0
+"Dressings, Sauces & Gravies",Roast Beef Gravy,4 fl oz,component,"dressing, sauce or gravy",,50,10,1.5,0,0,0,660,8,0,0,0,0,0,0
+"Dressings, Sauces & Gravies",Sausage Gravy,4 fl oz,component,"dressing, sauce or gravy",,110,60,7,2.0,2.0,5,570,10,0,0,2,0,0,0
+"Dressings, Sauces & Gravies",Spicy Mayo,2 fl oz,component,"dressing, sauce or gravy",,360,350,39,5,0,35,450,0,0,0,0,0,0,0
+"Dressings, Sauces & Gravies",Spicy Ranch Dressing,2 fl oz,component,"dressing, sauce or gravy",,180,150,17,2.5,0,10,3120,6,1,0,1,0,0,110
+"Dressings, Sauces & Gravies",Spicy Ranch Sauce,2 fl oz,component,"dressing, sauce or gravy",,160,160,18,2.5,0,10,660,2,0,0,0,0,0,0
+"Dressings, Sauces & Gravies",White Gravy,4 fl oz,component,"dressing, sauce or gravy",,80,40,4.5,1.0,2.5,0,530,10,0,0,0,0,0,0
+Sides,Baked Potato (Plain),,component,side,,150,5,0.5,0,0,0,340,34,2,3,3,0,0,610
+Sides,Baked Potato w/ Sour Cream And Butter,,component,Baked Potato (Plain),,130,120,14,8,1.0,30,100,1,0,1,1,0,3.0,0
+Sides,Baked Potato (Toppings Only),,component,Baked Potato (Plain),,180,160,18,10,1.0,45,280,2,0,2,4,0,3.0,0
+Sides,Bowl of Fruit,,component,side,,100,0,0,0,0,0,20,24,2,20,1,0,0,370
+Sides,Breadstick,1 each,component,side,,130,40,4.5,0,0,0,110,19,1,3,3,1.5,0.5,30
+Sides,Brown Rice,,component,side,,370,25,3,0,0,0,35,79,4,0,8,0,0,170
+Sides,Coleslaw,,component,side,,90,60,7,1.0,0,5,160,7,1,6,1,0,0,80
+Sides,Dinner Roll,1 each,component,side,,140,40,4.5,1.0,0,10,230,23,1,4,3,0,0,0
+Sides,Dixie Tater Chips,,component,side,,550,370,42,7,0.5,0,1690,40,2,0,4,14,6,5
+Sides,French Fries,,component,side,,420,250,29,6,0.5,0,1330,37,4,0,4,12,5,530
+Sides,Fresh Mixed Vegetables,,component,side,,320,30,3.0,0.5,0,0,1350,64,24,22,23,0,0,3160
+Sides,Garlic Cheese Biscuit,1 each,component,side,,250,120,14,4.5,4.0,10,430,26,1,4,6,0,0,0
+Sides,Green Beans,,component,side,,90,60,7,2.5,0,10,580,7,2,0,2,0,0,0
+Sides,Macaroni & Cheese,,component,side,,150,50,6,3.0,0,15,700,17,0,3,6,0,0,0
+Sides,Mashed Potatoes (No Gravy),,component,side,,230,80,9,1.5,2.5,0,800,31,2,2,3,0,0,400
+Sides,Mashed Potatoes (Add Gravy),,component,Mashed Potatoes (No Gravy),,25,5,0.5,0,0,0,330,4,0,0,0,0,0,0
+Sides,Loaded Mashed Potatoes (Toppings Only),,component,Mashed Potatoes (No Gravy),,80,60,6,2.5,1,15,200,2,0,2,4,0,0,0
+Sides,Onion Rings,5 pieces,component,side,,290,190,22,4.0,0.5,10,290,20,2,6,3,12,5,180
+Sides,Rice Pilaf,,component,side,,450,100,11,1.5,0,0,990,79,1,2,7,1.0,7,0
+Starters,Hand-breaded Chicken Strips Starter (No Dipping Sauces),,item,,,1130,560,63,11,1.5,140,2230,85,1,2,22,29,13,15
+Starters,Add BBQ Sauce,,component,Hand-breaded Chicken Strips Starter (No Dipping Sauces),,60,0,0,0,0,0,420,15,0,14,0,0,0,0
+Starters,Add Honey Mustard,,component,Hand-breaded Chicken Strips Starter (No Dipping Sauces),,190,170,19,3.0,0,15,330,6,0,6,0,0,0,0
+Starters,Add Ranch,,component,Hand-breaded Chicken Strips Starter (No Dipping Sauces),,150,150,17,2.5,0,10,300,1,0,0,0,0,0,0
+Starters,Jumbo Onion Rings,,item,,,570,380,44,8,1.0,25,450,41,4,11,6,24,10,370
+Starters,Shoney's Sliders Starters,,item,,,590,250,28,11,1.0,115,6830,44,2,7,38,0.5,9,410
+Starters,Shoney's Wings (No Sauce Or Dressing),12 piece,item,,,990,760,86,20,1.0,205,1120,2,0,0,50,23,10,0
+Starters,Add Blue Cheese Dressing,,component,"Shoney's Wings (No Sauce Or Dressing), 12 piece; Shoney's Wings (No Sauce Or Dressing), 6 piece",,360,340,38,7,0,10,460,2,0,2,2,0,0,0
+Starters,"Add Buffalo Sauce (for Shoney's Wings, 12 piece)",,component,"Shoney's Wings (No Sauce Or Dressing), 12 piece",,120,0,0,0,0,0,2520,0,0,0,0,0,0,0
+Starters,"Add Buffalo Sauce (for Shoney's Wings, 6 piece)",,component,"Shoney's Wings (No Sauce Or Dressing), 6 piece",,60,0,0,0,0,0,1260,0,0,0,0,0,0,0
+Starters,"Add Garlic Parmesan Sauce (for Shoney's Wings, 12 piece)",,component,"Shoney's Wings (No Sauce Or Dressing), 12 piece",,60,50,6,0,0,0,300,0,0,0,0,0,0,0
+Starters,"Add Garlic Parmesan Sauce (for Shoney's Wings, 6 piece)",,component,"Shoney's Wings (No Sauce Or Dressing), 6 piece",,30,25,3.0,0,0,0,150,0,0,0,0,0,0,0
+Starters,"Add Honey Heat Sauce (for Shoney's Wings, 12 piece)",,component,"Shoney's Wings (No Sauce Or Dressing), 12 piece",,200,0,0,0,0,0,1200,48,0,48,0,0,0,0
+Starters,"Add Honey Heat Sauce (for Shoney's Wings, 6 piece)",,component,"Shoney's Wings (No Sauce Or Dressing), 6 piece",,100,0,0,0,0,0,600,24,0,24,0,0,0,0
+Starters,"Add Kickin' Bourbon Molasses Sauce (for Shoney's Wings, 12 piece)",,component,"Shoney's Wings (No Sauce Or Dressing), 12 piece",,140,0,0,0,0,0,690,32,0,28,0,0,0,0
+Starters,"Add Kickin' Bourbon Molasses Sauce (for Shoney's Wings, 6 piece)",,component,"Shoney's Wings (No Sauce Or Dressing), 6 piece",,280,0,0,0,0,0,1360,64,0,56,0,0,0,0
+Starters,Add Ranch Dressing,,component,"Shoney's Wings (No Sauce Or Dressing), 12 piece; Shoney's Wings (No Sauce Or Dressing), 6 piece",,200,190,22,3.0,0,10,400,2,0,0,0,0,0,0
+Starters,Shoney's Wings (No Sauce Or Dressing),6 piece,item,,,500,380,43,10,0.5,105,560,1,0,0,25,11,5.0,0
+Starters,Spinach And Artichoke Dip,,item,,,1340,910,103,31,1.0,80,4460,85,4,8,24,24,10,25
+Burgers,All-American Burger (No Fries),,item,,,730,370,42,15,1.0,130,2240,46,3,10,40,2.0,9,550
+Burgers,BBQ Bacon Cheeseburger (No Fries),,item,,,840,420,47,17,1.0,145,2800,57,3,20,45,2.0,9,550
+Burgers,Double Decker Burger (No Fries),,item,,,1140,610,69,29,2.5,275,4130,43,1,9,81,2.5,18,770
+Burgers,Mushroom Swiss Burger (No Fries),,item,,,860,490,55,16,1.5,135,1840,46,3,10,43,3.5,19,570
+Burgers,Sliders Entree (No Fries),,item,,,690,350,40,13,1.0,125,7090,45,2,7,38,0.5,9,410
+Kids,Kid's Grilled Cheese (No Sides),,item,,,360,140,16,7,0,35,1030,40,2,6,13,0,1.0,0
+Kids,Kid's Grilled Chicken Strips (No Sides),,item,,,240,150,17,2.5,0,60,1200,0,0,0,6,1.5,10,5
+Kids,Kid's Hand-breaded Chicken Strips with Ranch (No Sides),,item,,,1000,560,64,11,1.0,115,1970,66,1,2,17,22,10,10
+Kids,Kid's Makaroni & Cheese (No Sides),,item,,,660,270,31,17,0,85,2920,69,2,10,27,0,0,0
+Kids,Kid's Shrimp with Cocktail Sauce (No Sides),,item,,,460,160,19,3.0,0,80,1450,48,2,17,16,9,4.0,20
+Kids,Kid's Sliders (No Sides),,item,,,390,170,19,7,1.0,75,4550,29,1,4,25,0,6,280
+Kids,Kid's Spaghetti (No Sides),,item,,,680,250,29,6,1.0,20,1100,80,5,8,20,1.0,6,0
+Kids,Jr. All-Star Breakfast w/ Bacon,,item,,,390,260,30,6,0,220,1700,23,2,1,11,9,8,75
+Kids,Substitute Sausage Link (for Jr. All-Star Breakfast w/ Bacon),,component,Jr. All-Star Breakfast w/ Bacon,,90,70,8,2.5,0,20,170,0,0,0,4,0,0,0
+Kids,Substitute Sausage Link (for Shoney Bear Pancake w/ Bacon),,component,Shoney Bear Pancake w/ Bacon,,170,130,15,4.5,0,35,350,1,0,0,8,0,0,0
+Kids,Substitute Sausage Patty,,component,Jr. All-Star Breakfast w/ Bacon; Shoney Bear Pancake w/ Bacon,,150,110,13,4.0,0,30,300,1,0,0,7,0,0,0
+Kids,Shoney Bear Pancake w/ Bacon,,item,,,590,160,18,8,3.5,80,2240,88,3,9,17,0,0,0
+Buffet Breads,Breadsticks,1 each,component,side,buffet item,130,40,4.5,0,0,0,110,19,1,3,3,1.5,0.5,30
+Buffet Breads,Cornbread Muffin,1 each,component,side,buffet item,120,25,2.5,0.5,1,0,370,21,0,3,2,0,0,0
+Buffet Breads,Garlic cheese Biscuit,1 each,component,side,buffet item,250,120,14,4.5,4,10,430,26,1,4,6,0,0,0
+Buffet Breads,Hushpuppies,1 each,component,side,buffet item,80,40,4.5,1,0,0,140,11,0,2,1,2.5,1,10
+Buffet Breakfast,Bacon,1 slice,item,,buffet item,35,20,2.5,1,0,10,140,1,0,0,2,0,0,0
+Buffet Breakfast,Banana Nut Muffin,1 each,item,,buffet item,320,160,18,8,0,40,400,36,0,20,4,0,0,0
+Buffet Breakfast,Blueberry Muffin,1 each,item,,buffet item,300,140,16,8,0,50,280,34,0,20,4,0,0,0
+Buffet Breakfast,Breakfast Chicken,1 strip,item,,buffet item,280,140,16,3,0,35,560,21,0,0,6,7,3,0
+Buffet Breakfast,Breakfast Egg Casserole Bacon,1/2 cup,item,,buffet item,190,140,16,5,0,80,520,6,0,0,7,2,5,0
+Buffet Breakfast,Breakfast Egg Casserole Ham,1/2 cup,item,,buffet item,170,120,14,4,0,75,540,6,0,0,7,2,5,0
+Buffet Breakfast,Cheese Grits,1/2 cup,item,,buffet item,100,60,6,2.5,1,10,220,8,0,0,2,0,0,0
+Buffet Breakfast,Chocolate Chip Muffin,1 each,item,,buffet item,340,160,18,8,0,50,270,38,2,26,4,0,0,0
+Buffet Breakfast,Cinnamon Twirls,1 each,item,,buffet item,530,210,24,12,0,0,1200,72,2,29,8,0,1,0
+Buffet Breakfast,French Toast,1 piece,item,,buffet item,110,50,6,1,0,15,125,12,0,3,3,0,3.5,0
+Buffet Breakfast,French Toast Sticks,1 each,item,,buffet item,200,70,8,1.5,0,0,100,32,0,24,1,2.5,1,0
+Buffet Breakfast,Home Fries,1/2 cup,item,,buffet item,90,40,4.5,0.5,0,0,45,12,1,0,1,0,1.5,5
+Buffet Breakfast,Pancakes,1 each,item,,buffet item,290,50,6,2,2.5,45,1310,52,2,0,8,0,0,0
+Buffet Breakfast,Sausage Link,1 link,item,,buffet item,90,70,8,2.5,0,20,170,0,0,0,4,0,0,0
+Buffet Breakfast,Sausage Patty,1 patty,item,,buffet item,150,110,13,4,0,30,300,1,0,0,7,0,0,0
+Buffet Breakfast,Scrambled Eggs,1/2 cup,item,,buffet item,240,200,22,4,0,190,230,2,0,1,7,2,13,0
+Buffet Salads,Bacon Ranch Pasta,1/2 cup,item,,buffet item,270,170,19,3.5,0,15,410,16,0,2,7,0.5,4.5,15
+Buffet Salads,Banana Salad,1/2 cup,item,,buffet item,80,0,0,0,0,0,25,20,2,13,1,0,0,210
+Buffet Salads,Beets & Onions,1/2 cup,item,,buffet item,50,0,0,0,0,0,140,11,0,10,1,0,0,10
+Buffet Salads,Bow Tie Pasta Salad,1/2 cup,item,,buffet item,180,100,11,2,0,0,300,18,1,3,3,0,1.5,60
+Buffet Salads,Broccoli & Cauliflower Salad,1/2 cup,item,,buffet item,130,110,12,1.5,0,5,240,4,1,1,1,0,0,160
+Buffet Salads,Broccoli Salad,1/2 cup,item,,buffet item,160,110,13,2,0,10,130,9,2,5,3,1.5,3,200
+Buffet Salads,Carrot Raisin Salad,1/2 cup,item,,buffet item,190,100,12,2,0.5,10,115,22,2,19,1,0,0,260
+Buffet Salads,Cheddar Macaroni Salad,1/2 cup,item,,buffet item,200,110,13,2.5,0,10,220,17,2,2,4,0,1.5,70
+Buffet Salads,Don's Pasta Salad,1/2 cup,item,,buffet item,190,100,11,2,0,3,490,16,1,3,3,0,1.5,45
+Buffet Salads,Garden Pasta Salad,1/2 cup,item,,buffet item,170,100,11,1.5,0,0,300,16,1,3,2,0,1.5,60
+Buffet Salads,Macaroni Salad,1/2 cup,item,,buffet item,220,120,13,2,0,10,230,22,1,4,3,0,2,20
+Buffet Salads,Marinated Cucumbers,1/2 cup,item,,buffet item,40,25,3,0,0,0,85,4,0,2,1,0,0,115
+Buffet Salads,Marinated Mushrooms,1/2 cup,item,,buffet item,45,25,3,0,0,0,85,3,0,2,2,0,0,250
+Buffet Salads,Marinated Tomato & Cucumber Salad,1/2 cup,item,,buffet item,60,40,4.5,0.5,0,0,125,4,0,3,1,0,0,150
+Buffet Salads,Mushroom Pasta Salad,1/2 cup,item,,buffet item,130,70,8,1.5,0,0,170,13,1,2,3,0,2,120
+Buffet Salads,Pea Salad,1/2 cup,item,,buffet item,110,50,6,1,0,45,95,10,3,5,4,0,0,170
+Buffet Salads,Potato Salad,1/2 cup,item,,buffet item,110,40,4.5,1,0,3,480,16,2,3,2,0,0,0
+Buffet Salads,Seafood Salad,1/2 cup,item,,buffet item,220,160,18,2.5,0,20,540,10,0,3,3,0,0,15
+Buffet Salads,Three Bean Salad,1/2 cup,item,,buffet item,60,5,0.5,0,0,0,170,12,1,8,1,0,0,0
+Buffet Salads,Tom's Spaghetti Salad,1/2 cup,item,,buffet item,170,80,9,1.5,0,0,260,17,1,3,3,0,1.5,45
+Buffet Desserts,Banana Pudding,1/2 cup,item,,buffet item,280,90,10,8,0,2,280,43,0,31,1,0,0.5,150
+Buffet Desserts,Cherry Gelatin,,item,,buffet item,80,0,0,0,0,0,105,20,0,20,2,0,0,0
+Buffet Desserts,Chocolate Pudding,1/2 cup,item,,buffet item,160,45,5,1,2,0,250,26,0,21,3,0,0,0
+Buffet Desserts,Citrus Gelatin,,item,,buffet item,80,0,0,0,0,0,135,20,0,18,1,0,0,0
+Buffet Desserts,Orange Gelatin,,item,,buffet item,80,0,0,0,0,0,105,20,0,18,1,0,0,0
+Buffet Soups,Broccoli Cheese Soup,1/2 cup,item,,buffet item,130,80,9,4,0.5,20,430,6,0,2,4,0,0,0
+Buffet Soups,Cabbage Beef Soup,1/2 cup,item,,buffet item,90,20,2,0.5,0,10,850,13,3,4,6,0,0,0
+Buffet Soups,Chicken Enchilada Soup,1/2 cup,item,,buffet item,170,80,10,5,0,40,720,15,3,4,7,0,0,0
+Buffet Soups,Chicken Noodle Soup,1/2 cup,item,,buffet item,80,20,2,0,0,10,730,12,0,2,4,0,0,0
+Buffet Soups,Chili,1/2 cup,item,,buffet item,120,45,5,1.5,0,15,390,11,2,3,7,0,1.5,6.5
+Buffet Soups,Clam Chowder,1 cup,item,,buffet item,110,50,6,3.5,0,15,600,13,1,2,4,0,0,0
+Buffet Soups,Gumbo,1/2 cup,item,,buffet item,100,25,3,1,0,10,430,16,0,2,3,0,0,0
+Buffet Soups,Loaded Potato Soup,1/2 cup,item,,buffet item,140,80,9,4.5,0,25,580,12,0,2,3,0,0,0
+Buffet Soups,Potato Soup,1/2 cup,item,,buffet item,90,35,4,2.5,0,10,400,12,0,3,2,0,0,0
+Buffet Soups,Tomato Bisque,1/2 cup,item,,buffet item,180,120,14,7,1,35,370,12,2,4,2,0,0,0
+Buffet Soups,Vegetable Beef Soup,1/2 cup,item,,buffet item,100,20,2.5,1,0,15,700,11,2,2,7,0,0,0
+Buffet Rotation Vegetables,Black-eyed Peas,1/2 cup,component,side,buffet item,90,0,0.5,0,0,0,580,15,2,0,5,0,0,0
+Buffet Rotation Vegetables,Butter Beans,1/2 cup,component,side,buffet item,320,70,8,2.5,0,5,640,48,15,7,15,0,0,0
+Buffet Rotation Vegetables,Cabbage,1/2 cup,component,side,buffet item,90,60,7,1.5,1.5,5,480,6,2,3,2,0,0,140
+Buffet Rotation Vegetables,Collard Greens,1/2 cup,component,side,buffet item,80,45,5,1.5,0,10,510,7,2,2,3,0,0,0
+Buffet Rotation Vegetables,Corn On The Cob,1 each,component,side,buffet item,60,5,0.5,0,0,0,0,14,2,3,2,0,0,160
+Buffet Rotation Vegetables,Creamed Corn,1/2 cup,component,side,buffet item,100,20,2.5,1,0,5,350,19,0,3,2,0,0,0
+Buffet Rotation Vegetables,Fried Okra,1/2 cup,component,side,buffet item,210,120,14,2.5,0,5,630,20,2,2,3,7,3,130
+Buffet Rotation Vegetables,Pinto Beans,1/2 cup,component,side,buffet item,90,0,0.5,0,0,5,630,16,3,0,5,0,0,0
+Buffet Rotation Vegetables,Sausage Rice,1/2 cup,component,side,buffet item,170,80,9,2,0,15,500,18,0,0,5,0,1.5,20
+Buffet Rotation Vegetables,Tomatoes & Okra,1/2 cup,component,side,buffet item,35,0,0,0,0,0,560,8,2,5,1,0,0,0
+Buffet Rotation Vegetables,White Beans,1/2 cup,component,side,buffet item,90,0,0,0,0,0,390,15,3,0,5,0,0,0
+Buffet Vegetables,Brown Gravy,1/2 cup,component,gravy,buffet item,50,10,1.5,0,0,0,660,8,0,0,0,0,0,0
+Buffet Vegetables,Green Beans,1/2 cup,component,side,buffet item,90,60,7,2.5,0,10,580,7,2,0,2,0,0,0
+Buffet Vegetables,Mac & cheese,1/2 cup,component,side,buffet item,150,50,6,3,0,15,700,17,0,3,6,0,0,0
+Buffet Vegetables,Mashed Potatoes,1/2 cup,component,side,buffet item,230,80,9,1.5,2.5,0,800,31,2,2,3,0,0,400
+Buffet Vegetables,Scallop Potatoes,1/2 cup,component,side,buffet item,290,170,19,9,0,40,1520,24,0,3,8,0,0,10
+Buffet Vegetables,White Gravy,1/2 cup,component,gravy,buffet item,100,50,5,1.5,2.5,0,630,12,0,0,0,0,0,0

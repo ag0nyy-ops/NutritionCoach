@@ -1,0 +1,16 @@
+{
+ "chain": "Shoney's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.shoneys.com/nutrition", "what": "Shoney's 'Nutrition Guide' page (HTML tables, nutrition analysis by MenuTrinfo, LLC; no date on the page, footer © 2017), linked as 'Nutrition Guide' in the shoneys.com footer. The page also links a 'Download Nutrition & Allergen Guide' PDF on Shoney's popmenu host.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied from the page's 19 HTML nutrition tables (12 menu sections, then 7 buffet sections whose page ids start 'buffet-'; buffet rows are sectioned 'Buffet ...' and noted 'buffet item'). Rows the page marks as sub-items (add-ons and substitutions under the item they go with) are components with used_in naming that item; identical sub-items listed under several items are merged, and same-named sub-items with different values (wing sauces for 6 vs 12 piece, sausage add-ons, kids' sausage link swaps) are named for the item they go with. The page's own disclaimer calls the values reasonable estimates by MenuTrinfo. Values are as printed, including the calories-from-fat column; the page also gives poly- and monounsaturated fat and potassium, kept as extra columns. Spellings are as printed (e.g. 'Kid's Makaroni & Cheese').",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Dressings, Sauces & Gravies", "Sides", "Buffet Breads", "Buffet Rotation Vegetables", "Buffet Vegetables"],
+  "note": "Many entrees, sandwiches and burgers are listed without sides or fries ('No Fries', 'No Sides'): add rows from Sides. Add-ons and substitutions are separate component rows listed under the item they go with. Buffet rows are per stated portion (mostly 1/2 cup or 1 each)."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

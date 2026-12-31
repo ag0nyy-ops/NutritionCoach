@@ -1,0 +1,2331 @@
+{
+ "chain": "Wienerschnitzel",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.wienerschnitzel.com/wp-content/uploads/2026/08/Nutrition-Allergen-Guide-08_01_26.pdf",
+   "what": "Wienerschnitzel 'Nutrition Information, Including Tastee-Freez' guide (2 pages, 'Updated August 1, 2026'), linked as 'Download PDF' from https://www.wienerschnitzel.com/nutrition-and-allergy-info/ (also reached via https://www.wienerschnitzel.com/nutrition).",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer; allergen columns were left out. Section headings' '(not available at all locations)' and item-level availability notes are kept as notes, as are 'without ice', 'without ranch dressing' and 'without dipping sauce'. Shake, cone, sundae, float and freezee names were reordered ('Shake, Small Chocolate' -> 'Chocolate Shake', small). Two spelling slips were evened out ('Country Breakfast, with' and '30 oz Coca Cola Zero'). The Substitute Pretzel Bun and Premium Beef Hot Dog rows print '+' differences to add to the base hot dog and are kept as printed. The guide has no calories-from-fat column and leaves out seasonal, regional and limited-time items.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": [],
+  "note": "Hot dogs, burgers and fan favs are listed alone: add Fries or a drink as separate rows. Poppers and tenders are listed without dipping sauce; add a dipping sauce row. Pretzel bun and premium beef dog substitutions are '+' deltas to add to the listed hot dog."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "World Famous Dogs",
+   "name": "Chili Cheese Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1140,
+    "carb_g": 31,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "Chili Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 920,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "Mustard Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 690,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "Kraut Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 850,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "BBQ Bacon Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1.5,
+    "chol_mg": 70,
+    "sodium_mg": 1490,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "Chicago Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 2620,
+    "carb_g": 37,
+    "fiber_g": 1,
+    "sugar_g": 12,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "Junkyard Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1370,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "Green Chile Chili Cheese Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1.5,
+    "chol_mg": 65,
+    "sodium_mg": 1100,
+    "carb_g": 31,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 16
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "Pretzel Bun (substitute)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": "+60",
+    "cal_from_fat": null,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": "+70",
+    "carb_g": "+9",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "hot dog substitution",
+   "note": "in place of standard bun; values are the change to add to the base hot dog"
+  },
+  {
+   "section": "World Famous Dogs",
+   "name": "Premium Beef Hot Dog (substitute)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": "+120",
+    "cal_from_fat": null,
+    "fat_g": "+10",
+    "sat_fat_g": "+4",
+    "trans_fat_g": "+1",
+    "chol_mg": "+10",
+    "sodium_mg": "+280",
+    "carb_g": "+1",
+    "fiber_g": 0,
+    "sugar_g": "+1",
+    "protein_g": "+4"
+   },
+   "used_in": "hot dog substitution",
+   "note": "in place of World Famous hot dog; values are the change to add to the base hot dog"
+  },
+  {
+   "section": "Veggie Dog",
+   "name": "Chicago Veggie Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": null,
+    "fat_g": 9,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1860,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Burgers (1/4 lb before cooking)",
+   "name": "Chili Cheeseburger",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 990,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Burgers (1/4 lb before cooking)",
+   "name": "Deluxe Cheeseburger",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": null,
+    "fat_g": 46,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 1350,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Corn Dog",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 490,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Mini Corn Dogs",
+   "kind": "item",
+   "serving": "6 pak",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 650,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Mini Corn Dogs",
+   "kind": "item",
+   "serving": "12 pak",
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": null,
+    "fat_g": 39,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1300,
+    "carb_g": 70,
+    "fiber_g": 3,
+    "sugar_g": 18,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Mini Corn Dogs",
+   "kind": "item",
+   "serving": "20 pak",
+   "nutrients": {
+    "cal": 1190,
+    "cal_from_fat": null,
+    "fat_g": 65,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 2170,
+    "carb_g": 117,
+    "fiber_g": 5,
+    "sugar_g": 31,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Polish Sausage Sandwich",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 2270,
+    "carb_g": 53,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Fritos Pie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1040,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 12
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Jalapeno Poppers",
+   "kind": "item",
+   "serving": "6 pak",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1250,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 8
+   },
+   "note": "without ranch dressing"
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Jalapeno Poppers",
+   "kind": "item",
+   "serving": "12 pak",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": null,
+    "fat_g": 38,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 2490,
+    "carb_g": 66,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 18
+   },
+   "note": "without ranch dressing"
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Jalapeno Poppers",
+   "kind": "item",
+   "serving": "20 pak",
+   "nutrients": {
+    "cal": 1100,
+    "cal_from_fat": null,
+    "fat_g": 62,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 4150,
+    "carb_g": 110,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 30
+   },
+   "note": "without ranch dressing"
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Chicken Tenders",
+   "kind": "item",
+   "serving": "2 piece",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 760,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "note": "without dipping sauce"
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Ranch Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 380,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "dipping sauce for tenders, poppers or corn dogs"
+  },
+  {
+   "section": "Fan Favs",
+   "name": "BBQ Dipping Sauce",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce for tenders, poppers or corn dogs"
+  },
+  {
+   "section": "Fan Favs",
+   "name": "Buffalo Dipping Sauce",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1110,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce for tenders, poppers or corn dogs"
+  },
+  {
+   "section": "Fries & Chili Cheese Fries",
+   "name": "Fries",
+   "kind": "component",
+   "serving": "small",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 38,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Fries & Chili Cheese Fries",
+   "name": "Fries",
+   "kind": "component",
+   "serving": "medium",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 780,
+    "carb_g": 54,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Fries & Chili Cheese Fries",
+   "name": "Fries",
+   "kind": "component",
+   "serving": "large",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": null,
+    "fat_g": 33,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1280,
+    "carb_g": 79,
+    "fiber_g": 8,
+    "sugar_g": 1,
+    "protein_g": 8
+   },
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Fries & Chili Cheese Fries",
+   "name": "Chili Cheese Fries",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 7,
+    "trans_fat_g": 2.5,
+    "chol_mg": 45,
+    "sodium_mg": 1310,
+    "carb_g": 53,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Fries & Chili Cheese Fries",
+   "name": "Chili Cheese Fries",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": null,
+    "fat_g": 58,
+    "sat_fat_g": 13,
+    "trans_fat_g": 5,
+    "chol_mg": 90,
+    "sodium_mg": 2710,
+    "carb_g": 107,
+    "fiber_g": 11,
+    "sugar_g": 2,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Fries & Chili Cheese Fries",
+   "name": "Chili Cheese Fries Burrito",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 1.5,
+    "chol_mg": 25,
+    "sodium_mg": 1170,
+    "carb_g": 52,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Plain Cone",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 125,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Froot Loops Dipped Cone",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 150,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Chocolate Dipped Cone",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 25,
+    "sodium_mg": 140,
+    "carb_g": 42,
+    "fiber_g": 1,
+    "sugar_g": 29,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Chocolate Sundae",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 10,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 210,
+    "carb_g": 62,
+    "fiber_g": 1,
+    "sugar_g": 48,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Strawberry Sundae",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 10,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 190,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 62,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Caramel Sundae",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 10,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 210,
+    "carb_g": 64,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 290,
+    "carb_g": 81,
+    "fiber_g": 0,
+    "sugar_g": 68,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 260,
+    "carb_g": 82,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 260,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Froot Loops Shake",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 280,
+    "carb_g": 78,
+    "fiber_g": 0,
+    "sugar_g": 63,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Chocolate with Oreo Cookie Shake",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 420,
+    "carb_g": 103,
+    "fiber_g": 2,
+    "sugar_g": 79,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Reese's Peanut Butter Cup Shake",
+   "kind": "item",
+   "serving": "small",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 320,
+    "carb_g": 77,
+    "fiber_g": 1,
+    "sugar_g": 63,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 440,
+    "carb_g": 122,
+    "fiber_g": 1,
+    "sugar_g": 102,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 390,
+    "carb_g": 122,
+    "fiber_g": 0,
+    "sugar_g": 103,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 380,
+    "carb_g": 121,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Froot Loops Shake",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": null,
+    "fat_g": 50,
+    "sat_fat_g": 35,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 430,
+    "carb_g": 124,
+    "fiber_g": 0,
+    "sugar_g": 100,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Chocolate with Oreo Cookie Shake",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": null,
+    "fat_g": 25,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 540,
+    "carb_g": 140,
+    "fiber_g": 2,
+    "sugar_g": 110,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Reese's Peanut Butter Cup Shake",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": null,
+    "fat_g": 32,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 490,
+    "carb_g": 118,
+    "fiber_g": 1,
+    "sugar_g": 96,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Barq's Root Beer Float",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 240,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Fanta Orange Float",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 220,
+    "carb_g": 79,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Oreo Freezee",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 410,
+    "carb_g": 103,
+    "fiber_g": 1,
+    "sugar_g": 76,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Reese's Peanut Butter Cup Freezee",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": null,
+    "fat_g": 27,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 420,
+    "carb_g": 106,
+    "fiber_g": 1,
+    "sugar_g": 83,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Tastee Freez",
+   "name": "Banana Split",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 260,
+    "carb_g": 130,
+    "fiber_g": 3,
+    "sugar_g": 96,
+    "protein_g": 9
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Burrito with Egg, Bacon & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1.5,
+    "chol_mg": 235,
+    "sodium_mg": 1480,
+    "carb_g": 37,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 23
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Burrito with Egg, Sausage & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1.5,
+    "chol_mg": 250,
+    "sodium_mg": 1440,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 22
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Burrito with Egg, Chili & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 2,
+    "chol_mg": 230,
+    "sodium_mg": 1270,
+    "carb_g": 37,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 18
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Biscuit Sandwich with Egg, Bacon & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": null,
+    "fat_g": 30,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 235,
+    "sodium_mg": 1700,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 20
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Biscuit Sandwich with Egg, Sausage & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 36,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 210,
+    "sodium_mg": 1450,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 18
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Hash Brown Po'Taters",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 28,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "used_in": "breakfast side (also sold on its own)",
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Biscuit & Gravy",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1020,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 7
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Country Breakfast with Scrambled Eggs, Biscuit & Gravy and Bacon",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 970,
+    "cal_from_fat": null,
+    "fat_g": 63,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 445,
+    "sodium_mg": 2800,
+    "carb_g": 63,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 34
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Country Breakfast with Scrambled Eggs, Biscuit & Gravy and Sausage",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 960,
+    "cal_from_fat": null,
+    "fat_g": 64,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 445,
+    "sodium_mg": 2380,
+    "carb_g": 66,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 27
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Croissant with Egg, Bacon & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 15,
+    "trans_fat_g": 5,
+    "chol_mg": 260,
+    "sodium_mg": 1270,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 21
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Breakfast",
+   "name": "Croissant with Egg, Sausage & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 14,
+    "trans_fat_g": 5,
+    "chol_mg": 255,
+    "sodium_mg": 1010,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 17
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Beverages",
+   "name": "Iced Tea",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Beverages",
+   "name": "Orange Juice",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 2
+   },
+   "note": "not available at all locations"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 61,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola Zero",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Strawberry Lemonade",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 78,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Cucumber Lemonade",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Peach Lemonade",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 104,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Mango Lemonade",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 104,
+    "fiber_g": 0,
+    "sugar_g": 98,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Strawberry Tea",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Cucumber Tea",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Peach Tea",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 69,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Mango Tea",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 81,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 101,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 99,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 90,
+    "fiber_g": 0,
+    "sugar_g": 86,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 101,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 98,
+    "fiber_g": 0,
+    "sugar_g": 98,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 92,
+    "fiber_g": 0,
+    "sugar_g": 92,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola Zero",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Strawberry Lemonade",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 113,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Cucumber Lemonade",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 113,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Peach Lemonade",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 161,
+    "fiber_g": 0,
+    "sugar_g": 145,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Mango Lemonade",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 161,
+    "fiber_g": 0,
+    "sugar_g": 152,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Strawberry Tea",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Cucumber Tea",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Peach Tea",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 96,
+    "fiber_g": 0,
+    "sugar_g": 92,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Mango Tea",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 112,
+    "fiber_g": 0,
+    "sugar_g": 104,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 134,
+    "fiber_g": 0,
+    "sugar_g": 134,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 132,
+    "fiber_g": 0,
+    "sugar_g": 132,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 120,
+    "fiber_g": 0,
+    "sugar_g": 114,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 134,
+    "fiber_g": 0,
+    "sugar_g": 134,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 130,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 122,
+    "fiber_g": 0,
+    "sugar_g": 122,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola Zero",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Strawberry Lemonade",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 150,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Cucumber Lemonade",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 310,
+    "carb_g": 141,
+    "fiber_g": 0,
+    "sugar_g": 135,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Peach Lemonade",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 210,
+    "fiber_g": 0,
+    "sugar_g": 188,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Mango Lemonade",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 810,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 210,
+    "fiber_g": 0,
+    "sugar_g": 198,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Strawberry Tea",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 90,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Cucumber Tea",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 83,
+    "fiber_g": 0,
+    "sugar_g": 82,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Peach Tea",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 135,
+    "fiber_g": 0,
+    "sugar_g": 129,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  },
+  {
+   "section": "Beverages",
+   "name": "Mango Tea",
+   "kind": "item",
+   "serving": "40 oz",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 157,
+    "fiber_g": 0,
+    "sugar_g": 146,
+    "protein_g": 0
+   },
+   "note": "without ice"
+  }
+ ],
+ "counts": {
+  "items": 108,
+  "components": 9
+ }
+}

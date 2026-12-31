@@ -1,0 +1,16 @@
+{
+ "chain": "A&W Restaurants",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://awrestaurants.com/nutrition/", "what": "A&W Restaurants' 'Interactive Nutrition Menu' page (run by Nutritionix, embedded on awrestaurants.com; menu last updated 2026-11-02, data file generated 2026-11-09).", "used_for": "every row"}
+ ],
+ "extraction_note": "Every item in every category the interactive menu shows (Limited Time Offers, Burgers, Hometown Favorites, Seafood, Chicken, Hot Dogs, Sides, Sweets & Treats, Drinks, Kid's, Dipping Sauces) was copied from its data file; items listed again under Kid's are kept once. The menu publishes no stored figures: each value is its computed default build, rounded here with US label rules (the menu's own settings say it uses FDA rounding; marked in each row's note). Sizes in names (Kid's, Small, Regular, Large, piece counts, 12/16 oz) were moved into the serving; drink sizes also show fluid ounces derived from the build weight. An older 'A&W Nutritional Fact Sheet 2025' PDF exists on backend.awrestaurants.com but the site's nutrition page now links the interactive menu, so that was used. The menu has no calories-from-fat column.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Dipping Sauces"],
+  "note": "Burgers, chicken and hot dogs are listed alone: add Fries or another side and a drink as separate rows. Dipping sauces are separate component rows."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

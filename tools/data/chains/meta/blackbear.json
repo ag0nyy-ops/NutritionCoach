@@ -1,0 +1,16 @@
+{
+ "chain": "Black Bear Diner",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://app.everybite.com/widget/black-bear", "what": "Black Bear Diner's nutrition and allergen widget (EveryBite), linked as 'See Nutrition & Allergen Information' from https://blackbeardiner.com/nutrition/. Per dish: serving weight in grams, calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein; 289 dishes in 29 menu categories including Holiday Specials.", "used_for": "every row"}
+ ],
+ "extraction_note": "All 289 dishes the widget lists were read in one pass from the widget's own data (the same numbers it shows per dish) and checksummed. Four placeholders with 0 g and all-zero values (Soft Drink, Kids' Soft Drink, It's A Wrap Buffet, Butter Chip) are left out. A dish that appears in a second category with the same numbers is kept once (so Choice of Side has no separate Cup of Chili row; use the Salads, Chili & Soup one). Juice and milk sizes, wine glass/bottle and chili/soup bowl/cup are in serving; serving_g is the widget's weight. Catering and family meal rows are whole orders. Some widget values look like data errors and are kept as published: Oat Milk trans fat equals its sodium (280/180), Bowl of Soup is 12 g / 50 cal, Add-On Cup of Soup is 2116 g, Sandwich Sampler Buffet has fat but no carbs or protein. An asterisk on a dish name is kept as a note.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Choice of Side", "Extras & Condiments"],
+  "note": "Diner classics, dinners, sandwiches and burgers come with a choice of side: add a Choice of Side row. Add-On rows (salad, soup, strawberries & whipped cream, loaded side, fried jalapeno) add to a dish. All Day Extras are à la carte orders."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

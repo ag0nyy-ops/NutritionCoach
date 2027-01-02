@@ -1,4 +1,4 @@
-"""Checks tools/data/ingredients.json against docs/ingredients-schema.md.
+"""Checks ingredients.json (a NutritionCore resource) against docs/ingredients-schema.md.
 
 Run from the repo root:  python3 -m unittest tools/data/test_ingredients.py
 """
@@ -8,7 +8,7 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-DATA = Path(__file__).with_name("ingredients.json")
+DATA = Path(__file__).parents[2] / "Packages/NutritionCore/Sources/NutritionCore/Resources/ingredients.json"
 
 FLAGS = {"fine", "watch", "limit", "avoid"}
 EVIDENCE = {"strong", "moderate", "limited", "disputed"}

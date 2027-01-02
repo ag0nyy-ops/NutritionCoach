@@ -23,6 +23,15 @@ final class GroceryIndexTests: XCTestCase {
         XCTAssertEqual(GTIN.lookupKeys("04252614"), ["4252614", "42100005264"])
     }
 
+    func test_labelDetail() throws {
+        let index = try layered()
+        XCTAssertEqual(index.labelDetail(key: "usda:1")?.ingredients, "MILLED CORN, SUGAR, SALT")
+        let bar = index.labelDetail(key: "off:42100005264")
+        XCTAssertEqual(bar?.additives, ["e322", "e500ii"])
+        XCTAssertEqual(bar?.nova, 4)
+        XCTAssertNil(index.labelDetail(key: "nope"))
+    }
+
     func test_barcodes() throws {
         let index = try layered()
         let flakes = try XCTUnwrap(index.food(barcode: "036000291452"))

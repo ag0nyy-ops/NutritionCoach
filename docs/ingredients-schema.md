@@ -1,6 +1,6 @@
 # Ingredient explainer data
 
-`tools/data/ingredients.json` is the reference list behind the ingredient explainer: when a scanned
+`Packages/NutritionCore/Sources/NutritionCore/Resources/ingredients.json` is the reference list behind the ingredient explainer: when a scanned
 ingredients list contains something worth knowing about, the app shows *why* in plain English
 instead of a red bar with no reason.
 
@@ -97,7 +97,7 @@ should be matched on their own, so scan the whole string rather than splitting o
 
 ## Editing
 
-1. Change `tools/data/ingredients.json` directly (keep the 2-space indent).
+1. Change `ingredients.json` directly (keep the 2-space indent).
 2. Add any new source to `sources` with an `https` link to the agency or journal page.
 3. Run the check from the repo root:
 

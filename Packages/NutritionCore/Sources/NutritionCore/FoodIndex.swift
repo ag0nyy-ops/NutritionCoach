@@ -404,6 +404,34 @@ public final class LocalFoodIndex: @unchecked Sendable {
         return readOnly ? base?.food(barcode: barcode) : nil
     }
 
+    // MARK: label
+
+    /// What the grocery database knows about a product's label: the ingredient list, and Open Food Facts' additive codes and NOVA group.
+    public struct LabelDetail: Sendable, Equatable {
+        public var ingredients: String?
+        public var additives: [String] = []
+        public var nova: Int?
+    }
+
+    /// nil for a food with no label (a generic food, a restaurant item) or an older database without it.
+    public func labelDetail(key: String) -> LabelDetail? {
+        let sql = "SELECT detail.ingredients, detail.additives, detail.nova FROM detail JOIN food USING(id) WHERE key = ?"
+        var own = query(sql, [key]) { s in
+            LabelDetail(ingredients: self.inflated(s, 0), additives: self.text(s, 1).split(separator: ",").map(String.init),
+                        nova: sqlite3_column_type(s, 2) == SQLITE_NULL ? nil : Int(sqlite3_column_int64(s, 2)))
+        }.first
+        if own == nil {      // a database built before additives and NOVA were kept
+            own = query("SELECT detail.ingredients FROM detail JOIN food USING(id) WHERE key = ?", [key]) { LabelDetail(ingredients: self.inflated($0, 0)) }.first
+        }
+        return own ?? base?.labelDetail(key: key)
+    }
+
+    private func inflated(_ s: OpaquePointer, _ i: Int32) -> String? {
+        guard let bytes = sqlite3_column_blob(s, i) else { return nil }
+        let data = NSData(bytes: bytes, length: Int(sqlite3_column_bytes(s, i)))
+        return (try? data.decompressed(using: .zlib)).map { String(decoding: $0 as Data, as: UTF8.self) }   // .zlib here is raw deflate
+    }
+
     /// Every indexed word (lightly stemmed, as `FoodText.words` gives it) with the number of foods it appears in. Used for typo correction.
     public var vocab: [String: Int] {
         if let v = (lock.withLock { vocabulary }) { return v }

@@ -93,6 +93,7 @@ public enum SettingsKey {
     public static let onboardingDone = "onboardingDone"        // Bool: the goal setup flow has been shown once
     public static let lastTrendKg = "lastTrendKg"              // Double: latest trend weight in kg, so the coach floor can be derived anywhere
     public static let lastPhaseApplied = "lastPhaseApplied"    // UUID string of the last phase whose targets were written
+    public static let goalPlanEnd = "goalPlanEnd"              // UUID of a goal plan's final maintain phase: after it, keep maintaining
     public static let nutrientTargets = "nutrientTargets"     // JSON {"sodium": NutrientTarget, ...}: your edits on top of NutrientTargets.defaults
     public static let mealNames = "mealNames"            // JSON {"breakfast":"Brekkie", ...}
     public static let usdaKey = "usdaAPIKey"             // FoodData Central key (free); DEMO_KEY when empty

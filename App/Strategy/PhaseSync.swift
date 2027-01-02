@@ -17,6 +17,11 @@ import NutritionModels
         guard let expenditure = snap.latest?.smoothed, let weight = snap.trend.last?.trendKg else { return }
         let goals = (try? context.fetch(FetchDescriptor<Goal>(predicate: #Predicate { $0.isActive }))) ?? []
         let targets = (try? context.fetch(FetchDescriptor<DailyTarget>())) ?? []
+        // A goal plan ends in maintenance: once its last block is over, don't fall back into the cut.
+        if transition == .ended, let g = goals.first, PhasePlan.sorted(phases).last?.id.uuidString == SharedStore.defaults.string(forKey: SettingsKey.goalPlanEnd) {
+            g.kind = .maintain; g.goalKg = weight; g.rateKgPerWeek = 0
+            try? context.save()
+        }
         let st = StrategyState.make(goal: goals.first, targets: targets, snapshot: snap)
         if case .active = st.aggressive { return }                                  // retried after the aggressive cut ends
         switch transition {

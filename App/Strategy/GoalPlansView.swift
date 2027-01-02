@@ -95,7 +95,7 @@ struct GoalPlanView: View {
             Section {
                 Button("Start This Plan") { start(t, weightKg: w) }.frame(maxWidth: .infinity).accessibilityIdentifier("plan-start")
             } footer: {
-                Text("Sets a cut, a \(GoalPlan.dietBreakWeeks)-week break after every \(GoalPlan.dietBreakAfterWeeks) weeks of cutting, then maintaining. Replaces your current diet phases.")
+                Text("Sets a cut, a \(GoalPlan.dietBreakWeeks)-week break after every \(GoalPlan.dietBreakAfterWeeks) weeks of cutting, then maintaining. The blocks have fixed dates, so if you aren't there when the cut ends, start it again. Replaces your current diet phases.")
             }
         }
     }
@@ -118,6 +118,7 @@ struct GoalPlanView: View {
     private func start(_ t: GoalPlan.Timeline, weightKg w: Double) {
         let phases = plan.phases(timeline: t, weightKg: w, rate: share, start: .now)
         StrategyStore.phases = phases
+        SharedStore.defaults.set(phases.last?.id.uuidString, forKey: SettingsKey.goalPlanEnd)
         StrategyStore.macros = plan.macros(StrategyStore.macros, weightKg: w, goalKg: t.goalKg)
         setGoal(.lose, startKg: w, goalKg: t.goalKg, rate: -w * share)
         SharedStore.defaults.removeObject(forKey: SettingsKey.lastPhaseApplied)

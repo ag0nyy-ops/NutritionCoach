@@ -4,7 +4,12 @@ import XCTest
 /// A network source for tests: answers with fixed foods, fails like an offline request, or waits (to be cancelled).
 private struct StubSource: FoodSearchSource {
     enum Mode { case foods([FoodCandidate]), offline, slow(Flag) }
-    final class Flag: @unchecked Sendable { private let lock = NSLock(); private var v = false; var cancelled: Bool { get { lock.withLock { v } } set { lock.withLock { v = newValue } } } }
+    final class Flag: @unchecked Sendable {
+        private let lock = NSLock()
+        private var s = false, v = false
+        var started: Bool { get { lock.withLock { s } } set { lock.withLock { s = newValue } } }
+        var cancelled: Bool { get { lock.withLock { v } } set { lock.withLock { v = newValue } } }
+    }
     let id: FoodSourceID
     let isRemote = true
     let mode: Mode
@@ -13,6 +18,7 @@ private struct StubSource: FoodSearchSource {
         case .foods(let f): return f.map { SearchHit(row: FoodRow(key: $0.id, kind: $0.resolvedKind, name: $0.name, brand: $0.brand), score: 0, group: .packaged, candidate: $0) }
         case .offline: throw URLError(.notConnectedToInternet)
         case .slow(let flag):
+            flag.started = true
             do { try await Task.sleep(for: .seconds(30)) } catch { flag.cancelled = true; throw error }
             return []
         }
@@ -35,6 +41,10 @@ final class FoodSearchEngineTests: XCTestCase {
         // light stemming on both sides: plurals meet
         XCTAssertEqual(FoodText.words(FoodText.normalize("Strawberries")), FoodText.words(FoodText.normalize("strawberry")))
         XCTAssertEqual(FoodText.words(FoodText.normalize("mcdonald's")), FoodText.words(FoodText.normalize("McDonalds")))
+        // ASCII names take a faster path than names with accents or curly quotes: both must spell things the same way
+        for a in ["Ben & Jerry's 2%", "7UP 12fl.oz (4pk)", "  eight-piece   McNuggets ", "one&two%three", "x2y", ""] {
+            XCTAssertEqual(FoodText.normalize(a + " é"), FoodText.normalize(a + " e"), a)
+        }
     }
 
     func test_intentDetection() {
@@ -197,10 +207,12 @@ final class FoodSearchEngineTests: XCTestCase {
         let flag = StubSource.Flag()
         let stream = engine.results(for: "banana", library: [], remote: [StubSource(id: .usda, mode: .slow(flag))], debounce: .zero)
         let task = Task { for await _ in stream {} }
-        try await Task.sleep(for: .milliseconds(150))
+        // cancel only once the request is in flight: a slow machine can take longer than any fixed sleep to finish the local search
+        for _ in 0..<1000 where !flag.started { try await Task.sleep(for: .milliseconds(10)) }
+        XCTAssertTrue(flag.started, "the network request never began")
         task.cancel()
         _ = await task.value
-        try await Task.sleep(for: .milliseconds(150))
+        for _ in 0..<200 where !flag.cancelled { try await Task.sleep(for: .milliseconds(10)) }
         XCTAssertTrue(flag.cancelled, "a stale query's request is cancelled, not left running")
     }
 

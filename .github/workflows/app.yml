@@ -14,7 +14,7 @@ on:
       - "project.yml"
       - ".github/workflows/app.yml"
   push:
-    branches: [main]
+    branches: [main, v1]
   workflow_dispatch:
 
 permissions:
@@ -25,6 +25,15 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  tests:
+    runs-on: xcode-27          # NutritionKit needs Xcode for SwiftData
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: NutritionCore tests
+        run: swift test --package-path Packages/NutritionCore
+      - name: NutritionKit tests
+        run: swift test --package-path Packages/NutritionKit
   build:
     runs-on: xcode-27          # the app targets iOS 27
     timeout-minutes: 60

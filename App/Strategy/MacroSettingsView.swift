@@ -28,11 +28,11 @@ struct MacroSettingsView: View {
             }
             Section {
                 Picker("Preset", selection: $s.preset) { ForEach(MacroPreset.allCases, id: \.self) { Text($0.title).tag($0) } }
-                Stepper(value: $s.proteinPerKg, in: 1.2...3.2, step: 0.1) {
+                Stepper(value: Binding(get: { s.proteinPerKg }, set: { s.proteinPerKg = $0; s.proteinGrams = nil }), in: 1.2...3.2, step: 0.1) {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Protein")
-                        Text(unit == .lb ? "\((s.proteinPerKg * WeightUnit.kgPerLb).formatted(.number.precision(.fractionLength(2)))) g per lb of body weight"
-                             : "\(s.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g per kg of body weight").font(.footnote).foregroundStyle(.secondary)
+                        Text(s.proteinGrams.map { "\(Int($0)) g, set by your goal plan. Change it here to go back to body weight." } ?? (unit == .lb ? "\((s.proteinPerKg * WeightUnit.kgPerLb).formatted(.number.precision(.fractionLength(2)))) g per lb of body weight"
+                             : "\(s.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g per kg of body weight")).font(.footnote).foregroundStyle(.secondary)
                     }
                 }
                 Stepper(value: $s.fatFloorPerKg, in: 0.4...1.5, step: 0.05) {

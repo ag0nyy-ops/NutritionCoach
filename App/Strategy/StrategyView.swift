@@ -4,7 +4,7 @@ import NutritionCore
 import NutritionModels
 import HealthDesign
 
-enum StrategyRoute: Hashable { case history, phases, macros, expenditure, trainingDays, checkIn, advanced, rate, more }
+enum StrategyRoute: Hashable { case history, phases, macros, expenditure, trainingDays, checkIn, advanced, rate, more, plans }
 
 /// The Plan tab: one List, three sections and one row. Today (the target, read-only), Goal (Lose / Maintain / Gain and the rate screen), Weekly check-in
 /// (Accept and Adjust, or when the next one is), and More (everything else, one level down). UI only: the numbers come from `StrategyState` /
@@ -23,6 +23,7 @@ struct StrategyView: View {
     @State private var showGoal = false
     @State private var goalPick: GoalKind?          // the goal type tapped on the first screen, handed to the goal sheet
     @State private var showTweak = false
+    @State private var showWhy = false
     @State private var showWalkthrough = false
     /// This week's check-in was answered from the Plan screen in this visit: keep its Undo in sight.
     @State private var answeredHere = false
@@ -94,10 +95,12 @@ struct StrategyView: View {
                 case .advanced: advancedScreen(self.st)
                 case .rate: rateScreen(self.st)
                 case .more: moreScreen(self.st)
+                case .plans: GoalPlansView(st: self.st)
                 }
             }
             .sheet(isPresented: $showGoal, onDismiss: { goalPick = nil; Task { await model.refresh(context) } }) { GoalSetupView(startKind: goalPick).tallSheet() }
             .sheet(isPresented: $showTweak) { tweakSheet(st) }
+            .sheet(isPresented: $showWhy) { WhyNumbersView(st: st).tallSheet() }
             .sheet(isPresented: $showWalkthrough) {
                 if let c = thisWeek, let p = proposal {
                     let change = TrendWeight.change(model.snapshot.trend, days: 7)?.kg
@@ -304,7 +307,7 @@ struct StrategyView: View {
             let d = Int((now - before).rounded()); return "\(d > 0 ? "+" : "−")\(abs(d))\(suffix)"
         }
         let perLb = st.macros.proteinPerKg * WeightUnit.kgPerLb
-        let proteinSub = unit == .lb ? "\(perLb.formatted(.number.precision(.fractionLength(1)))) g/lb" : "\(st.macros.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g/kg"
+        let proteinSub = st.macros.proteinGrams != nil ? "goal plan" : unit == .lb ? "\(perLb.formatted(.number.precision(.fractionLength(1)))) g/lb" : "\(st.macros.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g/kg"
         return Section {
             targetRow("Calories", t.map { "\(NumFmt.grouped($0.kcal)) kcal" } ?? "—", delta(t?.kcal, prev?.kcal, suffix: ""), .calories)
             targetRow("Protein", t.map { "\(NumFmt.int($0.protein)) g" } ?? "—", proteinSub, .protein)
@@ -388,6 +391,7 @@ struct StrategyView: View {
                 }
                 .padding(.vertical, 2)
                 .accessibilityIdentifier("plan-macros")
+                Button("Why These Numbers?", systemImage: "questionmark.circle") { showWhy = true }.accessibilityIdentifier("plan-why")
             }
         } header: { Text("Today") }
     }
@@ -428,6 +432,7 @@ struct StrategyView: View {
             .accessibilityIdentifier("plan-goal-picker")
             NavigationLink(value: StrategyRoute.rate) { LabeledContent("Rate", value: rateValue(st)) }.accessibilityIdentifier("plan-rate-row")
             goalProgressRow(st)
+            NavigationLink(value: StrategyRoute.plans) { Label("Goal Plans", systemImage: "flag.checkered") }.accessibilityIdentifier("plan-goal-plans")
         } header: { Text("Goal") } footer: {
             if let caption = goalCaption(st) { Text(caption) }
         }
@@ -696,7 +701,7 @@ struct StrategyView: View {
                     LabeledContent("Goal Weight and Profile") { HStack(spacing: 6) { Text(goalText(st)); Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary) } }
                 }
                 .foregroundStyle(.primary)
-                NavigationLink(value: StrategyRoute.macros) { LabeledContent("Macro Split", value: "\(st.macros.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g/kg protein") }
+                NavigationLink(value: StrategyRoute.macros) { LabeledContent("Macro Split", value: st.macros.proteinGrams.map { "\(Int($0)) g protein" } ?? "\(st.macros.proteinPerKg.formatted(.number.precision(.fractionLength(1)))) g/kg protein") }
             }
             Section("Calorie Schedule") {
                 Picker("Schedule", selection: Binding(get: { schedule.kind }, set: { schedule.kind = $0; StrategyStore.schedule = schedule })) {

@@ -160,6 +160,8 @@ public struct MacroSettings: Codable, Sendable, Equatable {
     public var capFat = true
     public var preset = MacroPreset.balanced
     public var customFatPerKg = 1.0
+    /// Grams fixed by a goal plan (set from goal weight, so it doesn't drift down as you lose). nil = by body weight.
+    public var proteinGrams: Double? = nil
     /// Set by the guided diet setup; nil = the balanced default above.
     public var guided: GuidedAnswers? = nil
     public init() {}
@@ -182,7 +184,7 @@ public enum MacroSplit {
     public static func compute(kcal: Double, weightKg: Double, settings s: MacroSettings, protectProtein: Bool = false) -> MacroTargets {
         // the guided setup has its own rules, with the protein and fat floors built in (so protein is protected in an aggressive cut too)
         if let g = s.guided { return DietSetupRules.split(g, kcal: kcal, weightKg: weightKg).targets }
-        var protein = s.proteinPerKg * weightKg
+        var protein = s.proteinGrams ?? s.proteinPerKg * weightKg
         if !protectProtein { protein = min(protein, maxProteinShare * kcal / 4) }
         let floorFat = s.fatFloorPerKg * weightKg
         var fat: Double

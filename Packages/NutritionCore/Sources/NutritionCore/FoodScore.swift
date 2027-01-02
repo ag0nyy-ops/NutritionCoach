@@ -152,7 +152,8 @@ public enum FoodScorer {
         var raw = 0.6 * ingredientScore + 0.4 * nutrition - saltPenalty
 
         // reasons, biggest first
-        if foodQuality >= 85 { reasons.append(.init(text: "Mostly whole food", points: Int((foodQuality - 60) * 0.6))) }
+        if water { reasons.append(.init(text: "Just water", points: 0)) }
+        else if foodQuality >= 85 { reasons.append(.init(text: "Mostly whole food", points: Int((foodQuality - 60) * 0.6))) }
         else if totalWeight > 0, foodQuality < 55 { reasons.append(.init(text: "Mostly refined ingredients, sugar or oil", points: -Int((60 - foodQuality) * 0.6))) }
         for e in concerns.prefix(3) { reasons.append(.init(text: e.name, points: -Int((e.concern == .strong ? 15.0 : e.concern == .mixed ? 8 : 3) * 0.6))) }
         if ultra { reasons.append(.init(text: "Ultra-processed", points: -6)) }

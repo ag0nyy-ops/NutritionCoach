@@ -2,7 +2,6 @@ import Foundation
 import CoreGraphics
 import ImageIO
 import Vision
-import CoreML
 
 /// Reads text off a photo of a Nutrition Facts panel with Vision, as lines top to bottom
 /// (words on the same row are joined, so "Total Fat" and "8g" end up together).
@@ -15,17 +14,9 @@ public enum LabelOCR {
             let request = VNRecognizeTextRequest()
             request.recognitionLevel = .accurate
             request.usesLanguageCorrection = false
-            func read() -> [(String, CGRect)] {
-                guard (try? VNImageRequestHandler(cgImage: box.image, orientation: orientation).perform([request])) != nil else { return [] }
-                return (request.results ?? []).compactMap { o in o.topCandidates(1).first.map { ($0.string, o.boundingBox) } }
-            }
-            var obs = read()
-            // Nothing at all can mean the neural engine isn't usable (virtual machines): try once more on the CPU.
-            if obs.isEmpty, let stages = try? request.supportedComputeStageDevices {
-                for (stage, devices) in stages {
-                    if let cpu = devices.first(where: { if case .cpu = $0 { true } else { false } }) { request.setComputeDevice(cpu, for: stage) }
-                }
-                obs = read()
+            guard (try? VNImageRequestHandler(cgImage: box.image, orientation: orientation).perform([request])) != nil else { return [] }
+            let obs = (request.results ?? []).compactMap { o -> (String, CGRect)? in
+                o.topCandidates(1).first.map { ($0.string, o.boundingBox) }
             }
             return group(obs)
         }.value

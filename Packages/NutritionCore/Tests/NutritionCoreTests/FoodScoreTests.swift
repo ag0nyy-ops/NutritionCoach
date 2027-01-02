@@ -113,6 +113,13 @@ final class FoodScoreTests: XCTestCase {
         XCTAssertGreaterThan(IngredientBase.bundled.ingredients.count, 200)
     }
 
+    func test_mainDifferenceBetweenTwo() {
+        let a = FoodScore(value: 60, reasons: [.init(text: "Good fiber", points: 12), .init(text: "Salt", points: -4)])
+        let b = FoodScore(value: 30, reasons: [.init(text: "Added sugar", points: -24), .init(text: "Salt", points: -6)])
+        XCTAssertEqual(a.mainDifference(from: b), "Added sugar")
+        XCTAssertNil(a.mainDifference(from: a))
+    }
+
     func test_ingredientSummary() {
         let s = IngredientSummary(label: "whole grain oats, sugar, canola oil, corn syrup, thiamine mononitrate, dextrose, zorbium, red 40")
         XCTAssertEqual(s.total, 6)                                   // the three sugars count as one

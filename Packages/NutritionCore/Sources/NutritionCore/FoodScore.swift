@@ -376,3 +376,14 @@ public enum FoodScorer {
         return nil
     }
 }
+
+extension FoodScore {
+    /// What most separates two scores: the reason where `other` does worst against this one. nil when nothing stands out.
+    public func mainDifference(from other: FoodScore) -> String? {
+        func points(_ s: FoodScore) -> [String: Int] { Dictionary(s.reasons.map { ($0.text, $0.points) }, uniquingKeysWith: +) }
+        let mine = points(self), theirs = points(other)
+        let gaps = Set(mine.keys).union(theirs.keys).map { (text: $0, gap: (mine[$0] ?? 0) - (theirs[$0] ?? 0)) }
+        guard let biggest = gaps.max(by: { ($0.gap, $1.text) < ($1.gap, $0.text) }), biggest.gap > 0 else { return nil }
+        return biggest.text
+    }
+}

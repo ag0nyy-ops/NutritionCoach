@@ -166,7 +166,7 @@ enum ScanCamera {
     }
 }
 
-private struct LiveCamera: UIViewControllerRepresentable {
+struct LiveCamera: UIViewControllerRepresentable {
     let source: ScanSource
     let model: LiveScanModel
     let device: AVCaptureDevice?

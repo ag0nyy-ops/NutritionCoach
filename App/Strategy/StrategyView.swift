@@ -23,6 +23,7 @@ struct StrategyView: View {
     @State private var showGoal = false
     @State private var goalPick: GoalKind?          // the goal type tapped on the first screen, handed to the goal sheet
     @State private var showTweak = false
+    @State private var showWalkthrough = false
     /// This week's check-in was answered from the Plan screen in this visit: keep its Undo in sight.
     @State private var answeredHere = false
     @State private var showSettings = false
@@ -97,6 +98,15 @@ struct StrategyView: View {
             }
             .sheet(isPresented: $showGoal, onDismiss: { goalPick = nil; Task { await model.refresh(context) } }) { GoalSetupView(startKind: goalPick).tallSheet() }
             .sheet(isPresented: $showTweak) { tweakSheet(st) }
+            .sheet(isPresented: $showWalkthrough) {
+                if let c = thisWeek, let p = proposal {
+                    let change = TrendWeight.change(model.snapshot.trend, days: 7)?.kg
+                    CheckInWalkthrough(proposal: p, checkIn: c, trendChange: change.map { Fmt.signedWeight($0, unit) } ?? "Not enough weigh-ins",
+                                       accept: { answeredHere = true; accept(c, p, st) }, keep: { answeredHere = true; keep(c) },
+                                       tweak: { answeredHere = true; DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { showTweak = true } })
+                        .tallSheet()
+                }
+            }
             .sensoryFeedback(.success, trigger: thisWeek?.accepted)
             .task(id: key) {
                 await model.refresh(context); ensureCheckIn(create: !goalJustChanged); goalJustChanged = false; loadRate()
@@ -521,6 +531,7 @@ struct StrategyView: View {
         Section {
             if let c = thisWeek, let p = proposal, c.accepted == nil {
                 suggestionRow(p)
+                Button { showWalkthrough = true } label: { Label("Walk Through My Week", systemImage: "list.number") }.accessibilityIdentifier("plan-checkin-walkthrough")
                 checkInButtons(c, p, st)
                 NavigationLink(value: StrategyRoute.checkIn) { Text("Details") }.accessibilityIdentifier("plan-checkin-details")
             } else {

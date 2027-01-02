@@ -22,6 +22,7 @@ struct AddFoodView: View {
     @State private var added: [String: UUID] = [:]          // dedupe key -> the log entry the + button created
     @State private var path = NavigationPath()          // untyped: Places pushes its own chain and category pages onto the same stack
     @State private var scanner: ScanMode?
+    @State private var comparing = false
     @FocusState private var searchFocused: Bool
 
     private let tabs = ["Recent", "Favorites", "My Foods", "Recipes"]
@@ -37,6 +38,7 @@ struct AddFoodView: View {
                             ForEach(Meal.allCases, id: \.self) { Text($0.name).tag($0) }
                         }
                         .pickerStyle(.menu)
+                        Button("Compare Two Products", systemImage: "arrow.left.arrow.right") { comparing = true }.tint(.primary)
                     }
                     PhotoInboxSection()
                     if typeSize.isAccessibilitySize {
@@ -78,6 +80,7 @@ struct AddFoodView: View {
             .task(id: model.query) { await model.fetch(library: localCandidates) }
             .navigationDestination(for: AddRoute.self) { destination($0).pushedInStack() }
             .fullScreenCover(item: $scanner) { ScannerView(mode: $0, meal: router.addMeal, day: router.logDay) }
+            .fullScreenCover(isPresented: $comparing) { CompareScanView(meal: router.addMeal, day: router.logDay) }
             #if DEBUG
             .task {
                 if let q = DebugLaunch.searchQuery { model.query = q }

@@ -49,5 +49,7 @@
 {"name": "Frozen cheese pizza", "n": [260, 11, 31, 10, 2, 4, 550, 4.5], "generic": false, "ingredients": "enriched wheat flour, water, part skim mozzarella cheese (part skim milk, cheese cultures, salt, enzymes), tomato paste, soybean oil, sugar, yeast, salt, contains less than 2% of: wheat gluten, l-cysteine, spices", "lo": 25, "hi": 59},
 {"name": "Protein bar", "n": [380, 33, 38, 13, 14, 4, 350, 4], "generic": false, "ingredients": "milk protein isolate, whey protein isolate, soluble corn fiber, almonds, erythritol, water, cocoa butter, natural flavors, sea salt, sunflower lecithin, sucralose", "lo": 25, "hi": 65},
 {"name": "Peanut butter with sugar and oil", "n": [588, 22, 24, 50, 6, 10, 420, 10], "generic": false, "ingredients": "roasted peanuts, sugar, contains 2% or less of: molasses, fully hydrogenated vegetable oils (rapeseed, cottonseed and soybean), mono and diglycerides, salt", "lo": 45, "hi": 85},
-{"name": "Cola with partially hydrogenated oil (made up)", "n": [100, 0, 20, 2, 0, 20, 10, 1], "generic": false, "ingredients": "water, sugar, partially hydrogenated soybean oil", "lo": 0, "hi": 9}
+{"name": "Cola with partially hydrogenated oil (made up)", "n": [100, 0, 20, 2, 0, 20, 10, 1], "generic": false, "ingredients": "water, sugar, partially hydrogenated soybean oil", "lo": 0, "hi": 9},
+{"name": "Vanilla ice cream", "n": [207, 3.5, 24, 11, 0.7, 21, 80, 7], "generic": false, "ingredients": "cream, skim milk, sugar, egg yolks, vanilla extract", "lo": 60, "hi": 79},
+{"name": "Vanilla ice cream with syrup and gums", "n": [200, 3, 26, 10, 0.5, 21, 80, 6], "generic": false, "ingredients": "milk, cream, sugar, corn syrup, whey, mono and diglycerides, guar gum, carrageenan, artificial flavor, yellow 5", "lo": 20, "hi": 44}
 ]

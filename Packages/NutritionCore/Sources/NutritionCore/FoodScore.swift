@@ -150,12 +150,17 @@ public enum FoodScorer {
         let saltPenalty = saltCounts ? min(25, max(0, salty - 100) * 0.12) : 0
 
         var raw = 0.6 * ingredientScore + 0.4 * nutrition - saltPenalty
+        // a treat made of real food and sugar, and nothing else (ice cream of cream, milk, sugar, eggs, vanilla)
+        let realTreat = read.sugarRank != nil && wholeShare >= 0.75 && read.slots.allSatisfy { $0.whole || $0.quality == 10 }
+            && concerns.isEmpty && !ultra && sugarShare <= 0.3
+        if realTreat { raw += 8 }
 
         // reasons, biggest first
         if water { reasons.append(.init(text: "Just water", points: 0)) }
         else if foodQuality >= 85 { reasons.append(.init(text: "Mostly whole food", points: Int((foodQuality - 60) * 0.6))) }
         else if totalWeight > 0, foodQuality < 55 { reasons.append(.init(text: "Mostly refined ingredients, sugar or oil", points: -Int((60 - foodQuality) * 0.6))) }
         for e in concerns.prefix(3) { reasons.append(.init(text: e.name, points: -Int((e.concern == .strong ? 15.0 : e.concern == .mixed ? 8 : 3) * 0.6))) }
+        if realTreat { reasons.append(.init(text: "Made from real food", points: 8)) }
         if ultra { reasons.append(.init(text: "Ultra-processed", points: -6)) }
         if fiber >= 1.5 { reasons.append(.init(text: "Good fiber", points: Int(min(30, fiber * 12) * 0.4))) }
         if protein >= 5 { reasons.append(.init(text: "Good protein", points: Int(min(30, protein * 3.5) * 0.4))) }

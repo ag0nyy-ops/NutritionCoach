@@ -17,7 +17,7 @@ enum DayBudget {
         let breakfastLogged = today.contains { $0.meal == .breakfast }
         var b = MealBudget(targetKcal: t.kcal, eatenKcal: eaten.reduce(0) { $0 + $1.kcal }, heldBackKcal: held,
                            proteinTarget: t.protein > 0 ? t.protein : nil, eatenProtein: eaten.reduce(0) { $0 + $1.protein })
-        b.headroom = LimitWatch.headroom(amounts: sum.values, targets: NutrientTargetStore.targets())
+        b.headroom = LimitWatch.headroom(amounts: sum.values, targets: NutrientTargetStore.targets(), age: EnergyProfile.load()?.age(on: .now))
         return (b.sized(for: meal.rawValue, breakfastLogged: breakfastLogged), sum.values, sum.partial)
     }
 }
@@ -166,7 +166,7 @@ struct GeneratedMealView: View {
     private func limitNote(_ g: GeneratedMeal) -> LimitStatus? {
         var all = day0.panel
         for (k, v) in g.amounts { all[k, default: 0] += v }
-        return LimitWatch.statuses(amounts: all, partial: day0.partial, targets: NutrientTargetStore.targets()).first { $0.level >= .close }
+        return LimitWatch.statuses(amounts: all, partial: day0.partial, targets: NutrientTargetStore.targets(), age: EnergyProfile.load()?.age(on: .now)).first { $0.level >= .close }
     }
 
     // MARK: making and logging

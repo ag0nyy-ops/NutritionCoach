@@ -113,6 +113,15 @@ public enum Completeness {
     public static let importedFractionOfUsual = 0.5
     /// A day is "imported" when at least this share of its calories came from Health.
     public static let importedDayShare = 0.9
+    /// A day logged here under this share of your usual day looks half-logged: it doesn't count until you say it was the whole day.
+    public static let partialShare = 0.6
+
+    /// The calories a past day needs to count by itself: 60% of the median of your full days within four weeks of it, or 1,000 kcal
+    /// until there are three of those. `kcalByDay` must not include today.
+    public static func partialThreshold(around day: Date, kcalByDay: [Date: Double]) -> Double {
+        let near = kcalByDay.filter { abs($0.key.timeIntervalSince(day)) <= 28.5 * 86_400 && $0.value >= floorImported }.map(\.value)
+        return near.count >= 3 ? median(near) * partialShare : floorImported
+    }
 
     public static func verdict(_ d: DayIntake?, usualKcal: Double) -> DayVerdict {
         guard let d else { return .incomplete(.noData) }

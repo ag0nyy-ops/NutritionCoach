@@ -1,5 +1,6 @@
 import SwiftUI
 import NutritionCore
+import NutritionModels
 import HealthDesign
 
 /// Summary card: the five nutrients closest to a harmful or effective limit today. Tap it and it opens into every nutrient that has a limit.
@@ -9,7 +10,7 @@ struct LimitsCard: View {
     let targets: [Nutrient: NutrientTarget]
     @State private var expanded = false
 
-    private var all: [LimitStatus] { LimitWatch.statuses(amounts: amounts, partial: partial, targets: targets) }
+    private var all: [LimitStatus] { LimitWatch.statuses(amounts: amounts, partial: partial, targets: targets, age: EnergyProfile.load()?.age(on: .now)) }
     private var shown: [LimitStatus] { expanded ? all : Array(all.filter { $0.level != .notLogged }.prefix(5)) }
     private var trailing: String {
         let over = all.filter { $0.level == .over }.count, close = all.filter { $0.level == .close }.count

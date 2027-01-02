@@ -76,6 +76,7 @@ private struct DayLog: View {
     @Query private var entries: [LogEntry]
     @Query private var status: [DayStatus]
     @State private var generating: GenerateRequest?
+    @State private var partialBelow = 0.0          // calories under which this day looks half-logged; 0 = not a past day logged here
     @Query(sort: \DailyTarget.effectiveFrom) private var targets: [DailyTarget]
     private var importModel = HealthImportModel.shared
 
@@ -99,8 +100,10 @@ private struct DayLog: View {
                 }
             }
             Section { statsRow }
+            partialDaySection
             ForEach(Meal.allCases, id: \.self) { meal in mealSection(meal) }
         }
+        .task(id: entries.totals.kcal) { partialBelow = threshold() }
         .sheet(item: $generating) { GenerateMealSheet(meal: $0.meal, day: day).tallSheet() }
         .listStyle(.insetGrouped)
         .listSectionSpacing(.compact)
@@ -156,6 +159,41 @@ private struct DayLog: View {
             }
         }
         .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+    }
+
+    // MARK: half-logged days
+
+    /// A past day far under your usual one is left out of the burn estimate until you say it was everything.
+    @ViewBuilder private var partialDaySection: some View {
+        if !entries.isEmpty, entries.totals.kcal < partialBelow {
+            let counted = status.contains(where: \.isComplete)
+            Section {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(counted ? "Counted in your burn estimate." : "This day looks partly logged, so it isn't counted in your burn estimate.")
+                        .font(.footnote).foregroundStyle(.secondary)
+                    Button(counted ? "Don't count it" : "I logged everything") { setCounted(!counted) }
+                        .font(.subheadline.weight(.semibold)).buttonStyle(.borderless)
+                }
+            }
+        }
+    }
+
+    private func setCounted(_ counted: Bool) {
+        status.forEach { context.delete($0) }
+        if counted { context.insert(DayStatus(day: day, isComplete: true)) }
+        try? context.save()
+    }
+
+    private func threshold() -> Double {
+        let cal = Calendar.current, today = cal.startOfDay(for: .now)
+        guard day < today, let from = cal.date(byAdding: .day, value: -28, to: day), let to = cal.date(byAdding: .day, value: 28, to: day) else { return 0 }
+        let near = (try? context.fetch(FetchDescriptor<LogEntry>(predicate: #Predicate { $0.day >= from && $0.day <= to && $0.day < today }))) ?? []
+        var kcal: [Date: Double] = [:]
+        for e in near { kcal[cal.startOfDay(for: e.day), default: 0] += e.nutrition.kcal }
+        // a day imported from Health follows its own rules (no button for it)
+        let imported = entries.filter(\.isImported).reduce(0) { $0 + $1.nutrition.kcal }
+        guard imported < Completeness.importedDayShare * max(entries.totals.kcal, 1) else { return 0 }
+        return Completeness.partialThreshold(around: day, kcalByDay: kcal)
     }
 
     // MARK: meals

@@ -53,6 +53,13 @@ final class NutrientLimitTests: XCTestCase {
         XCTAssertEqual(s[2].level, .fine); XCTAssertEqual(s.last?.level, .notLogged)
         XCTAssertNotNil(s[1].advice); XCTAssertNil(s[2].advice)
         XCTAssertNil(NutrientLimits.table[.potassium], "no invented ceiling")
+        // upper levels that only cover supplements or added forms aren't checked against food totals
+        for n in [Nutrient.magnesium, .niacin, .folate, .vitaminE, .vitaminA] { XCTAssertNil(NutrientLimits.table[n], n.rawValue) }
+        // 14 to 18 until 19, adult values after; unknown age counts as the younger group
+        XCTAssertEqual(NutrientLimits.limit(for: .zinc, targets: [:])?.ceiling, 34)
+        XCTAssertEqual(NutrientLimits.limit(for: .zinc, targets: [:], age: 18.7)?.ceiling, 34)
+        XCTAssertEqual(NutrientLimits.limit(for: .zinc, targets: [:], age: 19.1)?.ceiling, 40)
+        XCTAssertEqual(NutrientLimits.limit(for: .calcium, targets: [:], age: 19.1)?.ceiling, 2500)
     }
     func test_yourOwnCeilingWinsAndHeadroomIsWhatsLeft() {
         let t: [Nutrient: NutrientTarget] = [.sodium: .atMost(1500)]

@@ -49,11 +49,14 @@ public enum ExpenditureBuilder {
         let flags = Set(completeDays.map { calendar.startOfDay(for: $0) })
         let all = Set(map.keys).union(flags)
         let today = calendar.startOfDay(for: now)
+        let past = map.filter { $0.key < today }.mapValues(\.kcal)
         return all.sorted().map { d in
             let v = map[d] ?? (0, 0, 0)
-            // A day completes itself at the end of the day: any earlier day with food logged here counts as marked. Days that came from
-            // Health imports keep their own rules, and the 500–8,000 kcal plausibility check still applies to every marked day.
+            // A day completes itself at the end of the day: an earlier day with food logged here counts as marked, unless it looks
+            // half-logged next to your usual day (then it waits for you to count it in the Food log). Days that came from Health
+            // imports keep their own rules, and the 500–8,000 kcal plausibility check still applies to every marked day.
             let auto = d < today && v.n > 0 && (v.kcal > 0 ? v.imported / v.kcal : 0) < Completeness.importedDayShare
+                && v.kcal >= Completeness.partialThreshold(around: d, kcalByDay: past)
             return DayIntake(day: d, kcal: v.kcal, importedKcal: v.imported, entries: v.n, markedComplete: flags.contains(d) || auto)
         }
     }

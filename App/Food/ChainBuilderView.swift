@@ -137,7 +137,7 @@ struct ChainBuilderView: View {
         let held = (idx + 1 ..< Meal.allCases.count).reduce(0.0) { $0 + MealBudget.defaultShare($1) } * t.kcal
         var b = MealBudget(targetKcal: t.kcal, eatenKcal: eaten.reduce(0) { $0 + $1.kcal }, heldBackKcal: held,
                            proteinTarget: t.protein > 0 ? t.protein : nil, eatenProtein: eaten.reduce(0) { $0 + $1.protein })
-        b.headroom = LimitWatch.headroom(amounts: todayPanel.values, targets: NutrientTargetStore.targets())
+        b.headroom = LimitWatch.headroom(amounts: todayPanel.values, targets: NutrientTargetStore.targets(), age: EnergyProfile.load()?.age(on: .now))
         return b
     }
     /// The nutrient this build pushes closest to (or past) its ceiling for the day, when that is 80% or more.
@@ -145,7 +145,7 @@ struct ChainBuilderView: View {
         guard !state.amounts.isEmpty else { return nil }
         var all = todayPanel.values
         for (k, v) in buildAmounts { all[k, default: 0] += v }
-        return LimitWatch.statuses(amounts: all, partial: todayPanel.partial, targets: NutrientTargetStore.targets()).first { $0.level >= .close }
+        return LimitWatch.statuses(amounts: all, partial: todayPanel.partial, targets: NutrientTargetStore.targets(), age: EnergyProfile.load()?.age(on: .now)).first { $0.level >= .close }
     }
     private var fitIt: FitSuggestion? { budget.flatMap { MealGenerator.fitSuggestion(menu: menu, state: state, budget: $0) } }
 

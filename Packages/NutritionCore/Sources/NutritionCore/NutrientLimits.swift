@@ -14,27 +14,37 @@ public struct NutrientLimit: Sendable, Equatable {
 }
 
 public enum NutrientLimits {
-    /// Published ceilings for adults: sodium, saturated fat and added sugar from the Dietary Guidelines' Daily Values, trans fat from the
+    /// Published ceilings: sodium, saturated fat and added sugar from the Dietary Guidelines' Daily Values, trans fat from the
     /// FDA's "as low as possible" guidance (2 g is a conservative cap), caffeine from the FDA's 400 mg, and the National Academies'
-    /// Tolerable Upper Intake Levels for vitamins and minerals. Nutrients with no established ceiling (potassium, vitamin K, B12, thiamin,
-    /// riboflavin, biotin, pantothenic acid) are left out, never given an invented one.
+    /// Tolerable Upper Intake Levels for vitamins and minerals (males 14 to 18, the same group as the default targets; `adultUpper` from 19).
+    /// Nutrients with no established ceiling (potassium, vitamin K, B12, thiamin, riboflavin, biotin, pantothenic acid) are left out,
+    /// never given an invented one.
+    ///
+    /// Also left out: magnesium (its upper level covers supplements and medicine only), niacin, folate and vitamin E (supplements and
+    /// fortified foods only) and vitamin A (preformed retinol only). A food log can't tell those apart from what food has naturally,
+    /// so warning on the food total would be wrong. A ceiling you set yourself in Settings still applies.
     public static let table: [Nutrient: NutrientLimit] = {
         func r(_ n: Nutrient, _ c: Double) -> (Nutrient, NutrientLimit) { (n, .init(nutrient: n, ceiling: c, kind: .riskyHigh)) }
         func u(_ n: Nutrient, _ c: Double) -> (Nutrient, NutrientLimit) { (n, .init(nutrient: n, ceiling: c, kind: .upperIntake)) }
         return Dictionary(uniqueKeysWithValues: [
             r(.sodium, 2300), r(.saturatedFat, 20), r(.addedSugar, 50), r(.transFat, 2), r(.caffeine, 400),
-            u(.vitaminA, 3000), u(.vitaminC, 2000), u(.vitaminD, 100), u(.vitaminE, 1000), u(.niacin, 35), u(.vitaminB6, 100), u(.folate, 1000),
-            u(.calcium, 2500), u(.iron, 45), u(.magnesium, 350), u(.phosphorus, 4000), u(.zinc, 40), u(.copper, 10), u(.manganese, 11),
-            u(.selenium, 400), u(.iodine, 1100), u(.chloride, 3600)])
+            u(.vitaminC, 1800), u(.vitaminD, 100), u(.vitaminB6, 80),
+            u(.calcium, 3000), u(.iron, 45), u(.phosphorus, 4000), u(.zinc, 34), u(.copper, 8), u(.manganese, 9),
+            u(.selenium, 400), u(.iodine, 900), u(.chloride, 3600)])
     }()
 
+    /// Upper levels that change at 19.
+    static let adultUpper: [Nutrient: Double] = [.vitaminC: 2000, .vitaminB6: 100, .calcium: 2500, .zinc: 40, .copper: 10, .manganese: 11, .iodine: 1100]
+
     /// The ceiling in force: your own ceiling when you set one in Settings, else the published one.
-    public static func limit(for n: Nutrient, targets: [Nutrient: NutrientTarget]) -> NutrientLimit? {
+    /// `age` in years; unknown counts as the 14 to 18 group, the same as the default targets.
+    public static func limit(for n: Nutrient, targets: [Nutrient: NutrientTarget], age: Double? = nil) -> NutrientLimit? {
         if let t = targets[n], t.highIsLimit, let hi = t.high { return NutrientLimit(nutrient: n, ceiling: hi, kind: table[n]?.kind ?? .riskyHigh) }
+        if let age, age >= 19, let hi = adultUpper[n] { return NutrientLimit(nutrient: n, ceiling: hi, kind: .upperIntake) }
         return table[n]
     }
-    public static func all(targets: [Nutrient: NutrientTarget]) -> [NutrientLimit] {
-        Nutrient.allCases.compactMap { limit(for: $0, targets: targets) }
+    public static func all(targets: [Nutrient: NutrientTarget], age: Double? = nil) -> [NutrientLimit] {
+        Nutrient.allCases.compactMap { limit(for: $0, targets: targets, age: age) }
     }
 }
 
@@ -71,8 +81,8 @@ public enum LimitWatch {
     public static let closeAt = 0.8
 
     /// Every nutrient that has a ceiling, closest to it first. Nutrients nothing logged lists come last, as "not logged".
-    public static func statuses(amounts: NutrientAmounts, partial: Set<String>, targets: [Nutrient: NutrientTarget]) -> [LimitStatus] {
-        NutrientLimits.all(targets: targets)
+    public static func statuses(amounts: NutrientAmounts, partial: Set<String>, targets: [Nutrient: NutrientTarget], age: Double? = nil) -> [LimitStatus] {
+        NutrientLimits.all(targets: targets, age: age)
             .map { LimitStatus(limit: $0, amount: amounts[$0.nutrient.rawValue], partial: partial.contains($0.nutrient.rawValue)) }
             .enumerated().sorted { a, b in
                 if (a.element.amount == nil) != (b.element.amount == nil) { return a.element.amount != nil }
@@ -83,8 +93,8 @@ public enum LimitWatch {
 
     /// Room left under each ceiling today, for the meal generator. Only nutrients something logged lists have an entry in `amounts`;
     /// the rest start from zero.
-    public static func headroom(amounts: NutrientAmounts, targets: [Nutrient: NutrientTarget]) -> [String: Double] {
-        Dictionary(uniqueKeysWithValues: NutrientLimits.all(targets: targets).map {
+    public static func headroom(amounts: NutrientAmounts, targets: [Nutrient: NutrientTarget], age: Double? = nil) -> [String: Double] {
+        Dictionary(uniqueKeysWithValues: NutrientLimits.all(targets: targets, age: age).map {
             ($0.nutrient.rawValue, max(0, $0.ceiling - (amounts[$0.nutrient.rawValue] ?? 0)))
         })
     }

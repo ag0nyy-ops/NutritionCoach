@@ -78,8 +78,9 @@ public enum FoodScorer {
         var majorIDs: Set<String> = []
         var classes: Set<PlainFoodClass> = []
         var unknown: [String] = []
-        var milled = false, sugarRank: Int? = nil, sugarOnlyMinor = false, juice = false
-        var foodCount = 0, basic: String? = nil
+        var made = false                             // ground, pressed or cultured: good food, but not "barely processed"
+        var sugarRank: Int? = nil, sugarOnlyMinor = false, juice = false, plainWater = false
+        var foodCount = 0
     }
 
     public static func score(_ input: ScoreInput, profile: ScoreProfile = .init(), base: IngredientBase = .bundled) -> FoodScore {
@@ -89,6 +90,9 @@ public enum FoodScorer {
         }
         let label = IngredientLabel(input.generic ? "" : listText ?? "")
         var read = input.generic ? readGeneric(input, base) : readList(label, base)
+        // yogurt, cheese, nut butter, flour and pasta can be great, not amazing
+        if ["yogurt", "kefir", "cheese", "pasta"].contains(where: { input.name.lowercased().contains($0) })
+            || base.matches(input.name).plain.contains(.milled) { read.made = true }
         for code in input.additives {                // database additive codes the text didn't name
             for id in base.matches(code).ids where !read.ids.contains(id) { read.ids.append(id); read.majorIDs.insert(id) }
         }
@@ -104,8 +108,9 @@ public enum FoodScorer {
 
         // MARK: ingredients (60%)
         let totalWeight = read.slots.reduce(0) { $0 + $1.weight }
-        let foodQuality = totalWeight > 0 ? read.slots.reduce(0) { $0 + $1.quality * $1.weight } / totalWeight : 60
-        let wholeShare = totalWeight > 0 ? read.slots.reduce(0) { $0 + ($1.whole ? $1.weight : 0) } / totalWeight : 0
+        let water = read.slots.isEmpty && n.kcal < 5 && read.plainWater && found.allSatisfy { $0.category == "flavor" || $0.category == "acid_leavening" }
+        let foodQuality = water ? 100 : totalWeight > 0 ? read.slots.reduce(0) { $0 + $1.quality * $1.weight } / totalWeight : 60
+        let wholeShare = water ? 1 : totalWeight > 0 ? read.slots.reduce(0) { $0 + ($1.whole ? $1.weight : 0) } / totalWeight : 0
 
         // additives: strongest first, each extra one counts half
         let additiveCategories: Set<String> = ["sugar_added", "fat_oil", "allergen", "sodium_source"]
@@ -117,10 +122,10 @@ public enum FoodScorer {
             penalty += i == 0 ? full : full / 2
         }
         penalty = min(25, penalty)
-        let ultra = input.nova == 4 || found.contains {
+        let ultra = !water && (input.nova == 4 || found.contains {
             ["color_synthetic", "sweetener_high_intensity", "flavor", "emulsifier_thickener"].contains($0.category)
                 && !harmlessBulk.contains($0.id) && !starches.contains($0.id) && !["vanilla-extract", "spices"].contains($0.id)
-        }
+        })
         let ingredientScore = max(0, foodQuality - penalty - (ultra ? 10 : 0))
 
         // MARK: nutrients (40%)
@@ -134,13 +139,15 @@ public enum FoodScorer {
         var nutrition = 50 + min(30, fiber * 12) + min(30, protein * 3.5) - min(60, sugarShare * 120)
         let satCounts = meatOrDairy || (processed && wholeShare < 0.8)     // nuts, fish, eggs and avocado keep their own fat
         let satPenalty = satCounts ? min(35, max(0, sat - 1) * 12) : 0
-        nutrition = min(100, max(0, nutrition - satPenalty))
+        nutrition = water ? 100 : min(100, max(0, nutrition - satPenalty))
 
         // salt: a sliding cost by amount. A plain whole food's own sodium doesn't count.
         let saltListed = found.contains { $0.category == "sodium_source" }
             || (input.generic && ["salted", "with salt", "canned", "cured", "pickled"].contains { name.contains($0) } && !name.contains("unsalted"))
         let saltCounts = saltListed || (processed && wholeShare < 0.8)
-        let saltPenalty = saltCounts ? min(25, max(0, per100kcal(n.sodiumMg) - 100) * 0.12) : 0
+        // the smaller of "per 100 g" and "per 100 kcal", so watery foods aren't punished for having few calories
+        let salty = min(n.sodiumMg, per100kcal(n.sodiumMg))
+        let saltPenalty = saltCounts ? min(25, max(0, salty - 100) * 0.12) : 0
 
         var raw = 0.6 * ingredientScore + 0.4 * nutrition - saltPenalty
 
@@ -176,10 +183,11 @@ public enum FoodScorer {
             if e.concern == .mixed { read.majorIDs.contains(e.id) ? limit(40, 59, "\(e.name): the evidence is mixed") : limit(50, 69, "\(e.name): the evidence is mixed") }
         }
         // amazing is whole or minimally processed only
-        let minimal = input.nova == 1 || (wholeShare >= 0.99 && !read.milled && added < 1 && !saltListed && found.allSatisfy { $0.concern == .none } && !ultra)
+        let minimal = !read.made && (input.nova == 1 || wholeShare >= 0.99 && added < 1 && !saltListed && found.allSatisfy { $0.concern == .none } && !ultra)
+            || water && found.isEmpty
         if !minimal { limit(70, 89, "Amazing is for whole and barely processed foods") }
         // great is also open to packaged food: mostly whole, little added sugar, reasonable salt
-        if !minimal && (wholeShare < 0.6 || sugarShare > 0.08 || (saltCounts && per100kcal(n.sodiumMg) > 300)) { limit(60, 79, "Great needs mostly whole ingredients, little sugar and reasonable salt") }
+        if !minimal && (wholeShare < 0.6 || sugarShare > 0.08 || (saltCounts && salty > 300)) { limit(60, 79, "Great needs mostly whole ingredients, little sugar and reasonable salt") }
 
         var value = Int(min(100, max(10, raw)).rounded())    // 0-9 is only for the reasons below: "you shouldn't have it at all"
 
@@ -188,9 +196,10 @@ public enum FoodScorer {
         if let why = out.avoidReason { value = min(value, 5); reasons.insert(.init(text: why, points: 0), at: 0) }
 
         out.value = value
-        out.basicNote = read.basic
-        out.label = read.basic != nil && out.avoidReason == nil ? nil : ScoreLabel(value)
-        if read.basic != nil && n.kcal < 5 && out.avoidReason == nil { out.value = nil }   // salt: a number would mean nothing
+        let basic = basicNote(input.name, foodCount: read.foodCount)
+        out.basicNote = basic
+        out.label = basic != nil && out.avoidReason == nil ? nil : ScoreLabel(value)
+        if basic != nil && n.kcal < 5 && out.avoidReason == nil { out.value = nil }   // salt: a number would mean nothing
         out.reasons = reasons.sorted { abs($0.points) > abs($1.points) }
         let unknown = read.unknown.count
         out.confidence = unknown > 2 ? .low : (unknown > 0 || input.generic) ? .medium : .high
@@ -216,7 +225,7 @@ public enum FoodScorer {
             if sugar != nil && !(m.plain.contains(.juice) && sugar?.id != "fruit-juice-concentrate") { return (10, false) }
             if m.plain.contains(.juice) { read.juice = true; return (80, false) }
             if m.plain.contains(.refined) { return (45, false) }
-            if m.plain.contains(.milled) { read.milled = true; return (100, true) }
+            if m.plain.contains(.milled) { read.made = true; return (100, true) }
             if m.plain.contains(.whole) || m.plain.contains(.meat) || m.plain.contains(.dairy) {
                 if entries.contains(where: { $0.category == "fat_oil" }) { return oil(entries) }     // "peanut oil" is an oil
                 return (100, true)
@@ -276,11 +285,12 @@ public enum FoodScorer {
                    !words.allSatisfy({ ["and", "or", "and/or", "organic", "natural", "of", "the", "vitamins", "minerals", "vitamin", "mineral"].contains($0) }) {
                     read.unknown.append(item.text)
                 }
-                unknowns(item.parts)
+                // "vegetable oil (sunflower, canola)": the parts only say which oil
+                if !m.ids.contains(where: { base[$0]?.category == "fat_oil" }) { unknowns(item.parts) }
             }
         }
         unknowns(label.items)
-        read.basic = basicNote(read, base)
+        read.plainWater = label.allTexts.contains { $0.lowercased().hasSuffix("water") }
         return read
     }
 
@@ -304,24 +314,21 @@ public enum FoodScorer {
             slot = Slot(quality: 45, whole: false, weight: 1)
         } else if entries.contains(where: { $0.category == "fat_oil" }) {
             slot = Slot(quality: entries.contains { ["olive-oil", "avocado-oil"].contains($0.id) } ? 75 : 50, whole: false, weight: 1)
-        } else if m.plain.contains(.milled) { read.milled = true; slot = Slot(quality: 100, whole: true, weight: 1) }
+        } else if m.plain.contains(.milled) { read.made = true; slot = Slot(quality: 100, whole: true, weight: 1) }
         else if !m.plain.filter({ $0 != .ignored }).isEmpty || entries.contains(where: { $0.category == "allergen" }) { slot = Slot(quality: 100, whole: true, weight: 1) }
         else { read.unknown = [input.name]; slot = Slot(quality: 50, whole: false, weight: 1) }
         read.slots = [slot]
         read.foodCount = 1
-        read.basic = basicNote(read, base)
-        // "Oil, olive" and "Butter, salted" are read by their first word
-        let head = name.split(separator: ",").first.map(String.init) ?? name
-        if read.basic == nil {
-            if head == "oil" || head.hasSuffix(" oil") { read.basic = note("oil") }
-            else if head == "butter" { read.basic = note("butter") }
-            else if ["sugar", "sugars", "honey", "syrups", "syrup"].contains(head) { read.basic = note("sugar") }
-            else if head == "salt" { read.basic = note("salt") }
+        // "Oil, olive": the words are the other way round from the list
+        if name.hasPrefix("oil,") {
+            let good = name.contains("olive") || name.contains("avocado")
+            read.slots = [Slot(quality: good ? 75 : 50, whole: false, weight: 1)]
+            read.unknown = []
         }
         return read
     }
 
-    private static func note(_ kind: String) -> String {
+        private static func note(_ kind: String) -> String {
         switch kind {
         case "oil": "A cooking fat. Olive and avocado oil have the best evidence."
         case "butter": "Mostly saturated fat. Fine in small amounts."
@@ -330,14 +337,15 @@ public enum FoodScorer {
         }
     }
 
-    /// Oil, butter, honey, sugar and salt on their own are things you cook with, not foods to grade.
-    private static func basicNote(_ read: Read, _ base: IngredientBase) -> String? {
-        let main = read.ids.compactMap { base[$0] }.filter { $0.category != "fortificant" }
-        if read.slots.isEmpty, main.contains(where: { $0.id == "salt" }), main.allSatisfy({ $0.category == "sodium_source" || $0.category == "other" || $0.category == "fortificant" }) { return note("salt") }
-        guard read.foodCount == 1 else { return nil }
-        if main.contains(where: { $0.category == "fat_oil" && $0.id != "pho" }) { return note("oil") }
-        if main.contains(where: { $0.id == "butter" || $0.id == "cream" }) && read.classes.contains(.dairy) && main.contains(where: { $0.id == "butter" }) { return note("butter") }
-        if main.contains(where: { $0.category == "sugar_added" }) && read.slots.first?.quality == 10 { return note("sugar") }
+    /// Oil, butter, honey, sugar and salt on their own are things you cook with, not foods to grade. Read by the name:
+    /// "Oil, olive", "Butter, salted", "Table salt", but not "peanut butter" or a soda that is mostly sugar.
+    private static func basicNote(_ name: String, foodCount: Int) -> String? {
+        guard foodCount <= 1 else { return nil }
+        let head = (name.lowercased().split(separator: ",").first.map(String.init) ?? "").trimmingCharacters(in: .whitespaces)
+        if head == "oil" || head.hasSuffix(" oil") { return note("oil") }
+        if ["butter", "salted butter", "unsalted butter"].contains(head) { return note("butter") }
+        if ["sugar", "sugars", "white sugar", "brown sugar", "honey", "syrup", "syrups", "maple syrup"].contains(head) { return note("sugar") }
+        if ["salt", "table salt", "sea salt", "kosher salt"].contains(head) { return note("salt") }
         return nil
     }
 

@@ -118,7 +118,8 @@ public struct IngredientLabel: Sendable, Equatable {
         mayContain = cut("(may contain|(manufactured|produced|made|processed|packed) (in|on) (a |shared )?(facility|equipment|lines?))\\b")
         contains = cut("(allergens?\\s*:|\\bcontains\\s*:|\\.\\s*contains\\s+(?!(less|\\d|no more|one or more)))")
         // "contains 2% or less of: a, b" marks everything after it as minor
-        s = s.replacingOccurrences(of: "(?i)(and )?(contains )?(less than|no more than)? ?[0-9.]+ ?% ?(or less )?(of )?(each )?(of )?(the following )?(:)?",
+        // only with "contains", "less than" or "or less" around it, so "2% milk" stays an ingredient
+        s = s.replacingOccurrences(of: "(?i)(and )?((contains:? )?(less than|no more than) ?[0-9.]+ ?%|contains:? ?[0-9.]+ ?%|[0-9.]+ ?% or less)( or less)? ?(of\\b ?)?(each\\b ?)?(of\\b ?)?(the following\\b ?)?:?",
                                    with: ",\u{1}", options: .regularExpression)
         var minor = false
         items = Self.parse(Array(s), minor: &minor)

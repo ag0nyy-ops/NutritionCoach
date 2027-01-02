@@ -1,0 +1,42 @@
+name: App build
+
+# Builds the iPhone app (with its widgets and watch app) for the simulator, so a change that does not compile is caught before it lands.
+on:
+  pull_request:
+    paths:
+      - "App/**"
+      - "Widgets/**"
+      - "Watch/**"
+      - "UITests/**"
+      - "Packages/**"
+      - "data/**"
+      - "Config/**"
+      - "project.yml"
+      - ".github/workflows/app.yml"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: xcode-27          # the app targets iOS 27
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate the Xcode project
+        run: |
+          which xcodegen || brew install xcodegen
+          xcodebuild -version
+          xcodegen generate
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild -project NutritionCoach.xcodeproj -scheme NutritionCoach -destination "generic/platform=iOS Simulator" \
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build -quiet

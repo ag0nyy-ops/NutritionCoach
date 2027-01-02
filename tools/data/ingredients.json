@@ -1,0 +1,6462 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "notes": "Plain-English explanations of common US food label ingredients for the ingredient explainer. 'flag' is how much attention an ingredient deserves for a typical person; 'mattersFor' lists who should pay closer attention. See docs/ingredients-schema.md.",
+  "sources": {
+    "fda-red3": {
+      "org": "US Food and Drug Administration",
+      "title": "FDA to revoke authorization for the use of Red No. 3 in food and ingested drugs",
+      "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-revoke-authorization-use-red-no-3-food-and-ingested-drugs"
+    },
+    "fda-dyes-phaseout": {
+      "org": "US Food and Drug Administration",
+      "title": "Tracking food industry pledges to remove petroleum-based food dyes",
+      "url": "https://www.fda.gov/food/color-additives-information-consumers/tracking-food-industry-pledges-remove-petroleum-based-food-dyes"
+    },
+    "fda-color-additives": {
+      "org": "US Food and Drug Administration",
+      "title": "Color additives in foods",
+      "url": "https://www.fda.gov/food/color-additives-information-consumers/color-additives-foods"
+    },
+    "fda-sweeteners": {
+      "org": "US Food and Drug Administration",
+      "title": "Aspartame and other sweeteners in food",
+      "url": "https://www.fda.gov/food/food-additives-petitions/aspartame-and-other-sweeteners-food"
+    },
+    "fda-hi-sweeteners": {
+      "org": "US Food and Drug Administration",
+      "title": "High-intensity sweeteners",
+      "url": "https://www.fda.gov/food/food-additives-petitions/high-intensity-sweeteners"
+    },
+    "fda-pho": {
+      "org": "US Food and Drug Administration",
+      "title": "Final determination regarding partially hydrogenated oils (removing trans fat)",
+      "url": "https://www.fda.gov/food/food-additives-petitions/final-determination-regarding-partially-hydrogenated-oils-removing-trans-fat"
+    },
+    "fda-bvo": {
+      "org": "US Food and Drug Administration",
+      "title": "Brominated vegetable oil (BVO)",
+      "url": "https://www.fda.gov/food/food-additives-petitions/brominated-vegetable-oil-bvo"
+    },
+    "fda-allergens": {
+      "org": "US Food and Drug Administration",
+      "title": "Food allergies",
+      "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"
+    },
+    "fda-sesame": {
+      "org": "US Food and Drug Administration",
+      "title": "FASTER Act: sesame is the ninth major food allergen",
+      "url": "https://www.fda.gov/food/food-allergies/faster-act-sesame-ninth-major-food-allergen"
+    },
+    "fda-gluten-free": {
+      "org": "US Food and Drug Administration",
+      "title": "Gluten-free labeling of foods",
+      "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/gluten-free-labeling-foods"
+    },
+    "fda-label": {
+      "org": "US Food and Drug Administration",
+      "title": "How to understand and use the Nutrition Facts label",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+    },
+    "fda-daily-value": {
+      "org": "US Food and Drug Administration",
+      "title": "Daily Value on the Nutrition and Supplement Facts labels",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+    },
+    "fda-caffeine": {
+      "org": "US Food and Drug Administration",
+      "title": "Spilling the beans: how much caffeine is too much?",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+    },
+    "fda-pure-caffeine": {
+      "org": "US Food and Drug Administration",
+      "title": "FDA warns consumers about pure and highly concentrated caffeine",
+      "url": "https://www.fda.gov/food/dietary-supplement-ingredient-directory/fda-warns-consumers-about-pure-and-highly-concentrated-caffeine"
+    },
+    "fda-msg": {
+      "org": "US Food and Drug Administration",
+      "title": "Questions and answers on monosodium glutamate (MSG)",
+      "url": "https://www.fda.gov/food/food-additives-petitions/questions-and-answers-monosodium-glutamate-msg"
+    },
+    "fda-4mei": {
+      "org": "US Food and Drug Administration",
+      "title": "Questions and answers about 4-MEI",
+      "url": "https://www.fda.gov/food/food-additives-petitions/questions-answers-about-4-mei"
+    },
+    "fda-benzene": {
+      "org": "US Food and Drug Administration",
+      "title": "Questions and answers on the occurrence of benzene in soft drinks and other beverages",
+      "url": "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-occurrence-benzene-soft-drinks-and-other-beverages"
+    },
+    "fda-chem-review": {
+      "org": "US Food and Drug Administration",
+      "title": "List of select chemicals in the food supply under FDA review",
+      "url": "https://www.fda.gov/food/food-chemical-safety/list-select-chemicals-food-supply-under-fda-review"
+    },
+    "fda-bha": {
+      "org": "US Food and Drug Administration",
+      "title": "FDA launches assessment of BHA, a common food chemical preservative",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-launches-assessment-bha-common-food-chemical-preservative"
+    },
+    "fda-bht-ada": {
+      "org": "US Food and Drug Administration",
+      "title": "FDA finalizes food chemical safety post-market assessment program, launches reassessment of BHT and ADA",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-food-chemical-safety-post-market-assessment-program-launches-reassessment-bht-ada"
+    },
+    "fda-ingredient-types": {
+      "org": "US Food and Drug Administration",
+      "title": "Types of food ingredients",
+      "url": "https://www.fda.gov/food/food-additives-and-gras-ingredients-information-consumers/types-food-ingredients"
+    },
+    "fda-allulose": {
+      "org": "US Food and Drug Administration",
+      "title": "FDA seeks input on nutrition labeling of certain sugars and issues final guidance on allulose",
+      "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-seeks-input-nutrition-labeling-certain-sugars-and-issues-final-guidance-allulose"
+    },
+    "fda-jelly-cups": {
+      "org": "US Food and Drug Administration",
+      "title": "Mini fruit jelly cups recalled because of possible choking hazard",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/tiffany-food-corp-recalls-mini-fruit-jelly-cups-because-possible-choking-hazard"
+    },
+    "efsa-aspartame-2013": {
+      "org": "European Food Safety Authority",
+      "title": "EFSA completes full risk assessment on aspartame and concludes it is safe at current levels of exposure",
+      "url": "https://www.efsa.europa.eu/en/press/news/131210"
+    },
+    "efsa-tio2-2021": {
+      "org": "European Food Safety Authority",
+      "title": "Titanium dioxide: E171 no longer considered safe when used as a food additive",
+      "url": "https://www.efsa.europa.eu/en/news/titanium-dioxide-e171-no-longer-considered-safe-when-used-food-additive"
+    },
+    "efsa-southampton": {
+      "org": "European Food Safety Authority",
+      "title": "EFSA evaluates Southampton study on food additives and child behaviour",
+      "url": "https://www.efsa.europa.eu/en/news/efsa-evaluates-southampton-study-food-additives-and-child-behaviour"
+    },
+    "efsa-nitrites-2017": {
+      "org": "European Food Safety Authority",
+      "title": "Nitrites and nitrates added to food",
+      "url": "https://www.efsa.europa.eu/en/press/news/170615"
+    },
+    "efsa-caffeine-2015": {
+      "org": "European Food Safety Authority",
+      "title": "Caffeine",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine"
+    },
+    "efsa-erythritol-2023": {
+      "org": "European Food Safety Authority",
+      "title": "Re-evaluation of erythritol (E 968) as a food additive",
+      "url": "https://www.efsa.europa.eu/en/plain-language-summary/re-evaluation-erythritol-e-968-food-additive"
+    },
+    "efsa-phosphates-2019": {
+      "org": "European Food Safety Authority",
+      "title": "Phosphates in food: EFSA sets a safe intake",
+      "url": "https://www.efsa.europa.eu/en/press/news/190612"
+    },
+    "efsa-sulfites-2022": {
+      "org": "European Food Safety Authority",
+      "title": "Sulfites: safety concern for high consumers but data lacking",
+      "url": "https://www.efsa.europa.eu/en/news/sulfites-safety-concern-high-consumers-data-lacking"
+    },
+    "efsa-glutamate-2017": {
+      "org": "European Food Safety Authority",
+      "title": "Re-evaluation of glutamic acid and glutamates (E 620-625) as food additives",
+      "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4910"
+    },
+    "efsa-sugars-2022": {
+      "org": "European Food Safety Authority",
+      "title": "Added and free sugars should be as low as possible",
+      "url": "https://www.efsa.europa.eu/en/news/added-and-free-sugars-should-be-low-possible"
+    },
+    "efsa-carrageenan-2018": {
+      "org": "European Food Safety Authority",
+      "title": "Re-evaluation of carrageenan (E 407) and processed Eucheuma seaweed (E 407a) as food additives",
+      "url": "https://efsa.onlinelibrary.wiley.com/doi/full/10.2903/j.efsa.2018.5238"
+    },
+    "efsa-sweeteners-2026": {
+      "org": "European Food Safety Authority",
+      "title": "Update on the re-evaluation of sweeteners (July 2026)",
+      "url": "https://www.efsa.europa.eu/sites/default/files/2026-07/Annex%20II_10.1%20Update%20on%20the%20re-evaluation%20of%20sweeteners_%201-2%20July%202026.pdf"
+    },
+    "efsa-green-tea-2018": {
+      "org": "European Food Safety Authority",
+      "title": "EFSA assesses safety of green tea catechins",
+      "url": "https://www.efsa.europa.eu/en/press/news/180418"
+    },
+    "who-aspartame-2023": {
+      "org": "International Agency for Research on Cancer (WHO)",
+      "title": "Aspartame hazard and risk assessment results released",
+      "url": "https://www.iarc.who.int/news-events/aspartame-hazard-and-risk-assessment-results-released/"
+    },
+    "who-nss-2023": {
+      "org": "World Health Organization",
+      "title": "Use of non-sugar sweeteners: WHO guideline (2023)",
+      "url": "https://www.who.int/publications/i/item/9789240073616"
+    },
+    "who-sugars-2015": {
+      "org": "World Health Organization",
+      "title": "Guideline: sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    },
+    "who-sodium": {
+      "org": "World Health Organization",
+      "title": "Sodium reduction fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"
+    },
+    "who-trans-fat": {
+      "org": "World Health Organization",
+      "title": "Trans fat fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/trans-fat"
+    },
+    "who-healthy-diet": {
+      "org": "World Health Organization",
+      "title": "Healthy diet fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    },
+    "iarc-meat": {
+      "org": "International Agency for Research on Cancer (WHO)",
+      "title": "Q&A on the carcinogenicity of the consumption of red meat and processed meat (Monographs vol. 114)",
+      "url": "https://www.iarc.who.int/wp-content/uploads/2018/11/Monographs-QA_Vol114.pdf"
+    },
+    "iarc-classifications": {
+      "org": "International Agency for Research on Cancer (WHO)",
+      "title": "Agents classified by the IARC Monographs",
+      "url": "https://monographs.iarc.who.int/agents-classified-by-the-iarc/"
+    },
+    "nih-pku": {
+      "org": "US National Institutes of Health",
+      "title": "Phenylketonuria (MedlinePlus Genetics)",
+      "url": "https://medlineplus.gov/genetics/condition/phenylketonuria/"
+    },
+    "niddk-lactose": {
+      "org": "US National Institutes of Health",
+      "title": "Lactose intolerance (NIDDK)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance"
+    },
+    "niddk-celiac": {
+      "org": "US National Institutes of Health",
+      "title": "Celiac disease (NIDDK)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease"
+    },
+    "niddk-ibs-diet": {
+      "org": "US National Institutes of Health",
+      "title": "Eating, diet and nutrition for irritable bowel syndrome (NIDDK)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/eating-diet-nutrition"
+    },
+    "nih-potassium": {
+      "org": "US National Institutes of Health",
+      "title": "Potassium fact sheet for health professionals (Office of Dietary Supplements)",
+      "url": "https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/"
+    },
+    "niddk-ckd-diet": {
+      "org": "US National Institutes of Health",
+      "title": "Healthy eating for adults with chronic kidney disease (NIDDK)",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease"
+    },
+    "nccih-bitter-orange": {
+      "org": "US National Institutes of Health",
+      "title": "Bitter orange: usefulness and safety (NCCIH)",
+      "url": "https://www.nccih.nih.gov/health/bitter-orange"
+    },
+    "nih-vitamin-k": {
+      "org": "US National Institutes of Health",
+      "title": "Vitamin K fact sheet for health professionals (Office of Dietary Supplements)",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+    },
+    "cdc-avoid-foods": {
+      "org": "US Centers for Disease Control and Prevention",
+      "title": "Foods and drinks to avoid or limit for infants and toddlers",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html"
+    },
+    "cdc-folic": {
+      "org": "US Centers for Disease Control and Prevention",
+      "title": "Updated estimates of neural tube defects prevented by mandatory folic acid fortification (MMWR 2015)",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6401a2.htm"
+    },
+    "oehha-dyes": {
+      "org": "California Office of Environmental Health Hazard Assessment",
+      "title": "Health effects assessment: potential neurobehavioral effects of synthetic food dyes in children (2021)",
+      "url": "https://oehha.ca.gov/risk-assessment/report/health-effects-assessment-potential-neurobehavioral-effects-synthetic-food-dyes-children"
+    },
+    "witkowski-2023": {
+      "org": "Nature Medicine (peer-reviewed)",
+      "title": "Witkowski et al. 2023, The artificial sweetener erythritol and cardiovascular event risk",
+      "url": "https://www.nature.com/articles/s41591-023-02223-9"
+    },
+    "witkowski-2024": {
+      "org": "Arteriosclerosis, Thrombosis, and Vascular Biology (peer-reviewed)",
+      "title": "Witkowski et al. 2024, Ingestion of the non-nutritive sweetener erythritol enhances platelet reactivity",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11338701/"
+    },
+    "chassaing-2015": {
+      "org": "Nature (peer-reviewed)",
+      "title": "Chassaing et al. 2015, Dietary emulsifiers impact the mouse gut microbiota promoting colitis and metabolic syndrome",
+      "url": "https://www.nature.com/articles/nature14232"
+    },
+    "chassaing-2022": {
+      "org": "Gastroenterology (peer-reviewed)",
+      "title": "Chassaing et al. 2022, Randomized controlled-feeding study of dietary emulsifier carboxymethylcellulose",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34774538/"
+    },
+    "aha-seed-oils": {
+      "org": "American Heart Association",
+      "title": "There's no reason to avoid seed oils and plenty of reasons to eat them (2024)",
+      "url": "https://www.heart.org/en/news/2024/08/20/theres-no-reason-to-avoid-seed-oils-and-plenty-of-reasons-to-eat-them"
+    },
+    "aha-dietary-fats": {
+      "org": "American Heart Association",
+      "title": "Dietary fats and cardiovascular disease: presidential advisory (2017)",
+      "url": "https://www.ahajournals.org/doi/10.1161/cir.0000000000000510"
+    }
+  },
+  "categories": [
+    {
+      "id": "color_synthetic",
+      "name": "Synthetic colors",
+      "description": "Petroleum-based certified dyes."
+    },
+    {
+      "id": "color_natural",
+      "name": "Natural and exempt colors",
+      "description": "Colors from plants, minerals, insects or cooked sugar."
+    },
+    {
+      "id": "sweetener_high_intensity",
+      "name": "High-intensity sweeteners",
+      "description": "Zero- or low-calorie sweeteners used in tiny amounts."
+    },
+    {
+      "id": "sweetener_polyol",
+      "name": "Sugar alcohols and rare sugars",
+      "description": "Lower-calorie bulk sweeteners; many cause gas in large amounts."
+    },
+    {
+      "id": "sugar_added",
+      "name": "Added sugars",
+      "description": "Ingredients that count toward Added Sugars on the Nutrition Facts label."
+    },
+    {
+      "id": "fat_oil",
+      "name": "Fats and oils",
+      "description": "Oils, solid fats and fat replacers."
+    },
+    {
+      "id": "sodium_source",
+      "name": "Sodium sources and curing agents",
+      "description": "Salt, salt substitutes, savory boosters and curing salts."
+    },
+    {
+      "id": "preservative",
+      "name": "Preservatives and antioxidants",
+      "description": "Ingredients that slow spoilage, mold or rancidity."
+    },
+    {
+      "id": "emulsifier_thickener",
+      "name": "Emulsifiers, thickeners and starches",
+      "description": "Ingredients that bind, thicken, gel or keep things mixed."
+    },
+    {
+      "id": "fiber",
+      "name": "Added fibers",
+      "description": "Isolated fibers added for bulk or fiber claims."
+    },
+    {
+      "id": "flavor",
+      "name": "Flavors and flavor enhancers",
+      "description": "Flavorings, extracts and spices."
+    },
+    {
+      "id": "acid_leavening",
+      "name": "Acids, leavening and mineral salts",
+      "description": "Acidulants, raising agents and firming salts."
+    },
+    {
+      "id": "phosphate",
+      "name": "Phosphate additives",
+      "description": "Added phosphates and phosphoric acid."
+    },
+    {
+      "id": "flour_treatment",
+      "name": "Flour treatments and dough aids",
+      "description": "Bleaching, maturing and dough conditioning agents."
+    },
+    {
+      "id": "fortificant",
+      "name": "Added vitamins and minerals",
+      "description": "Nutrients added to enriched or fortified foods."
+    },
+    {
+      "id": "stimulant",
+      "name": "Caffeine and stimulants",
+      "description": "Caffeine sources and energy drink ingredients."
+    },
+    {
+      "id": "allergen",
+      "name": "Allergens and gluten sources",
+      "description": "Label names for the 9 major US allergens plus other gluten grains."
+    },
+    {
+      "id": "other",
+      "name": "Processing aids and coatings",
+      "description": "Anti-caking agents, glazes, solvents and lubricants."
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "red-40",
+      "name": "Red 40 (Allura Red AC)",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "FDA approves it, but some studies link mixes of synthetic dyes to more hyperactivity in some children, so EU labels carry a warning. FDA is working with food makers to phase it out of US food by the end of 2027.",
+      "aliases": [
+        "red 40",
+        "red no. 40",
+        "red #40",
+        "fd&c red 40",
+        "fd&c red no. 40",
+        "allura red",
+        "allura red ac",
+        "red 40 lake",
+        "e129"
+      ],
+      "eNumber": "E129",
+      "mattersFor": [
+        "kids"
+      ],
+      "sources": [
+        "fda-color-additives",
+        "fda-dyes-phaseout",
+        "efsa-southampton",
+        "oehha-dyes"
+      ],
+      "status": "FDA asked food makers to remove it from US food by the end of 2027; the pledges are voluntary."
+    },
+    {
+      "id": "yellow-5",
+      "name": "Yellow 5 (Tartrazine)",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "FDA approves it, but it was one of the dyes in studies linking synthetic color mixes to more hyperactivity in some children. A small number of people get hives from it, which is why FDA requires it to be named on labels.",
+      "aliases": [
+        "yellow 5",
+        "yellow no. 5",
+        "yellow #5",
+        "fd&c yellow 5",
+        "fd&c yellow no. 5",
+        "tartrazine",
+        "yellow 5 lake",
+        "e102"
+      ],
+      "eNumber": "E102",
+      "mattersFor": [
+        "kids"
+      ],
+      "sources": [
+        "fda-color-additives",
+        "fda-dyes-phaseout",
+        "efsa-southampton",
+        "oehha-dyes"
+      ],
+      "status": "FDA asked food makers to remove it from US food by the end of 2027; the pledges are voluntary."
+    },
+    {
+      "id": "yellow-6",
+      "name": "Yellow 6 (Sunset Yellow FCF)",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "FDA approves it, but it was one of the dyes in studies linking synthetic color mixes to more hyperactivity in some children. EU products that use it carry a warning label.",
+      "aliases": [
+        "yellow 6",
+        "yellow no. 6",
+        "yellow #6",
+        "fd&c yellow 6",
+        "fd&c yellow no. 6",
+        "sunset yellow",
+        "sunset yellow fcf",
+        "yellow 6 lake",
+        "e110"
+      ],
+      "eNumber": "E110",
+      "mattersFor": [
+        "kids"
+      ],
+      "sources": [
+        "fda-color-additives",
+        "fda-dyes-phaseout",
+        "efsa-southampton",
+        "oehha-dyes"
+      ],
+      "status": "FDA asked food makers to remove it from US food by the end of 2027; the pledges are voluntary."
+    },
+    {
+      "id": "blue-1",
+      "name": "Blue 1 (Brilliant Blue FCF)",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "Approved in the US and EU, and very little of it is absorbed by the gut. It's still on FDA's list of petroleum-based dyes to phase out of food by the end of 2027.",
+      "aliases": [
+        "blue 1",
+        "blue no. 1",
+        "blue #1",
+        "fd&c blue 1",
+        "fd&c blue no. 1",
+        "brilliant blue",
+        "brilliant blue fcf",
+        "blue 1 lake",
+        "e133"
+      ],
+      "eNumber": "E133",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives",
+        "fda-dyes-phaseout"
+      ],
+      "status": "FDA asked food makers to remove it from US food by the end of 2027; the pledges are voluntary."
+    },
+    {
+      "id": "blue-2",
+      "name": "Blue 2 (Indigo Carmine)",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "An approved synthetic blue dye with little evidence of harm at normal amounts. It's on FDA's list of petroleum-based dyes to phase out of food by the end of 2027.",
+      "aliases": [
+        "blue 2",
+        "blue no. 2",
+        "blue #2",
+        "fd&c blue 2",
+        "fd&c blue no. 2",
+        "indigo carmine",
+        "indigotine",
+        "blue 2 lake",
+        "e132"
+      ],
+      "eNumber": "E132",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives",
+        "fda-dyes-phaseout"
+      ],
+      "status": "FDA asked food makers to remove it from US food by the end of 2027; the pledges are voluntary."
+    },
+    {
+      "id": "green-3",
+      "name": "Green 3 (Fast Green FCF)",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "A rarely used synthetic green dye that is approved in the US but not in the EU. It's on FDA's list of dyes to phase out of food by the end of 2027.",
+      "aliases": [
+        "green 3",
+        "green no. 3",
+        "green #3",
+        "fd&c green 3",
+        "fd&c green no. 3",
+        "fast green",
+        "fast green fcf",
+        "e143"
+      ],
+      "eNumber": "E143",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives",
+        "fda-dyes-phaseout"
+      ],
+      "status": "FDA asked food makers to remove it from US food by the end of 2027; the pledges are voluntary."
+    },
+    {
+      "id": "red-3",
+      "name": "Red 3 (Erythrosine)",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "FDA revoked its use in food in January 2025 because high doses caused tumors in male rats, through a process FDA says doesn't happen in people. Food makers have until January 2027 to remove it.",
+      "aliases": [
+        "red 3",
+        "red no. 3",
+        "red #3",
+        "fd&c red 3",
+        "fd&c red no. 3",
+        "erythrosine",
+        "erythrosin b",
+        "e127"
+      ],
+      "eNumber": "E127",
+      "mattersFor": [
+        "kids"
+      ],
+      "sources": [
+        "fda-red3",
+        "fda-dyes-phaseout"
+      ],
+      "status": "Food use revoked by FDA; must be gone from US food by January 15, 2027."
+    },
+    {
+      "id": "citrus-red-2",
+      "name": "Citrus Red 2",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "Only allowed on the skins of some fresh oranges, not inside food. FDA has proposed revoking it, and the peel isn't meant to be eaten.",
+      "aliases": [
+        "citrus red 2",
+        "citrus red no. 2",
+        "citrus red #2"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-dyes-phaseout",
+        "fda-color-additives"
+      ],
+      "status": "FDA has proposed revoking its authorization."
+    },
+    {
+      "id": "orange-b",
+      "name": "Orange B",
+      "category": "color_synthetic",
+      "flag": "avoid",
+      "evidence": "moderate",
+      "why": "A dye that was once allowed only on hot dog and sausage casings. FDA has revoked its approval, so it shouldn't appear on new US products.",
+      "aliases": [
+        "orange b"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-dyes-phaseout"
+      ],
+      "status": "FDA revoked its authorization in 2025."
+    },
+    {
+      "id": "artificial-color",
+      "name": "Artificial color (unspecified)",
+      "category": "color_synthetic",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "A general label term for added synthetic dyes; certified dyes like Red 40 must be named individually, so this often covers other added colors. Some children may be sensitive to synthetic dye mixes.",
+      "aliases": [
+        "artificial color",
+        "artificial colors",
+        "artificial colour",
+        "artificial colours",
+        "artificial coloring",
+        "color added",
+        "colors added",
+        "certified color",
+        "certified colors"
+      ],
+      "mattersFor": [
+        "kids"
+      ],
+      "sources": [
+        "fda-color-additives",
+        "efsa-southampton"
+      ]
+    },
+    {
+      "id": "caramel-color",
+      "name": "Caramel color",
+      "category": "color_natural",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "A brown color made by heating sugar, used in colas, sauces and baked goods. Two of its four types can contain small amounts of 4-MEI, which FDA is still gathering data on but hasn't found to be a risk at normal intakes.",
+      "aliases": [
+        "caramel color",
+        "caramel colour",
+        "caramel coloring",
+        "caramel colouring",
+        "e150a",
+        "e150b",
+        "e150c",
+        "e150d"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-4mei",
+        "fda-chem-review"
+      ]
+    },
+    {
+      "id": "annatto",
+      "name": "Annatto",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A yellow-orange color from the seeds of the achiote tree, common in cheese, butter and snacks. Considered safe for most people.",
+      "aliases": [
+        "annatto",
+        "annatto extract",
+        "annatto color",
+        "bixin",
+        "norbixin",
+        "e160b"
+      ],
+      "eNumber": "E160b",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "carmine",
+      "name": "Carmine (cochineal)",
+      "category": "color_natural",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A red color made from cochineal insects, so it isn't vegetarian or vegan. A small number of people are allergic to it, which is why FDA requires it to be named on labels.",
+      "aliases": [
+        "carmine",
+        "cochineal",
+        "cochineal extract",
+        "carminic acid",
+        "natural red 4",
+        "e120"
+      ],
+      "eNumber": "E120",
+      "mattersFor": [
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "beet-red",
+      "name": "Beet red (beetroot color)",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A red color made from beets. Considered safe; it's one of the plant colors being used to replace synthetic dyes.",
+      "aliases": [
+        "beet juice",
+        "beet juice color",
+        "beet powder",
+        "beetroot red",
+        "dehydrated beets",
+        "beet red",
+        "betanin",
+        "e162"
+      ],
+      "eNumber": "E162",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives",
+        "fda-dyes-phaseout"
+      ]
+    },
+    {
+      "id": "paprika-extract",
+      "name": "Paprika extract (oleoresin)",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A red-orange color and flavor taken from paprika peppers. Considered safe.",
+      "aliases": [
+        "paprika extract",
+        "paprika oleoresin",
+        "oleoresin paprika",
+        "paprika extract color",
+        "e160c"
+      ],
+      "eNumber": "E160c",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "turmeric",
+      "name": "Turmeric (curcumin)",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A yellow color from turmeric root, the spice used in curry and mustard. Considered safe at the amounts used in food.",
+      "aliases": [
+        "turmeric",
+        "turmeric extract",
+        "turmeric oleoresin",
+        "curcumin",
+        "turmeric color",
+        "e100"
+      ],
+      "eNumber": "E100",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "beta-carotene",
+      "name": "Beta-carotene",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "An orange plant pigment the body can turn into vitamin A, used as a color and a nutrient. Considered safe in food.",
+      "aliases": [
+        "beta carotene",
+        "beta-carotene",
+        "carotene",
+        "carotenes",
+        "e160a"
+      ],
+      "eNumber": "E160a",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives",
+        "fda-daily-value"
+      ]
+    },
+    {
+      "id": "spirulina-extract",
+      "name": "Spirulina extract",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A blue color from spirulina algae, often used in candy and frosting instead of Blue 1. Considered safe.",
+      "aliases": [
+        "spirulina extract",
+        "spirulina",
+        "phycocyanin",
+        "blue spirulina"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives",
+        "fda-dyes-phaseout"
+      ]
+    },
+    {
+      "id": "titanium-dioxide",
+      "name": "Titanium dioxide",
+      "category": "color_natural",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "A white pigment used in candy coatings and frosting. The EU banned it in food after EFSA said in 2021 it could no longer rule out harm to DNA, while FDA still allows it and is reviewing a petition to remove it.",
+      "aliases": [
+        "titanium dioxide",
+        "tio2",
+        "titanium dioxide color",
+        "e171"
+      ],
+      "eNumber": "E171",
+      "mattersFor": [
+        "kids"
+      ],
+      "sources": [
+        "efsa-tio2-2021",
+        "fda-chem-review"
+      ],
+      "status": "Banned as a food additive in the EU since 2022; under FDA review."
+    },
+    {
+      "id": "vegetable-juice-color",
+      "name": "Fruit and vegetable juice color",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Color made from concentrated fruit or vegetable juice, like carrot, purple sweet potato or red cabbage. Considered safe.",
+      "aliases": [
+        "vegetable juice",
+        "vegetable juice color",
+        "vegetable juice for color",
+        "fruit juice for color",
+        "fruit and vegetable juice",
+        "fruit juice color",
+        "black carrot juice",
+        "purple sweet potato juice",
+        "red cabbage extract",
+        "carrot juice concentrate"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "lycopene",
+      "name": "Lycopene",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "The red pigment in tomatoes, used as a color. Considered safe.",
+      "aliases": [
+        "lycopene",
+        "tomato lycopene",
+        "e160d"
+      ],
+      "eNumber": "E160d",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "anthocyanins",
+      "name": "Anthocyanins (grape skin extract)",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Red, purple and blue plant pigments, often taken from grape skins or berries. Considered safe.",
+      "aliases": [
+        "anthocyanins",
+        "anthocyanin",
+        "grape skin extract",
+        "grape color extract",
+        "elderberry juice concentrate",
+        "e163"
+      ],
+      "eNumber": "E163",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "butterfly-pea",
+      "name": "Butterfly pea flower extract",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "A blue plant color approved by FDA in recent years as a replacement for synthetic dyes. Considered safe at the amounts allowed.",
+      "aliases": [
+        "butterfly pea flower extract",
+        "butterfly pea flower",
+        "butterfly pea extract"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-dyes-phaseout"
+      ]
+    },
+    {
+      "id": "gardenia-blue",
+      "name": "Gardenia blue",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "A blue color from gardenia fruit that FDA approved in 2025 as an alternative to synthetic dyes. Considered safe at the amounts allowed.",
+      "aliases": [
+        "gardenia blue",
+        "gardenia blue powder",
+        "gardenia extract"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-dyes-phaseout"
+      ]
+    },
+    {
+      "id": "galdieria-blue",
+      "name": "Galdieria extract blue",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "A blue color from a red algae that FDA approved in 2025 as an alternative to synthetic dyes. Considered safe at the amounts allowed.",
+      "aliases": [
+        "galdieria extract blue",
+        "galdieria blue",
+        "galdieria sulphuraria extract"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-dyes-phaseout"
+      ]
+    },
+    {
+      "id": "saffron",
+      "name": "Saffron",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A spice that also gives food a yellow color. Considered safe in food amounts.",
+      "aliases": [
+        "saffron",
+        "saffron extract",
+        "e164"
+      ],
+      "eNumber": "E164",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "chlorophyllin",
+      "name": "Chlorophyll and copper chlorophyllin",
+      "category": "color_natural",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "The green pigment from plants, sometimes bound to copper to keep the color stable. Considered safe at the amounts used.",
+      "aliases": [
+        "chlorophyll",
+        "chlorophyllin",
+        "sodium copper chlorophyllin",
+        "copper chlorophyllin",
+        "e140",
+        "e141"
+      ],
+      "eNumber": "E140",
+      "mattersFor": [],
+      "sources": [
+        "fda-color-additives"
+      ]
+    },
+    {
+      "id": "aspartame",
+      "name": "Aspartame",
+      "category": "sweetener_high_intensity",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "FDA and EFSA consider it safe at normal intakes, while WHO's cancer agency listed it as a possible carcinogen in 2023 based on limited evidence. People with PKU must avoid it because it contains phenylalanine.",
+      "aliases": [
+        "aspartame",
+        "nutrasweet",
+        "e951",
+        "phenylketonurics contains phenylalanine",
+        "contains phenylalanine"
+      ],
+      "eNumber": "E951",
+      "mattersFor": [
+        "pku"
+      ],
+      "sources": [
+        "fda-sweeteners",
+        "efsa-aspartame-2013",
+        "who-aspartame-2023",
+        "nih-pku"
+      ]
+    },
+    {
+      "id": "sucralose",
+      "name": "Sucralose",
+      "category": "sweetener_high_intensity",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "Approved by FDA as a zero-calorie sweetener about 600 times sweeter than sugar. WHO advises against relying on non-sugar sweeteners to manage weight, since long-term studies haven't shown a benefit.",
+      "aliases": [
+        "sucralose",
+        "splenda",
+        "e955"
+      ],
+      "eNumber": "E955",
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-hi-sweeteners",
+        "who-nss-2023",
+        "efsa-sweeteners-2026"
+      ]
+    },
+    {
+      "id": "acesulfame-k",
+      "name": "Acesulfame potassium (Ace-K)",
+      "category": "sweetener_high_intensity",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "An FDA-approved zero-calorie sweetener, often paired with sucralose or aspartame in diet drinks. WHO advises against relying on non-sugar sweeteners to manage weight, since long-term studies haven't shown a benefit.",
+      "aliases": [
+        "acesulfame potassium",
+        "acesulfame k",
+        "acesulfame-k",
+        "ace-k",
+        "acesulfame",
+        "e950"
+      ],
+      "eNumber": "E950",
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-hi-sweeteners",
+        "who-nss-2023",
+        "efsa-sweeteners-2026"
+      ]
+    },
+    {
+      "id": "saccharin",
+      "name": "Saccharin",
+      "category": "sweetener_high_intensity",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "One of the oldest sweeteners, approved by FDA. Early rat studies raised cancer worries that later research found didn't apply to people.",
+      "aliases": [
+        "saccharin",
+        "sodium saccharin",
+        "calcium saccharin",
+        "sweet'n low",
+        "e954"
+      ],
+      "eNumber": "E954",
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-hi-sweeteners",
+        "who-nss-2023"
+      ]
+    },
+    {
+      "id": "neotame",
+      "name": "Neotame",
+      "category": "sweetener_high_intensity",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "An FDA-approved sweetener used in tiny amounts because it's thousands of times sweeter than sugar. Not much long-term research exists in people, but no safety problems have been found.",
+      "aliases": [
+        "neotame",
+        "e961"
+      ],
+      "eNumber": "E961",
+      "mattersFor": [],
+      "sources": [
+        "fda-hi-sweeteners",
+        "efsa-sweeteners-2026"
+      ]
+    },
+    {
+      "id": "advantame",
+      "name": "Advantame",
+      "category": "sweetener_high_intensity",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "An FDA-approved sweetener used in very small amounts. No safety problems have been found at approved levels.",
+      "aliases": [
+        "advantame",
+        "e969"
+      ],
+      "eNumber": "E969",
+      "mattersFor": [],
+      "sources": [
+        "fda-hi-sweeteners"
+      ]
+    },
+    {
+      "id": "steviol-glycosides",
+      "name": "Stevia (purified steviol glycosides)",
+      "category": "sweetener_high_intensity",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Purified sweet compounds from the stevia leaf, recognized as safe in the US. Whole-leaf and crude stevia extracts aren't approved for food.",
+      "aliases": [
+        "stevia",
+        "stevia extract",
+        "stevia leaf extract",
+        "purified stevia leaf extract",
+        "steviol glycosides",
+        "rebaudioside a",
+        "rebaudioside m",
+        "reb a",
+        "reb m",
+        "stevia rebaudiana",
+        "e960"
+      ],
+      "eNumber": "E960",
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-hi-sweeteners",
+        "who-nss-2023"
+      ]
+    },
+    {
+      "id": "monk-fruit",
+      "name": "Monk fruit (luo han guo)",
+      "category": "sweetener_high_intensity",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "A sweet extract from a small melon, recognized as safe in the US. Research in people is limited, but no safety problems have been found.",
+      "aliases": [
+        "monk fruit",
+        "monk fruit extract",
+        "luo han guo",
+        "luo han guo extract",
+        "siraitia grosvenorii",
+        "mogrosides",
+        "mogroside v"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-hi-sweeteners",
+        "who-nss-2023"
+      ]
+    },
+    {
+      "id": "thaumatin",
+      "name": "Thaumatin",
+      "category": "sweetener_high_intensity",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A sweet protein from a West African fruit, mostly used as a flavor enhancer. EFSA re-reviewed it in 2021 and considers it safe.",
+      "aliases": [
+        "thaumatin",
+        "talin",
+        "e957"
+      ],
+      "eNumber": "E957",
+      "mattersFor": [],
+      "sources": [
+        "efsa-sweeteners-2026",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "cyclamate",
+      "name": "Cyclamate",
+      "category": "sweetener_high_intensity",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "A sweetener that's been banned in US food since 1969 but is allowed in the EU and many other countries. Seeing it on a US label usually means an imported product.",
+      "aliases": [
+        "cyclamate",
+        "sodium cyclamate",
+        "calcium cyclamate",
+        "cyclamic acid",
+        "e952"
+      ],
+      "eNumber": "E952",
+      "mattersFor": [],
+      "sources": [
+        "fda-sweeteners",
+        "efsa-sweeteners-2026"
+      ],
+      "status": "Not permitted in US food; allowed in the EU."
+    },
+    {
+      "id": "erythritol",
+      "name": "Erythritol",
+      "category": "sweetener_polyol",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "A low-calorie sugar alcohol that EFSA re-reviewed in 2023 and still allows, with a limit based on its laxative effect. Studies from one research group linked high blood levels to clotting and heart events, but they don't prove it causes them.",
+      "aliases": [
+        "erythritol",
+        "e968"
+      ],
+      "eNumber": "E968",
+      "mattersFor": [
+        "heart_disease",
+        "ibs"
+      ],
+      "sources": [
+        "efsa-erythritol-2023",
+        "witkowski-2023",
+        "witkowski-2024"
+      ]
+    },
+    {
+      "id": "sorbitol",
+      "name": "Sorbitol",
+      "category": "sweetener_polyol",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A sugar alcohol used in sugar-free gum and candy. Eating a lot can cause gas, bloating or diarrhea, and it's a common trigger for people with IBS.",
+      "aliases": [
+        "sorbitol",
+        "sorbitol syrup",
+        "e420"
+      ],
+      "eNumber": "E420",
+      "mattersFor": [
+        "ibs",
+        "kids"
+      ],
+      "sources": [
+        "niddk-ibs-diet",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "xylitol",
+      "name": "Xylitol",
+      "category": "sweetener_polyol",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A sugar alcohol that doesn't feed the bacteria that cause cavities, which is why it's in sugar-free gum. Large amounts can upset the stomach, especially for people with IBS.",
+      "aliases": [
+        "xylitol",
+        "birch sugar",
+        "e967"
+      ],
+      "eNumber": "E967",
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "niddk-ibs-diet",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "maltitol",
+      "name": "Maltitol",
+      "category": "sweetener_polyol",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A sugar alcohol common in sugar-free chocolate and candy. It raises blood sugar more than most sugar alcohols and can cause stomach upset in larger amounts.",
+      "aliases": [
+        "maltitol",
+        "maltitol syrup",
+        "e965"
+      ],
+      "eNumber": "E965",
+      "mattersFor": [
+        "ibs",
+        "diabetes"
+      ],
+      "sources": [
+        "niddk-ibs-diet",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "mannitol",
+      "name": "Mannitol",
+      "category": "sweetener_polyol",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A sugar alcohol used in some candy and gum, and found naturally in mushrooms. In larger amounts it has a laxative effect and can trigger IBS symptoms.",
+      "aliases": [
+        "mannitol",
+        "e421"
+      ],
+      "eNumber": "E421",
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "niddk-ibs-diet",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "isomalt",
+      "name": "Isomalt",
+      "category": "sweetener_polyol",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A sugar alcohol made from beet sugar, used in hard candy. Large amounts can cause gas and loose stools.",
+      "aliases": [
+        "isomalt",
+        "e953"
+      ],
+      "eNumber": "E953",
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "niddk-ibs-diet",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "lactitol",
+      "name": "Lactitol",
+      "category": "sweetener_polyol",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A sugar alcohol made from milk sugar, used in some sugar-free sweets. Large amounts can cause stomach upset.",
+      "aliases": [
+        "lactitol",
+        "e966"
+      ],
+      "eNumber": "E966",
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "niddk-ibs-diet",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "hsh",
+      "name": "Hydrogenated starch hydrolysate",
+      "category": "sweetener_polyol",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A blend of sugar alcohols made from starch, used in sugar-free candy. Like other sugar alcohols, a lot at once can cause stomach upset.",
+      "aliases": [
+        "hydrogenated starch hydrolysate",
+        "hydrogenated starch hydrolysates",
+        "hsh",
+        "polyglycitol syrup",
+        "hydrogenated glucose syrup"
+      ],
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "niddk-ibs-diet",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "allulose",
+      "name": "Allulose",
+      "category": "sweetener_polyol",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A rare sugar with very few calories that barely raises blood sugar. FDA lets makers leave it out of the sugar and added sugar counts on the label.",
+      "aliases": [
+        "allulose",
+        "d-allulose",
+        "psicose",
+        "d-psicose"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-allulose"
+      ]
+    },
+    {
+      "id": "tagatose",
+      "name": "Tagatose",
+      "category": "sweetener_polyol",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "A rare sugar with fewer calories than table sugar and a small effect on blood sugar. Large amounts can cause stomach upset.",
+      "aliases": [
+        "tagatose",
+        "d-tagatose"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar (cane or beet)",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Plain table sugar counts as added sugar, and most people eat more than recommended. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "sugar",
+        "cane sugar",
+        "pure cane sugar",
+        "organic cane sugar",
+        "beet sugar",
+        "granulated sugar",
+        "white sugar",
+        "sucrose",
+        "evaporated cane juice",
+        "organic evaporated cane juice",
+        "cane juice",
+        "dried cane syrup",
+        "cane syrup",
+        "powdered sugar",
+        "confectioner's sugar",
+        "confectioners sugar",
+        "icing sugar",
+        "invert cane sugar"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "brown-sugar",
+      "name": "Brown sugar",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Brown sugar is table sugar with a little molasses, and it counts as added sugar just the same. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "brown sugar",
+        "light brown sugar",
+        "dark brown sugar"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "raw-sugar",
+      "name": "Raw sugar (turbinado, demerara)",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Less-refined sugars have the same calories and blood sugar effect as white sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "raw sugar",
+        "raw cane sugar",
+        "turbinado",
+        "turbinado sugar",
+        "demerara",
+        "demerara sugar"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "unrefined-cane-sugar",
+      "name": "Panela, muscovado, jaggery",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Unrefined cane sugars keep some molasses but are still added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "panela",
+        "muscovado",
+        "muscovado sugar",
+        "jaggery",
+        "piloncillo",
+        "rapadura",
+        "sucanat"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "coconut-sugar",
+      "name": "Coconut sugar",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Made from coconut palm sap; it's still added sugar, despite health claims. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "coconut sugar",
+        "coconut palm sugar",
+        "coconut nectar"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "date-sugar",
+      "name": "Date sugar and date syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Ground or cooked-down dates count as added sugar when used to sweeten. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "date sugar",
+        "date syrup",
+        "date paste"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Honey counts as added sugar, the same as table sugar. Never give it to babies under 12 months, because it can cause infant botulism.",
+      "aliases": [
+        "honey",
+        "raw honey",
+        "clover honey",
+        "honey powder",
+        "dried honey"
+      ],
+      "mattersFor": [
+        "kids",
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022",
+        "cdc-avoid-foods"
+      ]
+    },
+    {
+      "id": "maple-syrup",
+      "name": "Maple syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Maple syrup counts as added sugar, even though it's natural. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "maple syrup",
+        "pure maple syrup",
+        "maple sugar"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "molasses",
+      "name": "Molasses",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Molasses is a byproduct of sugar refining and counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "molasses",
+        "blackstrap molasses",
+        "cane molasses"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "agave",
+      "name": "Agave syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Agave syrup is very high in fructose and counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "agave",
+        "agave nectar",
+        "agave syrup",
+        "blue agave syrup"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "corn-syrup",
+      "name": "Corn syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Corn syrup is mostly glucose and counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "corn syrup",
+        "light corn syrup",
+        "dark corn syrup",
+        "glucose-fructose syrup"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "hfcs",
+      "name": "High-fructose corn syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "High-fructose corn syrup is roughly half fructose and half glucose, much like table sugar, and counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "high fructose corn syrup",
+        "high-fructose corn syrup",
+        "hfcs",
+        "isoglucose",
+        "fructose-glucose syrup",
+        "hfcs 55",
+        "hfcs 42"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "corn-syrup-solids",
+      "name": "Corn syrup solids",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Dried corn syrup, common in creamers and baby formula, counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "corn syrup solids",
+        "dried corn syrup",
+        "dried glucose syrup",
+        "glucose syrup solids"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "dextrose",
+      "name": "Dextrose",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Dextrose is pure glucose, usually from corn, and counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "dextrose",
+        "dextrose monohydrate",
+        "corn sugar",
+        "glucose"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "glucose-syrup",
+      "name": "Glucose syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Glucose syrup is made from starch and counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "glucose syrup",
+        "wheat glucose syrup",
+        "starch syrup"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "fructose",
+      "name": "Fructose",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Added fructose counts as added sugar; whole fruit is a different story because of its fiber. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "fructose",
+        "crystalline fructose",
+        "fruit sugar",
+        "levulose"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "maltose",
+      "name": "Maltose",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Maltose (malt sugar) counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "maltose",
+        "malt sugar"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "barley-malt-syrup",
+      "name": "Barley malt syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "A sweetener made from sprouted barley that counts as added sugar. It contains gluten, so people with celiac disease should avoid it.",
+      "aliases": [
+        "barley malt syrup",
+        "barley malt extract",
+        "malt syrup",
+        "malted barley syrup"
+      ],
+      "mattersFor": [
+        "celiac",
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022",
+        "niddk-celiac"
+      ]
+    },
+    {
+      "id": "brown-rice-syrup",
+      "name": "Brown rice syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Brown rice syrup is mostly glucose and counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "brown rice syrup",
+        "rice syrup",
+        "organic brown rice syrup",
+        "rice malt syrup"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "invert-sugar",
+      "name": "Invert sugar",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Invert sugar is table sugar split into glucose and fructose; it counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "invert sugar",
+        "invert syrup",
+        "invert sugar syrup",
+        "inverted sugar syrup"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "golden-syrup",
+      "name": "Golden syrup and treacle",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Golden syrup and treacle are refined sugar syrups and count as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "golden syrup",
+        "treacle",
+        "refiners syrup",
+        "refiner's syrup"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "sorghum-syrup",
+      "name": "Sorghum syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Sorghum syrup counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "sorghum syrup",
+        "sweet sorghum syrup"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "tapioca-syrup",
+      "name": "Tapioca syrup",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Tapioca syrup is made from cassava starch and counts as added sugar. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "tapioca syrup",
+        "tapioca syrup solids",
+        "cassava syrup"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "fruit-juice-concentrate",
+      "name": "Fruit juice concentrate (as a sweetener)",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "When juice concentrate is added to sweeten food, it counts as added sugar on the label. WHO advises keeping free sugars under 10% of daily calories.",
+      "aliases": [
+        "fruit juice concentrate",
+        "apple juice concentrate",
+        "grape juice concentrate",
+        "white grape juice concentrate",
+        "pear juice concentrate",
+        "fruit juice concentrates"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "maltodextrin",
+      "name": "Maltodextrin",
+      "category": "sugar_added",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A starch-based powder used to add bulk and texture; it isn't counted as sugar on the label but raises blood sugar quickly. It's fine in small amounts for most people.",
+      "aliases": [
+        "maltodextrin",
+        "corn maltodextrin",
+        "tapioca maltodextrin",
+        "resistant maltodextrin"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "lactose",
+      "name": "Lactose (milk sugar)",
+      "category": "sugar_added",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "The natural sugar in milk, sometimes added as a filler. People with lactose intolerance may get bloating or diarrhea from it.",
+      "aliases": [
+        "lactose",
+        "milk sugar",
+        "lactose monohydrate"
+      ],
+      "mattersFor": [
+        "lactose_intolerance"
+      ],
+      "sources": [
+        "niddk-lactose"
+      ]
+    },
+    {
+      "id": "trehalose",
+      "name": "Trehalose",
+      "category": "sugar_added",
+      "flag": "limit",
+      "evidence": "limited",
+      "why": "A sugar made from starch, used to keep foods moist; it counts as added sugar.",
+      "aliases": [
+        "trehalose"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-label",
+        "who-sugars-2015",
+        "efsa-sugars-2022"
+      ]
+    },
+    {
+      "id": "pho",
+      "name": "Partially hydrogenated oil",
+      "category": "fat_oil",
+      "flag": "avoid",
+      "evidence": "strong",
+      "why": "The main source of artificial trans fat, which raises LDL cholesterol and heart disease risk more than any other fat. FDA no longer allows it in US food, so seeing it usually means an old or imported product.",
+      "aliases": [
+        "partially hydrogenated oil",
+        "partially hydrogenated vegetable oil",
+        "partially hydrogenated soybean oil",
+        "partially hydrogenated cottonseed oil",
+        "partially hydrogenated palm oil",
+        "partially hydrogenated"
+      ],
+      "mattersFor": [
+        "heart_disease"
+      ],
+      "sources": [
+        "fda-pho",
+        "who-trans-fat"
+      ],
+      "status": "FDA no longer allows PHOs in US food; removal was completed in 2023."
+    },
+    {
+      "id": "fully-hydrogenated-oil",
+      "name": "Fully hydrogenated oil",
+      "category": "fat_oil",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Fully hydrogenated oil has almost no trans fat; it behaves like a saturated fat. Fine in small amounts.",
+      "aliases": [
+        "fully hydrogenated oil",
+        "fully hydrogenated soybean oil",
+        "fully hydrogenated cottonseed oil",
+        "fully hydrogenated palm oil",
+        "fully hydrogenated rapeseed oil",
+        "fully hydrogenated vegetable oil"
+      ],
+      "mattersFor": [
+        "heart_disease"
+      ],
+      "sources": [
+        "fda-pho",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "interesterified-fat",
+      "name": "Interesterified fat",
+      "category": "fat_oil",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "A fat reshaped to be solid without making trans fat, used as a replacement for partially hydrogenated oil. Research on its long-term health effects is still limited.",
+      "aliases": [
+        "interesterified soybean oil",
+        "interesterified vegetable oil",
+        "interesterified oil",
+        "interesterified fat"
+      ],
+      "mattersFor": [
+        "heart_disease"
+      ],
+      "sources": [
+        "fda-pho",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "bvo",
+      "name": "Brominated vegetable oil (BVO)",
+      "category": "fat_oil",
+      "flag": "avoid",
+      "evidence": "moderate",
+      "why": "Once used to keep citrus flavor mixed into sodas. FDA revoked its approval in 2024 after animal studies raised concerns about effects on the thyroid.",
+      "aliases": [
+        "brominated vegetable oil",
+        "bvo",
+        "brominated soybean oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-bvo"
+      ],
+      "status": "FDA revoked its authorization in 2024."
+    },
+    {
+      "id": "palm-oil",
+      "name": "Palm oil",
+      "category": "fat_oil",
+      "flag": "limit",
+      "evidence": "moderate",
+      "why": "Palm oil is about half saturated fat, which raises LDL cholesterol when eaten in large amounts. Fine now and then.",
+      "aliases": [
+        "palm oil",
+        "palm fruit oil",
+        "red palm oil",
+        "palm olein",
+        "palm stearin",
+        "fractionated palm oil",
+        "sustainable palm oil"
+      ],
+      "mattersFor": [
+        "heart_disease"
+      ],
+      "sources": [
+        "aha-dietary-fats",
+        "who-healthy-diet",
+        "fda-label"
+      ]
+    },
+    {
+      "id": "palm-kernel-oil",
+      "name": "Palm kernel oil",
+      "category": "fat_oil",
+      "flag": "limit",
+      "evidence": "moderate",
+      "why": "Palm kernel oil is mostly saturated fat, which raises LDL cholesterol when eaten in large amounts.",
+      "aliases": [
+        "palm kernel oil",
+        "fractionated palm kernel oil",
+        "hydrogenated palm kernel oil"
+      ],
+      "mattersFor": [
+        "heart_disease"
+      ],
+      "sources": [
+        "aha-dietary-fats",
+        "who-healthy-diet",
+        "fda-label"
+      ]
+    },
+    {
+      "id": "coconut-oil",
+      "name": "Coconut oil",
+      "category": "fat_oil",
+      "flag": "limit",
+      "evidence": "moderate",
+      "why": "Coconut oil is mostly saturated fat and raises LDL cholesterol, so the American Heart Association advises against using it often.",
+      "aliases": [
+        "coconut oil",
+        "virgin coconut oil",
+        "refined coconut oil",
+        "fractionated coconut oil",
+        "hydrogenated coconut oil"
+      ],
+      "mattersFor": [
+        "heart_disease"
+      ],
+      "sources": [
+        "aha-dietary-fats",
+        "who-healthy-diet",
+        "fda-label"
+      ]
+    },
+    {
+      "id": "lard",
+      "name": "Lard and beef tallow",
+      "category": "fat_oil",
+      "flag": "limit",
+      "evidence": "moderate",
+      "why": "Animal fats high in saturated fat, which raises LDL cholesterol when eaten in large amounts. Not vegetarian.",
+      "aliases": [
+        "lard",
+        "pork fat",
+        "beef tallow",
+        "tallow",
+        "beef fat",
+        "suet"
+      ],
+      "mattersFor": [
+        "heart_disease",
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "aha-dietary-fats",
+        "who-healthy-diet",
+        "fda-label"
+      ]
+    },
+    {
+      "id": "shortening",
+      "name": "Vegetable shortening",
+      "category": "fat_oil",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A solid fat usually made from palm oil or fully hydrogenated oil, so it's high in saturated fat. Fine in small amounts.",
+      "aliases": [
+        "shortening",
+        "vegetable shortening",
+        "shortening flakes",
+        "all purpose shortening"
+      ],
+      "mattersFor": [
+        "heart_disease"
+      ],
+      "sources": [
+        "aha-dietary-fats",
+        "who-healthy-diet",
+        "fda-label"
+      ]
+    },
+    {
+      "id": "soybean-oil",
+      "name": "Soybean oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "soybean oil",
+        "soy oil",
+        "soya oil",
+        "high oleic soybean oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "canola-oil",
+      "name": "Canola oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "canola oil",
+        "rapeseed oil",
+        "expeller pressed canola oil",
+        "high oleic canola oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "sunflower-oil",
+      "name": "Sunflower oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "sunflower oil",
+        "high oleic sunflower oil",
+        "sunflower seed oil",
+        "expeller pressed sunflower oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "safflower-oil",
+      "name": "Safflower oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "safflower oil",
+        "high oleic safflower oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "corn-oil",
+      "name": "Corn oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "corn oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "cottonseed-oil",
+      "name": "Cottonseed oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "cottonseed oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "vegetable-oil",
+      "name": "Vegetable oil (blend)",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "vegetable oil",
+        "vegetable oils",
+        "vegetable oil blend",
+        "contains one or more of the following oils"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "rice-bran-oil",
+      "name": "Rice bran oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "rice bran oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "grapeseed-oil",
+      "name": "Grapeseed oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly unsaturated fat, and swapping it in for saturated fat is linked to lower heart disease risk. Claims that seed oils cause inflammation aren't supported by current research.",
+      "aliases": [
+        "grapeseed oil",
+        "grape seed oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "olive-oil",
+      "name": "Olive oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Mostly monounsaturated fat; diets that use it in place of saturated fat are linked to better heart health. Considered a healthy choice.",
+      "aliases": [
+        "olive oil",
+        "extra virgin olive oil",
+        "virgin olive oil",
+        "pomace olive oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "avocado-oil",
+      "name": "Avocado oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Mostly monounsaturated fat, similar to olive oil. Considered a healthy choice.",
+      "aliases": [
+        "avocado oil",
+        "refined avocado oil"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "peanut-oil",
+      "name": "Peanut oil",
+      "category": "fat_oil",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Highly refined peanut oil is exempt from US allergen labeling because refining removes most of the protein. Cold-pressed or gourmet peanut oil can still cause reactions, so people with peanut allergy should ask.",
+      "aliases": [
+        "peanut oil",
+        "refined peanut oil",
+        "cold pressed peanut oil"
+      ],
+      "mattersFor": [
+        "allergy_peanut"
+      ],
+      "sources": [
+        "fda-allergens",
+        "aha-seed-oils",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "sesame-oil",
+      "name": "Sesame oil",
+      "category": "fat_oil",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A flavorful oil that is often unrefined, so it can contain sesame protein. People with sesame allergy should avoid it unless the maker says otherwise.",
+      "aliases": [
+        "sesame oil",
+        "toasted sesame oil"
+      ],
+      "mattersFor": [
+        "allergy_sesame"
+      ],
+      "sources": [
+        "fda-sesame"
+      ]
+    },
+    {
+      "id": "cocoa-butter",
+      "name": "Cocoa butter",
+      "category": "fat_oil",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "The fat from cocoa beans that gives chocolate its melt, and it's mostly saturated fat. Despite the name, it isn't dairy.",
+      "aliases": [
+        "cocoa butter",
+        "cacao butter"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-dietary-fats",
+        "who-healthy-diet",
+        "fda-label"
+      ]
+    },
+    {
+      "id": "mct-oil",
+      "name": "MCT oil",
+      "category": "fat_oil",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "Medium-chain fats, usually from coconut or palm kernel. Fine in food amounts, though large doses can cause stomach upset.",
+      "aliases": [
+        "mct oil",
+        "medium chain triglycerides",
+        "medium-chain triglycerides",
+        "caprylic/capric triglyceride"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "category": "sodium_source",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "The biggest source of sodium, and too much raises blood pressure. WHO advises under 5 g of salt (2 g sodium) a day; sea salt and pink salt have about the same sodium as table salt.",
+      "aliases": [
+        "salt",
+        "sea salt",
+        "kosher salt",
+        "iodized salt",
+        "table salt",
+        "sodium chloride",
+        "himalayan salt",
+        "pink salt",
+        "himalayan pink salt",
+        "rock salt",
+        "flake salt"
+      ],
+      "mattersFor": [
+        "high_blood_pressure",
+        "kidney_disease",
+        "heart_disease"
+      ],
+      "sources": [
+        "who-sodium",
+        "fda-label"
+      ]
+    },
+    {
+      "id": "msg",
+      "name": "Monosodium glutamate (MSG)",
+      "category": "sodium_source",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "FDA lists it as generally safe, and controlled studies haven't confirmed the reactions people blame on it, though a few people report mild short-term symptoms after large doses. It has about a third of the sodium of table salt.",
+      "aliases": [
+        "monosodium glutamate",
+        "msg",
+        "glutamate",
+        "sodium glutamate",
+        "e621"
+      ],
+      "eNumber": "E621",
+      "mattersFor": [],
+      "sources": [
+        "fda-msg",
+        "efsa-glutamate-2017"
+      ]
+    },
+    {
+      "id": "sodium-nitrite",
+      "name": "Sodium nitrite",
+      "category": "sodium_source",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Cures meat and prevents botulism. Processed meat is classified by WHO's cancer agency as a cause of colorectal cancer, and nitrites forming nitrosamines are part of the reason.",
+      "aliases": [
+        "sodium nitrite",
+        "potassium nitrite",
+        "e250",
+        "e249"
+      ],
+      "eNumber": "E250",
+      "mattersFor": [],
+      "sources": [
+        "iarc-meat",
+        "efsa-nitrites-2017"
+      ]
+    },
+    {
+      "id": "sodium-nitrate",
+      "name": "Sodium and potassium nitrate",
+      "category": "sodium_source",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Used to cure meats; it turns into nitrite. Processed meat is classified by WHO's cancer agency as a cause of colorectal cancer, so it's best eaten in small amounts.",
+      "aliases": [
+        "sodium nitrate",
+        "potassium nitrate",
+        "saltpeter",
+        "e251",
+        "e252"
+      ],
+      "eNumber": "E251",
+      "mattersFor": [],
+      "sources": [
+        "iarc-meat",
+        "efsa-nitrites-2017"
+      ]
+    },
+    {
+      "id": "celery-powder",
+      "name": "Celery powder (natural nitrite)",
+      "category": "sodium_source",
+      "flag": "limit",
+      "evidence": "moderate",
+      "why": "Used in meats labeled uncured or no nitrates added, because it's a natural source of nitrite. It works the same way as sodium nitrite, so those meats aren't really nitrite-free.",
+      "aliases": [
+        "celery powder",
+        "celery juice powder",
+        "cultured celery powder",
+        "cultured celery juice",
+        "celery juice",
+        "celery extract",
+        "celery salt"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "iarc-meat",
+        "efsa-nitrites-2017"
+      ]
+    },
+    {
+      "id": "potassium-chloride",
+      "name": "Potassium chloride",
+      "category": "sodium_source",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A salt substitute that cuts sodium, which is good for most people. People with kidney disease or on some blood pressure drugs should check with a doctor, since extra potassium can build up.",
+      "aliases": [
+        "potassium chloride",
+        "e508",
+        "lite salt"
+      ],
+      "eNumber": "E508",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "nih-potassium",
+        "niddk-ckd-diet",
+        "who-sodium"
+      ]
+    },
+    {
+      "id": "yeast-extract",
+      "name": "Yeast extract",
+      "category": "sodium_source",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Adds a savory flavor because it naturally contains glutamate, like MSG. It does add some sodium.",
+      "aliases": [
+        "yeast extract",
+        "autolyzed yeast extract",
+        "autolyzed yeast",
+        "torula yeast",
+        "nutritional yeast",
+        "yeast extract powder"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-msg"
+      ]
+    },
+    {
+      "id": "hvp",
+      "name": "Hydrolyzed vegetable protein",
+      "category": "sodium_source",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A savory flavoring made by breaking down plant protein, which naturally contains glutamate. It's often made from soy or wheat, so check the label if you have those allergies.",
+      "aliases": [
+        "hydrolyzed vegetable protein",
+        "hydrolyzed plant protein",
+        "hydrolyzed soy protein",
+        "hydrolyzed corn protein",
+        "hydrolyzed wheat protein",
+        "hvp"
+      ],
+      "mattersFor": [
+        "allergy_soy",
+        "allergy_wheat",
+        "celiac"
+      ],
+      "sources": [
+        "fda-msg",
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "soy-sauce",
+      "name": "Soy sauce",
+      "category": "sodium_source",
+      "flag": "limit",
+      "evidence": "strong",
+      "why": "Very high in sodium; a single tablespoon can hold over a third of a day's limit. Regular soy sauce also contains wheat and soy, so it matters for celiac disease and allergies.",
+      "aliases": [
+        "soy sauce",
+        "shoyu",
+        "tamari",
+        "soy sauce powder",
+        "naturally brewed soy sauce"
+      ],
+      "mattersFor": [
+        "high_blood_pressure",
+        "allergy_soy",
+        "allergy_wheat",
+        "celiac"
+      ],
+      "sources": [
+        "who-sodium",
+        "fda-allergens",
+        "niddk-celiac"
+      ]
+    },
+    {
+      "id": "sodium-bicarbonate",
+      "name": "Baking soda (sodium bicarbonate)",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A leavening agent that makes baked goods rise. Fine for nearly everyone, though it does add some sodium.",
+      "aliases": [
+        "sodium bicarbonate",
+        "baking soda",
+        "bicarbonate of soda",
+        "e500"
+      ],
+      "eNumber": "E500",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sodium-benzoate",
+      "name": "Sodium benzoate",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A common preservative in sodas, pickles and dressings, safe at the low levels allowed. With vitamin C in drinks it can form tiny amounts of benzene, which FDA has tested and found mostly below drinking-water limits.",
+      "aliases": [
+        "sodium benzoate",
+        "benzoate of soda",
+        "e211"
+      ],
+      "eNumber": "E211",
+      "mattersFor": [
+        "kids"
+      ],
+      "sources": [
+        "fda-benzene",
+        "efsa-southampton"
+      ]
+    },
+    {
+      "id": "benzoic-acid",
+      "name": "Benzoic acid and other benzoates",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Preservatives closely related to sodium benzoate and safe at the levels allowed. Paired with vitamin C in drinks, they can form tiny amounts of benzene.",
+      "aliases": [
+        "benzoic acid",
+        "potassium benzoate",
+        "calcium benzoate",
+        "e210",
+        "e212",
+        "e213"
+      ],
+      "eNumber": "E210",
+      "mattersFor": [],
+      "sources": [
+        "fda-benzene"
+      ]
+    },
+    {
+      "id": "potassium-sorbate",
+      "name": "Potassium sorbate",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "One of the most widely used mold inhibitors, in cheese, baked goods and drinks. Considered safe at the levels used.",
+      "aliases": [
+        "potassium sorbate",
+        "e202"
+      ],
+      "eNumber": "E202",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sorbic-acid",
+      "name": "Sorbic acid",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A mold inhibitor first found in rowan berries. Considered safe at the levels used.",
+      "aliases": [
+        "sorbic acid",
+        "calcium sorbate",
+        "e200",
+        "e203"
+      ],
+      "eNumber": "E200",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "calcium-propionate",
+      "name": "Calcium propionate",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Keeps bread from molding. It's a salt of propionic acid, which the body makes on its own and also occurs naturally in cheese.",
+      "aliases": [
+        "calcium propionate",
+        "sodium propionate",
+        "propionic acid",
+        "e282",
+        "e281",
+        "e280"
+      ],
+      "eNumber": "E282",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "bha",
+      "name": "BHA (butylated hydroxyanisole)",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "An antioxidant that stops fats from going rancid. FDA is reassessing it because high doses caused tumors in animals, but it hasn't found it unsafe at the levels used.",
+      "aliases": [
+        "bha",
+        "butylated hydroxyanisole",
+        "e320"
+      ],
+      "eNumber": "E320",
+      "mattersFor": [],
+      "sources": [
+        "fda-bha",
+        "fda-chem-review"
+      ],
+      "status": "Under FDA reassessment."
+    },
+    {
+      "id": "bht",
+      "name": "BHT (butylated hydroxytoluene)",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "An antioxidant used in cereals and snacks to keep fats fresh. FDA is reassessing it, but hasn't found it unsafe at the levels used.",
+      "aliases": [
+        "bht",
+        "butylated hydroxytoluene",
+        "e321"
+      ],
+      "eNumber": "E321",
+      "mattersFor": [],
+      "sources": [
+        "fda-bht-ada",
+        "fda-chem-review"
+      ],
+      "status": "Under FDA reassessment."
+    },
+    {
+      "id": "tbhq",
+      "name": "TBHQ (tert-butylhydroquinone)",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "An antioxidant that keeps frying oils and snacks from going rancid, allowed only in very small amounts. Research on its effects in people is limited.",
+      "aliases": [
+        "tbhq",
+        "tertiary butylhydroquinone",
+        "tert-butylhydroquinone",
+        "t-butylhydroquinone",
+        "e319"
+      ],
+      "eNumber": "E319",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "propyl-gallate",
+      "name": "Propyl gallate",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "An antioxidant used with BHA and BHT to keep fats fresh, allowed in small amounts. Studies in people are limited.",
+      "aliases": [
+        "propyl gallate",
+        "e310"
+      ],
+      "eNumber": "E310",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "propylparaben",
+      "name": "Propylparaben",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "A preservative used in some baked goods. FDA has it on its list of food ingredients under review after animal studies suggested hormone-like effects.",
+      "aliases": [
+        "propylparaben",
+        "propyl paraben",
+        "e216"
+      ],
+      "eNumber": "E216",
+      "mattersFor": [],
+      "sources": [
+        "fda-chem-review"
+      ],
+      "status": "Under FDA review."
+    },
+    {
+      "id": "edta",
+      "name": "Calcium disodium EDTA",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Binds metals to keep color and flavor stable in dressings, sauces and canned foods. Used in tiny amounts and considered safe.",
+      "aliases": [
+        "calcium disodium edta",
+        "disodium edta",
+        "edta",
+        "e385"
+      ],
+      "eNumber": "E385",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sulfites",
+      "name": "Sulfites (sodium sulfite, bisulfite)",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Keep dried fruit, wine and some potatoes from browning. They can trigger asthma-like reactions in sensitive people, and EFSA said heavy eaters may get too much.",
+      "aliases": [
+        "sulfites",
+        "sulphites",
+        "sodium sulfite",
+        "sodium bisulfite",
+        "potassium bisulfite",
+        "calcium sulfite",
+        "sulfiting agents",
+        "e221",
+        "e222",
+        "e225",
+        "e226",
+        "e228"
+      ],
+      "eNumber": "E221",
+      "mattersFor": [
+        "sulfite_sensitive",
+        "asthma"
+      ],
+      "sources": [
+        "efsa-sulfites-2022"
+      ]
+    },
+    {
+      "id": "metabisulfites",
+      "name": "Sodium and potassium metabisulfite",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Sulfite preservatives used in wine, dried fruit and shrimp. They can trigger asthma-like reactions in people who are sensitive to sulfites.",
+      "aliases": [
+        "sodium metabisulfite",
+        "potassium metabisulfite",
+        "metabisulfite",
+        "e223",
+        "e224"
+      ],
+      "eNumber": "E223",
+      "mattersFor": [
+        "sulfite_sensitive",
+        "asthma"
+      ],
+      "sources": [
+        "efsa-sulfites-2022"
+      ]
+    },
+    {
+      "id": "sulfur-dioxide",
+      "name": "Sulfur dioxide",
+      "category": "preservative",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A sulfite used to keep dried fruit bright and wine fresh. It can trigger asthma-like reactions in sulfite-sensitive people.",
+      "aliases": [
+        "sulfur dioxide",
+        "sulphur dioxide",
+        "e220"
+      ],
+      "eNumber": "E220",
+      "mattersFor": [
+        "sulfite_sensitive",
+        "asthma"
+      ],
+      "sources": [
+        "efsa-sulfites-2022"
+      ]
+    },
+    {
+      "id": "natamycin",
+      "name": "Natamycin",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A natural mold inhibitor made by bacteria, used on cheese surfaces. Considered safe at the levels used.",
+      "aliases": [
+        "natamycin",
+        "pimaricin",
+        "e235"
+      ],
+      "eNumber": "E235",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "nisin",
+      "name": "Nisin",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A natural preservative made by bacteria during fermentation, used in cheese and canned foods. Considered safe.",
+      "aliases": [
+        "nisin",
+        "nisin preparation",
+        "e234"
+      ],
+      "eNumber": "E234",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sodium-erythorbate",
+      "name": "Sodium erythorbate",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A form of vitamin C used in cured meats to speed curing and limit nitrosamines. Considered safe.",
+      "aliases": [
+        "sodium erythorbate",
+        "erythorbic acid",
+        "e316",
+        "e315"
+      ],
+      "eNumber": "E316",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "ascorbic-acid",
+      "name": "Ascorbic acid (vitamin C)",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Vitamin C, added to keep color and flavor fresh or as a nutrient. Considered safe.",
+      "aliases": [
+        "ascorbic acid",
+        "vitamin c",
+        "sodium ascorbate",
+        "calcium ascorbate",
+        "ascorbyl palmitate",
+        "e300",
+        "e301",
+        "e304"
+      ],
+      "eNumber": "E300",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types",
+        "fda-daily-value"
+      ]
+    },
+    {
+      "id": "tocopherols",
+      "name": "Tocopherols (vitamin E)",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Forms of vitamin E, often from soybean oil, used to keep fats fresh. Considered safe.",
+      "aliases": [
+        "mixed tocopherols",
+        "tocopherols",
+        "natural mixed tocopherols",
+        "vitamin e",
+        "e306",
+        "e307"
+      ],
+      "eNumber": "E306",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types",
+        "fda-daily-value"
+      ]
+    },
+    {
+      "id": "rosemary-extract",
+      "name": "Rosemary extract",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An antioxidant from rosemary leaves that keeps fats from going rancid. Considered safe.",
+      "aliases": [
+        "rosemary extract",
+        "extract of rosemary",
+        "rosemary oleoresin",
+        "e392"
+      ],
+      "eNumber": "E392",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "cultured-dextrose",
+      "name": "Cultured dextrose",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Sugar fermented by bacteria to make natural preservatives, used in clean-label breads and dips. Considered safe.",
+      "aliases": [
+        "cultured dextrose",
+        "cultured sugar",
+        "cultured corn sugar",
+        "fermented dextrose"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sodium-diacetate",
+      "name": "Sodium diacetate",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A mix of sodium acetate and vinegar acid that stops mold and bacteria in meats and breads. Considered safe.",
+      "aliases": [
+        "sodium diacetate",
+        "sodium acetate",
+        "e262"
+      ],
+      "eNumber": "E262",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "lactates",
+      "name": "Sodium and potassium lactate",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Salts of lactic acid that keep deli meats safe from bacteria. Sodium lactate adds a little sodium; potassium lactate matters for people limiting potassium.",
+      "aliases": [
+        "sodium lactate",
+        "potassium lactate",
+        "calcium lactate",
+        "e325",
+        "e326",
+        "e327"
+      ],
+      "eNumber": "E325",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "fda-ingredient-types",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "vinegar",
+      "name": "Vinegar (acetic acid)",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Adds sourness and helps preserve food. Considered safe; malt vinegar is made from barley.",
+      "aliases": [
+        "vinegar",
+        "distilled vinegar",
+        "white vinegar",
+        "apple cider vinegar",
+        "cider vinegar",
+        "acetic acid",
+        "rice vinegar",
+        "e260"
+      ],
+      "eNumber": "E260",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "lactic-acid",
+      "name": "Lactic acid",
+      "category": "preservative",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "An acid made by fermentation, the same one in yogurt and sauerkraut. Usually not from milk, despite the name.",
+      "aliases": [
+        "lactic acid",
+        "e270"
+      ],
+      "eNumber": "E270",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "soy-lecithin",
+      "name": "Soy lecithin",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "An emulsifier from soybeans that helps fat and water mix. It's highly refined and rarely causes reactions, but it's still labeled as a soy allergen.",
+      "aliases": [
+        "soy lecithin",
+        "soya lecithin",
+        "soybean lecithin"
+      ],
+      "eNumber": "E322",
+      "mattersFor": [
+        "allergy_soy"
+      ],
+      "sources": [
+        "fda-allergens",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "lecithin",
+      "name": "Lecithin (sunflower or unspecified)",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "An emulsifier that helps fat and water mix, found naturally in egg yolks and seeds. Considered safe.",
+      "aliases": [
+        "lecithin",
+        "sunflower lecithin",
+        "canola lecithin",
+        "e322"
+      ],
+      "eNumber": "E322",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "mono-diglycerides",
+      "name": "Mono- and diglycerides",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Emulsifiers that keep bread soft and stop ice cream from separating. Considered safe; they can come from plant or animal fat, so they may not be vegan.",
+      "aliases": [
+        "mono and diglycerides",
+        "mono- and diglycerides",
+        "monoglycerides",
+        "diglycerides",
+        "mono & diglycerides",
+        "distilled monoglycerides",
+        "e471"
+      ],
+      "eNumber": "E471",
+      "mattersFor": [
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "datem",
+      "name": "DATEM",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A dough conditioner that strengthens bread. Considered safe at the levels used.",
+      "aliases": [
+        "datem",
+        "diacetyl tartaric acid esters of mono and diglycerides",
+        "diacetyl tartaric acid ester of mono- and diglycerides",
+        "e472e"
+      ],
+      "eNumber": "E472e",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "polysorbate-80",
+      "name": "Polysorbate 80",
+      "category": "emulsifier_thickener",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "An emulsifier used in ice cream and dressings. Studies in mice linked it to gut inflammation, but evidence in people is still limited.",
+      "aliases": [
+        "polysorbate 80",
+        "polysorbate80",
+        "polyoxyethylene sorbitan monooleate",
+        "e433"
+      ],
+      "eNumber": "E433",
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "chassaing-2015",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "polysorbate-60",
+      "name": "Polysorbate 60",
+      "category": "emulsifier_thickener",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "An emulsifier used in baked goods and whipped toppings. It's related to polysorbate 80, which raised gut concerns in mouse studies; human evidence is limited.",
+      "aliases": [
+        "polysorbate 60",
+        "polysorbate60",
+        "e435"
+      ],
+      "eNumber": "E435",
+      "mattersFor": [],
+      "sources": [
+        "chassaing-2015",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "cmc",
+      "name": "Carboxymethylcellulose (cellulose gum)",
+      "category": "emulsifier_thickener",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "A thickener made from plant fiber. A small 2022 feeding study in healthy people found it changed gut bacteria, so researchers are looking at it more closely.",
+      "aliases": [
+        "carboxymethylcellulose",
+        "sodium carboxymethylcellulose",
+        "carboxymethyl cellulose",
+        "cellulose gum",
+        "cmc",
+        "e466"
+      ],
+      "eNumber": "E466",
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "chassaing-2022",
+        "chassaing-2015"
+      ]
+    },
+    {
+      "id": "ssl",
+      "name": "Sodium stearoyl lactylate",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A dough strengthener and emulsifier used in bread. Considered safe at the levels used.",
+      "aliases": [
+        "sodium stearoyl lactylate",
+        "calcium stearoyl lactylate",
+        "ssl",
+        "e481",
+        "e482"
+      ],
+      "eNumber": "E481",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "carrageenan",
+      "name": "Carrageenan",
+      "category": "emulsifier_thickener",
+      "flag": "watch",
+      "evidence": "disputed",
+      "why": "A seaweed thickener in dairy and plant milks. EFSA kept it approved in 2018 but asked for more data, and some lab studies raised gut inflammation concerns that aren't confirmed in people.",
+      "aliases": [
+        "carrageenan",
+        "processed eucheuma seaweed",
+        "irish moss",
+        "e407",
+        "e407a"
+      ],
+      "eNumber": "E407",
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "efsa-carrageenan-2018"
+      ]
+    },
+    {
+      "id": "xanthan-gum",
+      "name": "Xanthan gum",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A thickener made by fermenting sugar, used in sauces and gluten-free baking. Considered safe.",
+      "aliases": [
+        "xanthan gum",
+        "xanthan",
+        "e415"
+      ],
+      "eNumber": "E415",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "guar-gum",
+      "name": "Guar gum",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A thickener from guar beans that's also a soluble fiber. Considered safe.",
+      "aliases": [
+        "guar gum",
+        "guar",
+        "e412"
+      ],
+      "eNumber": "E412",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "locust-bean-gum",
+      "name": "Locust bean gum",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A thickener from carob seeds, common in ice cream and cream cheese. Considered safe.",
+      "aliases": [
+        "locust bean gum",
+        "carob bean gum",
+        "carob gum",
+        "e410"
+      ],
+      "eNumber": "E410",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "gellan-gum",
+      "name": "Gellan gum",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A thickener made by fermentation that keeps plant milks smooth. Considered safe.",
+      "aliases": [
+        "gellan gum",
+        "high acyl gellan gum",
+        "e418"
+      ],
+      "eNumber": "E418",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "gum-arabic",
+      "name": "Gum arabic (acacia)",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A natural gum from acacia trees that's also a soluble fiber. Considered safe.",
+      "aliases": [
+        "gum arabic",
+        "acacia gum",
+        "acacia",
+        "acacia senegal",
+        "gum acacia",
+        "e414"
+      ],
+      "eNumber": "E414",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "cellulose",
+      "name": "Cellulose (powdered)",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Plant fiber, often from wood pulp, that stops shredded cheese from clumping. Your body doesn't digest it, and it's considered safe.",
+      "aliases": [
+        "cellulose",
+        "powdered cellulose",
+        "cellulose powder",
+        "e460"
+      ],
+      "eNumber": "E460",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "mcc",
+      "name": "Microcrystalline cellulose",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A refined plant fiber used for texture. It passes through undigested and is considered safe.",
+      "aliases": [
+        "microcrystalline cellulose",
+        "cellulose gel",
+        "e460i"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "methylcellulose",
+      "name": "Methylcellulose",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A plant-fiber thickener common in meat substitutes. Considered safe.",
+      "aliases": [
+        "methylcellulose",
+        "methyl cellulose",
+        "e461"
+      ],
+      "eNumber": "E461",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "hpmc",
+      "name": "Hydroxypropyl methylcellulose",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A plant-fiber thickener also used in vegetarian capsules. Considered safe.",
+      "aliases": [
+        "hydroxypropyl methylcellulose",
+        "hypromellose",
+        "hpmc",
+        "e464"
+      ],
+      "eNumber": "E464",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "pectin",
+      "name": "Pectin",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A fiber from fruit that makes jam set. Considered safe.",
+      "aliases": [
+        "pectin",
+        "fruit pectin",
+        "citrus pectin",
+        "apple pectin",
+        "amidated pectin",
+        "e440"
+      ],
+      "eNumber": "E440",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "agar",
+      "name": "Agar",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A gelling agent from seaweed, often used in place of gelatin. Considered safe and vegan.",
+      "aliases": [
+        "agar",
+        "agar agar",
+        "agar-agar",
+        "e406"
+      ],
+      "eNumber": "E406",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "alginate",
+      "name": "Alginates (sodium alginate)",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Thickeners from brown seaweed. Considered safe.",
+      "aliases": [
+        "sodium alginate",
+        "alginate",
+        "alginic acid",
+        "calcium alginate",
+        "potassium alginate",
+        "e401",
+        "e400"
+      ],
+      "eNumber": "E401",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "pg-alginate",
+      "name": "Propylene glycol alginate",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A seaweed-based thickener used in salad dressings and beer foam. Considered safe.",
+      "aliases": [
+        "propylene glycol alginate",
+        "e405"
+      ],
+      "eNumber": "E405",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "pgpr",
+      "name": "PGPR (polyglycerol polyricinoleate)",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An emulsifier that helps chocolate flow, often used with lecithin. Considered safe at the levels used.",
+      "aliases": [
+        "polyglycerol polyricinoleate",
+        "pgpr",
+        "e476"
+      ],
+      "eNumber": "E476",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sorbitan-monostearate",
+      "name": "Sorbitan monostearate",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An emulsifier used in baking yeast and frosting. Considered safe at the levels used.",
+      "aliases": [
+        "sorbitan monostearate",
+        "sorbitan tristearate",
+        "e491",
+        "e492"
+      ],
+      "eNumber": "E491",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "modified-starch",
+      "name": "Modified food starch",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Starch treated to hold up to heat and freezing. Considered safe; if it's made from wheat, US labels have to say so.",
+      "aliases": [
+        "modified food starch",
+        "modified corn starch",
+        "modified tapioca starch",
+        "modified potato starch",
+        "food starch modified",
+        "food starch-modified",
+        "modified starch"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "corn-starch",
+      "name": "Corn starch",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A plain thickener from corn. Considered safe and gluten-free.",
+      "aliases": [
+        "corn starch",
+        "cornstarch",
+        "maize starch"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "tapioca-starch",
+      "name": "Tapioca starch",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A starch from cassava root, common in gluten-free foods. Considered safe.",
+      "aliases": [
+        "tapioca starch",
+        "tapioca flour",
+        "tapioca",
+        "cassava starch"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "potato-starch",
+      "name": "Potato starch",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A plain thickener from potatoes. Considered safe and gluten-free.",
+      "aliases": [
+        "potato starch"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "rice-starch",
+      "name": "Rice starch and rice flour",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A gluten-free starch or flour from rice. Considered safe.",
+      "aliases": [
+        "rice starch",
+        "rice flour",
+        "brown rice flour",
+        "white rice flour"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "gelatin",
+      "name": "Gelatin",
+      "category": "emulsifier_thickener",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A gelling protein made from animal collagen, usually pork or beef. Considered safe, but it isn't vegetarian or vegan.",
+      "aliases": [
+        "gelatin",
+        "gelatine",
+        "beef gelatin",
+        "pork gelatin",
+        "hydrolyzed gelatin",
+        "collagen"
+      ],
+      "mattersFor": [
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "konjac",
+      "name": "Konjac (glucomannan)",
+      "category": "emulsifier_thickener",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A plant fiber thickener used in noodles and jellies. It's safe as an ingredient, but mini fruit jelly cups, which often contain it, have been recalled as a choking risk for kids.",
+      "aliases": [
+        "konjac",
+        "konjac gum",
+        "konjac flour",
+        "konjac root",
+        "glucomannan",
+        "konjac glucomannan",
+        "e425"
+      ],
+      "eNumber": "E425",
+      "mattersFor": [
+        "kids"
+      ],
+      "sources": [
+        "fda-jelly-cups",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "inulin",
+      "name": "Inulin (chicory root fiber)",
+      "category": "fiber",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A fiber that feeds good gut bacteria and is often added to bars and yogurt. It can cause gas and bloating, and it's a common trigger for people with IBS.",
+      "aliases": [
+        "inulin",
+        "chicory root fiber",
+        "chicory root",
+        "chicory root extract",
+        "chicory fiber",
+        "oligofructose",
+        "fructooligosaccharides",
+        "fos",
+        "agave inulin"
+      ],
+      "mattersFor": [
+        "ibs"
+      ],
+      "sources": [
+        "niddk-ibs-diet"
+      ]
+    },
+    {
+      "id": "polydextrose",
+      "name": "Polydextrose",
+      "category": "fiber",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A low-calorie fiber made from glucose, used to replace some sugar. Large amounts can cause gas.",
+      "aliases": [
+        "polydextrose",
+        "e1200"
+      ],
+      "eNumber": "E1200",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "soluble-corn-fiber",
+      "name": "Soluble corn fiber",
+      "category": "fiber",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "A fiber from corn starch used to cut sugar in bars and cereals. Considered safe; large amounts can cause gas.",
+      "aliases": [
+        "soluble corn fiber",
+        "resistant dextrin",
+        "soluble fiber dextrin",
+        "corn fiber"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "psyllium",
+      "name": "Psyllium husk",
+      "category": "fiber",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A soluble fiber that can help digestion and lower LDL cholesterol. Considered safe; drink enough water with it.",
+      "aliases": [
+        "psyllium",
+        "psyllium husk",
+        "psyllium husk powder",
+        "psyllium seed husk"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "oat-fiber",
+      "name": "Oat fiber",
+      "category": "fiber",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Fiber from oat hulls, used to add bulk to low-carb foods. Considered safe; oats are gluten-free but often cross-contaminated with wheat.",
+      "aliases": [
+        "oat fiber",
+        "oat hull fiber"
+      ],
+      "mattersFor": [
+        "celiac"
+      ],
+      "sources": [
+        "niddk-celiac",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "imo",
+      "name": "Isomaltooligosaccharide (IMO)",
+      "category": "fiber",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "Marketed as fiber in protein bars, but the body digests much of it like a starch, so it can raise blood sugar.",
+      "aliases": [
+        "isomaltooligosaccharide",
+        "isomaltooligosaccharides",
+        "imo",
+        "isomalto-oligosaccharide"
+      ],
+      "mattersFor": [
+        "diabetes"
+      ],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "natural-flavors",
+      "name": "Natural flavors",
+      "category": "flavor",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "Flavorings taken from plants or animals; FDA doesn't require the exact source to be listed. Major allergens still have to be declared, but vegans and people with rare allergies may want to ask the maker.",
+      "aliases": [
+        "natural flavor",
+        "natural flavors",
+        "natural flavour",
+        "natural flavoring",
+        "natural flavorings",
+        "natural flavours",
+        "natural flavor with other natural flavors"
+      ],
+      "mattersFor": [
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-ingredient-types",
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "artificial-flavors",
+      "name": "Artificial flavors",
+      "category": "flavor",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Flavorings made in a lab, often the same molecules found in nature. They're used in tiny amounts and are reviewed for safety.",
+      "aliases": [
+        "artificial flavor",
+        "artificial flavors",
+        "artificial flavour",
+        "artificial flavoring",
+        "artificial flavorings",
+        "natural and artificial flavors",
+        "natural and artificial flavor",
+        "natural & artificial flavors"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "smoke-flavor",
+      "name": "Smoke flavor (liquid smoke)",
+      "category": "flavor",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "Smoke captured in water and filtered to add a smoky taste. Considered safe at the amounts used.",
+      "aliases": [
+        "smoke flavor",
+        "smoke flavoring",
+        "natural smoke flavor",
+        "liquid smoke",
+        "hickory smoke flavor",
+        "smoked flavor"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "vanillin",
+      "name": "Vanillin",
+      "category": "flavor",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "The main flavor molecule in vanilla, usually made without vanilla beans. Considered safe.",
+      "aliases": [
+        "vanillin",
+        "ethyl vanillin",
+        "artificial vanilla",
+        "imitation vanilla",
+        "vanilla flavor",
+        "natural vanilla flavor"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "vanilla-extract",
+      "name": "Vanilla extract",
+      "category": "flavor",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Flavor from vanilla beans soaked in alcohol. Considered safe in food amounts.",
+      "aliases": [
+        "vanilla extract",
+        "pure vanilla extract",
+        "vanilla bean",
+        "vanilla beans",
+        "vanilla"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "nucleotides",
+      "name": "Disodium inosinate and guanylate",
+      "category": "flavor",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Savory flavor boosters usually paired with MSG in chips and instant noodles. Considered safe at the tiny amounts used.",
+      "aliases": [
+        "disodium inosinate",
+        "disodium guanylate",
+        "disodium 5'-ribonucleotides",
+        "disodium ribonucleotides",
+        "e631",
+        "e627",
+        "e635"
+      ],
+      "eNumber": "E631",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "spices",
+      "name": "Spices",
+      "category": "flavor",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Labels can say just spices without naming each one. Considered safe; people with a rare spice allergy may need to ask the maker.",
+      "aliases": [
+        "spices",
+        "spice",
+        "spice extractives",
+        "spice extract",
+        "natural spices"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "citric-acid",
+      "name": "Citric acid",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Adds tartness and helps preserve food; it's the same acid found in lemons and limes. Considered safe.",
+      "aliases": [
+        "citric acid",
+        "e330"
+      ],
+      "eNumber": "E330",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "malic-acid",
+      "name": "Malic acid",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "The sour acid in apples, used in sour candy and drinks. Considered safe.",
+      "aliases": [
+        "malic acid",
+        "dl-malic acid",
+        "e296"
+      ],
+      "eNumber": "E296",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "fumaric-acid",
+      "name": "Fumaric acid",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A sour acid used in drink mixes and tortillas. Considered safe.",
+      "aliases": [
+        "fumaric acid",
+        "e297"
+      ],
+      "eNumber": "E297",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "tartaric-acid",
+      "name": "Tartaric acid and cream of tartar",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "The acid in grapes, used for tartness and as part of baking powder. Considered safe.",
+      "aliases": [
+        "tartaric acid",
+        "cream of tartar",
+        "potassium bitartrate",
+        "e334",
+        "e336"
+      ],
+      "eNumber": "E334",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sodium-citrate",
+      "name": "Sodium citrate",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Controls acidity and helps cheese melt smoothly. Considered safe, though it adds a little sodium.",
+      "aliases": [
+        "sodium citrate",
+        "trisodium citrate",
+        "e331"
+      ],
+      "eNumber": "E331",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "potassium-citrate",
+      "name": "Potassium and calcium citrate",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Salts of citric acid used to control acidity or add minerals. Considered safe.",
+      "aliases": [
+        "potassium citrate",
+        "calcium citrate",
+        "e332",
+        "e333"
+      ],
+      "eNumber": "E332",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "gdl",
+      "name": "Glucono delta-lactone (GDL)",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A mild acid used to set tofu and leaven bread. Considered safe.",
+      "aliases": [
+        "glucono delta-lactone",
+        "glucono delta lactone",
+        "gluconolactone",
+        "gdl",
+        "e575"
+      ],
+      "eNumber": "E575",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "calcium-sulfate",
+      "name": "Calcium sulfate",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A mineral used to set tofu and condition dough; it adds calcium. Considered safe.",
+      "aliases": [
+        "calcium sulfate",
+        "e516"
+      ],
+      "eNumber": "E516",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "calcium-chloride",
+      "name": "Calcium chloride",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Keeps canned vegetables firm and helps cheese set. Considered safe.",
+      "aliases": [
+        "calcium chloride",
+        "e509"
+      ],
+      "eNumber": "E509",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "calcium-carbonate",
+      "name": "Calcium carbonate",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Chalk-like mineral used as a calcium source and acidity control. Considered safe.",
+      "aliases": [
+        "calcium carbonate",
+        "e170"
+      ],
+      "eNumber": "E170",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "ammonium-bicarbonate",
+      "name": "Ammonium bicarbonate",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An old-fashioned leavening for crisp cookies and crackers; it bakes off completely. Considered safe.",
+      "aliases": [
+        "ammonium bicarbonate",
+        "baker's ammonia",
+        "e503"
+      ],
+      "eNumber": "E503",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "potassium-bicarbonate",
+      "name": "Potassium bicarbonate",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A sodium-free leavening agent. Considered safe.",
+      "aliases": [
+        "potassium bicarbonate",
+        "e501"
+      ],
+      "eNumber": "E501",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "baking-powder",
+      "name": "Baking powder",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A mix of baking soda and an acid that makes baked goods rise. Considered safe; some types add phosphates or sodium.",
+      "aliases": [
+        "baking powder",
+        "leavening",
+        "leavening agents",
+        "leavening agent"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "magnesium-carbonate",
+      "name": "Magnesium carbonate and oxide",
+      "category": "acid_leavening",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Minerals used to stop clumping or add magnesium. Considered safe.",
+      "aliases": [
+        "magnesium carbonate",
+        "magnesium oxide",
+        "e504",
+        "e530"
+      ],
+      "eNumber": "E504",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "phosphoric-acid",
+      "name": "Phosphoric acid",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Gives colas their sharp bite. It adds phosphorus that people with kidney disease are told to limit.",
+      "aliases": [
+        "phosphoric acid",
+        "e338"
+      ],
+      "eNumber": "E338",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "sapp",
+      "name": "Sodium acid pyrophosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A leavening acid in biscuits, pancakes and refrigerated dough. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "sodium acid pyrophosphate",
+        "sapp",
+        "disodium pyrophosphate",
+        "disodium diphosphate",
+        "e450"
+      ],
+      "eNumber": "E450",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "mcp",
+      "name": "Monocalcium phosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A leavening acid in baking powder. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "monocalcium phosphate",
+        "calcium phosphate monobasic",
+        "e341i"
+      ],
+      "eNumber": "E341i",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "dicalcium-phosphate",
+      "name": "Dicalcium phosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Used as a calcium source and dough conditioner. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "dicalcium phosphate",
+        "calcium phosphate dibasic",
+        "e341ii"
+      ],
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "tricalcium-phosphate",
+      "name": "Tricalcium phosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Used to stop clumping and to add calcium. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "tricalcium phosphate",
+        "calcium phosphate",
+        "e341iii"
+      ],
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "sodium-aluminum-phosphate",
+      "name": "Sodium aluminum phosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A leavening acid used in baking mixes and processed cheese; it also adds some aluminum. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "sodium aluminum phosphate",
+        "sodium aluminium phosphate",
+        "salp",
+        "e541"
+      ],
+      "eNumber": "E541",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "dipotassium-phosphate",
+      "name": "Dipotassium phosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Common in coffee creamers and protein drinks to stop curdling. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "dipotassium phosphate",
+        "potassium phosphate",
+        "monopotassium phosphate",
+        "e340"
+      ],
+      "eNumber": "E340",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "disodium-phosphate",
+      "name": "Disodium phosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Used in processed cheese, cereal and deli meat. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "disodium phosphate",
+        "sodium phosphate",
+        "monosodium phosphate",
+        "e339"
+      ],
+      "eNumber": "E339",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "trisodium-phosphate",
+      "name": "Trisodium phosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Used in small amounts in cereals to adjust acidity. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "trisodium phosphate",
+        "e339iii"
+      ],
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "sodium-hexametaphosphate",
+      "name": "Sodium hexametaphosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Keeps texture and color in canned foods, drinks and seafood. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "sodium hexametaphosphate",
+        "shmp",
+        "e452"
+      ],
+      "eNumber": "E452",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "tetrasodium-pyrophosphate",
+      "name": "Tetrasodium pyrophosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Used in processed meats, seafood and some puddings. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "tetrasodium pyrophosphate",
+        "tetrasodium diphosphate",
+        "tspp"
+      ],
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "sodium-tripolyphosphate",
+      "name": "Sodium tripolyphosphate",
+      "category": "phosphate",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Helps seafood and meat hold water, which adds weight. Added phosphates are absorbed more easily than natural phosphorus, which matters most with kidney disease, and EFSA found some kids may go over its safe intake.",
+      "aliases": [
+        "sodium tripolyphosphate",
+        "pentasodium triphosphate",
+        "stpp",
+        "e451"
+      ],
+      "eNumber": "E451",
+      "mattersFor": [
+        "kidney_disease"
+      ],
+      "sources": [
+        "efsa-phosphates-2019",
+        "niddk-ckd-diet"
+      ]
+    },
+    {
+      "id": "potassium-bromate",
+      "name": "Potassium bromate",
+      "category": "flour_treatment",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Helps bread rise higher. WHO's cancer agency lists it as a possible human carcinogen based on animal studies, and FDA is working with bakers to cut it, though it's still allowed in the US.",
+      "aliases": [
+        "potassium bromate",
+        "bromated flour",
+        "bromated wheat flour",
+        "enriched bromated flour",
+        "e924"
+      ],
+      "eNumber": "E924",
+      "mattersFor": [],
+      "sources": [
+        "iarc-classifications",
+        "fda-chem-review"
+      ],
+      "status": "Allowed in the US; not permitted in the EU, UK or Canada."
+    },
+    {
+      "id": "azodicarbonamide",
+      "name": "Azodicarbonamide (ADA)",
+      "category": "flour_treatment",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "A flour bleaching and dough conditioning agent. FDA is reassessing it because it breaks down into compounds that raised concerns in animal studies.",
+      "aliases": [
+        "azodicarbonamide",
+        "e927a"
+      ],
+      "eNumber": "E927a",
+      "mattersFor": [],
+      "sources": [
+        "fda-bht-ada",
+        "fda-chem-review"
+      ],
+      "status": "Under FDA reassessment."
+    },
+    {
+      "id": "l-cysteine",
+      "name": "L-cysteine",
+      "category": "flour_treatment",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An amino acid that softens dough. Considered safe, though it's sometimes made from duck feathers or hair, so it may not be vegan.",
+      "aliases": [
+        "l-cysteine",
+        "cysteine",
+        "l-cysteine hydrochloride",
+        "e920"
+      ],
+      "eNumber": "E920",
+      "mattersFor": [
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "bleached-flour",
+      "name": "Bleached flour (benzoyl peroxide)",
+      "category": "flour_treatment",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Flour whitened with benzoyl peroxide or a similar agent, which breaks down during processing. Considered safe; it's still wheat.",
+      "aliases": [
+        "bleached flour",
+        "bleached wheat flour",
+        "enriched bleached flour",
+        "benzoyl peroxide",
+        "calcium peroxide"
+      ],
+      "mattersFor": [
+        "allergy_wheat",
+        "celiac"
+      ],
+      "sources": [
+        "fda-ingredient-types",
+        "niddk-celiac"
+      ]
+    },
+    {
+      "id": "enzymes",
+      "name": "Enzymes",
+      "category": "flour_treatment",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Proteins that help dough, cheese or juice process better; most are used up or inactive by the time you eat the food. Considered safe.",
+      "aliases": [
+        "enzymes",
+        "enzyme",
+        "amylase",
+        "fungal amylase",
+        "alpha-amylase",
+        "protease",
+        "lipase",
+        "transglutaminase",
+        "microbial enzymes"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "dough-conditioner",
+      "name": "Dough conditioners (unspecified)",
+      "category": "flour_treatment",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "A label term for ingredients that make bread softer and rise better. Usually one or more of the safe items listed nearby.",
+      "aliases": [
+        "dough conditioner",
+        "dough conditioners",
+        "dough strengtheners"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "yeast",
+      "name": "Yeast",
+      "category": "flour_treatment",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Live yeast makes bread rise. Considered safe.",
+      "aliases": [
+        "yeast",
+        "active dry yeast",
+        "baker's yeast",
+        "bakers yeast",
+        "instant yeast"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "niacin",
+      "name": "Niacin (vitamin B3)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A B vitamin added to enriched flour and cereal. Safe at food levels.",
+      "aliases": [
+        "niacin",
+        "niacinamide",
+        "nicotinamide",
+        "nicotinic acid",
+        "vitamin b3"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "iron",
+      "name": "Iron (reduced iron, ferrous sulfate)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Iron added to enriched grains and cereal to prevent deficiency. Safe at food levels.",
+      "aliases": [
+        "reduced iron",
+        "iron",
+        "ferrous sulfate",
+        "ferrous fumarate",
+        "ferric orthophosphate",
+        "electrolytic iron",
+        "ferric pyrophosphate",
+        "ferrous gluconate"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "thiamine",
+      "name": "Thiamine (vitamin B1)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A B vitamin added to enriched flour. Safe at food levels.",
+      "aliases": [
+        "thiamine mononitrate",
+        "thiamin mononitrate",
+        "thiamine hydrochloride",
+        "thiamine",
+        "thiamin",
+        "vitamin b1"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "riboflavin",
+      "name": "Riboflavin (vitamin B2)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A B vitamin added to enriched flour; it's also a yellow color. Safe at food levels.",
+      "aliases": [
+        "riboflavin",
+        "vitamin b2",
+        "riboflavin-5'-phosphate",
+        "e101"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "vitamin-d",
+      "name": "Vitamin D (D2, D3)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Added to milk, plant milks and cereal because many people don't get enough. Safe at food levels.",
+      "aliases": [
+        "vitamin d",
+        "vitamin d3",
+        "vitamin d2",
+        "cholecalciferol",
+        "ergocalciferol"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "vitamin-a",
+      "name": "Vitamin A (retinyl palmitate)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Added to milk and cereal. Safe at food levels.",
+      "aliases": [
+        "vitamin a palmitate",
+        "retinyl palmitate",
+        "vitamin a acetate",
+        "retinyl acetate",
+        "vitamin a"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "zinc",
+      "name": "Zinc (zinc oxide)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A mineral added to cereals. Safe at food levels.",
+      "aliases": [
+        "zinc oxide",
+        "zinc sulfate",
+        "zinc gluconate",
+        "zinc citrate",
+        "zinc"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "vitamin-b6",
+      "name": "Vitamin B6",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A B vitamin added to cereals and bars. Safe at food levels.",
+      "aliases": [
+        "pyridoxine hydrochloride",
+        "pyridoxine",
+        "vitamin b6",
+        "pyridoxal phosphate"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "vitamin-b12",
+      "name": "Vitamin B12",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Added to cereals and plant milks; especially useful for vegans. Safe at food levels.",
+      "aliases": [
+        "cyanocobalamin",
+        "vitamin b12",
+        "methylcobalamin",
+        "cobalamin"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "iodine",
+      "name": "Iodine (potassium iodide)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Added to iodized salt to prevent iodine deficiency. Safe at food levels.",
+      "aliases": [
+        "potassium iodide",
+        "potassium iodate",
+        "sodium iodide",
+        "cuprous iodide"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "biotin",
+      "name": "Biotin",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A B vitamin added to some cereals and drinks. Safe at food levels.",
+      "aliases": [
+        "biotin",
+        "d-biotin",
+        "vitamin b7"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "pantothenate",
+      "name": "Calcium pantothenate (vitamin B5)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A B vitamin added to cereals and drinks. Safe at food levels.",
+      "aliases": [
+        "calcium pantothenate",
+        "d-calcium pantothenate",
+        "pantothenic acid",
+        "vitamin b5"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "vitamin-e-acetate",
+      "name": "Vitamin E acetate",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A stable form of vitamin E added to cereals and drinks. Safe at food levels.",
+      "aliases": [
+        "dl-alpha tocopheryl acetate",
+        "d-alpha tocopheryl acetate",
+        "tocopheryl acetate",
+        "vitamin e acetate",
+        "alpha tocopheryl acetate"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "vitamin-k",
+      "name": "Vitamin K",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Added to some shakes and formulas. Safe at food levels, but people on warfarin should keep their vitamin K intake steady.",
+      "aliases": [
+        "vitamin k",
+        "vitamin k1",
+        "vitamin k2",
+        "phylloquinone",
+        "phytonadione",
+        "menaquinone"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types",
+        "nih-vitamin-k"
+      ]
+    },
+    {
+      "id": "magnesium",
+      "name": "Magnesium (added)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "A mineral added to drinks and bars. Safe at food levels, though supplements in large doses can loosen stools.",
+      "aliases": [
+        "magnesium phosphate",
+        "magnesium citrate",
+        "magnesium glycinate",
+        "magnesium"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "potassium-added",
+      "name": "Potassium (added)",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Added to sports drinks and shakes. Fine for most people; those with kidney disease should watch total potassium.",
+      "aliases": [
+        "potassium gluconate",
+        "potassium phosphate dibasic"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "fda-daily-value",
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "folic-acid",
+      "name": "Folic acid",
+      "category": "fortificant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Added to enriched flour since 1998 and credited with preventing about 1,300 birth defects of the spine and brain each year in the US. Especially important before and during pregnancy.",
+      "aliases": [
+        "folic acid",
+        "folate",
+        "l-methylfolate",
+        "5-methyltetrahydrofolate",
+        "vitamin b9"
+      ],
+      "mattersFor": [
+        "pregnancy"
+      ],
+      "sources": [
+        "cdc-folic",
+        "fda-daily-value"
+      ]
+    },
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "category": "stimulant",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Up to about 400 mg a day is fine for most healthy adults, but less is advised in pregnancy and for kids. Pure caffeine powders are risky because a single teaspoon can hold a dangerous amount.",
+      "aliases": [
+        "caffeine",
+        "caffeine anhydrous",
+        "natural caffeine",
+        "added caffeine",
+        "caffeine citrate"
+      ],
+      "mattersFor": [
+        "pregnancy",
+        "kids",
+        "caffeine_sensitive"
+      ],
+      "sources": [
+        "fda-caffeine",
+        "efsa-caffeine-2015",
+        "fda-pure-caffeine"
+      ]
+    },
+    {
+      "id": "guarana",
+      "name": "Guarana",
+      "category": "stimulant",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Guarana seeds are naturally richer in caffeine than coffee beans, so it's a hidden caffeine source in energy drinks and bars. The caffeine it adds isn't always counted on the label, which matters in pregnancy, for kids and for anyone sensitive to caffeine.",
+      "aliases": [
+        "guarana",
+        "guarana extract",
+        "guarana seed extract",
+        "guarana seed",
+        "paullinia cupana",
+        "guarana powder"
+      ],
+      "mattersFor": [
+        "pregnancy",
+        "kids",
+        "caffeine_sensitive"
+      ],
+      "sources": [
+        "fda-caffeine",
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "green-tea-extract",
+      "name": "Green tea extract",
+      "category": "stimulant",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Contains caffeine and catechins. EFSA found that supplements with 800 mg or more of EGCG a day were linked to liver damage, though green tea as a drink is fine.",
+      "aliases": [
+        "green tea extract",
+        "green tea leaf extract",
+        "egcg",
+        "epigallocatechin gallate",
+        "decaffeinated green tea extract",
+        "matcha extract"
+      ],
+      "mattersFor": [
+        "pregnancy",
+        "caffeine_sensitive"
+      ],
+      "sources": [
+        "efsa-green-tea-2018",
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "coffee-extract",
+      "name": "Coffee extract",
+      "category": "stimulant",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A concentrated caffeine source in drinks and bars. Count it toward your daily caffeine, which is about 400 mg for most healthy adults.",
+      "aliases": [
+        "coffee extract",
+        "green coffee extract",
+        "green coffee bean extract",
+        "coffee fruit extract",
+        "coffeeberry"
+      ],
+      "mattersFor": [
+        "pregnancy",
+        "kids",
+        "caffeine_sensitive"
+      ],
+      "sources": [
+        "fda-caffeine",
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "yerba-mate",
+      "name": "Yerba mate",
+      "category": "stimulant",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A tea from a South American holly that naturally contains caffeine. Count it toward your daily caffeine.",
+      "aliases": [
+        "yerba mate",
+        "yerba mate extract",
+        "mate",
+        "mate extract",
+        "ilex paraguariensis"
+      ],
+      "mattersFor": [
+        "pregnancy",
+        "kids",
+        "caffeine_sensitive"
+      ],
+      "sources": [
+        "fda-caffeine",
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "kola-nut",
+      "name": "Kola nut",
+      "category": "stimulant",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "A nut that naturally contains caffeine, once the base of cola flavor. Count it toward your daily caffeine.",
+      "aliases": [
+        "kola nut",
+        "kola nut extract",
+        "cola nut",
+        "kola"
+      ],
+      "mattersFor": [
+        "pregnancy",
+        "kids",
+        "caffeine_sensitive"
+      ],
+      "sources": [
+        "fda-caffeine",
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "tea-extract",
+      "name": "Black and white tea extract",
+      "category": "stimulant",
+      "flag": "watch",
+      "evidence": "moderate",
+      "why": "Tea extracts add caffeine as well as flavor. Count them toward your daily caffeine.",
+      "aliases": [
+        "black tea extract",
+        "white tea extract",
+        "tea extract",
+        "black tea",
+        "oolong tea extract"
+      ],
+      "mattersFor": [
+        "caffeine_sensitive"
+      ],
+      "sources": [
+        "fda-caffeine",
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "cocoa",
+      "name": "Cocoa",
+      "category": "stimulant",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Cocoa has a little caffeine and theobromine, much less than coffee. Fine for most people.",
+      "aliases": [
+        "cocoa",
+        "cocoa powder",
+        "cacao",
+        "cacao powder",
+        "dutched cocoa",
+        "cocoa processed with alkali",
+        "unsweetened chocolate",
+        "chocolate liquor"
+      ],
+      "mattersFor": [
+        "caffeine_sensitive"
+      ],
+      "sources": [
+        "fda-caffeine",
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "taurine",
+      "name": "Taurine",
+      "category": "stimulant",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "An amino acid found naturally in meat and fish and added to energy drinks. It isn't a stimulant, and EFSA found no safety concern at energy drink levels.",
+      "aliases": [
+        "taurine"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "glucuronolactone",
+      "name": "Glucuronolactone",
+      "category": "stimulant",
+      "flag": "fine",
+      "evidence": "limited",
+      "why": "A compound the body makes naturally, added to energy drinks. EFSA found no safety concern at the levels used.",
+      "aliases": [
+        "glucuronolactone",
+        "d-glucuronolactone"
+      ],
+      "mattersFor": [],
+      "sources": [
+        "efsa-caffeine-2015"
+      ]
+    },
+    {
+      "id": "bitter-orange",
+      "name": "Bitter orange (synephrine)",
+      "category": "stimulant",
+      "flag": "watch",
+      "evidence": "limited",
+      "why": "A stimulant in some weight-loss and pre-workout products. It may raise heart rate and blood pressure, especially when combined with caffeine.",
+      "aliases": [
+        "bitter orange",
+        "bitter orange extract",
+        "synephrine",
+        "citrus aurantium",
+        "p-synephrine"
+      ],
+      "mattersFor": [
+        "heart_disease",
+        "high_blood_pressure",
+        "pregnancy"
+      ],
+      "sources": [
+        "nccih-bitter-orange"
+      ]
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "One of the 9 major food allergens US labels must name. Fine for most people; it matters if you're allergic to milk, and it isn't vegan.",
+      "aliases": [
+        "milk",
+        "whole milk",
+        "skim milk",
+        "nonfat milk",
+        "reduced fat milk",
+        "low fat milk",
+        "milk solids",
+        "nonfat dry milk",
+        "nonfat milk powder",
+        "milk powder",
+        "dry milk",
+        "dried milk",
+        "milk protein",
+        "milk protein concentrate",
+        "milk protein isolate",
+        "milkfat",
+        "milk fat",
+        "butterfat",
+        "condensed milk",
+        "sweetened condensed milk",
+        "evaporated milk",
+        "buttermilk",
+        "cultured milk"
+      ],
+      "mattersFor": [
+        "allergy_milk",
+        "lactose_intolerance",
+        "vegan"
+      ],
+      "sources": [
+        "fda-allergens",
+        "niddk-lactose"
+      ]
+    },
+    {
+      "id": "whey",
+      "name": "Whey",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A milk protein, so it's a major allergen for people allergic to milk. Whey protein isolate has very little lactose; whey concentrate and sweet whey have more.",
+      "aliases": [
+        "whey",
+        "sweet whey",
+        "whey protein",
+        "whey protein concentrate",
+        "whey protein isolate",
+        "hydrolyzed whey protein",
+        "whey powder",
+        "dried whey",
+        "reduced lactose whey"
+      ],
+      "mattersFor": [
+        "allergy_milk",
+        "lactose_intolerance",
+        "vegan"
+      ],
+      "sources": [
+        "fda-allergens",
+        "niddk-lactose"
+      ]
+    },
+    {
+      "id": "casein",
+      "name": "Casein and caseinates",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "The main protein in milk, so it matters for milk allergy. It shows up in some foods labeled non-dairy, like coffee creamers.",
+      "aliases": [
+        "casein",
+        "sodium caseinate",
+        "calcium caseinate",
+        "caseinate",
+        "caseinates",
+        "micellar casein",
+        "rennet casein",
+        "milk casein"
+      ],
+      "mattersFor": [
+        "allergy_milk",
+        "vegan"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "butter",
+      "name": "Butter and ghee",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Made from milk, so it matters for milk allergy, and it's high in saturated fat. Ghee has almost no milk protein but is still labeled as milk.",
+      "aliases": [
+        "butter",
+        "sweet cream butter",
+        "unsalted butter",
+        "salted butter",
+        "ghee",
+        "clarified butter",
+        "butter oil",
+        "anhydrous milk fat",
+        "butter flavor"
+      ],
+      "mattersFor": [
+        "allergy_milk",
+        "vegan",
+        "heart_disease"
+      ],
+      "sources": [
+        "fda-allergens",
+        "aha-dietary-fats"
+      ]
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Made from milk, so it matters for milk allergy. It's also high in saturated fat.",
+      "aliases": [
+        "cream",
+        "heavy cream",
+        "light cream",
+        "whipping cream",
+        "sour cream",
+        "half and half",
+        "cream powder",
+        "dried cream"
+      ],
+      "mattersFor": [
+        "allergy_milk",
+        "vegan"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Made from milk, so it matters for milk allergy. Aged hard cheeses are very low in lactose.",
+      "aliases": [
+        "cheese",
+        "cheddar cheese",
+        "parmesan cheese",
+        "mozzarella cheese",
+        "cheese powder",
+        "cheese culture",
+        "cheese cultures",
+        "cream cheese",
+        "romano cheese",
+        "american cheese",
+        "enzyme modified cheese"
+      ],
+      "mattersFor": [
+        "allergy_milk",
+        "vegan"
+      ],
+      "sources": [
+        "fda-allergens",
+        "niddk-lactose"
+      ]
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Made from milk, so it matters for milk allergy. Its live cultures break down some lactose, so many people with lactose intolerance handle it well.",
+      "aliases": [
+        "yogurt",
+        "yoghurt",
+        "yogurt powder",
+        "greek yogurt",
+        "nonfat yogurt"
+      ],
+      "mattersFor": [
+        "allergy_milk",
+        "vegan"
+      ],
+      "sources": [
+        "fda-allergens",
+        "niddk-lactose"
+      ]
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "One of the 9 major food allergens US labels must name. Fine for most people; it matters if you're allergic to eggs, and it isn't vegan.",
+      "aliases": [
+        "egg",
+        "eggs",
+        "whole egg",
+        "whole eggs",
+        "egg white",
+        "egg whites",
+        "egg yolk",
+        "egg yolks",
+        "dried egg",
+        "dried eggs",
+        "egg powder",
+        "dried egg whites",
+        "liquid egg",
+        "egg solids"
+      ],
+      "mattersFor": [
+        "allergy_egg",
+        "vegan"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "albumin",
+      "name": "Albumin and lysozyme",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Egg proteins used to bind, foam or preserve food. They matter for egg allergy.",
+      "aliases": [
+        "albumin",
+        "albumen",
+        "egg albumin",
+        "egg albumen",
+        "ovalbumin",
+        "lysozyme",
+        "e1105"
+      ],
+      "mattersFor": [
+        "allergy_egg",
+        "vegan"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "peanut",
+      "name": "Peanut",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "One of the 9 major food allergens US labels must name, and one of the most common causes of severe reactions. Fine for most people.",
+      "aliases": [
+        "peanut",
+        "peanuts",
+        "peanut butter",
+        "peanut flour",
+        "roasted peanuts",
+        "groundnut",
+        "groundnuts",
+        "peanut protein",
+        "peanut paste"
+      ],
+      "mattersFor": [
+        "allergy_peanut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "almond",
+      "name": "Almond",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "almond",
+        "almonds",
+        "almond flour",
+        "almond butter",
+        "almond milk",
+        "almond paste",
+        "marzipan",
+        "almond meal",
+        "almond extract"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "cashew",
+      "name": "Cashew",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "cashew",
+        "cashews",
+        "cashew butter",
+        "cashew milk"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "walnut",
+        "walnuts",
+        "black walnuts"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "pecan",
+      "name": "Pecan",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "pecan",
+        "pecans",
+        "pecan pieces"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "hazelnut",
+      "name": "Hazelnut",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "hazelnut",
+        "hazelnuts",
+        "filbert",
+        "filberts",
+        "hazelnut paste",
+        "hazelnut butter"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "pistachio",
+      "name": "Pistachio",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "pistachio",
+        "pistachios",
+        "pistachio paste"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "macadamia",
+      "name": "Macadamia",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "macadamia",
+        "macadamia nut",
+        "macadamia nuts"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "brazil-nut",
+      "name": "Brazil nut",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "brazil nut",
+        "brazil nuts"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "pine-nut",
+      "name": "Pine nut",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "pine nut",
+        "pine nuts",
+        "pignoli"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "tree-nuts",
+      "name": "Tree nuts (unspecified)",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A tree nut, one of the 9 major food allergen groups US labels must name. Fine for most people; it matters if you're allergic to tree nuts.",
+      "aliases": [
+        "tree nut",
+        "tree nuts",
+        "nuts",
+        "mixed nuts"
+      ],
+      "mattersFor": [
+        "allergy_tree_nut"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "soy",
+      "name": "Soy",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "One of the 9 major food allergens US labels must name. Fine for most people; it matters if you're allergic to soy.",
+      "aliases": [
+        "soy",
+        "soya",
+        "soybean",
+        "soybeans",
+        "soy flour",
+        "soy protein",
+        "soy protein isolate",
+        "soy protein concentrate",
+        "isolated soy protein",
+        "textured soy protein",
+        "textured vegetable protein",
+        "tvp",
+        "edamame",
+        "soy milk",
+        "soymilk",
+        "soy fiber",
+        "tofu",
+        "miso",
+        "tempeh"
+      ],
+      "mattersFor": [
+        "allergy_soy"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat and wheat flour",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "One of the 9 major food allergens US labels must name, and it contains gluten. Fine for most people; it matters for wheat allergy and celiac disease.",
+      "aliases": [
+        "wheat",
+        "wheat flour",
+        "whole wheat flour",
+        "whole wheat",
+        "whole grain wheat",
+        "enriched flour",
+        "enriched wheat flour",
+        "unbleached enriched flour",
+        "unbleached wheat flour",
+        "flour",
+        "all purpose flour",
+        "white whole wheat flour",
+        "wheat starch",
+        "wheat bran",
+        "wheat germ",
+        "graham flour",
+        "farina",
+        "bulgur",
+        "couscous",
+        "cracked wheat",
+        "wheat protein isolate"
+      ],
+      "mattersFor": [
+        "allergy_wheat",
+        "celiac"
+      ],
+      "sources": [
+        "fda-allergens",
+        "niddk-celiac"
+      ]
+    },
+    {
+      "id": "semolina",
+      "name": "Semolina, durum and spelt",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Forms of wheat, so they matter for wheat allergy and celiac disease. Spelt is often sold as an alternative but still contains gluten.",
+      "aliases": [
+        "semolina",
+        "durum",
+        "durum wheat",
+        "durum flour",
+        "durum wheat semolina",
+        "spelt",
+        "spelt flour",
+        "kamut",
+        "khorasan wheat",
+        "einkorn",
+        "emmer",
+        "farro",
+        "triticale"
+      ],
+      "mattersFor": [
+        "allergy_wheat",
+        "celiac"
+      ],
+      "sources": [
+        "fda-allergens",
+        "niddk-celiac"
+      ]
+    },
+    {
+      "id": "gluten",
+      "name": "Gluten (wheat gluten)",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "The protein in wheat, barley and rye that people with celiac disease must avoid. FDA lets foods say gluten-free only if they have under 20 ppm.",
+      "aliases": [
+        "gluten",
+        "wheat gluten",
+        "vital wheat gluten",
+        "seitan"
+      ],
+      "mattersFor": [
+        "celiac",
+        "allergy_wheat"
+      ],
+      "sources": [
+        "fda-allergens",
+        "niddk-celiac",
+        "fda-gluten-free"
+      ]
+    },
+    {
+      "id": "barley",
+      "name": "Barley",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Not a major allergen, but it contains gluten, so people with celiac disease must avoid it.",
+      "aliases": [
+        "barley",
+        "barley flour",
+        "pearled barley",
+        "pearl barley",
+        "barley flakes",
+        "barley grass"
+      ],
+      "mattersFor": [
+        "celiac"
+      ],
+      "sources": [
+        "niddk-celiac",
+        "fda-gluten-free"
+      ]
+    },
+    {
+      "id": "malt",
+      "name": "Malt",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Usually made from barley, so it contains gluten and matters for celiac disease. Shows up in cereal, candy and malt vinegar.",
+      "aliases": [
+        "malt",
+        "malt extract",
+        "malted barley",
+        "malted barley flour",
+        "malt flavoring",
+        "malt flavor",
+        "malt vinegar",
+        "malted milk",
+        "barley malt"
+      ],
+      "mattersFor": [
+        "celiac"
+      ],
+      "sources": [
+        "niddk-celiac",
+        "fda-gluten-free"
+      ]
+    },
+    {
+      "id": "rye",
+      "name": "Rye",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Not a major allergen, but it contains gluten, so people with celiac disease must avoid it.",
+      "aliases": [
+        "rye",
+        "rye flour",
+        "whole rye",
+        "rye meal",
+        "pumpernickel"
+      ],
+      "mattersFor": [
+        "celiac"
+      ],
+      "sources": [
+        "niddk-celiac",
+        "fda-gluten-free"
+      ]
+    },
+    {
+      "id": "oats",
+      "name": "Oats",
+      "category": "allergen",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Oats are gluten-free on their own but are often cross-contaminated with wheat; people with celiac disease should look for certified gluten-free oats.",
+      "aliases": [
+        "oats",
+        "rolled oats",
+        "whole grain oats",
+        "oat flour",
+        "oatmeal",
+        "oat bran",
+        "gluten free oats",
+        "oat milk"
+      ],
+      "mattersFor": [
+        "celiac"
+      ],
+      "sources": [
+        "niddk-celiac",
+        "fda-gluten-free"
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "One of the 9 major food allergens US labels must name. Fine for most people; it matters if you're allergic to fish.",
+      "aliases": [
+        "fish",
+        "cod",
+        "salmon",
+        "tuna",
+        "tilapia",
+        "pollock",
+        "haddock",
+        "catfish",
+        "sardines",
+        "mackerel",
+        "fish protein",
+        "fish gelatin",
+        "fish sauce",
+        "surimi"
+      ],
+      "mattersFor": [
+        "allergy_fish",
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "anchovy",
+      "name": "Anchovy (and Worcestershire sauce)",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "A fish, so it matters for fish allergy. Classic Worcestershire sauce and Caesar dressing contain it, which surprises a lot of people.",
+      "aliases": [
+        "anchovy",
+        "anchovies",
+        "anchovy paste",
+        "worcestershire sauce",
+        "worcestershire"
+      ],
+      "mattersFor": [
+        "allergy_fish",
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "fish-oil",
+      "name": "Fish oil (omega-3)",
+      "category": "allergen",
+      "flag": "fine",
+      "evidence": "strong",
+      "why": "Added to some foods for omega-3s. Highly refined fish oil has little protein, but it's still labeled as fish.",
+      "aliases": [
+        "fish oil",
+        "anchovy oil",
+        "tuna oil",
+        "sardine oil",
+        "omega-3 fish oil",
+        "cod liver oil"
+      ],
+      "mattersFor": [
+        "allergy_fish",
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "shellfish",
+      "name": "Shellfish (crustaceans)",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Crustacean shellfish is one of the 9 major food allergens US labels must name. It matters if you're allergic; mollusks like clams aren't covered by the label rule.",
+      "aliases": [
+        "shellfish",
+        "crustacean",
+        "crustacean shellfish",
+        "crustaceans"
+      ],
+      "mattersFor": [
+        "allergy_shellfish",
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "shrimp",
+      "name": "Shrimp",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Crustacean shellfish is one of the 9 major food allergens US labels must name. It matters if you're allergic; mollusks like clams aren't covered by the label rule.",
+      "aliases": [
+        "shrimp",
+        "prawn",
+        "prawns",
+        "shrimp powder",
+        "dried shrimp",
+        "shrimp paste"
+      ],
+      "mattersFor": [
+        "allergy_shellfish",
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "crab",
+      "name": "Crab",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Crustacean shellfish is one of the 9 major food allergens US labels must name. It matters if you're allergic; mollusks like clams aren't covered by the label rule.",
+      "aliases": [
+        "crab",
+        "crab meat",
+        "crabmeat",
+        "imitation crab"
+      ],
+      "mattersFor": [
+        "allergy_shellfish",
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "lobster",
+      "name": "Lobster and crawfish",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Crustacean shellfish is one of the 9 major food allergens US labels must name. It matters if you're allergic; mollusks like clams aren't covered by the label rule.",
+      "aliases": [
+        "lobster",
+        "crawfish",
+        "crayfish",
+        "langoustine"
+      ],
+      "mattersFor": [
+        "allergy_shellfish",
+        "vegan",
+        "vegetarian"
+      ],
+      "sources": [
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "sesame",
+      "name": "Sesame",
+      "category": "allergen",
+      "flag": "watch",
+      "evidence": "strong",
+      "why": "Became the 9th major food allergen in 2023 under the FASTER Act, so US labels must now name it. Fine for most people; it matters if you're allergic.",
+      "aliases": [
+        "sesame",
+        "sesame seed",
+        "sesame seeds",
+        "tahini",
+        "sesame paste",
+        "sesame flour",
+        "benne seeds"
+      ],
+      "mattersFor": [
+        "allergy_sesame"
+      ],
+      "sources": [
+        "fda-sesame",
+        "fda-allergens"
+      ]
+    },
+    {
+      "id": "silicon-dioxide",
+      "name": "Silicon dioxide",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An anti-caking agent that keeps powders flowing; it's essentially fine sand. Considered safe.",
+      "aliases": [
+        "silicon dioxide",
+        "silica",
+        "e551"
+      ],
+      "eNumber": "E551",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "calcium-silicate",
+      "name": "Calcium silicate",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An anti-caking agent in salt and baking powder. Considered safe.",
+      "aliases": [
+        "calcium silicate",
+        "e552"
+      ],
+      "eNumber": "E552",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "sodium-aluminosilicate",
+      "name": "Sodium aluminosilicate",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An anti-caking agent in powdered foods. Considered safe at the levels used.",
+      "aliases": [
+        "sodium aluminosilicate",
+        "sodium silicoaluminate",
+        "e554"
+      ],
+      "eNumber": "E554",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "dimethylpolysiloxane",
+      "name": "Dimethylpolysiloxane",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "An anti-foaming agent added in tiny amounts to frying oil. Considered safe.",
+      "aliases": [
+        "dimethylpolysiloxane",
+        "polydimethylsiloxane",
+        "dimethicone",
+        "e900"
+      ],
+      "eNumber": "E900",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "propylene-glycol",
+      "name": "Propylene glycol",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A solvent that carries flavors and keeps foods moist. Considered safe at the levels used in food.",
+      "aliases": [
+        "propylene glycol",
+        "e1520"
+      ],
+      "eNumber": "E1520",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "glycerin",
+      "name": "Glycerin",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Keeps foods moist and adds a little sweetness. Considered safe; it can come from plant or animal fat.",
+      "aliases": [
+        "glycerin",
+        "glycerine",
+        "glycerol",
+        "vegetable glycerin",
+        "e422"
+      ],
+      "eNumber": "E422",
+      "mattersFor": [
+        "vegan"
+      ],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "carnauba-wax",
+      "name": "Carnauba wax",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A plant wax that gives candy a shiny coat. Considered safe.",
+      "aliases": [
+        "carnauba wax",
+        "e903"
+      ],
+      "eNumber": "E903",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "shellac",
+      "name": "Shellac (confectioner's glaze)",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A shiny coating made from an insect resin. Considered safe, but it isn't vegan.",
+      "aliases": [
+        "shellac",
+        "confectioner's glaze",
+        "confectioners glaze",
+        "resinous glaze",
+        "pharmaceutical glaze",
+        "e904"
+      ],
+      "eNumber": "E904",
+      "mattersFor": [
+        "vegan"
+      ],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "beeswax",
+      "name": "Beeswax",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A coating made by bees for candy and fruit. Considered safe, but it isn't vegan.",
+      "aliases": [
+        "beeswax",
+        "bees wax",
+        "white beeswax",
+        "e901"
+      ],
+      "eNumber": "E901",
+      "mattersFor": [
+        "vegan"
+      ],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "magnesium-stearate",
+      "name": "Magnesium stearate",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "A lubricant used in tablets and some candy. Considered safe.",
+      "aliases": [
+        "magnesium stearate",
+        "stearic acid",
+        "calcium stearate",
+        "e470b",
+        "e570"
+      ],
+      "eNumber": "E470b",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    },
+    {
+      "id": "mineral-oil",
+      "name": "Mineral oil",
+      "category": "other",
+      "flag": "fine",
+      "evidence": "moderate",
+      "why": "Used in tiny amounts to keep candy and dried fruit from sticking. Considered safe at those levels.",
+      "aliases": [
+        "mineral oil",
+        "white mineral oil",
+        "paraffin oil",
+        "e905"
+      ],
+      "eNumber": "E905",
+      "mattersFor": [],
+      "sources": [
+        "fda-ingredient-types"
+      ]
+    }
+  ]
+}

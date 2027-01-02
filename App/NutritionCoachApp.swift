@@ -33,7 +33,7 @@ struct NutritionCoachApp: App {
     }
 }
 
-enum AppTab: Hashable { case summary, food, plan }
+enum AppTab: Hashable { case summary, food, plan, knowledge }
 
 struct RootView: View {
     @Environment(\.modelContext) private var context
@@ -50,6 +50,7 @@ struct RootView: View {
             Tab("Summary", systemImage: "square.grid.2x2", value: AppTab.summary) { SummaryView() }
             Tab("Food", systemImage: "fork.knife", value: AppTab.food) { FoodLogView() }
             Tab("Plan", systemImage: "list.bullet.clipboard", value: AppTab.plan) { StrategyView() }
+            Tab("Knowledge", systemImage: "book", value: AppTab.knowledge) { KnowledgeView() }
             // No Search tab: finding a food lives in Add Food (the + / Log buttons), where you'd log it anyway.
         }
         .healthAccent(.nutrition)

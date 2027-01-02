@@ -18,6 +18,11 @@ public struct IngredientInfo: Codable, Sendable, Equatable, Identifiable {
     public let status: String?
 }
 
+/// Where an entry's claims come from.
+public struct IngredientSource: Codable, Sendable, Equatable {
+    public let org, title, url: String
+}
+
 /// A food word that isn't an additive: what it is decides how much it helps or hurts.
 public enum PlainFoodClass: String, Sendable, CaseIterable {
     case whole, meat, dairy      // whole or minimally processed
@@ -29,21 +34,22 @@ public enum PlainFoodClass: String, Sendable, CaseIterable {
 /// The ingredient list and the plain-food words, with whole-word longest-first matching.
 public struct IngredientBase: Sendable {
     public let ingredients: [IngredientInfo]
+    public private(set) var sources: [String: IngredientSource] = [:]
     private let byID: [String: Int]
     private let aliases: [String: String]            // normalised alias -> ingredient id
     private let plain: [String: PlainFoodClass]
     private let longest: Int                         // words in the longest alias
 
     public static let bundled: IngredientBase = {
-        struct File: Decodable { let ingredients: [IngredientInfo] }
+        struct File: Decodable { let ingredients: [IngredientInfo]; let sources: [String: IngredientSource] }
         func data(_ name: String) -> Data? { Bundle.module.url(forResource: name, withExtension: "json").flatMap { try? Data(contentsOf: $0) } }
-        let list = data("ingredients").flatMap { try? JSONDecoder().decode(File.self, from: $0) }?.ingredients ?? []
+        let file = data("ingredients").flatMap { try? JSONDecoder().decode(File.self, from: $0) }
         let words = data("plain-foods").flatMap { try? JSONDecoder().decode([String: [String]].self, from: $0) } ?? [:]
-        return IngredientBase(ingredients: list, plain: words)
+        return IngredientBase(ingredients: file?.ingredients ?? [], plain: words, sources: file?.sources ?? [:])
     }()
 
-    public init(ingredients: [IngredientInfo], plain words: [String: [String]]) {
-        self.ingredients = ingredients
+    public init(ingredients: [IngredientInfo], plain words: [String: [String]], sources: [String: IngredientSource] = [:]) {
+        self.ingredients = ingredients; self.sources = sources
         var ids: [String: Int] = [:], names: [String: String] = [:], plain: [String: PlainFoodClass] = [:], longest = 1
         for (i, e) in ingredients.enumerated() {
             ids[e.id] = i
@@ -60,6 +66,14 @@ public struct IngredientBase: Sendable {
             }
         }
         byID = ids; aliases = names; self.plain = plain; self.longest = longest
+    }
+
+    /// Entries whose name or label spellings contain the typed words, names that start with them first.
+    public func search(_ text: String) -> [IngredientInfo] {
+        let q = text.lowercased().trimmingCharacters(in: .whitespaces)
+        guard !q.isEmpty else { return [] }
+        return ingredients.filter { $0.name.lowercased().contains(q) || $0.aliases.contains { $0.contains(q) } }
+            .sorted { ($0.name.lowercased().hasPrefix(q) ? 0 : 1, $0.name) < ($1.name.lowercased().hasPrefix(q) ? 0 : 1, $1.name) }
     }
 
     public subscript(id: String) -> IngredientInfo? { byID[id].map { ingredients[$0] } }

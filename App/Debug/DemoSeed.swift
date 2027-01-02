@@ -137,6 +137,7 @@ enum DebugLaunch {
         switch UserDefaults.standard.string(forKey: "startTab") {
         case "foodLog", "food": .food
         case "strategy", "plan": .plan
+        case "knowledge": .knowledge
         case "progress": .summary
         default: nil
         }

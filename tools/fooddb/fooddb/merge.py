@@ -24,6 +24,8 @@ def fill(base, extra):
         if micros[i] is None and v is not None: micros[i] = v; n += 1
     base.micros = nutrients.trim(micros)
     if not base.ingredients and extra.ingredients: base.ingredients = extra.ingredients; n += 1
+    if not base.additives and extra.additives: base.additives = extra.additives; n += 1
+    if not base.nova and extra.nova: base.nova = extra.nova; n += 1
     if not base.serving and extra.serving: base.serving = extra.serving; n += 1
     return n
 

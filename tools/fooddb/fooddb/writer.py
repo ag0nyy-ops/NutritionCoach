@@ -1,5 +1,5 @@
 """Writes grocery.sqlite: the same tables the app's LocalFoodIndex reads (meta, food, fts, word), so the app opens it like the bundled
-foods.sqlite, plus two of its own: alias (more barcodes for a row) and detail (the ingredients list, raw-deflate, for the ingredient explainer)."""
+foods.sqlite, plus two of its own: alias (more barcodes for a row) and detail (the ingredients list, raw-deflate, plus Open Food Facts' additive codes and NOVA group, for the ingredient explainer)."""
 import json, os, sqlite3, zlib
 from collections import Counter
 from . import text, gtin
@@ -14,7 +14,7 @@ CREATE INDEX food_chain ON food(brand, category) WHERE kind = 3;
 CREATE VIRTUAL TABLE fts USING fts5(name, brand, tokenize='porter unicode61 remove_diacritics 2');
 CREATE TABLE word(term TEXT PRIMARY KEY, docs INT) WITHOUT ROWID;
 CREATE TABLE alias(barcode TEXT PRIMARY KEY, target TEXT) WITHOUT ROWID;
-CREATE TABLE detail(id INTEGER PRIMARY KEY, ingredients BLOB);
+CREATE TABLE detail(id INTEGER PRIMARY KEY, ingredients BLOB, additives TEXT, nova INT);
 """
 BRANDED, OFF_KIND = 4, 5
 
@@ -52,7 +52,8 @@ def write(path, rows, aliases, version, sources, extra_meta=None):
         db.execute("INSERT INTO fts(rowid, name, brand) VALUES (?,?,?)", (rid, name, brand))
         for w in set(text.words(name) + text.words(brand)):
             if len(w) >= 3: words[w] += 1
-        if r.ingredients: db.execute("INSERT INTO detail(id, ingredients) VALUES (?,?)", (rid, deflate(r.ingredients)))
+        if r.ingredients or r.additives or r.nova:
+            db.execute("INSERT INTO detail(id, ingredients, additives, nova) VALUES (?,?,?,?)", (rid, deflate(r.ingredients) if r.ingredients else None, r.additives, r.nova))
     db.executemany("INSERT INTO word(term, docs) VALUES (?,?)", sorted(words.items()))
     db.executemany("INSERT OR IGNORE INTO alias(barcode, target) VALUES (?,?)", sorted(aliases.items()))
     meta = {"bundle": str(version), "micros": ",".join(MICRO_NAMES), "sources": json.dumps(sources, separators=(",", ":")),

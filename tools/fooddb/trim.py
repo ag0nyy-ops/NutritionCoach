@@ -46,8 +46,8 @@ def write(full, out, ids):
         db.execute("INSERT INTO fts(rowid, name, brand) VALUES (?,?,?)", (rid, name, brand))
         for w in set(text.words(name) + text.words(brand)):
             if len(w) >= 3: words[w] += 1
-        d = full.execute("SELECT ingredients FROM detail WHERE id = ?", (old,)).fetchone()
-        if d: db.execute("INSERT INTO detail(id, ingredients) VALUES (?,?)", (rid, d[0]))
+        d = full.execute("SELECT ingredients, additives, nova FROM detail WHERE id = ?", (old,)).fetchone()
+        if d: db.execute("INSERT INTO detail(id, ingredients, additives, nova) VALUES (?,?,?,?)", (rid, *d))
         kept.append(row[5])
     db.executemany("INSERT INTO word(term, docs) VALUES (?,?)", sorted(words.items()))
     targets = set(kept)

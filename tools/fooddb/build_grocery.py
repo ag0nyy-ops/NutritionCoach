@@ -46,6 +46,8 @@ def main(argv=None):
     stats["barcodes"] = len(merged); stats["search rows"] = len(rows); stats["aliases"] = len(aliases)
     stats["from usda only"] = masks[merge.USDA]; stats["usda filled from off"] = masks[merge.USDA | merge.OFF]; stats["off only"] = masks[merge.OFF]
     stats["with ingredients"] = sum(1 for m in merged.values() if m.rec.ingredients)
+    stats["with additives"] = sum(1 for m in merged.values() if m.rec.additives)
+    stats["with nova group"] = sum(1 for m in merged.values() if m.rec.nova)
     stats["with caffeine"] = sum(1 for m in merged.values() if nutrients.micro(m.rec.micros, "caffeine") is not None)
     off_used = masks[merge.OFF] + masks[merge.USDA | merge.OFF] > 0
     writer.write(a.out, rows, aliases, a.version, source_list(a.usda, a.off, off_used))

@@ -22,7 +22,8 @@ def usda_zip(path, foods, layout="lines"):
 
 OFF_COLS = ["code", "product_name", "brands", "countries_en", "serving_size", "serving_quantity", "ingredients_text", "categories_en",
             "energy-kcal_100g", "proteins_100g", "carbohydrates_100g", "fat_100g", "fiber_100g", "sugars_100g", "sodium_100g",
-            "saturated-fat_100g", "cholesterol_100g", "caffeine_100g", "vitamin-c_100g", "unique_scans_n", "last_modified_t"]
+            "saturated-fat_100g", "cholesterol_100g", "caffeine_100g", "vitamin-c_100g", "unique_scans_n", "last_modified_t",
+            "additives_tags", "nova_group"]
 
 def off_csv(path, rows):
     with gzip.open(path, "wt", encoding="utf8", newline="") as f:
@@ -79,6 +80,7 @@ def build(folder, quiet=True):
          "proteins_100g": 7.5, "carbohydrates_100g": 84, "fat_100g": 0.4, "vitamin-c_100g": 0.0214, "unique_scans_n": 900, "last_modified_t": 1760000000},
         {"code": "042100005264", "product_name": "Granola Bar", "brands": "Acme", "countries_en": "United States", "energy-kcal_100g": 450,
          "proteins_100g": 8, "carbohydrates_100g": 64, "fat_100g": 18, "sodium_100g": 0.2, "ingredients_text": "oats, sugar, palm oil",
+         "additives_tags": "en:e322,en:e500ii", "nova_group": "4",
          "serving_size": "1 bar (40 g)", "serving_quantity": 40, "unique_scans_n": 50, "last_modified_t": 1760000000},
         {"code": "5000000000000", "product_name": "Biscuits", "brands": "UK Only", "countries_en": "United Kingdom", "energy-kcal_100g": 480,
          "proteins_100g": 6, "carbohydrates_100g": 65, "fat_100g": 22},
@@ -130,6 +132,8 @@ class Build(unittest.TestCase):
         self.assertEqual(hit, [("usda:1",)])
         ingredients = self.db.execute("SELECT ingredients FROM detail JOIN food USING(id) WHERE key = 'usda:1'").fetchone()[0]
         self.assertEqual(writer.inflate(ingredients), "MILLED CORN, SUGAR, SALT")
+        bar = self.db.execute("SELECT ingredients, additives, nova FROM detail JOIN food USING(id) WHERE key = 'off:42100005264'").fetchone()
+        self.assertEqual((writer.inflate(bar[0]), bar[1], bar[2]), ("oats, sugar, palm oil", "e322,e500ii", 4))
 
     def test_lookup(self):
         self.assertEqual(writer.lookup(self.out, "0036000291452")[0], "usda:1")

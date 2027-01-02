@@ -7,7 +7,7 @@ from build_foods import core_and_micros  # noqa: E402
 
 class Record:
     """One product as one source describes it."""
-    __slots__ = ("source", "id", "code", "name", "brand", "category", "core", "micros", "serving", "ingredients", "date", "popularity")
+    __slots__ = ("source", "id", "code", "name", "brand", "category", "core", "micros", "serving", "ingredients", "additives", "nova", "date", "popularity")
     def __init__(self, **kw):
         for k in self.__slots__: setattr(self, k, kw.get(k))
 
@@ -99,8 +99,12 @@ def off_products(path, us_only=True):
             brand = (r.get("brands") or "").split(",")[0].strip()
             cats = [c.strip() for c in (r.get("categories_en") or "").split(",") if c.strip()]
             t = _num(r.get("last_modified_t")) or 0
+            # "en:e322i,en:e500" -> "e322i,e500". nova_group: 1 unprocessed ... 4 ultra-processed
+            additives = ",".join(a.strip().split(":")[-1].lower() for a in (r.get("additives_tags") or "").split(",") if a.strip())
+            nova = int(_num(r.get("nova_group")) or 0)
             yield Record(source="off", id=code, code=code, name=name[:120], brand=brand, category=cats[-1] if cats else "",
                          core=core, micros=nutrients.trim(micros), serving=serving, ingredients=(r.get("ingredients_text") or r.get("ingredients_text_en") or "").strip(),
+                         additives=additives or None, nova=nova if 1 <= nova <= 4 else None,
                          date=datetime.datetime.fromtimestamp(t, datetime.timezone.utc).replace(tzinfo=None) if t else datetime.datetime(2000, 1, 1),
                          popularity=int(_num(r.get("unique_scans_n")) or 0))
 

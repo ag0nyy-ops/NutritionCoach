@@ -1,0 +1,16 @@
+{
+ "chain": "Cheddar's Scratch Kitchen",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://media.cheddars.com/images/site/pdf/Cheddars_Nutrition_Guide.pdf", "what": "Cheddar's Scratch Kitchen nutrition guide, 'Printed information effective: November 2, 2026' (9 pages), linked as 'VIEW AND PRINT' from https://www.cheddars.com/nutritional-info.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed. The PDF says sides and sauces are included unless listed under the dish, and choice-of-side nutrition is not included. Rows the PDF indents under a dish (fries, coleslaw, dressings, add-ons) are components with that dish in used_in. The six rows after 'Cheddar's Trio Sampler (Choice of 3)' are the sampler-size choices. Lunch, gluten-friendly, family-size and party-pan rows carry that menu in brackets. 'Side - ' and '(where available)' were moved out of names (the latter into note); 'less than 1 g' is kept as '<1'. Values are as printed, including the gluten-friendly half rack of ribs, which the PDF lists with the same values as the regular full rack.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Made From Scratch Sides", "Dressings & Dipping Sauces", "Sides, dressings and add-ons", "Family-Size Sides"],
+  "note": "Entrées include their listed sauce and the sides named in the dish; add a side row for each choice of side."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

@@ -1,0 +1,17 @@
+{
+ "chain": "Del Taco",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://deltaco.com/files/pdf/2026/nutritional-11-2026.pdf", "what": "Del Taco Menu Items - Nutritional List (November 2026), the PDF that deltaco.com/nutrition links to. 4 pages.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every item row of the PDF was copied as printed. The column headers are printed rotated; the order (serving, calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars, protein) was checked against the values (e.g. sodium ranges, sugars never above carbs). Food servings are in grams; drinks give the cup size in fluid ounces. Sizes printed in parentheses (Large/Regular/Small) or as a shake prefix are moved to the serving. The meal rows (pages 2-3) only give calorie ranges for the item plus fries and a drink, so they are left out. The PDF excludes limited-time and test items, applies to company-owned restaurants, and says fountain drinks and iced tea vary by location. Allergens were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": ["Small", "Regular", "Large", "Mini", "16 fl oz", "24 fl oz", "40 fl oz"],
+  "component_sections": ["Sauce Packets"],
+  "note": "No per-ingredient or build-your-own data is published; only hot sauce and ketchup packets can be added on."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

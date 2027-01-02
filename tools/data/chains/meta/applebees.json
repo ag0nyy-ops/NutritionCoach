@@ -1,0 +1,28 @@
+{
+ "chain": "Applebee's",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://www.applebees.com/en/nutrition",
+   "what": "Applebee's's nutrition page, which links its interactive nutrition menu",
+   "used_for": "finding the official menu"
+  },
+  {
+   "url": "https://restaurant.nutritionix.com/applebees/landing",
+   "what": "Applebee's's interactive nutrition and allergen menu run by Nutritionix for the chain (its data file, generated 2026-12-22): calories, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein per item.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every active item in every category of the interactive menu was copied from its data file. Items listed in more than one category are kept once. Sizes and counts that are part of an item's name (like '10 oz', '6 Count' or 'To-Go Cup') are moved into the serving. Names and values are as published, typos included. Applebee's embeds this menu at applebees.com/en/nutrition/interactive-menu. Most dishes have no printed totals in the file; their values are the menu's own sum of the dish's default ingredients, rounded here with US label rounding rules. Drinks, kids' desserts and the appetizer trio dips only appear as build-your-own choices with no default, so they are not included. Wing flavors, dipping sauces and dressings appear as separate rows only in catering sizes; at regular size they are build choices in the menu and are not included. Sizes in names (6 oz, Half Rack, Serves 6-8) are kept in the name.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sizes",
+  "component_sections": [],
+  "note": "Each dish is listed whole. Add-ons, sauces and dressings are separate rows marked as components."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

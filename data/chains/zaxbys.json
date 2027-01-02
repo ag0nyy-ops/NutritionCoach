@@ -1,0 +1,4714 @@
+{
+ "chain": "Zaxby's",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.zaxbys.com/uploads/ZAX_NAI_Guide_Digital_2_01ab6bbb57.pdf",
+   "what": "Zaxby's Nutrition & Allergen Guide ('Revised in November 2025'), linked as Nutrition/Allergens on zaxbys.com/menu. Page 1 is nutrition, page 2 allergens.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was copied as printed. Columns: Calories, Total Fat, Saturated Fat, Trans Fat, Cholesterol, Sodium, Total Carbohydrates, Dietary Fiber, Sugars, Protein; the guide has no serving-size or calories-from-fat column, so those are left empty except where a section label gives a portion (sauces 2 oz or 8 oz by volume, dry rubs 0.7 oz, dressings 1 oz packet, wings and fingers by the piece, kids milk and juice in oz). Section labels are printed rotated down the page edge; rows were matched to them by position. The dip-cup vs 2 oz split in the sauces block follows the label positions and the values (the 2 oz wing sauces are a quarter of their 8 oz rows). Three values carry a 't' footnote mark the guide doesn't explain (Garden Cobb Zalad protein, Boneless Wings Meal (5) calories, Chicken Bacon Ranch Loaded Fries protein); the number was kept. Add Bacon (2 Slices) prints 38 g fat for 60 calories and the peach teas print more sugar than carbs; kept as printed and noted. Drink cup sizes (Kidz, Small, Medium, Large, Gallon) are not given in ounces. Allergen page items with no nutrition row (half orders of cheesecake and white cheddar bites, tater chips basket) were left out. Allergen columns were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": [
+   "Kidz",
+   "Small",
+   "Medium",
+   "Large",
+   "Gallon",
+   "Regular",
+   "1 piece",
+   "5 pieces"
+  ],
+  "component_sections": [
+   "Sandwich add-ons",
+   "Sauces (dip cups)",
+   "Sauces (2 oz portion)",
+   "Sauces (8 oz portion)",
+   "Dry rubs (0.7 oz portion)",
+   "Dressings (1 oz packet)"
+  ],
+  "note": "Wings and chicken fingers are given per piece and per 5, plain or tossed in each sauce, so a wing or finger order can be built by piece count and sauce. A la carte wings and Buffalo fingers exclude Ranch, and a la carte fingers exclude Zax Sauce; add those from the sauce rows. Plates and meals exclude the drink. Buffalo items use Tongue Torch by default."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found. The guide writes Hot Honey Mustard as HHM in wing rows."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Zalads",
+   "name": "The Grilled House Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": null,
+    "fat_g": 27,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 1600,
+    "carb_g": 34,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 48
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Fried House Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": null,
+    "fat_g": 37,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1920,
+    "carb_g": 42,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Garden House Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 25,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 700,
+    "carb_g": 33,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Grilled Cobb Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": null,
+    "fat_g": 51,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 320,
+    "sodium_mg": 1780,
+    "carb_g": 35,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 56
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Fried Cobb Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": null,
+    "fat_g": 61,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 280,
+    "sodium_mg": 2090,
+    "carb_g": 41,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Garden Cobb Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 49,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 225,
+    "sodium_mg": 870,
+    "carb_g": 34,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 25
+   },
+   "note": "protein printed with a 't' footnote mark the guide doesn't explain"
+  },
+  {
+   "section": "Zalads",
+   "name": "The Grilled Asian Zensation Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1850,
+    "carb_g": 54,
+    "fiber_g": 7,
+    "sugar_g": 18,
+    "protein_g": 39
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Fried Asian Zensation Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 2160,
+    "carb_g": 62,
+    "fiber_g": 6,
+    "sugar_g": 18,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Garden Asian Zensation Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 940,
+    "carb_g": 53,
+    "fiber_g": 6,
+    "sugar_g": 18,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Grilled Blue Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 1760,
+    "carb_g": 34,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Fried Blue Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": null,
+    "fat_g": 39,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 2890,
+    "carb_g": 43,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 39
+   }
+  },
+  {
+   "section": "Zalads",
+   "name": "The Garden Blue Zalad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 22,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 860,
+    "carb_g": 32,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Kickin' Chicken Sandwich Only",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": null,
+    "fat_g": 39,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 2760,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Grilled Chicken Sandwich Only",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1440,
+    "carb_g": 35,
+    "fiber_g": 3,
+    "sugar_g": 8,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Nibblerz™ Only",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 960,
+    "cal_from_fat": null,
+    "fat_g": 56,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 2710,
+    "carb_g": 76,
+    "fiber_g": 4,
+    "sugar_g": 16,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Signature Sandwich Only with Zax Sauce",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": null,
+    "fat_g": 32,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 2200,
+    "carb_g": 45,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Signature Sandwich Only with Spicy Zax Sauce",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 2260,
+    "carb_g": 45,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Sandwich add-ons",
+   "name": "Add Cheese (1 Slice)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 190,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sandwich add-ons",
+   "name": "Add Bacon (2 Slices)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": null,
+    "fat_g": 38,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 230,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "note": "the PDF prints 38 g fat for 60 calories, which cannot both be right; kept as printed"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Chicken Finger Plate (4)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1110,
+    "cal_from_fat": null,
+    "fat_g": 60,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 3230,
+    "carb_g": 98,
+    "fiber_g": 8,
+    "sugar_g": 16,
+    "protein_g": 45
+   },
+   "note": "drink not included (guide footnote 3)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Chicken Finger Plate (5)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1190,
+    "cal_from_fat": null,
+    "fat_g": 64,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 3640,
+    "carb_g": 101,
+    "fiber_g": 8,
+    "sugar_g": 16,
+    "protein_g": 54
+   },
+   "note": "drink not included (guide footnote 3)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Chicken Finger Plate (6)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1430,
+    "cal_from_fat": null,
+    "fat_g": 83,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 4560,
+    "carb_g": 109,
+    "fiber_g": 8,
+    "sugar_g": 19,
+    "protein_g": 64
+   },
+   "note": "drink not included (guide footnote 3)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Buffalo Chicken Finger Plate (4)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1130,
+    "cal_from_fat": null,
+    "fat_g": 62,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 3750,
+    "carb_g": 98,
+    "fiber_g": 8,
+    "sugar_g": 15,
+    "protein_g": 46
+   },
+   "note": "drink not included (guide footnote 3); Buffalo sauce is Tongue Torch by default (guide footnote 4)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Buffalo Chicken Finger Plate (5)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1220,
+    "cal_from_fat": null,
+    "fat_g": 66,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 4340,
+    "carb_g": 102,
+    "fiber_g": 8,
+    "sugar_g": 15,
+    "protein_g": 55
+   },
+   "note": "drink not included (guide footnote 3); Buffalo sauce is Tongue Torch by default (guide footnote 4)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Buffalo Chicken Finger Plate (6)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1460,
+    "cal_from_fat": null,
+    "fat_g": 86,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 5220,
+    "carb_g": 108,
+    "fiber_g": 8,
+    "sugar_g": 16,
+    "protein_g": 65
+   },
+   "note": "drink not included (guide footnote 3); Buffalo sauce is Tongue Torch by default (guide footnote 4)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Boneless Wings & Things",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1420,
+    "cal_from_fat": null,
+    "fat_g": 83,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 4660,
+    "carb_g": 111,
+    "fiber_g": 8,
+    "sugar_g": 7,
+    "protein_g": 62
+   },
+   "note": "drink not included (guide footnote 3)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Buffalo Boneless Wings & Things",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1520,
+    "cal_from_fat": null,
+    "fat_g": 91,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 4960,
+    "carb_g": 117,
+    "fiber_g": 8,
+    "sugar_g": 11,
+    "protein_g": 59
+   },
+   "note": "drink not included (guide footnote 3); Buffalo sauce is Tongue Torch by default (guide footnote 4)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Traditional Wings & Things",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1440,
+    "cal_from_fat": null,
+    "fat_g": 88,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 265,
+    "sodium_mg": 4520,
+    "carb_g": 84,
+    "fiber_g": 6,
+    "sugar_g": 7,
+    "protein_g": 59
+   },
+   "note": "drink not included (guide footnote 3)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Buffalo Traditional Wings & Things",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1450,
+    "cal_from_fat": null,
+    "fat_g": 89,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 265,
+    "sodium_mg": 4850,
+    "carb_g": 83,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 79
+   },
+   "note": "drink not included (guide footnote 3); Buffalo sauce is Tongue Torch by default (guide footnote 4)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Boneless Wings Meal (5)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": null,
+    "fat_g": 53,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 2660,
+    "carb_g": 95,
+    "fiber_g": 7,
+    "sugar_g": 3,
+    "protein_g": 31
+   },
+   "note": "drink not included (guide footnote 3); calories printed with a 't' footnote mark the guide doesn't explain"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Traditional Wings Meal (5)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1030,
+    "cal_from_fat": null,
+    "fat_g": 61,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 195,
+    "sodium_mg": 2780,
+    "carb_g": 70,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 51
+   },
+   "note": "drink not included (guide footnote 3)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Big Zax Snak Meal",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": null,
+    "fat_g": 48,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 2650,
+    "carb_g": 80,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 36
+   },
+   "note": "drink not included (guide footnote 3)"
+  },
+  {
+   "section": "Most popular (plates and meals)",
+   "name": "Buffalo Big Zax Snak Meal",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 900,
+    "cal_from_fat": null,
+    "fat_g": 50,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 2980,
+    "carb_g": 79,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 36
+   },
+   "note": "drink not included (guide footnote 3); Buffalo sauce is Tongue Torch by default (guide footnote 4)"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings (No Sauce)",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 72,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 11,
+    "sodium_mg": 220,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1); protein only"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings - Wimpy",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 74,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 11,
+    "sodium_mg": 316,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings - Tongue Torch",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 74,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 11,
+    "sodium_mg": 338,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings - Nuclear",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 74,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 11,
+    "sodium_mg": 326,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings - Buffalo Garlic Blaze",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 82,
+    "cal_from_fat": null,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 12,
+    "sodium_mg": 376,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings - HHM",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 12,
+    "sodium_mg": 272,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings - Sweet & Spicy",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 82,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 258,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings - Teriyaki",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 11,
+    "sodium_mg": 282,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 1 piece",
+   "name": "Boneless Wings - BBQ",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 270,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings (No Sauce)",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1100,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1); protein only"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings - Wimpy",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1580,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings - Tongue Torch",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1690,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings - Nuclear",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1630,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings - Buffalo Garlic Blaze",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1880,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings - HHM",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": null,
+    "fat_g": 26,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1360,
+    "carb_g": 32,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings - Sweet & Spicy",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1290,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings - Teriyaki",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1410,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Boneless wings, 5 pieces",
+   "name": "Boneless Wings - BBQ",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1350,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 22
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings (No Sauce)",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 200,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 8
+   },
+   "note": "Ranch not included (guide footnote 1); protein only"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings - Wimpy",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 300,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings - Tongue Torch",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 320,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings - Nuclear",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 330,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings - Buffalo Garlic Blaze",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 370,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings - HHM",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 260,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings - Sweet & Spicy",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 240,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 9
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings - Teriyaki",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 280,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 9
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 1 piece",
+   "name": "Traditional Wings - BBQ",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 280,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 9
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings (No Sauce)",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 980,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 42
+   },
+   "note": "Ranch not included (guide footnote 1); protein only"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings - Wimpy",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 1520,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 43
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings - Tongue Torch",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 1580,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 43
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings - Nuclear",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 1660,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 43
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings - Buffalo Garlic Blaze",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 190,
+    "sodium_mg": 1820,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 43
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings - HHM",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 190,
+    "sodium_mg": 1290,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 43
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings - Sweet & Spicy",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 1210,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 43
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings - Teriyaki",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 1390,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 43
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Traditional wings, 5 pieces",
+   "name": "Traditional Wings - BBQ",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 1390,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 43
+   },
+   "note": "Ranch not included (guide footnote 1)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger (No Sauce)",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 410,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger - Wimpy",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 560,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger - Tongue Torch",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 590,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger - Nuclear",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 560,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger - Buffalo Garlic Blaze",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 650,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger - HHM",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 500,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger - Sweet & Spicy",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 480,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger - Teriyaki",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 540,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 1 piece",
+   "name": "Chicken Finger - BBQ",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 550,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 9
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger (No Sauce)",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 2030,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 45
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger - Wimpy",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2790,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 46
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger - Tongue Torch",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2960,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 46
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger - Nuclear",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2800,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 46
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger - Buffalo Garlic Blaze",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 28,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 3260,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 46
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger - HHM",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": null,
+    "fat_g": 32,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 2510,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 46
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger - Sweet & Spicy",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 2380,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 46
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger - Teriyaki",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2690,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 47
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Chicken fingers, 5 pieces",
+   "name": "Chicken Finger - BBQ",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 2720,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 46
+   },
+   "note": "Zax Sauce not included (guide footnote 2)"
+  },
+  {
+   "section": "Treats",
+   "name": "Chocolate Chip Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 125,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Treats",
+   "name": "Fried Cheesecake Bites (No Sauce)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 700,
+    "carb_g": 53,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Treats",
+   "name": "Handcrafted Vanilla Milkshake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 60,
+    "sodium_mg": 600,
+    "carb_g": 94,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Treats",
+   "name": "Handcrafted Strawberry Milkshake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 60,
+    "sodium_mg": 600,
+    "carb_g": 121,
+    "fiber_g": 1,
+    "sugar_g": 110,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Treats",
+   "name": "Handcrafted Chocolate Milkshake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.5,
+    "chol_mg": 60,
+    "sodium_mg": 670,
+    "carb_g": 119,
+    "fiber_g": 0,
+    "sugar_g": 111,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Treats",
+   "name": "Handcrafted Birthday Cake Milkshake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0.5,
+    "chol_mg": 60,
+    "sodium_mg": 600,
+    "carb_g": 129,
+    "fiber_g": 0,
+    "sugar_g": 113,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Sauces (dip cups)",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "dip cup",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 210,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sauces (dip cups)",
+   "name": "Ranch Sauce",
+   "kind": "component",
+   "serving": "dip cup",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 290,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sauces (dip cups)",
+   "name": "Zax Sauce®",
+   "kind": "component",
+   "serving": "dip cup",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 510,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sauces (dip cups)",
+   "name": "Spicy Zax Sauce®",
+   "kind": "component",
+   "serving": "dip cup",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 720,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "Tongue Torch®",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 950,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "BBQ",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "Sweet & Spicy",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "Wimpy™",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1180,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "Nuclear™",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1290,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "Buffalo Garlic Blaze",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1730,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "Hot Honey Mustard",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 640,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "Teriyaki",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 850,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sauces (2 oz portion)",
+   "name": "Strawberry Sauce",
+   "kind": "component",
+   "serving": "2 oz by volume",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Ranch",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 990,
+    "cal_from_fat": null,
+    "fat_g": 105,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0.5,
+    "chol_mg": 75,
+    "sodium_mg": 1830,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": null,
+    "fat_g": 75,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1360,
+    "carb_g": 48,
+    "fiber_g": 1,
+    "sugar_g": 38,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Zax Sauce®",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 1040,
+    "cal_from_fat": null,
+    "fat_g": 102,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0.5,
+    "chol_mg": 85,
+    "sodium_mg": 3500,
+    "carb_g": 30,
+    "fiber_g": 3,
+    "sugar_g": 21,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Spicy Zax Sauce®",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 920,
+    "cal_from_fat": null,
+    "fat_g": 89,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 3950,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 19,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Wimpy™",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 4720,
+    "carb_g": 41,
+    "fiber_g": 4,
+    "sugar_g": 28,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Tongue Torch®",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 5780,
+    "carb_g": 23,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Nuclear™",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 5170,
+    "carb_g": 19,
+    "fiber_g": 5,
+    "sugar_g": 7,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Buffalo Garlic Blaze",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": null,
+    "fat_g": 49,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 6940,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Hot Honey Mustard",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": null,
+    "fat_g": 65,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 2550,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 33,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Sweet & Spicy",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2280,
+    "carb_g": 132,
+    "fiber_g": 1,
+    "sugar_g": 111,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "Teriyaki",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": null,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 3400,
+    "carb_g": 99,
+    "fiber_g": 1,
+    "sugar_g": 83,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Sauces (8 oz portion)",
+   "name": "BBQ",
+   "kind": "component",
+   "serving": "8 oz by volume",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2300,
+    "carb_g": 77,
+    "fiber_g": 3,
+    "sugar_g": 62,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Dry rubs (0.7 oz portion)",
+   "name": "Lemon Pepper Dry Rub Seasoning",
+   "kind": "component",
+   "serving": "0.7 oz by volume",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3720,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dry rubs (0.7 oz portion)",
+   "name": "Garlic Parmesan Dry Rub Seasoning",
+   "kind": "component",
+   "serving": "0.7 oz by volume",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": null,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2650,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dry rubs (0.7 oz portion)",
+   "name": "Nashville Hot Dry Rub Seasoning",
+   "kind": "component",
+   "serving": "0.7 oz by volume",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 620,
+    "carb_g": 14,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Dressings (1 oz packet)",
+   "name": "Blue Cheese",
+   "kind": "component",
+   "serving": "1 oz packet",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 270,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Dressings (1 oz packet)",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "1 oz packet",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 170,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dressings (1 oz packet)",
+   "name": "Lite Vinaigrette",
+   "kind": "component",
+   "serving": "1 oz packet",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dressings (1 oz packet)",
+   "name": "Ranch",
+   "kind": "component",
+   "serving": "1 oz packet",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 230,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Dressings (1 oz packet)",
+   "name": "Citrus Vinaigrette",
+   "kind": "component",
+   "serving": "1 oz packet",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Chicken Bacon Ranch Loaded Fries",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1300,
+    "cal_from_fat": null,
+    "fat_g": 114,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 3150,
+    "carb_g": 88,
+    "fiber_g": 8,
+    "sugar_g": 3,
+    "protein_g": 62
+   },
+   "note": "protein printed with a 't' footnote mark the guide doesn't explain"
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Fried White Cheddar Bites",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": null,
+    "fat_g": 46,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1,
+    "chol_mg": 75,
+    "sodium_mg": 1550,
+    "carb_g": 46,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Crinkle Fries - Regular",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 580,
+    "carb_g": 47,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Crinkle Fries - Large",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 930,
+    "carb_g": 75,
+    "fiber_g": 7,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Cole Slaw - side",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 10,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 170,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Texas Toast - 1 slice",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 340,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Texas Toast - Basket",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1020,
+    "carb_g": 57,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Fried Pickles",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2150,
+    "carb_g": 42,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Asian Slaw - side",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sides (sauces not included)",
+   "name": "Veggie Eggroll - 1 Eggroll",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids meals",
+   "name": "Kiddie Finger® with Zax Sauce",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1330,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 19
+   },
+   "note": "entree only; side, drink and treat not included (guide footnote 6)"
+  },
+  {
+   "section": "Kids meals",
+   "name": "Kiddie Cheese® Sandwich Only",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1060,
+    "carb_g": 39,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 11
+   },
+   "note": "entree only; side, drink and treat not included (guide footnote 6)"
+  },
+  {
+   "section": "Kids meals",
+   "name": "Kid's Crinkle Fries",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 28,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids meals",
+   "name": "Goldfish Giant Grahams, Vanilla",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Kids meals",
+   "name": "Rice Krispie Treat",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": null,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids drinks",
+   "name": "Milk",
+   "kind": "item",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 125,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids drinks",
+   "name": "Chocolate Milk",
+   "kind": "item",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 220,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids drinks",
+   "name": "Apple Juice",
+   "kind": "item",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 68,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 103,
+    "fiber_g": 0,
+    "sugar_g": 100,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 137,
+    "fiber_g": 0,
+    "sugar_g": 133,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Gallon",
+   "nutrients": {
+    "cal": 1750,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 438,
+    "fiber_g": 0,
+    "sugar_g": 425,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Gallon",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 100,
+    "fiber_g": 0,
+    "sugar_g": 100,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 133,
+    "fiber_g": 0,
+    "sugar_g": 133,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 98,
+    "fiber_g": 0,
+    "sugar_g": 96,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 130,
+    "fiber_g": 0,
+    "sugar_g": 128,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 61,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 91,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 121,
+    "fiber_g": 0,
+    "sugar_g": 121,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 101,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 134,
+    "fiber_g": 0,
+    "sugar_g": 134,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Hi-C Flashin' Fruit Punch",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Hi-C Flashin' Fruit Punch",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Hi-C Flashin' Fruit Punch",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 106,
+    "fiber_g": 0,
+    "sugar_g": 103,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Hi-C Flashin' Fruit Punch",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 141,
+    "fiber_g": 0,
+    "sugar_g": 138,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 99,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 132,
+    "fiber_g": 0,
+    "sugar_g": 132,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 135,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mello Yello",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mello Yello",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mello Yello",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 109,
+    "fiber_g": 0,
+    "sugar_g": 109,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mello Yello",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 145,
+    "fiber_g": 0,
+    "sugar_g": 145,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 22,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 71,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 107,
+    "fiber_g": 0,
+    "sugar_g": 106,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 143,
+    "fiber_g": 0,
+    "sugar_g": 142,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola Cherry",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola Cherry",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola Cherry",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 107,
+    "fiber_g": 0,
+    "sugar_g": 105,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola Cherry",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 135,
+    "carb_g": 143,
+    "fiber_g": 0,
+    "sugar_g": 140,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Peach Sweet Tea",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 82,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces; the PDF prints more sugar than carbs; kept as printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Peach Sweet Tea",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 94,
+    "fiber_g": 0,
+    "sugar_g": 122,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces; the PDF prints more sugar than carbs; kept as printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Peach Sweet Tea",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 125,
+    "fiber_g": 0,
+    "sugar_g": 163,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces; the PDF prints more sugar than carbs; kept as printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Peach Unsweetened Tea",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces; the PDF prints more sugar than carbs; kept as printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Peach Unsweetened Tea",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces; the PDF prints more sugar than carbs; kept as printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Peach Unsweetened Tea",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces; the PDF prints more sugar than carbs; kept as printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Handcrafted Lemonade",
+   "kind": "item",
+   "serving": "Kidz",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Handcrafted Lemonade",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 86,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Handcrafted Lemonade",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 137,
+    "fiber_g": 0,
+    "sugar_g": 129,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Handcrafted Lemonade",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": null,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 182,
+    "fiber_g": 0,
+    "sugar_g": 172,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Handcrafted Strawberry Lemonade",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 110,
+    "fiber_g": 0,
+    "sugar_g": 100,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Handcrafted Strawberry Lemonade",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 160,
+    "fiber_g": 0,
+    "sugar_g": 147,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Handcrafted Strawberry Lemonade",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": null,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 220,
+    "fiber_g": 0,
+    "sugar_g": 200,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Frozen Lemonade",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 76,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Drinks",
+   "name": "Frozen Strawberry Lemonade",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 103,
+    "fiber_g": 0,
+    "sugar_g": 89,
+    "protein_g": 0
+   },
+   "note": "cup sizes are not given in ounces"
+  },
+  {
+   "section": "Bottled sauce",
+   "name": "Zax Sauce® bottle",
+   "kind": "item",
+   "serving": "entire container",
+   "nutrients": {
+    "cal": 1920,
+    "cal_from_fat": null,
+    "fat_g": 208,
+    "sat_fat_g": 32,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 6580,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "House Zalad Platter - Garden",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 3260,
+    "cal_from_fat": null,
+    "fat_g": 197,
+    "sat_fat_g": 81,
+    "trans_fat_g": 0.5,
+    "chol_mg": 210,
+    "sodium_mg": 5800,
+    "carb_g": 282,
+    "fiber_g": 27,
+    "sugar_g": 35,
+    "protein_g": 118
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "House Zalad Platter - Grilled",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 4150,
+    "cal_from_fat": null,
+    "fat_g": 208,
+    "sat_fat_g": 83,
+    "trans_fat_g": 0.5,
+    "chol_mg": 780,
+    "sodium_mg": 11240,
+    "carb_g": 291,
+    "fiber_g": 30,
+    "sugar_g": 37,
+    "protein_g": 304
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "House Zalad Platter - Fried",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 4790,
+    "cal_from_fat": null,
+    "fat_g": 268,
+    "sat_fat_g": 91,
+    "trans_fat_g": 0.5,
+    "chol_mg": 545,
+    "sodium_mg": 13130,
+    "carb_g": 338,
+    "fiber_g": 27,
+    "sugar_g": 35,
+    "protein_g": 282
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "House Zalad Platter - Half & Half",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 4470,
+    "cal_from_fat": null,
+    "fat_g": 238,
+    "sat_fat_g": 87,
+    "trans_fat_g": 0.5,
+    "chol_mg": 665,
+    "sodium_mg": 12180,
+    "carb_g": 315,
+    "fiber_g": 28,
+    "sugar_g": 36,
+    "protein_g": 293
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Cobb Zalad Platter - Grilled",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 4850,
+    "cal_from_fat": null,
+    "fat_g": 392,
+    "sat_fat_g": 99,
+    "trans_fat_g": 1,
+    "chol_mg": 1935,
+    "sodium_mg": 12530,
+    "carb_g": 297,
+    "fiber_g": 30,
+    "sugar_g": 42,
+    "protein_g": 360
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Cobb Zalad Platter - Fried",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5480,
+    "cal_from_fat": null,
+    "fat_g": 451,
+    "sat_fat_g": 107,
+    "trans_fat_g": 1,
+    "chol_mg": 1690,
+    "sodium_mg": 14410,
+    "carb_g": 344,
+    "fiber_g": 27,
+    "sugar_g": 40,
+    "protein_g": 337
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Cobb Zalad Platter - Half & Half",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5160,
+    "cal_from_fat": null,
+    "fat_g": 421,
+    "sat_fat_g": 103,
+    "trans_fat_g": 1,
+    "chol_mg": 1815,
+    "sodium_mg": 13470,
+    "carb_g": 320,
+    "fiber_g": 28,
+    "sugar_g": 41,
+    "protein_g": 348
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Asian Zensation Zalad Platter - Garden",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 3770,
+    "cal_from_fat": null,
+    "fat_g": 170,
+    "sat_fat_g": 28,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 9700,
+    "carb_g": 503,
+    "fiber_g": 30,
+    "sugar_g": 191,
+    "protein_g": 75
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Asian Zensation Zalad Platter - Grilled",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 4660,
+    "cal_from_fat": null,
+    "fat_g": 181,
+    "sat_fat_g": 31,
+    "trans_fat_g": 0,
+    "chol_mg": 575,
+    "sodium_mg": 15140,
+    "carb_g": 513,
+    "fiber_g": 33,
+    "sugar_g": 193,
+    "protein_g": 261
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Asian Zensation Zalad Platter - Fried",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5300,
+    "cal_from_fat": null,
+    "fat_g": 241,
+    "sat_fat_g": 39,
+    "trans_fat_g": 0,
+    "chol_mg": 335,
+    "sodium_mg": 17020,
+    "carb_g": 560,
+    "fiber_g": 30,
+    "sugar_g": 191,
+    "protein_g": 238
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Asian Zensation Zalad Platter - Half & Half",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 4980,
+    "cal_from_fat": null,
+    "fat_g": 211,
+    "sat_fat_g": 35,
+    "trans_fat_g": 0,
+    "chol_mg": 455,
+    "sodium_mg": 16080,
+    "carb_g": 536,
+    "fiber_g": 32,
+    "sugar_g": 192,
+    "protein_g": 250
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Zaxby's Signature Sandwich",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 820,
+    "cal_from_fat": null,
+    "fat_g": 53,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 3100,
+    "carb_g": 52,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "protein_g": 31
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "2 Nibbler Sandwiches",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": null,
+    "fat_g": 41,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1910,
+    "carb_g": 52,
+    "fiber_g": 3,
+    "sugar_g": 11,
+    "protein_g": 25
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Grilled Chicken Sandwich",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": null,
+    "fat_g": 29,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1610,
+    "carb_g": 36,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 38
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Texas Toast Platter (Half Piece)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Tater Chips Platter (Chips Only)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5670,
+    "cal_from_fat": null,
+    "fat_g": 351,
+    "sat_fat_g": 50,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 16900,
+    "carb_g": 528,
+    "fiber_g": 55,
+    "sugar_g": 6,
+    "protein_g": 99
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Cole Slaw - Small",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 380,
+    "carb_g": 32,
+    "fiber_g": 4,
+    "sugar_g": 22,
+    "protein_g": 1
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "Cole Slaw - Large",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1160,
+    "cal_from_fat": null,
+    "fat_g": 69,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1510,
+    "carb_g": 129,
+    "fiber_g": 17,
+    "sugar_g": 88,
+    "protein_g": 5
+   },
+   "note": "catering"
+  },
+  {
+   "section": "Catering",
+   "name": "1 Nibbler (No Sauce)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 700,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 13
+   },
+   "note": "catering"
+  }
+ ],
+ "counts": {
+  "items": 202,
+  "components": 35
+ }
+}

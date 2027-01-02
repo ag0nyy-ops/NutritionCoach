@@ -1,0 +1,356 @@
+{
+ "chain": "Krispy Kreme",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.krispykreme.com/menu/doughnuts/all",
+   "what": "Krispy Kreme menu category pages (doughnuts plus the coffee-and-drinks categories: seasonal beverages, hot coffee and espresso, iced coffee and espresso, frozen lattes, chillers, Ghirardelli hot chocolate, brew box); each product page has a 'Nutritional & Allergen Info' button that links one PDF label.",
+   "used_for": "the product list, names and sections"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11202-nutrition.pdf",
+   "what": "nutrition label PDF linked from Rudolph Doughnut (https://www.krispykreme.com/menu/doughnuts/all/rudolph-doughnut)",
+   "used_for": "Rudolph Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11207-nutrition.pdf",
+   "what": "nutrition label PDF linked from Bumble Doughnut (https://www.krispykreme.com/menu/doughnuts/all/bumble-doughnut)",
+   "used_for": "Bumble Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11441-nutrition.pdf",
+   "what": "nutrition label PDF linked from Sam the Snowman Doughnut (https://www.krispykreme.com/menu/doughnuts/all/sam-the-snowman-doughnut)",
+   "used_for": "Sam the Snowman Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11415-nutrition.pdf",
+   "what": "nutrition label PDF linked from Santa Belly Doughnut (https://www.krispykreme.com/menu/doughnuts/all/santa-belly-doughnut)",
+   "used_for": "Santa Belly Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11131-nutrition.pdf",
+   "what": "nutrition label PDF linked from Caramel Toffee Cheesecake Doughnut (https://www.krispykreme.com/menu/doughnuts/all/caramel-toffee-cheesecake-doughnut)",
+   "used_for": "Caramel Toffee Cheesecake Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11137-nutrition.pdf",
+   "what": "nutrition label PDF linked from Sugar Cookie Doughnut (https://www.krispykreme.com/menu/doughnuts/all/sugar-cookie-doughnut)",
+   "used_for": "Sugar Cookie Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11088-nutrition.pdf",
+   "what": "nutrition label PDF linked from Hot Cocoa Doughnut (https://www.krispykreme.com/menu/doughnuts/all/hot-cocoa-doughnut)",
+   "used_for": "Hot Cocoa Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11005-nutrition.pdf",
+   "what": "nutrition label PDF linked from Original Glazed Doughnut (https://www.krispykreme.com/menu/doughnuts/all/original-glazed-doughnut)",
+   "used_for": "Original Glazed Doughnut"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/11210-nutrition.pdf",
+   "what": "nutrition label PDF linked from Original Glazed Kreme Filled Doughnut (https://www.krispykreme.com/menu/doughnuts/all/original-glazed-kreme-filled-doughnut)",
+   "used_for": "Original Glazed Kreme Filled Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11464-nutrition.pdf",
+   "what": "nutrition label PDF linked from Strawberry Iced Doughnut with Sprinkles (https://www.krispykreme.com/menu/doughnuts/all/strawberry-iced-with-sprinkles)",
+   "used_for": "Strawberry Iced Doughnut with Sprinkles"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11010-nutrition.pdf",
+   "what": "nutrition label PDF linked from Chocolate Iced Doughnut (https://www.krispykreme.com/menu/doughnuts/all/chocolate-iced-doughnut)",
+   "used_for": "Chocolate Iced Doughnut"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/11240-nutrition.pdf",
+   "what": "nutrition label PDF linked from Original Glazed Raspberry Filled Doughnut (https://www.krispykreme.com/menu/doughnuts/all/original-glazed-raspberry-filled-doughnut)",
+   "used_for": "Original Glazed Raspberry Filled Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/15175-nutrition.pdf",
+   "what": "nutrition label PDF linked from Original Glazed Cinnamon Roll (https://www.krispykreme.com/menu/doughnuts/all/original-glazed-cinnamon-roll)",
+   "used_for": "Original Glazed Cinnamon Roll"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/13027-nutrition.pdf",
+   "what": "nutrition label PDF linked from Original Glazed Doughnut Dots - 10ct (https://www.krispykreme.com/menu/doughnuts/all/10-count-original-glazed-doughnut-dots); 24 Count Original Glazed Doughnut Dots (https://www.krispykreme.com/menu/doughnuts/all/24-count-original-glazed-doughnut-dots)",
+   "used_for": "Original Glazed Doughnut Dots - 10ct, 24 Count Original Glazed Doughnut Dots"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/13066-nutrition.pdf",
+   "what": "nutrition label PDF linked from Assorted Doughnut Dots - 10ct (https://www.krispykreme.com/menu/doughnuts/all/10-count-assorted-doughnut-dots)",
+   "used_for": "Assorted Doughnut Dots - 10ct"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/13068-nutrition.pdf",
+   "what": "nutrition label PDF linked from 24 Count Assorted Doughnut Dots (https://www.krispykreme.com/menu/doughnuts/all/24-count-assorted-doughnut-dots)",
+   "used_for": "24 Count Assorted Doughnut Dots"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Mini+Original+Glazed+Doughnut++2ct+OLO.pdf",
+   "what": "nutrition label PDF linked from Mini Original Glazed Doughnut (https://www.krispykreme.com/menu/doughnuts/all/mini-original-glazed-doughnuts)",
+   "used_for": "Mini Original Glazed Doughnut"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Mini+Chocolate+Iced+Doughnut++2ct+OLO.pdf",
+   "what": "nutrition label PDF linked from Mini Chocolate Iced Doughnut (https://www.krispykreme.com/menu/doughnuts/all/mini-chocolate-iced-doughnut)",
+   "used_for": "Mini Chocolate Iced Doughnut"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Mini+Chocolate+Iced+Doughnut+with+Sprinkles+OLO+2+Doughnuts.pdf",
+   "what": "nutrition label PDF linked from Mini Chocolate Iced Doughnut with Holiday Sprinkles (https://www.krispykreme.com/menu/doughnuts/all/mini-chocolate-iced-with-sprinkles)",
+   "used_for": "Mini Chocolate Iced Doughnut with Holiday Sprinkles"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Mini+Strawberry+Iced+Doughnut+with+Sprinkles+2+Doughnut+OLO.pdf",
+   "what": "nutrition label PDF linked from Mini Strawberry Iced Doughnut with Sprinkles (https://www.krispykreme.com/menu/doughnuts/all/mini-strawberry-iced-with-sprinkles)",
+   "used_for": "Mini Strawberry Iced Doughnut with Sprinkles"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/11249-nutrition.pdf",
+   "what": "nutrition label PDF linked from OREO Cookies & Kreme Filled Doughnut (https://www.krispykreme.com/menu/doughnuts/all/oreo-cookies-kreme-filled-doughnut)",
+   "used_for": "OREO Cookies & Kreme Filled Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11698-nutrition.pdf",
+   "what": "nutrition label PDF linked from New York Cheesecake Filled Doughnut (https://www.krispykreme.com/menu/doughnuts/all/new-york-cheesecake-filled-doughnut)",
+   "used_for": "New York Cheesecake Filled Doughnut"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/11070-nutrition.pdf",
+   "what": "nutrition label PDF linked from Chocolate Iced with Holiday Sprinkles (https://www.krispykreme.com/menu/doughnuts/all/chocolate-iced-with-holiday-sprinkles)",
+   "used_for": "Chocolate Iced with Holiday Sprinkles"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/11060-nutrition.pdf",
+   "what": "nutrition label PDF linked from Chocolate Iced Custard Filled Doughnut (https://www.krispykreme.com/menu/doughnuts/all/chocolate-iced-custard-filled)",
+   "used_for": "Chocolate Iced Custard Filled Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/11065-nutrition.pdf",
+   "what": "nutrition label PDF linked from Chocolate Iced Kreme Filled Doughnut (https://www.krispykreme.com/menu/doughnuts/all/chocolate-iced-kreme-filled-doughnut)",
+   "used_for": "Chocolate Iced Kreme Filled Doughnut"
+  },
+  {
+   "url": "https://s3.us-east-1.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/11110-nutrition.pdf",
+   "what": "nutrition label PDF linked from Cinnamon Apple Filled Doughnut (https://www.krispykreme.com/menu/doughnuts/all/cinnamon-apple-filled-doughnut)",
+   "used_for": "Cinnamon Apple Filled Doughnut"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/31009-nutrition.pdf",
+   "what": "nutrition label PDF linked from Sugar Cookie Latte (https://www.krispykreme.com/menu/coffee-and-drinks/seasonal-beverages/sugar-cookie-latte)",
+   "used_for": "Sugar Cookie Latte"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/31117-nutrition.pdf",
+   "what": "nutrition label PDF linked from Iced Sugar Cookie Latte (https://www.krispykreme.com/menu/coffee-and-drinks/seasonal-beverages/iced-sugar-cookie-latte)",
+   "used_for": "Iced Sugar Cookie Latte"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/41108-nutrition.pdf",
+   "what": "nutrition label PDF linked from Frozen Sugar Cookie Latte (https://www.krispykreme.com/menu/coffee-and-drinks/seasonal-beverages/frozen-sugar-cookie-latte)",
+   "used_for": "Frozen Sugar Cookie Latte"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/31189-nutrition.pdf",
+   "what": "nutrition label PDF linked from Cookie Blast Latte (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/cookie-blast-latte)",
+   "used_for": "Cookie Blast Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/CLASSIC+BLEND+COFFEE.pdf",
+   "what": "nutrition label PDF linked from Classic Brewed Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/classic-brewed-coffee); Classic Ground Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/classic-ground-coffee)",
+   "used_for": "Classic Brewed Coffee, Classic Ground Coffee"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/DECAFFEINATED+CLASSIC+BLEND+COFFEE.pdf",
+   "what": "nutrition label PDF linked from Classic Decaf Brewed Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/classic-decaf-brewed-coffee); Classic Decaf Ground Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/classic-decaf-ground-coffee)",
+   "used_for": "Classic Decaf Brewed Coffee, Classic Decaf Ground Coffee"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Hot+LATTE.pdf",
+   "what": "nutrition label PDF linked from Latte (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/latte)",
+   "used_for": "Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Vanilla+Latte.pdf",
+   "what": "nutrition label PDF linked from Vanilla Latte (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/vanilla-latte)",
+   "used_for": "Vanilla Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Original+Glazed%E2%84%A2+Flavored+Iced+Coffee.pdf",
+   "what": "nutrition label PDF linked from Original Glazed Latte (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/original-glazed-latte)",
+   "used_for": "Original Glazed Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Caramel+Latte.pdf",
+   "what": "nutrition label PDF linked from Caramel Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/caramel-latte)",
+   "used_for": "Caramel Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/31063-nutrition.pdf",
+   "what": "nutrition label PDF linked from Caramel Mocha Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/caramel-mocha-latte)",
+   "used_for": "Caramel Mocha Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Mocha+Latte.pdf",
+   "what": "nutrition label PDF linked from Mocha Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/mocha-latte)",
+   "used_for": "Mocha Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Cappuccino.pdf",
+   "what": "nutrition label PDF linked from Cappuccino (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/Cappuccino)",
+   "used_for": "Cappuccino"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/31071-nutrition.pdf",
+   "what": "nutrition label PDF linked from Espresso (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/espresso)",
+   "used_for": "Espresso"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/31010-nutrition.pdf",
+   "what": "nutrition label PDF linked from Americano (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/americano)",
+   "used_for": "Americano"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/K+CUPS.pdf",
+   "what": "nutrition label PDF linked from Krispy Kreme Classic K-Cup (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/krispy-kreme-classic); Krispy Kreme Classic Decaf K-Cup (https://www.krispykreme.com/menu/coffee-and-drinks/hot-coffee-and-espresso/krispy-kreme-classic-decaf)",
+   "used_for": "Krispy Kreme Classic K-Cup, Krispy Kreme Classic Decaf K-Cup"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/34118-nutrition.pdf",
+   "what": "nutrition label PDF linked from Iced Cookie Blast Latte (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-cookie-blast-latte)",
+   "used_for": "Iced Cookie Blast Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/iced+coffee.pdf",
+   "what": "nutrition label PDF linked from Iced Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-coffee)",
+   "used_for": "Iced Coffee"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Vanilla+Iced+Coffee.pdf",
+   "what": "nutrition label PDF linked from Iced Vanilla Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-vanilla-coffee)",
+   "used_for": "Iced Vanilla Coffee"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/ORIGINAL+GLAZED%E2%84%A2+ICED+COFFEE.pdf",
+   "what": "nutrition label PDF linked from Iced Original Glazed Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/original-glazed-iced-coffee)",
+   "used_for": "Iced Original Glazed Coffee"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/22015-nutrition.pdf",
+   "what": "nutrition label PDF linked from Iced Caramel Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/caramel-iced-coffee)",
+   "used_for": "Iced Caramel Coffee"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/22026-nutrition.pdf",
+   "what": "nutrition label PDF linked from Iced Caramel Mocha Coffee (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/caramel-mocha-iced-coffee)",
+   "used_for": "Iced Caramel Mocha Coffee"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Iced+Latte.pdf",
+   "what": "nutrition label PDF linked from Iced Latte (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-specialty-latte)",
+   "used_for": "Iced Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Iced+Vanilla+Latte.pdf",
+   "what": "nutrition label PDF linked from Iced Vanilla Latte (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-vanilla-latte)",
+   "used_for": "Iced Vanilla Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/41142-nutrition.pdf",
+   "what": "nutrition label PDF linked from Iced Original Glazed Latte (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-original-glazed-latte)",
+   "used_for": "Iced Original Glazed Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/31140-nutrition.pdf",
+   "what": "nutrition label PDF linked from Iced Caramel Latte (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-caramel-specialty-latte)",
+   "used_for": "Iced Caramel Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Iced+Caramel+Mocha+Latte.pdf",
+   "what": "nutrition label PDF linked from Iced Caramel Mocha Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-caramel-mocha)",
+   "used_for": "Iced Caramel Mocha Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/Iced+Mocha+Latte.pdf",
+   "what": "nutrition label PDF linked from Iced Mocha Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/iced-coffee-and-espresso/iced-mocha-specialty-latte)",
+   "used_for": "Iced Mocha Specialty Latte"
+  },
+  {
+   "url": "https://images.kktestkitchen.com/ecomm/nutrition/43044-nutrition.pdf",
+   "what": "nutrition label PDF linked from Frozen Cookie Blast Latte (https://www.krispykreme.com/menu/coffee-and-drinks/frozen-lattes/frozen-cookie-blast-latte)",
+   "used_for": "Frozen Cookie Blast Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/41173-nutrition.pdf",
+   "what": "nutrition label PDF linked from Frozen Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/frozen-lattes/frozen-specialty-latte)",
+   "used_for": "Frozen Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/41032-nutrition.pdf",
+   "what": "nutrition label PDF linked from Frozen Vanilla Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/frozen-lattes/frozen-vanilla-specialty-latte)",
+   "used_for": "Frozen Vanilla Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/43016-nutrition.pdf",
+   "what": "nutrition label PDF linked from Frozen Original Glazed Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/frozen-lattes/frozen-original-glazed-specialty-latte)",
+   "used_for": "Frozen Original Glazed Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/41022-nutrition.pdf",
+   "what": "nutrition label PDF linked from Frozen Caramel Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/frozen-lattes/frozen-caramel-specialty-latte)",
+   "used_for": "Frozen Caramel Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/43010-nutrition.pdf",
+   "what": "nutrition label PDF linked from Frozen Caramel Mocha Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/frozen-lattes/frozen-caramel-mocha-specialty-latte)",
+   "used_for": "Frozen Caramel Mocha Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/41025-nutrition.pdf",
+   "what": "nutrition label PDF linked from Frozen Mocha Specialty Latte (https://www.krispykreme.com/menu/coffee-and-drinks/frozen-lattes/frozen-mocha-specialty-latte)",
+   "used_for": "Frozen Mocha Specialty Latte"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/41147-nutrition.pdf",
+   "what": "nutrition label PDF linked from Strawberry Chiller (https://www.krispykreme.com/menu/coffee-and-drinks/chillers/strawberry-chiller); Lemonade Chiller (https://www.krispykreme.com/menu/coffee-and-drinks/chillers/lemonade-chiller)",
+   "used_for": "Strawberry Chiller, Lemonade Chiller"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/GHIRARDELLI%C2%AE+HOT+CHOCOLATE-nutrition.pdf",
+   "what": "nutrition label PDF linked from Ghirardelli Hot Chocolate (https://www.krispykreme.com/menu/coffee-and-drinks/ghiradelli-hot-chocolate/ghirardelli-hot-chocolate)",
+   "used_for": "Ghirardelli Hot Chocolate"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/21005-nutrition.pdf",
+   "what": "nutrition label PDF linked from Classic Brewed Coffee Box (https://www.krispykreme.com/menu/coffee-and-drinks/brew-box/classic-brewed-coffee-box)",
+   "used_for": "Classic Brewed Coffee Box"
+  },
+  {
+   "url": "https://s3.amazonaws.com/kkd-e1-images.kktestkitchen.com/ecomm/nutrition/21031-nutrition.pdf",
+   "what": "nutrition label PDF linked from Classic Decaf Brewed Coffee Box (https://www.krispykreme.com/menu/coffee-and-drinks/brew-box/classic-decaf-brewed-coffee-box)",
+   "used_for": "Classic Decaf Brewed Coffee Box"
+  }
+ ],
+ "extraction_note": "Krispy Kreme publishes no single nutrition guide (krispykreme.com/nutrition returns 404); each of the 70 menu products on the US site links its own PDF label (65 distinct PDFs) on images.kktestkitchen.com. Every row was copied from those labels as printed; 'less than 5mg' and 'less than 1 gram' are written as <5 and <1. Newer labels (dated 2025-12 to 2026-08) print Added Sugars and no Calories from Fat; added sugars are kept in the note because there is no column for them. Older labels print Calories from Fat and no revision date. Multi-page PDFs carry milk variants (default, skim milk, oat milk) and flavor shot or sauce labels; variants became separate names with '(skim milk)' / '(oat milk)', and shots became components. Some PDFs print two labels for the same drink with slightly different values (Cookie Blast Latte hot, iced and frozen; Santa Belly Doughnut); the first label is kept and the row says so. The Original Glazed Latte page links an 'Original Glazed Flavored Iced Coffee' label rather than a latte label, so that row is filed under its label name in Iced Coffee & Espresso and the hot Original Glazed Latte has no published values. Brewed and ground coffee share one label (brewed values) and all K-Cups share one label; the classic coffee labels leave protein blank for 16 and 20 fl oz. The plain Latte, Cappuccino and Iced Latte labels print 0 g sugars despite 2% milk; kept as printed. Espresso and Chillers come from landscape tables (the Chillers table is headed 'For Locations Utilizing the Bunn Machine'). No gram weights are printed. Allergen and ingredient text was left out. Doughnut offerings are seasonal and change often.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": [
+   "12 fl oz",
+   "16 fl oz",
+   "20 fl oz",
+   "32 fl oz"
+  ],
+  "component_sections": [
+   "Flavor Shots & Sauces"
+  ],
+  "note": "Doughnuts are sold singly or by the dozen (no dozen labels are published; build a box from single doughnuts). Drinks come in 12/16/20 fl oz (iced coffees also 32 fl oz) with default milk, skim milk or oat milk; flavor shots and sauce shots are printed per shot."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item"
+}

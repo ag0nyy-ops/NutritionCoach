@@ -1,0 +1,2225 @@
+{
+ "chain": "CAVA",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf",
+   "what": "CAVA's Nutrition and Allergen Guide PDF, linked as 'Download CAVA's Nutrition and Allergen Guide' on cava.com/nutrition. Pages 1-3 are nutrition; pages 4-6 are allergens.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://cava.com/menu",
+   "what": "CAVA's menu page, Build Your Own section.",
+   "used_for": "ordering_model"
+  }
+ ],
+ "extraction_note": "Every nutrition row of the guide (pages 1-3) was copied as printed (113 rows). The guide gives no portion weights, so serving_g is empty and servings name the portion type. Curated bowls, pitas, sides and drinks are items; bases, mains, toppings, dips + spreads, dressings and kids' meal parts are components. Two names wrapped onto two lines in the PDF and were joined. Self-service juice and fountain drinks are calculated without ice. The live menu page lists a few ingredients and featured bowls that are not in this guide (for example white sweet potato and Urfa Tahini Caesar dressing); they were left out because no official nutrition was found for them. Allergens were left out.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": [
+   "Greens + Grains Bowl",
+   "Grains Bowl",
+   "Salad Bowl",
+   "Pita",
+   "Kids Meal"
+  ],
+  "component_sections": [
+   "Bases",
+   "Mains",
+   "Toppings",
+   "Dips + Spreads",
+   "Dressings",
+   "Kids Meal"
+  ],
+  "note": "From cava.com/menu: a Grains Bowl starts on saffron basmati rice, brown rice or black lentils; a Salad Bowl on arugula, baby spinach, romaine, Super Greens or Power Greens; a Greens + Grains Bowl mixes the two; a Pita is filled the same way. Then add a main, toppings, dips + spreads and a dressing. Kids' meals use the 'Kids' portions."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Curated Bowls",
+   "name": "Greek Goddess Steak Salad",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1250,
+    "carb_g": 22,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Greek Goddess Salmon Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 360,
+    "fat_g": 40,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1800,
+    "carb_g": 57,
+    "fiber_g": 7,
+    "sugar_g": 15,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Spicy Lamb + Avocado Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 460,
+    "fat_g": 52,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1670,
+    "carb_g": 49,
+    "fiber_g": 17,
+    "sugar_g": 11,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Steak + Harissa Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1830,
+    "carb_g": 39,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Harissa Avocado Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 440,
+    "fat_g": 49,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 2010,
+    "carb_g": 62,
+    "fiber_g": 12,
+    "sugar_g": 12,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Chicken + Rice Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 370,
+    "fat_g": 42,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 1810,
+    "carb_g": 44,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Greek Salad Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 360,
+    "fat_g": 40,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 1810,
+    "carb_g": 19,
+    "fiber_g": 8,
+    "sugar_g": 5,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Falafel Crunch Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 470,
+    "fat_g": 56,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 2210,
+    "carb_g": 88,
+    "fiber_g": 18,
+    "sugar_g": 13,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Salmon + Yogurt Dill Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1870,
+    "carb_g": 49,
+    "fiber_g": 5,
+    "sugar_g": 10,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Curated Bowls",
+   "name": "Pomegranate Glazed Salmon Bowl",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 1040,
+    "cal_from_fat": 590,
+    "fat_g": 65,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 2120,
+    "carb_g": 80,
+    "fiber_g": 9,
+    "sugar_g": 11,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Curated Pitas",
+   "name": "Spicy Chicken + Avocado",
+   "kind": "item",
+   "serving": "1 pita",
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": 430,
+    "fat_g": 48,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 2290,
+    "carb_g": 80,
+    "fiber_g": 13,
+    "sugar_g": 13,
+    "protein_g": 48
+   }
+  },
+  {
+   "section": "Curated Pitas",
+   "name": "Steak + Feta Pita",
+   "kind": "item",
+   "serving": "1 pita",
+   "nutrients": {
+    "cal": 820,
+    "cal_from_fat": 370,
+    "fat_g": 42,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1800,
+    "carb_g": 68,
+    "fiber_g": 9,
+    "sugar_g": 9,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Curated Pitas",
+   "name": "Greek Chicken",
+   "kind": "item",
+   "serving": "1 pita",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 2230,
+    "carb_g": 64,
+    "fiber_g": 8,
+    "sugar_g": 6,
+    "protein_g": 48
+   }
+  },
+  {
+   "section": "Bases",
+   "name": "Brown Rice",
+   "kind": "component",
+   "serving": "1 base portion",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 770,
+    "carb_g": 48,
+    "fiber_g": 5,
+    "sugar_g": 2,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Bases",
+   "name": "Saffron Basmati Rice",
+   "kind": "component",
+   "serving": "1 base portion",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 770,
+    "carb_g": 54,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Bases",
+   "name": "Black Lentils",
+   "kind": "component",
+   "serving": "1 base portion",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 70,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 37,
+    "fiber_g": 15,
+    "sugar_g": 3,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Bases",
+   "name": "Super Greens",
+   "kind": "component",
+   "serving": "1 base portion",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 6,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Bases",
+   "name": "Arugula",
+   "kind": "component",
+   "serving": "1 base portion",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Bases",
+   "name": "Baby Spinach",
+   "kind": "component",
+   "serving": "1 base portion",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Bases",
+   "name": "Romaine",
+   "kind": "component",
+   "serving": "1 base portion",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 4,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Bases",
+   "name": "Power Greens",
+   "kind": "component",
+   "serving": "1 base portion",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 2,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Mains",
+   "name": "Braised Lamb",
+   "kind": "component",
+   "serving": "1 main portion",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 450,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Mains",
+   "name": "Grilled Chicken",
+   "kind": "component",
+   "serving": "1 main portion",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 670,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Mains",
+   "name": "Falafel",
+   "kind": "component",
+   "serving": "1 main portion",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 810,
+    "carb_g": 24,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Mains",
+   "name": "Grilled Steak",
+   "kind": "component",
+   "serving": "1 main portion",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 280,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Mains",
+   "name": "Harissa Honey Chicken",
+   "kind": "component",
+   "serving": "1 main portion",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 670,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Mains",
+   "name": "Roasted Vegetables",
+   "kind": "component",
+   "serving": "1 main portion",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 600,
+    "carb_g": 14,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Mains",
+   "name": "Spicy Lamb Meatballs",
+   "kind": "component",
+   "serving": "1 main portion",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 680,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Mains",
+   "name": "Glazed Salmon",
+   "kind": "component",
+   "serving": "1 main portion",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 630,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Saffron Basmati Rice",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 390,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Brown Rice",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 390,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Black Lentils",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 18,
+    "fiber_g": 7,
+    "sugar_g": 2,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Chicken",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 330,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Harissa Honey Chicken",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 340,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Falafel",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 400,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Spicy Lamb Meatballs",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 340,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Roasted Vegetables",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 7,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Braised Lamb",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 60,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 230,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Grilled Steak",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Kids Meal",
+   "name": "Kids Pita Chips",
+   "kind": "component",
+   "serving": "kids' portion",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 40,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 310,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Shredded Romaine",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Pita Crisps",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 70,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Sumac Cabbage Slaw",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Tomato + Onion",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Persian Cucumber",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Tomato + Cucumber",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Kalamata Olives",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 360,
+    "carb_g": 2,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Fiery Broccoli",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Pickled Onions",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Salt-Brined Pickles",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Crumbled Feta",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 125,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Fire-Roasted Corn",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Toppings",
+   "name": "Avocado",
+   "kind": "component",
+   "serving": "1 topping portion",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 6,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Dips + Spreads",
+   "name": "Tzatziki",
+   "kind": "component",
+   "serving": "1 dip/spread portion",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 60,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Dips + Spreads",
+   "name": "Hummus",
+   "kind": "component",
+   "serving": "1 dip/spread portion",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Dips + Spreads",
+   "name": "Roasted Eggplant",
+   "kind": "component",
+   "serving": "1 dip/spread portion",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 40,
+    "fat_g": 5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dips + Spreads",
+   "name": "Crazy Feta®",
+   "kind": "component",
+   "serving": "1 dip/spread portion",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 230,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Dips + Spreads",
+   "name": "Harissa",
+   "kind": "component",
+   "serving": "1 dip/spread portion",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Dips + Spreads",
+   "name": "Red Pepper Hummus",
+   "kind": "component",
+   "serving": "1 dip/spread portion",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 10,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Dressings",
+   "name": "Greek Goddess",
+   "kind": "component",
+   "serving": "1 dressing portion",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 115,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Dressings",
+   "name": "Balsamic Date Vinaigrette",
+   "kind": "component",
+   "serving": "1 dressing portion",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 35,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dressings",
+   "name": "Yogurt Dill",
+   "kind": "component",
+   "serving": "1 dressing portion",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 190,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Dressings",
+   "name": "Lemon Herb Tahini",
+   "kind": "component",
+   "serving": "1 dressing portion",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Dressings",
+   "name": "Greek Vinaigrette",
+   "kind": "component",
+   "serving": "1 dressing portion",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dressings",
+   "name": "Skhug",
+   "kind": "component",
+   "serving": "1 dressing portion",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dressings",
+   "name": "Hot Harissa Vinaigrette",
+   "kind": "component",
+   "serving": "1 dressing portion",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dressings",
+   "name": "Garlic Dressing",
+   "kind": "component",
+   "serving": "1 dressing portion",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 170,
+    "fat_g": 20,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Whole Pita",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 700,
+    "carb_g": 54,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Side Quarter Pita",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Pita Chips",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 630,
+    "carb_g": 41,
+    "fiber_g": 5,
+    "sugar_g": 2,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Harissa BBQ Pita Chips",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 850,
+    "carb_g": 43,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Greyston Chocolate Chip Blondie",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 10,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Greyston Brownie",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 10,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 13,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Whisked! Apricot Honey (DMV)",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 150,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Whisked! Salted Dark Chocolate Oat Cookie",
+   "kind": "item",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 115,
+    "carb_g": 31,
+    "fiber_g": 3,
+    "sugar_g": 17,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Classic Lemonade",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Classic Lemonade",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 69,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Classic Lemonade",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 95,
+    "fiber_g": 0,
+    "sugar_g": 91,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Classic Lemonade (CA)",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Classic Lemonade (CA)",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Classic Lemonade (CA)",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 71,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Black Tea Unsweetened",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Black Tea Unsweetened",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Black Tea Unsweetened",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 51,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Jasmine Green Tea",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Jasmine Green Tea",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Jasmine Green Tea",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Pomegranate Apple",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 33,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Pomegranate Apple",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 45,
+    "fiber_g": 1,
+    "sugar_g": 43,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Pomegranate Apple",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 62,
+    "fiber_g": 1,
+    "sugar_g": 60,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Cucumber Mint Lime",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Cucumber Mint Lime",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": 1
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Cucumber Mint Lime",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 61,
+    "fiber_g": 1,
+    "sugar_g": 57,
+    "protein_g": 1
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Blueberry Lavender",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Blueberry Lavender",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 34,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Blueberry Lavender",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Maine Root Soda (Fountain)",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 145,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Maine Root Soda (Fountain)",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Maine Root Soda (Fountain)",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Maine Root Soda (Bottled)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 145,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Maine Root Diet Soda (Fountain)",
+   "kind": "item",
+   "serving": "Kids (12 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Maine Root Diet Soda (Fountain)",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Maine Root Diet Soda (Fountain)",
+   "kind": "item",
+   "serving": "Large (22 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "self-service juice and fountain values are without ice (per the guide)"
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Grapefruit",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 17,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Raspberry Lime",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Lemon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Spindrift Half Tea + Half Lemon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Chocolate Milk",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 200,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "1% Milk",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 125,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Honest Apple Juice",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 59,
+  "components": 54
+ }
+}

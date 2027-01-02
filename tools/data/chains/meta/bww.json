@@ -1,0 +1,23 @@
+{
+ "chain": "Buffalo Wild Wings",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/6dxmiqksdkqb/2aJ36QwuCuSjtPCDZwKLsu/c4215ff23ff51fb345689798b30fc698/BWW_Nutrition_Guide__11-10-2026_-_02-23-2027_.pdf",
+   "what": "Buffalo Wild Wings' official Nutrition Guide PDF, linked as the nutrition guide from buffalowildwings.com/nutrition and served from the site's own content CDN. The file name says it is valid from 11-10-2026 to 02-23-2027.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All 18 pages were read glyph by glyph and checked by checksum. Columns: calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugar, protein. The guide prints no weights, potassium or added sugar. Where overlapping glyphs pushed a number out of its column, it was put back into the empty column nearest its printed position (for example sodium and carbs on some Chicken Dippers rows, and the Regular / Large side rows). Rows printed as a min-max range ('Add Signature Sauce', Saucy Chicken Sandwich) are left out. The MAKE 'EM SAUCY and ADD A DRY RUB tables for 3 / 5 count Chicken Dippers are printed with scrambled numbers and are left out; use the 2 fl oz sauce and 1 tsp rub cups instead. Sodium on the three JFK Airport breakfast rows is unreadable and left empty. Beer is not in the guide (it points to beerboard.com). Values are as printed, including a few that look off (6 count boneless Teriyaki, 1.76 g fiber on the 8 fl oz Honey Garlic).",
+ "ordering_model": {
+  "type": "pick_and_count",
+  "component_sections": ["Boneless Wings", "Bone-In Wings", "Cauliflower Wings", "Veggies & Dips", "Sauces & Dry Rubs", "Extras"],
+  "note": "A wing order is a count (6, 10, 15, 20, 30 boneless or bone-in; small or large cauliflower) plus one sauce or dry rub. Log the plain wing row for that count and type, then the sauce or rub row for the same count (bone-in mixed, flats only and drums only share one sauce list). Dips and veggies are separate rows; Large dressings are the bigger cups. Burgers take protein swaps and toppings, chicken sandwiches take a protein choice and Make It Deluxe add-ons, and fries, wedges and tots take Regular or Large toppings. Other dishes are fixed items."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Buffalo Wild Wings page."
+ },
+ "default_kind": "item"
+}

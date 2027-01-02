@@ -34,6 +34,8 @@ struct PhotoAnalysisResult: Sendable {
     var ocrLines: [String] = []
     var barcodes: [String] = []
     var note: String?
+    /// The on-device model was tried and threw (iOS rate limits it for apps in the background).
+    var modelFailed = false
 }
 
 /// Where the on-device model stands, so the photo screen can say so instead of spinning.
@@ -146,6 +148,16 @@ enum PhotoAnalysis {
         #endif
     }
 
+    /// Photo logging is offered only where Apple Intelligence can run: iPhone 15 Pro and newer. A supported phone whose model is
+    /// still downloading keeps it and says so. The simulator keeps it too, for the UI tests.
+    static var supported: Bool {
+        #if targetEnvironment(simulator)
+        true
+        #else
+        modelState != .unsupported
+        #endif
+    }
+
     static var onDeviceAvailable: Bool {
         #if canImport(FoundationModels) && !targetEnvironment(simulator)
         if case .available = SystemLanguageModel.default.availability { return true }
@@ -184,6 +196,7 @@ enum PhotoAnalysis {
         PhotoLog.line("vision: \(barcodes.count) barcodes")
         let lines = await LabelOCR.lines(in: image, orientation: orientation)
         PhotoLog.line("vision: \(lines.count) text lines")
+        var modelFailed = false
         #if canImport(FoundationModels) && !targetEnvironment(simulator)
         PhotoLog.line("availability on-device=\(SystemLanguageModel.default.availability) cloudAllowed=\(allowCloud) cloudAvailable=\(cloudAvailable)")
         if onDeviceAvailable {
@@ -195,7 +208,7 @@ enum PhotoAnalysis {
                     let allUnsure = items.allSatisfy { $0.confidence == .low }
                     if !(allUnsure && allowCloud && cloudAvailable) { return PhotoAnalysisResult(items: items, engine: .onDevice, ocrLines: lines, barcodes: barcodes) }
                 }
-            } catch { PhotoLog.line("on-device model: FAILED \(error)") }
+            } catch { modelFailed = true; PhotoLog.line("on-device model: FAILED \(error)") }
         }
         if allowCloud, let cloud = cloudModel(), cloud.isAvailable {
             do {
@@ -208,6 +221,7 @@ enum PhotoAnalysis {
         #endif
         PhotoLog.line("vision fallback")
         var r = PhotoAnalysisResult(engine: .vision)
+        r.modelFailed = modelFailed
         r.barcodes = barcodes
         r.ocrLines = lines
         r.items = barcodes.map { AIPhotoItem(name: "Packaged food", barcode: $0, estimatedGrams: 0, confidence: .high) }
@@ -227,14 +241,6 @@ enum PhotoAnalysis {
         var estimatedGrams: Double
         @Guide(description: "Exactly one of: high, medium, low. Use low when you are guessing what the food is.")
         var confidence: String
-        @Guide(description: "Estimated calories of that whole portion, or 0 if you cannot tell.")
-        var estimatedKcal: Double
-        @Guide(description: "Estimated grams of protein in that portion, or 0.")
-        var estimatedProtein: Double
-        @Guide(description: "Estimated grams of carbohydrate in that portion, or 0.")
-        var estimatedCarbs: Double
-        @Guide(description: "Estimated grams of fat in that portion, or 0.")
-        var estimatedFat: Double
     }
     @Generable struct GeneratedPhotoMeal { var foods: [GeneratedFood] }
 
@@ -242,7 +248,7 @@ enum PhotoAnalysis {
         PhotoLog.line("session: creating (image \(image.width)x\(image.height), \(lines.count) text lines, \(barcodes.count) barcodes, no tools)")
         let session = LanguageModelSession(
             model: model,
-            instructions: "You identify the foods and drinks in a photo of a plate, a menu, a fridge or packaged food. Any text and barcodes already read from the photo are listed in the request: use them. List each distinct food once with a realistic portion. Do not invent foods that are not visible.")
+            instructions: "You identify the foods and drinks in a photo of a plate, a menu, a fridge or packaged food. Any text and barcodes already read from the photo are listed in the request: use them. List each distinct food once with a realistic portion. Do not invent foods that are not visible. Never give calories or nutrition: those come from the food database.")
         var context = "List the foods and drinks in this photo with estimated portions."
         if !lines.isEmpty { context += "\nText read from the photo:\n" + lines.prefix(40).joined(separator: "\n").prefix(1200) }
         if !barcodes.isEmpty { context += "\nBarcodes read from the photo: " + barcodes.joined(separator: ", ") }
@@ -253,9 +259,8 @@ enum PhotoAnalysis {
         }
         PhotoLog.line("session: respond done, \(response.content.foods.count) raw foods")
         var items = AIPhoto.clean(response.content.foods.map { f in
-            let n = Nutrition(kcal: f.estimatedKcal, protein: f.estimatedProtein, carbs: f.estimatedCarbs, fat: f.estimatedFat)
-            return AIPhotoItem(name: f.name, brand: f.brand, barcode: f.barcode, estimatedGrams: f.estimatedGrams,
-                               confidence: AIConfidence(rawValue: f.confidence.lowercased()) ?? .low, estimatedNutrition: n.kcal > 0 ? n : nil)
+            AIPhotoItem(name: f.name, brand: f.brand, barcode: f.barcode, estimatedGrams: f.estimatedGrams,
+                        confidence: AIConfidence(rawValue: f.confidence.lowercased()) ?? .low)
         })
         // a barcode Vision read that the model didn't attach to any food still becomes a packaged-food item to look up
         for code in barcodes where !items.contains(where: { $0.barcode == code }) {

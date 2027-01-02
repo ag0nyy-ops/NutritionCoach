@@ -75,6 +75,7 @@ public enum FoodText {
     /// One spelling for search, used for both the indexed text and the query: lower case, no diacritics, no apostrophes ("McDonald's" = "mcdonalds"),
     /// "&" = "and", digits split from letters ("7up" = "7 up"), number words as digits ("seven up" = "7 up").
     public static func normalize(_ s: String) -> String {
+        if s.utf8.allSatisfy({ $0 < 128 }) { return normalizeASCII(s) }       // almost every food name: no Unicode work needed
         var out = ""
         var last: Character = " "
         for ch in s.lowercased().folding(options: .diacriticInsensitive, locale: nil) {
@@ -88,9 +89,32 @@ public enum FoodText {
         return out.split(separator: " ").map { numberWords[String($0)] ?? String($0) }.joined(separator: " ")
     }
 
+    /// `normalize` for ASCII text, byte by byte. Search calls it hundreds of times per keystroke.
+    private static func normalizeASCII(_ s: String) -> String {
+        var words: [String] = [], word: [UInt8] = []
+        var wordIsNumber = false
+        func end() {
+            guard !word.isEmpty else { return }
+            let w = String(decoding: word, as: UTF8.self)
+            words.append(numberWords[w] ?? w); word.removeAll(keepingCapacity: true)
+        }
+        for var b in s.utf8 {
+            if b == UInt8(ascii: "'") || b == UInt8(ascii: "`") { continue }
+            if b == UInt8(ascii: "&") { end(); words.append("and"); continue }
+            if b == UInt8(ascii: "%") { end(); words.append("%"); continue }
+            if b >= UInt8(ascii: "A"), b <= UInt8(ascii: "Z") { b += 32 }
+            let isNumber = b >= UInt8(ascii: "0") && b <= UInt8(ascii: "9")
+            guard isNumber || (b >= UInt8(ascii: "a") && b <= UInt8(ascii: "z")) else { end(); continue }
+            if isNumber != wordIsNumber { end() }                              // digits split from letters
+            word.append(b); wordIsNumber = isNumber
+        }
+        end()
+        return words.joined(separator: " ")
+    }
+
     /// Lowercased words with a light stem (plural s), so "chicken breasts" matches "Chicken breast".
     public static func words(_ s: String) -> [String] {
-        s.lowercased().folding(options: .diacriticInsensitive, locale: nil)
+        (s.utf8.allSatisfy({ $0 < 128 }) ? s.lowercased() : s.lowercased().folding(options: .diacriticInsensitive, locale: nil))
             .split { !$0.isLetter && !$0.isNumber }
             .map { w -> String in
                 var w = String(w)

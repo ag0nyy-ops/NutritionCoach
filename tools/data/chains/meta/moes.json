@@ -1,0 +1,23 @@
+{
+ "chain": "Moe's Southwest Grill",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/zqt8tllj2cy0/229Bgcvw5c0RwcUkhyghXG/d3722a14b4b1dd925316a8936200f5bd/MOES_1906368_Nutrition_Chart_2026_R4.pdf",
+   "what": "Moe's official 2026 Nutrition Chart PDF, linked as Nutrition from the moes.com footer and served from Moe's own content store. It is an ingredient chart: every ingredient at each portion Moe's uses.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All 3 pages were read glyph by glyph and checked by checksum. Columns: calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars, protein (no potassium, no weights). Names that wrap onto a second line were joined. The chart prints no grams or ounces; portions are the chart's own names (Jr. ingredient portion, ingredient portion, cup, bowl, side, add-on, small/medium/double protein). The protein size key at the foot of the pages says Small = tacos and kids meal, Medium = burrito, bowls, salads, nachos, quesadillas, stacks, Double = double protein items; that key is copied into the serving names. Fresh ingredients are listed once, at the portion added to an entree.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["Proteins", "Fresh Ingredients", "Seasoned Rice", "Cilantro Lime Rice", "Pinto Beans", "Black Beans", "Queso (Add-On)", "Guac (Add-On)"],
+  "note": "Burritos, bowls, tacos, nachos, quesadillas and stacks are built from a tortilla or chips, a protein at the size the entree uses (small for tacos and kids meals, medium for most entrees, double for double-protein items), rice and beans at the burrito or Jr. portion, and fresh ingredients at one portion each. Queso and guac have add-on portions for builds plus side, cup and bowl sizes sold alone. No finished entree totals are published in this chart."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Moe's page."
+ },
+ "default_kind": "component"
+}

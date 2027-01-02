@@ -1,0 +1,23 @@
+{
+ "chain": "Starbucks",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://www.starbucks.com/menu",
+   "what": "Starbucks' official US menu. Every drink and food product in 18 menu categories (hot and cold coffee, protein drinks, chai, matcha, hot and iced tea, refreshers, energy refreshers, coffee and creme Frappuccinos, hot chocolate and more, bottled drinks, breakfast, bakery, treats, lunch, snacks) has a nutrition page at /menu/product/<id>/<form>/nutrition showing calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars, protein and caffeine for the size the page opens on.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every product page in the 18 categories was opened in the browser and its nutrition panel copied as shown (292 pages); at-home coffee, the trending and favorites lists (repeats) were skipped. Drinks are for the size the page opens on, usually Grande 16 fl oz; espresso drinks open on Doppio, cortados on Short, flat whites on Tall, and that size is in the serving column. Other sizes were not opened. Food rows carry the serving weight in grams. One page (Starbucks 1971 Roast Clover Vertica) showed no panel and is left out. Caffeine is marked approximate by Starbucks. Values are for standard recipes; customizations change them.",
+ "ordering_model": {
+  "type": "build_your_own_drink",
+  "component_sections": [],
+  "note": "Drinks are listed as Starbucks' standard recipe in one size each. Size, milk, shots and syrup changes are not published per pump or per shot on these pages, so a changed drink can only be logged as the listed drink."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official cup or sticker code glossary found."
+ },
+ "default_kind": "item"
+}

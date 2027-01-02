@@ -1,0 +1,21 @@
+{
+ "chain": "Jamba",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/zqt8tllj2cy0/1LNbgRC8F1wlEdYD2Ns2lR/cdcdd6857f78c53c8550363a2a30c3c2/Jamba_Nutrition_Spreadsheet_-_Oct_2026.pdf",
+   "what": "Jamba's official nutrition spreadsheet (Oct 2026, 26 pages), linked as 'Nutrition' from the footer of https://www.jamba.com and hosted on Jamba's own Contentful asset CDN. One row per menu item and size, with total calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars, protein and caffeine, plus allergen and full ingredient columns.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Values copied as printed. The sheet has no calories-from-fat column, so that field is empty. Caffeine goes in the note when it isn't 0. The allergen and full ingredient-list columns were left out. Rows that the PDF repeats across a page break were kept once (the repeats matched). Names that wrap onto two or three lines were joined; the large Buzzin' Mocha Moo'd row prints 'Large 2 %' and was written as 'Large, 2% Milk' like its siblings. No gram weights or cup sizes in fl oz are printed for smoothies, bowls or add-ins; only the liquid bases give a serving (8 fl oz). Toppings, boosts, liquid bases, frozen inclusions, dip cups and the melt sides are components; boosts and toppings are per add-on portion as Jamba serves it.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": ["Small", "Medium", "Large", "Regular (bowls)", "Large (bowls)"],
+  "component_sections": ["Toppings", "Boosts", "Liquid Bases", "Frozen Inclusions", "Side Dip Cups", "Melts"],
+  "note": "Smoothies, over-ice drinks, juices and blended coffees come in Small, Medium and Large; bowls in Regular and Large. Guests add boosts (protein, greens, energy) and toppings; liquid bases, frozen yogurt and sherbet are the building blocks of smoothies and are listed per 8 fl oz or per size. Melts can come with a blueberry dipper or ranch dressing (listed per serving)."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

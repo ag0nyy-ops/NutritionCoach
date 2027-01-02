@@ -1,0 +1,25 @@
+{
+ "chain": "Chipotle",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf", "what": "Official US nutrition facts PDF (linked as 'Full Nutrition Facts' from the live calculator); document codes say OCT-2024-US", "used_for": "all full-panel rows"},
+  {"url": "https://www.chipotle.com/nutrition-calculator/burrito-bowl", "what": "Live nutrition calculator", "used_for": "category structure, Smoked Brisket, Chili Lime Chips, large salsas; cross-check of main rows (all matched the PDF, calculator rounds fat to whole grams)"}
+ ],
+ "extraction_note": "PDF text was extracted with a text-conversion step, not typed by hand from the image; numbers should be spot-checked against the PDF before shipping. Values are as printed ('<1' kept as text). Fountain sodas were left out: they differ by restaurant (Coca-Cola or Pepsi lineup).",
+ "ordering_model": {
+  "type": "build_your_own",
+  "entrees": ["Burrito", "Burrito Bowl", "Quesadilla", "Salad", "Tacos (3)", "High Protein Menu", "Kid's Meal"],
+  "steps": [
+   {"step": "Protein or Veggie", "rule": "choose up to two (calculator: 'choose any two'); Veggie includes guacamole", "options": ["Smoked Brisket (limited time)", "Chicken", "Steak", "Beef Barbacoa", "Carnitas", "Sofritas", "Veggie"]},
+   {"step": "Rice", "options": ["White Rice", "Brown Rice", "No Rice"]},
+   {"step": "Beans", "options": ["Black Beans", "Pinto Beans", "No Beans"]},
+   {"step": "Top Things Off", "options": ["Guacamole", "Fresh Tomato Salsa (mild)", "Roasted Chili-Corn Salsa (medium)", "Tomatillo-Green Chili Salsa (medium)", "Tomatillo-Red Chili Salsa (hot)", "Sour Cream", "Fajita Veggies", "Cheese", "Romaine Lettuce", "Queso Blanco"]},
+   {"step": "Chips & Dips / Single Sides / High Protein Cups", "options": ["see sides rows"]}
+  ],
+  "base_by_entree": {"Burrito": "Flour Tortilla (burrito)", "Quesadilla": "Flour Tortilla (burrito size per online menu; not stated in PDF)", "Salad": "Supergreens Salad Mix + Chipotle-Honey Vinaigrette on the side", "Tacos": "3 Flour Tortilla (taco) or Crispy Corn Tortilla", "Burrito Bowl": "no base"},
+  "standard_portions_note": "Each row's serving is the standard scoop: proteins, rice, beans 4 oz; fajita veggies 2 oz; cheese 1 oz; sour cream 2 oz; queso (entree) 2 oz; guac 4 oz; salsas 4 oz (fresh, corn) or 2 fl oz (tomatillo). Kids portions are listed separately.",
+  "quesadilla_note": "Quesadilla tortilla size not confirmed from an official source; left to the app."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "Not confirmed from an official Chipotle source: the online builder needs a chosen store before it shows portion options (light/extra/double/side), and no official receipt glossary was found. Leave unmapped until confirmed."}
+}

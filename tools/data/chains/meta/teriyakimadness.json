@@ -1,0 +1,17 @@
+{
+ "chain": "Teriyaki Madness",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://teriyakimadness.com/wp-content/uploads/2025/07/Teriyaki-Madness-Nutritional-Summaries-2025-05-20.pdf", "what": "'Teriyaki Madness Nutritional Information' (4 pages, file dated 2025-05-20), linked as 'Download Nutritional PDF' from https://teriyakimadness.com/nutritionals/.", "used_for": "proteins, bases, appetizers, sauces"},
+  {"url": "https://teriyakimadness.com/wp-content/uploads/2026/10/ChiliCrispMisoInfo.pdf", "what": "'Nutrition & Allergen Info: Chili Crisp Miso Chicken Yakisoba' (1 page, uploaded October 2026), linked from https://teriyakimadness.com/nutritionals/ ('Click here to download its nutrition and allergen information').", "used_for": "Limited Time section"}
+ ],
+ "extraction_note": "Rows were read from the PDFs' text layers. Item names wrapped over several lines and were joined; the parenthesised bowl size and portion (e.g. 'Reg Bowl - 6oz Chicken & 1oz Thick Sauce') is kept as the serving. The 'Bases' heading ran into the last salmon row's name and was split off. 'NEW' tags became a note. The limited-time PDF prints thousands with commas (2,218), which were dropped. The guide has a calories-from-fat column, kept as printed. Salmon Jr and Reg bowls are printed with the same values and both kept.",
+ "ordering_model": {
+  "type": "build_your_own_bowl",
+  "component_sections": ["Proteins", "Bases", "Sauces"],
+  "note": "A bowl is one Proteins row (sauce already included) plus one Bases row of the same bowl size (Jr, Reg, Large/Two Protein); 'added on top of base' veggie rows are optional add-ons. Sauces rows are only for sauce served on the side. Appetizers and the limited-time Chili Crisp Miso Yakisoba bowl are whole items."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "component"
+}

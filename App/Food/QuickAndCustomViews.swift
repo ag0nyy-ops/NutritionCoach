@@ -147,6 +147,9 @@ struct CustomFoodForm: View {
     @State private var sodium = ""
     @State private var satFat = ""
     @State private var chol = ""
+    /// Every other nutrient, as typed (keyed by `Nutrient.rawValue`). Blank = not listed.
+    @State private var more: [String: String] = [:]
+    @State private var showMore = false
     @State private var state = FoodState.none
     @State private var yieldPct = ""
     @State private var favorite = false
@@ -168,6 +171,9 @@ struct CustomFoodForm: View {
             _satFat = State(initialValue: n.satFat > 0 ? NumFmt.amount(n.satFat) : ""); _chol = State(initialValue: n.cholesterolMg > 0 ? NumFmt.amount(n.cholesterolMg) : "")
         }
     }
+
+    /// The board's nutrients the main section doesn't already ask for.
+    static let moreNutrients: [Nutrient] = NutrientBoardGroup.allNutrients.filter { ![Nutrient.fiber, .sugar, .sodium].contains($0) }
 
     private var serving: Double? { parseNumber(servingGrams).flatMap { $0 > 0 ? $0 : nil } }
     private var entered: Nutrition {
@@ -225,6 +231,15 @@ struct CustomFoodForm: View {
                     NumberRow(label: "Saturated fat", text: $satFat, unit: "g")
                     NumberRow(label: "Cholesterol", text: $chol, unit: "mg")
                 }
+                Section {
+                    DisclosureGroup("More Nutrients", isExpanded: $showMore) {
+                        ForEach(Self.moreNutrients) { n in
+                            NumberRow(label: n.displayName, text: Binding(get: { more[n.rawValue] ?? "" }, set: { more[n.rawValue] = $0 }), unit: n.unit.rawValue)
+                        }
+                    }
+                } footer: {
+                    Text("Electrolytes, minerals, vitamins and caffeine, \(perServingBasis ? "per serving" : "per 100 g"). Leave a blank for anything the label doesn't list.")
+                }
                 if !isRestaurantItem { Section {
                     Picker("Weighed", selection: $state) { Text("Any").tag(FoodState.none); Text("Raw").tag(FoodState.raw); Text("Cooked").tag(FoodState.cooked) }
                     if state != .none {
@@ -264,7 +279,9 @@ struct CustomFoodForm: View {
         let f = FoodItem(name: name.trimmingCharacters(in: .whitespaces), source: .custom, per100g: per100, servingGrams: sg, servingLabel: label, state: isRestaurantItem ? .none : state)
         // what you typed counts as listed (a typed 0 is a real 0); blank fields stay "not listed"
         let k = perServingBasis ? 100 / sg : 1.0
-        for (n, text) in [(Nutrient.fiber, fiber), (.sugar, sugar), (.sodium, sodium), (.saturatedFat, satFat), (.cholesterol, chol)] {
+        var typed: [(Nutrient, String)] = [(.fiber, fiber), (.sugar, sugar), (.sodium, sodium), (.saturatedFat, satFat), (.cholesterol, chol)]
+        typed += Self.moreNutrients.map { ($0, more[$0.rawValue] ?? "") }
+        for (n, text) in typed {
             if let v = parseNumber(text) { f.micros[n.rawValue] = v * k }
         }
         f.brand = brand

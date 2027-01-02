@@ -1,0 +1,2441 @@
+{
+ "chain": "MOD Pizza",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://modpizza.com/nutrition/",
+   "what": "MOD Pizza 'Nutrition Information' HTML table ('Updated August, 2026'), linked as 'Nutrition' / 'Nutrition Facts' from https://modpizza.com/ and https://modpizza.com/menu/.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Calories only: MOD publishes no fat, carbohydrate, protein, sodium or other nutrients (the page says additional nutrition information is available on request), so every other nutrient column is blank. Rows were copied from the page's 11 tables. Allergens marked 'contains' on the page are kept in each row's note; an open circle (processed on equipment shared with tree nuts or peanuts) is noted as 'may contain'. Beverages print 16 fl oz / 24 fl oz calories in one cell and are split into two rows. Crust names were split into crust and size. Signature pizza rows do not state their size or crust on the page. 'Limited locations' and 'limited edition' are kept as notes. Values are as printed.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": [
+   "Crust",
+   "Sauce",
+   "Cheese",
+   "Meat",
+   "Veggies & Good Stuff",
+   "Salad Dressing"
+  ],
+  "note": "A build-your-own pizza = one crust row (whole crust) + sauce rows per 1 tbsp + cheese, meat and veggie rows per 1/4 cup each; the page does not say how much of each goes on a standard pizza. Signature pizzas and salads (dressing included) are whole items. Sea salt caramel sauce, cinnamon, vanilla icing and sugar are dessert toppings."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Pizza",
+   "name": "Veg Out",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "Smoke Show",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 954,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "Perfect Pesto",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 888,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "MOD-gherita",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 725,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "Loaded Legend",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1011,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "Firebird",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "Aloha",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "Carnivore",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1121,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "OG Pepperoni",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 906,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Pizza",
+   "name": "Maddy's Favorite",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 682,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "signature pizza; the page does not state its size or crust; contains milk, wheat/gluten"
+  },
+  {
+   "section": "Crust",
+   "name": "Thin Crust",
+   "kind": "component",
+   "serving": "small 6-inch",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (crust)",
+   "note": "contains wheat/gluten"
+  },
+  {
+   "section": "Crust",
+   "name": "Thin Crust",
+   "kind": "component",
+   "serving": "regular 11-inch",
+   "nutrients": {
+    "cal": 467,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (crust)",
+   "note": "contains wheat/gluten"
+  },
+  {
+   "section": "Crust",
+   "name": "Thick Crust",
+   "kind": "component",
+   "serving": "11-inch",
+   "nutrients": {
+    "cal": 933,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (crust)",
+   "note": "contains wheat/gluten"
+  },
+  {
+   "section": "Crust",
+   "name": "Cauliflower Crust",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (crust)",
+   "note": "contains milk, soybeans"
+  },
+  {
+   "section": "Crust",
+   "name": "Gluten-Friendly Crust",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (crust)",
+   "note": "contains soybeans; not recommended for those with a gluten sensitivity (shared serving line)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Balsamic fig glaze",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "BBQ sauce",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Creamy alfredo sauce",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)",
+   "note": "contains milk, soybeans"
+  },
+  {
+   "section": "Sauce",
+   "name": "Frank's Redhot Buffalo Sauce",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Garlic rub",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Mike's Hot Honey",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Olive oil",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Pesto",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)",
+   "note": "contains milk"
+  },
+  {
+   "section": "Sauce",
+   "name": "Ranch",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)",
+   "note": "contains milk, eggs, soybeans"
+  },
+  {
+   "section": "Sauce",
+   "name": "Spicy tomato sauce",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 12,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Sriracha",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Sriracha ranch",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)",
+   "note": "contains milk, eggs, soybeans"
+  },
+  {
+   "section": "Sauce",
+   "name": "Tomato sauce",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)"
+  },
+  {
+   "section": "Sauce",
+   "name": "Butter flavored spread",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 243,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza (sauce, per 1 tbsp)",
+   "note": "contains soybeans"
+  },
+  {
+   "section": "Cheese",
+   "name": "Asiago",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (cheese, per 1/4 cup)",
+   "note": "contains milk"
+  },
+  {
+   "section": "Cheese",
+   "name": "Cheddar",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (cheese, per 1/4 cup)",
+   "note": "contains milk"
+  },
+  {
+   "section": "Cheese",
+   "name": "Feta",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (cheese, per 1/4 cup)",
+   "note": "contains milk"
+  },
+  {
+   "section": "Cheese",
+   "name": "Gorgonzola",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (cheese, per 1/4 cup)",
+   "note": "contains milk"
+  },
+  {
+   "section": "Cheese",
+   "name": "Mozzarella",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (cheese, per 1/4 cup)",
+   "note": "contains milk"
+  },
+  {
+   "section": "Cheese",
+   "name": "Parmesan",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (cheese, per 1/4 cup)",
+   "note": "contains milk"
+  },
+  {
+   "section": "Cheese",
+   "name": "Plant-based cheese",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (cheese, per 1/4 cup)",
+   "note": "contains tree nuts"
+  },
+  {
+   "section": "Cheese",
+   "name": "Ricotta",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (cheese, per 1/4 cup)",
+   "note": "contains milk"
+  },
+  {
+   "section": "Meat",
+   "name": "Anchovies",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)",
+   "note": "contains fish"
+  },
+  {
+   "section": "Meat",
+   "name": "Bacon",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Meat",
+   "name": "Canadian bacon",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Meat",
+   "name": "Egg - scrambled",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)",
+   "note": "limited locations; contains milk, eggs"
+  },
+  {
+   "section": "Meat",
+   "name": "Grilled chicken",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Meat",
+   "name": "Ground beef",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Meat",
+   "name": "Mild Italian sausage",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Meat",
+   "name": "Pepperoni",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Meat",
+   "name": "Plant-based Italian sausage",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Meat",
+   "name": "Salami",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Meat",
+   "name": "Spicy chicken sausage",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (meat, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Artichokes",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Arugula",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Banana peppers",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)",
+   "note": "limited locations"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Basil",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Black olives",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Broccoli - roasted",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Cilantro",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Croutons",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)",
+   "note": "contains wheat/gluten"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Chickpeas",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Chopped garlic",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Corn - roasted",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Crushed red pepper flakes",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Cucumbers",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Jalapenos",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Green bell peppers",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Mama lil's sweet hot peppas",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Mixed spring greens",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Mushrooms",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Oregano",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Pineapple",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Red onion",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Red peppers - roasted",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Roasted garlic",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Romaine",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Rosemary - fresh chopped",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Sea salt",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Pepper",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Serrano peppers",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)",
+   "note": "limited locations"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Spinach",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Veggies & Good Stuff",
+   "name": "Tomatoes",
+   "kind": "component",
+   "serving": "1/4 cup",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own pizza or salad (veggies and extras, per 1/4 cup)"
+  },
+  {
+   "section": "Salad",
+   "name": "Mediterranean",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "dressing included; contains milk"
+  },
+  {
+   "section": "Salad",
+   "name": "Italian Chop",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 375,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "dressing included; contains milk, soybeans"
+  },
+  {
+   "section": "Salad",
+   "name": "Garden",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 125,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "dressing included; contains soybeans"
+  },
+  {
+   "section": "Salad",
+   "name": "Caesar",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 428,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "dressing included; contains milk, eggs, fish, wheat/gluten, soybeans"
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Balsamic vinaigrette",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 55,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own salad (dressing, per 1 tbsp)",
+   "note": "contains soybeans"
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Caesar dressing",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own salad (dressing, per 1 tbsp)",
+   "note": "contains milk, eggs, fish, soybeans; may contain tree nuts or peanuts (shared equipment)"
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Champagne vinaigrette",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 67,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own salad (dressing, per 1 tbsp)",
+   "note": "contains soybeans"
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Oil and vinegar",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own salad (dressing, per 1 tbsp)"
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Red wine vinegar",
+   "kind": "component",
+   "serving": "1 tbsp",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "build-your-own salad (dressing, per 1 tbsp)"
+  },
+  {
+   "section": "More Stuff",
+   "name": "Cheesy garlic bread",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1340,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "contains milk, wheat/gluten"
+  },
+  {
+   "section": "Beverage",
+   "name": "Caramelized pear ice tea",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Caramelized pear ice tea",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Vintage lemonade",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Vintage lemonade",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Marionberry lemonade",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Marionberry lemonade",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Powerade Mountain Blast",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Powerade Mountain Blast",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Coke Zero",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Coke Zero",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Beverage",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "24 fl oz",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "No name cake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "contains milk, eggs, wheat/gluten, soybeans; may contain tree nuts or peanuts (shared equipment)"
+  },
+  {
+   "section": "Desserts",
+   "name": "Strawberry lemonade no name cake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "limited edition; contains milk, eggs, wheat/gluten, soybeans; may contain tree nuts or peanuts (shared equipment)"
+  },
+  {
+   "section": "Desserts",
+   "name": "Mega cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1610,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "contains milk, eggs, wheat/gluten, soybeans"
+  },
+  {
+   "section": "Desserts",
+   "name": "CinnaMOD",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1182,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "contains milk, wheat/gluten, soybeans"
+  },
+  {
+   "section": "Desserts",
+   "name": "Cake pop - pink vanilla",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "contains milk, eggs, wheat/gluten, soybeans"
+  },
+  {
+   "section": "Desserts",
+   "name": "Cake pop - pumpkin spice",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "note": "contains milk, eggs, wheat/gluten, soybeans"
+  },
+  {
+   "section": "Desserts",
+   "name": "Sea salt caramel sauce",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "dessert topping",
+   "note": "contains milk"
+  },
+  {
+   "section": "Desserts",
+   "name": "Cinnamon",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "dessert topping"
+  },
+  {
+   "section": "Desserts",
+   "name": "Vanilla icing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "dessert topping"
+  },
+  {
+   "section": "Desserts",
+   "name": "Sugar",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "dessert topping"
+  }
+ ],
+ "counts": {
+  "items": 43,
+  "components": 77
+ }
+}

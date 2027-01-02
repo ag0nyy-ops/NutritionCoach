@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// The goal setup flow: lose / maintain / gain, goal weight, a weekly rate with live arrival date and calories, and activity level.
 /// Reachable from Settings and Strategy, and shown once on a fresh install.
@@ -108,7 +109,7 @@ struct GoalSetupView: View {
                 VStack(spacing: 6) {
                     if !canAdvance, !blockedReason(forStep: step).isEmpty { Text(blockedReason(forStep: step)).font(.footnote).foregroundStyle(.orange) }
                     Button { if step < 2 { focus = nil; step += 1 } else { save() } } label: { Text(step < 2 ? "Continue" : "Start Plan").frame(maxWidth: .infinity) }
-                        .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large).disabled(!canAdvance)
+                        .buttonStyle(.healthPrimary).disabled(!canAdvance)
                     Text("Step \(step + 1) of 3").font(.caption).foregroundStyle(.secondary)
                 }
                 .padding(.horizontal).padding(.bottom, 8)
@@ -158,6 +159,7 @@ struct GoalSetupView: View {
         Section {
             Picker("Goal", selection: $kind) { ForEach(GoalKind.allCases, id: \.self) { Text($0.rawValue.capitalized).tag($0) } }.pickerStyle(.segmented)
         }
+        // MacroFactor's order: what you want, where you want to end up, how fast, then what that means for each day
         if kind != .maintain {
             Section {
                 LabeledContent("Goal Weight") {
@@ -166,41 +168,37 @@ struct GoalSetupView: View {
                         Text(unit.rawValue).foregroundStyle(.secondary)
                     }
                 }
-                rateControl
-                LabeledContent("Estimated Arrival") { Text(arrival.map { $0.formatted(.dateTime.month(.abbreviated).day().year()) } ?? "—").foregroundStyle(Color.actionGreen) }
-            } footer: { if let o = outcome { previewNote(o) } }
+            } footer: { if let w = currentKg { Text("You weigh \(Fmt.weight(w, unit)) \(unit.rawValue) now.") } }
+            Section { rateControl } header: { Text("Weekly Rate") }
+            if let o = outcome, let w = currentKg {
+                Section {
+                    PlanResult(kcal: o.kcal, macros: MacroSplit.compute(kcal: o.kcal, weightKg: w, settings: StrategyStore.macros, protectProtein: fastCut),
+                               goalDate: goalMakesSense ? arrival : nil)
+                    if o.floorLimited {
+                        Label(CoachFmt.floorLimitedNote(kind: kind, floor: o.floor, effectiveKgPerWeek: o.effectiveRateKgPerWeek, unit: unit), systemImage: "exclamationmark.triangle.fill")
+                            .font(.footnote).foregroundStyle(.orange)
+                    }
+                } header: { Text("Your Plan") } footer: { Text("Calories start from an estimate and follow your own data after about two weeks of logging.") }
+            }
         }
     }
 
+    /// The rate big with a plain word for it, a slider (up to 1.5% of body weight a week for a cut), and one line when it's aggressive.
     @ViewBuilder private var rateControl: some View {
         let upper = max(unit.fromKg(maxKg), 0.2)
-        let capped = unit.toKg(rate) > maxKg + 1e-9
-        VStack(alignment: .leading, spacing: 6) {
-            LabeledContent("Rate", value: "\(kind == .lose ? "−" : "+")\(rate.formatted(.number.precision(.fractionLength(1)))) \(unit.rawValue)/wk")
-            Slider(value: $rate, in: 0.1...upper, step: 0.1).tint(.actionGreen)
-            if let w = currentKg {
-                let pct = unit.toKg(rate) / w * 100
-                let kcal = Int(StrategyLimits.offsetKcal(rateKgPerWeek: unit.toKg(rate)).rounded())
-                Text("\(pct.formatted(.number.precision(.fractionLength(2))))% of body weight a week · \(kind == .lose ? "−" : "+")\(abs(kcal)) kcal a day").font(.footnote).foregroundStyle(.secondary)
-            }
-            if aggressiveRate { Label("Aggressive. Expect hunger and muscle loss.", systemImage: "exclamationmark.triangle.fill").font(.footnote).foregroundStyle(.orange) }
-            if capped { Label("Limited to \(kind == .lose ? "1.0" : "0.5")% of body weight a week.", systemImage: "hand.raised.fill").font(.footnote).foregroundStyle(.orange) }
+        VStack(alignment: .leading, spacing: 8) {
+            RateHeadline(kind: kind, rate: rate, unit: unit, weightKg: currentKg)
+            Slider(value: $rate, in: 0.1...upper, step: 0.1) { Text("Rate") } minimumValueLabel: { Text("Slower").font(.caption2) } maximumValueLabel: { Text("Faster").font(.caption2) }
+                .tint(.actionGreen)
+            if fastCut { FastCutNote() }
         }
+        .padding(.vertical, 4)
     }
 
-    private var aggressiveRate: Bool {
+    /// Over 1% of body weight a week: allowed, flagged, and macros hold protein at its full g/kg.
+    private var fastCut: Bool {
         guard let w = currentKg else { return false }
-        let share = unit.toKg(rate) / w * 100
-        return kind == .lose ? share > 0.75 : share > 0.4
-    }
-
-    @ViewBuilder private func previewNote(_ o: TargetOutcome) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text("Starting calories: \(NumFmt.grouped(o.kcal)) a day")
-            if o.floorLimited {
-                Text(CoachFmt.floorLimitedNote(kind: kind, floor: o.floor, effectiveKgPerWeek: o.effectiveRateKgPerWeek, unit: unit)).foregroundStyle(.orange)
-            }
-        }
+        return StrategyLimits.isFastCut(kind: kind, kgPerWeek: unit.toKg(rate), weightKg: w)
     }
 
     @ViewBuilder private var heightControl: some View {
@@ -233,9 +231,11 @@ struct GoalSetupView: View {
             }
             .pickerStyle(.inline).labelsHidden()
         } footer: { Text("Only used for your first targets. After about two weeks of logging, expenditure comes from your own data.") }
-        if let o = outcome {
-            Section("Starting Targets") {
-                LabeledContent("Calories", value: "\(NumFmt.grouped(o.kcal)) kcal")
+        if let o = outcome, let w = currentKg {
+            // the summary before Start Plan: the same card the goal step showed, now with the activity level in it
+            Section("Your Plan") {
+                PlanResult(kcal: o.kcal, macros: MacroSplit.compute(kcal: o.kcal, weightKg: w, settings: StrategyStore.macros, protectProtein: fastCut), goalDate: arrival)
+                LabeledContent("Rate") { Text("\(Pace.word(kind, kgPerWeek: requestedKg, weightKg: w)) · \(kind == .lose ? "−" : "+")\(rate.formatted(.number.precision(.fractionLength(1)))) \(unit.rawValue)/wk") }
                 if o.floorLimited { Label("Limited by your \(NumFmt.grouped(o.floor)) kcal floor.", systemImage: "exclamationmark.triangle.fill").font(.footnote).foregroundStyle(.orange) }
             }
         }
@@ -294,7 +294,8 @@ struct GoalSetupView: View {
         // starting targets: expenditure ± the rate's offset, floors and caps applied, macros by body weight
         if let e = expenditure {
             let o = TargetPlanner.plan(expenditure: e, kind: kind, requestedRateKgPerWeek: abs(signed), weightKg: w, coachFloor: floor)
-            let macros = MacroSplit.compute(kcal: o.kcal, weightKg: w, settings: StrategyStore.macros)
+            let fast = StrategyLimits.isFastCut(kind: kind, kgPerWeek: abs(signed), weightKg: w)
+            let macros = MacroSplit.compute(kcal: o.kcal, weightKg: w, settings: StrategyStore.macros, protectProtein: fast)
             TargetWriter.write(kcal: o.kcal, macros: macros, source: "plan", effectiveFrom: .now, context: context)
             StrategyStore.aggressiveStart = nil
             StrategyStore.lastTrendKg = w

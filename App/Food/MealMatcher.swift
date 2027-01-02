@@ -3,8 +3,8 @@ import NutritionCore
 import NutritionModels
 
 /// Resolves things a person (or the on-device model) said they ate into foods and grams:
-/// your library first, then Open Food Facts and USDA. Numbers always come from a database entry; only when there is
-/// none do AI rows fall back to the model's own guess, and those are flagged as such.
+/// your library first, then the on-device food database, then the network. Numbers always come from a database entry: the model only
+/// says what was eaten and how much, and an item with no entry stays empty until it is picked by hand.
 @MainActor struct MealMatcher {
     let local: [FoodCandidate]
     let usdaKey: String
@@ -18,11 +18,12 @@ import NutritionModels
 
     func row(for item: ParsedFoodItem) async -> DescribedRow {
         // this iPhone first (your foods and the on-device index); the network only when nothing you have eaten before matches
-        var pool = await FoodSearchHub.shared.foods(for: item.query, library: local, online: false)
+        let query = item.brand.isEmpty ? item.query : item.brand + " " + item.query
+        var pool = await FoodSearchHub.shared.foods(for: query, library: local, online: false)
         if pool.first.map({ $0.useCount > 0 || $0.isFavorite }) != true, pool.count < 3 {
-            pool = await FoodSearchHub.shared.foods(for: item.query, library: local)
+            pool = await FoodSearchHub.shared.foods(for: query, library: local)
         }
-        pool = prefer(pool, for: item)
+        pool = prefer(DescribeMatching.rerank(pool, for: item), for: item)
         guard let best = pool.first else {
             return DescribedRow(item: item, match: nil, alternates: [], grams: 0, estimated: false, confidence: "Tap to search")
         }
@@ -54,10 +55,9 @@ import NutritionModels
             r.confidence = "\(r.confidence) · weight estimated from photo"
             return r
         }
-        // 3. nothing in any database: the model's own numbers, labelled as a guess
-        r.isAI = true; r.dot = .orange; r.grams = ai.estimatedGrams; r.estimated = true
-        r.aiNutrition = ai.estimatedNutrition
-        r.confidence = ai.estimatedNutrition == nil ? "No database match · tap to search" : "AI estimate · low confidence"
+        // 3. nothing in any database: no numbers at all (the model's own guesses are never logged); the row asks for a pick
+        r.dot = .orange; r.grams = ai.estimatedGrams; r.estimated = true
+        r.confidence = "No database match · tap to search"
         return r
     }
 
@@ -88,6 +88,8 @@ import NutritionModels
         else { conf = "\(food.source.label) · \(score >= 30 ? "high" : "check") match" }
         var row = DescribedRow(item: item, match: food, alternates: alts, grams: g, estimated: est, prep: prep, confidence: conf)
         row.dot = (food.isFavorite || food.useCount > 0 || score >= 30) ? .green : .yellow
+        // one "serving" that comes out like a platter gets a second look, never a silent change
+        if DescribeMatching.needsCheck(kcal: row.nutrition.kcal, item: item) { row.dot = .yellow; row.confidence = "\(conf) · check the portion" }
         return row
     }
 }

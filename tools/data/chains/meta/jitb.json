@@ -1,0 +1,29 @@
+{
+ "chain": "Jack in the Box",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://cdn.sanity.io/files/j2jr32rk/content-production/5cbdb27f7f3cd5978732e01d566d4e11e064f0e4.pdf",
+   "what": "Jack in the Box's official 2026 Nutrition Facts PDF, linked as \"Nutrition\" from jackinthebox.com (hosted on the site's own content CDN). One page; the PDF was created Dec 3 2025 and its text says the information is effective as of November 2026. Values come from vendor information and lab analysis (Silliker Lab, ESHA Genesis R&D). Products in test, limited-time items and some regional items are not included.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "The table was read glyph by glyph from the PDF's text layer (positions and font widths), so cells land in the right columns; the result was checked by checksum before conversion. Columns: serving grams, calories, fat calories, total/saturated/trans fat, cholesterol, sodium, potassium, carbs, fiber, sugars, protein. Blank cells stay empty and are named in each row's note; '--' cells are left empty too. Four rows have no name in the PDF's text (two look like an apple sauce pouch at 45 cal, one is a 5-cal dip cup with 540 mg sodium, one is a 7 g packet in Other); they were skipped rather than guessed. The Meat Lovers Breakfast Burrito (no salsa) row repeats the Hash Brown row's numbers, so its values are left empty. Jumbo Jack Cheeseburger prints 38 g under Burgers & More and 238 g under Jack's Deals; 238 is used. One dip cup's name is cut off after 'Sweet N'. Better for You, Jack's Munchie Meals, Kids and Jack's Deals repeat many items from the main sections, sometimes with different numbers (Kids Breakfast Jack is smaller); each is kept as printed under its own section. Allergens are decoded from the PDF's key (M milk, E egg, P peanuts, T tree nuts, F fish, C crustacean shellfish, S soy, ss sesame, W wheat) into the note. Registered and trademark marks and footnote symbols were dropped from names; the footnotes (salads exclude dressing and toppings, buns contain sesame in some regions, croutons facility) are in the notes.",
+ "ordering_model": {
+  "type": "fixed_items_plus_add_ons",
+  "component_sections": [
+   "Cheeses",
+   "Dipping Sauces",
+   "Sandwich Sauces",
+   "Other",
+   "Salads (dressings, tortilla strips, croutons)"
+  ],
+  "note": "Burgers and sandwiches are fixed builds listed whole. Sandwich sauces carry their portion in ounces, cheeses are per slice, dip cups are 21 g, and condiment packets are per packet, so a modified sandwich can add or remove those rows. Salads are listed without dressing or toppings; add the dressing (50 g cup, balsamic 43 g), tortilla strips or croutons. Sides, shakes and drinks come in sizes, one row per size."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Jack in the Box page; the sauce, cheese and condiment rows are the add-on units."
+ },
+ "default_kind": "item"
+}

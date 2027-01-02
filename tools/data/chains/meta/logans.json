@@ -1,0 +1,27 @@
+{
+ "chain": "Logan's Roadhouse",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://logansroadhouse.com/wp-content/uploads/2026/11/LRH_Menu_Items_Nutritional_1126.pdf",
+   "what": "Logan's Roadhouse menu items nutrition PDF (updated 11/29/26), linked from logansroadhouse.com/nutrition-allergen-information. Calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, total sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF text layer and checked for a full set of columns. Values are as printed, likely typos included. Serving weights are not published. Rows that print only calories keep only calories. The vitamin and mineral columns printed on some rows are not copied.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "sides",
+   "dressings",
+   "steak toppers"
+  ],
+  "note": "No sides are included unless noted; add side rows."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

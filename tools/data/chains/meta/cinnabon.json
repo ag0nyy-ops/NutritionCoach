@@ -1,0 +1,25 @@
+{
+ "chain": "Cinnabon",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/zqt8tllj2cy0/3HxHxw2WutdoYyzmfl7Xfe/a610cd26ba1f31721f764fbdba705b1d/Nutritional_Guide_DOMESTIC_W3_2026.pdf",
+   "what": "Cinnabon's domestic Nutritional Guide (W3 2026), linked from cinnabon.com. Serving size, calories, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, total sugars, added sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF text layer and checked for a full set of columns. Values are as printed, likely typos included. Serving weights are not published. Rows that did not print all eleven values are left out.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "add-ons"
+  ],
+  "note": "Items are listed whole."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

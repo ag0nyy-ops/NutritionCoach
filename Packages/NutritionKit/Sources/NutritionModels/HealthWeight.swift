@@ -11,6 +11,13 @@ public struct DayActivity: Sendable, Equatable {
     public init(steps: Double = 0, activeKcal: Double = 0, basalKcal: Double = 0) { self.steps = steps; self.activeKcal = activeKcal; self.basalKcal = basalKcal }
 }
 
+/// Today's water and caffeine from Health, whichever app logged them (Liquid writes both; food logged here can carry caffeine too).
+public struct DayDrinks: Sendable, Equatable {
+    public var waterMl = 0.0, caffeineMg = 0.0
+    public var isEmpty: Bool { waterMl == 0 && caffeineMg == 0 }
+    public init(waterMl: Double = 0, caffeineMg: Double = 0) { self.waterMl = waterMl; self.caffeineMg = caffeineMg }
+}
+
 public struct HealthWeightStore: Sendable {
     public struct Sample: Sendable { public let uuid: UUID; public let date: Date; public let kg: Double; public let source: String }
 
@@ -68,6 +75,19 @@ public struct HealthWeightStore: Sendable {
             return (try? await d.result(for: store))??.sumQuantity()?.doubleValue(for: unit) ?? 0
         }
         return DayActivity(steps: await sum(stepsType, .count()), activeKcal: await sum(activeType, .kilocalorie()), basalKcal: await sum(basalType, .kilocalorie()))
+    }
+
+    /// Water (mL) and caffeine (mg) summed over the day. Reading needs the nutrition read access the app already asks for.
+    public func drinks(on day: Date, calendar: Calendar = .current) async -> DayDrinks {
+        let start = calendar.startOfDay(for: day)
+        let end = calendar.date(byAdding: .day, value: 1, to: start) ?? start.addingTimeInterval(86_400)
+        func sum(_ t: HKQuantityType, _ unit: HKUnit) async -> Double {
+            let pred = HKQuery.predicateForSamples(withStart: start, end: end)
+            let d = HKStatisticsQueryDescriptor(predicate: .quantitySample(type: t, predicate: pred), options: .cumulativeSum)
+            return (try? await d.result(for: store))??.sumQuantity()?.doubleValue(for: unit) ?? 0
+        }
+        return DayDrinks(waterMl: await sum(HKQuantityType(.dietaryWater), .literUnit(with: .milli)),
+                         caffeineMg: await sum(HKQuantityType(.dietaryCaffeine), .gramUnit(with: .milli)))
     }
 
     public func activity(days: Int, endingOn end: Date = .now, calendar: Calendar = .current) async -> [(day: Date, activity: DayActivity)] {

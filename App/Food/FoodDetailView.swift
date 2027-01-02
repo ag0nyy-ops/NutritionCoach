@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// What the detail sheet is for: adding a food to a meal, or editing a logged entry.
 struct FoodDetailTarget: Identifiable, Hashable {
@@ -29,6 +30,7 @@ struct FoodDetailTarget: Identifiable, Hashable {
 }
 
 struct FoodDetailView: View {
+    @ScaledMetric(relativeTo: .body) private var amountFieldMax: CGFloat = 96          // the amount field grows with the text
     let target: FoodDetailTarget
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
@@ -51,6 +53,7 @@ struct FoodDetailView: View {
     /// The menu year of the bundled chain menus, for a chain's own menu item.
     @State private var menuYear: Int?
     @State private var editAsCustom = false
+    @State private var editBurger = false
 
     init(target: FoodDetailTarget) {
         self.target = target
@@ -115,10 +118,13 @@ struct FoodDetailView: View {
                         Text(food.isWeightless ? "\(food.brand.isEmpty ? food.source.longLabel : food.brand) · \(serving.amountText(amount))" : "\(food.source.longLabel) · \(NumFmt.int(grams)) g\(prepWord)")
                             .font(.subheadline).foregroundStyle(.secondary)
                         HStack(alignment: .firstTextBaseline, spacing: 4) {
-                            Text(NumFmt.int(n.kcal)).font(.system(.largeTitle, weight: .semibold)).monospacedDigit()
-                            Text("kcal").font(.system(.title3, weight: .semibold)).foregroundStyle(.secondary)
+                            Text(NumFmt.int(n.kcal)).font(Theme.Typography.metricHero).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                            Text("kcal").font(Theme.Typography.metricMedium).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                         }
                         HStack(spacing: 8) { macro("Protein", n.protein, .protein); macro("Carbs", n.carbs, .carbs); macro("Fat", n.fat, .fat) }
+                        if !isEdit, food.source == .restaurant, ChainMenuStore.burgerMenu(brand: food.brand, itemName: food.name) != nil {
+                            Button("Edit", systemImage: "slider.horizontal.3") { editBurger = true }.buttonStyle(.bordered).padding(.top, 4)
+                        }
                     }
                     .frame(maxWidth: .infinity)
                     .accessibilityElement(children: .combine)
@@ -128,7 +134,9 @@ struct FoodDetailView: View {
                     Section {
                         if !isEdit { Button("Edit Values as My Food", systemImage: "square.and.pencil") { editAsCustom = true } }
                     } footer: {
-                        Text((menuYear.map { "Menu data from \(String($0)), may differ. " } ?? "Menu data may differ from today's menu. ")
+                        Text(food.externalID?.hasPrefix("ch-est-") == true
+                             ? "Estimated values, not published by the restaurant."
+                             : (menuYear.map { "Menu data from \(String($0)), may differ. " } ?? "Menu data may differ from today's menu. ")
                              + (isEdit ? "" : "If the restaurant lists different numbers now, edit them and the item is saved to My Foods."))
                     }
                 }
@@ -158,12 +166,17 @@ struct FoodDetailView: View {
                 Button(action: save) {
                     Text(isEdit ? "Save" : "Add to \(meal.name)").frame(maxWidth: .infinity)
                 }
-                .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.extraLarge)
+                .buttonStyle(.healthPrimary)
                 .disabled(amount <= 0)
                 .padding(.horizontal, 16).padding(.bottom, 8)
             }
             .sensoryFeedback(.success, trigger: saved)
             .task { if food.source == .restaurant { menuYear = await FoodSearchHub.shared.engine.index?.menuDataYear } }
+            .sheet(isPresented: $editBurger) {
+                if let m = ChainMenuStore.burgerMenu(brand: food.brand, itemName: food.name) {
+                    BurgerEditView(menu: m, itemName: food.name, fallback: n, meal: meal, day: target.day).presentationDetents([.large])
+                }
+            }
             .sheet(isPresented: $editAsCustom) {
                 // the item as the chain published it, ready to correct; saving makes a custom food under the same restaurant and closes this sheet
                 let s = food.serving
@@ -185,7 +198,7 @@ struct FoodDetailView: View {
 
     private func macro(_ name: String, _ v: Double, _ color: Color) -> some View {
         VStack(spacing: 1) {
-            Text(NumFmt.g(v)).font(.system(.title2, weight: .semibold)).monospacedDigit().foregroundStyle(color)
+            Text(NumFmt.g(v)).font(Theme.Typography.metric).monospacedDigit().foregroundStyle(color)
                 .lineLimit(1).minimumScaleFactor(0.6)
             Text(name).font(.footnote).foregroundStyle(.secondary)
         }
@@ -199,8 +212,8 @@ struct FoodDetailView: View {
                 LabeledContent("Amount") {
                     HStack(spacing: 6) {
                         TextField("0", text: $amountText).keyboardType(.decimalPad).multilineTextAlignment(.trailing).focused($amountFocused).monospacedDigit()
-                            .frame(minWidth: 56, maxWidth: 96).padding(.horizontal, 10).padding(.vertical, 6)
-                            .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: 8))        // reads as an input, not a label
+                            .frame(minWidth: 56, maxWidth: amountFieldMax).padding(.horizontal, 10).padding(.vertical, 6)
+                            .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: Theme.Radius.chip))        // reads as an input, not a label
                         Text(unitWord).foregroundStyle(.secondary).lineLimit(1).accessibilityIdentifier("amountUnit")
                     }
                 }

@@ -1,0 +1,30 @@
+{
+ "chain": "Famous Dave's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.famousdaves.com/NutritionInfo",
+   "what": "Famous Dave's nutrition page, which links the guide below.",
+   "used_for": "where the guide is linked"
+  },
+  {
+   "url": "https://www.famousdaves.com/FamousDaves/media/File-Attachments/Nutrition%20and%20Allergen%20Guide/Nutrition-Guide_Summer-and-Farmhouse-Menu.pdf",
+   "what": "Nutrition Guide, Summer and Farmhouse menu, version 07.07.2020.",
+   "used_for": "all rows"
+  }
+ ],
+ "extraction_note": "Read from the PDF's text layer, values as printed (the guide labels sodium in grams; the figures are milligrams). The guide is version 07.07.2020, so values may be out of date. The one row printed as two values separated by slashes was left out.",
+ "ordering_model": {
+  "type": "items_with_choices",
+  "component_sections": [
+   "sauces, dressings and choices of meat"
+  ],
+  "note": "Dishes that come with a choice of sides are listed without them; add a side row."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

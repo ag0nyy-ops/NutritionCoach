@@ -2,9 +2,10 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// "Places": log a restaurant item that has no barcode. Chain, then menu category, then item (sizes together), from the bundled menus.
-/// Anything not listed: add your own item (saved to My Foods), or describe / photograph the meal for an on-device estimate labeled "AI estimate".
+/// Anything not listed: add your own item (saved to My Foods), or describe / photograph the meal and match it to the food database.
 struct RestaurantsView: View {
     enum Fallback { case describe, photo }
     let meal: Meal
@@ -43,9 +44,9 @@ struct RestaurantsView: View {
                 Section {
                     Button("Add a Custom Item", systemImage: "plus") { onNewItem(query.trimmingCharacters(in: .whitespaces)) }
                     Button("Describe the Meal", systemImage: "sparkles") { onFallback(.describe) }          // the one sheet's stack swaps this page for that one
-                    Button("Log from a Photo", systemImage: "camera") { onFallback(.photo) }
+                    if PhotoAnalysis.supported { Button("Log from a Photo", systemImage: "camera") { onFallback(.photo) } }
                 } header: { Text("Place Not Listed") } footer: {
-                    Text("A description or photo is estimated on this iPhone and labeled “AI estimate”. A custom item is saved to My Foods.")
+                    Text("A description or photo is read on this iPhone and matched to the food database. A custom item is saved to My Foods.")
                 }
                 Section { } footer: {
                     Text("Chain menus: MenuStat, NYC Department of Health and Mental Hygiene, 2018 menu year. Menus change; check the restaurant's current numbers when it matters. Lab-analyzed items: USDA FoodData Central.")
@@ -66,7 +67,7 @@ struct RestaurantsView: View {
                 index = engine.index; chains = (engine.index?.chains ?? []).sorted { $0.localizedCaseInsensitiveCompare($1) == .orderedAscending }; loaded = true
             }
         }
-        .tint(.actionGreen)
+        .healthAccent(.nutrition)
     }
 
     // MARK: a place: its menu categories and your own items there
@@ -75,6 +76,11 @@ struct RestaurantsView: View {
         let categories = index?.menuCategories(chain: place) ?? []
         let mine = library.filter { $0.source == .custom && $0.brand.caseInsensitiveCompare(place) == .orderedSame }.map(FoodRepository.candidate)
         return List {
+            if let menu = ChainMenuStore.menu(for: place) {
+                Section { NavigationLink("Build your own", destination: { ChainBuilderView(menu: menu, meal: meal, day: day) }) } footer: {
+                    Text("Pick the pieces; the total follows. Amounts start at regular.")
+                }
+            }
             if !mine.isEmpty { Section("My Items") { ForEach(mine) { c in itemRow(c, title: c.name) } } }
             if !categories.isEmpty {
                 Section("Menu") {

@@ -156,7 +156,14 @@ public enum FoodRanker {
 
     /// The feature vector, in `RankWeights.names` order. Penalties (atwater, junk) are positive here and subtracted by `score`.
     public static func features(_ r: FoodRow, query q: ParsedQuery, now: Date = .now) -> [Double] {
-        let name = FoodText.words(FoodText.normalize(r.name)), brand = FoodText.words(FoodText.normalize(r.brand))
+        features(r, name: FoodText.words(FoodText.normalize(r.name)), brand: FoodText.words(FoodText.normalize(r.brand)), query: q, now: now)
+    }
+
+    /// Pack sizes and food-service codes in a packaged food's name. Built once: a regex literal is recompiled every time it is evaluated.
+    nonisolated(unsafe) private static let packCode = /\d\s?(?:z|oz|lb|ct|count|pk|pack|g)\b|\d\/\d|\bbulk\b|\bcase\b|\bCN\b|\[/.ignoresCase()
+
+    /// `features` for a caller that already split the name and brand into words.
+    static func features(_ r: FoodRow, name: [String], brand: [String], query q: ParsedQuery, now: Date) -> [Double] {
         var matched = 0.0, brandHits = 0.0, unmatched = 0.0
         var nameHit = Set<Int>()
         for (i, t) in q.tokens.enumerated() {
@@ -203,7 +210,7 @@ public enum FoodRanker {
         if r.kind != .restaurant, r.kcal > 905 || r.protein + r.carbs + r.fat > 102 { junk += 0.8 }      // a menu item with no weight carries per-item numbers on a nominal 100 g
         if r.kcal == 0, calc == 0, !name.contains(where: { ["water", "tea", "coffee", "diet", "zero", "salt", "seltzer", "sparkling"].contains($0) }) { junk += 0.5 }
         if r.name.unicodeScalars.filter({ $0.properties.isAlphabetic }).count < 3 { junk += 0.8 }
-        if r.kind == .branded, r.name.firstMatch(of: /\d\s?(?:z|oz|lb|ct|count|pk|pack|g)\b|\d\/\d|\bbulk\b|\bcase\b|\bCN\b|\[/.ignoresCase()) != nil { junk += 0.4 }   // pack sizes and food-service codes in the name
+        if r.kind == .branded, r.name.firstMatch(of: packCode) != nil { junk += 0.4 }   // pack sizes and food-service codes in the name
         let bm = r.bm25Rank >= 0 ? 1 / (1 + Double(r.bm25Rank) / 25) : 0.5
         return [text, cover, exact, prefix, brandHits / n, trust[r.kind] ?? 0.5, complete, atwater, min(1.3, personal), r.prior, min(1, junk), bm, intent, unmatched / n]
     }
@@ -368,14 +375,24 @@ public final class FoodSearchEngine: Sendable {
     public func rank(_ hits: [SearchHit], query: ParsedQuery, now: Date = .now) -> [SearchHit] {
         // A menu line that many chains carry ("Coca Cola", "Goldfish Crackers") is a resold product, not a restaurant's own item:
         // unless the query names a chain, it is ranked as the low-value duplicate it is.
+        // Names are split into words once per ranking: brands and menu sizes repeat a lot across a few hundred hits.
+        var split: [String: [String]] = [:]
+        func words(_ s: String) -> [String] {
+            if let w = split[s] { return w }
+            let w = FoodText.words(FoodText.normalize(s)); split[s] = w
+            return w
+        }
+        /// A menu item's name without its size: "Coca Cola, Large" and "Coca Cola" are the same thing.
+        func nameKey(_ name: String) -> String { words(name.split(separator: ",").first.map(String.init) ?? name).joined(separator: " ") }
+
         var sellers: [String: Set<String>] = [:]
         if query.intent == .food {
-            for h in hits where h.row.kind == .restaurant { sellers[Self.nameKey(h.row.name), default: []].insert(h.row.brand) }
+            for h in hits where h.row.kind == .restaurant { sellers[nameKey(h.row.name), default: []].insert(h.row.brand) }
         }
         var scored = hits.map { h -> SearchHit in
             var h = h
-            h.score = FoodRanker.score(FoodRanker.features(h.row, query: query, now: now), weights)
-            if h.row.kind == .restaurant, (sellers[Self.nameKey(h.row.name)]?.count ?? 0) >= 3 { h.score -= weights.junk * 0.75 }
+            h.score = FoodRanker.score(FoodRanker.features(h.row, name: words(h.row.name), brand: words(h.row.brand), query: query, now: now), weights)
+            if h.row.kind == .restaurant, (sellers[nameKey(h.row.name)]?.count ?? 0) >= 3 { h.score -= weights.junk * 0.75 }
             h.group = .of(h.row)
             return h
         }
@@ -384,7 +401,7 @@ public final class FoodSearchEngine: Sendable {
         var kept: [SearchHit] = [], clusters: [String: [Int]] = [:], keys = Set<String>()
         for h in scored {
             guard keys.insert(h.row.key).inserted else { continue }
-            let key = FoodText.words(FoodText.normalize(h.row.name)).joined(separator: " ") + "|" + FoodText.words(FoodText.normalize(h.row.brand)).joined(separator: " ")
+            let key = words(h.row.name).joined(separator: " ") + "|" + words(h.row.brand).joined(separator: " ")
             let twin = clusters[key]?.first { i in
                 let o = kept[i].row
                 let near = abs(o.kcal - h.row.kcal) <= 0.03 * max(o.kcal, h.row.kcal, 1)
@@ -396,11 +413,6 @@ public final class FoodSearchEngine: Sendable {
             clusters[key, default: []].append(kept.count); kept.append(h)
         }
         return kept
-    }
-
-    /// A menu item's name without its size: "Coca Cola, Large" and "Coca Cola" are the same thing.
-    static func nameKey(_ name: String) -> String {
-        FoodText.words(FoodText.normalize(name.split(separator: ",").first.map(String.init) ?? name)).joined(separator: " ")
     }
 
     /// The local answer: library + index, no network. This is the part that must stay fast.

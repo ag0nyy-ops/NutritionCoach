@@ -3,14 +3,14 @@ import Foundation
 public enum AIConfidence: String, Sendable, Codable, CaseIterable { case high, medium, low }
 
 /// One food the on-device model saw in a photo. Everything here is a *guess* until it's matched to a database entry:
-/// the name and barcode are used to look the food up, the grams are an estimated portion, and the macros are only a last resort.
-public struct AIPhotoItem: Sendable, Equatable {
+/// the name and barcode are used to look the food up and the grams are an estimated portion. Calories and macros come from the food database.
+public struct AIPhotoItem: Sendable, Equatable, Codable {
     public var name: String
     public var brand: String
     public var barcode: String
     public var estimatedGrams: Double
     public var confidence: AIConfidence
-    /// The model's whole-portion estimate, used only when no database match exists (shown as "AI estimate").
+    /// Unused by photo logging, which never asks the model for numbers.
     public var estimatedNutrition: Nutrition?
     public init(name: String, brand: String = "", barcode: String = "", estimatedGrams: Double, confidence: AIConfidence = .medium, estimatedNutrition: Nutrition? = nil) {
         self.name = name; self.brand = brand; self.barcode = barcode; self.estimatedGrams = estimatedGrams

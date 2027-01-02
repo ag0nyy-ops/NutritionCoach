@@ -1,0 +1,3356 @@
+{
+ "chain": "Del Taco",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://deltaco.com/files/pdf/2026/nutritional-11-2026.pdf",
+   "what": "Del Taco Menu Items - Nutritional List (November 2026), the PDF that deltaco.com/nutrition links to. 4 pages.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every item row of the PDF was copied as printed. The column headers are printed rotated; the order (serving, calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars, protein) was checked against the values (e.g. sodium ranges, sugars never above carbs). Food servings are in grams; drinks give the cup size in fluid ounces. Sizes printed in parentheses (Large/Regular/Small) or as a shake prefix are moved to the serving. The meal rows (pages 2-3) only give calorie ranges for the item plus fries and a drink, so they are left out. The PDF excludes limited-time and test items, applies to company-owned restaurants, and says fountain drinks and iced tea vary by location. Allergens were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": [
+   "Small",
+   "Regular",
+   "Large",
+   "Mini",
+   "16 fl oz",
+   "24 fl oz",
+   "40 fl oz"
+  ],
+  "component_sections": [
+   "Sauce Packets"
+  ],
+  "note": "No per-ingredient or build-your-own data is published; only hot sauce and ketchup packets can be added on."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Tacos",
+   "name": "All-American Burgertaco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 49,
+    "sat_fat_g": 18,
+    "trans_fat_g": 2,
+    "chol_mg": 125,
+    "sodium_mg": 970,
+    "carb_g": 32,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 31
+   },
+   "serving_g": 264
+  },
+  {
+   "section": "Tacos",
+   "name": "Beer Battered Fish Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 33,
+    "sodium_mg": 930,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 11
+   },
+   "serving_g": 157
+  },
+  {
+   "section": "Tacos",
+   "name": "Carne Asada Steak Big Fat Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 21,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 510,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 18
+   },
+   "serving_g": 155
+  },
+  {
+   "section": "Tacos",
+   "name": "Carne Asada Steak Street Guac'd Up Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 4.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 460,
+    "carb_g": 15,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 10
+   },
+   "serving_g": 104
+  },
+  {
+   "section": "Tacos",
+   "name": "Carne Asada Steak Street Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 420,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 10
+   },
+   "serving_g": 92
+  },
+  {
+   "section": "Tacos",
+   "name": "Carnitas Big Fat Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 25,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 340,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 19
+   },
+   "serving_g": 155
+  },
+  {
+   "section": "Tacos",
+   "name": "Carnitas Street Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 240,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "serving_g": 91
+  },
+  {
+   "section": "Tacos",
+   "name": "Chipotle Crispy Chicken Guac'd Up Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 13,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 730,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "serving_g": 111
+  },
+  {
+   "section": "Tacos",
+   "name": "Chipotle Crispy Chicken Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 12,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 690,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "serving_g": 97
+  },
+  {
+   "section": "Tacos",
+   "name": "Crispy Chicken Big Fat Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 23,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 810,
+    "carb_g": 39,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 22
+   },
+   "serving_g": 198
+  },
+  {
+   "section": "Tacos",
+   "name": "Crunchtada Tostada",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 14,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 440,
+    "carb_g": 44,
+    "fiber_g": 9,
+    "sugar_g": 1,
+    "protein_g": 13
+   },
+   "serving_g": 181
+  },
+  {
+   "section": "Tacos",
+   "name": "Grilled Chicken Big Fat Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 18,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 410,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 16
+   },
+   "serving_g": 155
+  },
+  {
+   "section": "Tacos",
+   "name": "Grilled Chicken Street Guac'd Up Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 340,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "serving_g": 107
+  },
+  {
+   "section": "Tacos",
+   "name": "Grilled Chicken Street Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 300,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 9
+   },
+   "serving_g": 90
+  },
+  {
+   "section": "Tacos",
+   "name": "Grilled Chicken Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 510,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 11
+   },
+   "serving_g": 104
+  },
+  {
+   "section": "Tacos",
+   "name": "Ranch Crispy Chicken Guac'd Up Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 13,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 740,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 10
+   },
+   "serving_g": 111
+  },
+  {
+   "section": "Tacos",
+   "name": "Ranch Crispy Chicken Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 700,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "serving_g": 97
+  },
+  {
+   "section": "Tacos",
+   "name": "Seasoned Beef Big Fat Taco",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 400,
+    "carb_g": 31,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 17
+   },
+   "serving_g": 165
+  },
+  {
+   "section": "Tacos",
+   "name": "Snack Taco (Crunchy)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 135,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 6
+   },
+   "serving_g": 53
+  },
+  {
+   "section": "Tacos",
+   "name": "Snack Taco (Soft)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 330,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 7
+   },
+   "serving_g": 67
+  },
+  {
+   "section": "Tacos",
+   "name": "The Del Taco (Crunchy)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 20,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 520,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 16
+   },
+   "serving_g": 121
+  },
+  {
+   "section": "Tacos",
+   "name": "The Del Taco (Soft)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 17,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 610,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 17
+   },
+   "serving_g": 128
+  },
+  {
+   "section": "Burritos",
+   "name": "8 Layer Veggie Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 17,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1360,
+    "carb_g": 73,
+    "fiber_g": 9,
+    "sugar_g": 3,
+    "protein_g": 18
+   },
+   "serving_g": 342
+  },
+  {
+   "section": "Burritos",
+   "name": "Bean & Cheese Burrito (Green)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1360,
+    "carb_g": 80,
+    "fiber_g": 15,
+    "sugar_g": 1,
+    "protein_g": 24
+   },
+   "serving_g": 280
+  },
+  {
+   "section": "Burritos",
+   "name": "Bean & Cheese Burrito (Red)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1330,
+    "carb_g": 79,
+    "fiber_g": 15,
+    "sugar_g": 1,
+    "protein_g": 24
+   },
+   "serving_g": 280
+  },
+  {
+   "section": "Burritos",
+   "name": "Carnitas Combo Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 19,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1240,
+    "carb_g": 56,
+    "fiber_g": 8,
+    "sugar_g": 0,
+    "protein_g": 29
+   },
+   "serving_g": 243
+  },
+  {
+   "section": "Burritos",
+   "name": "Chicken Cheddar Roller (Chipotle)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 730,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "serving_g": 111
+  },
+  {
+   "section": "Burritos",
+   "name": "Chicken Cheddar Roller (Original)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 9,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 750,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "serving_g": 118
+  },
+  {
+   "section": "Burritos",
+   "name": "Chicken Cheddar Roller (Ranch)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 730,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "serving_g": 111
+  },
+  {
+   "section": "Burritos",
+   "name": "Del Beef™ Burrito (Beef & Cheddar Burrito)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 26,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.5,
+    "chol_mg": 80,
+    "sodium_mg": 1290,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 28
+   },
+   "serving_g": 240
+  },
+  {
+   "section": "Burritos",
+   "name": "Del Classic Chicken Burrito (Grilled Chicken Burrito)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 34,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1200,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 24
+   },
+   "serving_g": 251
+  },
+  {
+   "section": "Burritos",
+   "name": "Del Combo™ Burrito (Combo Beef & Bean Burrito)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1280,
+    "carb_g": 57,
+    "fiber_g": 8,
+    "sugar_g": 2,
+    "protein_g": 25
+   },
+   "serving_g": 251
+  },
+  {
+   "section": "Burritos",
+   "name": "FLAMIN' HOT Queso Beef Roller",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 261,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 782,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "serving_g": 100,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Burritos",
+   "name": "FLAMIN' HOT Queso Crispy Chicken Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 563,
+    "fat_g": 30,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 74,
+    "sodium_mg": 1392,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 22
+   },
+   "serving_g": 237,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Burritos",
+   "name": "JACK'D UP Beans, Rice, & Cheese Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1290,
+    "carb_g": 70,
+    "fiber_g": 7,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "serving_g": 243
+  },
+  {
+   "section": "Burritos",
+   "name": "Spicy Grilled Chicken Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 18,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1700,
+    "carb_g": 69,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 30
+   },
+   "serving_g": 315
+  },
+  {
+   "section": "Burritos",
+   "name": "Value Bean & Cheese Burrito (Red)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 760,
+    "carb_g": 43,
+    "fiber_g": 8,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "serving_g": 150
+  },
+  {
+   "section": "Burritos",
+   "name": "Value Bean & Cheese Burrito (Green)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 780,
+    "carb_g": 44,
+    "fiber_g": 8,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "serving_g": 150
+  },
+  {
+   "section": "Epic Burritos",
+   "name": "Epic Carne Asada Steak Cali Bacon Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1050,
+    "fat_g": 60,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1,
+    "chol_mg": 155,
+    "sodium_mg": 2600,
+    "carb_g": 73,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 51
+   },
+   "serving_g": 414
+  },
+  {
+   "section": "Epic Burritos",
+   "name": "Epic Carne Asada Steak Fresh Guacamole Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 770,
+    "fat_g": 26,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.5,
+    "chol_mg": 75,
+    "sodium_mg": 2490,
+    "carb_g": 94,
+    "fiber_g": 9,
+    "sugar_g": 4,
+    "protein_g": 42
+   },
+   "serving_g": 442
+  },
+  {
+   "section": "Epic Burritos",
+   "name": "Epic Carne Asada Steak Loaded Queso Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 890,
+    "fat_g": 44,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 3130,
+    "carb_g": 75,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 47
+   },
+   "serving_g": 465
+  },
+  {
+   "section": "Epic Burritos",
+   "name": "Epic Combo Beef & Bean Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 41,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.5,
+    "chol_mg": 120,
+    "sodium_mg": 2010,
+    "carb_g": 79,
+    "fiber_g": 12,
+    "sugar_g": 7,
+    "protein_g": 42
+   },
+   "serving_g": 493
+  },
+  {
+   "section": "Epic Burritos",
+   "name": "Epic FLAMIN' HOT Queso Grilled Chicken Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 870,
+    "fat_g": 46,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 119,
+    "sodium_mg": 2546,
+    "carb_g": 78,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "protein_g": 38
+   },
+   "serving_g": 428,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Epic Burritos",
+   "name": "Epic Grilled Chicken Cali Bacon Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1020,
+    "fat_g": 60,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 2240,
+    "carb_g": 72,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 46
+   },
+   "serving_g": 414
+  },
+  {
+   "section": "Epic Burritos",
+   "name": "Epic Grilled Chicken Fresh Guacamole Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 740,
+    "fat_g": 26,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 90,
+    "sodium_mg": 2130,
+    "carb_g": 92,
+    "fiber_g": 11,
+    "sugar_g": 3,
+    "protein_g": 39
+   },
+   "serving_g": 442
+  },
+  {
+   "section": "Epic Burritos",
+   "name": "Epic Grilled Chicken Loaded Queso Burrito",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 860,
+    "fat_g": 45,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 2770,
+    "carb_g": 73,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 43
+   },
+   "serving_g": 465
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "3 Layer Queso Nachos",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 15,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 10,
+    "sodium_mg": 770,
+    "carb_g": 47,
+    "fiber_g": 8,
+    "sugar_g": 1,
+    "protein_g": 11
+   },
+   "serving_g": 186
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Cheddar Quesadilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 27,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 1030,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 22
+   },
+   "serving_g": 152
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Carnitas Cheddar Quesadilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 36,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 1180,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 36
+   },
+   "serving_g": 195
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Chicken Cheddar Quesadilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 30,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 1250,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 29
+   },
+   "serving_g": 195
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Chicken Snacker",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 45,
+    "sodium_mg": 510,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "serving_g": 83
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Mini Cheddar Quesadilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 6,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 290,
+    "carb_g": 13,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "serving_g": 40
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Spicy Jack Quesadilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 25,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.0,
+    "chol_mg": 65,
+    "sodium_mg": 990,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 20
+   },
+   "serving_g": 152
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Spicy Jack Chicken Quesadilla",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 28,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.0,
+    "chol_mg": 95,
+    "sodium_mg": 1210,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 28
+   },
+   "serving_g": 195
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "FLAMIN' HOT Queso Loaded Nachos (Carne Asada Steak)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1152,
+    "fat_g": 61,
+    "sat_fat_g": 18,
+    "trans_fat_g": 1.0,
+    "chol_mg": 96,
+    "sodium_mg": 3067,
+    "carb_g": 109,
+    "fiber_g": 18,
+    "sugar_g": 8,
+    "protein_g": 45
+   },
+   "serving_g": 581,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "FLAMIN' HOT Queso Loaded Nachos (Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1109,
+    "fat_g": 58,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1.0,
+    "chol_mg": 89,
+    "sodium_mg": 2855,
+    "carb_g": 110,
+    "fiber_g": 18,
+    "sugar_g": 8,
+    "protein_g": 40
+   },
+   "serving_g": 581,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "FLAMIN' HOT Queso Loaded Nachos (Seasoned Beef)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1211,
+    "fat_g": 68,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1.0,
+    "chol_mg": 98,
+    "sodium_mg": 2840,
+    "carb_g": 109,
+    "fiber_g": 20,
+    "sugar_g": 9,
+    "protein_g": 44
+   },
+   "serving_g": 601,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Queso Loaded Nachos (Carne Asada Steak)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1030,
+    "fat_g": 47,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0.5,
+    "chol_mg": 100,
+    "sodium_mg": 2960,
+    "carb_g": 111,
+    "fiber_g": 19,
+    "sugar_g": 6,
+    "protein_g": 46
+   },
+   "serving_g": 595
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Queso Loaded Nachos (Carnitas)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1070,
+    "fat_g": 55,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0.0,
+    "chol_mg": 105,
+    "sodium_mg": 2550,
+    "carb_g": 102,
+    "fiber_g": 14,
+    "sugar_g": 5,
+    "protein_g": 48
+   },
+   "serving_g": 581
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Queso Loaded Nachos (Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1010,
+    "fat_g": 47,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.0,
+    "chol_mg": 110,
+    "sodium_mg": 2720,
+    "carb_g": 109,
+    "fiber_g": 19,
+    "sugar_g": 6,
+    "protein_g": 44
+   },
+   "serving_g": 595
+  },
+  {
+   "section": "Quesadillas & Nachos",
+   "name": "Queso Loaded Nachos (Seasoned Beef)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 1090,
+    "fat_g": 55,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1.0,
+    "chol_mg": 100,
+    "sodium_mg": 2730,
+    "carb_g": 110,
+    "fiber_g": 21,
+    "sugar_g": 8,
+    "protein_g": 45
+   },
+   "serving_g": 615
+  },
+  {
+   "section": "Shredded Beef Birria",
+   "name": "2 Shredded Beef Birria Street Tacos + Consomé",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 13,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 670,
+    "carb_g": 49,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 26
+   },
+   "serving_g": 341
+  },
+  {
+   "section": "Shredded Beef Birria",
+   "name": "Consomé (Side)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 25,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 490,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "serving_g": 94
+  },
+  {
+   "section": "Shredded Beef Birria",
+   "name": "Shredded Beef Birria Grilled Combo Burrito + Consomé",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1500,
+    "carb_g": 59,
+    "fiber_g": 6,
+    "sugar_g": 2,
+    "protein_g": 24
+   },
+   "serving_g": 339
+  },
+  {
+   "section": "Shredded Beef Birria",
+   "name": "Shredded Beef Birria Loaded Fries + Consomé",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 630,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 16
+   },
+   "serving_g": 335
+  },
+  {
+   "section": "Shredded Beef Birria",
+   "name": "Shredded Beef Birria Quesadilla + Consomé",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 28,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1520,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 30
+   },
+   "serving_g": 289
+  },
+  {
+   "section": "Shredded Beef Birria",
+   "name": "Shredded Beef Birria Ramen",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1560,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 14
+   },
+   "serving_g": 399
+  },
+  {
+   "section": "Sides",
+   "name": "Bean & Cheese Cup",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 770,
+    "carb_g": 42,
+    "fiber_g": 14,
+    "sugar_g": 1,
+    "protein_g": 17
+   },
+   "serving_g": 198
+  },
+  {
+   "section": "Sides",
+   "name": "Chips & Fresh House-made Guac (Regular-sized)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 22,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 430,
+    "carb_g": 36,
+    "fiber_g": 5,
+    "sugar_g": 2,
+    "protein_g": 5
+   },
+   "serving_g": 176
+  },
+  {
+   "section": "Sides",
+   "name": "Chips & Queso Dip (Regular-sized)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 40,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1790,
+    "carb_g": 59,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 14
+   },
+   "serving_g": 283
+  },
+  {
+   "section": "Sides",
+   "name": "CHEETOS FLAMIN' HOT Crunchy Cheese Flavored Snacks (2 oz Bag)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 22,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "serving_g": 28,
+   "note": "limited time (page footnote on the FLAMIN' HOT items); the PDF prints 28g for a 2 oz bag, so the gram weight looks like a typo"
+  },
+  {
+   "section": "Sides",
+   "name": "FLAMIN' HOT Queso & Chips (4 oz)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 555,
+    "fat_g": 39,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 26,
+    "sodium_mg": 1536,
+    "carb_g": 42,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 10
+   },
+   "serving_g": 61,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Salads",
+   "name": "Taco Salad with Fresh Guac (Carne Asada Steak)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 440,
+    "fat_g": 26,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1510,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 29
+   },
+   "serving_g": 421
+  },
+  {
+   "section": "Salads",
+   "name": "Taco Salad with Fresh Guac (Grilled Chicken)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 26,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 1270,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 26
+   },
+   "serving_g": 421
+  },
+  {
+   "section": "Salads",
+   "name": "Taco Salad with Fresh Guac (Seasoned Beef)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 34,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0.5,
+    "chol_mg": 110,
+    "sodium_mg": 1320,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 28
+   },
+   "serving_g": 446
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "3 Pc. Crispy Chicken & Fries Box (Chipotle Dipping Sauce)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 51,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1770,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 18
+   },
+   "serving_g": 270
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "3 Pc. Crispy Chicken & Fries Box (Ranch Dipping Sauce)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 710,
+    "fat_g": 50,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1820,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 20
+   },
+   "serving_g": 270
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Carne Asada Steak Fries",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 56,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1190,
+    "carb_g": 45,
+    "fiber_g": 6,
+    "sugar_g": 1,
+    "protein_g": 21
+   },
+   "serving_g": 340
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Carnitas Loaded Fries",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 800,
+    "fat_g": 60,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 990,
+    "carb_g": 40,
+    "fiber_g": 4,
+    "sugar_g": 1,
+    "protein_g": 25
+   },
+   "serving_g": 320
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Chili Cheddar Fries",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 570,
+    "fat_g": 35,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 920,
+    "carb_g": 42,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 15
+   },
+   "serving_g": 298
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Crinkle Cut Fries",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 25,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 43,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "serving_g": 218
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Crinkle Cut Fries",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 19,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 34,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "serving_g": 170
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Crinkle Cut Fries",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 10,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 17,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 85
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Del Cheeseburger",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 28,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 1000,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 17
+   },
+   "serving_g": 191
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Deluxe Chili Cheddar Fries™",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 37,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 930,
+    "carb_g": 44,
+    "fiber_g": 6,
+    "sugar_g": 2,
+    "protein_g": 16
+   },
+   "serving_g": 340
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Double Del Cheeseburger",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 47,
+    "sat_fat_g": 18,
+    "trans_fat_g": 2,
+    "chol_mg": 125,
+    "sodium_mg": 1230,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 30
+   },
+   "serving_g": 266
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Double Del Cheeseburger with Bacon",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 51,
+    "sat_fat_g": 20,
+    "trans_fat_g": 2,
+    "chol_mg": 145,
+    "sodium_mg": 1840,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 37
+   },
+   "serving_g": 280
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "FLAMIN' HOT Queso Loaded Fries (Carne Asada Steak)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 38,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 72,
+    "sodium_mg": 1648,
+    "carb_g": 51,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 22
+   },
+   "serving_g": 383,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "FLAMIN' HOT Queso Loaded Fries (Seasoned Beef)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 42,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 73,
+    "sodium_mg": 1535,
+    "carb_g": 51,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 22
+   },
+   "serving_g": 393,
+   "note": "limited time (page footnote on the FLAMIN' HOT items)"
+  },
+  {
+   "section": "Burgers & Fries",
+   "name": "Queso Loaded Fries",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 44,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1760,
+    "carb_g": 46,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 21
+   },
+   "serving_g": 393
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Big Fat Taco (Bacon Egg & Cheese)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 500,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 18
+   },
+   "serving_g": 141
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Big Fat Taco (Egg & Cheese)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 13,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 260,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 12
+   },
+   "serving_g": 127
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Big Fat Taco (Carnitas)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 225,
+    "sodium_mg": 380,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 24
+   },
+   "serving_g": 169
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Burrito (Bacon, Egg & Cheese)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 26,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 275,
+    "sodium_mg": 1540,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 30
+   },
+   "serving_g": 223
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Burrito (Carne Asada Steak, Egg & Cheese)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 19,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 1290,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 25
+   },
+   "serving_g": 237
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Burrito (Carnitas, Egg & Cheese)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 27,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 410,
+    "sodium_mg": 1080,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 32
+   },
+   "serving_g": 251
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Burrito (Egg & Cheese)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 16,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 235,
+    "sodium_mg": 950,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "serving_g": 195
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Roller (Bacon, Egg & Cheese)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 860,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "serving_g": 123
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Roller (Egg & Cheese)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 610,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "serving_g": 116
+  },
+  {
+   "section": "Breakfast",
+   "name": "Donut Bites (4 Pc.)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 3
+   },
+   "serving_g": 51
+  },
+  {
+   "section": "Breakfast",
+   "name": "Hashbrown Sticks (5 Pc.)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 17,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 71
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Caramel Cheesecake Bites (2 Pc.)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 500,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 7
+   },
+   "serving_g": 122
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Caramel Cheesecake Bites (4 Pc.)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 820,
+    "fat_g": 47,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1010,
+    "carb_g": 96,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 14
+   },
+   "serving_g": 244
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Funnel Cake Fries",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 240,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 2
+   },
+   "serving_g": 70
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Independence Poppers Shake",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 290,
+    "carb_g": 97,
+    "fiber_g": 0,
+    "sugar_g": 82,
+    "protein_g": 14
+   },
+   "serving_g": 415
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 540,
+    "carb_g": 165,
+    "fiber_g": 0,
+    "sugar_g": 134,
+    "protein_g": 22
+   },
+   "serving_g": 624
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Gansito™ Shake",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 19,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 420,
+    "carb_g": 135,
+    "fiber_g": 0,
+    "sugar_g": 111,
+    "protein_g": 19
+   },
+   "serving_g": 504
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 820,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 440,
+    "carb_g": 153,
+    "fiber_g": 0,
+    "sugar_g": 130,
+    "protein_g": 21
+   },
+   "serving_g": 646
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 420,
+    "carb_g": 131,
+    "fiber_g": 0,
+    "sugar_g": 110,
+    "protein_g": 21
+   },
+   "serving_g": 567
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Mini Cinnamon Churros (2 Pc.)",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 10,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 125,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 1
+   },
+   "serving_g": 51
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "Mini",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 180,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 7
+   },
+   "serving_g": 200
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "Mini",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 4,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 140,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": 7
+   },
+   "serving_g": 203
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "Mini",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 135,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 7
+   },
+   "serving_g": 184
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Mini Sweet Cream Churros",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 20,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 6
+   },
+   "serving_g": 122
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Orange Cream Shake",
+   "kind": "item",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 270,
+    "carb_g": 101,
+    "fiber_g": 0,
+    "sugar_g": 87,
+    "protein_g": 14
+   },
+   "serving_g": 397
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 330,
+    "carb_g": 102,
+    "fiber_g": 0,
+    "sugar_g": 83,
+    "protein_g": 14
+   },
+   "serving_g": 397
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Gansito™ Shake",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 18,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 350,
+    "carb_g": 115,
+    "fiber_g": 0,
+    "sugar_g": 95,
+    "protein_g": 16
+   },
+   "serving_g": 419
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 280,
+    "carb_g": 96,
+    "fiber_g": 0,
+    "sugar_g": 82,
+    "protein_g": 14
+   },
+   "serving_g": 408
+  },
+  {
+   "section": "Desserts & Shakes",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 270,
+    "carb_g": 85,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "protein_g": 14
+   },
+   "serving_g": 397
+  },
+  {
+   "section": "Sauce Packets",
+   "name": "Del Inferno Hot Sauce Packet",
+   "kind": "component",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 6
+  },
+  {
+   "section": "Sauce Packets",
+   "name": "Del Scorcho Hot Sauce Packet",
+   "kind": "component",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 6
+  },
+  {
+   "section": "Sauce Packets",
+   "name": "Ketchup Packet",
+   "kind": "component",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "serving_g": 8
+  },
+  {
+   "section": "Sauce Packets",
+   "name": "Mild Hot Sauce Packet",
+   "kind": "component",
+   "serving": "1 item",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 6
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 101,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 81,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Bottled Water",
+   "kind": "item",
+   "serving": "16.9 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 100,
+    "fiber_g": 0,
+    "sugar_g": 100,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola Cherry",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 105,
+    "fiber_g": 0,
+    "sugar_g": 105,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola Cherry",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 84,
+    "fiber_g": 0,
+    "sugar_g": 84,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Barq's",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 140,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Barq's",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 105,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 2
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Coca-Cola",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 125,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Coca-Cola",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 100,
+    "carb_g": 57,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Coca-Cola Cherry",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 115,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Coca-Cola Cherry",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 95,
+    "carb_g": 59,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Dr Pepper",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 130,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Dr Pepper",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 110,
+    "carb_g": 57,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Fanta Orange",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 130,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 71,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Fanta Orange",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 100,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "protein_g": 2
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Sprite",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 140,
+    "carb_g": 68,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dirty Del made with Sprite",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 120,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "protein_g": 2
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 98,
+    "fiber_g": 0,
+    "sugar_g": 96,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 78,
+    "fiber_g": 0,
+    "sugar_g": 77,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 99,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 79,
+    "fiber_g": 0,
+    "sugar_g": 79,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Fuze Raspberry Iced Tea",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Fuze Raspberry Iced Tea",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 48,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Gold Peak Real Brewed Tea - Sweet Tea",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 121,
+    "fiber_g": 0,
+    "sugar_g": 121,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Gold Peak Real Brewed Tea - Sweet Tea",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Gold Peak Real Brewed Tea - Unsweetened",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Gold Peak Real Brewed Tea - Unsweetened",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Hi-C Flashin' Fruit Punch",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 106,
+    "fiber_g": 0,
+    "sugar_g": 103,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Hi-C Flashin' Fruit Punch",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 85,
+    "fiber_g": 0,
+    "sugar_g": 83,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Hot Coffee",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Iced Coffee",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 4,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 105,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 5
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Iced Coffee",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 65,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 26,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Minute Maid Zero Sugar Lemonade",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Minute Maid Zero Sugar Lemonade",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Minute Maid Zero Sugar Lemonade Dirty Del",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 130,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 3
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Minute Maid Zero Sugar Lemonade Dirty Del",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 95,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 2
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "POWERADE Mountain Berry Blast",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "POWERADE Mountain Berry Blast",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 220,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Real Strawberry Lemonade",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Real Strawberry Lemonade",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Real Strawberry Sprite",
+   "kind": "item",
+   "serving": "Large, 24 fl oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 26,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Real Strawberry Sprite",
+   "kind": "item",
+   "serving": "Regular, 16 fl oz",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 15,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Simply Orange",
+   "kind": "item",
+   "serving": "11.5 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 2
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Large, 40 fl oz",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 93,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  },
+  {
+   "section": "Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "Regular, 24 fl oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 0
+   },
+   "note": "fountain drinks and iced tea vary by location"
+  }
+ ],
+ "counts": {
+  "items": 170,
+  "components": 4
+ }
+}

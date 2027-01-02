@@ -1,0 +1,23 @@
+{
+ "chain": "Freddy's Frozen Custard & Steakburgers",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.freddys.com/nutrition-and-allergens",
+   "what": "Freddy's official Nutritional & Allergen Info page (linked as 'Nutrition & Allergens' from the freddys.com footer). Items are grouped in ten categories; each item expands to calories, calories from fat, cholesterol, sodium, trans fat, saturated fat, total fat, carbs, fiber, sugars and protein. The page gives no serving weights.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All 309 entries on the page were read as printed; two exact duplicates were dropped (the Steakburger Taco listed again under Limited Time Offerings, and the lettuce-wrap line listed under both Chicken & Hot Dogs and Steakburgers). Blank cells on the site are left empty. The page has no serving sizes, so only the sizes named in item names (sauce cups, seasoning packet, pickle slices) are recorded. The allergen tab was left out. The page notes that values are based on standard formulations and average supplier values. Two rows look wrong on the site and carry a note: the Single Steakburger's fat, and the Peanut Butter Blossom Cookie Concrete Regular, which repeats the Hershey Snowfall Sundae Regular values. The lettuce-wrap row is a change from a bun, with negative values as printed.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sizes",
+  "component_sections": ["Frozen Custard Toppings", "Condiments & Sandwich Add-Ons", "Modifiers"],
+  "note": "Steakburgers come with one, two or three patties; concretes, shakes, malts and sundaes come Mini, Regular or Large, and cones by scoop count. CYO (create your own) concretes, shakes, malts and sundaes are listed as the plain chocolate or vanilla base; the frozen custard toppings are per portion and add to that base. Condiments, cheeses, bacon and sauces are per portion and add to a sandwich. Drinks come Small, Medium or Large (Freddy's Bevies Regular or Large). Bowls exclude dressing."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item"
+}

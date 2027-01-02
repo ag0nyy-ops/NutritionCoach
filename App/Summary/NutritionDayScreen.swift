@@ -34,6 +34,11 @@ struct NutritionDayScreen: View {
                 }
             }
             Section {
+                NavigationLink { NutrientDetailScreen(group: nil, day: day) } label: {
+                    Label("Nutrients vs Targets", systemImage: "chart.bar.fill")
+                }
+            } footer: { Text("Electrolytes, minerals and vitamins against your daily targets.") }
+            Section {
                 let sum = NutrientMath.sum(entries.map(\.panel))
                 NutrientPanelView(macros: eaten, amounts: sum.values, partial: sum.partial)
                     .listRowInsets(EdgeInsets()).listRowBackground(Color.clear)

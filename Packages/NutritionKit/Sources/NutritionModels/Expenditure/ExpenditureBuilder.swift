@@ -36,7 +36,7 @@ public struct ExpenditureSnapshot: Sendable {
 
 public enum ExpenditureBuilder {
     /// Per-day intake from the log. Entries come from Health imports or this app; `markedComplete` is the Food Log's flag.
-    public static func dayIntakes(entries: [(day: Date, kcal: Double, imported: Bool)], completeDays: Set<Date>, calendar: Calendar = .current) -> [DayIntake] {
+    public static func dayIntakes(entries: [(day: Date, kcal: Double, imported: Bool)], completeDays: Set<Date>, calendar: Calendar = .current, now: Date = .now) -> [DayIntake] {
         var map: [Date: (kcal: Double, imported: Double, n: Int)] = [:]
         for e in entries {
             let d = calendar.startOfDay(for: e.day)
@@ -48,9 +48,13 @@ public enum ExpenditureBuilder {
         // still lands on its day. (The full fix is a zone-independent day key; it needs a data migration.)
         let flags = Set(completeDays.map { calendar.startOfDay(for: $0) })
         let all = Set(map.keys).union(flags)
+        let today = calendar.startOfDay(for: now)
         return all.sorted().map { d in
             let v = map[d] ?? (0, 0, 0)
-            return DayIntake(day: d, kcal: v.kcal, importedKcal: v.imported, entries: v.n, markedComplete: flags.contains(d))
+            // A day completes itself at the end of the day: any earlier day with food logged here counts as marked. Days that came from
+            // Health imports keep their own rules, and the 500–8,000 kcal plausibility check still applies to every marked day.
+            let auto = d < today && v.n > 0 && (v.kcal > 0 ? v.imported / v.kcal : 0) < Completeness.importedDayShare
+            return DayIntake(day: d, kcal: v.kcal, importedKcal: v.imported, entries: v.n, markedComplete: flags.contains(d) || auto)
         }
     }
 

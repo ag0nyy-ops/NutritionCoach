@@ -1,0 +1,29 @@
+{
+ "chain": "Einstein Bros. Bagels",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.einsteinbros.com/wp-content/uploads/2026/08/EBB-Nutrition-Guide-Master-MN-2026-Holiday.pdf",
+   "what": "Einstein Bros. Nutrition Information PDF (holiday 2026 edition) linked from einsteinbros.com: serving size, weight, calories, total, saturated and trans fat, cholesterol, sodium, carbohydrates, fiber, sugars, added sugar, protein and caffeine.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer; a drink's name printed once beside its sizes is applied to each size. One Hot Chocolate 20 fl oz row is printed one value short and is left out. A few values look like source typos (Pretzel Bagel sodium 4440 mg) and are kept as printed. 'License' sections are airport, hospital and campus stores.",
+ "ordering_model": {
+  "type": "bagel_sandwich_plus_toppings",
+  "component_sections": [
+   "Cream Cheese and Spreads",
+   "Egg",
+   "Cheese",
+   "Meat",
+   "Sauces and Produce"
+  ],
+  "note": "Dishes are listed as published."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

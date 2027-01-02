@@ -1,0 +1,16 @@
+{
+ "chain": "Popeyes",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://plk-use1-prod.sites.rbictg.com/nutrition/PLK_Nutrition.pdf", "what": "Popeyes USA Nutrition Guide, November 2026 (3 pages), the 'Nutrition Information' link on https://www.popeyes.com/nutritional-information", "used_for": "every row"}
+ ],
+ "extraction_note": "The PDF has no usable text layer here, so every row was read off the rendered page (zoomed) and typed in. The guide gives portions only as counts (1, 3 pieces, 6 pieces) or Reg/Lg; it prints no grams or fluid ounces, so serving_g is empty and the drink cup size is unknown. Classic and Spicy bone-in chicken share one row in the guide. Breakfast is marked 'not available at all locations'. The separate allergen PDF on the same page was not copied.",
+ "ordering_model": {
+  "type": "pieces_plus_sides",
+  "component_sections": ["SIGNATURE CHICKEN - CLASSIC OR SPICY", "TENDERS", "WINGS", "SEAFOOD", "SIGNATURE SIDES", "SIGNATURE DIPPING SAUCES", "KIDS MEALS"],
+  "note": "Popeyes combos and family meals are built from these parts: chicken pieces (wing, leg, thigh, breast) or tenders, a side (Reg or Lg), a biscuit, a dipping sauce and a drink. The guide lists only the parts, not combos, so a combo is logged as the sum of its parts. Sandwiches, wraps, breakfast biscuits, drinks and pies are whole items."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "component"
+}

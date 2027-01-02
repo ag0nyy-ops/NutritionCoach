@@ -1,0 +1,23 @@
+{
+ "chain": "Captain D's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.captainds.com/wp-content/uploads/2026/05/Captain-Ds-Nutrition-and-Allergen-Chart_2026-05-27.pdf",
+   "what": "Captain D's Nutrition & Allergen Chart (May 27, 2026) from captainds.com: calories, fat, saturated, trans, poly and mono fat, cholesterol, sodium, potassium, carbohydrates, fiber, sugars, added sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row with printed values was read from the PDF's text layer; wrapped names are joined. Rows without values are left out. Meals are listed without sides. Figures are for company-owned restaurants. Some potassium values look like typos and are kept.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [],
+  "note": "Dishes are listed as published."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

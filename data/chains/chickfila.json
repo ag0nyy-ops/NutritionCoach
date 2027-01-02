@@ -1,0 +1,2489 @@
+{
+ "chain": "Chick-fil-A",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.chick-fil-a.com/nutrition-allergens",
+   "what": "Official Nutrition & Allergens page (nutrition table view)",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Copied from the official table as shown in the browser. Each item row is the size the table lists by default (its 'view all options' sizes, like nugget counts and drink sizes, were not opened). Catering trays and catering drinks were left out. The page says values are for standard recipes and don't include customizations.",
+ "ordering_model": {
+  "type": "fixed_menu_with_components",
+  "component_sections": [
+   "Buns",
+   "Proteins",
+   "Sandwich Toppings",
+   "Salad Toppings",
+   "Soup Toppings",
+   "Dipping Sauces",
+   "Dressings"
+  ],
+  "note": "Chick-fil-A publishes full panels for buns, filets, cheeses, lettuce, tomato, bacon, sausage, toppings, sauces and dressings, so a sandwich change (no bun, add cheese, swap filet) can be logged from these rows. Pickles and butter on the bun are not listed separately; 'Buttery White Bun' vs 'White Bun (Unbuttered)' covers the butter."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt or sticker glossary found. Leave codes unmapped until confirmed."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Breakfast",
+   "name": "Chick-fil-A Chick-n-Minis®",
+   "kind": "item",
+   "serving": "127g",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 13,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1060,
+    "carb_g": 41,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 20
+   },
+   "serving_g": 127
+  },
+  {
+   "section": "Breakfast",
+   "name": "Hash Brown Scramble Burrito",
+   "kind": "item",
+   "serving": "304g",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 40,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.5,
+    "chol_mg": 415,
+    "sodium_mg": 1770,
+    "carb_g": 51,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 34
+   },
+   "serving_g": 304
+  },
+  {
+   "section": "Breakfast",
+   "name": "Hash Brown Scramble Bowl",
+   "kind": "item",
+   "serving": "233g",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 30,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 415,
+    "sodium_mg": 1350,
+    "carb_g": 19,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 29
+   },
+   "serving_g": 233
+  },
+  {
+   "section": "Breakfast",
+   "name": "Hash Browns",
+   "kind": "item",
+   "serving": "77g",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 18,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 440,
+    "carb_g": 23,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "serving_g": 77
+  },
+  {
+   "section": "Breakfast",
+   "name": "Breakfast Breads",
+   "kind": "item",
+   "serving": "81g",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 760,
+    "carb_g": 53,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "protein_g": 4
+   },
+   "serving_g": 81
+  },
+  {
+   "section": "Breakfast",
+   "name": "Fruit Cup",
+   "kind": "item",
+   "serving": "125g",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 16,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "protein_g": 1
+   },
+   "serving_g": 125
+  },
+  {
+   "section": "Breakfast",
+   "name": "Berry Parfait",
+   "kind": "item",
+   "serving": "206g",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 9,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 85,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 26,
+    "protein_g": 13
+   },
+   "serving_g": 206
+  },
+  {
+   "section": "Breakfast",
+   "name": "Chick-fil-A® Chicken Biscuit",
+   "kind": "item",
+   "serving": "153g",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1510,
+    "carb_g": 45,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 19
+   },
+   "serving_g": 153
+  },
+  {
+   "section": "Breakfast",
+   "name": "Spicy Chicken Biscuit",
+   "kind": "item",
+   "serving": "153g",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 22,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1570,
+    "carb_g": 44,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 19
+   },
+   "serving_g": 153
+  },
+  {
+   "section": "Breakfast",
+   "name": "Sausage, Egg & Cheese Muffin",
+   "kind": "item",
+   "serving": "173g",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 32,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 205,
+    "sodium_mg": 1000,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 23
+   },
+   "serving_g": 173
+  },
+  {
+   "section": "Breakfast",
+   "name": "Bacon, Egg & Cheese Muffin",
+   "kind": "item",
+   "serving": "126g",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 13,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 710,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 16
+   },
+   "serving_g": 126
+  },
+  {
+   "section": "Breakfast",
+   "name": "Chicken, Egg & Cheese Muffin",
+   "kind": "item",
+   "serving": "187g",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 1320,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 27
+   },
+   "serving_g": 187
+  },
+  {
+   "section": "Breakfast",
+   "name": "Sausage, Egg & Cheese Biscuit",
+   "kind": "item",
+   "serving": "192g",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 42,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 205,
+    "sodium_mg": 1510,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 22
+   },
+   "serving_g": 192
+  },
+  {
+   "section": "Breakfast",
+   "name": "Bacon, Egg & Cheese Biscuit",
+   "kind": "item",
+   "serving": "145g",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 23,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 1220,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 15
+   },
+   "serving_g": 145
+  },
+  {
+   "section": "Breakfast",
+   "name": "Chicken, Egg & Cheese Biscuit",
+   "kind": "item",
+   "serving": "211g",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 28,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 1870,
+    "carb_g": 48,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 27
+   },
+   "serving_g": 211
+  },
+  {
+   "section": "Breakfast",
+   "name": "Egg White Grill",
+   "kind": "item",
+   "serving": "172g",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 990,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "serving_g": 172
+  },
+  {
+   "section": "Entrées",
+   "name": "Chick-fil-A® Deluxe Sandwich",
+   "kind": "item",
+   "serving": "247g",
+   "nutrients": {
+    "cal": 490,
+    "fat_g": 21,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 1710,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 32
+   },
+   "serving_g": 247
+  },
+  {
+   "section": "Entrées",
+   "name": "Spicy Deluxe Sandwich",
+   "kind": "item",
+   "serving": "259g",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 24,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 1890,
+    "carb_g": 46,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 34
+   },
+   "serving_g": 259
+  },
+  {
+   "section": "Entrées",
+   "name": "Chick-fil-A® Grilled Chicken Club Sandwich",
+   "kind": "item",
+   "serving": "237g",
+   "nutrients": {
+    "cal": 520,
+    "fat_g": 22,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1055,
+    "carb_g": 45,
+    "fiber_g": 3,
+    "sugar_g": 12,
+    "protein_g": 37
+   },
+   "serving_g": 237
+  },
+  {
+   "section": "Entrées",
+   "name": "Chick-fil-A® Nuggets",
+   "kind": "item",
+   "serving": "113g",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 1210,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 27
+   },
+   "serving_g": 113
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Nuggets",
+   "kind": "item",
+   "serving": "95g",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 3,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 440,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 25
+   },
+   "serving_g": 95
+  },
+  {
+   "section": "Entrées",
+   "name": "Chick-fil-A Chick-n-Strips®",
+   "kind": "item",
+   "serving": "136g",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 870,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 29
+   },
+   "serving_g": 136
+  },
+  {
+   "section": "Entrées",
+   "name": "Chick-fil-A® Chicken Sandwich",
+   "kind": "item",
+   "serving": "183g",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 16,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1470,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 29
+   },
+   "serving_g": 183
+  },
+  {
+   "section": "Entrées",
+   "name": "Spicy Chicken Sandwich",
+   "kind": "item",
+   "serving": "188g",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 18,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1740,
+    "carb_g": 44,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 28
+   },
+   "serving_g": 188
+  },
+  {
+   "section": "Entrées",
+   "name": "Chick-fil-A Cool Wrap®",
+   "kind": "item",
+   "serving": "231g",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 45,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1420,
+    "carb_g": 32,
+    "fiber_g": 14,
+    "sugar_g": 5,
+    "protein_g": 43
+   },
+   "serving_g": 231
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Chicken Sandwich",
+   "kind": "item",
+   "serving": "206g",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 765,
+    "carb_g": 45,
+    "fiber_g": 3,
+    "sugar_g": 11,
+    "protein_g": 28
+   },
+   "serving_g": 206
+  },
+  {
+   "section": "Salads",
+   "name": "Cobb Salad",
+   "kind": "item",
+   "serving": "411g",
+   "nutrients": {
+    "cal": 830,
+    "fat_g": 60,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 225,
+    "sodium_mg": 2180,
+    "carb_g": 31,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "protein_g": 41
+   },
+   "serving_g": 411
+  },
+  {
+   "section": "Salads",
+   "name": "Spicy Southwest Salad",
+   "kind": "item",
+   "serving": "424g",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 49,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1570,
+    "carb_g": 27,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 33
+   },
+   "serving_g": 424
+  },
+  {
+   "section": "Salads",
+   "name": "Market Salad",
+   "kind": "item",
+   "serving": "326g",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 31,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1010,
+    "carb_g": 42,
+    "fiber_g": 5,
+    "sugar_g": 26,
+    "protein_g": 28
+   },
+   "serving_g": 326
+  },
+  {
+   "section": "Sides",
+   "name": "Chick-fil-A Waffle Potato Fries®",
+   "kind": "item",
+   "serving": "125g",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 45,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 5
+   },
+   "serving_g": 125
+  },
+  {
+   "section": "Sides",
+   "name": "Mac & Cheese",
+   "kind": "item",
+   "serving": "227g",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 29,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1190,
+    "carb_g": 28,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 20
+   },
+   "serving_g": 227
+  },
+  {
+   "section": "Sides",
+   "name": "Chicken Noodle Soup",
+   "kind": "item",
+   "serving": "252g",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1290,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "serving_g": 252
+  },
+  {
+   "section": "Sides",
+   "name": "Chicken Tortilla Soup",
+   "kind": "item",
+   "serving": "265g",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 11,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1115,
+    "carb_g": 39,
+    "fiber_g": 18,
+    "sugar_g": 4,
+    "protein_g": 25
+   },
+   "serving_g": 265
+  },
+  {
+   "section": "Sides",
+   "name": "Kale Crunch Side",
+   "kind": "item",
+   "serving": "112g",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 13,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 4
+   },
+   "serving_g": 112
+  },
+  {
+   "section": "Sides",
+   "name": "Side Salad",
+   "kind": "item",
+   "serving": "166g",
+   "nutrients": {
+    "cal": 470,
+    "fat_g": 42,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 700,
+    "carb_g": 14,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 6
+   },
+   "serving_g": 166
+  },
+  {
+   "section": "Sides",
+   "name": "Original Flavor Waffle Potato Chips",
+   "kind": "item",
+   "serving": "43g",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 13,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "serving_g": 43
+  },
+  {
+   "section": "Sides",
+   "name": "Chick-fil-A® Sauce Flavored Waffle Potato Chips",
+   "kind": "item",
+   "serving": "43g",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 3
+   },
+   "serving_g": 43
+  },
+  {
+   "section": "Sides",
+   "name": "Buddy Fruits® Apple Sauce",
+   "kind": "item",
+   "serving": "90g",
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "serving_g": 90
+  },
+  {
+   "section": "Kid's Meals (nutrition per entrée only)",
+   "name": "5 Ct Nuggets Kid's Meal",
+   "kind": "item",
+   "serving": "71g",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 7,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 760,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 17
+   },
+   "serving_g": 71
+  },
+  {
+   "section": "Kid's Meals (nutrition per entrée only)",
+   "name": "2 Ct Chick-n-Strips® Kid's Meal",
+   "kind": "item",
+   "serving": "91g",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 580,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 19
+   },
+   "serving_g": 91
+  },
+  {
+   "section": "Kid's Meals (nutrition per entrée only)",
+   "name": "5 Ct Grilled Nuggets Kid's Meal",
+   "kind": "item",
+   "serving": "59g",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 270,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 16
+   },
+   "serving_g": 59
+  },
+  {
+   "section": "Treats",
+   "name": "Pineapple Dragonfruit Frosted Lemonade",
+   "kind": "item",
+   "serving": "375g",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 7,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 150,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 63,
+    "protein_g": 7
+   },
+   "serving_g": 375
+  },
+  {
+   "section": "Treats",
+   "name": "Frosted Lemonade",
+   "kind": "item",
+   "serving": "383g",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 7,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 135,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 7
+   },
+   "serving_g": 383
+  },
+  {
+   "section": "Treats",
+   "name": "Frosted Sodas",
+   "kind": "item",
+   "serving": "369g",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 7,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 150,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "protein_g": 7
+   },
+   "serving_g": 369
+  },
+  {
+   "section": "Treats",
+   "name": "Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": "78g",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 17,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 230,
+    "carb_g": 49,
+    "fiber_g": 3,
+    "sugar_g": 26,
+    "protein_g": 5
+   },
+   "serving_g": 78
+  },
+  {
+   "section": "Treats",
+   "name": "Chocolate Fudge Brownie",
+   "kind": "item",
+   "serving": "85g",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 140,
+    "carb_g": 47,
+    "fiber_g": 2,
+    "sugar_g": 35,
+    "protein_g": 4
+   },
+   "serving_g": 85
+  },
+  {
+   "section": "Treats",
+   "name": "Dr Pepper® Float",
+   "kind": "item",
+   "serving": "369g",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 7,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 150,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "protein_g": 7
+   },
+   "serving_g": 369
+  },
+  {
+   "section": "Treats",
+   "name": "Caramel Frosted Coffee",
+   "kind": "item",
+   "serving": "406g",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 10,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 190,
+    "carb_g": 63,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 7
+   },
+   "serving_g": 406
+  },
+  {
+   "section": "Treats",
+   "name": "Mocha Frosted Coffee",
+   "kind": "item",
+   "serving": "400g",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 7,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 150,
+    "carb_g": 61,
+    "fiber_g": 1,
+    "sugar_g": 59,
+    "protein_g": 7
+   },
+   "serving_g": 400
+  },
+  {
+   "section": "Treats",
+   "name": "Vanilla Frosted Coffee",
+   "kind": "item",
+   "serving": "400g",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 7,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 140,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 7
+   },
+   "serving_g": 400
+  },
+  {
+   "section": "Treats",
+   "name": "Frosted Coffee",
+   "kind": "item",
+   "serving": "374g",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 7,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 140,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 7
+   },
+   "serving_g": 374
+  },
+  {
+   "section": "Treats",
+   "name": "Chick-fil-A® Icedream® Cone",
+   "kind": "item",
+   "serving": "135g",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 4,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 90,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 4
+   },
+   "serving_g": 135
+  },
+  {
+   "section": "Treats",
+   "name": "Chick-fil-A® Icedream® Cup",
+   "kind": "item",
+   "serving": "122g",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 3.5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 75,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 4
+   },
+   "serving_g": 122
+  },
+  {
+   "section": "Treats",
+   "name": "Vanilla Milkshake",
+   "kind": "item",
+   "serving": "409g",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 23,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 90,
+    "sodium_mg": 390,
+    "carb_g": 82,
+    "fiber_g": 1,
+    "sugar_g": 80,
+    "protein_g": 13
+   },
+   "serving_g": 409
+  },
+  {
+   "section": "Treats",
+   "name": "Strawberry Milkshake",
+   "kind": "item",
+   "serving": "409g",
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 18,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 70,
+    "sodium_mg": 370,
+    "carb_g": 92,
+    "fiber_g": 1,
+    "sugar_g": 86,
+    "protein_g": 10
+   },
+   "serving_g": 409
+  },
+  {
+   "section": "Treats",
+   "name": "Chocolate Milkshake",
+   "kind": "item",
+   "serving": "409g",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 22,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 85,
+    "sodium_mg": 350,
+    "carb_g": 93,
+    "fiber_g": 1,
+    "sugar_g": 90,
+    "protein_g": 12
+   },
+   "serving_g": 409
+  },
+  {
+   "section": "Treats",
+   "name": "Cookies & Cream Milkshake",
+   "kind": "item",
+   "serving": "409g",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 25,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 85,
+    "sodium_mg": 430,
+    "carb_g": 91,
+    "fiber_g": 1,
+    "sugar_g": 84,
+    "protein_g": 13
+   },
+   "serving_g": 409
+  },
+  {
+   "section": "Treats",
+   "name": "Peppermint Chip Milkshake",
+   "kind": "item",
+   "serving": "405g",
+   "nutrients": {
+    "cal": 650,
+    "fat_g": 22,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 80,
+    "sodium_mg": 340,
+    "carb_g": 105,
+    "fiber_g": 1,
+    "sugar_g": 92,
+    "protein_g": 11
+   },
+   "serving_g": 405
+  },
+  {
+   "section": "Treats",
+   "name": "Peppermint Chip Frosted Coffee",
+   "kind": "item",
+   "serving": "369g",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 9,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 170,
+    "carb_g": 78,
+    "fiber_g": 1,
+    "sugar_g": 66,
+    "protein_g": 7
+   },
+   "serving_g": 369
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Dragonfruit Lemonade",
+   "kind": "item",
+   "serving": "691g",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 0
+   },
+   "serving_g": 691
+  },
+  {
+   "section": "Drinks",
+   "name": "Freshly-Brewed Sweetened Iced Tea",
+   "kind": "item",
+   "serving": "604g",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 0
+   },
+   "serving_g": 604
+  },
+  {
+   "section": "Drinks",
+   "name": "Freshly-Brewed Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "604g",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 604
+  },
+  {
+   "section": "Drinks",
+   "name": "Chick-fil-A® Lemonade",
+   "kind": "item",
+   "serving": "612g",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 0
+   },
+   "serving_g": 612
+  },
+  {
+   "section": "Drinks",
+   "name": "Chick-fil-A® Diet Lemonade",
+   "kind": "item",
+   "serving": "612g",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "serving_g": 612
+  },
+  {
+   "section": "Drinks",
+   "name": "Sunjoy® (1/2 Sweet Tea, 1/2 Lemonade)",
+   "kind": "item",
+   "serving": "641g",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "protein_g": 0
+   },
+   "serving_g": 641
+  },
+  {
+   "section": "Drinks",
+   "name": "Sunjoy® (1/2 Sweet Tea, 1/2 Diet Lemonade)",
+   "kind": "item",
+   "serving": "641g",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 26,
+    "protein_g": 0
+   },
+   "serving_g": 641
+  },
+  {
+   "section": "Drinks",
+   "name": "Sunjoy® (1/2 Unsweet Tea, 1/2 Lemonade)",
+   "kind": "item",
+   "serving": "641g",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   },
+   "serving_g": 641
+  },
+  {
+   "section": "Drinks",
+   "name": "Sunjoy® (1/2 Unsweet Tea, 1/2 Diet Lemonade)",
+   "kind": "item",
+   "serving": "641g",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "serving_g": 641
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola®",
+   "kind": "item",
+   "serving": "584g",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "protein_g": 0
+   },
+   "serving_g": 584
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr Pepper®",
+   "kind": "item",
+   "serving": "584g",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0
+   },
+   "serving_g": 584
+  },
+  {
+   "section": "Drinks",
+   "name": "Iced Coffee",
+   "kind": "item",
+   "serving": "661g",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 4,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 115,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 34,
+    "protein_g": 7
+   },
+   "serving_g": 661
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Dragonfruit Sunjoy® (Sweet Tea, Lemonade)",
+   "kind": "item",
+   "serving": "662g",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 59,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   },
+   "serving_g": 662
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Dragonfruit Sunjoy® (Sweet Tea, Diet Lemonade)",
+   "kind": "item",
+   "serving": "662g",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 0
+   },
+   "serving_g": 662
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Dragonfruit Sunjoy® (Unsweet Tea, Lemonade)",
+   "kind": "item",
+   "serving": "662g",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 0
+   },
+   "serving_g": 662
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Dragonfruit Sunjoy® (Unsweet Tea, Diet Lemonade)",
+   "kind": "item",
+   "serving": "662g",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "serving_g": 662
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Dragonfruit Sweet Tea",
+   "kind": "item",
+   "serving": "662g",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "protein_g": 0
+   },
+   "serving_g": 662
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Dragonfruit Unsweet Tea",
+   "kind": "item",
+   "serving": "662g",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 662
+  },
+  {
+   "section": "Drinks",
+   "name": "Simply Orange®",
+   "kind": "item",
+   "serving": "326g",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 2
+   },
+   "serving_g": 326
+  },
+  {
+   "section": "Drinks",
+   "name": "DASANI® Bottled Water",
+   "kind": "item",
+   "serving": "479g",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 479
+  },
+  {
+   "section": "Drinks",
+   "name": "Honest Kids® Apple Juice",
+   "kind": "item",
+   "serving": "170g",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "serving_g": 170
+  },
+  {
+   "section": "Drinks",
+   "name": "1% Milk",
+   "kind": "item",
+   "serving": "213g",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 105,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 7
+   },
+   "serving_g": 213
+  },
+  {
+   "section": "Drinks",
+   "name": "1% Chocolate Milk",
+   "kind": "item",
+   "serving": "198g",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 160,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 7
+   },
+   "serving_g": 198
+  },
+  {
+   "section": "Drinks",
+   "name": "Pineapple Dragonfruit & Sprite®",
+   "kind": "item",
+   "serving": "662g",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 0
+   },
+   "serving_g": 662
+  },
+  {
+   "section": "Drinks",
+   "name": "Peppermint Hot Coffee",
+   "kind": "item",
+   "serving": "369g",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "serving_g": 369
+  },
+  {
+   "section": "Drinks",
+   "name": "Peppermint Iced Coffee",
+   "kind": "item",
+   "serving": "695g",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 4.5,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0.5,
+    "chol_mg": 20,
+    "sodium_mg": 160,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 8
+   },
+   "serving_g": 695
+  },
+  {
+   "section": "Coffee",
+   "name": "Cream Cold Brews",
+   "kind": "item",
+   "serving": "652g",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 17,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 65,
+    "sodium_mg": 360,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "protein_g": 8
+   },
+   "serving_g": 652
+  },
+  {
+   "section": "Coffee",
+   "name": "Iced Coffees",
+   "kind": "item",
+   "serving": "624g",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 4,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 115,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 7
+   },
+   "serving_g": 624
+  },
+  {
+   "section": "Coffee",
+   "name": "Hot Coffees",
+   "kind": "item",
+   "serving": "340g",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 340
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Spicy Chick-fil-A® Sauce",
+   "kind": "component",
+   "serving": "28g",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 210,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Barbeque Sauce",
+   "kind": "component",
+   "serving": "28g",
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Chick-fil-A® Sauce",
+   "kind": "component",
+   "serving": "28g",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 170,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Garden Herb Ranch Sauce",
+   "kind": "component",
+   "serving": "21g",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 170,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 21
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Honey Mustard Sauce",
+   "kind": "component",
+   "serving": "28g",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Polynesian Sauce",
+   "kind": "component",
+   "serving": "28g",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Sweet & Spicy Sriracha Sauce",
+   "kind": "component",
+   "serving": "28g",
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 380,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 0
+   },
+   "serving_g": 28
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Zesty Buffalo Sauce",
+   "kind": "component",
+   "serving": "21g",
+   "nutrients": {
+    "cal": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 570,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 21
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Honey Roasted BBQ Sauce",
+   "kind": "component",
+   "serving": "12g",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 75,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "serving_g": 12
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Classic Syrup",
+   "kind": "component",
+   "serving": "23g",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "serving_g": 23
+  },
+  {
+   "section": "Dressings",
+   "name": "Avocado Lime Ranch Dressing",
+   "kind": "component",
+   "serving": "57g",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 32,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 520,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Dressings",
+   "name": "Creamy Salsa Dressing",
+   "kind": "component",
+   "serving": "57g",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 31,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 630,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Dressings",
+   "name": "Fat-Free Honey Mustard Dressing",
+   "kind": "component",
+   "serving": "57g",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 18,
+    "protein_g": 0
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Dressings",
+   "name": "Garden Herb Ranch Dressing",
+   "kind": "component",
+   "serving": "57g",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 29,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 440,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Dressings",
+   "name": "Light Balsamic Vinaigrette Dressing",
+   "kind": "component",
+   "serving": "57g",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 4,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 360,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Dressings",
+   "name": "Light Italian Dressing",
+   "kind": "component",
+   "serving": "57g",
+   "nutrients": {
+    "cal": 25,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 470,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Dressings",
+   "name": "Zesty Apple Cider Vinaigrette Dressing",
+   "kind": "component",
+   "serving": "56g",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 19,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 450,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 0
+   },
+   "serving_g": 56
+  },
+  {
+   "section": "Buns",
+   "name": "Gluten Free Bun",
+   "kind": "component",
+   "serving": "79g",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 400,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 3
+   },
+   "serving_g": 79
+  },
+  {
+   "section": "Buns",
+   "name": "Buttery White Bun",
+   "kind": "component",
+   "serving": "60g",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 5
+   },
+   "serving_g": 60
+  },
+  {
+   "section": "Buns",
+   "name": "Multigrain Brioche Bun",
+   "kind": "component",
+   "serving": "71g",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 310,
+    "carb_g": 38,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 7
+   },
+   "serving_g": 71
+  },
+  {
+   "section": "Buns",
+   "name": "White Bun (Unbuttered)",
+   "kind": "component",
+   "serving": "57g",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 5
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Proteins",
+   "name": "Grilled Breakfast Filet",
+   "kind": "component",
+   "serving": "50g",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 420,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 13
+   },
+   "serving_g": 50
+  },
+  {
+   "section": "Proteins",
+   "name": "Chick-fil-A® Breakfast Filet",
+   "kind": "component",
+   "serving": "71g",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 750,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 15
+   },
+   "serving_g": 71
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Breakfast Filet",
+   "kind": "component",
+   "serving": "71g",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 7,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 810,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 15
+   },
+   "serving_g": 71
+  },
+  {
+   "section": "Proteins",
+   "name": "Chick-fil-A® Filet",
+   "kind": "component",
+   "serving": "115g",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 12,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1120,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 24
+   },
+   "serving_g": 115
+  },
+  {
+   "section": "Proteins",
+   "name": "Grilled Filet",
+   "kind": "component",
+   "serving": "84g",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 370,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 21
+   },
+   "serving_g": 84
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Filet",
+   "kind": "component",
+   "serving": "120g",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 13,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1390,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 23
+   },
+   "serving_g": 120
+  },
+  {
+   "section": "Proteins",
+   "name": "Bacon",
+   "kind": "component",
+   "serving": "10g",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 135,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "serving_g": 10,
+   "note": "bacon also listed under Sandwich Toppings, same values"
+  },
+  {
+   "section": "Proteins",
+   "name": "Sausage",
+   "kind": "component",
+   "serving": "57g",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 22,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 430,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "serving_g": 57
+  },
+  {
+   "section": "Salad Toppings",
+   "name": "Roasted Nut Blend",
+   "kind": "component",
+   "serving": "10g",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "serving_g": 10
+  },
+  {
+   "section": "Salad Toppings",
+   "name": "Blue Cheese Crumbles",
+   "kind": "component",
+   "serving": "9g",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 110,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "serving_g": 9
+  },
+  {
+   "section": "Salad Toppings",
+   "name": "Chili Lime Pepitas",
+   "kind": "component",
+   "serving": "14g",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "Salad Toppings",
+   "name": "Crispy Bell Peppers",
+   "kind": "component",
+   "serving": "14g",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "Salad Toppings",
+   "name": "Harvest Nut Granola",
+   "kind": "component",
+   "serving": "14g",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 1
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "Salad Toppings",
+   "name": "Seasoned Tortilla Strips",
+   "kind": "component",
+   "serving": "14g",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 4,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "Sandwich Toppings",
+   "name": "Lettuce",
+   "kind": "component",
+   "serving": "20g",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 20
+  },
+  {
+   "section": "Sandwich Toppings",
+   "name": "Tomato",
+   "kind": "component",
+   "serving": "30g",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "serving_g": 30
+  },
+  {
+   "section": "Sandwich Toppings",
+   "name": "American Cheese",
+   "kind": "component",
+   "serving": "14g",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 4.5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 230,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "serving_g": 14
+  },
+  {
+   "section": "Sandwich Toppings",
+   "name": "Colby Jack Cheese",
+   "kind": "component",
+   "serving": "21g",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "serving_g": 21
+  },
+  {
+   "section": "Sandwich Toppings",
+   "name": "Pepper Jack Cheese",
+   "kind": "component",
+   "serving": "21g",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "serving_g": 21
+  },
+  {
+   "section": "Soup Toppings",
+   "name": "Saltines",
+   "kind": "component",
+   "serving": "12g",
+   "nutrients": {
+    "cal": 50,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "serving_g": 12
+  }
+ ],
+ "counts": {
+  "items": 88,
+  "components": 41
+ }
+}

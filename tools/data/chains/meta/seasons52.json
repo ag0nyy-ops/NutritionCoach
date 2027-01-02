@@ -1,0 +1,16 @@
+{
+ "chain": "Seasons 52",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://media.seasons52.com/images/site/ext/nutrition/Seasons52_Nurition_Guide.pdf", "what": "Seasons 52 Nutrition Guide, 'Valid: December 8, 2026' (5 pages), linked as 'Nutritional Guide' from https://www.seasons52.com/nutrition.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed. The PDF's columns run calories, fat, saturated fat, trans fat, sodium, carbs, protein, fiber, calories from fat, cholesterol, sugars, and were reordered. One clipped cell (Avocado Stack cholesterol, 'ess than 5 mg') was read as <5. Lunch, happy hour, kids and catering rows carry that menu in their name; catering rows serve 4-6. Flatbread halves, soup cups and bowls, filet sizes and drink pours are in serving. 'less than 1 g' is kept as '<1'. Values are as printed.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Entrée & Salad Accompaniments", "For The Table", "Catering Salad Add-Ons (Serves 4-6)"],
+  "note": "Entrées include their plated sides; add accompaniment rows for added shrimp, lobster, scallops or chicken."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

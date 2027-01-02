@@ -1,0 +1,16 @@
+{
+ "chain": "Huddle House",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://a.storyblok.com/f/140760/x/3d26059f12/160108-hh-nutritional-guide-august-2025-final.pdf", "what": "Huddle House 'NUTRITION GUIDE - August 2025' (5 pages), linked as 'Nutrition' from https://www.huddlehouse.com/menu/ (the guide currently linked).", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer and each value was placed in its column by position, because many cells are empty in the PDF (left blank here). Names that wrap above or below their values were joined. The guide also gives polyunsaturated and monounsaturated fat, potassium and added sugars, which are kept. One beverage block after the 20 oz block has no heading in the PDF; its values match the kids 12 oz block, so it is labeled as 12 oz. Platters, omelets, sandwiches and dinners exclude sides, which are listed as components. Two typos fixed (Medly). Values are as printed.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Lunch & Dinner Sides", "Breakfast - Protein & Sides", "Dressings And Sauces"],
+  "note": "Most plates say 'No Sides': add side rows for each side chosen."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

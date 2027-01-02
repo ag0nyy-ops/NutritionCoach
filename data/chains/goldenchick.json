@@ -1,0 +1,1036 @@
+{
+ "chain": "Golden Chick",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://goldenchick.com/nutrition/",
+   "what": "Golden Chick 'Nutritional Information' page: Proteins, Salads and Sides tables (HTML, page last modified 2022-10-13), linked from the goldenchick.com menu. The page also links two older PDFs (2019) that were not used.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows were copied from the page's three visible tables. The page also carries a hidden older mobile copy of the tables (French Fries, Corn on the Cob, Fruit Salad instead of the current items); it was not used. Chicken pieces, tenders, wings, livers, gizzards and catfish are per piece; chicken salad in Proteins is per 100 g. Page glitches: the Extras 'Chicken Salad' row repeats the Fried Catfish values and was dropped (the Proteins row has the real chicken salad values); Corn Nuggets repeat in Extras and were merged; BBQ Wings print sodium 7932 mg and carbs 7 g, kept as printed with a note. Asterisks on the wing rows have no footnote on the page. 'N/A' stays as printed. No calories-from-fat column.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": [
+   "Proteins",
+   "Salads - Dressing",
+   "Sides",
+   "Sides - Extras"
+  ],
+  "note": "Chicken, tender, wing and catfish meals are built from per-piece rows (multiply by piece count), plus sides, a yeast roll, sauces or gravy and a drink. Salads are listed without dressing; add a dressing packet."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Proteins",
+   "name": "Fried Catfish",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 119,
+    "cal_from_fat": null,
+    "fat_g": 5.9,
+    "sat_fat_g": 2.6,
+    "trans_fat_g": 0.4,
+    "chol_mg": 36,
+    "sodium_mg": 293,
+    "carb_g": 6.7,
+    "fiber_g": 0.5,
+    "sugar_g": 0.0,
+    "protein_g": 9.8
+   },
+   "serving_g": 47,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Grilled Tender",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": null,
+    "fat_g": 0.7,
+    "sat_fat_g": 0.2,
+    "trans_fat_g": 0.0,
+    "chol_mg": 23,
+    "sodium_mg": 220,
+    "carb_g": 0.0,
+    "fiber_g": 0.0,
+    "sugar_g": 0.0,
+    "protein_g": 7.2
+   },
+   "serving_g": 35,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Fried Tender",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 87,
+    "cal_from_fat": null,
+    "fat_g": 4.1,
+    "sat_fat_g": 0.8,
+    "trans_fat_g": 0.1,
+    "chol_mg": 21,
+    "sodium_mg": 108,
+    "carb_g": 5.5,
+    "fiber_g": 0.2,
+    "sugar_g": 0.0,
+    "protein_g": 7.2
+   },
+   "serving_g": 34,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Fried Leg",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 128,
+    "cal_from_fat": null,
+    "fat_g": 6.8,
+    "sat_fat_g": 2.7,
+    "trans_fat_g": 0.3,
+    "chol_mg": 46,
+    "sodium_mg": 376,
+    "carb_g": 5.4,
+    "fiber_g": 0.0,
+    "sugar_g": 0.0,
+    "protein_g": 11.3
+   },
+   "serving_g": 54,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Roasted Leg",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 88,
+    "cal_from_fat": null,
+    "fat_g": 4.0,
+    "sat_fat_g": 1.3,
+    "trans_fat_g": 0.0,
+    "chol_mg": 48,
+    "sodium_mg": 521,
+    "carb_g": 1.2,
+    "fiber_g": 0.3,
+    "sugar_g": 0.0,
+    "protein_g": 11.7
+   },
+   "serving_g": 27,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Fried Wing",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": null,
+    "fat_g": 15.1,
+    "sat_fat_g": 6.1,
+    "trans_fat_g": 0.7,
+    "chol_mg": 46,
+    "sodium_mg": 335,
+    "carb_g": 8.7,
+    "fiber_g": 0.2,
+    "sugar_g": 0.0,
+    "protein_g": 10.0
+   },
+   "serving_g": 57,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Roasted Wing",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 118,
+    "cal_from_fat": null,
+    "fat_g": 8.3,
+    "sat_fat_g": 2.6,
+    "trans_fat_g": 0.0,
+    "chol_mg": 41,
+    "sodium_mg": 447,
+    "carb_g": 1.6,
+    "fiber_g": 0.2,
+    "sugar_g": 0.0,
+    "protein_g": 9.1
+   },
+   "serving_g": 49,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Fried Thigh",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 344,
+    "cal_from_fat": null,
+    "fat_g": 24.9,
+    "sat_fat_g": 10.0,
+    "trans_fat_g": 1.0,
+    "chol_mg": 128,
+    "sodium_mg": 779,
+    "carb_g": 11.5,
+    "fiber_g": 0.2,
+    "sugar_g": 0.0,
+    "protein_g": 18.2
+   },
+   "serving_g": 109,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Roasted Thigh",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 225,
+    "cal_from_fat": null,
+    "fat_g": 14.5,
+    "sat_fat_g": 4.6,
+    "trans_fat_g": 0.1,
+    "chol_mg": 97,
+    "sodium_mg": 1059,
+    "carb_g": 3.4,
+    "fiber_g": 0.5,
+    "sugar_g": 0.0,
+    "protein_g": 20.2
+   },
+   "serving_g": 116,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Fried Breast",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 476,
+    "cal_from_fat": null,
+    "fat_g": 32.7,
+    "sat_fat_g": 13.7,
+    "trans_fat_g": 1.5,
+    "chol_mg": 171,
+    "sodium_mg": 992,
+    "carb_g": 12.3,
+    "fiber_g": 0.4,
+    "sugar_g": 0.0,
+    "protein_g": 33.0
+   },
+   "serving_g": 185,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Roasted Breast",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 257,
+    "cal_from_fat": null,
+    "fat_g": 11.5,
+    "sat_fat_g": 3.9,
+    "trans_fat_g": 0.1,
+    "chol_mg": 133,
+    "sodium_mg": 1461,
+    "carb_g": 1.9,
+    "fiber_g": 0.7,
+    "sugar_g": 0.0,
+    "protein_g": 36.4
+   },
+   "serving_g": 160,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Salad",
+   "kind": "component",
+   "serving": "100 g",
+   "nutrients": {
+    "cal": 286,
+    "cal_from_fat": null,
+    "fat_g": 21.3,
+    "sat_fat_g": 6.5,
+    "trans_fat_g": 0.6,
+    "chol_mg": 71,
+    "sodium_mg": 539,
+    "carb_g": 11.0,
+    "fiber_g": 0.4,
+    "sugar_g": 1.9,
+    "protein_g": 13.3
+   },
+   "serving_g": 100,
+   "used_in": "chicken salad sandwich or plate (per 100 g)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Livers",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 164,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 4.1,
+    "trans_fat_g": 0.4,
+    "chol_mg": 225,
+    "sodium_mg": 466,
+    "carb_g": 5.7,
+    "fiber_g": 0.8,
+    "sugar_g": 0.0,
+    "protein_g": 11.1
+   },
+   "serving_g": 49,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Gizzards",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 55,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.2,
+    "trans_fat_g": 0.2,
+    "chol_mg": 37,
+    "sodium_mg": 96,
+    "carb_g": 3.0,
+    "fiber_g": 0.1,
+    "sugar_g": 0.0,
+    "protein_g": 3.1
+   },
+   "serving_g": 31,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Wicked Wing",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 44,
+    "cal_from_fat": null,
+    "fat_g": 4.8,
+    "sat_fat_g": 1.7,
+    "trans_fat_g": 0.2,
+    "chol_mg": 29,
+    "sodium_mg": 147,
+    "carb_g": 3.2,
+    "fiber_g": 0.3,
+    "sugar_g": 0.0,
+    "protein_g": 3.5
+   },
+   "serving_g": 20,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Wing",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 53,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.2,
+    "trans_fat_g": 0.1,
+    "chol_mg": 32,
+    "sodium_mg": 181,
+    "carb_g": 1.3,
+    "fiber_g": 0.2,
+    "sugar_g": 0.0,
+    "protein_g": 4.3
+   },
+   "serving_g": 20,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Xtra Hot Buffalo Wing",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 56,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.2,
+    "trans_fat_g": 0.0,
+    "chol_mg": 32,
+    "sodium_mg": 569,
+    "carb_g": 1.7,
+    "fiber_g": 0.2,
+    "sugar_g": 0.0,
+    "protein_g": 4.3
+   },
+   "serving_g": 31.8,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Traditional Buffalo Wing",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 56,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.2,
+    "trans_fat_g": 0.0,
+    "chol_mg": 32,
+    "sodium_mg": 759,
+    "carb_g": 1.7,
+    "fiber_g": 0.2,
+    "sugar_g": 0.2,
+    "protein_g": 4.3
+   },
+   "serving_g": 31.8,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Proteins",
+   "name": "BBQ Wing",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 75,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.2,
+    "trans_fat_g": 0.0,
+    "chol_mg": 32,
+    "sodium_mg": 7932,
+    "carb_g": 7,
+    "fiber_g": 0.2,
+    "sugar_g": 5.2,
+    "protein_g": 4.3
+   },
+   "serving_g": 31.8,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)",
+   "note": "sodium 7932 mg and carbs 7 g are as printed (looks like a typo on the page)"
+  },
+  {
+   "section": "Proteins",
+   "name": "Garlic Parmesan Wing",
+   "kind": "component",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 144,
+    "cal_from_fat": null,
+    "fat_g": 13.3,
+    "sat_fat_g": 3.3,
+    "trans_fat_g": 0.3,
+    "chol_mg": 33.7,
+    "sodium_mg": 257,
+    "carb_g": 1.5,
+    "fiber_g": 0.3,
+    "sugar_g": 0.0,
+    "protein_g": 5.2
+   },
+   "serving_g": 31.8,
+   "used_in": "chicken, tender, wing and catfish meals (per piece)"
+  },
+  {
+   "section": "Salads",
+   "name": "Side Salad",
+   "kind": "component",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 81,
+    "cal_from_fat": null,
+    "fat_g": 4.8,
+    "sat_fat_g": 2.6,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 112,
+    "carb_g": 5.9,
+    "fiber_g": 2.2,
+    "sugar_g": 2.7,
+    "protein_g": 5.0
+   },
+   "serving_g": 144,
+   "used_in": "meal side"
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 165,
+    "cal_from_fat": null,
+    "fat_g": 9.7,
+    "sat_fat_g": 5.1,
+    "trans_fat_g": 0.0,
+    "chol_mg": 30,
+    "sodium_mg": 226,
+    "carb_g": 12.3,
+    "fiber_g": 4.5,
+    "sugar_g": 5.7,
+    "protein_g": 10.2
+   },
+   "serving_g": 303
+  },
+  {
+   "section": "Salads",
+   "name": "Chicken Salad",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 448,
+    "cal_from_fat": null,
+    "fat_g": 30.9,
+    "sat_fat_g": 11.6,
+    "trans_fat_g": 0.6,
+    "chol_mg": 101,
+    "sodium_mg": 761,
+    "carb_g": 23.2,
+    "fiber_g": 5.0,
+    "sugar_g": 7.6,
+    "protein_g": 23.4
+   },
+   "serving_g": 402
+  },
+  {
+   "section": "Salads",
+   "name": "Chicken Tender Salad",
+   "kind": "item",
+   "serving": "1 salad",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": null,
+    "fat_g": 17.9,
+    "sat_fat_g": 6.7,
+    "trans_fat_g": 0.2,
+    "chol_mg": 72,
+    "sodium_mg": 441,
+    "carb_g": 23.3,
+    "fiber_g": 4.8,
+    "sugar_g": 5.7,
+    "protein_g": 24.6
+   },
+   "serving_g": 371
+  },
+  {
+   "section": "Salads - Dressing",
+   "name": "Village Ranch",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 225,
+    "cal_from_fat": null,
+    "fat_g": 24.0,
+    "sat_fat_g": 3.8,
+    "trans_fat_g": "N/A",
+    "chol_mg": 15,
+    "sodium_mg": 390,
+    "carb_g": 1.5,
+    "fiber_g": 0.0,
+    "sugar_g": 0.0,
+    "protein_g": 0.0
+   },
+   "serving_g": 42,
+   "used_in": "salad dressing or topping"
+  },
+  {
+   "section": "Salads - Dressing",
+   "name": "Thousand Island",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 195,
+    "cal_from_fat": null,
+    "fat_g": 19.5,
+    "sat_fat_g": 3.0,
+    "trans_fat_g": "N/A",
+    "chol_mg": 15,
+    "sodium_mg": 345,
+    "carb_g": 7.5,
+    "fiber_g": 0.0,
+    "sugar_g": 6.0,
+    "protein_g": 0.0
+   },
+   "serving_g": 42,
+   "used_in": "salad dressing or topping"
+  },
+  {
+   "section": "Salads - Dressing",
+   "name": "Fat Free Italian",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": null,
+    "fat_g": 0.0,
+    "sat_fat_g": 0.0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 360,
+    "carb_g": 7.0,
+    "fiber_g": 0.0,
+    "sugar_g": 5.0,
+    "protein_g": 0.0
+   },
+   "serving_g": 43,
+   "used_in": "salad dressing or topping"
+  },
+  {
+   "section": "Salads - Dressing",
+   "name": "Croutons",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": 1.0,
+    "sat_fat_g": 0.0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 5.0,
+    "fiber_g": 0.0,
+    "sugar_g": 0.0,
+    "protein_g": 1.0
+   },
+   "serving_g": 7,
+   "used_in": "salad dressing or topping"
+  },
+  {
+   "section": "Sides",
+   "name": "Fresh Salad",
+   "kind": "component",
+   "serving": ".51 oz",
+   "nutrients": {
+    "cal": 81,
+    "cal_from_fat": null,
+    "fat_g": 4.8,
+    "sat_fat_g": 2.6,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 112,
+    "carb_g": 5.9,
+    "fiber_g": 2.2,
+    "sugar_g": 2.7,
+    "protein_g": 5.0
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Green Beans",
+   "kind": "component",
+   "serving": "3.8 oz",
+   "nutrients": {
+    "cal": 47,
+    "cal_from_fat": null,
+    "fat_g": 0.6,
+    "sat_fat_g": 0.2,
+    "trans_fat_g": 0.2,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 8.5,
+    "fiber_g": 2.8,
+    "sugar_g": 1.3,
+    "protein_g": 2.2
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Mac & Cheese",
+   "kind": "component",
+   "serving": "5.0 oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": 8.0,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 7,
+    "sodium_mg": 523,
+    "carb_g": 18.2,
+    "fiber_g": 1.5,
+    "sugar_g": 0.7,
+    "protein_g": 3.6
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Mashed Potatoes",
+   "kind": "component",
+   "serving": "4.5 oz",
+   "nutrients": {
+    "cal": 79,
+    "cal_from_fat": null,
+    "fat_g": 1.2,
+    "sat_fat_g": 0.1,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 368,
+    "carb_g": 15.7,
+    "fiber_g": 1.3,
+    "sugar_g": 0.6,
+    "protein_g": 1.5
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Cole Slaw",
+   "kind": "component",
+   "serving": "4.0 oz",
+   "nutrients": {
+    "cal": 134,
+    "cal_from_fat": null,
+    "fat_g": 9.0,
+    "sat_fat_g": 1.4,
+    "trans_fat_g": 0.0,
+    "chol_mg": 18,
+    "sodium_mg": 356,
+    "carb_g": 12.4,
+    "fiber_g": 1.7,
+    "sugar_g": 10.6,
+    "protein_g": 0.9
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Fried Okra",
+   "kind": "component",
+   "serving": "3.6 oz",
+   "nutrients": {
+    "cal": 317,
+    "cal_from_fat": null,
+    "fat_g": 14.4,
+    "sat_fat_g": 0.0,
+    "trans_fat_g": 0.0,
+    "chol_mg": "N/A",
+    "sodium_mg": 357,
+    "carb_g": 33.5,
+    "fiber_g": 2.0,
+    "sugar_g": 2.0,
+    "protein_g": 4.3
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Dirty Rice",
+   "kind": "component",
+   "serving": "4.0 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": 12.6,
+    "sat_fat_g": 3.7,
+    "trans_fat_g": 0.0,
+    "chol_mg": 50,
+    "sodium_mg": 782,
+    "carb_g": 15.2,
+    "fiber_g": 0.5,
+    "sugar_g": 1.1,
+    "protein_g": 5.3
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Battered Fries",
+   "kind": "component",
+   "serving": "3.1 oz",
+   "nutrients": {
+    "cal": 272,
+    "cal_from_fat": null,
+    "fat_g": 13.8,
+    "sat_fat_g": 1.0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 372,
+    "carb_g": 34.3,
+    "fiber_g": 2.1,
+    "sugar_g": 0.0,
+    "protein_g": 2.9
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Corn Nuggets",
+   "kind": "component",
+   "serving": "3.2 oz",
+   "nutrients": {
+    "cal": 277,
+    "cal_from_fat": null,
+    "fat_g": 12.8,
+    "sat_fat_g": 1.1,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 465,
+    "carb_g": 36,
+    "fiber_g": 2.2,
+    "sugar_g": 2.2,
+    "protein_g": 3.7
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Yeast Roll",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 1.0,
+    "trans_fat_g": 1.0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 26.0,
+    "fiber_g": 1.0,
+    "sugar_g": 5.0,
+    "protein_g": 5.0
+   },
+   "used_in": "meal bread"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Jalapenos",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 6,
+    "cal_from_fat": null,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   },
+   "used_in": "sauce, gravy or topping"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Jalapeno Poppers",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": null,
+    "fat_g": 15.8,
+    "sat_fat_g": 4.0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 16,
+    "sodium_mg": 887,
+    "carb_g": 34.8,
+    "fiber_g": 1.6,
+    "sugar_g": 4.8,
+    "protein_g": 7.1
+   }
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Chocolate Chip Cookie",
+   "kind": "item",
+   "serving": "1.75 oz",
+   "nutrients": {
+    "cal": 213,
+    "cal_from_fat": null,
+    "fat_g": 10.4,
+    "sat_fat_g": 5.5,
+    "trans_fat_g": 0,
+    "chol_mg": 22.3,
+    "sodium_mg": 198,
+    "carb_g": 28.8,
+    "fiber_g": 0,
+    "sugar_g": 15.5,
+    "protein_g": 2.5
+   }
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Country Gravy",
+   "kind": "component",
+   "serving": "3.5 oz",
+   "nutrients": {
+    "cal": 76,
+    "cal_from_fat": null,
+    "fat_g": 4.2,
+    "sat_fat_g": 0.8,
+    "trans_fat_g": 1.7,
+    "chol_mg": 0,
+    "sodium_mg": 422,
+    "carb_g": 8.4,
+    "fiber_g": 0.0,
+    "sugar_g": 1.7,
+    "protein_g": 0.0
+   },
+   "used_in": "sauce, gravy or topping"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Lotta Zing Sauce",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": null,
+    "fat_g": 22.5,
+    "sat_fat_g": 3.1,
+    "trans_fat_g": 0.0,
+    "chol_mg": 10,
+    "sodium_mg": 625,
+    "carb_g": 0.6,
+    "fiber_g": 0.2,
+    "sugar_g": 0.1,
+    "protein_g": 0.4
+   },
+   "used_in": "sauce, gravy or topping"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Lotta Zing Spice",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3.7,
+    "cal_from_fat": null,
+    "fat_g": 0.1,
+    "sat_fat_g": 0.0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0.0,
+    "sodium_mg": 349,
+    "carb_g": 0.5,
+    "fiber_g": 0.2,
+    "sugar_g": 0.1,
+    "protein_g": 0.4
+   },
+   "used_in": "sauce, gravy or topping"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 0.0,
+    "sat_fat_g": 0.0,
+    "trans_fat_g": 0.0,
+    "chol_mg": 0,
+    "sodium_mg": 340,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 0.0
+   },
+   "used_in": "sauce, gravy or topping"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 166,
+    "cal_from_fat": null,
+    "fat_g": 13.3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0.0,
+    "chol_mg": 26,
+    "sodium_mg": 485,
+    "carb_g": 12.2,
+    "fiber_g": 0.1,
+    "sugar_g": 11.5,
+    "protein_g": 0.2
+   },
+   "used_in": "sauce, gravy or topping"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Buttermilk Ranch",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0.0,
+    "chol_mg": 15,
+    "sodium_mg": 380,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "sauce, gravy or topping"
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Wild Rice Soup (Roasted Chicken)",
+   "kind": "item",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 306,
+    "cal_from_fat": null,
+    "fat_g": 19.7,
+    "sat_fat_g": 9.3,
+    "trans_fat_g": 0.3,
+    "chol_mg": 73,
+    "sodium_mg": 1379,
+    "carb_g": 20.4,
+    "fiber_g": 0.1,
+    "sugar_g": 1.9,
+    "protein_g": 8.5
+   }
+  },
+  {
+   "section": "Sides - Extras",
+   "name": "Wild Rice Soup (Fried Chicken)",
+   "kind": "item",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 306,
+    "cal_from_fat": null,
+    "fat_g": 19.7,
+    "sat_fat_g": 9.3,
+    "trans_fat_g": 0.3,
+    "chol_mg": 73,
+    "sodium_mg": 1379,
+    "carb_g": 20.4,
+    "fiber_g": 0.1,
+    "sugar_g": 1.9,
+    "protein_g": 8.5
+   }
+  }
+ ],
+ "counts": {
+  "items": 7,
+  "components": 42
+ }
+}

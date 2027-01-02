@@ -1,0 +1,168 @@
+section,name,serving,serving_g,kind,used_in,note,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g,sat_fat_cal
+Appetizers,Redneck Egg Rolls,,340,item,,,930,,53,14,0,90,2140,84,3,19,28,130
+Appetizers,Fried Okra,,209,item,,,520,,33,33,0,0,980,50,7,3,5,45
+Appetizers,Corn Nuggets,,206,item,,,650,,35,6,0,245,1110,75,4,26,8,50
+Appetizers,"Chicken Wings, Sauced",,373,item,,,890,,53,12,0,355,3380,34,1,21,75,110
+Appetizers,"Chicken Wings, Dry-Rub",,321,item,,,800,,51,12,0,355,3310,11,0,1,74,110
+Appetizers,Smoked Wings,,281,item,,,760,,57,14,0,290,1240,7,2,3,55,120
+Appetizers,Fried Pickles,,265,item,,,660,,54,9,0.5,15,3060,37,0,3,6,90
+Appetizers,Loaded Tots (w/ out meat),,595,item,,,1680,,103,26,1,50,5280,160,16,29,25,240
+Appetizers,Pulled Pork,,145,component,Loaded Tots meat (the tots row is without meat),,350,,23,9,9,100,510,7,0,7,28,80
+Appetizers,Pulled Chicken,,145,component,Loaded Tots meat (the tots row is without meat),,240,,7,2,0,120,420,17,0,14,28,15
+Appetizers,Chopped Brisket,,145,component,Loaded Tots meat (the tots row is without meat),,540,,43,17,1.5,135,520,2,0,1,36,150
+BBQ Sandwiches,Pulled Pork Sandwich,regular,218,item,,,570,,29,10,0,100,840,42,1,12,34,90
+BBQ Sandwiches,Smoked Turkey Sandwich,regular,186,item,,,410,,14,3,0,80,960,35,1,5,38,30
+BBQ Sandwiches,Sliced Pork Sandwich,regular,186,item,,,510,,26,9,0,105,410,35,1,5,34,80
+BBQ Sandwiches,Pulled Chicken Sandwich,regular,218,item,,,450,,13,3,0,120,740,51,1,19,34,25
+BBQ Sandwiches,Chopped Brisket Sandwich,regular,218,item,,,760,,49,18,1.5,135,850,36,1,5,42,160
+BBQ Sandwiches,Sliced Brisket Sandwich,regular,186,item,,,590,,33,13,1,105,620,35,1,5,36,110
+BBQ Sandwiches,Pulled Pork Sandwich,large,299,item,,,760,,42,15,0,160,1120,46,1,16,39,130
+BBQ Sandwiches,Smoked Turkey Sandwich,large,245,item,,,510,,18,4.5,0,120,1290,35,1,5,55,40
+BBQ Sandwiches,Sliced Pork Sandwich,large,245,item,,,670,,37,13,0,155,460,35,1,5,48,120
+BBQ Sandwiches,Pulled Chicken Sandwich,large,299,item,,,580,,17,4.5,0,220,1190,49,1,18,56,40
+BBQ Sandwiches,Chopped Brisket Sandwich,large,299,item,,,1060,,73,27,2.5,210,1150,37,1,6,62,250
+BBQ Sandwiches,Sliced Brisket Sandwich,large,245,item,,,780,,47,19,1.5,160,770,36,1,5,52,170
+BBQ Sandwiches,Smokin' Gun Sandwich,,306,item,,,870,,56,21,1.5,155,1890,47,3,12,45,190
+BBQ Sandwiches,Sweet Carolina Sandwich,,342,item,,,760,,80,13,0,135,1350,56,3,24,42,110
+BBQ Sandwiches,Whole Hog Sandwich,,341,item,,,900,,49,18,0,160,2510,72,3,33,45,160
+BBQ Sandwiches,Sonny's Steakburger,,317,item,,,680,,39,15,2,125,1280,40,3,7,43,140
+BBQ Sandwiches,American,1 slice,,component,sandwich add-on,,70,,5,3,0,20,310,1,0,1,3,25
+BBQ Sandwiches,Swiss,1 slice,,component,sandwich add-on,,110,,9,5,0,25,50,0,0,0,8,45
+BBQ Sandwiches,Cheddar,1 slice,,component,sandwich add-on,,110,,9,5,0,30,180,1,0,0,6,50
+BBQ Sandwiches,Chargrilled Chicken Sandwich,,276,item,,,390,,11,2.5,0,105,960,40,2,8,32,25
+BBQ Sandwiches,Sonny's Cuban,,424,item,,,1140,,70,27,0.5,185,2070,65,3,15,61,240
+BBQ Sandwiches,Brisket Grilled Cheese,,305,item,,,1110,,78,36,2,195,1520,46,2,4,56,320
+Signature BBQ,Sweet and Smokey Ribs Dinner,,642,item,,,1580,,89,28,0,235,3420,139,10,71,69,250
+Signature BBQ,House Dry-Rubbed Dinner,,559,item,,,1420,,86,28,0,235,2360,101,9,41,68,250
+Signature BBQ,Baby Back Ribs Dinner,,607,item,,,1510,,79,28,0,200,2690,137,10,68,72,250
+Signature BBQ,Pulled Pork Dinner,,579,item,,,1240,,64,20,0,175,2220,112,9,52,60,180
+Signature BBQ,Sliced Pork Dinner,,524,item,,,1140,,59,18,0,170,1550,101,9,40,59,160
+Signature BBQ,Chopped Brisket Dinner,,579,item,,,1430,,82,29,2,225,2000,103,9,41,77,260
+Signature BBQ,Sliced Brisket Dinner,,524,item,,,1250,,69,24,1.5,175,1860,102,9,41,63,210
+Signature BBQ,Half Chicken Dinner- Dark & White Meat,,656,item,,,1180,,43,11,0,305,1760,120,9,58,84,100
+Signature BBQ,Half Chicken Dinner- 2 pc White Meat,,724,item,,,1440,,69,19,0,385,1790,101,9,40,110,170
+Signature BBQ,Pulled Chicken Dinner,,579,item,,,1060,,39,9,0,205,2070,127,10,63,61,80
+Signature BBQ,Smoked Turkey Dinner,,524,item,,,990,,40,9,0,135,2390,101,9,40,65,80
+All-You-Can-Eat,Sweet & Smokey Ribs Re-order,,478,item,,,1060,,57,17,0,145,2390,102,9,56,44,160
+All-You-Can-Eat,House Dry-Rubbed Ribs Re-order,,432,item,,,970,,56,17,0,145,1870,81,8,40,44,160
+All-You-Can-Eat,Pulled Pork Re-order,,389,item,,,730,,34,9,0,70,1540,85,8,43,29,80
+All-You-Can-Eat,Sliced Pork Re-order,,389,item,,,740,,35,10,0,90,1310,81,8,39,33,90
+All-You-Can-Eat,Dark Meat Re-order,,421,item,,,720,,26,5,0,110,1580,94,8,50,35,50
+All-You-Can-Eat,White Meat Re-order,,421,item,,,760,,33,8,0,130,1370,81,8,39,41,70
+Pitmaster Picks,Sonny's Sampler,,852,item,,,1960,,111,37,1,445,3060,124,10,60,127,330
+Pitmaster Picks,Ribs & Smoked Wings,,631,item,,,1490,,92,24,0,280,2890,124,11,58,75,220
+Pitmaster Picks,Ribs & Chicken,,708,item,,,1590,,85,26,0,330,2750,122,10,57,94,230
+Pitmaster Picks,Chicken and Pork,,683,item,,,1410,,71,21,0,300,2120,108,9,48,91,190
+Pitmaster Picks,Pork 3 Ways,,798,item,,,1890,,109,36,0,350,3400,137,10,71,103,320
+Pitmaster Picks,Family Feast,whole (feeds 4),4788,item,,,7270,,341,100,1.5,1430,10100,720,38,434,363,900
+Pitmaster Picks,Family Feast,per serving (1 of 4),1197,item,,,1820,,85,25,0,355,2520,180,10,109,91,220
+Sidekicks,Crinkle Cut Fries,,189,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,480,,23,4,0,0,1590,61,6,1,6,40
+Sidekicks,Original BBQ Beans,,163,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,240,,4.5,0,0,5,900,49,5,28,8,5
+Sidekicks,Homemade Coleslaw,,101,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,130,,9,1.5,0,10,190,12,2,10,2,15
+Sidekicks,Green Beans,,122,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,30,,0.5,0,0,0,370,5,2,1,1,0
+Sidekicks,Baked Sweet Potato,,190,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,230,,7,1.5,1,0,130,39,6,13,4,10
+Sidekicks,Corn,,78,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,100,,5,1.5,0,0,40,14,1,5,2,15
+Sidekicks,Homestyle Mac and Cheese,,162,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,320,,19,10,0,25,870,26,2,3,10,90
+Sidekicks,Broccoli,,113,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,30,,0,0,0,0,170,6,3,2,3,0
+Sidekicks,Cinnamon Apples,,113,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,120,,0,0,0,0,15,32,1,32,0,0
+Sidekicks,Baked Potato,,212,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,290,,14,6,0,20,95,38,4,3,5,50
+Sidekicks,Potato Salad,,136,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,270,,18,3,0,20,530,25,2,7,2,25
+Sidekicks,Tater tots,,189,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,540,,34,6,0,0,1780,53,7,1,6,60
+Sidekicks,BBQ Dirty Rice,,204,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,280,,9,4,0,10,690,44,2,3,6,35
+Sidekicks,Garlic Bread,,44,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,160,,7,2,0,0,170,20,1,1,4,20
+Sidekicks,Cornbread,,68,component,"side (sidekick) for dinners, lunch plates and kids meals; also sold on its own",,180,,4.5,0.5,0.5,15,380,31,1,12,2,5
+Garden of Eatin' (Salads),Side Salad,,273,item,,,170,,10,5,0,30,240,13,3,5,9,50
+Garden of Eatin' (Salads),BBQ Salad,,571,item,,,740,,51,16,1,75,1520,56,6,26,21,150
+Garden of Eatin' (Salads),Sliced Pork,,114,component,salad add-on,,290,,20,6,0,100,85,0,0,8,27,70
+Garden of Eatin' (Salads),Sliced Brisket,,114,component,salad add-on,,370,,27,12,1,105,290,1,0,0,30,100
+Garden of Eatin' (Salads),Sliced Turkey,,114,component,salad add-on,,190,,8,2.5,0,80,640,0,0,0,32,20
+Garden of Eatin' (Salads),Pulled Pork,,145,component,salad add-on,,350,,23,9,9,100,510,7,0,7,28,80
+Garden of Eatin' (Salads),Pulled Chicken,,145,component,salad add-on,,240,,7,2,0,120,420,17,0,14,28,15
+Garden of Eatin' (Salads),Chopped Brisket,,145,component,salad add-on,,540,,43,17,1.5,135,520,2,0,1,36,150
+Garden of Eatin' (Salads),Chicken Breast,,110,component,salad add-on,,150,,6,1.5,0,105,540,1,0,1,25,15
+Garden of Eatin' (Salads),Chicken Tenders,,136,component,salad add-on,,370,,18,3,0,75,800,26,2,0,26,30
+Garden of Eatin' (Salads),Chicken - White Meat,,186,component,salad add-on,,370,,20,7,0,185,190,0,0,0,46,60
+Garden of Eatin' (Salads),Smokin' Caesar Salad,,304,item,,,540,,41,10,0,25,1640,31,5,13,17,90
+Garden of Eatin' (Salads),BBQ Cobb Salad,,510,item,,,720,,52,19,1,315,2850,20,4,12,38,170
+Desserts,Banana Pudding,,161,item,,,320,,11,6,0,15,230,54,1,36,4,50
+Desserts,Homemade Apple Cobbler,,293,item,,,760,,39,19,0,45,660,101,2,75,6,170
+Desserts,Homemade Peach Cobbler,,343,item,,,860,,39,19,0,45,670,129,2,64,6,170
+Desserts,Chocolate Chip Cookies,,226,item,,,1000,,49,26,1,75,790,148,5,92,11,230
+Desserts,Cinnamon Sugar Donut Holes w/ Sweet Tea Glaze,,237,item,,,1050,,57,15,0,20,1000,129,5,83,9,130
+Beverage,Barq's Root Beer,,431,item,,,190,,0,0,0,0,85,54,0,54,0,0
+Beverage,Cherry Coca-Cola,,431,item,,,250,,0,0,0,0,60,70,0,70,0,0
+Beverage,Coca-Cola,,431,item,,,230,,0,0,0,0,75,65,0,65,0,0
+Beverage,Coca-Cola Zero,,431,item,,,0,,0,0,0,0,65,0,0,0,0,0
+Beverage,Diet Coke,,431,item,,,0,,0,0,0,0,65,0,0,0,0,0
+Beverage,Fanta Orange,,431,item,,,270,,0,0,0,0,100,75,0,73,0,0
+Beverage,Hi-C Flashn' Fruit Punch,,431,item,,,190,,0,0,0,0,35,54,0,54,0,0
+Beverage,Hi-C Poppin' Pink Lemonade,,431,item,,,190,,0,0,0,0,25,51,0,49,0,0
+Beverage,Minute Maid Lemonade,,431,item,,,190,,0,0,0,0,35,51,0,49,0,0
+Beverage,Pibb Xtra,,431,item,,,230,,0,0,0,0,65,65,0,65,0,0
+Beverage,Seagram's Ginger Ale,,431,item,,,0,,0,0,0,0,60,43,0,43,0,0
+Beverage,Sprite,,431,item,,,170,,0,0,0,0,40,44,0,39,0,0
+Beverage,Sprite Zero,,431,item,,,0,,0,0,0,0,60,0,0,0,0,0
+Beverage,Sonny's Sweet Tea,,431,item,,,170,,0,0,0,0,0,44,0,43,0,0
+Beverage,Sonny's Unsweet Tea,,431,item,,,5,,0,0,0,0,0,1,0,0,0,0
+Beverage,Dasani Water,,355,item,,,0,,0,0,0,0,0,0,0,0,0,0
+Kids Menu: Entrees (w/o Sidekick),Kids Sweet & Smokey Ribs,2 bones,,item,,without the sidekick,330,,24,9,0,85,590,9,0,7,20,80
+Kids Menu: Entrees (w/o Sidekick),Kids House Dry-Rubbed Ribs,2 bones,,item,,without the sidekick,290,,23,9,0,85,320,0,0,0,20,80
+Kids Menu: Entrees (w/o Sidekick),Kids Pulled Pork Sandwich,,165,item,,without the sidekick,440,,20,6,0,65,650,39,1,9,24,60
+Kids Menu: Entrees (w/o Sidekick),Kids Sliced Turkey Sandwich,,158,item,,without the sidekick,360,,12,3,0,60,800,35,1,5,30,25
+Kids Menu: Entrees (w/o Sidekick),Kids Hot Dog,,101,item,,without the sidekick,310,,18,7,1,35,770,26,0,5,11,70
+Kids Menu: Entrees (w/o Sidekick),Kids Mac 'n' Cheese,,162,item,,without the sidekick,320,,19,10,0,25,870,26,2,3,10,90
+Kids Menu: Entrees (w/o Sidekick),Kids Hamburger,,148,item,,without the sidekick,440,,22,8,1.0,65,740,35,2,5,24,70
+Kids Menu: Entrees (w/o Sidekick),Kids Grilled Cheese,,107,item,,without the sidekick,390,,19,7,0,20,650,41,2,3,11,60
+Kids Menu: Entrees (w/o Sidekick),Kids Chicken Tenders,,136,item,,without the sidekick,370,,18,3,0,75,800,26,2,0,26,30
+Kids Menu: Drinks,2% Milk,,246,item,,,120,,5,3,0,20,115,12,0,12,8,30
+Kids Menu: Drinks,Fruit Juice - Apple Juice,,191,item,,,190,,0,0,0,0,30,46,0,42,0,0
+Kids Menu: Dessert,Kid's Ice Cream,,113,item,,,130,,7,4.5,0,25,60,15,0,11,2,40
+Lunch Plates,Sweet and Smokey Ribs Lunch,,540,item,,,1250,,65,19,0,145,2810,130,10,64,48,170
+Lunch Plates,House Dry-Rubbed Lunch,,576,item,,,1130,,63,19,0,145,2040,101,9,41,48,170
+Lunch Plates,Baby Back Ribs Lunch,,497,item,,,1130,,54,17,0,110,2310,127,10,61,45,150
+Lunch Plates,Pulled Pork Lunch,,497,item,,,1040,,51,15,121,115,1930,108,9,48,45,130
+Lunch Plates,Sliced Pork Lunch,,465,item,,,990,,47,14,0,115,1510,101,9,40,44,120
+Lunch Plates,Chopped Brisket Lunch,,497,item,,,1230,,71,23,1.5,150,1950,103,9,41,53,210
+Lunch Plates,Sliced Brisket Lunch,,465,item,,,1060,,55,18,1,120,1710,102,9,41,47,160
+Lunch Plates,Chicken Lunch,"1/4 chicken, dark meat",465,item,,,870,,33,8,0,125,1550,108,9,47,42,70
+Lunch Plates,Chicken Lunch,"1/4 chicken, white meat",465,item,,,920,,40,10,0,130,1540,101,9,40,45,90
+Lunch Plates,Pulled Chicken Lunch,,497,item,,,930,,35,8,0,135,1840,118,10,55,45,70
+Lunch Plates,Smoked Turkey Lunch,,465,item,,,890,,36,8,0,95,2060,101,9,40,49,70
+BBQ by the Pound,Chopped Brisket,1 lb,454,item,,,1680,,135,53,5,420,1640,5,0,2,112,480
+BBQ by the Pound,Sliced Brisket,1 lb,454,item,,,1470,,109,46,4.5,425,1160,3,0,1,120,420
+BBQ by the Pound,Pulled Chicken,1 lb,454,item,,,740,,22,6,0,375,1300,53,0,44,87,50
+BBQ by the Pound,Pulled Pork,1 lb,454,item,,,1090,,73,27,0,320,1590,23,0,23,86,240
+BBQ by the Pound,Sliced Pork,1 lb,454,item,,,1180,,82,32,0,410,340,0,0,0,109,290
+BBQ by the Pound,Smoked Turkey,1 lb,454,item,,,770,,32,9,0,320,2540,0,0,0,127,80
+BBQ by the Pound,Sweet & Smokey Ribs,1 lb,454,item,,,1150,,80,29,0,285,2560,49,1,39,67,260
+BBQ by the Pound,House Dry-Rubbed Ribs,1 lb,454,item,,,950,,76,29,0,285,1180,1,0,1,66,260
+BBQ by the Pound,Baby Back Ribs,1 lb,454,item,,,750,,51,22,0,185,770,20,0,15,55,200
+BBQ by the Pound,Whole Chicken,whole chicken,1406,item,,,820,,36,11,0,415,880,26,0,22,100,100
+BBQ by the Pound,Hot Links,1 lb,454,item,,,1410,,117,50,2,365,4850,12,5,0,78,450
+BBQ by the Pound: Sides,Broccoli,small,454,item,,,130,,1.5,0,0,0,690,23,10,7,14,0
+BBQ by the Pound: Sides,Broccoli,medium,908,item,,,260,,3,0,0,0,1380,47,21,14,27,0
+BBQ by the Pound: Sides,Broccoli,large,2268,item,,,650,,8,1,0,0,3450,117,52,34,68,0
+BBQ by the Pound: Sides,Green Beans,small,454,item,,,110,,2.5,0,0,0,1360,18,9,5,5,0
+BBQ by the Pound: Sides,Green Beans,medium,908,item,,,230,,4.5,0,0,0,2720,36,18,9,9,0
+BBQ by the Pound: Sides,Green Beans,large,2268,item,,,570,,11,0,0,0,6800,91,45,23,23,0
+BBQ by the Pound: Sides,Mac & Cheese,small,454,item,,,910,,54,27,0,70,2450,73,5,9,27,240
+BBQ by the Pound: Sides,Mac & Cheese,medium,908,item,,,1810,,109,54,0,135,4900,145,9,18,54,490
+BBQ by the Pound: Sides,Mac & Cheese,large,2268,item,,,4540,,272,136,0,340,12250,363,23,45,136,1220
+BBQ by the Pound: Sides,BBQ Beans,small,454,item,,,670,,13,1.5,0,15,2500,136,15,79,21,15
+BBQ by the Pound: Sides,BBQ Beans,medium,908,item,,,1340,,26,2.5,0,30,4990,272,30,158,43,25
+BBQ by the Pound: Sides,BBQ Beans,large,2268,item,,,3360,,65,7,0,75,12480,679,75,394,106,60
+BBQ by the Pound: Sides,Coleslaw,small,454,item,,,590,,355,6,0,40,830,55,9,45,7,60
+BBQ by the Pound: Sides,Coleslaw,medium,908,item,,,1170,,710,13,0.5,85,1670,109,18,90,14,110
+BBQ by the Pound: Sides,Coleslaw,large,2268,item,,,2930,,1774,32,1.5,210,4160,273,44,225,34,290
+BBQ by the Pound: Sides,Potato Salad,small,454,item,,,910,,59,10,0,60,1770,83,8,24,8,90
+BBQ by the Pound: Sides,Potato Salad,medium,908,item,,,1810,,118,20,0,120,3550,166,16,47,16,180
+BBQ by the Pound: Sides,Potato Salad,large,2268,item,,,4540,,296,49,0,295,8870,414,39,118,39,440
+BBQ by the Pound: Sides,BBQ Dirty Rice,small,612,item,,,850,,27,12,0,25,2080,131,5,10,18,110
+BBQ by the Pound: Sides,BBQ Dirty Rice,medium,1224,item,,,1700,,55,23,0,55,4160,262,9,20,35,210
+BBQ by the Pound: Sides,BBQ Dirty Rice,large,3059,item,,,4260,,137,58,0.5,135,10410,655,24,51,88,530
+BBQ Sauces,Sonny's Mild BBQ Sauce,,33,component,table sauce,,50,,0,0,0,0,350,13,0,12,0,0
+BBQ Sauces,Sonny's Smokin' BBQ Sauce,,35,component,table sauce,,50,,0,0,0,0,450,12,1,10,1,0
+BBQ Sauces,Sonny's Sweet BBQ Sauce,,36,component,table sauce,,70,,1,0,0,0,500,16,0,13,0,0
+BBQ Sauces,Sonny's Sizzlin' Sweet BBQ Sauce,,33,component,table sauce,,60,,0.5,0,0,0,450,13,0,9,0,0
+BBQ Sauces,Sonny's Mustard Sauce,,31,component,table sauce,,30,,0.5,9,0,0,280,0,1,5,1,0
+BBQ Sauces,Sonny's Original Sauce,,37,component,table sauce,,60,,0,0,0,0,400,15,0,13,0,0

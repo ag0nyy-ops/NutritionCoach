@@ -1,0 +1,17 @@
+{
+ "chain": "Blaze Pizza",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.blazepizza.com/nutritional", "what": "Blaze Pizza's site footer link 'Nutrition Calculator' (under Explore on https://www.blazepizza.com/), which opens the calculator below.", "used_for": "finding the official calculator"},
+  {"url": "https://www.nutritionix.com/blaze-pizza/nutrition-calculator/premium", "what": "Blaze Pizza's official Nutrition Calculator, run by Nutritionix for the chain ('Last Updated: 12/11/2026'): its embedded data (ingredients with nutrients per serving weight, menu items with default builds, option groups and portion multipliers per pizza size).", "used_for": "every row"}
+ ],
+ "extraction_note": "The calculator shows no table, so its embedded data was copied (ingredients, items, option groups, templates) and each value was computed the way the calculator does: ingredient nutrients x quantity x serving size x group multiplier x template multiplier. The method was checked against the calculator's own label (Meat Eater, 1 of 6 slices: 190 cal, 9 g fat, 4 g sat fat, 510 mg sodium, 18 g carbs, 9 g protein). Values were then rounded with US label rounding rules, as the calculator's label does. Items are each menu item's default build; Build Your Own and 1 Top / 2 Top pizzas (crust only by default) are covered by the component rows instead. The hidden 'Test (Preview Only)' category was not used. Drink rows count the drink amount the calculator uses for each cup (8 fl oz in the 16 oz cup, 12 fl oz in the 24 oz cup). Cinnamon Bread's butter oil has no calories-from-fat value in the data, so its calories from fat look low. serving_g is the computed weight.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["Build Your Own Pizza - 11 Inch: *", "Build Your Own Pizza - Large: *", "Build Your Own Salad - Entrée: *", "Build Your Own Salad - Side: *", "Kid's Pizza Toppings: *", "Spicy Cheesy Bread Toppings: *", "Take Two Side"],
+  "note": "A build-your-own pizza = one Dough row + Sauce rows + Cheese rows + Meats and Veggies rows + Finishes, each for the whole pizza at the regular portion (11-inch = 6 slices, large = 8 slices; divide by the slices eaten). The calculator offers Light (x0.5) and Extra (x1.3) portions of each topping. Signature pizzas are items per slice (11-inch 1 of 6, large 1 of 8) or per half pizza for Take Two, whose side salad is a separate Take Two Side row. Build-your-own salads = Greens + Cheese + Meats + Veggies + Dressing rows for the entrée or side size."
+ },
+ "modifier_vocabulary": {"confirmed": ["Light", "Reg", "Extra"], "note": "Portion words used by the calculator; no receipt code glossary found."},
+ "default_kind": "item"
+}

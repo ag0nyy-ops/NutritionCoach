@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// One reading in the "show all data" list, whatever metric it belongs to.
 struct MetricRecord: Identifiable {
@@ -31,7 +32,7 @@ struct MetricRecordsList: View {
                 HStack(alignment: .firstTextBaseline) {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("\(spec.format(r.stored, unit)) \(spec.unitLabel(unit))")
-                            .font(.system(.body, weight: .semibold)).monospacedDigit()
+                            .font(Theme.Typography.metricSmall).monospacedDigit()
                         Text(r.source).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
                     }
                     Spacer()
@@ -114,7 +115,7 @@ struct MetricAddSheet: View {
                 Section {
                     HStack {
                         TextField(spec.title, text: $text).keyboardType(.decimalPad).focused($focused)
-                            .font(.system(.largeTitle, weight: .semibold))
+                            .font(Theme.Typography.metricHero)
                         Text(spec.unitLabel(prefs.unit)).foregroundStyle(.secondary)
                     }
                     DatePicker("Date", selection: $date, in: ...Date.now)

@@ -45,8 +45,8 @@ struct CaloriesDetailScreen: View {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(weekly ? "WEEKLY AVERAGE" : "DAILY AVERAGE").font(.footnote.weight(.semibold)).foregroundStyle(.secondary)
                         HStack(alignment: .firstTextBaseline, spacing: 4) {
-                            Text(NumFmt.grouped(average ?? 0)).font(.largeTitle.weight(.bold)).foregroundStyle(.green)
-                            Text("kcal").font(.headline).foregroundStyle(.secondary)
+                            Text(NumFmt.grouped(average ?? 0)).font(.largeTitle.weight(.bold)).foregroundStyle(.green).lineLimit(1).minimumScaleFactor(0.6)
+                            Text("kcal").font(.headline).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
                         }
                     }
                     chart

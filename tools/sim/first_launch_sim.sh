@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Puts the SIMULATOR into a true first-launch state: empty store AND no preferences (it reboots the simulator so no cached defaults survive).
-D=0501AD80-121D-4BD1-A8A1-BB1C778AF7E6
+D=${SIM_ID:-0501AD80-121D-4BD1-A8A1-BB1C778AF7E6}
 A=~/Library/Developer/CoreSimulator/Devices/$D/data/Containers/Shared/AppGroup
 xcrun simctl terminate $D com.jay.NutritionCoach 2>/dev/null
 xcrun simctl shutdown $D 2>/dev/null; sleep 2

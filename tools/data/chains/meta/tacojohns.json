@@ -1,0 +1,16 @@
+{
+ "chain": "Taco John's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://tacojohns.com/wp-content/uploads/2026/12/TAC-27-P1_NUTRITION-GUIDE_ED.pdf", "what": "Taco John's 'Nutrition Guide' (4 pages, ©December 2026, dated 12/18/2026), linked as 'Download Nutritional Information (PDF)' from https://tacojohns.com/nutrition-information/.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer. Section headings ran into the first item's name and were split off; each section's 'listed without' note is kept on its items. Rows before Tacos are the guide's limited-time block. A star in the guide means 'at select locations only' and is kept as a note. Page 4 overlays two copies of the drinks list, so only clean drink rows were kept and duplicates dropped. The guide has no calories-from-fat column. Values are as printed ('<1', '<5').",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Dips, Condiments & Dressings"],
+  "note": "Tacos, burritos and breakfast are listed without Potato Olés and drinks: add a Sides or Drinks row. Make it Super (tomatoes and sour cream) is a separate add-on row; Super versions of tacos and burritos are also listed whole."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

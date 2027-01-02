@@ -287,3 +287,90 @@ struct WeightAndBodyWidgetView: View {
         .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
     }
 }
+
+// MARK: quick log
+
+/// Calories left (and each macro left, on medium) with two buttons that open the app on Add Food or Log Weight.
+struct QuickLogWidgetView: View {
+    @Environment(\.widgetFamily) private var envFamily
+    let snap: WidgetSnapshot?
+    var familyOverride: WidgetFamily?
+    private var family: WidgetFamily { familyOverride ?? envFamily }
+    private let green = Color(rgb: RingOvershoot.base(.calories))
+
+    var body: some View {
+        if family == .systemMedium {
+            HStack(spacing: 14) {
+                VStack(alignment: .leading, spacing: 6) { headline; if let s = snap { macros(s) } }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                VStack(spacing: 8) { foodButton(compact: false); weightButton(compact: false) }.frame(width: 128)
+            }
+        } else {
+            VStack(alignment: .leading, spacing: 8) {
+                headline
+                Spacer(minLength: 0)
+                HStack(spacing: 8) { foodButton(compact: true); weightButton(compact: true) }
+            }
+        }
+    }
+
+    @ViewBuilder private var headline: some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Label("Calories", systemImage: "flame.fill").font(.caption.weight(.semibold)).foregroundStyle(green).widgetAccentable()
+            if let s = snap, let left = s.kcalLeft(on: .now) {
+                Text(grouped(abs(left))).font(.system(.title, design: .rounded, weight: .bold)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                Text(left < 0 ? "kcal over" : "kcal left").font(.caption).foregroundStyle(.secondary)
+            } else if let s = snap {
+                Text(grouped(s.eatenKcal)).font(.system(.title, design: .rounded, weight: .bold)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                Text("kcal eaten").font(.caption).foregroundStyle(.secondary)
+            } else {
+                Text("Open Nutrition once").font(.caption).foregroundStyle(.secondary)
+            }
+        }
+    }
+
+    private func macros(_ s: WidgetSnapshot) -> some View {
+        let rows: [(String, Double?, Double, RingColorMetric)] = [("Protein", s.targetProtein, s.eatenProtein, .protein), ("Carbs", s.targetCarbs, s.eatenCarbs, .carbs), ("Fat", s.targetFat, s.eatenFat, .fat)]
+        return VStack(alignment: .leading, spacing: 2) {
+            ForEach(rows, id: \.0) { m in
+                if let t = m.1 {
+                    HStack(spacing: 4) {
+                        Text(m.0).font(.caption2.weight(.semibold)).foregroundStyle(Color(rgb: RingOvershoot.base(m.3)))
+                        Text(t - m.2 >= 0 ? "\(grouped(t - m.2)) g left" : "\(grouped(m.2 - t)) g over").font(.caption2).foregroundStyle(.secondary).monospacedDigit()
+                    }
+                    .lineLimit(1)
+                }
+            }
+        }
+    }
+
+    private func foodButton(compact: Bool) -> some View {
+        Button(intent: OpenAddFoodIntent()) {
+            Label("Log Food", systemImage: "fork.knife").labelStyle(QuickLogLabelStyle(compact: compact)).frame(maxWidth: .infinity)
+        }
+        .buttonStyle(.plain).foregroundStyle(green)
+        .accessibilityLabel("Log Food")
+    }
+
+    private func weightButton(compact: Bool) -> some View {
+        Button(intent: OpenLogWeightIntent()) {
+            Label("Weight", systemImage: "scalemass.fill").labelStyle(QuickLogLabelStyle(compact: compact)).frame(maxWidth: .infinity)
+        }
+        .buttonStyle(.plain).foregroundStyle(.purple)
+        .accessibilityLabel("Log Weight")
+    }
+}
+
+/// Icon only on the small widget (two buttons side by side), icon and title on medium.
+private struct QuickLogLabelStyle: LabelStyle {
+    let compact: Bool
+    func makeBody(configuration: Configuration) -> some View {
+        Group {
+            if compact { configuration.icon.font(.body.weight(.semibold)) }
+            else { HStack(spacing: 5) { configuration.icon; configuration.title }.font(.subheadline.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.8) }
+        }
+        .padding(.vertical, compact ? 8 : 7)
+        .frame(maxWidth: .infinity)
+        .background(.foreground.opacity(0.15), in: Capsule())
+    }
+}

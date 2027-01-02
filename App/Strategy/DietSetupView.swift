@@ -1,6 +1,7 @@
 import SwiftUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Guided diet setup: five one-screen questions, then a summary with editable numbers. Skippable at any point (skip = the balanced default).
 /// `onDone` gets the answers when saved, nil when skipped or closed.
@@ -93,8 +94,8 @@ struct DietSetupView: View {
                         Image(systemName: selection.wrappedValue == o ? "checkmark.circle.fill" : "circle").font(.title3).foregroundStyle(selection.wrappedValue == o ? Color.green : Color(.tertiaryLabel))
                     }
                     .padding(14).frame(maxWidth: .infinity, minHeight: 56, alignment: .leading)
-                    .background(Color.card, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).strokeBorder(selection.wrappedValue == o ? Color.green : .clear, lineWidth: 2))
+                    .background(Color.card, in: RoundedRectangle(cornerRadius: Theme.Radius.tile, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: Theme.Radius.tile, style: .continuous).strokeBorder(selection.wrappedValue == o ? Color.green : .clear, lineWidth: 2))
                 }
                 .buttonStyle(.plain)
                 .accessibilityAddTraits(selection.wrappedValue == o ? .isSelected : [])
@@ -140,7 +141,7 @@ struct DietSetupView: View {
                 Divider().padding(.leading, 16)
                 macroRow("Fat", Color.fat, f, "\(Int((s.fatShare * 100).rounded()))% of calories")
             }
-            .background(Color.card, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+            .background(Color.card, in: RoundedRectangle(cornerRadius: Theme.Radius.tile, style: .continuous))
             ForEach(s.notes, id: \.self) { n in Label(n.text, systemImage: "info.circle").font(.footnote).foregroundStyle(.secondary) }
             Text("Protein and fat have minimums that always apply. Change the numbers with the steppers; carbs adjust. You can redo this from the Plan tab.").font(.footnote).foregroundStyle(.secondary)
         }
@@ -161,13 +162,13 @@ struct DietSetupView: View {
 
     private var bottomBar: some View {
         HStack(spacing: 12) {
-            if step > 0 { Button("Back") { withAnimation(.smooth) { step -= 1 } }.buttonStyle(.bordered).controlSize(.large) }
+            if step > 0 { Button("Back") { withAnimation(.smooth) { step -= 1 } }.buttonStyle(.healthSecondary).fixedSize(horizontal: true, vertical: false) }
             if step < questions {
                 Button { withAnimation(.smooth) { step += 1 } } label: { Text(step == questions - 1 ? "See My Split" : "Next").frame(maxWidth: .infinity) }
-                    .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
+                    .buttonStyle(.healthPrimary)
             } else {
                 Button { onDone(answers); dismiss() } label: { Text("Save").frame(maxWidth: .infinity) }
-                    .buttonStyle(.borderedProminent).tint(.actionGreen).controlSize(.large)
+                    .buttonStyle(.healthPrimary)
             }
         }
         .padding(.horizontal, 20).padding(.vertical, 12)

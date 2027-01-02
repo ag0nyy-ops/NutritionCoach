@@ -1,6 +1,7 @@
 import SwiftUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Range picker + header + chart + legend. Used by weight, body fat and lean mass.
 struct MetricChartCard: View {
@@ -129,7 +130,7 @@ struct MetricChartCard: View {
     private func stat(_ label: String, _ value: String, tint: Color) -> some View {
         VStack(alignment: .leading, spacing: 1) {
             Text(label).font(.caption2.weight(.semibold)).foregroundStyle(tint).lineLimit(1)
-            Text(value).font(.system(.title2, weight: .semibold)).monospacedDigit()
+            Text(value).font(Theme.Typography.metric).monospacedDigit()
                 .lineLimit(1).minimumScaleFactor(0.6)
         }
         .frame(maxWidth: .infinity, alignment: .leading)

@@ -1,0 +1,2185 @@
+{
+ "chain": "In-N-Out Burger",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.in-n-out.com/customapi/nutrition-data",
+   "what": "In-N-Out's own nutrition data (version 202611241632), the JSON its nutrition calculator loads.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://www.in-n-out.com/menu/nutrition-calculator",
+   "what": "In-N-Out's nutrition calculator page that loads the data above.",
+   "used_for": "source link; how the build works"
+  },
+  {
+   "url": "https://www.in-n-out.com/docs/default-source/downloads/nutrition_info.pdf",
+   "what": "In-N-Out's printable nutrition guide, linked from in-n-out.com/menu/nutrition-info.",
+   "used_for": "not used; the calculator data has the same menu plus per-ingredient values"
+  }
+ ],
+ "extraction_note": "Every entry of the calculator data was copied (112 rows; the calculatorBeverages list repeats the hot drinks and milk exactly, which the script checks, so it is not added twice). Menu items are rounded values with grams where given; drinks and shakes give fl oz. Burger ingredients, extras and salt are the calculator's unrounded per-ingredient values; floating-point noise was cut to 4 decimals, nothing else was changed. For light and extra ingredient sizes the data repeats the regular portion's grams, so serving_g is empty for those and the note says so. Fat calories are empty in the data, so that column is left out. Entries the calculator hides or does not let you pick (Salt, Cheese (cold), Lettuce Wrap, Mustard Fried Patty, Tomato (protein style)) are kept with a note. Sweet Iced Tea carries an asterisk in the data with no footnote text.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": [
+   "Burger Ingredients",
+   "Extras",
+   "Add-Ons",
+   "Condiments"
+  ],
+  "note": "The calculator builds a burger from parts: bun, patty, seasoning, cheese, spread, lettuce, tomato and onion (spread, lettuce, tomato and onion come light, regular or extra), plus extras like grilled onions, pickles, chopped chilies, ketchup and mustard, and a mustard-fried patty. Protein Style swaps the bun for a lettuce wrap. The three menu burgers and their mustard-and-ketchup and Protein Style versions are also listed whole. Fries come plain, Animal Fries or Cheese Fries."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [
+   "Protein Style",
+   "light",
+   "regular",
+   "extra"
+  ],
+  "note": "Protein Style and light/regular/extra come from the official calculator data. Animal Style, receipt abbreviations and the not-so-secret menu terms were not found in an official source, so they are not listed."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Burgers",
+   "name": "Double-Double(R)",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 34,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1670,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 34
+   },
+   "serving_g": 287
+  },
+  {
+   "section": "Burgers",
+   "name": "Double-Double(R), with mustard & ketchup instead of spread",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 27,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1600,
+    "carb_g": 41,
+    "fiber_g": 2,
+    "sugar_g": 10,
+    "protein_g": 34
+   },
+   "serving_g": 280
+  },
+  {
+   "section": "Burgers",
+   "name": "Double-Double(R), Protein Style(R) (bun replaced with lettuce)",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 32,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1390,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 30
+   },
+   "serving_g": 289
+  },
+  {
+   "section": "Burgers",
+   "name": "Cheeseburger",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1080,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 20
+   },
+   "serving_g": 229
+  },
+  {
+   "section": "Burgers",
+   "name": "Cheeseburger, with mustard & ketchup instead of spread",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1020,
+    "carb_g": 39,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 20
+   },
+   "serving_g": 222
+  },
+  {
+   "section": "Burgers",
+   "name": "Cheeseburger, Protein Style(R) (bun replaced with lettuce)",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 19,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 800,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 16
+   },
+   "serving_g": 231
+  },
+  {
+   "section": "Burgers",
+   "name": "Hamburger",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 16,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 670,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 16
+   },
+   "serving_g": 209
+  },
+  {
+   "section": "Burgers",
+   "name": "Hamburger, with mustard & ketchup instead of spread",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 10,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 610,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 16
+   },
+   "serving_g": 202
+  },
+  {
+   "section": "Burgers",
+   "name": "Hamburger, Protein Style(R) (bun replaced with lettuce)",
+   "kind": "item",
+   "serving": "1 burger",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 14,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 390,
+    "carb_g": 9,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 12
+   },
+   "serving_g": 211
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "small (11 fl oz)",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "large (22 fl oz)",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "x-large (29 fl oz)",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 97,
+    "fiber_g": 0,
+    "sugar_g": 97,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "small (11 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "large (22 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "x-large (29 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Cherry Coke",
+   "kind": "item",
+   "serving": "small (11 fl oz)",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Cherry Coke",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Cherry Coke",
+   "kind": "item",
+   "serving": "large (22 fl oz)",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 77,
+    "fiber_g": 0,
+    "sugar_g": 77,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Cherry Coke",
+   "kind": "item",
+   "serving": "x-large (29 fl oz)",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 101,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "small (11 fl oz)",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "large (22 fl oz)",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "x-large (29 fl oz)",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 97,
+    "fiber_g": 0,
+    "sugar_g": 97,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "7-Up",
+   "kind": "item",
+   "serving": "small (11 fl oz)",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "7-Up",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 48,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "7-Up",
+   "kind": "item",
+   "serving": "large (22 fl oz)",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "7-Up",
+   "kind": "item",
+   "serving": "x-large (29 fl oz)",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 93,
+    "fiber_g": 0,
+    "sugar_g": 92,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "small (11 fl oz)",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 48,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "large (22 fl oz)",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": "x-large (29 fl oz)",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 94,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Signature Pink Lemonade",
+   "kind": "item",
+   "serving": "small (11 fl oz)",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Signature Pink Lemonade",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Signature Pink Lemonade",
+   "kind": "item",
+   "serving": "large (22 fl oz)",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Signature Pink Lemonade",
+   "kind": "item",
+   "serving": "x-large (29 fl oz)",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 93,
+    "fiber_g": 0,
+    "sugar_g": 87,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Lite Pink Lemonade",
+   "kind": "item",
+   "serving": "small (11 fl oz)",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Lite Pink Lemonade",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Lite Pink Lemonade",
+   "kind": "item",
+   "serving": "large (22 fl oz)",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Lite Pink Lemonade",
+   "kind": "item",
+   "serving": "x-large (29 fl oz)",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Iced Tea",
+   "kind": "item",
+   "serving": "small (6 fl oz)",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 0
+   },
+   "note": "marked with * in the official data; the footnote text is not in it"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Iced Tea",
+   "kind": "item",
+   "serving": "medium (9 fl oz)",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 0
+   },
+   "note": "marked with * in the official data; the footnote text is not in it"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Iced Tea",
+   "kind": "item",
+   "serving": "large (14 fl oz)",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "protein_g": 0
+   },
+   "note": "marked with * in the official data; the footnote text is not in it"
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Iced Tea",
+   "kind": "item",
+   "serving": "x-large (19 fl oz)",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 63,
+    "fiber_g": 0,
+    "sugar_g": 63,
+    "protein_g": 0
+   },
+   "note": "marked with * in the official data; the footnote text is not in it"
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "small (6 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "medium (9 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "large (14 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "x-large (19 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Hot Drinks & Milk",
+   "name": "Milk",
+   "kind": "item",
+   "serving": "small (10 fl oz)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 160,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Hot Drinks & Milk",
+   "name": "Hot Cocoa",
+   "kind": "item",
+   "serving": "small (8 fl oz)",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 3,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 29,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Hot Drinks & Milk",
+   "name": "Hot Cocoa w/ Marshmallows",
+   "kind": "item",
+   "serving": "small (8 fl oz)",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 3,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 34,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Hot Drinks & Milk",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Hot Drinks & Milk",
+   "name": "Decaf Coffee",
+   "kind": "item",
+   "serving": "medium (15 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "regular (15 fl oz)",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 370,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 61,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "large (20 fl oz)",
+   "nutrients": {
+    "cal": 820,
+    "fat_g": 40,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1.5,
+    "chol_mg": 150,
+    "sodium_mg": 500,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 82,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "x-large (30 fl oz)",
+   "nutrients": {
+    "cal": 1220,
+    "fat_g": 61,
+    "sat_fat_g": 39,
+    "trans_fat_g": 2,
+    "chol_mg": 220,
+    "sodium_mg": 750,
+    "carb_g": 149,
+    "fiber_g": 0,
+    "sugar_g": 122,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "regular (15 fl oz)",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 31,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "chol_mg": 115,
+    "sodium_mg": 360,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "large (20 fl oz)",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 41,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1.5,
+    "chol_mg": 150,
+    "sodium_mg": 470,
+    "carb_g": 88,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "x-large (30 fl oz)",
+   "nutrients": {
+    "cal": 1180,
+    "fat_g": 62,
+    "sat_fat_g": 40,
+    "trans_fat_g": 2,
+    "chol_mg": 230,
+    "sodium_mg": 710,
+    "carb_g": 132,
+    "fiber_g": 0,
+    "sugar_g": 110,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "regular (15 fl oz)",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 30,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 350,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 63,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "large (20 fl oz)",
+   "nutrients": {
+    "cal": 820,
+    "fat_g": 40,
+    "sat_fat_g": 25,
+    "trans_fat_g": 1.5,
+    "chol_mg": 145,
+    "sodium_mg": 460,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 84,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Shakes",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "x-large (30 fl oz)",
+   "nutrients": {
+    "cal": 1230,
+    "fat_g": 60,
+    "sat_fat_g": 38,
+    "trans_fat_g": 2,
+    "chol_mg": 220,
+    "sodium_mg": 700,
+    "carb_g": 148,
+    "fiber_g": 0,
+    "sugar_g": 126,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Bun",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 167.79,
+    "fat_g": 1.91,
+    "sat_fat_g": 0.19,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 287.7,
+    "carb_g": 31.29,
+    "fiber_g": 1,
+    "sugar_g": 3.57,
+    "protein_g": 5.06
+   },
+   "serving_g": 66.17,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "calculator's starting build has 1; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Meat Patty",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 109,
+    "fat_g": 7.45,
+    "sat_fat_g": 3.59,
+    "trans_fat_g": 0,
+    "chol_mg": 34.42,
+    "sodium_mg": 41.38,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10.43
+   },
+   "serving_g": 37.18,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "calculator's starting build has 1; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Seasoning",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 136.29,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 0.36,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "calculator's starting build has 1; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Seasoning",
+   "kind": "component",
+   "serving": "light",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 68.145,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (0.36 g) for light; grams for this size not given; calculator's starting build has 1; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Seasoning",
+   "kind": "component",
+   "serving": "extra",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 272.58,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (0.36 g) for extra; grams for this size not given; calculator's starting build has 1; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Salt",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 136.29,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 0.36,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "hidden in the calculator; not selectable in the calculator; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Salt",
+   "kind": "component",
+   "serving": "light",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 68.145,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (0.36 g) for light; grams for this size not given; hidden in the calculator; not selectable in the calculator; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Cheese",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 69.37,
+    "fat_g": 5.18,
+    "sat_fat_g": 3.52,
+    "trans_fat_g": 0,
+    "chol_mg": 18.96,
+    "sodium_mg": 409.14,
+    "carb_g": 1.85,
+    "fiber_g": 0,
+    "sugar_g": 0.61,
+    "protein_g": 3.69
+   },
+   "serving_g": 20.36,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "calculator's starting build has 1; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Cheese (cold)",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 85.93,
+    "fat_g": 7.26,
+    "sat_fat_g": 4.46,
+    "trans_fat_g": 0.31,
+    "chol_mg": 23.79,
+    "sodium_mg": 427.24,
+    "carb_g": 1.24,
+    "fiber_g": 0,
+    "sugar_g": 0.56,
+    "protein_g": 4.37
+   },
+   "serving_g": 23.6,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "calculator's starting build has 2; hidden in the calculator; not selectable in the calculator; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Spread",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 72.13,
+    "fat_g": 6.52,
+    "sat_fat_g": 1.06,
+    "trans_fat_g": 0,
+    "chol_mg": 2.94,
+    "sodium_mg": 196.36,
+    "carb_g": 3.14,
+    "fiber_g": 0.47,
+    "sugar_g": 1.64,
+    "protein_g": 0.22
+   },
+   "serving_g": 20,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Spread",
+   "kind": "component",
+   "serving": "light",
+   "nutrients": {
+    "cal": 36.065,
+    "fat_g": 3.26,
+    "sat_fat_g": 0.53,
+    "trans_fat_g": 0,
+    "chol_mg": 1.47,
+    "sodium_mg": 98.18,
+    "carb_g": 1.57,
+    "fiber_g": 0.235,
+    "sugar_g": 0.82,
+    "protein_g": 0.11
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (20 g) for light; grams for this size not given; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Spread",
+   "kind": "component",
+   "serving": "extra",
+   "nutrients": {
+    "cal": 144.26,
+    "fat_g": 13.04,
+    "sat_fat_g": 2.12,
+    "trans_fat_g": 0,
+    "chol_mg": 5.88,
+    "sodium_mg": 392.72,
+    "carb_g": 6.28,
+    "fiber_g": 0.94,
+    "sugar_g": 3.28,
+    "protein_g": 0.44
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (20 g) for extra; grams for this size not given; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Lettuce",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 2.02,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2.02,
+    "carb_g": 0.4,
+    "fiber_g": 0.2,
+    "sugar_g": 0.4,
+    "protein_g": 0.2
+   },
+   "serving_g": 18,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Lettuce",
+   "kind": "component",
+   "serving": "light",
+   "nutrients": {
+    "cal": 0.8888,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0.8888,
+    "carb_g": 0.176,
+    "fiber_g": 0.088,
+    "sugar_g": 0.176,
+    "protein_g": 0.088
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (18 g) for light; grams for this size not given; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Lettuce",
+   "kind": "component",
+   "serving": "extra",
+   "nutrients": {
+    "cal": 5.1712,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5.1712,
+    "carb_g": 1.024,
+    "fiber_g": 0.512,
+    "sugar_g": 1.024,
+    "protein_g": 0.512
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (18 g) for extra; grams for this size not given; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Lettuce Wrap",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 6.3973,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 6.3973,
+    "carb_g": 1.2668,
+    "fiber_g": 0.6334,
+    "sugar_g": 1.2668,
+    "protein_g": 0.6334
+   },
+   "serving_g": 18,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "hidden in the calculator; not selectable in the calculator; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Mustard Fried Patty",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 4.6143,
+    "fat_g": 0.2954,
+    "sat_fat_g": 0.0188,
+    "trans_fat_g": 0.007,
+    "chol_mg": 0.0699,
+    "sodium_mg": 84,
+    "carb_g": 0.3149,
+    "fiber_g": 0.2345,
+    "sugar_g": 0.0322,
+    "protein_g": 0.2912
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "hidden in the calculator; not selectable in the calculator; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Tomato",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 6.93,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5.54,
+    "carb_g": 1.39,
+    "fiber_g": 0.29,
+    "sugar_g": 0.82,
+    "protein_g": 0.29
+   },
+   "serving_g": 41,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Tomato",
+   "kind": "component",
+   "serving": "light",
+   "nutrients": {
+    "cal": 4.0887,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3.2686,
+    "carb_g": 0.8201,
+    "fiber_g": 0.1711,
+    "sugar_g": 0.4838,
+    "protein_g": 0.1711
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (41 g) for light; grams for this size not given; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Tomato",
+   "kind": "component",
+   "serving": "extra",
+   "nutrients": {
+    "cal": 11.8503,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 9.4734,
+    "carb_g": 2.3769,
+    "fiber_g": 0.4959,
+    "sugar_g": 1.4022,
+    "protein_g": 0.4959
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (41 g) for extra; grams for this size not given; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Tomato (protein style)",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 11.8486,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 9.4649,
+    "carb_g": 2.3837,
+    "fiber_g": 0.4908,
+    "sugar_g": 1.4022,
+    "protein_g": 0.4908
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "hidden in the calculator; not selectable in the calculator; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Tomato (protein style)",
+   "kind": "component",
+   "serving": "light",
+   "nutrients": {
+    "cal": 11.8486,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 9.4649,
+    "carb_g": 2.3837,
+    "fiber_g": 0.4908,
+    "sugar_g": 1.4022,
+    "protein_g": 0.4908
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "hidden in the calculator; not selectable in the calculator; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Tomato (protein style)",
+   "kind": "component",
+   "serving": "extra",
+   "nutrients": {
+    "cal": 11.8486,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 9.4649,
+    "carb_g": 2.3837,
+    "fiber_g": 0.4908,
+    "sugar_g": 1.4022,
+    "protein_g": 0.4908
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "hidden in the calculator; not selectable in the calculator; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Onion",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 7.91,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0.88,
+    "carb_g": 1.93,
+    "fiber_g": 0.53,
+    "sugar_g": 1.58,
+    "protein_g": 0.18
+   },
+   "serving_g": 26,
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Onion",
+   "kind": "component",
+   "serving": "light",
+   "nutrients": {
+    "cal": 4.9042,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0.5456,
+    "carb_g": 1.1966,
+    "fiber_g": 0.3286,
+    "sugar_g": 0.9796,
+    "protein_g": 0.1116
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (26 g) for light; grams for this size not given; unrounded calculator values"
+  },
+  {
+   "section": "Burger Ingredients",
+   "name": "Onion",
+   "kind": "component",
+   "serving": "extra",
+   "nutrients": {
+    "cal": 15.82,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1.76,
+    "carb_g": 3.86,
+    "fiber_g": 1.06,
+    "sugar_g": 3.16,
+    "protein_g": 0.36
+   },
+   "used_in": "burger builds (Double-Double(R), Cheeseburger, Hamburger)",
+   "note": "the calculator scales the regular portion (26 g) for extra; grams for this size not given; unrounded calculator values"
+  },
+  {
+   "section": "Extras",
+   "name": "Grilled Onions",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 15.2037,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1.6902,
+    "carb_g": 3.7152,
+    "fiber_g": 1.0125,
+    "sugar_g": 3.0402,
+    "protein_g": 0.3375
+   },
+   "used_in": "extra or add-on on a burger or fries",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Extras",
+   "name": "Whole Grilled Onion",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 7.9042,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0.8786,
+    "carb_g": 1.9323,
+    "fiber_g": 0.5268,
+    "sugar_g": 1.5805,
+    "protein_g": 0.175
+   },
+   "used_in": "extra or add-on on a burger or fries",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Extras",
+   "name": "Ketchup",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 13.2795,
+    "fat_g": 0.0143,
+    "sat_fat_g": 0.0026,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 126.4315,
+    "carb_g": 3.0914,
+    "fiber_g": 0.1872,
+    "sugar_g": 2.9705,
+    "protein_g": 0.1482
+   },
+   "used_in": "extra or add-on on a burger or fries",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Extras",
+   "name": "Mustard",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5.2736,
+    "fat_g": 0.3376,
+    "sat_fat_g": 0.0216,
+    "trans_fat_g": 0.008,
+    "chol_mg": 0.08,
+    "sodium_mg": 96,
+    "carb_g": 0.36,
+    "fiber_g": 0.268,
+    "sugar_g": 0.0368,
+    "protein_g": 0.3328
+   },
+   "used_in": "extra or add-on on a burger or fries",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Extras",
+   "name": "Pickles",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3.07,
+    "fat_g": 0.1,
+    "sat_fat_g": 0.01,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 554.43,
+    "carb_g": 0.58,
+    "fiber_g": 0.18,
+    "sugar_g": 0.29,
+    "protein_g": 0.11
+   },
+   "serving_g": 37,
+   "used_in": "extra or add-on on a burger or fries",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Extras",
+   "name": "Chopped Chilies",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1.5301,
+    "fat_g": 0.0091,
+    "sat_fat_g": 0.0007,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 91.5304,
+    "carb_g": 0.2132,
+    "fiber_g": 0.0891,
+    "sugar_g": 0.0988,
+    "protein_g": 0.0696
+   },
+   "used_in": "extra or add-on on a burger or fries",
+   "note": "unrounded calculator values"
+  },
+  {
+   "section": "Fries",
+   "name": "French Fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 15,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 49,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "serving_g": 125
+  },
+  {
+   "section": "Fries",
+   "name": "Animal Fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 36,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 1200,
+    "carb_g": 59,
+    "fiber_g": 8,
+    "sugar_g": 7,
+    "protein_g": 16
+   },
+   "serving_g": 229
+  },
+  {
+   "section": "Fries",
+   "name": "Cheese Fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 30,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 1010,
+    "carb_g": 51,
+    "fiber_g": 6,
+    "sugar_g": 2,
+    "protein_g": 15
+   },
+   "serving_g": 173
+  },
+  {
+   "section": "Fries",
+   "name": "Salt",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 136.2857,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "salt on fries",
+   "note": "unrounded calculator value"
+  },
+  {
+   "section": "Condiments",
+   "name": "Ketchup Packets",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 11,
+   "used_in": "packet added to an order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Mustard Packets",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 7,
+   "used_in": "packet added to an order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Spread Packets",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 280,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "serving_g": 28,
+   "used_in": "packet added to an order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Stevia in the Raw",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "serving_g": 1,
+   "used_in": "packet added to an order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Sugar",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 3.5,
+   "used_in": "packet added to an order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Creamer",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 10,
+   "used_in": "packet added to an order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Oat Milk Creamer",
+   "kind": "component",
+   "serving": "1 packet",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 12,
+   "used_in": "packet added to an order"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Pickles",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 550,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 37,
+   "used_in": "extra or add-on on a burger or fries"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Chopped Chilies",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 7,
+   "used_in": "extra or add-on on a burger or fries"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Grilled Onions",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "serving_g": 27,
+   "used_in": "extra or add-on on a burger or fries"
+  },
+  {
+   "section": "Cookout Menu",
+   "name": "Cape Cod Potato Chips, Kettle Cooked",
+   "kind": "item",
+   "serving": "1 bag",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 9,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "serving_g": 42,
+   "note": "cookout trailer and event menu only"
+  },
+  {
+   "section": "Cookout Menu",
+   "name": "Salt and Vinegar Chips",
+   "kind": "item",
+   "serving": "1 bag",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 410,
+    "carb_g": 23,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "serving_g": 43,
+   "note": "cookout trailer and event menu only"
+  },
+  {
+   "section": "Cookout Menu",
+   "name": "Fuji Apple Fruit Crisps (for school events)",
+   "kind": "item",
+   "serving": "1 bag",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "serving_g": 10,
+   "note": "cookout trailer and event menu only"
+  }
+ ],
+ "counts": {
+  "items": 69,
+  "components": 43
+ }
+}

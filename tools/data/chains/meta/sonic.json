@@ -1,0 +1,19 @@
+{
+ "chain": "Sonic Drive-In",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.sonicdrivein.com/nutrition-allergen/", "what": "SONIC Nutrition & Allergy Information page, which links the November 2026 Nutrition Guide PDF (file 61557-2_FEE_1126_NUTBRO_NOVEMBER_FA_cp_WCAG.pdf, hosted on SONIC's own content CDN at assets.ctfassets.net).", "used_for": "every row"}
+ ],
+ "extraction_note": "All 581 rows of the November 2026 guide (27 sections, 10 PDF pages) were read from the PDF's text layer and checked against it line by line. Values are copied as printed, including '<1'. The guide gives calories, total/saturated/trans fat, cholesterol, sodium, carbs, fiber, sugar and protein; it prints no grams per serving and no fl oz for most cup sizes, so serving_g is empty and serving holds the printed size (Wacky Pack (kids), mini, small, medium, large, RT 44, or the oz printed in the name). Registered-trademark marks were dropped from names. The limited-time 'TWISTED FLAMINGO, 10 OZ' row is printed with 700 calories, the same values as the Santa Slush Float on the line above; it is copied as printed and may be a guide error. Footnote: the guide says nutrition is from an independent lab combined with USDA and supplier values.",
+ "ordering_model": {
+  "type": "sized_drinks_plus_add_ins",
+  "component_sections": ["MAKE IT YOURS", "DRINK ADD-INS & TOPPINGS", "CONDIMENTS & DIPPING SAUCES"],
+  "note": "Drinks, slushes, limeades and shakes come in Wacky Pack (kids), mini, small, medium, large and RT 44, with a row per size. Drink add-ins (flavors, candy, sweet cream, 'make it dirty') are listed per drink size, so add the add-in row of the same size to the base drink. Burgers take 'Make It Yours' toppings (cheese, bacon, onions, chiles, chili, jalapenos), each listed once. Combos are not listed; log them as the sum of their parts."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item"
+}

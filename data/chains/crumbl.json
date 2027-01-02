@@ -1,0 +1,1042 @@
+{
+ "chain": "Crumbl",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://crumblcookies.com/flavors",
+   "what": "Crumbl's official flavor list. Each flavor has a profile page at crumblcookies.com/profiles/<flavor> whose product data lists calories, fat, saturated fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein for the whole dessert.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://crumblcookies.com/stores/mn/minneapolis-area/mnardenhills",
+   "what": "Arden Hills, MN store page with that week's menu and calories per serving and in total for each dessert on it.",
+   "used_for": "this week's flavors, and checking that one dessert is one serving"
+  }
+ ],
+ "extraction_note": "Crumbl rotates its menu every week, so this is the 50 flavors on its flavor page plus that week's menu at one Minnesota store (56 flavors), not every flavor it has ever sold. Nutrition is per whole dessert as published in each profile page's product data; the store menu lists calories per serving equal to the whole dessert for this week's flavors. Trans fat and serving weight are not published. A few cakes and pies have no fiber value. Mini desserts and drinks (sodas) are not included because no nutrition is published for them.",
+ "ordering_model": {
+  "type": "fixed_menu",
+  "component_sections": [],
+  "note": "Desserts are sold whole (single, 4-pack, 6-pack, 12-pack); log one row per dessert."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No customization."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Cookies",
+   "name": "Chocolate Chip Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 28,
+    "sat_fat_g": 18,
+    "chol_mg": 99,
+    "sodium_mg": 294,
+    "carb_g": 67,
+    "fiber_g": 2,
+    "sugar_g": 39,
+    "protein_g": 6
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cookies",
+   "name": "Chocolate Chip Cookie Thin",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "chol_mg": 32,
+    "sodium_mg": 204,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 2
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Raspberry Cheesecake",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 54,
+    "sat_fat_g": 33,
+    "chol_mg": 215,
+    "sodium_mg": 545,
+    "carb_g": 64,
+    "fiber_g": 1,
+    "sugar_g": 44,
+    "protein_g": 11
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Classic Pink Sugar Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 25,
+    "sat_fat_g": 15,
+    "chol_mg": 101,
+    "sodium_mg": 249,
+    "carb_g": 112,
+    "fiber_g": 1,
+    "sugar_g": 76,
+    "protein_g": 6
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cookies",
+   "name": "Creme Brûlée Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 33,
+    "sat_fat_g": 20,
+    "chol_mg": 135,
+    "sodium_mg": 430,
+    "carb_g": 101,
+    "fiber_g": 1,
+    "sugar_g": 68,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Biscoff® Skillet Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 33,
+    "sat_fat_g": 19,
+    "chol_mg": 104,
+    "sodium_mg": 338,
+    "carb_g": 78,
+    "fiber_g": 1,
+    "sugar_g": 38,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Snickerdoodle Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 25,
+    "sat_fat_g": 15,
+    "chol_mg": 116,
+    "sodium_mg": 204,
+    "carb_g": 83,
+    "fiber_g": 2,
+    "sugar_g": 40,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cookies & Cream Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 770,
+    "fat_g": 37,
+    "sat_fat_g": 22,
+    "chol_mg": 139,
+    "sodium_mg": 479,
+    "carb_g": 101,
+    "fiber_g": 3,
+    "sugar_g": 65,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Frosty Cocoa Cake: Cookies & Cream",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 890,
+    "fat_g": 50,
+    "sat_fat_g": 28,
+    "chol_mg": 76,
+    "sodium_mg": 852,
+    "carb_g": 107,
+    "fiber_g": 2,
+    "sugar_g": 79,
+    "protein_g": 5
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Pink Sugar Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 34,
+    "sat_fat_g": 11,
+    "chol_mg": 71,
+    "sodium_mg": 197,
+    "carb_g": 108,
+    "fiber_g": 1,
+    "sugar_g": 72,
+    "protein_g": 6
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Peanut Butter Cup Skillet Cookie ft. REESE'S",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 37,
+    "sat_fat_g": 18,
+    "chol_mg": 79,
+    "sodium_mg": 474,
+    "carb_g": 74,
+    "fiber_g": 3,
+    "sugar_g": 47,
+    "protein_g": 11
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cornbread Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 41,
+    "sat_fat_g": 25,
+    "chol_mg": 146,
+    "sodium_mg": 459,
+    "carb_g": 120,
+    "fiber_g": 1,
+    "sugar_g": 73,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "The Cookie That Stole Christmas",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 25,
+    "sat_fat_g": 15,
+    "chol_mg": 116,
+    "sodium_mg": 274,
+    "carb_g": 83,
+    "fiber_g": 2,
+    "sugar_g": 40,
+    "protein_g": 8
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cookies",
+   "name": "Caramel Apple Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 35,
+    "sat_fat_g": 22,
+    "chol_mg": 134,
+    "sodium_mg": 309,
+    "carb_g": 111,
+    "fiber_g": 2,
+    "sugar_g": 66,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cinnamon Roll Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 29,
+    "sat_fat_g": 18,
+    "chol_mg": 124,
+    "sodium_mg": 246,
+    "carb_g": 113,
+    "fiber_g": 2,
+    "sugar_g": 72,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Molten Lava Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 29,
+    "sat_fat_g": 19,
+    "chol_mg": 119,
+    "sodium_mg": 315,
+    "carb_g": 85,
+    "fiber_g": 5,
+    "sugar_g": 47,
+    "protein_g": 9
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "S'mores Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 710,
+    "fat_g": 32,
+    "sat_fat_g": 21,
+    "chol_mg": 95,
+    "sodium_mg": 278,
+    "carb_g": 96,
+    "fiber_g": 2,
+    "sugar_g": 55,
+    "protein_g": 10
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Ho Hos® Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 1200,
+    "fat_g": 60,
+    "sat_fat_g": 39,
+    "chol_mg": 145,
+    "sodium_mg": 360,
+    "carb_g": 154,
+    "fiber_g": 7,
+    "sugar_g": 111,
+    "protein_g": 11
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Cookies & Milk Tres Leches Cake",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 960,
+    "fat_g": 48,
+    "sat_fat_g": 21,
+    "chol_mg": 117,
+    "sodium_mg": 744,
+    "carb_g": 118,
+    "fiber_g": 1,
+    "sugar_g": 91,
+    "protein_g": 13
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cake Batter Cupcake Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 34,
+    "sat_fat_g": 21,
+    "chol_mg": 139,
+    "sodium_mg": 273,
+    "carb_g": 102,
+    "fiber_g": 2,
+    "sugar_g": 56,
+    "protein_g": 9
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cake Batter Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 650,
+    "fat_g": 29,
+    "sat_fat_g": 18,
+    "chol_mg": 112,
+    "sodium_mg": 240,
+    "carb_g": 90,
+    "fiber_g": 1,
+    "sugar_g": 58,
+    "protein_g": 6
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Holiday Cake Batter Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 28,
+    "sat_fat_g": 17,
+    "chol_mg": 112,
+    "sodium_mg": 239,
+    "carb_g": 91,
+    "fiber_g": 1,
+    "sugar_g": 58,
+    "protein_g": 6
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cookies",
+   "name": "Semi-Sweet Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 670,
+    "fat_g": 32,
+    "sat_fat_g": 22,
+    "chol_mg": 99,
+    "sodium_mg": 193,
+    "carb_g": 88,
+    "fiber_g": 3,
+    "sugar_g": 48,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Strawberry Ice Cream Bar Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 45,
+    "sat_fat_g": 29,
+    "chol_mg": 156,
+    "sodium_mg": 376,
+    "carb_g": 115,
+    "fiber_g": 7,
+    "sugar_g": 70,
+    "protein_g": 9
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Birthday Cake Cookie ft. OREO®",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 780,
+    "fat_g": 38,
+    "sat_fat_g": 22,
+    "chol_mg": 143,
+    "sodium_mg": 475,
+    "carb_g": 102,
+    "fiber_g": 3,
+    "sugar_g": 66,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Sea Salt Toffee Skillet Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 650,
+    "fat_g": 32,
+    "sat_fat_g": 18,
+    "chol_mg": 107,
+    "sodium_mg": 330,
+    "carb_g": 84,
+    "fiber_g": 1,
+    "sugar_g": 50,
+    "protein_g": 6
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Strawberry Cake Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 860,
+    "fat_g": 36,
+    "sat_fat_g": 22,
+    "chol_mg": 138,
+    "sodium_mg": 359,
+    "carb_g": 125,
+    "fiber_g": 2,
+    "sugar_g": 84,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Dubai-Style Chocolate Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 980,
+    "fat_g": 51,
+    "sat_fat_g": 28,
+    "chol_mg": 93,
+    "sodium_mg": 443,
+    "carb_g": 115,
+    "fiber_g": 6,
+    "sugar_g": 74,
+    "protein_g": 15
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cookies & Cream Milkshake Cookie ft. MINI OREO®",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 800,
+    "fat_g": 29,
+    "sat_fat_g": 17,
+    "chol_mg": 103,
+    "sodium_mg": 263,
+    "carb_g": 128,
+    "fiber_g": 2,
+    "sugar_g": 85,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cookies & Cream White Chip Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 27,
+    "sat_fat_g": 17,
+    "chol_mg": 93,
+    "sodium_mg": 237,
+    "carb_g": 78,
+    "fiber_g": 2,
+    "sugar_g": 43,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Cookies & Cream Pie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 50,
+    "sat_fat_g": 29,
+    "chol_mg": 80,
+    "sodium_mg": 556,
+    "carb_g": 91,
+    "fiber_g": null,
+    "sugar_g": 61,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Snickerdoodle Cupcake Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 34,
+    "sat_fat_g": 21,
+    "chol_mg": 137,
+    "sodium_mg": 285,
+    "carb_g": 113,
+    "fiber_g": 2,
+    "sugar_g": 72,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Peanut Butter Cup Cookie ft. REESE'S",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 41,
+    "sat_fat_g": 20,
+    "chol_mg": 85,
+    "sodium_mg": 517,
+    "carb_g": 83,
+    "fiber_g": 3,
+    "sugar_g": 50,
+    "protein_g": 13
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Banana Bread Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 26,
+    "sat_fat_g": 15,
+    "chol_mg": 109,
+    "sodium_mg": 209,
+    "carb_g": 99,
+    "fiber_g": 2,
+    "sugar_g": 55,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Dirt Cake Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 810,
+    "fat_g": 38,
+    "sat_fat_g": 23,
+    "chol_mg": 142,
+    "sodium_mg": 507,
+    "carb_g": 108,
+    "fiber_g": 6,
+    "sugar_g": 66,
+    "protein_g": 9
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "French Silk Pie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 750,
+    "fat_g": 50,
+    "sat_fat_g": 31,
+    "chol_mg": 54,
+    "sodium_mg": 353,
+    "carb_g": 72,
+    "fiber_g": 2,
+    "sugar_g": 55,
+    "protein_g": 3
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Dubai-Style Chocolate Brownie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 1010,
+    "fat_g": 55,
+    "sat_fat_g": 27,
+    "chol_mg": 127,
+    "sodium_mg": 607,
+    "carb_g": 114,
+    "fiber_g": 6,
+    "sugar_g": 81,
+    "protein_g": 15
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Turtle Cheesecake",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 830,
+    "fat_g": 57,
+    "sat_fat_g": 35,
+    "chol_mg": 195,
+    "sodium_mg": 532,
+    "carb_g": 69,
+    "fiber_g": 1,
+    "sugar_g": 50,
+    "protein_g": 11
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cookies & Cream Skillet Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 730,
+    "fat_g": 39,
+    "sat_fat_g": 24,
+    "chol_mg": 101,
+    "sodium_mg": 458,
+    "carb_g": 88,
+    "fiber_g": 3,
+    "sugar_g": 53,
+    "protein_g": 6
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Milk Chocolate Chip Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 31,
+    "sat_fat_g": 20,
+    "chol_mg": 106,
+    "sodium_mg": 206,
+    "carb_g": 86,
+    "fiber_g": 2,
+    "sugar_g": 45,
+    "protein_g": 10
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Cereal Milk Cookie ft. Fruity PEBBLES™",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 26,
+    "sat_fat_g": 15,
+    "chol_mg": 112,
+    "sodium_mg": 304,
+    "carb_g": 105,
+    "fiber_g": 2,
+    "sugar_g": 52,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Caramel Pumpkin Cake Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 27,
+    "sat_fat_g": 7,
+    "chol_mg": 60,
+    "sodium_mg": 404,
+    "carb_g": 98,
+    "fiber_g": 2,
+    "sugar_g": 63,
+    "protein_g": 6
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "S'mores Brownie Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 660,
+    "fat_g": 29,
+    "sat_fat_g": 18,
+    "chol_mg": 105,
+    "sodium_mg": 256,
+    "carb_g": 90,
+    "fiber_g": 4,
+    "sugar_g": 48,
+    "protein_g": 9
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Cookies & Cream Cheesecake",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 770,
+    "fat_g": 53,
+    "sat_fat_g": 32,
+    "chol_mg": 193,
+    "sodium_mg": 536,
+    "carb_g": 63,
+    "fiber_g": null,
+    "sugar_g": 43,
+    "protein_g": 11
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cookies",
+   "name": "Brownie Batter Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 32,
+    "sat_fat_g": 20,
+    "chol_mg": 103,
+    "sodium_mg": 232,
+    "carb_g": 89,
+    "fiber_g": 6,
+    "sugar_g": 51,
+    "protein_g": 9
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Caramel Shortbread Cookie ft. TWIX®",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 690,
+    "fat_g": 30,
+    "sat_fat_g": 20,
+    "chol_mg": 90,
+    "sodium_mg": 244,
+    "carb_g": 96,
+    "fiber_g": 2,
+    "sugar_g": 57,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Frosty Cocoa Cake: Candy Cane",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 920,
+    "fat_g": 50,
+    "sat_fat_g": 29,
+    "chol_mg": 77,
+    "sodium_mg": 852,
+    "carb_g": 112,
+    "fiber_g": 2,
+    "sugar_g": 83,
+    "protein_g": 5
+   },
+   "note": "whole dessert; the store menu lists it as one serving"
+  },
+  {
+   "section": "Cookies",
+   "name": "Galaxy Brownie Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 630,
+    "fat_g": 26,
+    "sat_fat_g": 16,
+    "chol_mg": 111,
+    "sodium_mg": 332,
+    "carb_g": 89,
+    "fiber_g": 6,
+    "sugar_g": 49,
+    "protein_g": 9
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Tres Leches Cake",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 42,
+    "sat_fat_g": 18,
+    "chol_mg": 117,
+    "sodium_mg": 700,
+    "carb_g": 90,
+    "fiber_g": null,
+    "sugar_g": 69,
+    "protein_g": 11
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Churro Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 800,
+    "fat_g": 36,
+    "sat_fat_g": 22,
+    "chol_mg": 143,
+    "sodium_mg": 285,
+    "carb_g": 113,
+    "fiber_g": 2,
+    "sugar_g": 69,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Honey Bun Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 25,
+    "sat_fat_g": 14,
+    "chol_mg": 109,
+    "sodium_mg": 285,
+    "carb_g": 87,
+    "fiber_g": 2,
+    "sugar_g": 43,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Cookies & Cream Cake ft. OREO®",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 900,
+    "fat_g": 41,
+    "sat_fat_g": 15,
+    "chol_mg": 50,
+    "sodium_mg": 914,
+    "carb_g": 126,
+    "fiber_g": 4,
+    "sugar_g": 80,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Lemon Bar Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 700,
+    "fat_g": 28,
+    "sat_fat_g": 17,
+    "chol_mg": 104,
+    "sodium_mg": 186,
+    "carb_g": 103,
+    "fiber_g": 2,
+    "sugar_g": 59,
+    "protein_g": 8
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cookies",
+   "name": "Blueberry Muffin Cookie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 600,
+    "fat_g": 26,
+    "sat_fat_g": 14,
+    "chol_mg": 101,
+    "sodium_mg": 390,
+    "carb_g": 85,
+    "fiber_g": 2,
+    "sugar_g": 41,
+    "protein_g": 7
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Cookies & Cream Tres Leches Cake",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 850,
+    "fat_g": 47,
+    "sat_fat_g": 21,
+    "chol_mg": 122,
+    "sodium_mg": 856,
+    "carb_g": 95,
+    "fiber_g": 2,
+    "sugar_g": 52,
+    "protein_g": 12
+   },
+   "note": "whole dessert"
+  },
+  {
+   "section": "Cakes, Pies & Brownies",
+   "name": "Biscoff® Pie",
+   "kind": "item",
+   "serving": "1 whole dessert",
+   "nutrients": {
+    "cal": 1000,
+    "fat_g": 68,
+    "sat_fat_g": 34,
+    "chol_mg": 97,
+    "sodium_mg": 621,
+    "carb_g": 92,
+    "fiber_g": null,
+    "sugar_g": 63,
+    "protein_g": 5
+   },
+   "note": "whole dessert"
+  }
+ ],
+ "counts": {
+  "items": 56,
+  "components": 0
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "chain": "Carl's Jr.",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.carlsjr.com/nutritional_info", "what": "Carl's Jr. Nutrition Information page ('Updated December 4, 2026'), linked as 'Nutritional Info' in the site footer. 9 tables, 130 menu entries.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every row of all 9 tables was copied as printed. Serving size is in grams for food; drinks give fluid ounces instead, so their serving names the cup and serving_g is empty. Rows that print three values per cell (Hash Rounds and Natural-Cut Fries) are split into Small, Medium and Large. Burgers printed as '- Single/Double/Triple' use that as the serving. A dash on the page is left empty. Two printed values look like typos and are kept as printed with a note (Diet Dr Pepper 32 oz sodium; fries fiber and sugar). Kids meal rows carry a '**' footnote mark on the page; the footnote text was not captured. Carl's Jr. publishes no per-topping or per-patty nutrition, so burgers are whole items only. Allergens were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": ["Single", "Double", "Triple", "Small", "Medium", "Large", "12 oz", "16 oz", "20 oz", "24 oz", "32 oz"],
+  "component_sections": ["Dipping Sauces"],
+  "note": "No build-your-own data is published; modifications can't be priced per ingredient from this source."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Everything Add Food opens is pushed inside its one sheet (a back button, no sheets on sheets, nothing timed).
 private enum AddRoute: Hashable {
@@ -10,6 +11,8 @@ private enum AddRoute: Hashable {
 
 /// The Search tab: find a food (library + Open Food Facts + USDA), or scan / describe / quick-add one.
 struct AddFoodView: View {
+    @ScaledMetric(relativeTo: .title3) private var tileIconHeight: CGFloat = 26          // the tile icons and tiles grow with the text instead of overlapping their labels
+    @ScaledMetric(relativeTo: .caption2) private var tileWidth: CGFloat = 84
     @Environment(AppRouter.self) private var router
     @Environment(\.modelContext) private var context
     @Environment(\.dynamicTypeSize) private var typeSize
@@ -35,6 +38,7 @@ struct AddFoodView: View {
                         }
                         .pickerStyle(.menu)
                     }
+                    PhotoInboxSection()
                     if typeSize.isAccessibilitySize {
                         // the tile bar cannot hold six labels at this size ("Bar…", "La…"): the same six ways in are plain rows
                         Section("Add With") {
@@ -103,7 +107,7 @@ struct AddFoodView: View {
             }
             #endif
         }
-        .tint(.actionGreen)
+        .healthAccent(.nutrition)
         .onDisappear { added = [:]; router.addedCount = 0 }            // on the sheet itself: the root list also "disappears" whenever a page is pushed
     }
 
@@ -125,12 +129,14 @@ struct AddFoodView: View {
 
     /// Every way of adding food, as one row of identical labelled tiles pinned under the Recents (one tap away, always visible).
     private var addWithItems: [(title: String, symbol: String, spoken: String, action: () -> Void)] {
+        let all: [(title: String, symbol: String, spoken: String, action: () -> Void)] =
         [("Barcode", "barcode.viewfinder", "Scan Barcode", { scanner = .barcode }),
          ("Label", "text.viewfinder", "Scan Label", { scanner = .label }),
          ("Places", "fork.knife", "Restaurants and Places", { path.append(AddRoute.places) }),
          ("Photo", "camera", "Log from a Photo", { path.append(AddRoute.photo) }),
          ("Describe", "sparkles", "Describe a Meal", { path.append(AddRoute.describe) }),
          ("Calories", "bolt", "Quick Add Calories", { path.append(AddRoute.quick) })]
+        return PhotoAnalysis.supported ? all : all.filter { $0.title != "Photo" }          // no Photo tile without Apple Intelligence
     }
 
     private var addWithBar: some View {
@@ -147,13 +153,13 @@ struct AddFoodView: View {
     private func addWith(_ title: String, _ symbol: String, spoken: String, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             VStack(spacing: 4) {
-                Image(systemName: symbol).font(.title3).symbolRenderingMode(.monochrome).foregroundStyle(.primary).frame(height: 26)
+                Image(systemName: symbol).font(.title3).symbolRenderingMode(.monochrome).foregroundStyle(.primary).frame(height: tileIconHeight)
                 Text(title).font(.caption2).foregroundStyle(.primary).lineLimit(1)
             }
             .frame(maxWidth: .infinity, minHeight: 62)
-            .frame(width: typeSize >= .xLarge ? 84 : nil)
+            .frame(width: typeSize >= .xLarge ? min(tileWidth, 150) : nil)
         }
-        .buttonStyle(.plain).background(Color(.tertiarySystemFill), in: .rect(cornerRadius: 12))        // plain, so the label gets the whole tile width
+        .buttonStyle(.plain).background(Color(.tertiarySystemFill), in: .rect(cornerRadius: Theme.Radius.control))        // plain, so the label gets the whole tile width
         .accessibilityLabel(spoken)
     }
 

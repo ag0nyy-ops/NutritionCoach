@@ -1,0 +1,2859 @@
+{
+ "chain": "Panda Express",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.pandaexpress.com/nutritioninformation",
+   "what": "Panda Express's official Nutrition & Allergen Information page (HTML table, linked as \"Nutrition & Allergens\" from the site footer). It gives a portion in ounces for every base, entree, side, sauce and drink, plus allergen marks.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "The whole table was copied row by row as printed and checked against the page by checksum. Columns: portion, calories, fat calories, total/saturated/trans fat, cholesterol, sodium, carbs, fiber, sugars, protein (no potassium). Portions in ounces go into serving; grams only where the site prints them (sauce packets, fortune cookie). The Panda Crafted Beverages row prints ranges across flavors and is kept as printed. '*' marks regional or limited-time entrees and '**' regional drinks; both are in the notes. Names were changed from all caps to title case and the registered mark was dropped.",
+ "ordering_model": {
+  "type": "build_a_plate",
+  "component_sections": [
+   "Base",
+   "Vegetables",
+   "Chicken",
+   "Chicken Breast",
+   "Beef",
+   "Seafood",
+   "Sauces & More",
+   "Cub Meal sections"
+  ],
+  "note": "Bowls and plates are built from a base (chow mein, rice, super greens) plus one or more entrees, so each base and entree is a component with its own portion in ounces as the site lists it (bases 12 oz, super greens base 10 oz, entrees about 3.5 to 6.7 oz). The page does not say how many portions a bowl, plate or bigger plate holds, so the app should log each scoop against these portions. The three Cub Meals list their own smaller portions."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Panda Express page."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Base",
+   "name": "Chow Mein",
+   "kind": "component",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 520,
+    "fat_cal": 110,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1040,
+    "carb_g": 89,
+    "fiber_g": 5,
+    "sugar_g": 11,
+    "protein_g": 14
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Base",
+   "name": "Chow Fun",
+   "kind": "component",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 580,
+    "fat_cal": 120,
+    "fat_g": 13,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1570,
+    "carb_g": 103,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 13
+   },
+   "note": "allergens: milk, soy, wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Base",
+   "name": "Fried Rice",
+   "kind": "component",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 610,
+    "fat_cal": 120,
+    "fat_g": 13,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 810,
+    "carb_g": 109,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 15
+   },
+   "note": "allergens: eggs, sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Base",
+   "name": "White Steamed Rice",
+   "kind": "component",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 570,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 129,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Base",
+   "name": "Quinoa Fried Rice",
+   "kind": "component",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 600,
+    "fat_cal": 170,
+    "fat_g": 19,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 740,
+    "carb_g": 91,
+    "fiber_g": 4,
+    "sugar_g": 1,
+    "protein_g": 15
+   },
+   "note": "allergens: eggs, sesame (sesame oil), soy, wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Base",
+   "name": "Super Greens",
+   "kind": "component",
+   "serving": "10 oz",
+   "nutrients": {
+    "cal": 180,
+    "fat_cal": 80,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 660,
+    "carb_g": 17,
+    "fiber_g": 8,
+    "sugar_g": 8,
+    "protein_g": 8
+   },
+   "note": "allergens: soy, wheat"
+  },
+  {
+   "section": "Vegetables",
+   "name": "Eggplant Tofu",
+   "kind": "component",
+   "serving": "6.1 oz",
+   "nutrients": {
+    "cal": 310,
+    "fat_cal": 190,
+    "fat_g": 21,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 23,
+    "fiber_g": 4,
+    "sugar_g": 15,
+    "protein_g": 8
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Vegetables",
+   "name": "Super Greens (Entree)",
+   "kind": "component",
+   "serving": "3.5 oz",
+   "nutrients": {
+    "cal": 45,
+    "fat_cal": 15,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 5,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "note": "allergens: soy, wheat"
+  },
+  {
+   "section": "Chicken",
+   "name": "Black Pepper Chicken",
+   "kind": "component",
+   "serving": "6.3 oz",
+   "nutrients": {
+    "cal": 200,
+    "fat_cal": 110,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1070,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 15
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Chicken",
+   "name": "Kung Pao Chicken",
+   "kind": "component",
+   "serving": "6.7 oz",
+   "nutrients": {
+    "cal": 270,
+    "fat_cal": 120,
+    "fat_g": 14,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1300,
+    "carb_g": 16,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 20
+   },
+   "note": "allergens: peanuts, sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Chicken",
+   "name": "Grilled Teriyaki Chicken",
+   "kind": "component",
+   "serving": "6.1 oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_cal": 80,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 610,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 38
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Chicken",
+   "name": "Mushroom Chicken",
+   "kind": "component",
+   "serving": "5.7 oz",
+   "nutrients": {
+    "cal": 180,
+    "fat_cal": 80,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 820,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 13
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Chicken",
+   "name": "The Original Orange Chicken",
+   "kind": "component",
+   "serving": "6.2 oz",
+   "nutrients": {
+    "cal": 560,
+    "fat_cal": 230,
+    "fat_g": 25,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1000,
+    "carb_g": 63,
+    "fiber_g": 1,
+    "sugar_g": 24,
+    "protein_g": 19
+   },
+   "note": "allergens: eggs, sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Chicken Breast",
+   "name": "Honey Sesame Chicken Breast",
+   "kind": "component",
+   "serving": "6.2 oz",
+   "nutrients": {
+    "cal": 420,
+    "fat_cal": 180,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 540,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 19,
+    "protein_g": 16
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Chicken Breast",
+   "name": "String Bean Chicken Breast",
+   "kind": "component",
+   "serving": "5.6 oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_cal": 100,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 600,
+    "carb_g": 15,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 15
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Chicken Breast",
+   "name": "Sweetfire Chicken Breast",
+   "kind": "component",
+   "serving": "5.8 oz",
+   "nutrients": {
+    "cal": 360,
+    "fat_cal": 140,
+    "fat_g": 15,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 370,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 19,
+    "protein_g": 15
+   },
+   "note": "allergens: wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Beef",
+   "name": "Beijing Beef",
+   "kind": "component",
+   "serving": "5.6 oz",
+   "nutrients": {
+    "cal": 480,
+    "fat_cal": 250,
+    "fat_g": 27,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 600,
+    "carb_g": 46,
+    "fiber_g": 2,
+    "sugar_g": 21,
+    "protein_g": 14
+   },
+   "note": "allergens: milk, soy, wheat"
+  },
+  {
+   "section": "Beef",
+   "name": "Broccoli Beef",
+   "kind": "component",
+   "serving": "6.3 oz",
+   "nutrients": {
+    "cal": 190,
+    "fat_cal": 60,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 600,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 17
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Beef",
+   "name": "Black Pepper Sirloin Steak",
+   "kind": "component",
+   "serving": "5.9 oz",
+   "nutrients": {
+    "cal": 200,
+    "fat_cal": 80,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 560,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 17
+   },
+   "note": "allergens: soy, wheat"
+  },
+  {
+   "section": "Seafood",
+   "name": "Honey Walnut Shrimp",
+   "kind": "component",
+   "serving": "4.4 oz",
+   "nutrients": {
+    "cal": 340,
+    "fat_cal": 180,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 790,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 13
+   },
+   "note": "allergens: eggs, milk, shellfish, soy, tree nuts, wheat"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Egg Roll",
+   "kind": "item",
+   "serving": "2.75 oz / 1 roll",
+   "nutrients": {
+    "cal": 200,
+    "fat_cal": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 340,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "note": "allergens: eggs, milk, sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Potsticker",
+   "kind": "item",
+   "serving": "3.3 oz / 3 pcs",
+   "nutrients": {
+    "cal": 160,
+    "fat_cal": 60,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 250,
+    "carb_g": 20,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Cream Cheese Rangoon",
+   "kind": "item",
+   "serving": "2.4 oz / 3 pcs",
+   "nutrients": {
+    "cal": 190,
+    "fat_cal": 70,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 180,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 5
+   },
+   "note": "allergens: eggs, milk, wheat"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Vegetable Spring Roll",
+   "kind": "item",
+   "serving": "3.5 oz / 2 rolls",
+   "nutrients": {
+    "cal": 240,
+    "fat_cal": 130,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 560,
+    "carb_g": 24,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Soup",
+   "name": "Hot & Sour Soup (Cup)",
+   "kind": "item",
+   "serving": "12.2 oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_cal": 35,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1000,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 9
+   },
+   "note": "allergens: eggs, sesame (sesame oil), soy, wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Soup",
+   "name": "Hot & Sour Soup (Bowl)",
+   "kind": "item",
+   "serving": "17.4 oz",
+   "nutrients": {
+    "cal": 170,
+    "fat_cal": 60,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1260,
+    "carb_g": 20,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 10
+   },
+   "note": "allergens: eggs, sesame (sesame oil), soy, wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Sauces & More",
+   "name": "Teriyaki Sauce",
+   "kind": "component",
+   "serving": "1.8 oz",
+   "nutrients": {
+    "cal": 70,
+    "fat_cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 380,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 0
+   },
+   "note": "allergens: sesame (sesame oil), soy, wheat"
+  },
+  {
+   "section": "Sauces & More",
+   "name": "Sweet & Sour Sauce",
+   "kind": "component",
+   "serving": "1.8 oz",
+   "nutrients": {
+    "cal": 70,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sauces & More",
+   "name": "Chili Sauce",
+   "kind": "component",
+   "serving": "1 packet (7g)",
+   "nutrients": {
+    "cal": 10,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "serving_g": 7
+  },
+  {
+   "section": "Sauces & More",
+   "name": "Soy Sauce",
+   "kind": "component",
+   "serving": "1 packet (6g)",
+   "nutrients": {
+    "cal": 5,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 380,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 6,
+   "note": "allergens: soy, wheat"
+  },
+  {
+   "section": "Sauces & More",
+   "name": "Potsticker Sauce",
+   "kind": "component",
+   "serving": "1 packet (11.4g)",
+   "nutrients": {
+    "cal": 10,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "serving_g": 11.4,
+   "note": "allergens: sesame (sesame oil), soy, wheat; regional entree / limited time only"
+  },
+  {
+   "section": "Sauces & More",
+   "name": "Hot Mustard",
+   "kind": "component",
+   "serving": "1 packet (7g)",
+   "nutrients": {
+    "cal": 10,
+    "fat_cal": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 7,
+   "note": "allergens: sesame (sesame oil)"
+  },
+  {
+   "section": "Sauces & More",
+   "name": "Fortune Cookies",
+   "kind": "component",
+   "serving": "5 g / 1 pc",
+   "nutrients": {
+    "cal": 20,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "serving_g": 5,
+   "note": "allergens: soy, wheat"
+  },
+  {
+   "section": "Sauces & More",
+   "name": "Tree Top Apple Crisps",
+   "kind": "component",
+   "serving": "0.34 oz",
+   "nutrients": {
+    "cal": 40,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "The Original Orange Chicken Cub Meal",
+   "name": "White Steamed Rice",
+   "kind": "component",
+   "serving": "2.5 oz",
+   "nutrients": {
+    "cal": 120,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "The Original Orange Chicken Cub Meal",
+   "name": "Super Greens",
+   "kind": "component",
+   "serving": "2.6 oz",
+   "nutrients": {
+    "cal": 45,
+    "fat_cal": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "The Original Orange Chicken Cub Meal",
+   "name": "The Original Orange Chicken",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 360,
+    "fat_cal": 150,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 650,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 16,
+    "protein_g": 12
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "The Original Orange Chicken Cub Meal",
+   "name": "Tree Top Apple Crisps",
+   "kind": "component",
+   "serving": "0.34 oz",
+   "nutrients": {
+    "cal": 40,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "The Original Orange Chicken Cub Meal",
+   "name": "Honest Kid's Appley Ever After Juice",
+   "kind": "component",
+   "serving": "6.0 oz",
+   "nutrients": {
+    "cal": 35,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "The Original Orange Chicken Cub Meal",
+   "name": "Water",
+   "kind": "component",
+   "serving": "16 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Grilled Teriyaki Chicken Cub Meal",
+   "name": "Chow Mein",
+   "kind": "component",
+   "serving": "2.3 oz",
+   "nutrients": {
+    "cal": 100,
+    "fat_cal": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Grilled Teriyaki Chicken Cub Meal",
+   "name": "Super Greens",
+   "kind": "component",
+   "serving": "2.6 oz",
+   "nutrients": {
+    "cal": 45,
+    "fat_cal": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Grilled Teriyaki Chicken Cub Meal",
+   "name": "Grilled Teriyaki Chicken",
+   "kind": "component",
+   "serving": "3.3 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_cal": 45,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 330,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 20
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Grilled Teriyaki Chicken Cub Meal",
+   "name": "Tree Top Apple Crisps",
+   "kind": "component",
+   "serving": "0.34 oz",
+   "nutrients": {
+    "cal": 40,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Grilled Teriyaki Chicken Cub Meal",
+   "name": "Honest Kid's Appley Ever After Juice",
+   "kind": "component",
+   "serving": "6.0 oz",
+   "nutrients": {
+    "cal": 35,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Grilled Teriyaki Chicken Cub Meal",
+   "name": "Water",
+   "kind": "component",
+   "serving": "16 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Broccoli Beef Cub Meal",
+   "name": "White Steamed Rice",
+   "kind": "component",
+   "serving": "2.5 oz",
+   "nutrients": {
+    "cal": 120,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Broccoli Beef Cub Meal",
+   "name": "Super Greens",
+   "kind": "component",
+   "serving": "2.6 oz",
+   "nutrients": {
+    "cal": 45,
+    "fat_cal": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Broccoli Beef Cub Meal",
+   "name": "Broccoli Beef",
+   "kind": "component",
+   "serving": "4.7 oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_cal": 45,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 450,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 13
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Broccoli Beef Cub Meal",
+   "name": "Tree Top Apple Crisps",
+   "kind": "component",
+   "serving": "0.34 oz",
+   "nutrients": {
+    "cal": 40,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Broccoli Beef Cub Meal",
+   "name": "Honest Kid's Appley Ever After Juice",
+   "kind": "component",
+   "serving": "6.0 oz",
+   "nutrients": {
+    "cal": 35,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Broccoli Beef Cub Meal",
+   "name": "Water",
+   "kind": "component",
+   "serving": "16 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "kids meal portion"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 270,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 74,
+    "fiber_g": 1,
+    "sugar_g": 74,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 370,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 101,
+    "fiber_g": 1,
+    "sugar_g": 101,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 520,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 141,
+    "fiber_g": 1,
+    "sugar_g": 141,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Cherry Coca-Cola",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 42,
+    "fiber_g": 1,
+    "sugar_g": 42,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Cherry Coca-Cola",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 77,
+    "fiber_g": 1,
+    "sugar_g": 77,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Cherry Coca-Cola",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 380,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 105,
+    "fiber_g": 1,
+    "sugar_g": 105,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Cherry Coca-Cola",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 540,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 147,
+    "fiber_g": 1,
+    "sugar_g": 147,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 39,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 260,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 71,
+    "fiber_g": 1,
+    "sugar_g": 71,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 360,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 97,
+    "fiber_g": 1,
+    "sugar_g": 97,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 500,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 136,
+    "fiber_g": 1,
+    "sugar_g": 136,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 410,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 38,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 260,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 72,
+    "fiber_g": 1,
+    "sugar_g": 70,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 360,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 98,
+    "fiber_g": 1,
+    "sugar_g": 98,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 500,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 137,
+    "fiber_g": 1,
+    "sugar_g": 137,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Fruit Punch",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 220,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 52,
+    "fiber_g": 1,
+    "sugar_g": 52,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Fruit Punch",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 380,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 98,
+    "fiber_g": 1,
+    "sugar_g": 96,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Fruit Punch",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 510,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 131,
+    "fiber_g": 1,
+    "sugar_g": 131,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Fruit Punch",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 720,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 183,
+    "fiber_g": 1,
+    "sugar_g": 183,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 270,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 73,
+    "fiber_g": 1,
+    "sugar_g": 73,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 370,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 99,
+    "fiber_g": 1,
+    "sugar_g": 99,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 520,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 139,
+    "fiber_g": 1,
+    "sugar_g": 139,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 43,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 79,
+    "fiber_g": 1,
+    "sugar_g": 78,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 400,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 107,
+    "fiber_g": 1,
+    "sugar_g": 106,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 550,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 150,
+    "fiber_g": 1,
+    "sugar_g": 149,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Strawberry (TX only)",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 39,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Strawberry (TX only)",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 72,
+    "fiber_g": 1,
+    "sugar_g": 72,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Strawberry (TX only)",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 380,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 98,
+    "fiber_g": 1,
+    "sugar_g": 98,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fanta Strawberry (TX only)",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 540,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 137,
+    "fiber_g": 1,
+    "sugar_g": 137,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fuze Lemon Black Tea",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 90,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fuze Lemon Black Tea",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fuze Lemon Black Tea",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 220,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 55,
+    "fiber_g": 1,
+    "sugar_g": 54,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fuze Lemon Black Tea",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 310,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 77,
+    "fiber_g": 1,
+    "sugar_g": 76,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fuze Raspberry Tea",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 90,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fuze Raspberry Tea",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fuze Raspberry Tea",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 220,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 55,
+    "fiber_g": 1,
+    "sugar_g": 54,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Fuze Raspberry Tea",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 310,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 77,
+    "fiber_g": 1,
+    "sugar_g": 76,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Hi-C Flashin Fruit Punch",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 69,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size; sugars (69 g) print higher than carbs (40 g); kept as printed"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Hi-C Flashin Fruit Punch",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 270,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 73,
+    "fiber_g": 1,
+    "sugar_g": 72,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Hi-C Flashin Fruit Punch",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 370,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 100,
+    "fiber_g": 1,
+    "sugar_g": 98,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Hi-C Flashin Fruit Punch",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 570,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 140,
+    "fiber_g": 1,
+    "sugar_g": 137,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Mello Yellow",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 44,
+    "fiber_g": 1,
+    "sugar_g": 44,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Mello Yellow",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 80,
+    "fiber_g": 1,
+    "sugar_g": 80,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Mello Yellow",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 390,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 109,
+    "fiber_g": 1,
+    "sugar_g": 109,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Mello Yellow",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 550,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 152,
+    "fiber_g": 1,
+    "sugar_g": 152,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 130,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 34,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 63,
+    "fiber_g": 1,
+    "sugar_g": 63,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 330,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 86,
+    "fiber_g": 1,
+    "sugar_g": 86,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Minute Maid Lemonade",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 460,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 340,
+    "carb_g": 121,
+    "fiber_g": 1,
+    "sugar_g": 120,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Minute Maid Light Lemonade",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Minute Maid Light Lemonade",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Minute Maid Light Lemonade",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 15,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Minute Maid Light Lemonade",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 20,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 80,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 40,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 55,
+    "fiber_g": 1,
+    "sugar_g": 55,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 390,
+    "carb_g": 77,
+    "fiber_g": 1,
+    "sugar_g": 77,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 36,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 67,
+    "fiber_g": 1,
+    "sugar_g": 67,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 340,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 91,
+    "fiber_g": 1,
+    "sugar_g": 91,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 480,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 128,
+    "fiber_g": 1,
+    "sugar_g": 128,
+    "protein_g": 0
+   },
+   "note": "portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sprite Zero",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sprite Zero",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sprite Zero",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sprite Zero",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Black Tea",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Black Tea",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Black Tea",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Black Tea",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 410,
+    "fat_cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 103,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 510,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 129,
+    "fiber_g": 0,
+    "sugar_g": 126,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Vitaminwater XXX",
+   "kind": "item",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 70,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Vitaminwater XXX",
+   "kind": "item",
+   "serving": "22 oz",
+   "nutrients": {
+    "cal": 130,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 34,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Vitaminwater XXX",
+   "kind": "item",
+   "serving": "30 oz",
+   "nutrients": {
+    "cal": 180,
+    "fat_cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Vitaminwater XXX",
+   "kind": "item",
+   "serving": "42 oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 0
+   },
+   "note": "regional beverage offering; portion is the cup size"
+  },
+  {
+   "section": "Fountain & Panda Crafted Beverages",
+   "name": "Panda Crafted Beverages",
+   "kind": "item",
+   "serving": "24 oz",
+   "nutrients": {
+    "cal": "140-240",
+    "fat_cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "34-62",
+    "fiber_g": 0,
+    "sugar_g": "32-57",
+    "protein_g": 0
+   },
+   "note": "the site prints a range across flavors; kept as printed; portion is the cup size"
+  }
+ ],
+ "counts": {
+  "items": 95,
+  "components": 46
+ }
+}

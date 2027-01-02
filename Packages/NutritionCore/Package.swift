@@ -5,7 +5,7 @@ import PackageDescription
 // unit-testable anywhere and shareable with the separate workout app.
 let package = Package(
     name: "NutritionCore",
-    platforms: [.iOS(.v26), .macOS(.v26)],
+    platforms: [.iOS(.v26), .macOS(.v26), .watchOS(.v26)],
     products: [.library(name: "NutritionCore", targets: ["NutritionCore"])],
     targets: [
         .target(name: "NutritionCore"),

@@ -1,0 +1,17 @@
+{
+ "chain": "Sweetgreen",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.sweetgreen.com/nutrition/nomad", "what": "Sweetgreen's Nutrition + Allergens Guide for its NoMad location (1153 Broadway, New York, NY), reached from sweetgreen.com/menu via 'Nutrition + Allergens Guide' (sweetgreen.com/nutrition, which asks for a location).", "used_for": "every row"}
+ ],
+ "extraction_note": "Every row of the location's 8 nutrition tables was copied as printed (56 rows). Menus vary by location, so these values are for the NoMad (New York) menu; other locations may list different items. Serving grams are as printed; '-' (packaged items and drinks) is left empty. Drinks printed as '(Regular)' and '(Large)' are split into two servings of one name. The page's Ingredients section lists each item's default build with ingredient grams; that build is kept in the note. Sweetgreen does not publish nutrition per ingredient on this page, so there are no component rows. Allergens were left out.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": [],
+  "component_sections": [],
+  "note": "Bowls, salads, plates and wraps can be customized, but only the default builds have nutrition. Each default build is listed in its row's note with ingredient grams; per-ingredient nutrition is not published here."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

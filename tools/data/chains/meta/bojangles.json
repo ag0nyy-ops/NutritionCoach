@@ -1,0 +1,17 @@
+{
+ "chain": "Bojangles",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://storyblok.pleinaircdn.com/f/110020/x/6c7b2a7e6a/m25-099-2025_02-nutritiongudeupdates_bobitessalad_master.pdf", "what": "Bojangles 'Menu Nutrition' sign (2025, file name says Feb 2025 update with Bo Bites salad), linked as 'Download Nutrition Info' on https://bojangles.com/menu/nutrition. 1 page, 3 panels.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every row was copied as printed. The sign's column order is Serving Size, Calories, Calories from Fat, Fat, Saturated Fat, Trans Fat, Cholesterol, Carbohydrates, Sodium, Sugar, Protein, Dietary Fiber (read from the rotated headers and checked against drink rows where sugar equals carbs). Servings are the sign's size words (Individual, Picnic, Small/Regular/Large) or counts; drink ounces come from the item names. The sign says its values are for company-owned stores and that franchised locations should be asked directly. Items marked * are only at participating stores. The Cajun Filet Biscuit and Bo's Chicken Biscuit print identical values, and Garden Salad is listed twice with different values; both kept as printed. Allergen columns were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": ["Individual", "Picnic", "Small", "Medium", "Regular", "Large", "half gallon"],
+  "component_sections": ["Add American Cheese and Add Egg (Biscuits)", "Dipping Sauces", "Salad Dressing"],
+  "note": "Chicken is sold by the piece (breast, leg, thigh, wing) and tenders, Supremes and Bo Bites by count, so a box or meal can be built from pieces plus Fixin's, a biscuit and a drink. Salads exclude dressing and croutons; add them from Salad Dressing."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

@@ -1,0 +1,29 @@
+{
+ "chain": "Hooters",
+ "country": "US",
+ "retrieved": "2026-12-30",
+ "sources": [
+  {
+   "url": "https://www.hooters.com/perch/resources/hoa-master-ani-update-09112023.pdf",
+   "what": "Hooters' nutritional information PDF, dated 9/11/2023 (the only guide linked from hooters.com/nutritional-information; 26 pages). Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer, column by column, and checksummed. It is the newest guide Hooters links (Sept 2023), so some items may have changed since. Dish headings with size or style rows (6 Piece, Fried or Grilled, Single or Double, 14 fl oz or Big Daddy) are joined into one name per row. Draft beers come in 14 fl oz, 16 fl oz, Big Daddy and pitcher sizes as printed. Catering pages are kept with '(catering)'. '--' is left blank. Serving weights are not published.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "Build Your Own Burger or Chicken Sandwich (meat, bun, cheese, veggies, sauce, extras)",
+   "wing sauces (2 fl oz) and dry rubs (per 10 wings)",
+   "Choice of Side and side salad dressings (1.5 fl oz)",
+   "entrée salad dressings (3 fl oz)",
+   "extras and add-ons"
+  ],
+  "note": "Wings, tenders, shrimp and many sandwiches are listed without sauce, rub, dressing or side; log those as their own rows. A build-your-own burger is the sum of its parts."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

@@ -1,0 +1,4429 @@
+{
+ "chain": "KFC",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.kfc.com/full-nutrition-guide",
+   "what": "KFC Interactive Nutrition Menu (US), 'Last Updated 11/30/2026'. KFC serves the table on that page through an embedded frame from its nutrition vendor, https://www.nutritionix.com/kfc/menu/premium; the rows were read from that embedded official table, not from any third-party database.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All 231 rows of the guide (20 sections) were copied as printed, including '<1' and '<5' values. The guide prints no grams per serving, so serving_g is empty; serving holds the size printed in the item name (fl oz, Family, Large, (1), 1 Slice). Salads exclude dressing and croutons, which are listed separately. Regional and limited-time items are kept with their section names.",
+ "ordering_model": {
+  "type": "pieces_plus_sides",
+  "component_sections": [
+   "ORIGINAL RECIPE CHICKEN",
+   "EXTRA CRISPY CHICKEN",
+   "KENTUCKY GRILLED CHICKEN",
+   "SPICY CRISPY CHICKEN",
+   "ORIGINAL RECIPE® TENDERS",
+   "KENTUCKY FRIED NUGGETS",
+   "HOMESTYLE SIDES (INDIVIDUAL)",
+   "HOMESTYLE SIDES (FAMILY)",
+   "DRESSING AND CROUTONS",
+   "DIPPING SAUCES & CONDIMENTS"
+  ],
+  "note": "KFC meals and buckets are built from chicken pieces (breast, drumstick, thigh, whole wing in Original Recipe, Extra Crispy, Kentucky Grilled or Spicy Crispy), tenders or nuggets counted each, individual or family sides, a biscuit, sauces and a drink. Most combos are not listed, so log them as the sum of their parts. A few limited-time meals and buckets have their own rows."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Cinnamon Savory Satchel",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 400,
+    "carb_g": 7,
+    "fiber_g": "<1",
+    "sugar_g": 6,
+    "added_sugar_g": 6,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Cinna Popper",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 100,
+    "carb_g": 16,
+    "fiber_g": "<1",
+    "sugar_g": 5,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Country Fried Steak Meal",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 870,
+    "fat_g": 51,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 40,
+    "sodium_mg": 2120,
+    "carb_g": 83,
+    "fiber_g": 8,
+    "sugar_g": 11,
+    "added_sugar_g": 0,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dirty Dr Pepper® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 310,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dirty Dr Pepper® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 107,
+    "fiber_g": 0,
+    "sugar_g": 105,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dirty Lemonade (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dirty Lemonade (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dirty Pepsi® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 78,
+    "fiber_g": 0,
+    "sugar_g": 78,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dirty Pepsi® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 450,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 113,
+    "fiber_g": 0,
+    "sugar_g": 112,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dirty Tart Cherry Lemonade (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 90,
+    "fiber_g": 0,
+    "sugar_g": 89,
+    "added_sugar_g": 22,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dirty Tart Cherry Lemonade (32 fl oz)",
+   "kind": "item",
+   "serving": "32 fl oz",
+   "nutrients": {
+    "cal": 580,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 137,
+    "fiber_g": 0,
+    "sugar_g": 135,
+    "added_sugar_g": 29,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dune Drink (1/2 Gallon)",
+   "kind": "item",
+   "serving": "1/2 Gallon",
+   "nutrients": {
+    "cal": 610,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 163,
+    "fiber_g": 0,
+    "sugar_g": 160,
+    "added_sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dune Drink, Large",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "added_sugar_g": 11,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Dune Drink, Small",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 27,
+    "added_sugar_g": 8,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Honey BBQ Hot & Spicy Wings (1)",
+   "kind": "component",
+   "serving": "1",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 310,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Hot & Spicy Wing Go Bucket with Fries",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 29,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1630,
+    "carb_g": 54,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Hot & Spicy Wing Go Bucket with Wedges",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 31,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1380,
+    "carb_g": 56,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Hot & Spicy Wings (1)",
+   "kind": "component",
+   "serving": "1",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 180,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Hot Ranch 6 Piece Combo",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1380,
+    "fat_g": 106,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 125,
+    "sodium_mg": 3330,
+    "carb_g": 70,
+    "fiber_g": 6,
+    "sugar_g": 7,
+    "added_sugar_g": 5,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Hot Ranch Loaded Wedges",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 870,
+    "fat_g": 54,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2920,
+    "carb_g": 88,
+    "fiber_g": 9,
+    "sugar_g": 3,
+    "added_sugar_g": 2,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Mashed Potatoes With Gravy (Medium)",
+   "kind": "component",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 680,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Mike's Hot Honey Hot & Spicy Wings (1)",
+   "kind": "component",
+   "serving": "1",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 180,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Nugget Go Bucket with Fries",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 510,
+    "fat_g": 23,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1820,
+    "carb_g": 51,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Nugget Go Bucket with Wedges",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 24,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1570,
+    "carb_g": 53,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Popcorn Chicken",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 41,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1970,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Popcorn Chicken Big Box",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1470,
+    "fat_g": 77,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 3980,
+    "carb_g": 147,
+    "fiber_g": 6,
+    "sugar_g": 15,
+    "added_sugar_g": 14,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Popcorn Chicken Bucket",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1670,
+    "fat_g": 110,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 5260,
+    "carb_g": 106,
+    "fiber_g": 4,
+    "sugar_g": "<1",
+    "added_sugar_g": 0,
+    "protein_g": 63
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Popcorn Chicken Combo",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 940,
+    "fat_g": 56,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 3070,
+    "carb_g": 81,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Potato Wedges",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 15,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 830,
+    "carb_g": 40,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Potato Wedges (Large)",
+   "kind": "component",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 760,
+    "fat_g": 36,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1980,
+    "carb_g": 97,
+    "fiber_g": 10,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Tart Cherry Lemonade (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 81,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "added_sugar_g": 13,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Tart Cherry Lemonade (32 fl oz)",
+   "kind": "item",
+   "serving": "32 fl oz",
+   "nutrients": {
+    "cal": 500,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 128,
+    "fiber_g": 0,
+    "sugar_g": 126,
+    "added_sugar_g": 20,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Tart Cherry Lemonade, 1/2 Gallon",
+   "kind": "item",
+   "serving": "1/2 Gallon",
+   "nutrients": {
+    "cal": 1090,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 840,
+    "carb_g": 276,
+    "fiber_g": 0,
+    "sugar_g": 273,
+    "added_sugar_g": 59,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Tart Cherry Lemonade, Gallon",
+   "kind": "item",
+   "serving": "Gallon",
+   "nutrients": {
+    "cal": 2170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1670,
+    "carb_g": 552,
+    "fiber_g": 0,
+    "sugar_g": 546,
+    "added_sugar_g": 117,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Tender Go Bucket with Fries",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 23,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1660,
+    "carb_g": 67,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Tender Go Bucket with Wedges",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 560,
+    "fat_g": 24,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1410,
+    "carb_g": 69,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "The 12th Spice Meal, 3 Piece",
+   "kind": "item",
+   "serving": "3 Piece",
+   "nutrients": {
+    "cal": 1210,
+    "fat_g": 44,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2960,
+    "carb_g": 167,
+    "fiber_g": 5,
+    "sugar_g": 44,
+    "added_sugar_g": 13,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "The 12th Spice Meal, 4 Piece",
+   "kind": "item",
+   "serving": "4 Piece",
+   "nutrients": {
+    "cal": 1380,
+    "fat_g": 50,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 3360,
+    "carb_g": 187,
+    "fiber_g": 5,
+    "sugar_g": 44,
+    "added_sugar_g": 13,
+    "protein_g": 55
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Wings & Sandwich Big Box",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1760,
+    "fat_g": 123,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 150,
+    "sodium_mg": 4040,
+    "carb_g": 109,
+    "fiber_g": 6,
+    "sugar_g": 13,
+    "added_sugar_g": 5,
+    "protein_g": 56
+   }
+  },
+  {
+   "section": "LIMITED TIME OFFERS",
+   "name": "Wings & Tenders Big Box",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1620,
+    "fat_g": 106,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 150,
+    "sodium_mg": 3980,
+    "carb_g": 120,
+    "fiber_g": 5,
+    "sugar_g": 7,
+    "added_sugar_g": 5,
+    "protein_g": 55
+   }
+  },
+  {
+   "section": "ORIGINAL RECIPE CHICKEN",
+   "name": "Original Recipe® Chicken Breast",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 21,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 1190,
+    "carb_g": 11,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 39
+   }
+  },
+  {
+   "section": "ORIGINAL RECIPE CHICKEN",
+   "name": "Original Recipe® Chicken Drumstick",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 430,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "ORIGINAL RECIPE CHICKEN",
+   "name": "Original Recipe® Chicken Thigh",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 19,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 910,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "ORIGINAL RECIPE CHICKEN",
+   "name": "Original Recipe® Chicken Whole Wing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 380,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "EXTRA CRISPY CHICKEN",
+   "name": "Extra Crispy™ Chicken Breast",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 35,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1150,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "EXTRA CRISPY CHICKEN",
+   "name": "Extra Crispy™ Chicken Drumstick",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 390,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "EXTRA CRISPY CHICKEN",
+   "name": "Extra Crispy™ Chicken Thigh",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 23,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 700,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "EXTRA CRISPY CHICKEN",
+   "name": "Extra Crispy™ Chicken Whole Wing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 340,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "KENTUCKY GRILLED CHICKEN",
+   "name": "Kentucky Grilled Chicken® Breast",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 710,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "KENTUCKY GRILLED CHICKEN",
+   "name": "Kentucky Grilled Chicken® Drumstick",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 220,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "KENTUCKY GRILLED CHICKEN",
+   "name": "Kentucky Grilled Chicken® Thigh",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 420,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "KENTUCKY GRILLED CHICKEN",
+   "name": "Kentucky Grilled Chicken® Whole Wing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 180,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "SPICY CRISPY CHICKEN",
+   "name": "Spicy Crispy Chicken Breast",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 20,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1100,
+    "carb_g": 11,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "SPICY CRISPY CHICKEN",
+   "name": "Spicy Crispy Chicken Drumstick",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 420,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "SPICY CRISPY CHICKEN",
+   "name": "Spicy Crispy Chicken Thigh",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 20,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 720,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "SPICY CRISPY CHICKEN",
+   "name": "Spicy Crispy Chicken Whole Wing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 350,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "ORIGINAL RECIPE® TENDERS",
+   "name": "NEW! Original Recipe® Tender (each)",
+   "kind": "component",
+   "serving": "each",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 400,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "KENTUCKY FRIED NUGGETS",
+   "name": "Kentucky Fried Nuggets (1)",
+   "kind": "component",
+   "serving": "1",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 140,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "BBQ Baked Beans",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 650,
+    "carb_g": 34,
+    "fiber_g": 7,
+    "sugar_g": 15,
+    "added_sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Biscuit",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 8,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Cheese Curds",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 23,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 640,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "added_sugar_g": 0,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Cheese Curd Snack Box",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 340,
+    "fat_g": 20,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1010,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Coleslaw",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 180,
+    "carb_g": 14,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Corn on the Cob",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 17,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Green Beans",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 25,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 5,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "KFC® Cornbread Muffin",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 240,
+    "carb_g": 28,
+    "fiber_g": "<1",
+    "sugar_g": 11,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Macaroni & Cheese",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 590,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Mashed Potatoes",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 3.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Mashed Potatoes With Gravy",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 20,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Secret Recipe Fries",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 15,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1100,
+    "carb_g": 41,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (INDIVIDUAL)",
+   "name": "Sweet Kernel Corn",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 16,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "BBQ Baked Beans (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 830,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2810,
+    "carb_g": 148,
+    "fiber_g": 31,
+    "sugar_g": 63,
+    "added_sugar_g": 0,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "Coleslaw (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 640,
+    "fat_g": 46,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 670,
+    "carb_g": 54,
+    "fiber_g": 14,
+    "sugar_g": 37,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "Corn on the Cob (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 67,
+    "fiber_g": 8,
+    "sugar_g": 11,
+    "added_sugar_g": 0,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "Green Beans (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 930,
+    "carb_g": 15,
+    "fiber_g": 9,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "Macaroni & Cheese (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 23,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 2220,
+    "carb_g": 66,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "added_sugar_g": 0,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "Mashed Potatoes (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 15,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1410,
+    "carb_g": 72,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "Mashed Potatoes With Gravy (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 21,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2590,
+    "carb_g": 88,
+    "fiber_g": 6,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "Secret Recipe Fries (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 840,
+    "fat_g": 40,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2890,
+    "carb_g": 108,
+    "fiber_g": 9,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "HOMESTYLE SIDES (FAMILY)",
+   "name": "Sweet Kernel Corn (Family)",
+   "kind": "component",
+   "serving": "Family",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 67,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "added_sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "SANDWICHES",
+   "name": "Classic Chicken Sandwich",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 650,
+    "fat_g": 35,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1260,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "added_sugar_g": 0,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "SANDWICHES",
+   "name": "KFC Snacker",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 16,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 730,
+    "carb_g": 39,
+    "fiber_g": "<1",
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "SANDWICHES",
+   "name": "Spicy Chicken Sandwich",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 620,
+    "fat_g": 33,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 2140,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "added_sugar_g": 0,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "SANDWICHES",
+   "name": "Twister®",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 680,
+    "fat_g": 31,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1360,
+    "carb_g": 74,
+    "fiber_g": "<1",
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "POT PIE AND BOWLS",
+   "name": "Chicken Pot Pie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 720,
+    "fat_g": 41,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1750,
+    "carb_g": 60,
+    "fiber_g": 7,
+    "sugar_g": 5,
+    "added_sugar_g": 0,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "POT PIE AND BOWLS",
+   "name": "KFC® Famous Bowl",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 22,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 2160,
+    "carb_g": 67,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "added_sugar_g": 0,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "SALADS (Does not include dressing or croutons)",
+   "name": "Caesar Side Salad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 90,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "SALADS (Does not include dressing or croutons)",
+   "name": "House Side Salad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "DRESSING AND CROUTONS",
+   "name": "Heinz Buttermilk Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 17,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 220,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DRESSING AND CROUTONS",
+   "name": "Hidden Valley The Original Ranch Fat Free Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 410,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "DRESSING AND CROUTONS",
+   "name": "KFC® Creamy Parmesan Caesar Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 26,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 540,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "DRESSING AND CROUTONS",
+   "name": "Marzetti Light Italian Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DRESSING AND CROUTONS",
+   "name": "Parmesan Garlic Croutons",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 135,
+    "carb_g": 8,
+    "fiber_g": "<1",
+    "sugar_g": "<1",
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "DESSERTS",
+   "name": "Apple Turnover",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 10,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 32,
+    "fiber_g": "<1",
+    "sugar_g": 12,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "DESSERTS",
+   "name": "Café Valley Chocolate Chip Cake (1 Slice)",
+   "kind": "item",
+   "serving": "1 Slice",
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 15,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 260,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 27,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "DESSERTS",
+   "name": "Café Valley Lemon Cake (1 Slice)",
+   "kind": "item",
+   "serving": "1 Slice",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 170,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "DESSERTS",
+   "name": "Café Valley Mini Chocolate Chip Cake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 12,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 190,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 35,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "DESSERTS",
+   "name": "Café Valley Mini Lemon Cake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 13,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 230,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "added_sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "DESSERTS",
+   "name": "Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 9,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 105,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "added_sugar_g": 14,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "BBQ - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Buffalo Ranch - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 290,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Colonel's Buttery Spread",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 4,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Comeback Sauce - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 340,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Grape Jelly Packet",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Honey Mustard - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 120,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Honey Sauce Packet",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Ketchup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "KFC Sauce - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 170,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Lemon Juice Packet",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Ranch - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 240,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Spicy Zinger Mayo",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 590,
+    "fat_g": 64,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 420,
+    "carb_g": 4,
+    "fiber_g": "<1",
+    "sugar_g": 2,
+    "added_sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Sticky Chicky Sweet n' Sour Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 10,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Strawberry Jam Packet",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Supergirl Honey Mustard - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 120,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "added_sugar_g": 4,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Supergirl Ranch - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 200,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": "<1",
+    "protein_g": "<1"
+   }
+  },
+  {
+   "section": "DIPPING SAUCES & CONDIMENTS",
+   "name": "Supergirl Sweet Chili - Dipping Sauce Cup",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 220,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "KIDS MEAL",
+   "name": "Kentucky Fried Chicken Nuggets Kids Meal",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 690,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "KIDS MEAL",
+   "name": "Original Recipe® Tenders Kids Meal",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 810,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "KIDS DRINKS",
+   "name": "Capri Sun® 100% Juice Fruit Punch",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "KIDS DRINKS",
+   "name": "Chocolate Milk 1%",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 170,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "added_sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "KIDS DRINKS",
+   "name": "Milk 1%",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 105,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "added_sugar_g": 0,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "KIDS MEAL APPLESAUCE",
+   "name": "Musselman's™ Applesauce",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 45,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "7UP® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "7UP® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "7UP® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "7UP® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 87,
+    "fiber_g": 0,
+    "sugar_g": 87,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Classic Lemonade (1/2 Gallon)",
+   "kind": "item",
+   "serving": "1/2 Gallon",
+   "nutrients": {
+    "cal": 880,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 780,
+    "carb_g": 234,
+    "fiber_g": 0,
+    "sugar_g": 228,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Classic Lemonade (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Code Red Mountain Dew® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Code Red Mountain Dew® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 62,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Code Red Mountain Dew® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 77,
+    "fiber_g": 0,
+    "sugar_g": 77,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Code Red Mountain Dew® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 116,
+    "fiber_g": 0,
+    "sugar_g": 115,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Dr Pepper® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Dr Pepper® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Dr Pepper® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Dr Pepper® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Mountain Dew® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Mountain Dew® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Mountain Dew® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Mountain Dew® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Pepsi® Wild Cherry Pepsi® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Pepsi® Wild Cherry Pepsi® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Pepsi® Wild Cherry Pepsi® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Diet Pepsi® Wild Cherry Pepsi® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Dr Pepper® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Dr Pepper® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 51,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Dr Pepper® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Dr Pepper® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 98,
+    "fiber_g": 0,
+    "sugar_g": 96,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Lemon Tea (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 22,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Lemon Tea (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Lemon Tea (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Lemon Tea (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® No Calorie Peach Iced Green Tea (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® No Calorie Peach Iced Green Tea (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® No Calorie Peach Iced Green Tea (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® No Calorie Peach Iced Green Tea (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Raspberry Tea (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Raspberry Tea (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 26,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Raspberry Tea (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Raspberry Tea (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 49,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Sweet Iced Tea (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Sweet Iced Tea (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Sweet Iced Tea (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 36,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Sweet Iced Tea (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Unsweetened No Lemon Iced Tea (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Unsweetened No Lemon Iced Tea (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Unsweetened No Lemon Iced Tea (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Lipton® Brisk® Unsweetened No Lemon Iced Tea (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Manzanita Sol® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Manzanita Sol® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 57,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Manzanita Sol® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 71,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Manzanita Sol® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 400,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 106,
+    "fiber_g": 0,
+    "sugar_g": 106,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Miranda® Strawberry (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Miranda® Strawberry (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Miranda® Strawberry (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Miranda® Strawberry (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 109,
+    "fiber_g": 0,
+    "sugar_g": 109,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "MNT DEW Sweet Lightning (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Mountain Dew® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Mountain Dew® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 59,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Mountain Dew® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 270,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Mountain Dew® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 410,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 110,
+    "fiber_g": 0,
+    "sugar_g": 109,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Mug Root Beer® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Mug Root Beer® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Mug Root Beer® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Mug Root Beer® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 98,
+    "fiber_g": 0,
+    "sugar_g": 98,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Pepsi Zero Sugar® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Pepsi Zero Sugar® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Pepsi Zero Sugar® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Pepsi Zero Sugar® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Pepsi® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Pepsi® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Pepsi® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 69,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Pepsi® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 380,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 104,
+    "fiber_g": 0,
+    "sugar_g": 103,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Sobe Lifewater Yumberry Pomegranate (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Sobe Lifewater Yumberry Pomegranate (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Sobe Lifewater Yumberry Pomegranate (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Sobe Lifewater Yumberry Pomegranate (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Southern Iced Tea (1/2 Gallon)",
+   "kind": "item",
+   "serving": "1/2 Gallon",
+   "nutrients": {
+    "cal": 1130,
+    "fat_g": 1,
+    "sat_fat_g": 1,
+    "trans_fat_g": 1,
+    "chol_mg": 10,
+    "sodium_mg": 140,
+    "carb_g": 274,
+    "fiber_g": 5,
+    "sugar_g": 276,
+    "added_sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Southern Iced Tea (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 51,
+    "fiber_g": "<1",
+    "sugar_g": 52,
+    "added_sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Southern Iced Tea (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 35,
+    "carb_g": 69,
+    "fiber_g": 1,
+    "sugar_g": 69,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Southern Iced Tea (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 350,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 45,
+    "carb_g": 86,
+    "fiber_g": 1,
+    "sugar_g": 86,
+    "added_sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Southern Iced Tea (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 530,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 65,
+    "carb_g": 128,
+    "fiber_g": 2,
+    "sugar_g": 129,
+    "added_sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Southern Iced Tea (Gallon)",
+   "kind": "item",
+   "serving": "Gallon",
+   "nutrients": {
+    "cal": 2250,
+    "fat_g": 2,
+    "sat_fat_g": 2,
+    "trans_fat_g": 2,
+    "chol_mg": 15,
+    "sodium_mg": 280,
+    "carb_g": 548,
+    "fiber_g": 9,
+    "sugar_g": 552,
+    "added_sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Starry® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 39,
+    "added_sugar_g": 39,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Starry® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "added_sugar_g": 52,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Starry® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "added_sugar_g": 65,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Starry® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 370,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 97,
+    "fiber_g": 0,
+    "sugar_g": 97,
+    "added_sugar_g": 97,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Fruit Punch (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Fruit Punch (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Fruit Punch (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Fruit Punch (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 420,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 113,
+    "fiber_g": 0,
+    "sugar_g": 112,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Light Lemonade (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Light Lemonade (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Light Lemonade (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Light Lemonade (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Pink Lemonade (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Pink Lemonade (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Pink Lemonade (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Pink Lemonade (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 390,
+    "carb_g": 100,
+    "fiber_g": 0,
+    "sugar_g": 100,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Twister® Orange (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 46,
+    "fiber_g": 0,
+    "sugar_g": 46,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Twister® Orange (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 61,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Twister® Orange (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 76,
+    "fiber_g": 0,
+    "sugar_g": 76,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Tropicana® Twister® Orange (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 430,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 115,
+    "fiber_g": 0,
+    "sugar_g": 114,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Wild Cherry Pepsi® (12 fl oz)",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Wild Cherry Pepsi® (16 fl oz)",
+   "kind": "item",
+   "serving": "16 fl oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 56,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Wild Cherry Pepsi® (20 fl oz)",
+   "kind": "item",
+   "serving": "20 fl oz",
+   "nutrients": {
+    "cal": 260,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "BEVERAGES",
+   "name": "Wild Cherry Pepsi® (30 fl oz)",
+   "kind": "item",
+   "serving": "30 fl oz",
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 105,
+    "fiber_g": 0,
+    "sugar_g": 105,
+    "added_sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "REGIONAL MENU ITEMS",
+   "name": "Country Fried Steak without Peppered White Gravy",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 24,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 35,
+    "sodium_mg": 750,
+    "carb_g": 22,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "REGIONAL MENU ITEMS",
+   "name": "Country Fried Steak with Peppered White Gravy",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 390,
+    "fat_g": 26,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 35,
+    "sodium_mg": 910,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "REGIONAL MENU ITEMS",
+   "name": "KFC® Gizzards",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 300,
+    "fat_g": 16,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 210,
+    "sodium_mg": 770,
+    "carb_g": 18,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "REGIONAL MENU ITEMS",
+   "name": "KFC® Livers",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 13,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 285,
+    "sodium_mg": 750,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "added_sugar_g": 0,
+    "protein_g": 17
+   }
+  }
+ ],
+ "counts": {
+  "items": 163,
+  "components": 68
+ }
+}

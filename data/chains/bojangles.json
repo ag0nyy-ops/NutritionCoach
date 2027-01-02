@@ -1,0 +1,2929 @@
+{
+ "chain": "Bojangles",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://storyblok.pleinaircdn.com/f/110020/x/6c7b2a7e6a/m25-099-2025_02-nutritiongudeupdates_bobitessalad_master.pdf",
+   "what": "Bojangles 'Menu Nutrition' sign (2025, file name says Feb 2025 update with Bo Bites salad), linked as 'Download Nutrition Info' on https://bojangles.com/menu/nutrition. 1 page, 3 panels.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was copied as printed. The sign's column order is Serving Size, Calories, Calories from Fat, Fat, Saturated Fat, Trans Fat, Cholesterol, Carbohydrates, Sodium, Sugar, Protein, Dietary Fiber (read from the rotated headers and checked against drink rows where sugar equals carbs). Servings are the sign's size words (Individual, Picnic, Small/Regular/Large) or counts; drink ounces come from the item names. The sign says its values are for company-owned stores and that franchised locations should be asked directly. Items marked * are only at participating stores. The Cajun Filet Biscuit and Bo's Chicken Biscuit print identical values, and Garden Salad is listed twice with different values; both kept as printed. Allergen columns were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": [
+   "Individual",
+   "Picnic",
+   "Small",
+   "Medium",
+   "Regular",
+   "Large",
+   "half gallon"
+  ],
+  "component_sections": [
+   "Add American Cheese and Add Egg (Biscuits)",
+   "Dipping Sauces",
+   "Salad Dressing"
+  ],
+  "note": "Chicken is sold by the piece (breast, leg, thigh, wing) and tenders, Supremes and Bo Bites by count, so a box or meal can be built from pieces plus Fixin's, a biscuit and a drink. Salads exclude dressing and croutons; add them from Salad Dressing."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Biscuits",
+   "name": "Bacon, Egg & Cheese Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 215,
+    "sodium_mg": 1750,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Cajun Filet Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1720,
+    "carb_g": 57,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 23
+   },
+   "note": "the sign prints the same values for the Cajun Filet Biscuit and Bo's Chicken Biscuit"
+  },
+  {
+   "section": "Biscuits",
+   "name": "Bo's Chicken Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1720,
+    "carb_g": 57,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 23
+   },
+   "note": "the sign prints the same values for the Cajun Filet Biscuit and Bo's Chicken Biscuit"
+  },
+  {
+   "section": "Biscuits",
+   "name": "Cheddar Bo Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 970,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 15
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Biscuits",
+   "name": "Country Ham & Egg Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 205,
+    "sodium_mg": 1730,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Country Ham Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1570,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Egg & Cheese Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 185,
+    "sodium_mg": 1150,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Gravy Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 180,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1480,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 11
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Biscuits",
+   "name": "Old Fashioned Gravy Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1200,
+    "carb_g": 47,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 7
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Biscuits",
+   "name": "Plain Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 780,
+    "carb_g": 37,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Sausage & Egg Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 1320,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Sausage Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1160,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Southern Filet Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1390,
+    "carb_g": 54,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 23
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Biscuits",
+   "name": "Steak Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 360,
+    "fat_g": 40,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "chol_mg": 55,
+    "sodium_mg": 1400,
+    "carb_g": 48,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Add American Cheese",
+   "kind": "component",
+   "serving": "1",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 190,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Biscuits",
+   "name": "Add Egg",
+   "kind": "component",
+   "serving": "1",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Bo's Chicken Sandwich",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 95,
+    "sodium_mg": 1730,
+    "carb_g": 95,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Grilled Chicken Club Sandwich",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0.5,
+    "chol_mg": 125,
+    "sodium_mg": 2130,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 8,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Grilled Chicken Sandwich",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 1350,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 14
+   },
+   "note": "dressing and croutons not included"
+  },
+  {
+   "section": "Salads",
+   "name": "Grilled Chicken Salad",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 160,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 76,
+    "sodium_mg": 1180,
+    "carb_g": 9,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 40
+   },
+   "note": "dressing and croutons not included"
+  },
+  {
+   "section": "Salads",
+   "name": "Chicken Supremes™ Salad",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 210,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 530,
+    "carb_g": 23,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 29
+   },
+   "note": "dressing and croutons not included"
+  },
+  {
+   "section": "Salads",
+   "name": "Bo Bites™ Salad",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 230,
+    "fat_g": 24,
+    "sat_fat_g": 14,
+    "trans_fat_g": 3,
+    "chol_mg": 70,
+    "sodium_mg": 700,
+    "carb_g": 21,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 33
+   },
+   "note": "dressing and croutons not included"
+  },
+  {
+   "section": "Salads",
+   "name": "Bo's House Salad",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": 490,
+    "fat_g": 54,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 1790,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 49
+   },
+   "note": "dressing and croutons not included"
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad (second listing)",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 430,
+    "carb_g": 11,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 13
+   },
+   "note": "dressing and croutons not included; the sign lists Garden Salad twice with different values and does not say how they differ"
+  },
+  {
+   "section": "Sweets",
+   "name": "Bo-Berry Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 160,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 720,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 18,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "Cinnamon Biscuit",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 910,
+    "carb_g": 57,
+    "fiber_g": 1,
+    "sugar_g": 21,
+    "protein_g": 6
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Sweets",
+   "name": "Cinnamon Twist",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 3
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Sweets",
+   "name": "Sweet Potato Pie",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 100,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 18,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids' Meal",
+   "name": "2 Piece Supremes",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1740,
+    "carb_g": 59,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 23
+   },
+   "note": "kids meal with water, green beans and a biscuit, as the sign heads the section"
+  },
+  {
+   "section": "Kids' Meal",
+   "name": "Bo's Chicken Tenders",
+   "kind": "item",
+   "serving": "2 pieces",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 11,
+    "trans_fat_g": 4,
+    "chol_mg": 82,
+    "sodium_mg": 2390,
+    "carb_g": 76,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 36
+   },
+   "note": "kids meal with water, green beans and a biscuit, as the sign heads the section"
+  },
+  {
+   "section": "Kids' Meal",
+   "name": "Chicken Leg",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1650,
+    "carb_g": 50,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 16
+   },
+   "note": "kids meal with water, green beans and a biscuit, as the sign heads the section"
+  },
+  {
+   "section": "Kids' Meal",
+   "name": "Mac 'N Cheese",
+   "kind": "item",
+   "serving": "1",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 2120,
+    "carb_g": 63,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 15
+   },
+   "note": "kids meal with water, green beans and a biscuit, as the sign heads the section"
+  },
+  {
+   "section": "Kids' Meal",
+   "name": "Bo Bites™",
+   "kind": "item",
+   "serving": "4 pieces",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 260,
+    "fat_g": 27,
+    "sat_fat_g": 12,
+    "trans_fat_g": 2,
+    "chol_mg": 56,
+    "sodium_mg": 1790,
+    "carb_g": 54,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "protein_g": 23
+   },
+   "note": "kids meal with water, green beans and a biscuit, as the sign heads the section"
+  },
+  {
+   "section": "Chicken",
+   "name": "Breast",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 580,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Leg",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 370,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Thigh",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 600,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Wing",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0.5,
+    "chol_mg": 30,
+    "sodium_mg": 300,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Supremes",
+   "kind": "item",
+   "serving": "4 pieces",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 920,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Bo's Chicken Tenders",
+   "kind": "item",
+   "serving": "3 pieces",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0.5,
+    "chol_mg": 105,
+    "sodium_mg": 1220,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Bo's Chicken Tenders",
+   "kind": "item",
+   "serving": "4 pieces",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 1,
+    "chol_mg": 145,
+    "sodium_mg": 1630,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 48
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Bo's Chicken Tenders",
+   "kind": "item",
+   "serving": "5 pieces",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 180,
+    "sodium_mg": 2040,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 60
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Bo Bites™ (a la carte)",
+   "kind": "item",
+   "serving": "4 pieces",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 120,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 2,
+    "chol_mg": 56,
+    "sodium_mg": 510,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Bo Bites™ (a la carte)",
+   "kind": "item",
+   "serving": "6 pieces",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 170,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": 3,
+    "chol_mg": 84,
+    "sodium_mg": 760,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Bo Bites™ (a la carte)",
+   "kind": "item",
+   "serving": "9 pieces",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 260,
+    "fat_g": 27,
+    "sat_fat_g": 13.5,
+    "trans_fat_g": 4.5,
+    "chol_mg": 126,
+    "sodium_mg": 1140,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Bo Bites™ (a la carte)",
+   "kind": "item",
+   "serving": "12 pieces",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 340,
+    "fat_g": 36,
+    "sat_fat_g": 18,
+    "trans_fat_g": 6,
+    "chol_mg": 168,
+    "sodium_mg": 1520,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 48
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Bo Bites™ (a la carte)",
+   "kind": "item",
+   "serving": "20 pieces",
+   "nutrients": {
+    "cal": 1060,
+    "cal_from_fat": 560,
+    "fat_g": 60,
+    "sat_fat_g": 30,
+    "trans_fat_g": 10,
+    "chol_mg": 280,
+    "sodium_mg": 2520,
+    "carb_g": 60,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 80
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Bo-Tato Rounds",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.5,
+    "chol_mg": 10,
+    "sodium_mg": 590,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Bo-Tato Rounds",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 15,
+    "sodium_mg": 880,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Bo-Tato Rounds",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 360,
+    "fat_g": 40,
+    "sat_fat_g": 12,
+    "trans_fat_g": 2,
+    "chol_mg": 25,
+    "sodium_mg": 1470,
+    "carb_g": 67,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Bojangles Cajun Pintos",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 850,
+    "carb_g": 24,
+    "fiber_g": 7,
+    "sugar_g": 5,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Bojangles Cajun Pintos",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2810,
+    "carb_g": 81,
+    "fiber_g": 23,
+    "sugar_g": 16,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Bojangles' Dirty Rice",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 680,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Bojangles' Dirty Rice",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 2130,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Cole Slaw",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 240,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": 17,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Cole Slaw",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 320,
+    "fat_g": 35,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 810,
+    "carb_g": 65,
+    "fiber_g": 6,
+    "sugar_g": 55,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Green Beans",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Fixin's",
+   "name": "Green Beans",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1580,
+    "carb_g": 15,
+    "fiber_g": 5,
+    "sugar_g": 7,
+    "protein_g": 4
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Fixin's",
+   "name": "Macaroni 'N Cheese",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 830,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Macaroni 'N Cheese",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": 480,
+    "fat_g": 54,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 2550,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Baked Macaroni 'N Cheese",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 830,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Baked Macaroni 'N Cheese",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": 430,
+    "fat_g": 48,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 2550,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Mashed Potatoes 'N Gravy",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 30,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 630,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Fixin's",
+   "name": "Mashed Potatoes 'N Gravy",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 90,
+    "fat_g": 9,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 2190,
+    "carb_g": 69,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "protein_g": 13
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Fixin's",
+   "name": "Mashed Potatoes 'N Old Fashioned Gravy",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 35,
+    "fat_g": 4,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 510,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Fixin's",
+   "name": "Mashed Potatoes 'N Old Fashioned Gravy",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 1850,
+    "carb_g": 66,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Fixin's",
+   "name": "Mashed Potatoes 'N Brown Gravy",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 800,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Fixin's",
+   "name": "Mashed Potatoes 'N Brown Gravy",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 70,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2560,
+    "carb_g": 69,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 7
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Fixin's",
+   "name": "Grits",
+   "kind": "item",
+   "serving": "Individual",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Grits",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 62,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Seasoned Fries",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 180,
+    "fat_g": 21,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 15,
+    "sodium_mg": 320,
+    "carb_g": 39,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Seasoned Fries",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1.5,
+    "chol_mg": 15,
+    "sodium_mg": 400,
+    "carb_g": 49,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Fixin's",
+   "name": "Seasoned Fries",
+   "kind": "item",
+   "serving": "Picnic",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 13,
+    "trans_fat_g": 2,
+    "chol_mg": 25,
+    "sodium_mg": 590,
+    "carb_g": 73,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Bowls",
+   "name": "Chicken Rice Bowl (w/o biscuit)",
+   "kind": "item",
+   "serving": "1 bowl",
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 3550,
+    "carb_g": 86,
+    "fiber_g": 12,
+    "sugar_g": 11,
+    "protein_g": 48
+   }
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 450,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 21,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Peach Honey Pepper Sauce",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Creamy Buffalo Sauce",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Honey Mustard Sauce",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 410,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Housemade Ranch Sauce",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 450,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Dipping Sauces",
+   "name": "Jalapeño Ranch Sauce",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Housemade Ranch Dressing",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 280,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Ken's Blue Cheese Dressing",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 320,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Ken's Fat Free Italian Dressing",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 700,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Ken's Honey Dijon Dressing",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 390,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Ken's Thousand Island",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 350,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Ken's Fat Free Ranch",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 540,
+    "carb_g": 11,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Salad Dressing",
+   "name": "Homestyle Cheese Garlic Croutons",
+   "kind": "component",
+   "serving": "1/2 oz",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Sweet Treats",
+   "name": "Vanilla Milkshake",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 240,
+    "fat_g": 26,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 560,
+    "carb_g": 86,
+    "fiber_g": 0,
+    "sugar_g": 85,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Sweet Treats",
+   "name": "Chocolate Milkshake",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 240,
+    "fat_g": 26,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 650,
+    "carb_g": 101,
+    "fiber_g": 2,
+    "sugar_g": 97,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Sweet Treats",
+   "name": "Bo-Berry Milkshake",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 240,
+    "fat_g": 26,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 610,
+    "carb_g": 83,
+    "fiber_g": 0,
+    "sugar_g": 82,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Bottled Water",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Cheerwine",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 34,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 56,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Cheerwine",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 47,
+    "carb_g": 77,
+    "fiber_g": 0,
+    "sugar_g": 77,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Cheerwine",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 68,
+    "carb_g": 112,
+    "fiber_g": 0,
+    "sugar_g": 112,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "Regular, 20 oz",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Mountain Dew",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Mountain Dew",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Mountain Dew",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 51,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 104,
+    "fiber_g": 0,
+    "sugar_g": 102,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Milk 1% Lowfat (White)",
+   "kind": "item",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 130,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Milk 1% Lowfat (Chocolate)",
+   "kind": "item",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 220,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Mirinda Strawberry",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mirinda Strawberry",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 138,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mirinda Strawberry",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 116,
+    "fiber_g": 0,
+    "sugar_g": 116,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mountain Dew",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Mountain Dew",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 96,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Mountain Dew",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 116,
+    "fiber_g": 0,
+    "sugar_g": 116,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Mug Root Beer",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mug Root Beer",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 83,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Mug Root Beer",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 104,
+    "fiber_g": 0,
+    "sugar_g": 104,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 56,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 77,
+    "fiber_g": 0,
+    "sugar_g": 77,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 112,
+    "fiber_g": 0,
+    "sugar_g": 112,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi Zero",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi Zero",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Pepsi Zero",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Simply Orange",
+   "kind": "item",
+   "serving": "11.5 oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Starry",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Starry",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 41,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 48,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Starry",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 62,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Fruit Punch",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Fruit Punch",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 69,
+    "carb_g": 83,
+    "fiber_g": 0,
+    "sugar_g": 83,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Fruit Punch",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 120,
+    "fiber_g": 0,
+    "sugar_g": 120,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Lemonade",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Lemonade",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 289,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Lemonade",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 108,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Pink Lemonade",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Pink Lemonade",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 289,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Pink Lemonade",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 108,
+    "fiber_g": 0,
+    "sugar_g": 108,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Twister Soda",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Twister Soda",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 69,
+    "carb_g": 86,
+    "fiber_g": 0,
+    "sugar_g": 83,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Tropicana Twister Soda",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 124,
+    "fiber_g": 0,
+    "sugar_g": 120,
+    "protein_g": 0
+   },
+   "note": "only at participating stores"
+  },
+  {
+   "section": "Drinks",
+   "name": "Cold Brew (Black)",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Drinks",
+   "name": "Sweet Cream Cold Brew",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 200,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 23,
+    "protein_g": 5
+   },
+   "note": "the sign prints more sugar than carbs; kept as printed"
+  },
+  {
+   "section": "Drinks",
+   "name": "Vanilla Cream Cold Brew",
+   "kind": "item",
+   "serving": "Regular",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 200,
+    "carb_g": 36,
+    "fiber_g": 1,
+    "sugar_g": 33,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Legendary Iced Tea",
+   "name": "Half Gallon Sweet Tea",
+   "kind": "item",
+   "serving": "half gallon",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 181,
+    "fiber_g": 0,
+    "sugar_g": 175,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Legendary Iced Tea",
+   "name": "Half Gallon Unsweetened Tea",
+   "kind": "item",
+   "serving": "half gallon",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Legendary Iced Tea",
+   "name": "Sweet Iced Tea",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Legendary Iced Tea",
+   "name": "Sweet Iced Tea",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Legendary Iced Tea",
+   "name": "Sweet Iced Tea",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 90,
+    "fiber_g": 0,
+    "sugar_g": 88,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Legendary Iced Tea",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "Small, 16 oz",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Legendary Iced Tea",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "Regular, 22 oz",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Legendary Iced Tea",
+   "name": "Unsweetened Iced Tea",
+   "kind": "item",
+   "serving": "Large, 32 oz",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 134,
+  "components": 15
+ }
+}

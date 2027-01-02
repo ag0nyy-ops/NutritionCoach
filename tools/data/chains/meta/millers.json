@@ -1,0 +1,28 @@
+{
+ "chain": "Miller's Ale House",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://millersalehouse.com/wp-content/uploads/2026/11/110326-MAH-Nutritonl-Guide.pdf",
+   "what": "Miller's Ale House Nutrition Guide, updated 11/03/26, linked from millersalehouse.com/nutrition. Calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugar and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer and checked for a full set of columns. Wrapped names are joined, printed g / mg units dropped, and a name printed more than once with different values gets a section suffix. Values are as printed, likely typos included. Serving weights are not published. The guide prints some sodium and cholesterol values with g or ng instead of mg; the numbers are read as mg. Chili Crunch Skewer prints no protein.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "wing and Zinger sauces (1 fl oz)",
+   "salad dressings (1 fl oz)",
+   "sides and premium sides",
+   "add-ons"
+  ],
+  "note": "Zingers, wings, steaks, burgers and many entrées are printed without sauce, dressing or sides; add those rows."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

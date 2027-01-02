@@ -2,6 +2,7 @@ import SwiftUI
 import SwiftData
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// Build a recipe from ingredients, weigh the finished dish, and log it by grams or servings.
 struct RecipeEditor: View {
@@ -93,7 +94,7 @@ struct RecipeEditor: View {
                     Text("\(NumFmt.grouped(i.grams)) g").font(.footnote).foregroundStyle(.secondary)
                 }
                 Spacer()
-                Text(kcal).font(.system(.body, weight: .semibold)).monospacedDigit().foregroundStyle(.secondary)
+                Text(kcal).font(Theme.Typography.metricSmall).monospacedDigit().foregroundStyle(.secondary)
             }
         }
         .foregroundStyle(.primary)
@@ -134,7 +135,7 @@ struct RecipeEditor: View {
 
     private func stat(_ value: String, _ label: String, _ color: Color) -> some View {
         VStack(alignment: .leading, spacing: 1) {
-            Text(value).font(.system(.title2, weight: .semibold)).monospacedDigit().foregroundStyle(color).lineLimit(1).minimumScaleFactor(0.6)
+            Text(value).font(Theme.Typography.metric).monospacedDigit().foregroundStyle(color).lineLimit(1).minimumScaleFactor(0.6)
             Text(label).font(.caption).foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading)

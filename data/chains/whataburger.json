@@ -1,0 +1,4708 @@
+{
+ "chain": "Whataburger",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://wbimageserver.whataburger.com/Nutrition.pdf",
+   "what": "Whataburger nutrition guide PDF, the only 'Nutritional Information' link on whataburger.com (footer). It says 'Nutritional information as of March 29, 2021' (file code nh-nutrition-0421).",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://whataburger.com/",
+   "what": "Whataburger's own site, whose footer links the PDF above. Its online menu needs a store picked and showed no nutrition table.",
+   "used_for": "source link"
+  }
+ ],
+ "extraction_note": "All 243 rows of the 2-page guide were copied as printed. The guide is dated March 29, 2021, so the current menu may differ (new or dropped items, changed recipes); it is still the guide Whataburger links today. Names split over two lines in the PDF were joined by hand, and four rows the reader could not split were typed from the glyph positions. Footnotes: '*' = limited market only, dagger = limited time only (both moved to the note). No grams per serving are printed, so serving_g is empty. Texas Toast is printed as what it adds to the #13-#15 meals. Jalapeño sodium is printed as a range (90-140 mg) and kept as text.",
+ "ordering_model": {
+  "type": "fixed_menu_with_add_ons",
+  "component_sections": [
+   "Add-Ons",
+   "Condiments",
+   "Dipping Sauces & Dressings"
+  ],
+  "note": "Burgers and sandwiches are fixed builds (#1-#16, Jr. and seasonal). Customizing means adding from Add-Ons (avocado, egg, bacon per slice, grilled peppers and onions, jalapeños, small or large American cheese per slice, Monterey Jack, cheddar, blue cheese, green chiles, mushrooms) and sauces or dressings by the portion cup. The guide has no values for buns, patties or the standard toppings, so removing something can't be logged."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Burgers",
+   "name": "#1 Whataburger(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 45,
+    "sodium_mg": 1220,
+    "carb_g": 62,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "#2 Double Meat Whataburger(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 400,
+    "fat_g": 44,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1.5,
+    "chol_mg": 85,
+    "sodium_mg": 1470,
+    "carb_g": 62,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "#3 Triple Meat Whataburger(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1070,
+    "cal_from_fat": 570,
+    "fat_g": 63,
+    "sat_fat_g": 21,
+    "trans_fat_g": 2.5,
+    "chol_mg": 130,
+    "sodium_mg": 1720,
+    "carb_g": 62,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 65
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "#4 Jalapeño & Cheese Whataburger(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 65,
+    "sodium_mg": 1800,
+    "carb_g": 63,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "#5 Bacon & Cheese Whataburger(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 80,
+    "sodium_mg": 1910,
+    "carb_g": 62,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 39
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "#6 Avocado Bacon Burger",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 820,
+    "cal_from_fat": 460,
+    "fat_g": 52,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 85,
+    "sodium_mg": 1600,
+    "carb_g": 52,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "#7 Whataburger Jr.(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 750,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "#8 Double Meat Whataburger Jr.(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0.5,
+    "chol_mg": 40,
+    "sodium_mg": 870,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Burgers",
+   "name": "Bacon & Cheese Whataburger Jr.(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1140,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#10 Whatachick'n(R) Sandwich with Whatasauce^TM",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 960,
+    "carb_g": 54,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#10 Whatachick'n(R) Sandwich with Mayonnaise",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 900,
+    "carb_g": 52,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#11 Grilled Chicken Sandwich with Whatasauce^TM",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 1030,
+    "carb_g": 44,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#11 Grilled Chicken Sandwich with Mayonnaise",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 980,
+    "carb_g": 42,
+    "fiber_g": 4,
+    "sugar_g": 9,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#12 Spicy Chicken Sandwich",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1490,
+    "carb_g": 50,
+    "fiber_g": 4,
+    "sugar_g": 9,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#13 Whatachick'n(R) Strips",
+   "kind": "item",
+   "serving": "3 pieces",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1020,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#14 Whatachick'n(R) Bites",
+   "kind": "item",
+   "serving": "6 pieces",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 780,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#15 Whatachick'n(R) Bites",
+   "kind": "item",
+   "serving": "9 pieces",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1160,
+    "carb_g": 37,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "#16 Chicken Fajita Taco",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1200,
+    "carb_g": 31,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Grilled Chicken Melt",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1330,
+    "carb_g": 39,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Chicken",
+   "name": "Texas Toast",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 220,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "used_in": "comes with the #13-#15 Whatachick'n strips and bites meals",
+   "note": "the guide lists it as what Texas Toast adds to those meals"
+  },
+  {
+   "section": "All-Time Favorites & Seasonal Sandwiches",
+   "name": "Honey BBQ Chicken Strip Sandwich",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 2430,
+    "carb_g": 87,
+    "fiber_g": 3,
+    "sugar_g": 17,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "All-Time Favorites & Seasonal Sandwiches",
+   "name": "Whataburger(R) Patty Melt",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 940,
+    "cal_from_fat": 550,
+    "fat_g": 61,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1.5,
+    "chol_mg": 125,
+    "sodium_mg": 1760,
+    "carb_g": 45,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "All-Time Favorites & Seasonal Sandwiches",
+   "name": "Mushroom Swiss Burger",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1110,
+    "cal_from_fat": 630,
+    "fat_g": 70,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1.5,
+    "chol_mg": 130,
+    "sodium_mg": 1890,
+    "carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 11,
+    "protein_g": 56
+   }
+  },
+  {
+   "section": "All-Time Favorites & Seasonal Sandwiches",
+   "name": "Whatacatch(R) Sandwich",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 880,
+    "carb_g": 59,
+    "fiber_g": 5,
+    "sugar_g": 7,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "All-Time Favorites & Seasonal Sandwiches",
+   "name": "Grilled Veggie Wrap",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 800,
+    "carb_g": 38,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 7
+   },
+   "note": "limited market only"
+  },
+  {
+   "section": "All-Time Favorites & Seasonal Sandwiches",
+   "name": "Sweet & Spicy Bacon Burger",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1080,
+    "cal_from_fat": 560,
+    "fat_g": 62,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1.5,
+    "chol_mg": 140,
+    "sodium_mg": 2310,
+    "carb_g": 69,
+    "fiber_g": 3,
+    "sugar_g": 18,
+    "protein_g": 60
+   },
+   "note": "limited market only"
+  },
+  {
+   "section": "All-Time Favorites & Seasonal Sandwiches",
+   "name": "Green Chile Double",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": 510,
+    "fat_g": 57,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1.5,
+    "chol_mg": 120,
+    "sodium_mg": 1950,
+    "carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 12,
+    "protein_g": 54
+   },
+   "note": "limited market only"
+  },
+  {
+   "section": "All-Time Favorites & Seasonal Sandwiches",
+   "name": "Buffalo Ranch Chicken Strip Sandwich",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 990,
+    "cal_from_fat": 460,
+    "fat_g": 51,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2790,
+    "carb_g": 90,
+    "fiber_g": 5,
+    "sugar_g": 10,
+    "protein_g": 41
+   },
+   "note": "limited time only"
+  },
+  {
+   "section": "Junior All-Time Favorites & Seasonal Sandwiches",
+   "name": "Jr. Honey BBQ Chicken Strip Sandwich",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1840,
+    "carb_g": 63,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Junior All-Time Favorites & Seasonal Sandwiches",
+   "name": "Jr. Whataburger(R) Patty Melt (Single Patty)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 11,
+    "trans_fat_g": 1,
+    "chol_mg": 65,
+    "sodium_mg": 1200,
+    "carb_g": 45,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Junior All-Time Favorites & Seasonal Sandwiches",
+   "name": "Jr. Mushroom Swiss Burger",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 85,
+    "sodium_mg": 1380,
+    "carb_g": 47,
+    "fiber_g": 3,
+    "sugar_g": 11,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Junior All-Time Favorites & Seasonal Sandwiches",
+   "name": "Jr. Sweet & Spicy Bacon Burger",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 75,
+    "sodium_mg": 1350,
+    "carb_g": 42,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 32
+   },
+   "note": "limited market only"
+  },
+  {
+   "section": "Junior All-Time Favorites & Seasonal Sandwiches",
+   "name": "Jr. Green Chile Double",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 65,
+    "sodium_mg": 1310,
+    "carb_g": 37,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 28
+   },
+   "note": "limited market only"
+  },
+  {
+   "section": "Junior All-Time Favorites & Seasonal Sandwiches",
+   "name": "Jr. Buffalo Ranch Chicken Strip Sandwich",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 2040,
+    "carb_g": 56,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 28
+   },
+   "note": "limited time only"
+  },
+  {
+   "section": "For the Kids",
+   "name": "Justaburger(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 740,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "For the Kids",
+   "name": "Whatachick'n(R) Strips",
+   "kind": "item",
+   "serving": "2 pieces",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 680,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "For the Kids",
+   "name": "Whatachick'n(R) Bites",
+   "kind": "item",
+   "serving": "4 pieces",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 520,
+    "carb_g": 16,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "For the Kids",
+   "name": "Grilled Cheese",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1300,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Apple & Cranberry Salad with Grilled Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 780,
+    "carb_g": 38,
+    "fiber_g": 6,
+    "sugar_g": 27,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Apple & Cranberry Salad with Whatachick'n(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 710,
+    "carb_g": 47,
+    "fiber_g": 4,
+    "sugar_g": 27,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Apple & Cranberry Salad with Spicy Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1050,
+    "carb_g": 49,
+    "fiber_g": 6,
+    "sugar_g": 28,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Cobb Salad",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 235,
+    "sodium_mg": 610,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Cobb Salad with Grilled Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 315,
+    "sodium_mg": 1160,
+    "carb_g": 10,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Cobb Salad with Whatachick'n(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 305,
+    "sodium_mg": 1090,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Cobb Salad with Spicy Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 300,
+    "sodium_mg": 1420,
+    "carb_g": 21,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Ranch Chicken Salad with Grilled Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 2070,
+    "carb_g": 13,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 37
+   },
+   "note": "limited time only"
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Ranch Chicken Salad with Whatachick'n(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 2000,
+    "carb_g": 23,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 38
+   },
+   "note": "limited time only"
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Ranch Chicken Salad with Spicy Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 2330,
+    "carb_g": 24,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 35
+   },
+   "note": "limited time only"
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 220,
+    "carb_g": 10,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad with Grilled Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 770,
+    "carb_g": 12,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad with Whatachick'n(R)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 700,
+    "carb_g": 22,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad with Spicy Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1070,
+    "carb_g": 22,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries",
+   "kind": "item",
+   "serving": "Small",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 34,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 51,
+    "fiber_g": 4,
+    "sugar_g": 1,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 68,
+    "fiber_g": 6,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Rings",
+   "kind": "item",
+   "serving": "Medium",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 430,
+    "carb_g": 33,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Onion Rings",
+   "kind": "item",
+   "serving": "Large",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 650,
+    "carb_g": 49,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Apple Slices",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Avocado",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 4,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "added to a burger, sandwich or salad"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Hard-Boiled Egg",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 50,
+    "fat_g": 5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 60,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 6
+   },
+   "used_in": "added to a burger, sandwich or salad",
+   "note": "limited time only"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Bacon",
+   "kind": "component",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 85,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "added to a burger, sandwich or salad"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Grilled Peppers and Onions",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 10,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "added to a burger, sandwich or salad"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Jalapeños",
+   "kind": "component",
+   "serving": "about 5-8 slices (whole or sliced)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": "90-140",
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "added to a burger, sandwich or salad",
+   "note": "sodium printed as a range, 90-140 mg"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "American Cheese",
+   "kind": "component",
+   "serving": "1 small slice",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 220,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "used_in": "added to a burger, sandwich or salad"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "American Cheese",
+   "kind": "component",
+   "serving": "1 large slice",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 430,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "added to a burger, sandwich or salad"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Monterey Jack Cheese",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 310,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "used_in": "added to a burger, sandwich or salad"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Shredded Cheddar Cheese",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 270,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "used_in": "added to a burger, sandwich or salad"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Blue Cheese",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 400,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "added to a burger, sandwich or salad",
+   "note": "limited time only"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Green Chiles",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 1
+   },
+   "used_in": "added to a burger, sandwich or salad",
+   "note": "limited market only"
+  },
+  {
+   "section": "Add-Ons",
+   "name": "Fire Roasted Brown Mushrooms",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "added to a burger, sandwich or salad"
+  },
+  {
+   "section": "Condiments",
+   "name": "Fancy Ketchup",
+   "kind": "component",
+   "serving": "1 portion cup",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 340,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "used_in": "side cup with any order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Spicy Ketchup",
+   "kind": "component",
+   "serving": "1 portion cup",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 400,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "used_in": "side cup with any order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Picante Sauce",
+   "kind": "component",
+   "serving": "1 portion cup",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "side cup with any order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Salsa Verde",
+   "kind": "component",
+   "serving": "1 portion cup",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "side cup with any order"
+  },
+  {
+   "section": "Condiments",
+   "name": "Margarine",
+   "kind": "component",
+   "serving": "1 portion cup",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 35,
+    "fat_g": 4,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "side cup with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Balsamic Vinaigrette",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Buffalo Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1510,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Buttermilk Ranch Dressing",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 500,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Cream Gravy",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 410,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Creamy Pepper Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 550,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 1
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Fat-Free Ranch Dressing",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 770,
+    "carb_g": 13,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 1
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Honey BBQ Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 650,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Honey Butter Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 180,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Honey Mustard Sauce",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 300,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": 1
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Jalapeño Ranch Dressing",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 580,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Low-Fat Herb Vinaigrette",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 10,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 470,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Low-Fat Honey Pepper Vinaigrette",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 460,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Sugar-Free Pancake Syrup",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Pancake Syrup",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Dipping Sauces & Dressings",
+   "name": "Thousand Island Dressing",
+   "kind": "component",
+   "serving": "1 portion",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 540,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 1
+   },
+   "used_in": "dip cup or dressing with any order"
+  },
+  {
+   "section": "Breakfast",
+   "name": "#20 Taquito with Cheese & Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 345,
+    "sodium_mg": 1050,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#20 Taquito with Cheese & Chorizo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 305,
+    "sodium_mg": 1060,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 19
+   },
+   "note": "limited market only"
+  },
+  {
+   "section": "Breakfast",
+   "name": "#20 Taquito with Cheese & Potato",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 330,
+    "sodium_mg": 1100,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#20 Taquito with Cheese & Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 240,
+    "fat_g": 26,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 345,
+    "sodium_mg": 1050,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#21 Breakfast On A Bun(R) with Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 230,
+    "sodium_mg": 940,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#21 Breakfast On A Bun(R) with Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 265,
+    "sodium_mg": 1190,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#22 Buttermilk Biscuit Sandwich with Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 230,
+    "sodium_mg": 1210,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#22 Buttermilk Biscuit Sandwich with Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 265,
+    "sodium_mg": 1460,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#22 Jalapeño Cheddar Biscuit Sandwich with Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 245,
+    "sodium_mg": 1300,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#22 Jalapeño Cheddar Biscuit Sandwich with Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 400,
+    "fat_g": 45,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 280,
+    "sodium_mg": 1550,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#23 Pancake Platter with Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1560,
+    "carb_g": 109,
+    "fiber_g": 3,
+    "sugar_g": 33,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#23 Pancake Platter with Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1810,
+    "carb_g": 109,
+    "fiber_g": 3,
+    "sugar_g": 33,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#24 Breakfast Platter with Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 655,
+    "sodium_mg": 1120,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#24 Breakfast Platter with Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 690,
+    "sodium_mg": 1370,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#25 Honey Butter Chicken Biscuit",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 990,
+    "carb_g": 52,
+    "fiber_g": 2,
+    "sugar_g": 10,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#26 Buttermilk Biscuit & Gravy",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1530,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Breakfast",
+   "name": "#26 Jalapeño Cheddar Biscuit & Gravy",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1620,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Buttermilk Biscuit",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 600,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Buttermilk Biscuit with Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 810,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Buttermilk Biscuit with Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1060,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Buttermilk Biscuit with Egg & Cheese",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 1000,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Jalapeño Cheddar Biscuit",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 170,
+    "fat_g": 18,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 690,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Jalapeño Cheddar Biscuit with Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 900,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Jalapeño Cheddar Biscuit with Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 320,
+    "fat_g": 35,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1150,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Jalapeño Cheddar Biscuit with Egg & Cheese",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 235,
+    "sodium_mg": 1090,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Taquito with Bacon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 335,
+    "sodium_mg": 830,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Taquito with Sausage",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 335,
+    "sodium_mg": 840,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Taquito with Potato",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 320,
+    "sodium_mg": 880,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Cinnamon Roll",
+   "kind": "item",
+   "serving": "1 roll (single)",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 1330,
+    "carb_g": 103,
+    "fiber_g": 2,
+    "sugar_g": 59,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Egg Sandwich",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 740,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Grits",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "note": "limited market only"
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Hashbrowns",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Breakfast a la Carte",
+   "name": "Pancakes with syrup & margarine",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1350,
+    "carb_g": 108,
+    "fiber_g": 3,
+    "sugar_g": 33,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Orange Juice & Milk",
+   "name": "Orange Juice",
+   "kind": "item",
+   "serving": "11.5 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Orange Juice & Milk",
+   "name": "1% Low Fat Milk",
+   "kind": "item",
+   "serving": "8 fl oz",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 130,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Orange Juice & Milk",
+   "name": "1% Low Fat Chocolate Milk",
+   "kind": "item",
+   "serving": "8 fl oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 220,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "Small (12 fl oz)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "Medium (16 fl oz)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "Large (20 fl oz)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Decaf Coffee",
+   "kind": "item",
+   "serving": "Small (12 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Decaf Coffee",
+   "kind": "item",
+   "serving": "Medium (16 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Decaf Coffee",
+   "kind": "item",
+   "serving": "Large (20 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Unsweet Tea",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 56,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 115,
+    "fiber_g": 0,
+    "sugar_g": 113,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Coffee & Tea",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 158,
+    "fiber_g": 0,
+    "sugar_g": 155,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Hot Apple Pie",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 34,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Hot Lemon Pie",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 41,
+    "fiber_g": 3,
+    "sugar_g": 12,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Fruit Chews",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Cinnamon Roll",
+   "kind": "item",
+   "serving": "1 roll (single)",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 1330,
+    "carb_g": 103,
+    "fiber_g": 2,
+    "sugar_g": 59,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 190,
+    "carb_g": 32,
+    "fiber_g": 1,
+    "sugar_g": 18,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Sugar Cookie",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 390,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 78,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "Medium (20 fl oz)",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 490,
+    "carb_g": 102,
+    "fiber_g": 0,
+    "sugar_g": 100,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Chocolate Shake",
+   "kind": "item",
+   "serving": "Large (32 fl oz)",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 790,
+    "carb_g": 159,
+    "fiber_g": 0,
+    "sugar_g": 159,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Chocolate Malt",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 390,
+    "carb_g": 85,
+    "fiber_g": 1,
+    "sugar_g": 83,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Chocolate Malt",
+   "kind": "item",
+   "serving": "Medium (20 fl oz)",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 490,
+    "carb_g": 110,
+    "fiber_g": 2,
+    "sugar_g": 107,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Chocolate Malt",
+   "kind": "item",
+   "serving": "Large (32 fl oz)",
+   "nutrients": {
+    "cal": 920,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 780,
+    "carb_g": 170,
+    "fiber_g": 2,
+    "sugar_g": 166,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 370,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "Medium (20 fl oz)",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 460,
+    "carb_g": 103,
+    "fiber_g": 0,
+    "sugar_g": 103,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Strawberry Shake",
+   "kind": "item",
+   "serving": "Large (32 fl oz)",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 750,
+    "carb_g": 160,
+    "fiber_g": 0,
+    "sugar_g": 160,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Strawberry Malt",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 90,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 370,
+    "carb_g": 85,
+    "fiber_g": 0,
+    "sugar_g": 85,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Strawberry Malt",
+   "kind": "item",
+   "serving": "Medium (20 fl oz)",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 460,
+    "carb_g": 111,
+    "fiber_g": 0,
+    "sugar_g": 110,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Strawberry Malt",
+   "kind": "item",
+   "serving": "Large (32 fl oz)",
+   "nutrients": {
+    "cal": 920,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 740,
+    "carb_g": 171,
+    "fiber_g": 0,
+    "sugar_g": 170,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 390,
+    "carb_g": 69,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "Medium (20 fl oz)",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 135,
+    "fat_g": 15,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 490,
+    "carb_g": 86,
+    "fiber_g": 0,
+    "sugar_g": 86,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Vanilla Shake",
+   "kind": "item",
+   "serving": "Large (32 fl oz)",
+   "nutrients": {
+    "cal": 820,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 790,
+    "carb_g": 137,
+    "fiber_g": 0,
+    "sugar_g": 137,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Vanilla Malt",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 390,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Vanilla Malt",
+   "kind": "item",
+   "serving": "Medium (20 fl oz)",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 490,
+    "carb_g": 94,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Vanilla Malt",
+   "kind": "item",
+   "serving": "Large (32 fl oz)",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 780,
+    "carb_g": 148,
+    "fiber_g": 0,
+    "sugar_g": 147,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Dr Pepper Shake",
+   "kind": "item",
+   "serving": "Small (16 fl oz)",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 370,
+    "carb_g": 78,
+    "fiber_g": 0,
+    "sugar_g": 78,
+    "protein_g": 9
+   },
+   "note": "limited time only"
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Dr Pepper Shake",
+   "kind": "item",
+   "serving": "Medium (20 fl oz)",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 460,
+    "carb_g": 100,
+    "fiber_g": 0,
+    "sugar_g": 99,
+    "protein_g": 12
+   },
+   "note": "limited time only"
+  },
+  {
+   "section": "Shakes & Malts",
+   "name": "Dr Pepper Shake",
+   "kind": "item",
+   "serving": "Large (32 fl oz)",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 740,
+    "carb_g": 157,
+    "fiber_g": 1,
+    "sugar_g": 155,
+    "protein_g": 19
+   },
+   "note": "limited time only"
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Coca-Cola(R) Classic",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Coca-Cola(R) Classic",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Coca-Cola(R) Classic",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 107,
+    "fiber_g": 0,
+    "sugar_g": 107,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Coca-Cola(R) Classic",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 147,
+    "fiber_g": 0,
+    "sugar_g": 147,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Diet Coke(R)",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Diet Coke(R)",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Diet Coke(R)",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Diet Coke(R)",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Coke Zero^TM",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Coke Zero^TM",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Coke Zero^TM",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Coke Zero^TM",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Caffeine Free Diet Coke(R)",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Caffeine Free Diet Coke(R)",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Caffeine Free Diet Coke(R)",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Caffeine Free Diet Coke(R)",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Cherry Coke(R)",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 56,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Cherry Coke(R)",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Cherry Coke(R)",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 112,
+    "fiber_g": 0,
+    "sugar_g": 112,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Cherry Coke(R)",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 154,
+    "fiber_g": 0,
+    "sugar_g": 154,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Sprite(R)",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Sprite(R)",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 62,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Sprite(R)",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 99,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Sprite(R)",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 137,
+    "fiber_g": 0,
+    "sugar_g": 137,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Dr Pepper(R)",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 51,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Dr Pepper(R)",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 64,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 104,
+    "fiber_g": 0,
+    "sugar_g": 102,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Dr Pepper(R)",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 143,
+    "fiber_g": 0,
+    "sugar_g": 140,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Diet Dr Pepper(R)",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Diet Dr Pepper(R)",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Diet Dr Pepper(R)",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Diet Dr Pepper(R)",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Barq's(R) Root Beer",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Barq's(R) Root Beer",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Barq's(R) Root Beer",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 116,
+    "fiber_g": 0,
+    "sugar_g": 116,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Barq's(R) Root Beer",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 160,
+    "fiber_g": 0,
+    "sugar_g": 160,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Minute Maid(R) Light Lemonade",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Minute Maid(R) Light Lemonade",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Minute Maid(R) Light Lemonade",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Minute Maid(R) Light Lemonade",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "POWERADE(R) Mountain Blast",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "POWERADE(R) Mountain Blast",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "POWERADE Mountain Blast",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "POWERADE(R) Mountain Blast",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 410,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "POWERADE(R) Fruit Punch",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "POWERADE(R) Fruit Punch",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "POWERADE(R) Fruit Punch",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 310,
+    "carb_g": 59,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "POWERADE(R) Fruit Punch",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 82,
+    "fiber_g": 0,
+    "sugar_g": 78,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Hi-C Orange Lavaburst",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Hi-C Orange Lavaburst",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 71,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Hi-C Orange Lavaburst",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 116,
+    "fiber_g": 0,
+    "sugar_g": 113,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Hi-C Orange Lavaburst",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 160,
+    "fiber_g": 0,
+    "sugar_g": 156,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Hi-C Poppin' Pink Lemonade",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 48,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Hi-C Poppin' Pink Lemonade",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 63,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Hi-C Poppin' Pink Lemonade",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 100,
+    "fiber_g": 0,
+    "sugar_g": 96,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Hi-C Poppin' Pink Lemonade",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 138,
+    "fiber_g": 0,
+    "sugar_g": 132,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fanta(R) Orange",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 108,
+    "fiber_g": 0,
+    "sugar_g": 106,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fanta(R) Orange",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 148,
+    "fiber_g": 0,
+    "sugar_g": 146,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fanta Strawberry",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 59,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fanta(R) Strawberry",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 74,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fanta(R) Strawberry",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 118,
+    "fiber_g": 0,
+    "sugar_g": 117,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fanta(R) Strawberry",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 162,
+    "fiber_g": 0,
+    "sugar_g": 161,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Mello Yello(R)",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Mello Yello(R)",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Mello Yello(R)",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 135,
+    "carb_g": 116,
+    "fiber_g": 0,
+    "sugar_g": 116,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Mello Yello(R)",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 160,
+    "fiber_g": 0,
+    "sugar_g": 160,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fuze(R) Raspberry Tea",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fuze(R) Raspberry Tea",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fuze Raspberry Tea",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 135,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Fuze Raspberry Tea",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 84,
+    "fiber_g": 0,
+    "sugar_g": 81,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Pibb(R) Xtra",
+   "kind": "item",
+   "serving": "Kid's (16 fl oz)",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Pibb(R) Xtra",
+   "kind": "item",
+   "serving": "Small (20 fl oz)",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 63,
+    "fiber_g": 0,
+    "sugar_g": 63,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Pibb(R) Xtra",
+   "kind": "item",
+   "serving": "Medium (32 fl oz)",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 101,
+    "fiber_g": 0,
+    "sugar_g": 101,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Soft Drinks",
+   "name": "Pibb Xtra",
+   "kind": "item",
+   "serving": "Large (44 fl oz)",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 139,
+    "fiber_g": 0,
+    "sugar_g": 139,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 210,
+  "components": 33
+ }
+}

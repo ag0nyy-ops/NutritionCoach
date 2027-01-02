@@ -1,0 +1,17 @@
+{
+ "chain": "Dave's Hot Chicken",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://store.daveshotchicken.com/wp-content/uploads/2026/06/DHC-Nutrition-Chart_FOODS.pdf", "what": "Dave's Hot Chicken 'Nutrition Information' food chart (4 pages, 'Revised 3/16/26'); 'Allergens & Nutrition' on https://daveshotchicken.com/ links https://store.daveshotchicken.com/nutrition-information/, which opens this PDF.", "used_for": "combos, bites, sides, singles, sauces, top-loaded items, Hot Mozz"},
+  {"url": "https://store.daveshotchicken.com/wp-content/uploads/2026/03/DHC26_Nutrition-Information-Sheet_Drinks.pdf", "what": "Dave's Hot Chicken drinks nutrition sheet (3 pages, 'Revised 3/12/26'), on the chain's own store.daveshotchicken.com site.", "used_for": "shakes, mix-ins, fountain, frozen and alcoholic drinks"}
+ ],
+ "extraction_note": "Rows were rebuilt from the PDFs' text layer by column position. Each chicken item is printed twice: 'Not Hot & Lite Mild' and 'Mild-Reaper' spice; both rows are kept with the spice in the name. Gram weights went to serving_g. The Hot Mozz page prints no serving size or trans fat, and some blank fiber cells; blanks stay blank. The drinks sheet's serving column shows a text-layer glyph for 'fl', fixed to 'fl oz'. Fountain drinks are a full cup without ice. The sheet prints two 'Beer, Light USDA data' rows with different values; the second is kept as '(second row)'. Values are as printed ('<1').",
+ "ordering_model": {
+  "type": "combo_items",
+  "component_sections": ["Sides", "Sauces"],
+  "note": "Combos (#1-#5, Not Chicken #1-#5) and bites meals are listed whole with their fries; singles are listed without sides. Add sides, sauces, cheese and drinks as separate rows. Hot Mozz spice rows are per piece."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

@@ -1,0 +1,28 @@
+{
+ "chain": "Chili's",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://www.chilis.com/nutrition",
+   "what": "Chili's's nutrition page, which links its interactive nutrition menu",
+   "used_for": "finding the official menu"
+  },
+  {
+   "url": "https://restaurant.nutritionix.com/chilis/landing",
+   "what": "Chili's's interactive nutrition and allergen menu run by Nutritionix for the chain (its data file, generated 2026-11-06): calories, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein per item.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every active item in every category of the interactive menu was copied from its data file. Items listed in more than one category are kept once. Sizes and counts that are part of an item's name (like '10 oz', '6 Count' or 'To-Go Cup') are moved into the serving. Names and values are as published, typos included. Serving weights are not published (the file lists 0 g). Some items start with 'TD', as named in the menu; the menu doesn't say what it stands for.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sizes",
+  "component_sections": [],
+  "note": "Each dish is listed whole. Add-ons, sauces and dressings are separate rows marked as components."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

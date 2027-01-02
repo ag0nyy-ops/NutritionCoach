@@ -1,0 +1,16 @@
+{
+ "chain": "Checkers & Rally's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://media-platform.cdn4dd.com/media/online_ordering_asset/processed/baed67c8-d408-4ec6-93df-ed23a271ac0c.pdf", "what": "Checkers & Rally's 'Nutritional & Allergen Information' (3 pages, (c)2026, code 20260284-01-MISC), linked as 'NUTRITIONAL INFO' from https://checkersandrallys.com/ (the old checkers.com nutrition page now redirects to a 404 on checkersandrallys.com). The PDF sits on the chain's online-ordering asset host.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer; allergen columns were left out. Sizes were split off the names ('12 FO' -> 12 fl oz, 'Value 12' -> value 12 oz, '3PC' -> 3 piece, '-Reg'/'-Lg'). One text-layer slip was fixed (Classic Clucker (Grilled) sat fat '1..5' -> 1.5). Printed oddities are kept with a row note: Bayou Tender Stack fat calories 878.11, and Flava Max 1/2lb Chicken Bites (Creamy Garlic Parmesan) fat 177 g. Kids Meal Beverage Options prints ranges ('0-150'). The guide includes a calories-from-fat column.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Sauces & Dressings"],
+  "note": "Burgers, chicken and wings are listed alone: add Fries and a drink as separate rows. Wing sauces and dipping cups are separate component rows; bacon, cheese sauce, chili and grilled onions are add-on toppings."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

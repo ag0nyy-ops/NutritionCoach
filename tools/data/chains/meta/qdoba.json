@@ -1,0 +1,23 @@
+{
+ "chain": "Qdoba",
+ "country": "US and Canada",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/0tc4847zqy12/bQFJBCmsAk4ww4qzdfAOm/43aa302d523214dcd4e395ec2207d81a/Nutrition_11.3.26__2_.pdf",
+   "what": "Qdoba's official Nutrition Facts 2026 PDF (dated 11.3.26), linked as the Nutritional Guide from the qdoba.com footer and served from Qdoba's own content store.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "All 5 pages were read glyph by glyph and checked by checksum. Columns: serving (grams for food, fluid ounces for drinks), calories, fat calories, total/saturated/trans fat, cholesterol, carbs, fiber, sugars, protein, sodium, potassium. Portions printed in the ingredient names (oz, tortilla size) moved into serving; grams kept in serving_g. Allergen letters became words in the note; a trailing * in the allergen cell is kept as a note because the PDF marks may-contain letters in red, which the text alone can't show. Two names use a font missing from the PDF's text map and were decoded from that font's own character map (Plant-Based Impossible (3.1 oz.) and Impossible Taco Salad). Small Bites print '-' for every value and point to the menu board calorie ranges, which are included as calorie-only rows. 'Dr. Peppers' and 'quesdilla' are spelled as printed.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["Ingredients for Entrees", "Ingredients for Kids Items", "Limited Time Offerings (Chicken Tinga)"],
+  "note": "Burritos, bowls, nachos, quesadillas, tacos and salads are built from the entree ingredients, each listed with the portion one scoop gives (proteins 3.5 oz, rice and beans 4 oz, salsas 1 oz, queso and guacamole 2 oz or 4 oz, tortillas by size). Kids items use the smaller kids portions. Signature Eats are fixed builds with their own totals. The menu board ranges give only calories for the base build."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Qdoba page."
+ },
+ "default_kind": "item"
+}

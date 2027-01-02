@@ -337,9 +337,12 @@ final class TrendWeightTests: XCTestCase {
     func test_rateIsPulledBackWhenTheTrendRunsAwayFromTheData() {
         // Hand-built points: raw weigh-ins fall ~1 lb/wk, but the trend (as in the bug) fell ~2.7 lb/wk.
         let days = 15
-        let pts = (0..<days).map { i in
-            TrendPoint(day: day(i), scaleKg: WeightUnit.lb.toKg(176 - 2.0 / 14 * Double(i) + (i % 2 == 0 ? 0.6 : -0.6)),
-                       trendKg: WeightUnit.lb.toKg(177.5 - 2.7 / 7 * Double(i)), sigma: 0.6, trendSigma: 0.2)
+        let pts: [TrendPoint] = (0..<days).map { (i: Int) -> TrendPoint in
+            let x = Double(i)
+            let wobble: Double = i % 2 == 0 ? 0.6 : -0.6
+            let scaleLb: Double = 176 - 2.0 / 14 * x + wobble
+            let trendLb: Double = 177.5 - 2.7 / 7 * x
+            return TrendPoint(day: day(i), scaleKg: WeightUnit.lb.toKg(scaleLb), trendKg: WeightUnit.lb.toKg(trendLb), sigma: 0.6, trendSigma: 0.2)
         }
         let r = TrendWeight.rate(pts)!
         XCTAssertEqual(lb(r.trendKgPerWeek), -2.7, accuracy: 0.05)

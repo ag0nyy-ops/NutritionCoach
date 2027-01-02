@@ -282,7 +282,8 @@ final class AuditCheckInInvariantTests: XCTestCase {
 
     func test_expiredAggressiveOffersDietBreakAtOrAboveFloor() {
         // expenditure at the low clamp, floor above it: "maintenance" diet break would be under the coach floor
-        let i = input(actual: -0.5, exp: 1000, current: 1000, bmr: 1300, aggressive: .expired(day: 9))
+        // BMR 1,732 makes the floor 1,300 (75% is 1,299, rounded up to 5)
+        let i = input(actual: -0.5, exp: 1000, current: 1000, bmr: 1732, aggressive: .expired(day: 9))
         let p = CheckInEngine.propose(i)
         XCTAssertEqual(p.action, .returnToFloor)
         XCTAssertEqual(p.newKcal, 1300)

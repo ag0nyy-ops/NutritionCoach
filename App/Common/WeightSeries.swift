@@ -115,8 +115,10 @@ struct BigValue: View {
     init(value: String, unit: String, size: CGFloat = 34) { self.value = value; self.unit = unit; large = size >= 34 }
     var body: some View {
         HStack(alignment: .firstTextBaseline, spacing: 3) {
-            Text(value).font(.system(large ? .largeTitle : .title, weight: .semibold)).contentTransition(.numericText()).animation(.snappy, value: value)
-            Text(unit).font(.system(large ? .title3 : .headline, weight: .semibold)).foregroundStyle(.secondary)
+            // SF Pro Rounded, like every number in Health and Fitness; the unit is smaller and gray beside it
+            Text(value).font(.system(large ? .largeTitle : .title, design: .rounded, weight: .bold)).monospacedDigit()
+                .contentTransition(.numericText()).animation(.snappy, value: value)
+            Text(unit).font(.system(large ? .title3 : .headline, design: .rounded, weight: .semibold)).foregroundStyle(.secondary)
         }
         .lineLimit(1).minimumScaleFactor(0.6)
     }

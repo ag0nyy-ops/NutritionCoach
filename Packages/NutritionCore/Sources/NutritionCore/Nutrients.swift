@@ -15,8 +15,8 @@ public enum NutrientGroup: String, Sendable, CaseIterable { case carbs = "Carboh
 public enum Nutrient: String, CaseIterable, Sendable, Codable, Identifiable {
     case fiber, sugar, addedSugar
     case saturatedFat, monounsaturatedFat, polyunsaturatedFat, transFat, cholesterol
-    case sodium, potassium, calcium, iron, magnesium, zinc, phosphorus, selenium, copper, manganese
-    case vitaminA, vitaminC, vitaminD, vitaminE, vitaminK, thiamin, riboflavin, niacin, vitaminB6, folate, vitaminB12, pantothenicAcid
+    case sodium, potassium, chloride, calcium, iron, magnesium, zinc, phosphorus, selenium, copper, manganese, iodine
+    case vitaminA, vitaminC, vitaminD, vitaminE, vitaminK, thiamin, riboflavin, niacin, vitaminB6, folate, vitaminB12, pantothenicAcid, biotin
     case caffeine
 
     public var id: String { rawValue }
@@ -35,6 +35,7 @@ public enum Nutrient: String, CaseIterable, Sendable, Codable, Identifiable {
         case .cholesterol: Info(name: "Cholesterol", unit: .mg, dv: 300, group: .fats, usda: 1253, off: "cholesterol", hk: "DietaryCholesterol")
         case .sodium: Info(name: "Sodium", unit: .mg, dv: 2300, group: .minerals, usda: 1093, off: "sodium", hk: "DietarySodium")
         case .potassium: Info(name: "Potassium", unit: .mg, dv: 4700, group: .minerals, usda: 1092, off: "potassium", hk: "DietaryPotassium")
+        case .chloride: Info(name: "Chloride", unit: .mg, dv: 2300, group: .minerals, usda: 1088, off: "chloride", hk: "DietaryChloride")
         case .calcium: Info(name: "Calcium", unit: .mg, dv: 1300, group: .minerals, usda: 1087, off: "calcium", hk: "DietaryCalcium")
         case .iron: Info(name: "Iron", unit: .mg, dv: 18, group: .minerals, usda: 1089, off: "iron", hk: "DietaryIron")
         case .magnesium: Info(name: "Magnesium", unit: .mg, dv: 420, group: .minerals, usda: 1090, off: "magnesium", hk: "DietaryMagnesium")
@@ -43,6 +44,7 @@ public enum Nutrient: String, CaseIterable, Sendable, Codable, Identifiable {
         case .selenium: Info(name: "Selenium", unit: .mcg, dv: 55, group: .minerals, usda: 1103, off: "selenium", hk: "DietarySelenium")
         case .copper: Info(name: "Copper", unit: .mg, dv: 0.9, group: .minerals, usda: 1098, off: "copper", hk: "DietaryCopper")
         case .manganese: Info(name: "Manganese", unit: .mg, dv: 2.3, group: .minerals, usda: 1101, off: "manganese", hk: "DietaryManganese")
+        case .iodine: Info(name: "Iodine", unit: .mcg, dv: 150, group: .minerals, usda: 1100, off: "iodine", hk: "DietaryIodine")
         case .vitaminA: Info(name: "Vitamin A", unit: .mcg, dv: 900, group: .vitamins, usda: 1106, off: "vitamin-a", hk: "DietaryVitaminA")
         case .vitaminC: Info(name: "Vitamin C", unit: .mg, dv: 90, group: .vitamins, usda: 1162, off: "vitamin-c", hk: "DietaryVitaminC")
         case .vitaminD: Info(name: "Vitamin D", unit: .mcg, dv: 20, group: .vitamins, usda: 1114, off: "vitamin-d", hk: "DietaryVitaminD")
@@ -52,9 +54,10 @@ public enum Nutrient: String, CaseIterable, Sendable, Codable, Identifiable {
         case .riboflavin: Info(name: "Riboflavin (B2)", unit: .mg, dv: 1.3, group: .vitamins, usda: 1166, off: "vitamin-b2", hk: "DietaryRiboflavin")
         case .niacin: Info(name: "Niacin (B3)", unit: .mg, dv: 16, group: .vitamins, usda: 1167, off: "vitamin-pp", hk: "DietaryNiacin")
         case .vitaminB6: Info(name: "Vitamin B6", unit: .mg, dv: 1.7, group: .vitamins, usda: 1175, off: "vitamin-b6", hk: "DietaryVitaminB6")
-        case .folate: Info(name: "Folate", unit: .mcg, dv: 400, group: .vitamins, usda: 1190, off: "vitamin-b9", hk: "DietaryFolate")
+        case .folate: Info(name: "Folate (B9)", unit: .mcg, dv: 400, group: .vitamins, usda: 1190, off: "vitamin-b9", hk: "DietaryFolate")
         case .vitaminB12: Info(name: "Vitamin B12", unit: .mcg, dv: 2.4, group: .vitamins, usda: 1178, off: "vitamin-b12", hk: "DietaryVitaminB12")
         case .pantothenicAcid: Info(name: "Pantothenic acid (B5)", unit: .mg, dv: 5, group: .vitamins, usda: 1170, off: "pantothenic-acid", hk: "DietaryPantothenicAcid")
+        case .biotin: Info(name: "Biotin (B7)", unit: .mcg, dv: 30, group: .vitamins, usda: 1176, off: "biotin", hk: "DietaryBiotin")
         case .caffeine: Info(name: "Caffeine", unit: .mg, dv: nil, group: .other, usda: 1057, off: "caffeine", hk: "DietaryCaffeine")
         }
     }

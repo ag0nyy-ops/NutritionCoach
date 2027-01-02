@@ -3,17 +3,23 @@ import Foundation
 // Phase 4: goals, targets and the safety rules around them. Pure and unit-tested; the UI only presents what this decides.
 //
 // Two calorie floors, never to be confused:
-//   * the COACH floor, max(1,200, estimated BMR): the app never proposes or auto-sets a target below it
+//   * the COACH floor, max(1,200, 75% of estimated BMR): the app never proposes or auto-sets a target below it
 //     (check-ins, goal-rate previews, phase changes). If a goal rate would need less, the rate is capped instead.
+//     It used to be the full BMR, which made a fast cut (2 lb a week for most people) impossible to pick; a quarter under BMR
+//     with protein held high is the deepest a planned cut goes.
 //   * the MANUAL floor, 900: a number you type yourself is accepted down to here (with a warning below the coach floor)
 //     and nothing, under any setting, goes lower.
 
 public enum StrategyLimits {
     public static let coachMinKcal = 1200.0
     public static let absoluteMinKcal = 900.0
-    /// Weekly rate caps as a share of body weight.
-    public static let maxCutPercentPerWeek = 1.0
+    /// The coach floor is this share of BMR (or 1,200, whichever is higher).
+    public static let coachFloorShareOfBMR = 0.75
+    /// Weekly rate caps as a share of body weight. 1.5% a week is as fast as a cut goes (about 2.5 lb for a 170 lb person).
+    public static let maxCutPercentPerWeek = 1.5
     public static let maxBulkPercentPerWeek = 0.5
+    /// Past this a cut is "aggressive": allowed, with a one-line warning, and protein is held at its full g/kg.
+    public static let fastCutPercentPerWeek = 1.0
     /// One check-in moves the calorie target by at most this; half that when the data is thin.
     public static let maxCheckInStepKcal = 150.0
     public static let conservativeStepKcal = 75.0
@@ -23,8 +29,13 @@ public enum StrategyLimits {
     public static let dietBreakDays = 3
     public static let kcalPerKg = 7700.0
 
-    /// max(1,200, BMR), rounded up to a multiple of 5. Without a profile there is no BMR, so 1,200.
-    public static func coachFloor(bmr: Double?) -> Double { (max(coachMinKcal, bmr ?? 0) / 5).rounded(.up) * 5 }
+    /// max(1,200, 75% of BMR), rounded up to a multiple of 5. Without a profile there is no BMR, so 1,200.
+    public static func coachFloor(bmr: Double?) -> Double { (max(coachMinKcal, (bmr ?? 0) * coachFloorShareOfBMR) / 5).rounded(.up) * 5 }
+
+    /// A cut faster than 1% of body weight a week. The rate is still allowed; the UI says so in one line and macros keep protein high.
+    public static func isFastCut(kind: GoalKind, kgPerWeek: Double, weightKg: Double) -> Bool {
+        kind == .lose && weightKg > 0 && abs(kgPerWeek) / weightKg * 100 > fastCutPercentPerWeek + 1e-9
+    }
 
     public static func maxRateKgPerWeek(for kind: GoalKind, weightKg: Double) -> Double {
         switch kind {
@@ -53,7 +64,7 @@ public struct TargetOutcome: Sendable, Equatable {
     /// The rate this target actually implies (can differ from the request when capped or floor-limited).
     public var effectiveRateKgPerWeek: Double
     public var offsetKcal: Double
-    /// The request exceeded 1.0%/0.5% of body weight per week and was capped.
+    /// The request exceeded 1.5%/0.5% of body weight per week and was capped.
     public var rateCapped: Bool
     /// The calories would have fallen below the coach floor, so the rate was cut back instead.
     public var floorLimited: Bool

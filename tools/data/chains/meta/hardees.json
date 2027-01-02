@@ -1,0 +1,17 @@
+{
+ "chain": "Hardee's",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.hardees.com/nutritional-info", "what": "Hardee's Nutrition Information page ('Updated December 4, 2026'), linked as 'Nutritional Info' in the site footer. 8 tables, 119 menu entries.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every row of the page was copied as printed. Serving size is in grams for food. Fountain drinks print only a number in the serving column, which is the cup size in fluid ounces; coffee, milk and bottled drinks give their size in the name instead. Names printed as '- Single/Double/Kids/Small/Medium/Large' use that as the serving. A dash on the page is left empty. The Breakfast Bites / Breakfast Extras table is empty on the page. Kids meal rows include fries but not the drink (page footnote). Hardee's publishes no per-topping or per-patty nutrition, so everything is a whole item. Allergens were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": ["Single", "Double", "Kids", "Small", "Medium", "Large", "20 oz", "24 oz", "32 oz"],
+  "component_sections": [],
+  "note": "No build-your-own data is published; modifications can't be priced per ingredient from this source."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

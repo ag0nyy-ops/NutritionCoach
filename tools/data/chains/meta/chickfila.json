@@ -1,0 +1,16 @@
+{
+ "chain": "Chick-fil-A",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.chick-fil-a.com/nutrition-allergens", "what": "Official Nutrition & Allergens page (nutrition table view)", "used_for": "every row"}
+ ],
+ "extraction_note": "Copied from the official table as shown in the browser. Each item row is the size the table lists by default (its 'view all options' sizes, like nugget counts and drink sizes, were not opened). Catering trays and catering drinks were left out. The page says values are for standard recipes and don't include customizations.",
+ "ordering_model": {
+  "type": "fixed_menu_with_components",
+  "component_sections": ["Buns", "Proteins", "Sandwich Toppings", "Salad Toppings", "Soup Toppings", "Dipping Sauces", "Dressings"],
+  "note": "Chick-fil-A publishes full panels for buns, filets, cheeses, lettuce, tomato, bacon, sausage, toppings, sauces and dressings, so a sandwich change (no bun, add cheese, swap filet) can be logged from these rows. Pickles and butter on the bun are not listed separately; 'Buttery White Bun' vs 'White Bun (Unbuttered)' covers the butter."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt or sticker glossary found. Leave codes unmapped until confirmed."},
+ "default_kind": "item"
+}

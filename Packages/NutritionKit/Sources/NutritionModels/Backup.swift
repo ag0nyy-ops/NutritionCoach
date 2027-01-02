@@ -266,7 +266,7 @@ public enum BackupSettings {
         SettingsKey.profileSex, SettingsKey.profileBirth, SettingsKey.profileHeightCm, SettingsKey.profileActivity,
         SettingsKey.strategyMacros, SettingsKey.strategySchedule, SettingsKey.strategyPhases, SettingsKey.checkInWeekday,
         SettingsKey.aggressiveStart, SettingsKey.onboardingDone, SettingsKey.lastTrendKg, SettingsKey.lastPhaseApplied,
-        SettingsKey.mealNames, SettingsKey.changeWindow, SettingsKey.showRaw, SettingsKey.show7Day, SettingsKey.showWeekly,
+        SettingsKey.mealNames, SettingsKey.nutrientTargets, SettingsKey.changeWindow, SettingsKey.showRaw, SettingsKey.show7Day, SettingsKey.showWeekly,
         SettingsKey.reminderMinutes, HealthNutrition.writeKey,
     ]
 

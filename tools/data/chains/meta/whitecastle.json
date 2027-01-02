@@ -1,0 +1,21 @@
+{
+ "chain": "White Castle",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.whitecastle.com/about-us/restaurant-menu-nutrition-information",
+   "what": "White Castle's official Restaurant Menu Nutrition Information page (linked from https://www.whitecastle.com/about-us/allergens-and-ingredients). A menu-item selector with 209 entries in 11 groups; each entry shows serving size (g, or fl oz for drinks), calories, fat calories, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars, protein and vitamin/mineral percentages.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every entry of the selector was read as shown on the page ('<5' kept as printed). The vitamin and mineral percentages and the allergen tab were left out. The page notes that slider weights are taken before cooking, that sodium in drinks varies with local water, and that Coca-Cola provided the values for its drinks. Serving sizes are grams for food and fluid ounces for drinks and shakes. Regional versions (New York / New Jersey, Chicago, Columbus and other city shakes, AZ/FL fries) are separate rows named as the site names them. The three 'Chocolate Shake - St. Louis only' entries under BIG RED fountain have soda-like values (no fat or protein) and are kept as printed with a note; the real St. Louis shakes are in the Shakes section. Condiments are components.",
+ "ordering_model": {
+  "type": "fixed_items",
+  "sizes": ["small", "medium", "large / sack (serves 3)"],
+  "component_sections": ["Condiments"],
+  "note": "Sliders come as listed (cheese, double, bacon, jalapeño and smoked cheddar variants each have their own row); sides come in small, medium and sack sizes; drinks and shakes in small, medium and large. Condiments come in tubs or packets."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

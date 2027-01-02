@@ -1,0 +1,42 @@
+{
+ "chain": "Taco Bell",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.tacobell.com/nutrition/info",
+   "what": "Official 'Full Nutrition Info' page; its table is served by an embedded vendor frame (nutritionix.com/taco-bell/menu/premium), marked 'Last Updated: 12/11/2026'",
+   "used_for": "every full-panel item row"
+  },
+  {
+   "url": "https://www.tacobell.com/food/tacos/crunchy-taco-supreme",
+   "what": "Official order page for the Crunchy Taco Supreme",
+   "used_for": "the customization groups and the 'Adds N Cal' value of each add-on and sauce"
+  }
+ ],
+ "extraction_note": "Whole full-nutrition table copied on 2026-12-14 (573 rows incl. 20 section headers) from the table embedded on tacobell.com, checked by row count, length and character sum. Every section is in: New, Cantina Chicken, Tacos, Burritos, Nachos, Quesadillas, Specialties, Sides & Sweets, Drinks, Live Mas Cafe, Luxe Value Menu, Veggie Cravings, regional Breakfast, Cantina and Las Vegas Cantina menus with beer, wine and spirits, Dirty Sodas, and fountain drinks by size. Values as printed ('<1', '<5' kept as text; thousands commas removed); ® and ™ dropped from names. Items listed in several sections appear once per section. Taco Bell publishes no per-ingredient full panel; add-on rows are calories only, measured on a Crunchy Taco Supreme order page, and other items may use a different add-on portion.",
+ "ordering_model": {
+  "type": "fixed_menu_with_modifiers",
+  "groups_on_order_page": [
+   "Make it Fresco (replace dairy and mayo-sauces with pico de gallo)",
+   "Popular Upgrades",
+   "What's Included (each included ingredient is a dropdown)",
+   "Add Ons",
+   "Sauces"
+  ],
+  "crunchy_taco_supreme_included": [
+   "Seasoned Beef",
+   "Tomatoes",
+   "Lettuce",
+   "Reduced-Fat Sour Cream",
+   "Cheese"
+  ]
+ },
+ "modifier_vocabulary": {
+  "confirmed": [
+   "Fresco (official menu wording)"
+  ],
+  "note": "The 'What's Included' dropdown options (likely regular/light/extra/none) were not opened, and no official receipt glossary was found. Leave other receipt codes unmapped until confirmed."
+ },
+ "default_kind": "item"
+}

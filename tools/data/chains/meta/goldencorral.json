@@ -1,0 +1,26 @@
+{
+ "chain": "Golden Corral",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.goldencorral.com/nutrition/",
+   "what": "The nutrition facts table on Golden Corral's own site: serving size, gram weight, calories, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein per item.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the table was read from the page; rows repeated under the same category, name and serving are kept once. Names and values are as published. Buffet offerings vary by location.",
+ "ordering_model": {
+  "type": "buffet",
+  "component_sections": [
+   "Sauces and Condiments",
+   "Salad, Toppings & Dressings"
+  ],
+  "note": "A buffet: each food is listed per published serving."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

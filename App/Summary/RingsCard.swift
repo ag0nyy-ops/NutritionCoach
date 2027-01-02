@@ -1,6 +1,7 @@
 import SwiftUI
 import NutritionCore
 import NutritionModels
+import HealthDesign
 
 /// What a Summary ring (and the detail screen behind it) shows.
 enum RingMetric: String, CaseIterable, Identifiable, Hashable {
@@ -22,8 +23,8 @@ extension Macro {
 }
 
 /// The Today card: four separate concentric rings on the left (calories outermost, then the macros by their share of the target calories),
-/// the matching stats on the right in the same order and colours. Flat, thin, butt-ended strokes with a gap between rings and no end glyphs:
-/// deliberately not Apple's Activity rings. A full ring stays a full ring (no second lap); calories past the target change colour instead.
+/// the matching stats on the right in the same order and colours, laid out like the Fitness app's ring card: the name in the primary colour,
+/// the numbers rounded and in the ring's colour. The ring style is `RingStyle.current` (round-capped, gradient rings that lap past 100%).
 struct RingsCard: View {
     let eaten: Nutrition
     let target: DailyTarget?
@@ -39,42 +40,62 @@ struct RingsCard: View {
     @ScaledMetric(relativeTo: .caption2) private var unitSize: CGFloat = 10
     @ScaledMetric(relativeTo: .title3) private var leftSize: CGFloat = 22
     @ScaledMetric(relativeTo: .largeTitle) private var ringSize: CGFloat = 160
+    /// The narrowest the stats column may get beside the rings. Below this (big text, Bold Text, Display Zoom, a small phone) the stats go
+    /// under the rings instead, so the numbers are never squeezed onto two lines or shrunk to nothing.
+    @ScaledMetric(relativeTo: .title) private var minColumn: CGFloat = 120
+    @ScaledMetric(relativeTo: .body) private var padding: CGFloat = 20
 
     private var order: [RingMetric] {
         [.calories] + MacroRingOrder.order(protein: target?.protein ?? 0, carbs: target?.carbs ?? 0, fat: target?.fat ?? 0).map(RingMetric.init)
     }
 
-    private var calFraction: Double { fraction(.calories) }
     private var isEmpty: Bool { target == nil && eaten.kcal == 0 }
 
     var body: some View {
         let left = target.map { $0.kcal - eaten.kcal }
         let over = (left ?? 0) < 0
-        let stacked = typeSize.isAccessibilitySize
-        let layout = stacked ? AnyLayout(VStackLayout(alignment: .center, spacing: 16)) : AnyLayout(HStackLayout(alignment: .center, spacing: 16))
-        layout {
-            rings(over: over)
-            Group {
-                if isEmpty { emptyColumn } else {
-                    VStack(alignment: .leading, spacing: 7) {
-                        ForEach(Array(order.enumerated()), id: \.element) { i, m in stat(m, over: over).padding(.trailing, i == 0 && onOpen != nil ? 14 : 0) }
-                        footer(left: left, over: over)
+        Group {
+            if typeSize.isAccessibilitySize { stacked(left: left, over: over) }
+            else {
+                // beside the rings when the column gets at least `minColumn`, otherwise under them (ViewThatFits compares ideal widths:
+                // the rings' fixed size plus the column's `minColumn`)
+                ViewThatFits(in: .horizontal) {
+                    HStack(alignment: .center, spacing: 18) {
+                        rings(over: over, side: min(ringSize, 172))
+                        statsColumn(left: left, over: over).frame(minWidth: 0, idealWidth: minColumn, maxWidth: .infinity, alignment: .leading)
                     }
+                    stacked(left: left, over: over)
                 }
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
         }
         .animation(.smooth(duration: 0.6), value: order)
-        .foodCard(padding: 16)
+        .foodCard(padding: min(padding, 28))          // more room at bigger text, but not so much the card turns into margins
         .overlay(alignment: .topTrailing) {
-            if onOpen != nil { Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary).padding(14) }
+            if onOpen != nil { Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary).padding(16) }
         }
-        .contentShape(.rect(cornerRadius: 20))
+        .contentShape(.rect(cornerRadius: Theme.Radius.card))
         .onTapGesture { onOpen?(.calories) }
         .sensoryFeedback(trigger: order.filter { fraction($0) >= 1 }.count) { old, new in new > old ? .impact(weight: .light) : nil }          // a ring just crossed 100%
         .accessibilityElement(children: .ignore)
         .accessibilityAddTraits(onOpen == nil ? [] : .isButton)
         .accessibilityLabel(accessibility(left: left))
+    }
+
+    /// The rings centred on top, the stats full width under them.
+    private func stacked(left: Double?, over: Bool) -> some View {
+        VStack(alignment: .center, spacing: 18) {
+            rings(over: over, side: min(ringSize, 220))
+            statsColumn(left: left, over: over).frame(maxWidth: .infinity, alignment: .leading)
+        }
+    }
+
+    @ViewBuilder private func statsColumn(left: Double?, over: Bool) -> some View {
+        if isEmpty { emptyColumn } else {
+            VStack(alignment: .leading, spacing: 9) {
+                ForEach(Array(order.enumerated()), id: \.element) { i, m in stat(m, over: over).padding(.trailing, i == 0 && onOpen != nil ? 16 : 0) }
+                footer(left: left, over: over)
+            }
+        }
     }
 
     /// Nothing logged and no target yet: say what to do instead of showing a column of zeros.
@@ -88,11 +109,12 @@ struct RingsCard: View {
 
     // MARK: rings
 
-    private func rings(over: Bool) -> some View {
+    private func rings(over: Bool, side: CGFloat) -> some View {
         let specs = order.map { m in
             RingSpec(id: m.rawValue, fraction: fraction(m), color: m.color, metric: RingColorMetric(rawValue: m.rawValue), glyph: m.glyph)
         }
-        return ConcentricRings(rings: specs, size: typeSize.isAccessibilitySize ? min(ringSize, 220) : min(ringSize, 200)) { id in if let m = RingMetric(rawValue: id) { onOpen?(m) } }
+        return ConcentricRings(rings: specs, size: side) { id in if let m = RingMetric(rawValue: id) { onOpen?(m) } }
+            .accessibilityIgnoresInvertColors()          // Smart Invert would flip the ring colours into their opposites, like it leaves Fitness's rings alone
     }
 
     private func fraction(_ m: RingMetric) -> Double {
@@ -106,10 +128,10 @@ struct RingsCard: View {
         let color = m.color
         let v = m.value(eaten), t = m.target(target)
         return VStack(alignment: .leading, spacing: 0) {
-            Text(m.title).font(.caption.weight(.bold))
-            (Text(NumFmt.grouped(v)).font(.system(size: numberSize, weight: .bold)).monospacedDigit()
-             + Text(t.map { " / \(NumFmt.grouped($0))" } ?? "").font(.system(size: targetSize, weight: .semibold)).monospacedDigit()
-             + Text(" \(m.unit.uppercased())").font(.system(size: unitSize, weight: .bold))).rolling(v)
+            Text(m.title).font(.caption.weight(.bold)).foregroundStyle(.primary)
+            (Text(NumFmt.grouped(v)).font(.system(size: numberSize, weight: .bold, design: .rounded)).monospacedDigit()
+             + Text(t.map { " / \(NumFmt.grouped($0))" } ?? "").font(.system(size: targetSize, weight: .semibold, design: .rounded)).monospacedDigit()
+             + Text(" \(m.unit.uppercased())").font(.system(size: unitSize, weight: .bold, design: .rounded))).rolling(v)
                 .lineLimit(typeSize.isAccessibilitySize ? 3 : 1).minimumScaleFactor(0.55)
         }
         .foregroundStyle(color)
@@ -117,12 +139,17 @@ struct RingsCard: View {
 
     @ViewBuilder private func footer(left: Double?, over: Bool) -> some View {
         if let left {
-            HStack(alignment: .firstTextBaseline, spacing: 5) {
-                Text(NumFmt.grouped(abs(left))).font(.system(size: leftSize, weight: .bold)).monospacedDigit().rolling(left)
-                Text(over ? "kcal over" : "kcal left").font(.subheadline.weight(.medium)).foregroundStyle(.secondary)
+            // The number never wraps: one line, shrinking a little at most. When it and its label don't fit side by side (bigger text,
+            // Bold Text, a narrow column), the label goes under the number instead of the number breaking across two lines.
+            let number = Text(NumFmt.grouped(abs(left))).font(.system(size: leftSize, weight: .bold, design: .rounded)).monospacedDigit()
+                .lineLimit(1).minimumScaleFactor(0.75).rolling(left)
+            let label = Text(over ? "kcal over" : "kcal left").font(.subheadline.weight(.medium)).foregroundStyle(.secondary).lineLimit(1)
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .firstTextBaseline, spacing: 5) { number.fixedSize(); label.fixedSize() }
+                VStack(alignment: .leading, spacing: 0) { number; label.minimumScaleFactor(0.8) }
             }
-            .foregroundStyle(over ? Color(rgb: RingOvershoot.color(for: .calories, progress: calFraction)) : Color.primary)
-            .padding(.top, 2)
+            .foregroundStyle(over ? Color.caloriesOver : Color.primary)          // the readable "over" colour (it deepens in light mode and under Increase Contrast), same as the Food tab
+            .padding(.top, 4)
         } else {
             Text("Set up your plan to see what's left.").font(.footnote).foregroundStyle(.secondary)
         }
@@ -135,3 +162,38 @@ struct RingsCard: View {
         return parts.joined(separator: ", ")
     }
 }
+
+#if DEBUG
+// The card at the widths an iPhone can give it (320 = Display Zoom on a 6.1" phone, 375 = Zoom on a Pro / an SE, 393 and 440 = standard)
+// and at the text sizes, Bold Text and dark mode. The "kcal left" number must stay on one line in every cell.
+private struct RingsCardMatrix: View {
+    let sizes: [DynamicTypeSize]
+    var bold = false
+    private let target = DailyTarget(effectiveFrom: .now, kcal: 2350, protein: 185, carbs: 245, fat: 70)
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 24) {
+                ForEach(sizes, id: \.self) { size in
+                    ForEach([320, 375, 393, 440] as [CGFloat], id: \.self) { width in
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("\(String(describing: size)) · \(Int(width)) pt\(bold ? " · bold" : "")").font(.caption.monospaced()).foregroundStyle(.secondary)
+                            RingsCard(eaten: Nutrition(kcal: 1182, protein: 128, carbs: 136, fat: 38), target: target, onOpen: { _ in })
+                                .padding(.horizontal, Theme.Spacing.screenMargin)
+                                .frame(width: width)
+                                .dynamicTypeSize(size)
+                                .environment(\.legibilityWeight, bold ? .bold : .regular)
+                        }
+                    }
+                }
+            }
+            .padding(.vertical)
+        }
+        .healthPage()
+    }
+}
+
+#Preview("Rings card · standard sizes") { RingsCardMatrix(sizes: [.xSmall, .large, .xLarge, .xxLarge, .xxxLarge]) }
+#Preview("Rings card · Bold Text") { RingsCardMatrix(sizes: [.large, .xxLarge, .xxxLarge], bold: true) }
+#Preview("Rings card · accessibility sizes") { RingsCardMatrix(sizes: [.accessibility1, .accessibility3, .accessibility5]) }
+#Preview("Rings card · dark") { RingsCardMatrix(sizes: [.large, .xxxLarge]).preferredColorScheme(.dark) }
+#endif

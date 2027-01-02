@@ -1,0 +1,17 @@
+{
+ "chain": "Mellow Mushroom",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.nutritionix.com/mellow-mushroom/menu/premium", "what": "Mellow Mushroom's Interactive Nutrition Menu, hosted by its nutrition vendor Nutritionix ('Last Updated: 12/11/2026'): calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein per row.", "used_for": "every row"},
+  {"url": "https://www.nutritionix.com/mellow-mushroom/portal", "what": "Mellow Mushroom's Nutrition Portal, linked as 'Nutrition' from the mellowmushroom.com footer (e.g. https://www.mellowmushroom.com/locations/ga/rome/238-broad-st/); it links the Interactive Nutrition Menu above.", "used_for": "source link"}
+ ],
+ "extraction_note": "Every row of the 12/11/2026 table was copied as printed ('<1', '<5' kept). Section notes (wing flavors are sauce or rub only; pizza slices are per slice, Small = 1 of 4, Medium and Large = 1 of 8; subs use a French hoagie) are kept on their rows. Sizes in names (counts, slice sizes, half/whole/regular, tray sizes, wing counts for sauces) were moved into serving. The Toast Points row repeated under Miscellaneous with the same values is kept once (Munchies). The crust rows give only a size; their values are on the per-slice scale of the topping rows. Meats and pizza sauces are not in this table, and it prints no serving weights. Coke Zero is printed with 75 in the trans fat column and 0 sodium; kept as printed and noted. Names are as published, typos included.",
+ "ordering_model": {
+  "type": "build_your_own_pizza",
+  "component_sections": ["Wing Flavors", "Boneless Wing Flavors", "Wing Dipping Sauce", "Cheeses", "Fruits & Veggies", "Miscellaneous", "Salad Bases", "Salad Dressings"],
+  "note": "Specialty pizzas are items per slice. To build a pizza, add a crust row (per slice, by size) plus cheese and topping rows for the same slice size, times the number of slices. Wings are listed plain: add the flavor row for the same wing count and a dipping sauce row. Topping rows with no slice size are other portions (salads, subs, calzones). Subs are listed on a French hoagie; Bread Multi Grain and Hoagie Roll rows let you swap the bread."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

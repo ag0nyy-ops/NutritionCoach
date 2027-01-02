@@ -1,0 +1,27 @@
+{
+ "chain": "McAlister's Deli",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.nutritionix.com/mcalisters-deli/menu/premium",
+   "what": "McAlister's Deli's interactive nutrition menu run by Nutritionix (last updated 12/11/2026), linked from mcalistersdeli.com/nutrition: calories, calories from fat, total, saturated and trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the menu's table was read from the page. Portions printed in names (6-inch, 12-inch, Choose 2, gallons) stay in the name. '<' values are kept.",
+ "ordering_model": {
+  "type": "build_your_own_sandwich_plus_fixed_menu",
+  "component_sections": [
+   "Sandwich Bread, Cheeses, Meats, Condiments, Toppings",
+   "Salad Dressings",
+   "Soup Garnishes"
+  ],
+  "note": "Dishes are listed as published."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

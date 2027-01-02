@@ -1,0 +1,16 @@
+{
+ "chain": "True Food Kitchen",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Nutritional-Guide-Summer-2026.pdf", "what": "True Food Kitchen 'Summer 2026 Nutritional Guide' (10 pages, every page footed 'Summer 2026'; its disclaimer says values are current as of September 2025), linked as 'Download Guide' and 'Seasonal Menu Nutritional & Allergen Guide - click to open' from https://www.truefoodkitchen.com/nutritionalguide/ (reached from /nutrition).", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed; the allergen notes column was dropped except for its 'Analysis and allergens do not include the choice of protein/side/milk' line, which is kept as a note. The guide's columns are calories, fat, saturated fat, cholesterol, sodium, carbs, fiber, sugars, protein: it has no trans fat and no calories-from-fat column, so those are blank. Ranges (Tender Plate, Matcha Latte) are kept as printed. An asterisk ('may be served raw or undercooked') is kept as a note. Dip and sauce sizes, muffin counts and mimosa/wine pours are in serving. 'Sustainably - Raised' was joined to 'Sustainably-Raised'. The page's embedded viewer also shows a file uploaded in September 2026 (September_2026-Nutritional-Guide.pdf) whose pages are labelled Spring/April 2026; the dated-later Summer 2026 guide was used.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Sides"],
+  "note": "Bowls and some salads are listed without the choice of protein: add an add-on protein row (Bowls section). Burgers and kids' burger/tender plates are listed without the choice of side: add a Sides row. Coffee drinks are listed without the choice of milk. Salads are also listed with no dressing."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

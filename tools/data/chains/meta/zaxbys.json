@@ -1,0 +1,17 @@
+{
+ "chain": "Zaxby's",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://www.zaxbys.com/uploads/ZAX_NAI_Guide_Digital_2_01ab6bbb57.pdf", "what": "Zaxby's Nutrition & Allergen Guide ('Revised in November 2025'), linked as Nutrition/Allergens on zaxbys.com/menu. Page 1 is nutrition, page 2 allergens.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every row was copied as printed. Columns: Calories, Total Fat, Saturated Fat, Trans Fat, Cholesterol, Sodium, Total Carbohydrates, Dietary Fiber, Sugars, Protein; the guide has no serving-size or calories-from-fat column, so those are left empty except where a section label gives a portion (sauces 2 oz or 8 oz by volume, dry rubs 0.7 oz, dressings 1 oz packet, wings and fingers by the piece, kids milk and juice in oz). Section labels are printed rotated down the page edge; rows were matched to them by position. The dip-cup vs 2 oz split in the sauces block follows the label positions and the values (the 2 oz wing sauces are a quarter of their 8 oz rows). Three values carry a 't' footnote mark the guide doesn't explain (Garden Cobb Zalad protein, Boneless Wings Meal (5) calories, Chicken Bacon Ranch Loaded Fries protein); the number was kept. Add Bacon (2 Slices) prints 38 g fat for 60 calories and the peach teas print more sugar than carbs; kept as printed and noted. Drink cup sizes (Kidz, Small, Medium, Large, Gallon) are not given in ounces. Allergen page items with no nutrition row (half orders of cheesecake and white cheddar bites, tater chips basket) were left out. Allergen columns were left out.",
+ "ordering_model": {
+  "type": "menu_items",
+  "sizes": ["Kidz", "Small", "Medium", "Large", "Gallon", "Regular", "1 piece", "5 pieces"],
+  "component_sections": ["Sandwich add-ons", "Sauces (dip cups)", "Sauces (2 oz portion)", "Sauces (8 oz portion)", "Dry rubs (0.7 oz portion)", "Dressings (1 oz packet)"],
+  "note": "Wings and chicken fingers are given per piece and per 5, plain or tossed in each sauce, so a wing or finger order can be built by piece count and sauce. A la carte wings and Buffalo fingers exclude Ranch, and a la carte fingers exclude Zax Sauce; add those from the sauce rows. Plates and meals exclude the drink. Buffalo items use Tongue Torch by default."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found. The guide writes Hot Honey Mustard as HHM in wing rows."},
+ "default_kind": "item"
+}

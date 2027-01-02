@@ -1,0 +1,16 @@
+{
+ "chain": "Slim Chickens",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.slimchickens.com/nutritional-and-allergen-info", "what": "Slim Chickens 'Nutritional & Allergen Info' page (HTML nutrition table, undated, read 2026-12-31), linked as 'Nutrition & Allergies' from every page of slimchickens.com.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied from the page's HTML (one block per item: serving size, grams, calories, fat calories and nutrients). Tenders, wings and tender bites are printed per piece. Sizes in the names (Regular/Large, Small/Large Crowd, drink ounces) were split into serving; crowd sizes are catering. 'Boneless Haul' and the Kids 4 Piece Tender Bites Meal show only calorie ranges on the page, so they have no rows. Values are as printed.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Tenders & Wings", "Tender Bites", "Chicken & Waffles", "Sides", "Sauces & Dressings"],
+  "note": "Tender, wing and bite meals are built from per-piece rows: multiply by the piece count, then add the meal's sides (Texas Toast, a side), a 1.5 fl oz sauce and a drink. Chicken & Waffles = tenders + Waffle + Syrup + Whipped Butter. Sandwiches, wraps, salads, mac bowls, drinks, shakes and desserts are listed whole."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

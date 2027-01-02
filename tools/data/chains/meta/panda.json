@@ -1,0 +1,32 @@
+{
+ "chain": "Panda Express",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.pandaexpress.com/nutritioninformation",
+   "what": "Panda Express's official Nutrition & Allergen Information page (HTML table, linked as \"Nutrition & Allergens\" from the site footer). It gives a portion in ounces for every base, entree, side, sauce and drink, plus allergen marks.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "The whole table was copied row by row as printed and checked against the page by checksum. Columns: portion, calories, fat calories, total/saturated/trans fat, cholesterol, sodium, carbs, fiber, sugars, protein (no potassium). Portions in ounces go into serving; grams only where the site prints them (sauce packets, fortune cookie). The Panda Crafted Beverages row prints ranges across flavors and is kept as printed. '*' marks regional or limited-time entrees and '**' regional drinks; both are in the notes. Names were changed from all caps to title case and the registered mark was dropped.",
+ "ordering_model": {
+  "type": "build_a_plate",
+  "component_sections": [
+   "Base",
+   "Vegetables",
+   "Chicken",
+   "Chicken Breast",
+   "Beef",
+   "Seafood",
+   "Sauces & More",
+   "Cub Meal sections"
+  ],
+  "note": "Bowls and plates are built from a base (chow mein, rice, super greens) plus one or more entrees, so each base and entree is a component with its own portion in ounces as the site lists it (bases 12 oz, super greens base 10 oz, entrees about 3.5 to 6.7 oz). The page does not say how many portions a bowl, plate or bigger plate holds, so the app should log each scoop against these portions. The three Cub Meals list their own smaller portions."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No receipt modifier wording was found on an official Panda Express page."
+ },
+ "default_kind": "item"
+}

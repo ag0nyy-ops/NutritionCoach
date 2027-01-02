@@ -18,6 +18,11 @@
 	<string>1.0</string>
 	<key>CFBundleVersion</key>
 	<string>1</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_nutritionsync._tcp</string>
+		<string>_nutritionpair._tcp</string>
+	</array>
 	<key>USDAFDCAPIKey</key>
 	<string>$(USDA_FDC_API_KEY)</string>
 </dict>

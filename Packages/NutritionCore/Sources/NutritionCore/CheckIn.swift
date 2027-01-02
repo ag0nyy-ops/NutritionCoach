@@ -64,7 +64,9 @@ public enum CheckInEngine {
         let unit = i.unit
         var flags: [CheckInFlag] = []
         var notes: [String] = []
-        func macros(_ kcal: Double, protect: Bool = false) -> MacroTargets { MacroSplit.compute(kcal: kcal, weightKg: i.weightKg, settings: i.macroSettings, protectProtein: protect) }
+        // a planned fast cut (over 1% of body weight a week) keeps protein at its full g/kg, the same as a typed aggressive cut
+        let fastCut = StrategyLimits.isFastCut(kind: i.kind, kgPerWeek: i.planRateKgPerWeek, weightKg: i.weightKg)
+        func macros(_ kcal: Double, protect: Bool = false) -> MacroTargets { MacroSplit.compute(kcal: kcal, weightKg: i.weightKg, settings: i.macroSettings, protectProtein: protect || fastCut) }
         func rate(_ kg: Double) -> String { CoachFmt.rate(kg, unit) }
         func proposal(_ action: CheckInAction, _ kcal: Double, _ headline: String, protect: Bool = false) -> CheckInProposal {
             CheckInProposal(action: action, currentKcal: i.currentKcal, newKcal: kcal, macros: macros(kcal, protect: protect), headline: headline, reasons: notes,
@@ -139,7 +141,7 @@ public enum CheckInEngine {
         }
         if i.weekCompleteDays < 4 {
             flags.append(.badLogging)
-            notes.append("Only \(i.weekCompleteDays) of the last 7 days counted. A day counts once you mark it complete in the Food Log, and days with implausibly low or high calories are ignored.")
+            notes.append("Only \(i.weekCompleteDays) of the last 7 days counted. A day counts once it has ended with food logged, and days with implausibly low or high calories are ignored.")
             return proposal(.keep, i.currentKcal, "Too few complete days this week to adjust. Keeping your targets.")
         }
 

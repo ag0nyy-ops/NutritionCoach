@@ -1,0 +1,1433 @@
+{
+ "chain": "Chipotle",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "url": "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf",
+   "what": "Official US nutrition facts PDF (linked as 'Full Nutrition Facts' from the live calculator); document codes say OCT-2024-US",
+   "used_for": "all full-panel rows"
+  },
+  {
+   "url": "https://www.chipotle.com/nutrition-calculator/burrito-bowl",
+   "what": "Live nutrition calculator",
+   "used_for": "category structure, Smoked Brisket, Chili Lime Chips, large salsas; cross-check of main rows (all matched the PDF, calculator rounds fat to whole grams)"
+  }
+ ],
+ "extraction_note": "PDF text was extracted with a text-conversion step, not typed by hand from the image; numbers should be spot-checked against the PDF before shipping. Values are as printed ('<1' kept as text). Fountain sodas were left out: they differ by restaurant (Coca-Cola or Pepsi lineup).",
+ "ordering_model": {
+  "type": "build_your_own",
+  "entrees": [
+   "Burrito",
+   "Burrito Bowl",
+   "Quesadilla",
+   "Salad",
+   "Tacos (3)",
+   "High Protein Menu",
+   "Kid's Meal"
+  ],
+  "steps": [
+   {
+    "step": "Protein or Veggie",
+    "rule": "choose up to two (calculator: 'choose any two'); Veggie includes guacamole",
+    "options": [
+     "Smoked Brisket (limited time)",
+     "Chicken",
+     "Steak",
+     "Beef Barbacoa",
+     "Carnitas",
+     "Sofritas",
+     "Veggie"
+    ]
+   },
+   {
+    "step": "Rice",
+    "options": [
+     "White Rice",
+     "Brown Rice",
+     "No Rice"
+    ]
+   },
+   {
+    "step": "Beans",
+    "options": [
+     "Black Beans",
+     "Pinto Beans",
+     "No Beans"
+    ]
+   },
+   {
+    "step": "Top Things Off",
+    "options": [
+     "Guacamole",
+     "Fresh Tomato Salsa (mild)",
+     "Roasted Chili-Corn Salsa (medium)",
+     "Tomatillo-Green Chili Salsa (medium)",
+     "Tomatillo-Red Chili Salsa (hot)",
+     "Sour Cream",
+     "Fajita Veggies",
+     "Cheese",
+     "Romaine Lettuce",
+     "Queso Blanco"
+    ]
+   },
+   {
+    "step": "Chips & Dips / Single Sides / High Protein Cups",
+    "options": [
+     "see sides rows"
+    ]
+   }
+  ],
+  "base_by_entree": {
+   "Burrito": "Flour Tortilla (burrito)",
+   "Quesadilla": "Flour Tortilla (burrito size per online menu; not stated in PDF)",
+   "Salad": "Supergreens Salad Mix + Chipotle-Honey Vinaigrette on the side",
+   "Tacos": "3 Flour Tortilla (taco) or Crispy Corn Tortilla",
+   "Burrito Bowl": "no base"
+  },
+  "standard_portions_note": "Each row's serving is the standard scoop: proteins, rice, beans 4 oz; fajita veggies 2 oz; cheese 1 oz; sour cream 2 oz; queso (entree) 2 oz; guac 4 oz; salsas 4 oz (fresh, corn) or 2 fl oz (tomatillo). Kids portions are listed separately.",
+  "quesadilla_note": "Quesadilla tortilla size not confirmed from an official source; left to the app."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "Not confirmed from an official Chipotle source: the online builder needs a chosen store before it shows portion options (light/extra/double/side), and no official receipt glossary was found. Leave unmapped until confirmed."
+ },
+ "rows": [
+  {
+   "section": "base",
+   "name": "Flour Tortilla (burrito)",
+   "kind": "component",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 320,
+    "fat_g": 9,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 600,
+    "carb_g": 50,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "base",
+   "name": "Flour Tortilla (taco)",
+   "kind": "component",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 13,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "base",
+   "name": "Crispy Corn Tortilla",
+   "kind": "component",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "base",
+   "name": "Supergreens Salad Mix",
+   "kind": "component",
+   "serving": "3 oz",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 3,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "rice",
+   "name": "Cilantro-Lime White Rice",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "rice",
+   "name": "Cilantro-Lime Brown Rice",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 36,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "beans",
+   "name": "Black Beans",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 22,
+    "fiber_g": 7,
+    "sugar_g": 2,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "beans",
+   "name": "Pinto Beans",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 210,
+    "carb_g": 21,
+    "fiber_g": 8,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "protein",
+   "name": "Chicken",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 180,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 310,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "protein",
+   "name": "Steak",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 330,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "protein",
+   "name": "Barbacoa",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 7,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 530,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "protein",
+   "name": "Carnitas",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 210,
+    "fat_g": 12,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 450,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "protein",
+   "name": "Sofritas",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 10,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 560,
+    "carb_g": 9,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "protein",
+   "name": "Fajita Vegetables",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "salsa",
+   "name": "Fresh Tomato Salsa",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 25,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 550,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "salsa",
+   "name": "Roasted Chili-Corn Salsa",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 16,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "salsa",
+   "name": "Tomatillo-Green Chili Salsa",
+   "kind": "component",
+   "serving": "2 fl oz",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "salsa",
+   "name": "Tomatillo-Red Chili Salsa",
+   "kind": "component",
+   "serving": "2 fl oz",
+   "nutrients": {
+    "cal": 30,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "toppings",
+   "name": "Cheese",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 190,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "toppings",
+   "name": "Sour Cream",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 9,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 30,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "toppings",
+   "name": "Guacamole (topping/side)",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 22,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 370,
+    "carb_g": 8,
+    "fiber_g": 6,
+    "sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "toppings",
+   "name": "Queso Blanco (entree)",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 120,
+    "fat_g": 9,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 250,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "toppings",
+   "name": "Romaine Lettuce (tacos)",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "toppings",
+   "name": "Chipotle-Honey Vinaigrette",
+   "kind": "component",
+   "serving": "2 fl oz",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 16,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 850,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 12,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Chips (regular)",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 540,
+    "fat_g": 25,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 390,
+    "carb_g": 73,
+    "fiber_g": 7,
+    "sugar_g": 1,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Chips (large)",
+   "kind": "component",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 810,
+    "fat_g": 38,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 590,
+    "carb_g": 110,
+    "fiber_g": 11,
+    "sugar_g": 2,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Guacamole (large)",
+   "kind": "component",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 460,
+    "fat_g": 44,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 740,
+    "carb_g": 16,
+    "fiber_g": 12,
+    "sugar_g": 2,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Queso Blanco (side)",
+   "kind": "component",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 240,
+    "fat_g": 18,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 490,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Queso Blanco (large)",
+   "kind": "component",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 480,
+    "fat_g": 37,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1.5,
+    "chol_mg": 120,
+    "sodium_mg": 980,
+    "carb_g": 14,
+    "fiber_g": "<1",
+    "sugar_g": 5,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Flour Tortilla (taco) x2",
+   "kind": "component",
+   "serving": "2 ea",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Flour Tortilla (quesadilla)",
+   "kind": "component",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 13,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Crispy Corn Tortilla x2",
+   "kind": "component",
+   "serving": "2 ea",
+   "nutrients": {
+    "cal": 130,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 19,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Cilantro-Lime Brown Rice",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Cilantro-Lime White Rice",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 2,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Black Beans",
+   "kind": "component",
+   "serving": "3 oz",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 16,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Pinto Beans",
+   "kind": "component",
+   "serving": "3 oz",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 15,
+    "fiber_g": 6,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Fajita Vegetables",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Barbacoa",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 80,
+    "fat_g": 3,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 260,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Chicken",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 90,
+    "fat_g": 3,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 150,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Carnitas",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 220,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Steak",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 3,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 160,
+    "carb_g": "<1",
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Sofritas",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 70,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 280,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Fresh Tomato Salsa",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 310,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Roasted Chili-Corn Salsa",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 40,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Cheese",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 190,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Sour Cream",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 5,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 15,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Guacamole",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 3,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Queso Blanco",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 60,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 125,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Romaine Lettuce",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Mandarins",
+   "kind": "component",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 35,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 7,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Blueberries",
+   "kind": "component",
+   "serving": "1 ea",
+   "nutrients": {
+    "cal": 20,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": "<1",
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Chips",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 140,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 18,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Organic Milk",
+   "kind": "component",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 110,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 125,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Organic Chocolate Milk",
+   "kind": "component",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 160,
+    "fat_g": 3,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 220,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "kids",
+   "name": "Organic Apple Juice",
+   "kind": "component",
+   "serving": "6.75 oz",
+   "nutrients": {
+    "cal": 100,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 22,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Chipotle Iced Tea",
+   "kind": "component",
+   "serving": "22 fl oz",
+   "nutrients": {
+    "cal": 10,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Chipotle Iced Tea",
+   "kind": "component",
+   "serving": "32 fl oz",
+   "nutrients": {
+    "cal": 15,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Chipotle Sweet Iced Tea",
+   "kind": "component",
+   "serving": "22 fl oz",
+   "nutrients": {
+    "cal": 150,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Chipotle Sweet Iced Tea",
+   "kind": "component",
+   "serving": "32 fl oz",
+   "nutrients": {
+    "cal": 220,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 65,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Tractor Berry Agua Fresca",
+   "kind": "component",
+   "serving": "22 fl oz",
+   "nutrients": {
+    "cal": 200,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 50,
+    "fiber_g": 0,
+    "sugar_g": 49,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Tractor Berry Agua Fresca",
+   "kind": "component",
+   "serving": "32 fl oz",
+   "nutrients": {
+    "cal": 290,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Tractor Watermelon Limeade",
+   "kind": "component",
+   "serving": "22 fl oz",
+   "nutrients": {
+    "cal": 230,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 50,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Tractor Watermelon Limeade",
+   "kind": "component",
+   "serving": "32 fl oz",
+   "nutrients": {
+    "cal": 330,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 82,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Tractor Lemonade",
+   "kind": "component",
+   "serving": "22 fl oz",
+   "nutrients": {
+    "cal": 170,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Tractor Lemonade",
+   "kind": "component",
+   "serving": "32 fl oz",
+   "nutrients": {
+    "cal": 250,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 53,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Tractor Mandarin Agua Fresca",
+   "kind": "component",
+   "serving": "22 fl oz",
+   "nutrients": {
+    "cal": 190,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "drinks",
+   "name": "Tractor Mandarin Agua Fresca",
+   "kind": "component",
+   "serving": "32 fl oz",
+   "nutrients": {
+    "cal": 280,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 69,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "protein",
+   "name": "Smoked Brisket (limited time; calculator shows cal/fat/protein/carbs only)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "fat_g": 27,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": 6,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Chili Lime Chips (calculator shows cal/fat/protein/carbs only)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 550,
+    "fat_g": 27,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": 68,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Large Chili Lime Chips (calculator shows cal/fat/protein/carbs only)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 790,
+    "fat_g": 36,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": 107,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Large Fresh Tomato Salsa (calories only)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Large Tomatillo-Red Chili Salsa (calories only)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Large Tomatillo-Green Chili Salsa (calories only)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 45,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  },
+  {
+   "section": "sides",
+   "name": "Large Roasted Chili-Corn Salsa (calories only)",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "fat_g": null,
+    "sat_fat_g": null,
+    "trans_fat_g": null,
+    "chol_mg": null,
+    "sodium_mg": null,
+    "carb_g": null,
+    "fiber_g": null,
+    "sugar_g": null,
+    "protein_g": null
+   }
+  }
+ ],
+ "counts": {
+  "items": 0,
+  "components": 74
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "chain": "Red Lobster",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://img-ecomm-rl-prod-fye5gqbxdtbghqer.a03.azurefd.net/brandsite/documents/US_Nutrition_11-16-26.pdf",
+   "what": "Red Lobster's U.S. Nutritional Information PDF (valid from 11/16/26, 8 pages), linked as 'Nutritional Information' from the redlobster.com footer. Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer and checksummed. Per the PDF, nutritional content includes fixed sides, condiments and dipping sauces but not side choices, which are listed separately (Sides). '<10' and '<1' are copied as printed. Rows printed identically in several sections are kept once. Lunch, kids and family-size versions are marked in the name. Serving weights are not published. Regional items may vary by location.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "Entrées (Ultimate Feast choices, Shrimp Your Way choices, Crab Your Way and Seafood Boil sauces)",
+   "Sides",
+   "Add To Any Entrée",
+   "Daily Deals (Endless Shrimp choices)",
+   "Family Meals (Family Feast choices, family sauces)",
+   "Dressings & Condiments"
+  ],
+  "note": "Create Your Own Ultimate Feast and Shrimp Your Way are built from the listed choices. Crab Your Way (1 lb) and Seafood Boils take one sauce, shown as its own row. Entrées come with side choices that are logged separately. Every other dish is listed whole."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

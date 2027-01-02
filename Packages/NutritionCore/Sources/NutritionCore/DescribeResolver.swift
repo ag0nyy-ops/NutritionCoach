@@ -28,6 +28,10 @@ public enum DescribeResolver {
         let names = item.query + " " + matched.name
         // a menu item with no published weight: its numbers are per item (on a nominal 100 g), so a count is that many items and a weight is one item
         if matched.isWeightless { return item.unit == nil || item.unit == .serving ? (q * 100, false) : (100, true) }
+        // a size the database lists a portion for ("medium fries", "2 large eggs"): that portion, not a guess
+        if let size = item.size, item.unit == nil || item.unit == .serving || item.unit == .piece, let p = DescribeMatching.portion(size, of: matched) {
+            return (q * p.grams, false)
+        }
         if let unit = item.unit {
             if let g = unit.gramsPerUnit { return (q * g, false) }
             if let ml = unit.millilitersPerUnit {

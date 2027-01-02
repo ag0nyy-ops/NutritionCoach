@@ -1,0 +1,28 @@
+{
+  "chain": "Pizza Hut",
+  "country": "US",
+  "retrieved": "2026-12-14",
+  "sources": [
+    {
+      "url": "https://www.nutritionix.com/pizza-hut/menu/premium",
+      "what": "Pizza Hut's official full-menu nutrition table (page says Last Updated: 12/11/2026). Pizza Hut's own nutrition page, https://www.pizzahut.com/c/content/nutrition, links to it as 'Full Menu Nutrition'; Pizza Hut publishes no other per-item table.",
+      "used_for": "every row"
+    },
+    {
+      "url": "https://www.pizzahut.com/c/content/nutrition",
+      "what": "Pizza Hut's nutrition landing page, which links the full table above.",
+      "used_for": "confirming the table is Pizza Hut's own"
+    }
+  ],
+  "extraction_note": "The whole table was copied as text (1290 lines, 103 section headers) and checked against checksums taken in the page. Values are as printed, '<1' kept. The table gives no gram weights and no added sugar, so serving_g and added_sugar_g are empty. Section notes (salad values exclude dressing except Caesar and Zesty Italian; sandwiches 'shown with' chips or fries; per-slice fractions) are copied into each row's note. Two typos in item names ('; Slice') were fixed to ' Slice'.",
+  "ordering_model": {
+    "type": "build_your_own",
+    "component_sections": ["Crust", "Sauce", "Cheese", "Toppings", "Drizzles & Finishers", "Crust Finisher", "Salad Dressing", "Dipping Sauce", "Wing Sauces", "Sandwich Sides"],
+    "note": "A pizza is crust + sauce + cheese + each topping + drizzle/finisher, all given per slice of a named size and crust (1/4 Personal Pan and Express, 1/6 Big New Yorker, 1/8 most, 1/16 Chicago Tavern-Style). Toppings are for 1 standard topping amount; extra or light amounts are not published. Specialty pizzas are also given whole per slice in the Slices sections. Wing sauces are per 6 traditional or 8 boneless wings."
+  },
+  "modifier_vocabulary": {
+    "confirmed": [],
+    "note": "No receipt modifier wording confirmed from Pizza Hut's own pages."
+  },
+  "default_kind": "component"
+}

@@ -1,0 +1,16 @@
+{
+ "chain": "MISSION BBQ",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://mission-bbq.com/wp-content/uploads/MISSION-BBQ-Nutritional-Info.pdf", "what": "MISSION BBQ 'Nutritional Info' PDF (81 pages, document title 'Nutritional Info - Updated 8.2025'; one full nutrient label per menu item, with Per Serving and Per 100g columns), linked as 'Nutritional info' from the restaurant menu page https://mission-bbq.com/menu-b/ (reached from each location page on mission-bbq.com).", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer: each label's Per Serving column (gram weight, calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, total sugars, added sugars where given, protein, potassium). Values are as printed, with the label's two decimals; a '>' in the guide marks a lower bound (some ingredient data missing) and is kept. Labels name fiber three ways; Dietary Fiber is used, else Dietary Fiber (2016), else Total Dietary Fiber, and the row's note says which. The Cucumber and Tomato Salad label has no calories-from-fat line and gives cholesterol in g (0.00). Names were split into item and portion (meat market weight, sandwich meat portion, rib bone count, entree or side salad); the 'Chicken' label names no portion (311 g). Section divider pages give the sections.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Sides", "Seasonal Sides", "Sauces & Dressings"],
+  "note": "Sandwiches, sliders, meat market portions, ribs and Black Plate Specials are items without sides or sauce. Add one Sides or Seasonal Sides row per side and a Sauces & Dressings row per sauce cup (about 1 oz) or dressing. Meat market rows are 8 oz portions of meat alone."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

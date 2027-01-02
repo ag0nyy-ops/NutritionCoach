@@ -1,0 +1,18 @@
+{
+ "chain": "CAVA",
+ "country": "US",
+ "retrieved": "2026-12-14",
+ "sources": [
+  {"url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/c78bed9be8448e2ab700f440f6faa83e/KT6_26_AN_ANGUIDE_RETAIL_T_MKTAN11724.pdf", "what": "CAVA's Nutrition and Allergen Guide PDF, linked as 'Download CAVA's Nutrition and Allergen Guide' on cava.com/nutrition. Pages 1-3 are nutrition; pages 4-6 are allergens.", "used_for": "every row"},
+  {"url": "https://cava.com/menu", "what": "CAVA's menu page, Build Your Own section.", "used_for": "ordering_model"}
+ ],
+ "extraction_note": "Every nutrition row of the guide (pages 1-3) was copied as printed (113 rows). The guide gives no portion weights, so serving_g is empty and servings name the portion type. Curated bowls, pitas, sides and drinks are items; bases, mains, toppings, dips + spreads, dressings and kids' meal parts are components. Two names wrapped onto two lines in the PDF and were joined. Self-service juice and fountain drinks are calculated without ice. The live menu page lists a few ingredients and featured bowls that are not in this guide (for example white sweet potato and Urfa Tahini Caesar dressing); they were left out because no official nutrition was found for them. Allergens were left out.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "sizes": ["Greens + Grains Bowl", "Grains Bowl", "Salad Bowl", "Pita", "Kids Meal"],
+  "component_sections": ["Bases", "Mains", "Toppings", "Dips + Spreads", "Dressings", "Kids Meal"],
+  "note": "From cava.com/menu: a Grains Bowl starts on saffron basmati rice, brown rice or black lentils; a Salad Bowl on arugula, baby spinach, romaine, Super Greens or Power Greens; a Greens + Grains Bowl mixes the two; a Pita is filled the same way. Then add a main, toppings, dips + spreads and a dressing. Kids' meals use the 'Kids' portions."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt glossary found."},
+ "default_kind": "item"
+}

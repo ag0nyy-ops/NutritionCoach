@@ -1,0 +1,16 @@
+{
+ "chain": "Yard House",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://media.yardhouse.com/en_us/pdf/Nutrition_Dietary_Allergen_Guide.pdf", "what": "Yard House 'Food & Beverage Nutrition Guide', 'Valid November 16, 2026' (pages 3-6 of the Nutrition, Dietary & Allergen Guide), linked as 'Nutritional Menu [PDF]' from https://www.yardhouse.com/nutrition.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed. The PDF says sides and sauces are included unless noted under the dish. A few rows overlap a repeated column header in the PDF (Crispy Brussels Sprouts, Shrimp Bowl, Gardein Chicken Bowl, Thai Grilled Pork Chop, the gluten-sensitive Parmesan Mashed Potatoes and two sangrias); their digits were read out of the overlapping text and checked against calories from fat. Gluten-sensitive menu rows carry '(gluten sensitive)'. Sizes (small/regular/large, cup/bowl, beer pours, wine pours) are in serving; 'where available' and the PDF's notes under headings are in note. 'less than 1 g' is kept as '<1'; a '-' is left blank. Values are as printed, including two 23 oz beer and cider rows that do not scale like the other sizes.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Burger & Sandwich Sides", "Salad Add-Ons", "Taco Shell Options", "Gluten Sensitive: Sides", "Gluten Sensitive: Dressings & Sauces"],
+  "note": "Burgers and sandwiches come with a pickle and a choice of side; tacos are priced per taco with the rice and beans side listed separately; Spicy Jambalaya excludes the pasta or rice choice."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

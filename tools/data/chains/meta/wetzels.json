@@ -1,0 +1,17 @@
+{
+ "chain": "Wetzel's Pretzels",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.wetzels.com/assets/pdf/Nutrition-Info.pdf", "what": "Wetzel's Pretzels 'Nutritional Information' (2 pages, Nutrition Info Reference v.061325, (c)2025), linked as 'Nutritional Information' from https://www.wetzels.com/nutrition.", "used_for": "every row except the limited-time drink"},
+  {"url": "https://www.wetzels.com/assets/pdf/LTO-Nutrition.pdf", "what": "Wetzel's Pretzels 'Cat in the Hat Promotional Information' (1 page, Reference v.100826, (c)2026), linked as 'Limited Time Offer Nutritional Information' from https://www.wetzels.com/nutrition.", "used_for": "The Things' Blue Lemonade Freeze"}
+ ],
+ "extraction_note": "Rows were read from the PDFs' text layers by position and checksummed. Text-layer glitches were fixed: digits split by a space ('1 50', '2. 5', '0 .0', '11 2') were joined, and in Ranch and the fountain drinks the calorie value ran into the size cell and was moved back. Serving holds the size (Regular/Large/X-Large, fl oz, 1 each/1 bag) and the printed serving weight. Root Beer Regular's weight is printed as 924 g (kept, noted). The guide has an added-sugars column (kept) and no calories-from-fat column. Values are as printed.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Dips"],
+  "note": "Pretzels, bitz, dogs and drinks are listed whole; add a dip row for dips."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

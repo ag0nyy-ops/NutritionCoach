@@ -1,0 +1,16 @@
+{
+ "chain": "Chuy's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://media.chuys.com/images/site/pages/faqs/chy-faqs-nutritional-chart-071325.pdf", "what": "Chuy's nutritional chart, 'Updated for 12.29 Menu' (3 pages), linked as 'Nutritional Information' from https://www.chuys.com/faqs.", "used_for": "every row"}
+ ],
+ "extraction_note": "Every line was read from the PDF's text layer with its position and checksummed. Where a category label and the first item name ran together in the text layer they were split by hand (for example 'AppetizerQsueso' = Appetizers / Queso). 'Torilla Soup' is printed that way and is spelled 'Tortilla Soup' here. The chart says what each dish leaves out: salads are without dressing, burritos without rice and sauce, tacos and house specialties without rice and beans, enchiladas without rice, beans and sauce, kids' plates without their side; those notes are on the rows, and the dressings, sauces, sides and kids' sides are listed so they can be added. Relleno & Enchilada Combo is built from any two of its listed pieces. Chips and salsa are not in the chart.",
+ "ordering_model": {
+  "type": "plate_with_sides",
+  "component_sections": ["Salad Dressings (4 oz)", "Sauces (4 oz)", "Kids Sides", "Relleno & Enchilada Combo pieces"],
+  "note": "Add rice, beans or sides from the Sides rows where a dish's note says they are not included."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

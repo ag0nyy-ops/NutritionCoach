@@ -1,0 +1,2253 @@
+{
+ "chain": "Huey Magoo's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://hueymagoos.com/nutritional-allergen-information/",
+   "what": "Huey Magoo's 'Nutritional & Allergen Information' page, Nutrition tab (HTML tables, undated, read 2026-12-31), linked as 'Nutritional & Allergen Information' in the hueymagoos.com footer.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows were copied from the page's HTML tables. Tenders and tender bites (hand-breaded and grilled, each sauce) are printed per piece. Sandwiches, wraps and salads come in hand-breaded and grilled versions; the version is added to the name. Unnamed size rows (Large, 32 oz) belong to the item above. Ranch, Honey Mustard and Blue Cheese appear in both the dips and dressings tables with the same values and are kept in both sections. Baked Beans are catering only; Lemon Pepper as a dip is a guest request, per the page's footnotes. No trans fat or calories-from-fat column. Values are as printed.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": [
+   "Hand-Breaded Tenders",
+   "Hand-Breaded Tender Bites",
+   "Grilled Tenders",
+   "Grilled Tender Bites",
+   "Sides",
+   "Signature Dips",
+   "Dressings"
+  ],
+  "note": "Tender meals are built from per-piece rows (multiply by the piece count), plus sides such as Texas Toast, fries or coleslaw, a 2 oz dip and a drink. Sandwiches, wraps and salads are listed whole (salads include their named dressing)."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Hand-Breaded Tenders",
+   "name": "Plain Hand-Breaded Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": null,
+    "chol_mg": 30,
+    "sodium_mg": 210,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tenders",
+   "name": "Buffalo Hand-Breaded Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 7,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": null,
+    "chol_mg": 30,
+    "sodium_mg": 580,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tenders",
+   "name": "Lemon Pepper Hand-Breaded Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": null,
+    "chol_mg": 30,
+    "sodium_mg": 220,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tenders",
+   "name": "Garlic Parmesan Hand-Breaded Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 30,
+    "sodium_mg": 520,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tenders",
+   "name": "Sweet Red Chili Hand-Breaded Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": null,
+    "chol_mg": 30,
+    "sodium_mg": 510,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 10
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tender Bites",
+   "name": "Plain Hand-Breaded Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": null,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 110,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tender Bites",
+   "name": "Buffalo Hand-Breaded Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": null,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 230,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tender Bites",
+   "name": "Lemon Pepper Hand-Breaded Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 110,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tender Bites",
+   "name": "Garlic Parmesan Hand-Breaded Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 240,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Hand-Breaded Tender Bites",
+   "name": "Sweet Red Chili Hand-Breaded Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 250,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 5
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tenders",
+   "name": "Plain Grilled Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": null,
+    "fat_g": 1,
+    "sat_fat_g": 1,
+    "trans_fat_g": null,
+    "chol_mg": 35,
+    "sodium_mg": 150,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tenders",
+   "name": "Buffalo Grilled Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": null,
+    "chol_mg": 35,
+    "sodium_mg": 520,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tenders",
+   "name": "Lemon Pepper Grilled Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": null,
+    "chol_mg": 35,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tenders",
+   "name": "Garlic Parmesan Grilled Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 35,
+    "sodium_mg": 460,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tenders",
+   "name": "Sweet Red Chili Grilled Tender",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 1,
+    "sat_fat_g": 1,
+    "trans_fat_g": null,
+    "chol_mg": 35,
+    "sodium_mg": 450,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 12
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tender Bites",
+   "name": "Plain Grilled Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": 0.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tender Bites",
+   "name": "Buffalo Grilled Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 200,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tender Bites",
+   "name": "Lemon Pepper Grilled Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": 5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 80,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tender Bites",
+   "name": "Garlic Parmesan Grilled Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 210,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Grilled Tender Bites",
+   "name": "Sweet Red Chili Grilled Tender Bite",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": null,
+    "fat_g": 0.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 220,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 6
+   },
+   "used_in": "tender and tender bite meals (per piece)"
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Magoo's Sandwich with Hand-Breaded Tenders",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": null,
+    "fat_g": 49,
+    "sat_fat_g": 7,
+    "trans_fat_g": null,
+    "chol_mg": 115,
+    "sodium_mg": 1520,
+    "carb_g": 46,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Buffalo Sandwich with Hand-Breaded Tenders",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": null,
+    "fat_g": 40,
+    "sat_fat_g": 5,
+    "trans_fat_g": null,
+    "chol_mg": 95,
+    "sodium_mg": 2200,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Magoo's Sandwich with Grilled Tenders",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 34,
+    "sat_fat_g": 9,
+    "trans_fat_g": null,
+    "chol_mg": 125,
+    "sodium_mg": 1330,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Sandwiches",
+   "name": "Buffalo Sandwich with Grilled Tenders",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 28,
+    "sat_fat_g": 7,
+    "trans_fat_g": null,
+    "chol_mg": 100,
+    "sodium_mg": 2040,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 39
+   }
+  },
+  {
+   "section": "Wraps",
+   "name": "Magoo's Wrap with Hand-Breaded Tenders",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": null,
+    "fat_g": 50,
+    "sat_fat_g": 11,
+    "trans_fat_g": null,
+    "chol_mg": 140,
+    "sodium_mg": 1440,
+    "carb_g": 56,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Wraps",
+   "name": "Buffalo Wrap with Hand-Breaded Tenders",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": null,
+    "fat_g": 39,
+    "sat_fat_g": 9,
+    "trans_fat_g": null,
+    "chol_mg": 110,
+    "sodium_mg": 2330,
+    "carb_g": 56,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 40
+   }
+  },
+  {
+   "section": "Wraps",
+   "name": "Magoo's Wrap with Grilled Tenders",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": null,
+    "fat_g": 36,
+    "sat_fat_g": 13,
+    "trans_fat_g": null,
+    "chol_mg": 150,
+    "sodium_mg": 1250,
+    "carb_g": 43,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Wraps",
+   "name": "Buffalo Wrap with Grilled Tenders",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": null,
+    "fat_g": 26,
+    "sat_fat_g": 11,
+    "trans_fat_g": null,
+    "chol_mg": 135,
+    "sodium_mg": 1230,
+    "carb_g": 42,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Magoo's Favorite w/ Raspberry Walnut Vinaigrette (Hand-Breaded Tender Bites)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 1130,
+    "cal_from_fat": null,
+    "fat_g": 78,
+    "sat_fat_g": 10,
+    "trans_fat_g": null,
+    "chol_mg": 115,
+    "sodium_mg": 1110,
+    "carb_g": 66,
+    "fiber_g": 7,
+    "sugar_g": 39,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Salad w/ Ranch (Hand-Breaded Tender Bites)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": null,
+    "fat_g": 65,
+    "sat_fat_g": 14,
+    "trans_fat_g": null,
+    "chol_mg": 155,
+    "sodium_mg": 2880,
+    "carb_g": 27,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Farm Fresh Salad w/ Honey Mustard (Hand-Breaded Tender Bites)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 940,
+    "cal_from_fat": null,
+    "fat_g": 59,
+    "sat_fat_g": 12,
+    "trans_fat_g": null,
+    "chol_mg": 160,
+    "sodium_mg": 1380,
+    "carb_g": 59,
+    "fiber_g": 5,
+    "sugar_g": 27,
+    "protein_g": 49
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Magoo's Favorite w/ Raspberry Walnut Vinaigrette (Hand-Breaded Tenders)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 1160,
+    "cal_from_fat": null,
+    "fat_g": 80,
+    "sat_fat_g": 10,
+    "trans_fat_g": null,
+    "chol_mg": 125,
+    "sodium_mg": 1160,
+    "carb_g": 67,
+    "fiber_g": 7,
+    "sugar_g": 40,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Salad w/ Ranch (Hand-Breaded Tenders)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 900,
+    "cal_from_fat": null,
+    "fat_g": 68,
+    "sat_fat_g": 14,
+    "trans_fat_g": null,
+    "chol_mg": 165,
+    "sodium_mg": 3500,
+    "carb_g": 30,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Farm Fresh Salad w/ Honey Mustard (Hand-Breaded Tenders)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 970,
+    "cal_from_fat": null,
+    "fat_g": 61,
+    "sat_fat_g": 12,
+    "trans_fat_g": null,
+    "chol_mg": 165,
+    "sodium_mg": 1430,
+    "carb_g": 60,
+    "fiber_g": 6,
+    "sugar_g": 27,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Magoo's Favorite w/ Raspberry Walnut Vinaigrette (Grilled Tender Bites)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": null,
+    "fat_g": 61,
+    "sat_fat_g": 12,
+    "trans_fat_g": null,
+    "chol_mg": 125,
+    "sodium_mg": 890,
+    "carb_g": 51,
+    "fiber_g": 7,
+    "sugar_g": 39,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Salad w/ Ranch (Grilled Tender Bites)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": null,
+    "fat_g": 50,
+    "sat_fat_g": 16,
+    "trans_fat_g": null,
+    "chol_mg": 165,
+    "sodium_mg": 2690,
+    "carb_g": 13,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 48
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Farm Fresh Salad w/ Honey Mustard (Grilled Tender Bites)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": null,
+    "fat_g": 42,
+    "sat_fat_g": 14,
+    "trans_fat_g": null,
+    "chol_mg": 170,
+    "sodium_mg": 1160,
+    "carb_g": 43,
+    "fiber_g": 5,
+    "sugar_g": 27,
+    "protein_g": 55
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Magoo's Favorite w/ Raspberry Walnut Vinaigrette (Grilled Tenders)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 950,
+    "cal_from_fat": null,
+    "fat_g": 62,
+    "sat_fat_g": 13,
+    "trans_fat_g": null,
+    "chol_mg": 135,
+    "sodium_mg": 930,
+    "carb_g": 51,
+    "fiber_g": 7,
+    "sugar_g": 39,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Buffalo Salad w/ Ranch (Grilled Tenders)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": null,
+    "fat_g": 52,
+    "sat_fat_g": 16,
+    "trans_fat_g": null,
+    "chol_mg": 175,
+    "sodium_mg": 3290,
+    "carb_g": 15,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Farm Fresh Salad w/ Honey Mustard (Grilled Tenders)",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": null,
+    "fat_g": 43,
+    "sat_fat_g": 15,
+    "trans_fat_g": null,
+    "chol_mg": 180,
+    "sodium_mg": 1190,
+    "carb_g": 43,
+    "fiber_g": 5,
+    "sugar_g": 27,
+    "protein_g": 58
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Crinkle-Cut Fries",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 48,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 6
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Crinkle-Cut Fries",
+   "kind": "component",
+   "serving": "large",
+   "nutrients": {
+    "cal": 740,
+    "cal_from_fat": null,
+    "fat_g": 34,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": null,
+    "chol_mg": 5,
+    "sodium_mg": 590,
+    "carb_g": 97,
+    "fiber_g": 10,
+    "sugar_g": 1,
+    "protein_g": 12
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Fresh-Cut Chips",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 28,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Fresh-Cut Chips",
+   "kind": "component",
+   "serving": "large",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 40,
+    "sat_fat_g": 3,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 56,
+    "fiber_g": 5,
+    "sugar_g": 1,
+    "protein_g": 9
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Coleslaw",
+   "kind": "component",
+   "serving": "personal",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 10,
+    "sodium_mg": 260,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 1
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Coleslaw",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": 27,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 590,
+    "carb_g": 16,
+    "fiber_g": 3,
+    "sugar_g": 13,
+    "protein_g": 2
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Coleslaw",
+   "kind": "component",
+   "serving": "large",
+   "nutrients": {
+    "cal": 910,
+    "cal_from_fat": null,
+    "fat_g": 75,
+    "sat_fat_g": 12,
+    "trans_fat_g": null,
+    "chol_mg": 60,
+    "sodium_mg": 1660,
+    "carb_g": 45,
+    "fiber_g": 9,
+    "sugar_g": 36,
+    "protein_g": 5
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Side Salad, no dressing",
+   "kind": "component",
+   "serving": "small",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 80,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 5
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Side Salad, no dressing",
+   "kind": "component",
+   "serving": "large",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": null,
+    "chol_mg": 25,
+    "sodium_mg": 150,
+    "carb_g": 11,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 10
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Texas Toast",
+   "kind": "component",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 5
+   },
+   "used_in": "meal side"
+  },
+  {
+   "section": "Sides",
+   "name": "Cheese Dip",
+   "kind": "component",
+   "serving": "personal",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": null,
+    "chol_mg": 5,
+    "sodium_mg": 810,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 1
+   },
+   "used_in": "side dip"
+  },
+  {
+   "section": "Sides",
+   "name": "Cheese Dip",
+   "kind": "component",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": null,
+    "chol_mg": 5,
+    "sodium_mg": 1480,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 3
+   },
+   "used_in": "side dip"
+  },
+  {
+   "section": "Sides",
+   "name": "Baked Beans",
+   "kind": "item",
+   "serving": "9 oz",
+   "nutrients": {
+    "cal": 295,
+    "cal_from_fat": null,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1367,
+    "carb_g": 64,
+    "fiber_g": 9,
+    "sugar_g": 34,
+    "protein_g": 10
+   },
+   "note": "catering orders only"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Magoo's Dip",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": 32,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 30,
+    "sodium_mg": 600,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Spicy Magoo's",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 4,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 880,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Ranch",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 510,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Buffalo",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": null,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1440,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Barbeque",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 470,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Sweet Red Chili",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Garlic Parmesan",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 720,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": null,
+    "chol_mg": 10,
+    "sodium_mg": 220,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Blue Cheese",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 25,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 370,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "dipping sauce"
+  },
+  {
+   "section": "Signature Dips",
+   "name": "Lemon Pepper",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": null,
+    "fat_g": 49,
+    "sat_fat_g": 10,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dipping sauce",
+   "note": "not offered as a dip, but a common guest request"
+  },
+  {
+   "section": "Dressings",
+   "name": "Lite Tuscan Italian",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 760,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Dressings",
+   "name": "Lite Balsamic Vinaigrette",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Dressings",
+   "name": "Ranch",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 510,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Dressings",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": null,
+    "chol_mg": 10,
+    "sodium_mg": 220,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Dressings",
+   "name": "Blue Cheese",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 25,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 370,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Dressings",
+   "name": "Raspberry Walnut Vinaigrette",
+   "kind": "component",
+   "serving": "2 oz",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 3,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "used_in": "salad dressing"
+  },
+  {
+   "section": "Sweets",
+   "name": "Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 25,
+    "sodium_mg": 140,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 20,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "Double Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 150,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 22,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "Sugar Cookie",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 30,
+    "sodium_mg": 180,
+    "carb_g": 32,
+    "fiber_g": 1,
+    "sugar_g": 15,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "Peanut Butter Cookie",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 200,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "White Chocolate Macadamia Nut Cookie",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": null,
+    "chol_mg": 25,
+    "sodium_mg": 125,
+    "carb_g": 31,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "Oatmeal Raisin Cookie",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 10,
+    "sat_fat_g": 4,
+    "trans_fat_g": null,
+    "chol_mg": 25,
+    "sodium_mg": 135,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "Chocolate Chip M&M Cookie",
+   "kind": "item",
+   "serving": "1 each",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 140,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "Banana Pudding",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": null,
+    "fat_g": 9,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 220,
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 34,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sweets",
+   "name": "Banana Pudding",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 910,
+    "cal_from_fat": null,
+    "fat_g": 31,
+    "sat_fat_g": 21,
+    "trans_fat_g": null,
+    "chol_mg": 45,
+    "sodium_mg": 720,
+    "carb_g": 144,
+    "fiber_g": 1,
+    "sugar_g": 117,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 267,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Sweet Tea",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 427,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 99,
+    "fiber_g": 0,
+    "sugar_g": 93,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Watermelon Tea",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 225,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Watermelon Tea",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 88,
+    "fiber_g": 0,
+    "sugar_g": 88,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Huey Magoo's Lemonade",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 75,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Huey Magoo's Lemonade",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 120,
+    "fiber_g": 0,
+    "sugar_g": 120,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Specialty Lemonade",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 91,
+    "fiber_g": 0,
+    "sugar_g": 90,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Specialty Lemonade",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 146,
+    "fiber_g": 0,
+    "sugar_g": 144,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Iced Tea",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Drinks",
+   "name": "Iced Tea",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 108,
+    "fiber_g": 0,
+    "sugar_g": 107,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Barq's Red Creme Soda",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 75,
+    "fiber_g": 0,
+    "sugar_g": 74,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Barq's Red Creme Soda",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 119,
+    "fiber_g": 0,
+    "sugar_g": 119,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Cherry Coca-Cola",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Cherry Coca-Cola",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 112,
+    "fiber_g": 0,
+    "sugar_g": 112,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Coca-Cola Zero Sugar",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 67,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 107,
+    "fiber_g": 0,
+    "sugar_g": 107,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 66,
+    "fiber_g": 0,
+    "sugar_g": 66,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 106,
+    "fiber_g": 0,
+    "sugar_g": 106,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Hi-C Flashin' Fruit Punch",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Hi-C Flashin' Fruit Punch",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 113,
+    "fiber_g": 0,
+    "sugar_g": 110,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 92,
+    "carb_g": 67,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Dr Pepper",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 147,
+    "carb_g": 107,
+    "fiber_g": 0,
+    "sugar_g": 104,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Mello Yello",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Mello Yello",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 135,
+    "carb_g": 116,
+    "fiber_g": 0,
+    "sugar_g": 116,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 190,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Powerade Mountain Berry Blast",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 59,
+    "fiber_g": 0,
+    "sugar_g": 58,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 61,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 97,
+    "fiber_g": 0,
+    "sugar_g": 97,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Vitamin Water",
+   "kind": "item",
+   "serving": "20 oz",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Fountain Beverages",
+   "name": "Vitamin Water",
+   "kind": "item",
+   "serving": "32 oz",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 66,
+  "components": 48
+ }
+}

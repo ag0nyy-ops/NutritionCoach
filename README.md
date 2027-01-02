@@ -107,12 +107,14 @@ Sync runs over the local network (`Packages/PeerSync`, see its README): open the
 The bundled index (`App/Resources/foods.sqlite`) is built from `tools/data/foods.bin`, which `tools/data/build_foods.py` makes from bulk downloads kept outside the repo:
 
 ```sh
-python3 tools/data/build_foods.py <downloads folder> [--menustat <menustat.csv>]
+python3 tools/data/build_foods.py <downloads folder> [--menustat <menustat.csv>] [--chains data/chains]
 (cd Packages/NutritionCore && BUILD_INDEX=1 swift test --filter test_buildBundledIndex)
 ```
 
 Packaged groceries and barcodes come from a second, larger database, `grocery.sqlite` (USDA Branded Foods plus Open Food Facts), built by
 `tools/fooddb/build_grocery.py`. See [tools/fooddb/README.md](tools/fooddb/README.md). It is searched offline first, before any network lookup.
+
+Restaurant menus come from each chain's own published nutrition (`data/chains`, one file per chain, sources in `data/chains/COVERAGE.md`). They replace MenuStat's 2018 rows for every chain they cover; MenuStat stays for the rest, and for McDonald's, Starbucks and Wendy's, whose files list only one size per item so far. To refresh just the menus without the downloads: `python3 tools/data/build_foods.py --chains-existing data/chains`, then the index step above.
 
 ## Third-party data
 
@@ -120,6 +122,7 @@ The bundled food database is built from data that is not covered by [LICENSE](LI
 
 - USDA FoodData Central (public domain, CC0 1.0)
 - MenuStat, NYC Department of Health and Mental Hygiene, via NYC Open Data
+- Nutrition facts published by each restaurant chain (`data/chains`)
 
 - Open Food Facts (https://openfoodfacts.org), in the grocery database `grocery.sqlite` and in online lookups. The database is
   available under the Open Database License (ODbL 1.0) and its contents under the Database Contents License (DbCL 1.0). The grocery

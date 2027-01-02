@@ -1,0 +1,26 @@
+{
+ "chain": "Bob Evans",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.bobevans.com/nutrition", "what": "Bob Evans Nutrition and Allergen Information page, which links the five guides below (hosted on Bob Evans' Contentful asset CDN).", "used_for": "where the guides are linked"},
+  {"url": "https://assets.ctfassets.net/81w9kb7f1jq4/7B5kIp1p1RGRhx1UFq6ToY/a453c3e4d8798f61df5cdd54c86e607c/Nutritional_Guide_Fall_FY2027_All_Day_Breakfast.pdf", "what": "Nutritional Guide, Fall FY2027, All-Day Breakfast (10 pages, dated 05202026).", "used_for": "breakfast items and their choices"},
+  {"url": "https://assets.ctfassets.net/81w9kb7f1jq4/2A9f5Tf5lGRHb20qCFWy1q/25301c677d211595df3e09f995514055/Nutritional_Guide_Fall_FY2027_Lunch_Dinner.pdf", "what": "Nutritional Guide, Fall FY2027, Lunch & Dinner (6 pages, dated 05282026).", "used_for": "lunch and dinner items, dressings, sides and breads"},
+  {"url": "https://assets.ctfassets.net/81w9kb7f1jq4/1WE0W7bikMv9KbzzQkQszN/2efcb6a3a3b1f6713dc78588c2c78d74/Nutritional_Guide_Fall_FY2027_Kids_Menu.pdf", "what": "Nutritional Guide, Fall FY2027, Kid's Menu (6 pages).", "used_for": "kids' items, drinks and sides"},
+  {"url": "https://assets.ctfassets.net/81w9kb7f1jq4/7DSHUzxCrcKjCQAEkfZoxj/435e387c6d96f88f46e7170f1f96e4de/Nutritional_Guide_Spring_FY2027_Shareables_and_Sides.pdf", "what": "Nutritional Guide, Spring FY2027, Shareables, Sides, Bakery (2 pages).", "used_for": "shareables, pies and cakes, breads and sides"},
+  {"url": "https://assets.ctfassets.net/81w9kb7f1jq4/4rS2r0wsdyFXH8n7TM6xui/38fb5dbbdc0325ce12ac6f992838137d/Nutritional_Guide_Fall_FY2027_Beverages.pdf", "what": "Nutritional Guide, Fall FY2027, Beverages (2 pages, dated 05282026).", "used_for": "drinks"}
+ ],
+ "extraction_note": "Every line was read from the PDFs' text layer with its position and checksummed, then sorted back into the guides' three columns: the dish, its 'Includes' text or a choice group, and each choice with its own nutrition. A dish row's numbers are the dish alone; each choice (eggs, breakfast meat, side, bread, sauce, dressing, toppings) is a component listed under its choice group, so a platter is the dish row plus one row per pick. Platters printed only as choices (The Classic Breakfast, Sunrise Breakfast, Rise & Shine, Big Egg Breakfast, The Whole Hog, Farmer's Choice, Double Meat Farmer's Choice, Build Your Own 3-Egg Omelet, Sausage Gravy and Biscuits) have no row of their own; build them from their choices. A choice printed with different numbers on different platters keeps the platter name in brackets. Kept as printed and noted: corn prints 30 g saturated fat against 10 g total fat; milk prints sugars above carbohydrates. Left blank and noted: total fat on Blue Cheese dressing (printed 190 g and 379 g) and on the steak tips (printed 54 g with 310 calories), which cannot fit the calories. One shifted reprint of the Colonial dressing row on the Pick-A-Pair page was dropped.",
+ "ordering_model": {
+  "type": "platter_with_choices",
+  "component_sections": [
+   "eggs (2 or 3, by style), breakfast meats, sides and breads per platter",
+   "omelet build: eggs, two fillings, grill oil",
+   "sauces, dressings (Pick-Two Combo and entree portions), Load 'Em Up toppings",
+   "3-course add-on: one starter and one dessert"
+  ],
+  "note": "Comfort Food Classics and Dinner Bell Plates are listed without their choice of bread; add a bread row. Lunch and dinner sandwiches and burgers are listed without the French fries they come with; the fries row is under 'served with'."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

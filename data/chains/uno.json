@@ -1,0 +1,3481 @@
+{
+ "chain": "Uno Pizzeria & Grill",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.unos.com/wp-content/uploads/2025/10/nutrition_uno.pdf",
+   "what": "Uno nutrition information PDF, 'information as of July, 2021', served from unos.com.",
+   "used_for": "all rows"
+  }
+ ],
+ "extraction_note": "Read from the PDF's text layer, one row per line, values as printed; pizzas are per slice. The guide is dated July 2021, so values may be out of date. Values that look like typos (such as calories from fat on several desserts and sandwiches) are kept as published.",
+ "ordering_model": {
+  "type": "items_with_choices",
+  "component_sections": [
+   "sauces, dressings and choices of meat"
+  ],
+  "note": "Dishes that come with a choice of sides are listed without them; add a side row."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Appetizers",
+   "name": "Cheesy Garlic Bread",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1180,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 2330,
+    "carb_g": 126,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Pizza Skins",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1970,
+    "cal_from_fat": 1180,
+    "fat_g": 131,
+    "sat_fat_g": 43,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 2800,
+    "carb_g": 146,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Mozzarella Sticks",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1090,
+    "cal_from_fat": 510,
+    "fat_g": 57,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 3340,
+    "carb_g": 107,
+    "fiber_g": 4,
+    "sugar_g": 9,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Buffalo Chicken Quesadillas",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 2610,
+    "carb_g": 81,
+    "fiber_g": 4,
+    "sugar_g": 11,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Spinach Artichoke Deep Dip",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1710,
+    "cal_from_fat": 1030,
+    "fat_g": 114,
+    "sat_fat_g": 28,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 3250,
+    "carb_g": 132,
+    "fiber_g": 7,
+    "sugar_g": 7,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Shrimp & Crab Dip",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1160,
+    "cal_from_fat": 740,
+    "fat_g": 84,
+    "sat_fat_g": 40,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 2300,
+    "carb_g": 66,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Grilled Shrimp With Orange Cilantro Dipping Sauce",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 930,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Buffalo Wings",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1130,
+    "cal_from_fat": 800,
+    "fat_g": 89,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 460,
+    "sodium_mg": 3890,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 71
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Honey Bbq Wings",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1170,
+    "cal_from_fat": 780,
+    "fat_g": 86,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 460,
+    "sodium_mg": 2820,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 21,
+    "protein_g": 69
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Buffalo Boneless Bites",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1450,
+    "cal_from_fat": 880,
+    "fat_g": 97,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 4460,
+    "carb_g": 67,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 75
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Red Chili Glazed Bites",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1530,
+    "cal_from_fat": 850,
+    "fat_g": 95,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 3800,
+    "carb_g": 98,
+    "fiber_g": 2,
+    "sugar_g": 31,
+    "protein_g": 73
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Honey Bbq Boneless Bites",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1490,
+    "cal_from_fat": 850,
+    "fat_g": 94,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 3390,
+    "carb_g": 86,
+    "fiber_g": 2,
+    "sugar_g": 21,
+    "protein_g": 73
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Giant Fried Ravioli",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 150,
+    "fat_g": 37,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 1660,
+    "carb_g": 63,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Muchos Nachos",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1700,
+    "cal_from_fat": 130,
+    "fat_g": 61,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 3930,
+    "carb_g": 199,
+    "fiber_g": 1,
+    "sugar_g": 13,
+    "protein_g": 66
+   }
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "French Onion",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 2070,
+    "carb_g": 25,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "Broccoli & Cheddar Soup",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0.5,
+    "chol_mg": 40,
+    "sodium_mg": 1580,
+    "carb_g": 18,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "House Side Salad (Excludes Dressing)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "House Side Salad gluten sensitive",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "Caesar Side Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 330,
+    "carb_g": 9,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "Caesar Side Salad gluten sensitive",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 260,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "Berry & Goat Cheese Side Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 130,
+    "carb_g": 18,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Soups & Side Salads",
+   "name": "Wedge Side Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 550,
+    "carb_g": 10,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Signature Salads",
+   "name": "House Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 510,
+    "carb_g": 30,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Signature Salads",
+   "name": "Berry & Goat Cheese Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 45,
+    "fat_g": 21,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 240,
+    "carb_g": 34,
+    "fiber_g": 3,
+    "sugar_g": 25,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Signature Salads",
+   "name": "Chicken Caesar Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 370,
+    "fat_g": 41,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1280,
+    "carb_g": 17,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Signature Salads",
+   "name": "Chicken Caesar Salad gluten sensitive",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1140,
+    "carb_g": 9,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Signature Salads",
+   "name": "Chopped Honey Crisp Chicken",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1320,
+    "cal_from_fat": 810,
+    "fat_g": 90,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 2000,
+    "carb_g": 67,
+    "fiber_g": 5,
+    "sugar_g": 18,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Signature Salads",
+   "name": "Italian Chopped Salad",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 440,
+    "fat_g": 48,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0.5,
+    "chol_mg": 130,
+    "sodium_mg": 3130,
+    "carb_g": 29,
+    "fiber_g": 5,
+    "sugar_g": 13,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Caesar",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 310,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 3
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Balsamic Vinaigrette",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Bleu Cheese",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 280,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Ranch",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 170,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 350,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Avocado Ranch",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 290,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Low Fat Vinaigrette",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Honey Mustard",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 170,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 270,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Low Fat Honey Vinaigrette",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Greek",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "salads and sides"
+  },
+  {
+   "section": "Deep Dish Pizzas (Individual)",
+   "name": "Chicago Meat Market",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1060,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Individual)",
+   "name": "Cheese & Tomato",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 590,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Individual)",
+   "name": "Chicago Classic",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1100,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Individual)",
+   "name": "Farmer's Market",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 490,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Individual)",
+   "name": "Numero Uno",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 830,
+    "carb_g": 30,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Individual)",
+   "name": "Prima Pepperoni",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 660,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Individual)",
+   "name": "Chicago Fire",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 970,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 21
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "Chicago Meat Market",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 320,
+    "fat_g": 35,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1240,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "Cheese & Tomato",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 650,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "Chicago Classic",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 350,
+    "fat_g": 38,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1070,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "Farmer's Market",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 510,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "Numero Uno",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 820,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "Prima Pepperoni",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 690,
+    "carb_g": 27,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "Four Cheese & Pesto",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 476,
+    "cal_from_fat": 60,
+    "fat_g": 28,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 39,
+    "sodium_mg": 691,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "Meatball & Ricotta",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 515,
+    "cal_from_fat": 38,
+    "fat_g": 33,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 43,
+    "sodium_mg": 818,
+    "carb_g": 28,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Regular)",
+   "name": "New York Deli",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 454,
+    "cal_from_fat": 53,
+    "fat_g": 25,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 33,
+    "sodium_mg": 838,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "Chicago Meat Market",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1490,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "Cheese & Tomato",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 780,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "Chicago Classic",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 410,
+    "fat_g": 46,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1260,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "Farmer's Market",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 630,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "Numero Uno",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 980,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "Prima Pepperoni",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 250,
+    "fat_g": 27,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 830,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "Four Cheese & Pesto",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 572,
+    "cal_from_fat": 72,
+    "fat_g": 33,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 47,
+    "sodium_mg": 829,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "Meatball & Ricotta",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 619,
+    "cal_from_fat": 46,
+    "fat_g": 40,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 52,
+    "sodium_mg": 982,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Deep Dish Pizzas (Large)",
+   "name": "New York Deli",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": 63,
+    "fat_g": 30,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 39,
+    "sodium_mg": 994,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Cheese Please!",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 180,
+    "carb_g": 13,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Cheese Please!Cauliflower Crust",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 170,
+    "carb_g": 6,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Super Roni",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 310,
+    "carb_g": 13,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Super Roni Cauliflower Crust",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 300,
+    "carb_g": 6,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Veggie Extravaganza",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 200,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Veggie Extravaganza Cauliflower Crust",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 190,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Windy City Works",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 70,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 270,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Windy City Works Cauliflower Crust",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 260,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Margherita",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 103,
+    "cal_from_fat": 2,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 182,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Spicy Hawaiian",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 390,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Spicy Hawaiian Cauliflower Crust",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 380,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Bbq Chicken",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 260,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Bbq Chicken Cauliflower Crust",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 240,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Nashville Hot",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 189,
+    "cal_from_fat": 22,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 16,
+    "sodium_mg": 492,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Individual)",
+   "name": "Bianco Love",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 149,
+    "cal_from_fat": 14,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 13,
+    "sodium_mg": 206,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 60,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 260,
+    "carb_g": 19,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Pepperoni",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 400,
+    "carb_g": 20,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Veggie Extravaganza",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 70,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 290,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Steak & Cheese",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 360,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Windy City Works",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 380,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Spicy Hawaiian",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 530,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Pesto Chicken",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 370,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Bbq Chicken",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 350,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Nashville Hot",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 293,
+    "cal_from_fat": 34,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 676,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Margherita",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 159,
+    "cal_from_fat": 3,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 8,
+    "sodium_mg": 284,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Chicago Thin Crust (Extra Large)",
+   "name": "Bianco Love",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 206,
+    "cal_from_fat": 19,
+    "fat_g": 9,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 14,
+    "sodium_mg": 261,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Gluten Sensitive Pizzas",
+   "name": "gluten sensitive Veggie Pizza",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 200,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Gluten Sensitive Pizzas",
+   "name": "gluten sensitive Cheese Pizza",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 200,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Gluten Sensitive Pizzas",
+   "name": "gluten sensitive Pepperoni Pizza",
+   "kind": "item",
+   "serving": "1 slice",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 350,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Pasta",
+   "name": "Shrimp Scampi",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1190,
+    "cal_from_fat": 490,
+    "fat_g": 54,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 1540,
+    "carb_g": 128,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Pasta",
+   "name": "Chicken Spinoccoli",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1260,
+    "cal_from_fat": 560,
+    "fat_g": 62,
+    "sat_fat_g": 29,
+    "trans_fat_g": 0.5,
+    "chol_mg": 250,
+    "sodium_mg": 2850,
+    "carb_g": 105,
+    "fiber_g": 7,
+    "sugar_g": 13,
+    "protein_g": 77
+   }
+  },
+  {
+   "section": "Pasta",
+   "name": "Regular Mac & Cheese",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1740,
+    "cal_from_fat": 920,
+    "fat_g": 103,
+    "sat_fat_g": 52,
+    "trans_fat_g": 1,
+    "chol_mg": 270,
+    "sodium_mg": 2640,
+    "carb_g": 140,
+    "fiber_g": 6,
+    "sugar_g": 14,
+    "protein_g": 70
+   }
+  },
+  {
+   "section": "Pasta",
+   "name": "Buffalo Chicken Mac & Cheese",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 2200,
+    "cal_from_fat": 1190,
+    "fat_g": 133,
+    "sat_fat_g": 58,
+    "trans_fat_g": 1,
+    "chol_mg": 310,
+    "sodium_mg": 4310,
+    "carb_g": 160,
+    "fiber_g": 6,
+    "sugar_g": 14,
+    "protein_g": 96
+   }
+  },
+  {
+   "section": "Pasta",
+   "name": "Rattlesnake Pasta",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1410,
+    "cal_from_fat": 630,
+    "fat_g": 70,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0.5,
+    "chol_mg": 215,
+    "sodium_mg": 2120,
+    "carb_g": 126,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 67
+   }
+  },
+  {
+   "section": "Pasta",
+   "name": "Chicken & Broccoli Alfredo",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1450,
+    "cal_from_fat": 660,
+    "fat_g": 73,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0.5,
+    "chol_mg": 215,
+    "sodium_mg": 2150,
+    "carb_g": 132,
+    "fiber_g": 7,
+    "sugar_g": 13,
+    "protein_g": 68
+   }
+  },
+  {
+   "section": "Pasta",
+   "name": "Ramano-Crusted Chicken Parm",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1260,
+    "cal_from_fat": 60,
+    "fat_g": 39,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 2390,
+    "carb_g": 125,
+    "fiber_g": 7,
+    "sugar_g": 15,
+    "protein_g": 82
+   }
+  },
+  {
+   "section": "Pasta",
+   "name": "Deep Dish Ravioli \"Lasagna\"",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1190,
+    "cal_from_fat": 220,
+    "fat_g": 65,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 3240,
+    "carb_g": 3,
+    "fiber_g": 7,
+    "sugar_g": 14,
+    "protein_g": 60
+   }
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Grilled Shrimp & Sirloin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 400,
+    "fat_g": 45,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 245,
+    "sodium_mg": 1400,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 66
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Top Sirloin Steak",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 880,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 52
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Sirloin Tips",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 500,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 62
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Baked Haddock",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 490,
+    "carb_g": 12,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 48
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Lemon Basil Salmon",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 330,
+    "fat_g": 38,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 700,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 40
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Fish & Chips",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1350,
+    "cal_from_fat": 830,
+    "fat_g": 93,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 2360,
+    "carb_g": 106,
+    "fiber_g": 6,
+    "sugar_g": 17,
+    "protein_g": 32
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Chicken Tender Platter (Includes French Fries)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1600,
+    "cal_from_fat": 940,
+    "fat_g": 106,
+    "sat_fat_g": 18.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 3510,
+    "carb_g": 88,
+    "fiber_g": 7,
+    "sugar_g": 0,
+    "protein_g": 72
+   }
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Mediterranean Chicken",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 90,
+    "fat_g": 21,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 1940,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 49
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Steak, Seafood & Chicken",
+   "name": "Lemon Herb Chick Skewers",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": null,
+    "fat_g": 28,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1170,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 40
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "1/2 Lb Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 650,
+    "fat_g": 72,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1070,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 46
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "1/2 Lb Burger gluten sensitive",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1030,
+    "cal_from_fat": 670,
+    "fat_g": 74,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 1160,
+    "carb_g": 46,
+    "fiber_g": 6,
+    "sugar_g": 7,
+    "protein_g": 45
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "1/2 Lb Cheddar Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1110,
+    "cal_from_fat": 730,
+    "fat_g": 81,
+    "sat_fat_g": 30,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 1250,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 53
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "1/2 Lb Cheddar Burger gluten sensitive",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1140,
+    "cal_from_fat": 750,
+    "fat_g": 83,
+    "sat_fat_g": 29,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 1340,
+    "carb_g": 46,
+    "fiber_g": 6,
+    "sugar_g": 7,
+    "protein_g": 52
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Bacon Cheddar Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1350,
+    "cal_from_fat": 890,
+    "fat_g": 99,
+    "sat_fat_g": 36,
+    "trans_fat_g": 0,
+    "chol_mg": 245,
+    "sodium_mg": 2070,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 71
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Bacon Cheddar Burger gluten sensitive",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1380,
+    "cal_from_fat": 910,
+    "fat_g": 101,
+    "sat_fat_g": 35,
+    "trans_fat_g": 0,
+    "chol_mg": 245,
+    "sodium_mg": 2160,
+    "carb_g": 46,
+    "fiber_g": 6,
+    "sugar_g": 7,
+    "protein_g": 70
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Aged Cheddar & Mushroom Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1120,
+    "cal_from_fat": 730,
+    "fat_g": 81,
+    "sat_fat_g": 31,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 1250,
+    "carb_g": 37,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 53
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Gluten Free Hamburger Bun",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 360,
+    "carb_g": 39,
+    "fiber_g": 4,
+    "sugar_g": 5,
+    "protein_g": 6
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Classic Beyond Burger",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 920,
+    "carb_g": 42,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 26
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Fish Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 0,
+    "fat_g": 35,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1210,
+    "carb_g": 68,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 21
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Bbq Bacon Chicken Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 910,
+    "cal_from_fat": 130,
+    "fat_g": 43,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 2540,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 74
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Chicken Parm Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 940,
+    "cal_from_fat": 110,
+    "fat_g": 48,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0.5,
+    "chol_mg": 160,
+    "sodium_mg": 2740,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 65
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Caprese Sandwich",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 80,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 770,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 21
+   },
+   "note": "sides not included"
+  },
+  {
+   "section": "Vegan",
+   "name": "Vegan Cheeseburger Deep Dish (Ind.)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1970,
+    "cal_from_fat": 0,
+    "fat_g": 129,
+    "sat_fat_g": 29,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 4000,
+    "carb_g": 164,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Vegan",
+   "name": "Vegan Cheeseburger Deep Dish (Regular)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 3940,
+    "cal_from_fat": 0,
+    "fat_g": 258,
+    "sat_fat_g": 57,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 8010,
+    "carb_g": 328,
+    "fiber_g": 4,
+    "sugar_g": 21,
+    "protein_g": 64
+   }
+  },
+  {
+   "section": "Vegan",
+   "name": "Vegan Cheeseburger Deep Dish (Large)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 5900,
+    "cal_from_fat": 0,
+    "fat_g": 386,
+    "sat_fat_g": 86,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 11530,
+    "carb_g": 489,
+    "fiber_g": 5,
+    "sugar_g": 32,
+    "protein_g": 96
+   }
+  },
+  {
+   "section": "Vegan",
+   "name": "Vegan Garden Pizza",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 320,
+    "fat_g": 20,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2050,
+    "carb_g": 145,
+    "fiber_g": 9,
+    "sugar_g": 8,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Vegan",
+   "name": "Vegan Cheese Pizza",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1020,
+    "cal_from_fat": 320,
+    "fat_g": 35,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2050,
+    "carb_g": 145,
+    "fiber_g": 9,
+    "sugar_g": 8,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Uno Deep Dish Sundae",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1520,
+    "cal_from_fat": 670,
+    "fat_g": 74,
+    "sat_fat_g": 39,
+    "trans_fat_g": 0,
+    "chol_mg": 155,
+    "sodium_mg": 700,
+    "carb_g": 206,
+    "fiber_g": 5,
+    "sugar_g": 139,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Awesome Chocolate Cake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1740,
+    "cal_from_fat": 710,
+    "fat_g": 79,
+    "sat_fat_g": 32,
+    "trans_fat_g": 1.5,
+    "chol_mg": 0,
+    "sodium_mg": 770,
+    "carb_g": 241,
+    "fiber_g": 10,
+    "sugar_g": 168,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Brownie Sundae",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1130,
+    "cal_from_fat": 480,
+    "fat_g": 53,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 480,
+    "carb_g": 152,
+    "fiber_g": 4,
+    "sugar_g": 113,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Ooey Gooey Dough Bites",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1370,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1080,
+    "carb_g": 230,
+    "fiber_g": 4,
+    "sugar_g": 107,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Ice Cream Sundae gluten sensitive",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 230,
+    "carb_g": 126,
+    "fiber_g": 0,
+    "sugar_g": 107,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Chip Cookies",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 310,
+    "carb_g": 78,
+    "fiber_g": 3,
+    "sugar_g": 46,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Brownies",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 310,
+    "carb_g": 77,
+    "fiber_g": 3,
+    "sugar_g": 42,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Strawberry Shooter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": null,
+    "fat_g": 11,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 135,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Brownie Chocolate Shooter",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 150,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Crazy-Good Caramel Cake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": null,
+    "fat_g": 25,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 930,
+    "carb_g": 96,
+    "fiber_g": 1,
+    "sugar_g": 67,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Macaroni & Cheese",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 820,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 11,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Spaghetti & Meatball",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1450,
+    "carb_g": 73,
+    "fiber_g": 5,
+    "sugar_g": 11,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Cheese Pizza",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1440,
+    "carb_g": 68,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Pepperoni Pizza",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1740,
+    "carb_g": 68,
+    "fiber_g": 7,
+    "sugar_g": 8,
+    "protein_g": 42
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Grapes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": 12,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Sundae",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 170,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 160,
+    "carb_g": 63,
+    "fiber_g": 1,
+    "sugar_g": 48,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "French Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 290,
+    "fat_g": 33,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1550,
+    "carb_g": 35,
+    "fiber_g": 7,
+    "sugar_g": 0,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Loaded Mashed",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 850,
+    "carb_g": 37,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Roasted Seasonal Vegetables",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 35,
+    "fat_g": 4,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 105,
+    "carb_g": 8,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Red Bliss Mashed Potatoes",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 560,
+    "carb_g": 36,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Steamed Broccoli",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 5,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Sweet Potato Fries",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 740,
+    "carb_g": 47,
+    "fiber_g": 7,
+    "sugar_g": 19,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Raspberry Lime Rickey",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 23,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Pineapple Lemonade (Shareable)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 159,
+    "fiber_g": 6,
+    "sugar_g": 132,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Iced Tea",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Lemonade",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Pepsi",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 38,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Diet Pepsi",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Mountain Dew",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 42,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Mist Twist",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-Alcoholic Beverages",
+   "name": "Mug Root Beer",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 40,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Peach Mule",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Blackberry Smash",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 34,
+    "fiber_g": 2,
+    "sugar_g": 29,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Blueberry Mojito",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 31,
+    "fiber_g": 0,
+    "sugar_g": 27,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Windy City Hurricane",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 32,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Towering Iced Tea",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 52,
+    "fiber_g": 1,
+    "sugar_g": 48,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Blood Orange Cosmo",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Pomegranate Margarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 49,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Pomegranate Margarita (Shareable)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1360,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 195,
+    "fiber_g": 2,
+    "sugar_g": 180,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Blue Reef Margarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 79,
+    "fiber_g": 1,
+    "sugar_g": 71,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Blue Reef Margarita (Shareable)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1520,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 343,
+    "fiber_g": 4,
+    "sugar_g": 313,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Grand Patrón Margarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 45,
+    "fiber_g": 2,
+    "sugar_g": 35,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Grand Patrón Margarita (Shareable)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1320,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 174,
+    "fiber_g": 5,
+    "sugar_g": 139,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Blood Orange Margarita",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 108,
+    "fiber_g": 0,
+    "sugar_g": 103,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Blood Orange Margarita (Shareable)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 2010,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 240,
+    "carb_g": 452,
+    "fiber_g": 5,
+    "sugar_g": 425,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Ruby Red Sangria",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 44,
+    "fiber_g": 1,
+    "sugar_g": 34,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Ruby Red Sangria (Shareable)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1660,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 177,
+    "fiber_g": 6,
+    "sugar_g": 136,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Mango Blush Sangria",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 24,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Mango Blush Sangria (Shareable)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 114,
+    "fiber_g": 2,
+    "sugar_g": 98,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Knob Creek Old Fashioned",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 18,
+    "sugar_g": 11,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Basil Hayden Manhattan",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 11,
+    "sugar_g": 8,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Now That's A Martini Grey Goose Vodka",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 550,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Now That's A Martini Hendrick's Gin",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 550,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Cocktails",
+   "name": "Absolut Bloody Mary",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 850,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 10
+   }
+  }
+ ],
+ "counts": {
+  "items": 171,
+  "components": 9
+ }
+}

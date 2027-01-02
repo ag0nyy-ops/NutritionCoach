@@ -1,0 +1,619 @@
+section,name,serving,kind,used_in,note,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g
+Aussie-Tizers,Bloomin' Onion,1 serving,item,,,1920,1330,152,55,5,105,4870,131,17,24,17
+Aussie-Tizers,Three Cheese Spinach Dip,1 serving,item,,,680,370,41,16,0.5,65,1950,60,5,3,21
+Aussie-Tizers,Aussie Cheese Fries,1 serving,item,,,2860,1760,200,78,5,300,9330,208,22,3,80
+Aussie-Tizers,Alice Springs Chicken Quesadilla,1 serving,item,,,1140,750,85,34,1,140,1910,56,2,16,47
+Aussie-Tizers,Sydney 'Shrooms (10 oz),1 serving,item,,,1480,1130,129,45,4.5,75,2600,62,10,4,16
+Aussie-Tizers,Kookaburra Wings Mild--10 count,1 serving,item,,,1820,1360,155,46,3,415,3100,25,5,4,88
+Aussie-Tizers,Kookaburra Wings Medium--10 count,1 serving,item,,,1870,1420,161,49,3,415,3510,26,5,4,89
+Aussie-Tizers,Kookaburra Wings Hot--10 count,1 serving,item,,,2380,1810,209,58,6,430,4470,54,6,5,89
+Aussie-Tizers,Buffalo Ranch Wings--10 count,1 serving,item,,,2270,1750,202,50,0,430,3910,41,8,8,91
+Aussie-Tizers,Sweet BBQ Wings - 10 count,1 serving,item,,,2200,1600,184,46,0,470,5170,89,11,39,106
+Aussie-Tizers,Mozzarella Bloomerangs,1 serving,item,,,920,500,56,28,0,125,3010,68,5,8,35
+Aussie-Tizers,6 Gold Coast Coconut Shrimp,1 serving,item,,,970,590,66,35,0,290,570,59,1,41,34
+Aussie-Tizers,Bloom Petals Appetizer (Regional),1 serving,item,,regional,590,390,43,20,3,40,1140,44,4,4,6
+Aussie-Tizers,Seared Peppered Ahi Appetizer (Regional),1 serving,item,,regional,540,100,11,2.5,0,70,1550,45,3,17,30
+Aussie-Tizers,Three Cheese Steak Dip (Regional),1 serving,item,,regional,800,360,40,8,0,20,360,93,12,3,15
+Aussie-Tizers,Taz Crawfish (Regional),1 serving,item,,regional,1100,740,85,31,0,285,1950,51,2,4,36
+Aussie-Tizers,Down Under Trio (Regional),1 serving,item,,regional,1970,1270,145,54,3.5,175,5600,134,13,8,43
+Aussie-Tizers,Table Bread with Butter,1 serving,item,,,360,120,13,7,0,20,420,51,4,10,10
+Soups & Side Salads,Tasmanian Chili cup,1 serving,item,,,200,120,14,6,0,40,830,7,2,3,12
+Soups & Side Salads,Tasmanian Chili Crock,1 serving,item,,,370,230,25,10,0,75,1630,14,3,7,23
+Soups & Side Salads,Baked Potato Soup (Cup),1 serving,item,,,250,160,18,10,0,40,1450,17,1,2,6
+Soups & Side Salads,Baked Potato Soup (Bowl),1 serving,item,,,450,290,32,18,0.5,70,2760,33,2,4,9
+Soups & Side Salads,French Onion Soup,1 serving,item,,,410,230,25,14,0,45,2520,27,2,11,16
+Soups & Side Salads,Clam Chowder (cup) (Regional),1 serving,item,,regional,270,190,21,13,0.5,60,640,12,1,5,8
+Soups & Side Salads,Clam Chowder (bowl) (Regional),1 serving,item,,regional,530,370,41,25,1,120,1280,24,2,9,17
+Soups & Side Salads,Blue Cheese Pecan Chopped Side Salad,1 serving,item,,,440,310,34,10,0,40,700,23,4,7,12
+Soups & Side Salads,House Side Salad (no dressing),1 serving,item,,,180,90,10,4.5,0,20,340,16,2,4,8
+Soups & Side Salads,Caesar Side Salad with Dressing,1 serving,item,,,240,170,19,3.5,0,20,570,13,3,2,5
+Soups & Side Salads,Wedge Salad with Dressing,1 serving,item,,,560,430,48,14,10,65,1360,19,4,13,13
+Soups & Side Salads,Ranch Dressing for Side Salad,1 serving,component,dressing for a side salad,,210,200,24,4,0,10,240,1,0,1,1
+Soups & Side Salads,Caesar Dressing for Side Salad,1 serving,component,dressing for a side salad,,200,190,21,3.5,0,20,500,2,0,0,2
+Soups & Side Salads,Honey Mustard Dressing for Side Salads,1 serving,component,dressing for a side salad,,220,180,21,3.5,0,10,290,12,0,11,0
+Soups & Side Salads,Tangy Tomato Dressing for Side Salads,1 serving,component,dressing for a side salad,,60,0,0,0,0,0,230,14,0,13,1
+Soups & Side Salads,Blue Cheese Vinaigrette for Side Salads,1 serving,component,dressing for a side salad,,150,150,16,3.5,0,20,170,1,0,1,1
+Soups & Side Salads,Creamy Blue Cheese for Side Salads,1 serving,component,dressing for a side salad,,200,190,21,3.5,0,20,500,2,0,0,2
+Soups & Side Salads,Light Balsamic Vinaigrette for Side Salads,1 serving,component,dressing for a side salad,,70,40,4.5,0.5,0,0,300,7,0,7,0
+Soups & Side Salads,Mustard Vinaigrette for Side Salads,1 serving,component,dressing for a side salad,,230,210,24,3.5,0,0,120,4,0,4,0
+Big Bowl Salads,Fresh Sydney Salad,1 serving,item,,,330,170,18,8,8,50,1040,21,7,8,21
+Big Bowl Salads,Aussie Cobb Salad with No Protein (No Dressing) (Regional),1 serving,item,,regional,470,260,29,11,0.5,190,1060,28,3,5,27
+Big Bowl Salads,Brisbane Caesar Salad with Dressing and no protein (Regional),1 serving,item,,regional,490,350,39,7,0,35,1150,27,5,5,11
+Big Bowl Salads,Add On Grilled Chicken 5 oz,1 serving,component,add-on,,300,130,15,7,0,105,460,0,0,0,38
+Big Bowl Salads,Add on 3 Chicken Tenders,1 serving,component,add-on,,430,220,24,8,0,65,1450,33,1,1,21
+Big Bowl Salads,Add Grilled Salmon,1 serving,component,add-on,,610,410,46,16,0,125,440,1,0,0,45
+Big Bowl Salads,Add Seared Peppered Ahi,1 serving,component,add-on,,250,90,10,2,0,55,1130,6,2,2,34
+Big Bowl Salads,Outback Center-Cut Sirloin 6 oz (salad protein),1 serving,component,protein for a Big Bowl salad,,330,180,20,11,0,75,590,2,2,0,35
+Big Bowl Salads,Ranch Dressing for Entree Salad,1 serving,component,dressing for an entrée salad,,420,400,48,8,0,20,490,2,0,2,1
+Big Bowl Salads,Caesar Dressing for Entree Salad,1 serving,component,dressing for an entrée salad,,400,380,42,7,0,45,990,3,1,0,4
+Big Bowl Salads,Honey Mustard Dressing for Entree Salads,1 serving,component,dressing for an entrée salad,,450,360,43,7,0,20,580,24,0,23,1
+Big Bowl Salads,Tangy Tomato Dressing for Entree Salads,1 serving,component,dressing for an entrée salad,,120,0,0,0,0,0,460,29,1,25,1
+Big Bowl Salads,Blue Cheese Vinaigrette for Entree Salads,1 serving,component,dressing for an entrée salad,,300,290,32,7,0,35,340,2,0,1,3
+Big Bowl Salads,Creamy Blue Cheese for Entree Salads,1 serving,component,dressing for an entrée salad,,460,440,53,11,3,35,530,1,0,1,3
+Big Bowl Salads,Light Balsamic Vinaigrette for Entree Salads,1 serving,component,dressing for an entrée salad,,140,80,9,1.5,0,0,610,14,0,13,0
+Big Bowl Salads,Mustard Vinaigrette for Entree Salads,1 serving,component,dressing for an entrée salad,,470,430,47,7,0.5,0,240,9,0,8,1
+Big Bowl Salads,Blue Cheese Wedge & 6 oz Sirloin (Regional),1 serving,item,,regional,780,550,61,20,0,125,2060,13,4,7,45
+Big Bowl Salads,Blue Cheese Wedge & 8 oz Sirloin (Regional),1 serving,item,,regional,870,580,65,22,0,155,1960,14,5,7,57
+Big Bowl Salads,Steakhouse Salad with Dressing (Regional),1 serving,item,,regional,1210,750,83,29,16,205,2670,49,11,12,69
+So Many Ways to Steak,Victoria's Filet Mignon 6 oz,1 serving,item,,,470,260,29,14,0.5,140,550,1,0,0,47
+So Many Ways to Steak,Victoria's Filet Mignon 8 oz,1 serving,item,,,570,300,34,16,1,190,580,1,0,0,62
+So Many Ways to Steak,Victoria's Filet Mignon 9 oz (Regional),1 serving,item,,regional,600,290,33,15,1,215,1240,2,1,0,70
+So Many Ways to Steak,Prime Filet 11 oz (Regional),1 serving,item,,regional,720,350,38,17,1.5,260,1280,2,1,0,85
+So Many Ways to Steak,Outback Center-Cut Sirloin 5 oz,1 serving,item,,,260,140,15,8,0,65,370,2,1,0,29
+So Many Ways to Steak,Outback Center-Cut Sirloin 6 oz,1 serving,item,,,330,180,20,11,0,75,590,2,2,0,35
+So Many Ways to Steak,Outback Center Cut Sirloin 8 oz,1 serving,item,,,400,200,22,12,0,100,630,3,2,0,47
+So Many Ways to Steak,Outback Center Cut Sirloin 9oz,1 serving,item,,,420,190,21,12,0,115,1320,4,3,0,53
+So Many Ways to Steak,Outback Center Cut Sirloin 12oz (Regional),1 serving,item,,regional,500,190,21,12,0,150,2030,6,4,0,70
+So Many Ways to Steak,NY Strip 12 oz.,1 serving,item,,,880,610,68,29,0,185,1620,2,1,0,61
+So Many Ways to Steak,Delmonico 15 oz.,1 serving,item,,,1000,710,79,33,0,250,1600,3,1,0,65
+So Many Ways to Steak,Bone In Ribeye 20 oz,1 serving,item,,,1300,920,102,43,6,335,1650,3,1,0,87
+So Many Ways to Steak,Ribeye 13 oz,1 serving,item,,,1030,750,83,36,0,245,1970,3,1,0,63
+So Many Ways to Steak,Chimichurri Filet,1 serving,item,,,1040,790,87,29,1,140,1460,18,2,2,43
+So Many Ways to Steak,Teriyaki Filet Skewers with Rice & Seasonal Veg,1 serving,item,,,1100,570,64,29,0,115,2390,91,6,42,41
+So Many Ways to Steak,Canberra Chopped Steak 10 oz,1 serving,item,,,930,600,67,28,3,255,1000,4,0,1,74
+So Many Ways to Steak,Classic Prime Rib- 12oz.,1 serving,item,,,1140,880,98,41,0,235,920,3,1,0,57
+So Many Ways to Steak,Classic Prime Rib- 16oz.,1 serving,item,,,1520,1180,131,54,0,315,1130,4,1,0,76
+So Many Ways to Steak,Classic Prime Rib- 10.oz (Regional),1 serving,item,,regional,950,740,82,34,0,195,820,2,1,0,47
+So Many Ways to Steak,Outback Style Prime Prime- 10 oz.(Regional),1 serving,item,,regional,1130,890,99,44,0,245,1140,8,2,3,48
+So Many Ways to Steak,Outback Style Prime Rib-12 oz,1 serving,item,,,1320,1040,116,51,0,285,1240,8,2,3,58
+So Many Ways to Steak,Outback Style Prime Rib 16 oz.,1 serving,item,,,1700,1330,148,64,0,360,1450,9,2,3,77
+Plus It Up,Sauteed Shrooms,1 serving,component,add to a steak or entrée,,70,45,5,2.5,0,0,230,4,1,2,2
+Plus It Up,Grilled Onions,1 serving,component,add to a steak or entrée,,100,35,4,0.5,0,0,450,15,3,7,2
+Plus It Up,Grilled Shrimp,1 serving,component,add to a steak or entrée,,640,480,53,28,0,155,1400,16,1,1,23
+Plus It Up,4 oz Lobster Tail,1 serving,component,add to a steak or entrée,,360,220,24,15,0,210,650,3,1,1,30
+Plus It Up,Chimichurri Sauce,1 serving,component,add to a steak or entrée,,190,180,20,2,0,0,240,2,0,0,0
+Plus It Up,Roasted Garlic Butter Topping (small),1 serving,component,add to a steak or entrée,,80,70,8,3,0,10,110,1,0,0,0
+Plus It Up,Roasted Garlic Butter Topping (Large),1 serving,component,add to a steak or entrée,,160,150,16,6,0,20,220,2,0,0,1
+Plus It Up,Creamy Horseradish Sauce,1 serving,component,add to a steak or entrée,,45,25,3,1.5,0,10,150,4,1,2,2
+Plus It Up,Bacon Blue Cheese Butter,1 serving,component,add to a steak or entrée,,80,80,9,5,1,25,140,0,0,0,2
+Plus It Up,Add on Spicy Chili Butter (Regional),1 serving,component,add to a steak or entrée,regional,80,80,8,4,0,10,190,1,0,0,0
+Plus It Up,Add On Chimichurri Sauce (Regional),1 serving,component,add to a steak or entrée,regional,140,140,15,1.5,0,0,180,1,0,0,0
+Plus It Up,Gold Coast Coconut Shrimp (Regional),1 serving,component,add to a steak or entrée,regional,470,240,27,15,0,175,380,34,1,22,23
+Plus It Up,Toowoomba Topping (Regional),1 serving,component,add to a steak or entrée,regional,210,130,14,7,0,130,380,3,0,2,17
+From the Sea,Ahi Tuna,1 serving,item,,,660,100,11,3,0,95,1960,48,3,19,31
+From the Sea,Grilled Salmon with Remoulade,1 serving,item,,,730,520,58,18,0,135,650,2,1,1,45
+From the Sea,Toowoomba Salmon,1 serving,item,,,970,660,74,31,0,290,1220,9,1,4,66
+From the Sea,Hooley Dooley Shrimp - Grilled,1 serving,item,,,940,640,71,37,0,305,1580,27,2,1,46
+From the Sea,Hooley Dooley Shrimp --Coconut,1 serving,item,,,1400,830,92,48,0,390,990,95,1,68,45
+From the Sea,Lobster Tails Entree,1 serving,item,,,490,230,25,15,0,365,1120,0,0,0,60
+Steak 'N Mate Combos,5 oz Sirloin & Grilled Shrimp with garlic butter (Regional),1 serving,item,,regional,950,660,74,40,0,215,1270,17,2,1,52
+Steak 'N Mate Combos,5 oz Sirloin & Coconut Shrimp (Regional),1 serving,item,,regional,730,380,42,23,0,235,750,35,2,22,52
+Steak 'N Mate Combos,6 oz Sirloin & Grilled Shrimp with garlic butter,1 serving,item,,,1020,710,79,43,0,230,1500,17,3,1,58
+Steak 'N Mate Combos,6 oz Sirloin & Coconut Shrimp,1 serving,item,,,800,430,47,26,0,250,970,36,2,22,57
+Steak 'N Mate Combos,8 oz Sirloin & Grilled Shrimp with garlic butter,1 serving,item,,,1080,720,80,43,0,255,1540,18,3,1,70
+Steak 'N Mate Combos,8 oz Sirloin & Coconut Shrimp,1 serving,item,,,870,440,49,27,0,275,1010,36,3,22,69
+Steak 'N Mate Combos,9 oz Sirloin & Grilled Shrimp with garlic butter (Regional),1 serving,item,,regional,1110,720,80,43,0,265,2220,19,4,1,76
+Steak 'N Mate Combos,9 oz Sirloin & Coconut Shrimp (Regional),1 serving,item,,regional,890,430,48,27,0,290,1700,38,3,22,75
+Steak 'N Mate Combos,11 oz Sirloin & Grilled Shrimp with garlic butter (Regional),1 serving,item,,regional,1160,710,79,43,0,300,2920,21,5,1,88
+Steak 'N Mate Combos,11 oz Sirloin & Coconut Shrimp (Regional),1 serving,item,,regional,940,430,48,27,0,325,2400,39,4,22,88
+Steak 'N Mate Combos,12 oz Sirloin & Grilled Shrimp with garlic butter (Regional),1 serving,item,,regional,1190,720,80,43,0,305,2940,21,5,1,93
+Steak 'N Mate Combos,12 oz Sirloin & Coconut Shrimp (Regional),1 serving,item,,regional,970,430,48,27,0,325,2410,39,5,22,93
+Steak 'N Mate Combos,5 oz Sirloin & 1/3 Rack Ribs (Regional),1 serving,item,,regional,740,480,55,19,0,180,1040,21,3,13,61
+Steak 'N Mate Combos,5 oz Sirloin & 1/2 Rack Ribs (Regional),1 serving,item,,regional,980,650,75,24,0,235,1370,31,3,20,76
+Steak 'N Mate Combos,6 oz Sirloin & 1/3 Rack Ribs,1 serving,item,,,820,530,60,22,0,190,1260,22,3,13,66
+Steak 'N Mate Combos,6 oz Sirloin & 1/2 Rack Ribs,1 serving,item,,,1060,700,80,27,0,245,1590,32,3,20,82
+Steak 'N Mate Combos,8 oz Sirloin & 1/3 Rack Ribs,1 serving,item,,,880,540,62,23,0,215,1300,23,3,13,78
+Steak 'N Mate Combos,8 oz Sirloin & 1/2 Rack Ribs,1 serving,item,,,1120,710,81,28,0,275,1630,32,4,20,94
+Steak 'N Mate Combos,9 oz Sirloin & 1/3 Rack Ribs (Regional),1 serving,item,,regional,900,540,61,23,0,230,1990,24,4,13,84
+Steak 'N Mate Combos,9 oz Sirloin & 1/2 Rack Ribs (Regional),1 serving,item,,regional,1140,710,81,28,0,285,2320,34,5,20,100
+Steak 'N Mate Combos,11 oz Sirloin & 1/3 Rack Ribs (Regional),1 serving,item,,regional,960,530,61,23,0,265,2690,26,5,13,97
+Steak 'N Mate Combos,11 oz Sirloin & 1/2 Rack Ribs (Regional),1 serving,item,,regional,1190,700,80,28,0,320,3010,36,5,20,112
+Steak 'N Mate Combos,12 oz Sirloin & 1/3 Rack Ribs (Regional),1 serving,item,,regional,980,540,61,23,0,265,2700,26,5,13,102
+Steak 'N Mate Combos,12 oz Sirloin & 1/2 Rack Ribs (Regional),1 serving,item,,regional,1220,710,81,28,0,325,3030,36,6,20,117
+Steak 'N Mate Combos,5 oz Sirloin & 5 oz Grilled Chicken (Regional),1 serving,item,,regional,590,320,36,15,0,190,860,15,2,8,66
+Steak 'N Mate Combos,6 oz Sirloin & 8 oz Grilled Chicken,1 serving,item,,,840,440,51,19,0,285,1330,28,3,17,96
+Steak 'N Mate Combos,8 oz Sirloin & 8 oz Grilled Chicken,1 serving,item,,,900,450,52,20,0,310,1370,28,4,17,108
+Steak 'N Mate Combos,9 oz Sirloin & 5 oz Grilled Chicken on the Barbie (Regional),1 serving,item,,regional,750,370,43,19,0,240,1810,17,4,9,90
+Steak 'N Mate Combos,11 oz Sirloin & 5 oz Grilled Chicken (Regional),1 serving,item,,regional,810,370,42,19,0,275,2510,19,5,9,102
+Steak 'N Mate Combos,5 oz Sirloin & 5 oz Alice Springs Chicken (Regional),1 serving,item,,regional,1060,690,78,34,0,240,1540,16,2,12,79
+Steak 'N Mate Combos,6 oz Sirloin & 5 oz Alice Springs Chicken,1 serving,item,,,990,610,69,30,0,250,1580,15,2,10,85
+Steak 'N Mate Combos,8 oz Sirloin & 5 oz Alice Springs Chicken,1 serving,item,,,1050,620,70,31,0,275,1620,16,3,10,96
+Steak 'N Mate Combos,9 oz Sirloin & 5 oz Alice Springs Chicken (Regional),1 serving,item,,regional,1220,750,84,37,0,295,2490,19,3,12,103
+Steak 'N Mate Combos,11 oz Sirloin & 5 oz Alice Springs Chicken (Regional),1 serving,item,,regional,1270,740,84,37,0,330,3190,21,4,12,115
+Steak 'N Mate Combos,13 oz Ribeye and 4 Coconut Shrimp,1 serving,item,,,1500,990,110,50,0,415,2350,36,2,22,86
+Steak 'N Mate Combos,13 oz Ribeye & 4 Grilled Shrimp with Garlic Butter,1 serving,item,,,1670,1230,136,64,0,395,3370,19,2,1,87
+Steak 'N Mate Combos,15 oz Ribeye and 4 Grilled Shrimp with Garlic Butter,1 serving,item,,,1720,1270,141,66,0,405,2860,18,2,1,89
+Steak 'N Mate Combos,15 oz Ribeye and 4 Coconut Shrimp,1 serving,item,,,1500,980,109,50,0,425,2330,36,2,22,88
+Steak 'N Mate Combos,6 oz Filet & Lobster,1 serving,item,,,820,480,53,29,0.5,355,1200,3,1,1,77
+Steak 'N Mate Combos,8 oz Filet & Lobster,1 serving,item,,,930,520,58,30,1,400,1230,3,1,1,92
+Steak 'N Mate Combos,9 oz Filet & Lobster (Regional),1 serving,item,,regional,960,510,57,29,1,425,1890,4,1,1,101
+Steak 'N Mate Combos,15 oz Delmonico with Lobster Tail,1 serving,item,,,1360,930,103,48,0,465,2250,5,2,1,96
+Steakhouse Potatoes and Sides,Aussie Fries,1 serving,component,side choice for an entrée,,500,210,23,10,1,20,1940,67,7,0,7
+Steakhouse Potatoes and Sides,Aussie Cheese Fries (side),1 serving,component,side choice for an entrée,,880,560,62,20,1,70,2390,61,6,1,24
+Steakhouse Potatoes and Sides,Loaded Baked Potato,1 serving,component,side choice for an entrée,,340,130,14,8,0,35,160,47,3,3,9
+Steakhouse Potatoes and Sides,Loaded Sweet Potato,1 serving,component,side choice for an entrée,,250,70,7,3.5,0,0,115,45,6,20,4
+Steakhouse Potatoes and Sides,Broccoli,1 serving,component,side choice for an entrée,,140,100,11,6,0,0,230,7,3,2,4
+Steakhouse Potatoes and Sides,Green Beans,1 serving,component,side choice for an entrée,,150,100,11,6,0,0,9330,12,3,6,2
+Steakhouse Potatoes and Sides,Seasoned Rice,1 serving,component,side choice for an entrée,,250,80,8,4.5,0,0,710,37,1,1,4
+Steakhouse Potatoes and Sides,Homestyle Mashed Potatoes,1 serving,component,side choice for an entrée,,250,160,18,10,0,10,560,20,2,2,3
+Steakhouse Potatoes and Sides,Loaded Mashed Potato,1 serving,component,side choice for an entrée,,330,220,24,13,0,30,690,21,2,3,6
+Steakhouse Potatoes and Sides,Asparagus,1 serving,component,side choice for an entrée,,50,20,2.5,0,0,0,390,6,3,3,3
+Steakhouse Potatoes and Sides,Broccoli and Cheese Side (Regional),1 serving,component,side choice for an entrée,regional,350,270,30,17,0.5,50,720,11,3,4,13
+Steakhouse Potatoes and Sides,Parmesan Creamed Corn,1 serving,component,side choice for an entrée,,360,240,26,13,2,55,45,28,3,7,9
+Steakhouse Potatoes and Sides,Bacon Mac & Cheese,1 serving,component,side choice for an entrée,,870,460,51,28,1,130,1450,74,3,10,30
+More Down Under Faves,Kingsland Pasta,1 serving,item,,,1790,980,108,51,1.5,435,2410,116,6,13,82
+More Down Under Faves,Queensland Pasta (5 oz chicken & 6 shrimp),1 serving,item,,,1660,780,87,42,1.5,455,2060,116,5,13,96
+More Down Under Faves,Queensland Pasta (Regional),1 serving,item,,regional,1580,710,79,28,0.5,380,2600,118,7,13,93
+More Down Under Faves,Queensland Chicken Pasta (Regional),1 serving,item,,regional,1420,640,72,23,0,160,1860,142,7,24,65
+More Down Under Faves,Toowoomba Pasta (Regional),1 serving,item,,regional,1690,880,98,41,1,280,3480,142,8,19,63
+More Down Under Faves,Outback Ribs Full Rack,1 serving,item,,,1440,1040,119,32,1,345,2000,60,3,39,94
+More Down Under Faves,Outback Ribs Half Rack,1 serving,item,,,720,520,60,16,0,170,1000,30,2,20,47
+More Down Under Faves,Outback Ribs 1/3 Rack (Regional),1 serving,item,,regional,480,350,40,11,0,115,670,20,1,13,32
+More Down Under Faves,Bloomin' Fried Chicken,1 serving,item,,,990,650,76,20,1,170,2110,32,6,2,53
+More Down Under Faves,Grilled Chicken on the Barbie 8 oz,1 serving,item,,,500,260,30,8,0,210,740,26,2,17,62
+More Down Under Faves,Drover's Ribs & Chicken Platter,1 serving,item,,,1460,1010,118,29,0,380,2360,90,5,58,109
+More Down Under Faves,Alice Springs Chicken Entree,1 serving,item,,,890,530,61,22,0,270,1550,17,1,12,79
+More Down Under Faves,Alice Springs Chicken Entree (Regional),1 serving,item,,regional,890,530,61,22,0,270,1550,17,1,12,79
+More Down Under Faves,Chicken Mixed Griller (Regional),1 serving,item,,regional,1040,420,47,25,0.5,245,1840,83,5,39,71
+More Down Under Faves,Shrimp Skewer Mixed Griller (Regional),1 serving,item,,regional,830,350,39,22,0.5,275,1840,84,5,39,38
+More Down Under Faves,Steak Skewer Mixed Griller (Regional),1 serving,item,,regional,1100,610,67,34,0.5,175,1820,84,5,39,39
+More Down Under Faves,Caramel Mustard Glaze Pork Chop (one chop) (Regional),1 serving,item,,regional,540,320,35,16,0,155,890,14,0,12,42
+More Down Under Faves,Caramel Mustard Glaze Pork Chop (two chops) (Regional),1 serving,item,,regional,890,480,54,23,0.5,320,1570,15,1,12,83
+More Down Under Faves,Hand-Breaded Chicken Tenders (Regional),1 serving,item,,regional,1000,540,62,21,2,150,2000,67,4,15,49
+More Down Under Faves,Hand-Breaded Chicken Tenders with Fries(Regional),1 serving,item,,regional,1510,750,85,30,3,170,3940,134,11,15,56
+Sammies & Burgers,The Bloomin' Burger,1 serving,item,,,1440,940,108,37,3,230,3140,63,5,11,61
+Sammies & Burgers,The Outbacker Burger with American Cheese,1 serving,item,,,870,440,49,23,2,195,2200,45,2,8,58
+Sammies & Burgers,Aussie Steak Sammie,1 serving,item,,,1150,570,64,26,0,190,2300,85,7,19,63
+Sammies & Burgers,Bloomin' Chicken Sammie,1 serving,item,,,1020,630,73,24,1,135,1850,60,5,9,38
+Sammies & Burgers,Grilled Chicken Sammie,1 serving,item,,,910,540,63,17,0,130,1650,46,3,9,45
+Sammies & Burgers,Sweet Chook O' Mine Sandwich (Regional),1 serving,item,,regional,860,440,51,15,0,155,1540,59,2,23,48
+Sammies & Burgers,Bacon Cheeseburger (Regional),1 serving,item,,regional,920,480,53,23,2,205,2200,45,2,8,63
+Sammies & Burgers,Prime Rib Sandwich (No Fries) (Regional),1 serving,item,,regional,1300,870,98,44,0.5,200,2560,52,5,9,43
+Sammies & Burgers,Fried Buttermilk Chicken Sammie (Regional),1 serving,item,,regional,1030,600,69,21,1,130,1760,65,5,14,44
+Sweet Finish,Chocolate Thunder from Down Under,1 serving,item,,,870,540,60,34,0.5,200,220,82,4,71,9
+Sweet Finish,Cheesecake with Raspberry sauce,1 serving,item,,,1040,580,64,38,3,315,690,98,2,83,16
+Sweet Finish,Cheesecake with Chocolate Sauce,1 serving,item,,,1090,670,75,45,3,340,730,88,3,71,17
+Sweet Finish,Triple Layer Carrot Cake,1 serving,item,,,1100,560,62,24,1,130,660,134,2,101,7
+Sweet Finish,Chocolate Chip Cookie Skillet,1 serving,item,,,820,380,42,26,0,120,640,109,3,77,9
+Sweet Finish,Chocolate Tower (Regional),1 serving,item,,regional,1650,760,84,41,1,190,1350,232,13,170,24
+What's For Lunch?,Grilled Chicken on the Barbie 5 oz (lunch),1 serving,item,,,330,180,21,7,0,125,500,13,1,8,37
+What's For Lunch?,Alice Springs Chicken Quesadilla (lunch),1 serving,item,,,1140,750,85,34,1,140,1910,56,2,16,47
+What's For Lunch?,The Outbacker Burger with American Cheese (lunch),1 serving,item,,,870,440,49,23,2,195,2200,45,2,8,58
+What's For Lunch?,Aussie Steak Sammie (lunch),1 serving,item,,,580,280,32,13,0,95,1150,44,4,10,32
+What's For Lunch?,Outback Center-Cut Sirloin 6 oz (lunch),1 serving,item,,,330,180,20,11,0,75,590,2,2,0,35
+What's For Lunch?,5 oz Alice Springs Chicken (lunch),1 serving,item,,,800,550,63,25,0,180,1180,15,1,12,50
+Joey Menu,Grilled Cheese- A - Roo (kids),1 serving,item,,,540,290,32,19,0,85,1140,47,0,7,13
+Joey Menu,Add on 3 Chicken Tenders (kids),1 serving,component,add-on,,430,220,24,8,0,65,1450,33,1,1,21
+Joey Menu,Boomerang Cheeseburger (kids),1 serving,item,,,590,320,36,17,1.5,115,920,40,1,6,26
+Joey Menu,Mac-A-Roo 'N Cheese (kids),1 serving,item,,,540,170,19,11,0.5,60,990,72,3,10,21
+Joey Menu,Grilled Chicken on the Barbie (kids),1 serving,item,,,260,140,16,8,0,90,160,0,0,0,27
+Joey Menu,Joey Sirloin,1 serving,item,,,270,140,16,9,0,65,370,2,1,0,29
+Joey Menu,Fresh Fruit (kids),1 serving,component,kids meal side,,25,0,0,0,0,0,0,6,1,4,1
+Joey Menu,Kids Fries,1 serving,component,kids meal side,,300,120,14,6,0.5,10,930,40,4,0,4
+Joey Menu,Kids Veg,1 serving,component,kids meal side,,70,5,0.5,0,0,0,13,65,5,3,6
+Joey Menu,Kid Apple Juice,1 serving,item,,,90,0,0,0,0,0,25,23,0,22,0
+Joey Menu,Kid Orange Juice,1 serving,item,,,90,0,0,0,0,0,0,21,0,21,2
+Joey Menu,Kid Sundae No Topping,1 serving,item,,,120,60,6,4,0,25,35,14,0,11,2
+Joey Menu,Add Chocolate Sauce 1 Oz (kids),1 serving,component,add-on,,150,100,11,7,0,25,35,15,<1,13,<1
+Joey Menu,Kid Ice Cream 1 Scoop,1 serving,item,,,120,60,6,4,0,25,35,13,0,10,2
+Aussie 3 Course,Baked Potato Soup (Cup) (3-course),1 serving,item,,,250,160,18,10,0,40,1450,17,1,2,6
+Aussie 3 Course,French Onion Soup (3-course),1 serving,item,,,410,230,25,14,0,45,2520,27,2,11,16
+Aussie 3 Course,Tasmanian Chili Crock (3-course),1 serving,item,,,370,230,25,10,0,75,1630,14,3,7,23
+Aussie 3 Course,House Side Salad (no dressing) (3-course),1 serving,item,,,180,90,10,4.5,0,20,340,16,2,4,8
+Aussie 3 Course,Ranch Dressing for Side Salad (3-course),1 serving,component,dressing for a side salad,,210,200,24,4,0,10,240,1,0,1,1
+Aussie 3 Course,Caesar Dressing for Side Salad (3-course),1 serving,component,dressing for a side salad,,200,190,21,3.5,0,20,500,2,0,0,2
+Aussie 3 Course,Honey Mustard Dressing for Side Salads (3-course),1 serving,component,dressing for a side salad,,220,180,21,3.5,0,10,290,12,0,11,0
+Aussie 3 Course,Tangy Tomato Dressing for Side Salads (3-course),1 serving,component,dressing for a side salad,,60,0,0,0,0,0,230,14,0,13,1
+Aussie 3 Course,Blue Cheese Vinaigrette for Side Salads (3-course),1 serving,component,dressing for a side salad,,150,150,16,3.5,0,20,170,1,0,1,1
+Aussie 3 Course,Creamy Blue Cheese for Side Salads (3-course),1 serving,component,dressing for a side salad,,200,190,21,3.5,0,20,500,2,0,0,2
+Aussie 3 Course,Light Balsamic Vinaigrette for Side Salads (3-course),1 serving,component,dressing for a side salad,,70,40,4.5,0.5,0,0,300,7,0,7,0
+Aussie 3 Course,Mustard Vinaigrette for Side Salads (3-course),1 serving,component,dressing for a side salad,,230,210,24,3.5,0,0,120,4,0,4,0
+Aussie 3 Course,Caesar Side Salad with Dressing (3-course),1 serving,item,,,240,170,19,3.5,0,20,570,13,3,2,5
+Aussie 3 Course,Blue Cheese Pecan Chopped Side Salad (3-course),1 serving,item,,,440,310,34,10,0,40,700,23,4,7,12
+Aussie 3 Course,Wedge Salad with Dressing (3-course),1 serving,item,,,560,430,48,14,10,65,1360,19,4,13,13
+Aussie 3 Course,The Bloomin' Burger (3-course),1 serving,item,,,1440,940,108,37,3,230,3140,63,5,11,61
+Aussie 3 Course,6 Gold Coast Coconut Shrimp (3-course),1 serving,item,,,970,590,66,35,0,290,570,59,1,41,34
+Aussie 3 Course,6 Grilled Shrimp (3-course),1 serving,item,,,750,490,55,29,0,230,1610,27,2,1,36
+Aussie 3 Course,Canberra Chopped Steak 10 oz (3-course),1 serving,item,,,930,600,67,28,3,255,1000,4,0,1,74
+Aussie 3 Course,Outback Center-Cut Sirloin 6 oz (3-course),1 serving,item,,,330,180,20,11,0,75,590,2,2,0,35
+Aussie 3 Course,Grilled Chicken on the Barbie 8 oz (3-course),1 serving,item,,,500,260,30,8,0,210,740,26,2,17,62
+Aussie 3 Course,Outback Center Cut Sirloin 8 oz (3-course),1 serving,item,,,400,200,22,12,0,100,630,3,2,0,47
+Aussie 3 Course,Alice Springs Chicken Entree (Regional) (3-course),1 serving,item,,regional,890,530,61,22,0,270,1550,17,1,12,79
+Aussie 3 Course,Outback Ribs Half Rack (3-course),1 serving,item,,,720,520,60,16,0,170,1000,30,2,20,47
+Aussie 3 Course,Cheesecake with Melba sauce (3-course),1 serving,item,,,510,290,32,19,1.5,160,350,46,1,37,8
+Aussie 3 Course,Cheesecake with Chocolate sauce (3-course),1 serving,item,,,550,340,37,22,1.5,170,360,44,1,36,8
+Aussie 3 Course,Chocolate Thunder from Down Under (3-course),1 serving,item,,,870,540,60,34,0.5,200,220,82,4,71,9
+Aussie 3 Course,Cheesecake with Melba sauce (3-course) (second listing),1 serving,item,,,1020,580,64,38,3,315,690,92,2,74,16
+Aussie 3 Course,Cheesecake with Chocolate Sauce (3-course) (second listing),1 serving,item,,,1090,670,75,45,3,340,730,88,3,71,17
+Aussie 3 Course,Triple Layer Carrot Cake (3-course),1 serving,item,,,1100,560,62,24,1,130,660,134,2,101,7
+Aussie 3 Course,Chocolate Chip Cookie Skillet (3-course),1 serving,item,,,820,380,42,26,0,120,640,109,3,77,9
+Take Home Meals,5 oz Alice Springs Chicken (take home),1 serving,item,,,620,400,46,17,0,170,940,12,0,10,48
+Take Home Meals,Homestyle Mashed Potatoes (take home),1 serving,component,part of a take home bowl or family meal,,250,160,18,10,0,10,560,20,2,2,3
+Take Home Meals,Outback Center-Cut Sirloin 5 oz (take home),1 serving,item,,,260,140,15,8,0,65,370,2,1,0,29
+Take Home Meals,Outback Center Cut Sirloin 9oz (take home),1 serving,item,,,420,190,21,12,0,115,1320,4,3,0,53
+Take Home Meals,Grilled Chicken 8oz (take home),1 serving,item,,,430,160,18,8,0,170,520,0,0,0,63
+Take Home Meals,Add On 6 Grilled Shrimp (take home),1 serving,component,add-on,,260,120,13,6,0,230,610,2,0,0,31
+Take Home Meals,Add Grilled Salmon (take home),1 serving,component,add-on,,510,320,35,11,0,125,510,1,0,0,45
+Take Home Meals,Steakhouse Mac & Cheese (take home),1 serving,component,part of a take home bowl or family meal,,1560,780,87,42,2.5,175,2400,149,6,16,52
+Take Home Meals,Fettuccine Alfredo Base (take home),1 serving,component,part of a take home bowl or family meal,,870,260,29,9,0,30,800,121,6,11,28
+Take Home Meals,Seasoned Rice (take home),1 serving,component,part of a take home bowl or family meal,,490,150,17,9,0,5,1420,74,1,1,8
+Take Home Meals,House Salad for Bowls (take home),1 serving,component,part of a take home bowl or family meal,,330,170,19,8,0.5,35,650,29,3,7,14
+Take Home Meals,Ranch Dressing for Entree Salad (take home),1 serving,component,dressing for an entrée salad,,420,400,48,8,0,20,490,2,0,2,1
+Take Home Meals,Honey Mustard Dressing for Entree Salads (take home),1 serving,component,dressing for an entrée salad,,450,360,43,7,0,20,580,24,0,23,1
+Take Home Meals,Creamy Blue Cheese for Entree Salads (take home),1 serving,component,dressing for an entrée salad,,460,440,53,11,3,35,530,1,0,1,3
+Take Home Meals,Caesar Dressing for Entree Salad (take home),1 serving,component,dressing for an entrée salad,,400,380,42,7,0,45,990,3,1,0,4
+Take Home Meals,OBS 1000 Island Dressing for Entree Salads (take home),1 serving,component,dressing for an entrée salad,,510,460,51,7,0,45,660,12,0,6,0
+Take Home Meals,Tangy Tomato Dressing for Entree Salads (take home),1 serving,component,dressing for an entrée salad,,120,0,0,0,0,0,460,29,1,25,1
+Take Home Meals,Mustard Vinaigrette for Entree Salads (take home),1 serving,component,dressing for an entrée salad,,470,430,47,7,0.5,0,240,9,0,8,1
+Take Home Meals,Blue Cheese Vinaigrette for Entree Salads (take home),1 serving,component,dressing for an entrée salad,,300,290,32,7,0,35,340,2,0,1,3
+Take Home Meals,Caesar Salad Base for Bowls (take home),1 serving,component,part of a take home bowl or family meal,,620,480,53,10,0,50,1480,28,5,5,12
+Take Home Meals,Steakhouse Mac & Cheese (take home) (second listing),1 serving,component,part of a take home bowl or family meal,,220,190,21,9,0.5,35,670,7,0,3,4
+Take Home Meals,Alfredo Sauce for Bowls (take home),1 serving,component,part of a take home bowl or family meal,,230,200,22,7,0,20,670,4,0,3,4
+Take Home Meals,Alfredo Sauce for Bowls (Regional) (take home),1 serving,component,part of a take home bowl or family meal,regional,60,50,6,4,0,15,65,1,0,1,1
+Take Home Meals,Chimichurri Sauce (take home),1 serving,component,part of a take home bowl or family meal,,190,180,20,2,0,0,240,2,0,0,0
+Take Home Meals,Chimichurri (Regional) (take home),1 serving,item,,regional,140,140,15,1.5,0,0,180,1,0,0,0
+Take Home Meals,Remoulade Sauce (take home),1 serving,component,part of a take home bowl or family meal,,180,170,19,3,0,15,320,2,0,1,1
+Take Home Meals,BBQ Sauce (take home),1 serving,component,part of a take home bowl or family meal,,100,100,13,0,0,0,400,25,1,16,0
+Take Home Meals,Teriyaki Sauce (take home),1 serving,component,part of a take home bowl or family meal,,120,0,0,0,0,0,870,28,0,25,1
+Take Home Meals,House Side Salad (no dressing) (take home),1 serving,item,,,180,90,10,4.5,0,20,340,16,2,4,8
+Take Home Meals,Ranch Dressing for Side Salad (take home),1 serving,component,dressing for a side salad,,210,200,24,4,0,10,240,1,0,1,1
+Take Home Meals,Honey Mustard Dressing for Side Salads (take home),1 serving,component,dressing for a side salad,,220,180,21,3.5,0,10,290,12,0,11,0
+Take Home Meals,Creamy Blue Cheese for Side Salads (take home),1 serving,component,dressing for a side salad,,230,220,26,5,1.5,15,260,1,0,0,1
+Take Home Meals,Caesar Dressing for Side Salad (take home),1 serving,component,dressing for a side salad,,200,190,21,3.5,0,20,500,2,0,0,2
+Take Home Meals,OBS 1000 Island Dressing for Side Salads (take home),1 serving,component,dressing for a side salad,,250,230,25,3.5,0,20,330,6,0,3,0
+Take Home Meals,Tangy Tomato Dressing for Side Salads (take home),1 serving,component,dressing for a side salad,,60,0,0,0,0,0,230,14,0,13,1
+Take Home Meals,Mustard Vinaigrette for Side Salads (take home),1 serving,component,dressing for a side salad,,230,210,24,3.5,0,0,120,4,0,4,0
+Take Home Meals,Blue Cheese Vinaigrette for Side Salads (take home),1 serving,component,dressing for a side salad,,150,150,16,3.5,0,20,170,1,0,1,1
+Take Home Meals,Broccoli (take home),1 serving,component,part of a take home bowl or family meal,,140,100,11,6,0,0,230,7,3,2,4
+Take Home Meals,Table Bread with Butter (take home),1 serving,item,,,370,130,15,7,0,20,420,51,4,10,10
+Catering--Buffet Style,Kookaburra Wings - Serves 5,1 pan,item,,,4760,3330,377,131,7,700,13950,205,13,8,155
+Catering--Buffet Style,Kookaburra Wings - Serves 10,1 pan,item,,,9520,6670,755,261,13,1395,27910,411,25,16,310
+Catering--Buffet Style,Half Rack Ribs Serves 5,1 pan,item,,,3980,2100,233,82,2,860,7880,219,7,174,243
+Catering--Buffet Style,Half Rack Ribs Serves 10,1 pan,item,,,7960,4190,466,163,4,1720,15770,437,13,348,485
+Catering--Buffet Style,Sirloin 6 oz Serves 5,1 pan,item,,,1670,920,102,57,0,375,2960,10,8,0,173
+Catering--Buffet Style,Sirloin 6 oz Serves 10,1 pan,item,,,3340,1840,205,114,0,750,5930,21,17,0,347
+Catering--Buffet Style,Filet 6 oz Serves 5,1 pan,item,,,2340,1320,146,69,3.5,710,2750,3,1,0,234
+Catering--Buffet Style,Filet 6 oz Serves 10,1 pan,item,,,4670,2630,292,139,7,1425,5510,6,2,0,468
+Catering--Buffet Style,Grilled Chicken 5oz Serves 5,1 pan,item,,,1870,710,79,35,0,520,4390,90,3,69,192
+Catering--Buffet Style,Grilled Chicken 5 oz Serves 10,1 pan,item,,,3740,1420,158,70,0,1035,8770,179,7,139,385
+Catering--Buffet Style,Alice Springs Chicken--Serves 5,1 pan,item,,,3270,2120,243,86,2,855,4880,67,2,57,239
+Catering--Buffet Style,Alice Springs Chicken--Serves 10,1 pan,item,,,6900,4510,516,194,4.5,1785,12260,146,7,109,506
+Catering--Buffet Style,Chicken Tenders Entree Serves 5 (20 each),1 pan,item,,,3770,2150,246,67,0,475,10860,268,11,49,141
+Catering--Buffet Style,Chicken Tenders Entree Serves 10-- 40 each,1 pan,item,,,7560,4320,493,136,0,955,21730,535,21,99,283
+Catering--Buffet Style,Grilled Salmon - Serves 5,1 pan,item,,,2260,1630,181,44,1,440,2790,15,4,5,137
+Catering--Buffet Style,Perfectly Grilled Salmon - Serves 10,1 pan,item,,,4530,3260,362,87,2,880,5580,30,8,10,274
+Catering--Buffet Style,Coconut Shrimp Serves 5,1 pan,item,,,4760,2410,268,147,0,1585,3210,400,4,289,180
+Catering--Buffet Style,Coconut Shrimp Serves 10,1 pan,item,,,9510,4830,537,294,0,3175,6430,800,7,577,361
+Catering--Buffet Style,Walhalla Pasta - No Protein Serves 5,1 pan,item,,,3910,1770,197,65,2,155,5480,437,24,55,106
+Catering--Buffet Style,Walhalla Pasta --No Protein(Serves 10),1 pan,item,,,7860,3630,403,134,4,290,11030,863,52,93,219
+Catering--Buffet Style,House Salad with No Dressing Serves 5,1 pan,item,,,460,230,25,9,0.5,40,890,45,5,12,19
+Catering--Buffet Style,House Salad with No Dressing Serves 10,1 pan,item,,,910,450,50,18,1.5,80,1780,90,11,23,38
+Catering--Buffet Style,Caesar Salad with Caesar Dressing Serves 5,1 pan,item,,,1130,900,100,18,1,100,2710,44,8,7,20
+Catering--Buffet Style,Caesar Salad with Caesar Dressing Serves 10,1 pan,item,,,2270,1810,201,37,2,200,5430,87,17,14,40
+Catering--Buffet Style,Ranch Dressing Serves 5,1 container,item,,,830,800,96,17,0,45,980,4,0,3,3
+Catering--Buffet Style,Ranch Dressing Serves 10,1 container,item,,,1660,1610,193,33,0,90,1950,8,0,7,5
+Catering--Buffet Style,Caesar Dressing Serves 5,1 container,item,,,810,760,85,15,0.5,85,1980,6,1,1,8
+Catering--Buffet Style,Caesar Dressing Serves 10,1 container,item,,,1610,1530,170,30,1.5,175,3970,13,3,1,15
+Catering--Buffet Style,Honey Mustard Dressing Serves 10,1 container,item,,,1800,1430,172,28,0,70,2330,95,1,91,3
+Catering--Buffet Style,Honey Mustard Dressing Serves 5,1 container,item,,,900,720,86,14,0,35,1160,48,1,46,1
+Catering--Buffet Style,Tangy Tomato Dressing Serves 5,1 container,item,,,240,5,0,0,0,0,910,57,2,51,2
+Catering--Buffet Style,Tangy Tomato Dressing Serves 10,1 container,item,,,470,10,1,0,0,0,1820,115,4,101,4
+Catering--Buffet Style,Blue Cheese Vinaigrette Serves 10,1 container,item,,,1220,1160,129,27,1,140,1350,7,0,5,11
+Catering--Buffet Style,Creamy Blue Cheese--Serves 5,1 container,item,,,910,880,105,21,6,70,1050,3,1,1,5
+Catering--Buffet Style,Creamy Blue Cheese--Serves 10,1 container,item,,,1830,1760,210,43,12,140,2100,6,1,3,10
+Catering--Buffet Style,Blue Cheese Vinaigrette Serves 5,1 container,item,,,610,580,65,13,0.5,70,670,4,0,2,5
+Catering--Buffet Style,Light Balsamic Vinaigrette Serves 5,1 container,item,,,290,160,18,2.5,0,0,1220,28,1,26,0
+Catering--Buffet Style,Light Balsamic Vinaigrette Serves 10,1 container,item,,,570,330,36,5,0.5,0,2440,57,2,53,1
+Catering--Buffet Style,Mustard Vinaigrette Serves 10,1 container,item,,,1870,1700,189,27,2.5,0,950,36,1,31,2
+Catering--Buffet Style,Mustard Vinaigrette Serves 5,1 container,item,,,930,850,95,14,1,0,470,18,1,15,1
+Catering--Buffet Style,Thousand Island Dressing Serves 5,1 container,item,,,780,700,78,12,0,90,1440,24,,24,0
+Catering--Buffet Style,Thousand Island Dressing Serves 10,1 container,item,,,1560,1400,156,24,0,180,2880,48,,48,0
+Catering--Buffet Style,Green Beans Serves 5,1 pan,item,,,590,390,43,23,0,0,37340,49,12,23,8
+Catering--Buffet Style,Green Beans Serves 10,1 pan,item,,,1170,770,86,46,0,0,74670,98,25,46,17
+Catering--Buffet Style,Seasoned Rice Serves 5,1 pan,item,,,1850,580,64,34,0,15,5370,280,4,4,30
+Catering--Buffet Style,Seasoned Rice Serves 10,1 pan,item,,,2960,920,103,54,0,25,8600,448,7,7,47
+Catering--Buffet Style,Homestyle Mashed Potatoes --Serves 5,1 pan,item,,,1260,810,90,51,0.5,50,2780,101,9,10,13
+Catering--Buffet Style,Homestyle Mashed Potatoes --Serves 10,1 pan,item,,,2520,1620,180,102,1,105,5550,202,17,21,26
+Catering--Buffet Style,Loaded Mashed Potatoes Serves 5,1 pan,item,,,1320,870,97,54,1,130,2990,85,7,11,32
+Catering--Buffet Style,Loaded Mashed Potato Serves 10,1 pan,item,,,2710,1810,202,110,2.5,275,5950,168,14,21,61
+Catering--Buffet Style,Steakhouse Mac & Cheese Serves 5,1 pan,item,,,3170,1590,177,84,5,355,4950,304,13,33,105
+Catering--Buffet Style,Steakhouse Mac & Cheese Serves 10,1 pan,item,,,6340,3180,353,168,11,705,9900,609,26,67,211
+Catering--Buffet Style,Dessert Platter Serves 5,1 pan,item,,,2100,1020,113,52,1.5,335,930,265,13,170,26
+Catering--Buffet Style,Dessert Platter Serves 10,1 pan,item,,,4200,2030,226,105,3,670,1860,530,25,341,53
+Catering--Buffet Style,Brownies--Serves 5,1 pan,item,,,1460,930,103,44,0.5,485,420,134,10,115,21
+Catering--Buffet Style,Brownie--Serves 10,1 pan,item,,,2930,1860,207,88,1,970,840,267,21,230,43
+Catering--Buffet Style,Chocolate Chip Cookies Serves 5,1 pan,item,,,1870,800,89,43,1.5,175,950,259,9,152,22
+Catering--Buffet Style,Chocolate Chip Cookies Serves 10,1 pan,item,,,3740,1610,179,87,3,355,1900,519,19,305,44
+Catering--Buffet Style,Whole Cheesecake with Melba Sauce (catering),1 pan,item,,,7980,4610,512,304,24,2520,5520,700,17,559,128
+Catering--Buffet Style,Whole Cheesecake with Chocolate Sauce (catering),1 pan,item,,,8430,5180,575,346,25,2655,5750,672,21,544,132
+Catering--Buffet Style,Whole Carrot Cake (catering),1 each,item,,,13140,6740,749,282,12,1535,7860,1609,25,1216,86
+Catering--Buffet Style,Baked Potato Bar Serves 5,1 each,item,,,3000,1660,185,95,3.5,430,13900,262,19,18,90
+Catering--Buffet Style,Baked Potato Bar Serves 10,1 each,item,,,6000,3320,370,190,7,865,27790,524,38,35,180
+Catering--Buffet Style,Grilled Chicken Sammie Bar Serves 5,1 pan,item,,,4710,2670,309,102,2,785,8790,245,11,64,259
+Catering--Buffet Style,Grilled Chicken Sammie Bar Serves 10,1 pan,item,,,9350,5290,613,202,4,1525,20500,498,23,128,504
+Catering--Buffet Style,Build Your Own Burger - Serves 5,1 pan,item,,,4790,2630,298,112,10,950,11910,250,13,62,280
+Catering--Buffet Style,Build Your Own Burger - Serves 10,1 pan,item,,,9590,5270,596,225,20,1905,23810,500,26,125,560
+Catering--Buffet Style,"Fresh Brewed Iced Tea Sweet, Gallon (catering)",1 gallon,item,,,1600,0,0,0,0,0,120,414,0,402,0
+Catering--Buffet Style,"Fresh Brewed Iced Tea Unsweetened, Gallon (catering)",1 gallon,item,,,0,0,0,0,0,0,480,0,0,0,0
+Catering--Buffet Style,Lemonade Gallon (catering),1 gallon,item,,,1600,0,0,0,0,0,0,416,0,400,0
+Catering--Individual Packaged Meals,Outback Center-Cut Sirloin 6 oz (catering),1 serving,item,,,330,180,20,11,0,75,590,2,2,0,35
+Catering--Individual Packaged Meals,Victoria's Filet Mignon 6 oz (catering),1 serving,item,,,470,260,29,14,0.5,140,550,1,0,0,47
+Catering--Individual Packaged Meals,Grilled Chicken (catering),1 serving,item,,,400,150,16,7,0,105,850,22,1,17,40
+Catering--Individual Packaged Meals,Alice Springs Chicken 5 oz (catering),1 serving,item,,,660,430,49,19,0,180,1190,13,1,9,51
+Catering--Individual Packaged Meals,Chicken Tenders Entree 4 each (catering),1 serving,item,,,800,470,54,14,0,95,2230,56,2,12,28
+Catering--Individual Packaged Meals,GRilled Salmon 8 oz with Remoulade (catering),1 serving,item,,,550,350,39,8,0,140,480,2,1,1,45
+Catering--Individual Packaged Meals,Grilled Shrimp on the Barbie (catering),1 serving,item,,,630,340,38,12,0,245,1620,32,2,2,36
+Catering--Individual Packaged Meals,6 Coconut Shrimp (catering),1 serving,item,,,950,480,54,29,0,315,640,80,1,58,36
+Catering--Individual Packaged Meals,The Outbacker Burger with American Cheese (catering),1 serving,item,,,840,490,54,25,2.5,175,1650,44,2,8,41
+Catering--Individual Packaged Meals,Grilled Chicken Sammie (catering),1 serving,item,,,670,310,35,12,0,120,1170,43,2,8,45
+Catering--Individual Packaged Meals,Aussie Steak Sammie (catering),1 serving,item,,,580,280,32,13,0,95,1150,44,4,10,32
+Catering--Individual Packaged Meals,Homestyle Mashed Potatoes (catering),1 serving,item,,,250,160,18,10,0,10,560,20,2,2,3
+Catering--Individual Packaged Meals,Loaded Baked Potato (catering),1 serving,item,,,340,130,14,8,0,35,160,47,3,3,9
+Catering--Individual Packaged Meals,Loaded Sweet Potato (catering),1 serving,item,,,250,70,7,3.5,0,0,115,45,6,20,4
+Catering--Individual Packaged Meals,Aussie Fries (catering),1 serving,item,,,500,210,23,10,1,20,1940,67,7,0,7
+Catering--Individual Packaged Meals,Seasoned Rice (catering),1 serving,item,,,250,80,8,4.5,0,0,710,37,1,1,4
+Catering--Individual Packaged Meals,Broccoli (catering),1 serving,item,,,140,100,11,6,0,0,230,7,3,2,4
+Catering--Individual Packaged Meals,Green Beans (catering),1 serving,item,,,150,100,11,6,0,0,9330,12,3,6,2
+Catering--Individual Packaged Meals,House Entree Salad (No Protein) (catering),1 serving,item,,,170,90,10,4,0,20,330,15,2,4,7
+Catering--Individual Packaged Meals,Caesar Entree Salad (No Protein) (catering),1 serving,item,,,240,170,19,3.5,0,20,570,13,3,2,5
+Catering--Individual Packaged Meals,Walhalla Pasta--No Protein (catering),1 serving,item,,,1500,780,87,53,2.5,180,1160,148,11,17,38
+Catering--Individual Packaged Meals,Add On Grilled Chicken 5 oz (catering),1 serving,component,add-on,,300,130,15,7,0,105,460,0,0,0,38
+Catering--Individual Packaged Meals,Add on 3 Chicken Tenders (catering),1 serving,component,add-on,,430,220,24,8,0,65,1450,33,1,1,21
+Catering--Individual Packaged Meals,Add On 6 Grilled Shrimp (catering),1 serving,component,add-on,,260,120,13,6,0,230,610,2,0,0,31
+Catering--Individual Packaged Meals,Brownie (catering),1 serving,item,,,290,190,21,9,0,95,85,27,2,23,4
+Catering--Individual Packaged Meals,Chocolate Chip Cookie (catering),1 serving,item,,,370,160,18,9,0,35,190,52,2,30,4
+Catering--Individual Packaged Meals,Ranch Dressing for Side Salad (catering),1 serving,component,dressing for a side salad,,210,200,24,4,0,10,240,1,0,1,1
+Catering--Individual Packaged Meals,Caesar Dressing for Side Salad (catering),1 serving,component,dressing for a side salad,,200,190,21,3.5,0,20,500,2,0,0,2
+Catering--Individual Packaged Meals,Honey Mustard Dressing for Side Salads (catering),1 serving,component,dressing for a side salad,,220,180,21,3.5,0,10,290,12,0,11,0
+Catering--Individual Packaged Meals,Tangy Tomato Dressing for Side Salads (catering),1 serving,component,dressing for a side salad,,60,0,0,0,0,0,230,14,0,13,1
+Catering--Individual Packaged Meals,Creamy Blue Cheese for Side Salads (catering),1 serving,component,dressing for a side salad,,230,220,26,5,1.5,15,260,1,0,0,1
+Catering--Individual Packaged Meals,Blue Cheese Vinaigrette for Side Salads (catering),1 serving,component,dressing for a side salad,,150,150,16,3.5,0,20,170,1,0,1,1
+Catering--Individual Packaged Meals,Light Balsamic Vinaigrette for Side Salads (catering),1 serving,component,dressing for a side salad,,70,40,4.5,0.5,0,0,300,7,0,7,0
+Catering--Individual Packaged Meals,Mustard Vinaigrette for Side Salads (catering),1 serving,component,dressing for a side salad,,230,210,24,3.5,0,0,120,4,0,4,0
+Catering--Individual Packaged Meals,Thousand Island Dressing for Side Salads (catering),1 serving,component,dressing for a side salad,,190,180,19,3,0,20,360,6,,6,0
+Airport: Aussie-Tizers,Bloomin' Onion (airport),1 serving,item,,,1920,1330,152,55,5,105,4870,131,17,24,17
+Airport: Aussie-Tizers,Grilled Shrimp on the Barbie (airport),1 serving,item,,,740,490,57,19,0,265,1090,29,3,6,34
+Airport: Aussie-Tizers,Aussie Cheese Fries (airport),1 serving,item,,,2860,1760,200,78,5,300,9330,208,22,3,80
+Airport: Aussie-Tizers,Kookaburra Wings Mild--10 count (airport),1 serving,item,,,1980,1340,152,45,3,395,4080,73,7,5,89
+Airport: Aussie-Tizers,Kookaburra Wings Medium--10 count (airport),1 serving,item,,,1940,1380,157,48,3,395,4020,52,6,5,86
+Airport: Aussie-Tizers,Kookaburra Wings Hot--10 count (airport),1 serving,item,,,2380,1810,209,58,6,430,4470,54,6,5,89
+Airport: Aussie-Tizers,Mozzarella Bloomerangs (airport),1 serving,item,,,920,490,55,28,0,125,3010,67,5,8,35
+Airport: Aussie-Tizers,Bloom Petals Appetizer (Regional) (airport),1 serving,item,,regional,590,390,43,20,3,40,1140,44,4,4,6
+Airport: Entree Salads,Queensland Cobb Salad with No Protein (No Dressing) (airport),1 serving,item,,,810,460,52,16,0.5,295,1260,29,4,6,62
+Airport: Entree Salads,Brisbane Caesar Salad with Dressing and no protein (airport),1 serving,item,,,620,480,53,10,0,50,1480,28,5,5,12
+Airport: Entree Salads,Ranch Dressing for Entree Salad (airport),1 serving,component,dressing for an entrée salad,,420,400,48,8,0,20,490,2,0,2,1
+Airport: Entree Salads,Creamy Blue Cheese for Entree Salads (airport),1 serving,component,dressing for an entrée salad,,460,440,53,11,3,35,530,1,0,1,3
+Airport: Entree Salads,Tangy Tomato Dressing for Entree Salads (airport),1 serving,component,dressing for an entrée salad,,120,0,0,0,0,0,460,29,1,25,1
+Airport: Entree Salads,Caesar Dressing for Entree Salad (airport),1 serving,component,dressing for an entrée salad,,400,380,42,7,0,45,990,3,1,0,4
+Airport: Entree Salads,Light Balsamic Vinaigrette for Entree Salads (airport),1 serving,component,dressing for an entrée salad,,140,80,9,1.5,0,0,610,14,0,13,0
+Airport: Entree Salads,Honey Mustard Dressing for Entree Salads (airport),1 serving,component,dressing for an entrée salad,,450,360,43,7,0,20,580,24,0,23,1
+Airport: Entree Salads,Thousand Island Dressing for Entree Salads (airport),1 serving,component,dressing for an entrée salad,,510,460,51,7,0,45,660,12,0,6,0
+Airport: Entree Salads,Queensland Chicken Salad (airport),1 serving,item,,,340,190,23,4.5,0,105,200,0,0,0,35
+Airport: Entree Salads,Add On Grilled Chicken 5 oz (airport),1 serving,component,add-on,,300,130,15,7,0,105,460,0,0,0,38
+Airport: Entree Salads,Add on 3 Chicken Tenders (airport),1 serving,component,add-on,,430,220,24,8,0,65,1450,33,1,1,21
+Airport: Entree Salads,Add Grilled Salmon (airport),1 serving,component,add-on,,510,320,35,11,0,125,510,1,0,0,45
+Airport: Entree Salads,Add On 8 Grilled Shrimp (airport),1 serving,component,add-on,,210,100,11,6,0,210,500,1,0,0,26
+Airport: Entree Salads,Add 4 oz Center Cut Sirloin (airport),1 serving,component,add-on,,280,120,14,6,0,105,290,0,0,0,39
+Airport: Outback Classics,Outback Center Cut Sirloin 8 oz (airport),1 serving,item,,,400,200,22,12,0,100,630,3,2,0,47
+Airport: Outback Classics,Ribeye 13 oz (airport),1 serving,item,,,1030,750,83,36,0,245,1970,3,1,0,63
+Airport: Outback Classics,Victoria's Filet Mignon 8 oz (airport),1 serving,item,,,570,300,34,16,1,190,580,1,0,0,62
+Airport: Outback Classics,Grilled Salmon with Remoulade (airport),1 serving,item,,,730,520,58,18,0,135,650,2,1,1,45
+Airport: Outback Classics,Grilled Chicken on the Barbie 8 oz (airport),1 serving,item,,,500,160,18,8,0,210,860,22,1,17,62
+Airport: Outback Classics,Alice Springs Chicken Entree (airport),1 serving,item,,,900,540,61,23,0,270,1580,18,1,12,79
+Airport: Outback Classics,Chicken Tender Platter (airport),1 serving,item,,,1510,750,85,30,3,170,3940,134,11,15,56
+Airport: Freshly Made Sides,Aussie Fries (airport),1 serving,component,side choice for an entrée,,500,210,23,10,1,20,1940,67,7,0,7
+Airport: Freshly Made Sides,Loaded Baked Potato (airport),1 serving,component,side choice for an entrée,,340,130,14,8,0,35,160,47,3,3,9
+Airport: Freshly Made Sides,Broccoli (airport),1 serving,component,side choice for an entrée,,140,100,11,6,0,0,230,7,3,2,4
+Airport: Freshly Made Sides,Green Beans (airport),1 serving,component,side choice for an entrée,,150,100,11,6,0,0,9330,12,3,6,2
+Airport: Freshly Made Sides,Garlic Mashed Potatoes (airport),1 serving,component,side choice for an entrée,,160,90,10,4,0,15,460,14,2,1,3
+Airport: Freshly Made Sides,House Side Salad (no dressing) (airport),1 serving,component,side choice for an entrée,,180,90,10,4.5,0,20,340,16,2,4,8
+Airport: Freshly Made Sides,Caesar Side Salad with Dressing (airport),1 serving,component,side choice for an entrée,,240,170,19,3.5,0,20,570,13,3,2,5
+Airport: Freshly Made Sides,Ranch Dressing for Side Salad (airport),1 serving,component,dressing for a side salad,,210,200,24,4,0,10,240,1,0,1,1
+Airport: Freshly Made Sides,Creamy Blue Cheese for Side Salads (airport),1 serving,component,dressing for a side salad,,230,220,26,5,1.5,15,260,1,0,0,1
+Airport: Freshly Made Sides,Tangy Tomato Dressing for Side Salads (airport),1 serving,component,dressing for a side salad,,60,0,0,0,0,0,230,14,0,13,1
+Airport: Freshly Made Sides,Caesar Dressing for Side Salad (airport),1 serving,component,dressing for a side salad,,200,190,21,3.5,0,20,500,2,0,0,2
+Airport: Freshly Made Sides,Light Balsamic Vinaigrette for Side Salads (airport),1 serving,component,dressing for a side salad,,70,40,4.5,0.5,0,0,300,7,0,7,0
+Airport: Freshly Made Sides,Honey Mustard Dressing for Side Salads (airport),1 serving,component,dressing for a side salad,,220,180,21,3.5,0,10,290,12,0,11,0
+Airport: Freshly Made Sides,Thousand Island Dressing for Side Salads (airport),1 serving,component,dressing for a side salad,,190,180,19,3,0,20,360,6,,6,0
+Airport: Freshly Made Sides,Baked Potato Soup (Cup) (airport),1 serving,component,side choice for an entrée,,250,160,18,10,0,40,1450,17,1,2,6
+Airport: Freshly Made Sides,Baked Potato Soup (Bowl) (airport),1 serving,component,side choice for an entrée,,450,290,32,18,0.5,70,2760,33,2,4,9
+Airport: Forkless Features,The Outbacker Burger with American Cheese (airport),1 serving,item,,,870,440,49,23,2,195,2200,45,2,8,58
+Airport: Forkless Features,Bacon Cheeseburger (Regional) (airport),1 serving,item,,regional,1020,580,65,25,2,210,2320,45,2,8,63
+Airport: Forkless Features,Grilled Chicken Sandwich (airport),1 serving,item,,,520,210,24,9,0,90,950,43,2,8,36
+Airport: Forkless Features,Queensland Chicken Salad Wrap (airport),1 serving,item,,,970,570,67,17,0,245,1410,41,2,3,57
+Airport: Forkless Features,Chicken Caesar Wrap (airport),1 serving,item,,,610,270,30,10,0,110,1120,39,3,1,41
+Airport: Irresistible Desserts,Cheesecake with Raspberry sauce (airport),1 serving,item,,,1040,580,64,38,3,315,690,98,2,83,16
+Airport: Plus It Up,Roasted Garlic Butter Topping (small) (airport),1 serving,component,add to a steak or entrée,,80,70,8,3,0,10,110,1,0,0,0
+Airport: Plus It Up,Grilled Onions (airport),1 serving,component,add to a steak or entrée,,100,35,4,0.5,0,0,450,15,3,7,2
+Airport: Plus It Up,Add On 4 Grilled Shrimp (airport),1 serving,component,add to a steak or entrée,,160,60,7,3,0,155,340,1,0,0,21
+Airport: Breakfast,Yogurt Parfait (airport),1 serving,item,,,390,90,10,3.5,0,10,100,59,6,35,21
+Airport: Breakfast,Outback Breakfast (airport),1 serving,item,,,570,140,16,4.5,0,380,1180,78,2,7,27
+Airport: Breakfast,Alice Springs Omelet (airport),1 serving,item,,,720,380,43,18,0.5,535,1570,37,3,5,52
+Airport: Breakfast,Spinach and Mushroom Omelet (airport),1 serving,item,,,860,630,70,40,0,560,1140,35,3,1,25
+Airport: Breakfast,"Egg, Bacon & Cheese Sandwich (airport)",1 serving,item,,,630,190,22,9,0,240,1740,83,6,11,26
+Airport: Breakfast,"Egg, Bacon & Cheese Wrap (airport)",1 serving,item,,,750,350,39,17,0,465,2430,64,3,32,34
+Airport: Breakfast,"Egg, Bacon & Cheese Omelet (American Cheese) (airport)",1 serving,item,,,540,300,34,17,0,475,1680,32,2,1,26
+Airport: Breakfast,"Egg, Bacon & Cheese Omelet (Mixed Cheese) (airport)",1 serving,item,,,540,310,34,17,0,475,1360,32,2,1,27
+Airport: Breakfast,"Egg, Bacon & Cheese Omelet (Swiss Cheese) (airport)",1 serving,item,,,620,350,39,21,0.5,490,1280,32,3,1,33
+Airport: Breakfast,French Toast 2 slices (airport),1 serving,item,,,860,350,39,19,0,295,1000,102,0,61,22
+Airport: Breakfast,French Toast 3 slices (airport),1 serving,item,,,1040,390,43,20,0,410,1270,129,0,68,29
+Airport: Breakfast,Aussie Breakfast Wrap (airport),1 serving,item,,,800,380,43,17,1,450,2070,76,4,4,31
+Airport: Breakfast,Bacon (breakfast side) (airport),1 serving,component,breakfast side,,90,60,7,2.5,0,15,360,0,0,0,6
+Airport: Breakfast,1 egg (breakfast side) (airport),1 serving,component,breakfast side,,70,45,5,1.5,0,185,260,0,0,0,6
+Airport: Breakfast,Breakfast potatoes (breakfast side) (airport),1 serving,component,breakfast side,,140,10,1,0,0,0,410,30,2,0,4
+Airport: Breakfast,White toast (breakfast side) (airport),1 serving,component,breakfast side,,380,150,17,9,0,25,470,46,0,6,8
+Airport: Breakfast,Fresh fruit (breakfast side) (airport),1 serving,component,breakfast side,,45,0,0,0,0,0,0,11,3,8,1
+Amalie Arena,Aussie Fries (Amalie Arena),1 serving,item,,,670,270,30,13,1.5,25,2610,90,10,<1,10
+Amalie Arena,Bloom' Petals (Amalie Arena),1 serving,item,,,1200,880,98,35,4.5,80,2270,69,7,7,10
+Amalie Arena,Chicken Tenders with Fries and Honey Mustard sauce (Amalie Arena),1 serving,item,,,1320,760,84,21,3.5,80,2920,107,10,15,34
+Amalie Arena,Bloomin' Burger (Amalie Arena),1 serving,item,,,1090,710,79,35,3.5,155,1820,51,3,8,44
+Amalie Arena,Steak and Mushroom Bowl (Amalie Arena),1 serving,item,,,570,290,32,13,0,100,1560,32,2,5,35
+Amalie Arena,"Sauce: Bloom Sauce, 2 oz (Amalie Arena)",1 serving,item,,,310,300,33,5,0,20,550,3,<1,2,1
+Amalie Arena,"Sauce: Honey Mustard, 2 oz (Amalie Arena)",1 serving,item,,,300,240,27,4.5,0,20,390,15,0,14,<1
+Soft Drinks & Spirit Free Beverages,"Coke Zero, with Ice",1 drink,item,,,0,0,0,0,0,0,5,0,0,0,0
+Soft Drinks & Spirit Free Beverages,"Coke-a-Cola, with Ice",1 drink,item,,,170,0,0,0,0,0,0,47,0,47,0
+Soft Drinks & Spirit Free Beverages,"Diet Coke, with Ice",1 drink,item,,,0,0,0,0,0,0,15,0,0,0,0
+Soft Drinks & Spirit Free Beverages,"Dr Pepper, with Ice",1 drink,item,,,100,0,0,0,0,0,25,28,0,28,0
+Soft Drinks & Spirit Free Beverages,Gold Peak Coffee,1 drink,item,,,0,0,0,0,0,0,5,0,0,0,0
+Soft Drinks & Spirit Free Beverages,"Gold Peak Tea, Sweet, with Ice",1 drink,item,,,70,0,0,0,0,0,10,17,0,17,0
+Soft Drinks & Spirit Free Beverages,"Gold Peak Tea, Unsweet, with Ice",1 drink,item,,,0,0,0,0,0,0,10,0,0,0,0
+Soft Drinks & Spirit Free Beverages,"Hi-C, with Ice",1 drink,item,,,110,0,0,0,0,0,45,30,0,30,0
+Soft Drinks & Spirit Free Beverages,"Minute Maid Country Style Lemonade, with Ice",1 drink,item,,,140,0,0,0,0,0,10,35,0,34,0
+Soft Drinks & Spirit Free Beverages,"Sprite, with ice",1 drink,item,,,110,0,0,0,0,0,25,29,0,29,0
+Soft Drinks & Spirit Free Beverages,Aussie Palmer,1 drink,item,,,60,0,0,0,0,0,5,17,0,15,0
+Soft Drinks & Spirit Free Beverages,Fresh Strawberry Lemonade,1 drink,item,,,130,0,0,0,0,0,5,33,2,30,<1
+Soft Drinks & Spirit Free Beverages,Kiwi Strawberry Lemonade,1 drink,item,,,200,0,0,0,0,0,5,50,2,46,<1
+Waters,Bottled Water,1 drink,item,,,0,0,0,0,0,0,75,0,0,0,1
+Waters,"Water, Aqua Panna",1 drink,item,,,0,0,0,0,0,0,0,0,0,0,0
+Waters,"Water, San Pellegrino",1 drink,item,,,0,0,0,0,0,0,40,0,0,0,0
+Beer: Varies By Location,"Angry Orchard Crisp Apple Hard Cider, Bottle, 12 oz",1 drink,item,,,200,0,0,0,0,0,10,29,0,23,0
+Beer: Varies By Location,"Bloomin' Blonde, Big Bloke",1 drink,item,,,250,0,0,0,0,0,50,21,0,0,3
+Beer: Varies By Location,"Bloomin' Blonde, Middy",1 drink,item,,,190,0,0,0,0,0,35,16,0,0,2
+Beer: Varies By Location,"Bloomin' Blonde Ale, Middy",1 drink,item,,,190,0,0,0,0,0,35,16,0,0,2
+Beer: Varies By Location,"Bloomin' Blonde Ale, Big Bloke",1 drink,item,,,250,0,0,0,0,0,50,21,0,0,3
+Beer: Varies By Location,"Blue Moon Belgian White, Bottle, 12 oz",1 drink,item,,,170,0,0,0,0,0,15,14,0,0,2
+Beer: Varies By Location,"Bud Light, Big Bloke",1 drink,item,,,170,0,0,0,0,0,15,10,0,0,1
+Beer: Varies By Location,"Bud Light, Bottle, 12 oz",1 drink,item,,,110,0,0,0,0,0,10,6,0,0,<1
+Beer: Varies By Location,"Bud Light, Middy",1 drink,item,,,130,0,0,0,0,0,10,8,0,0,1
+Beer: Varies By Location,"Budweiser, Bottle, 12 oz",1 drink,item,,,140,0,0,0,0,0,10,10,0,0,1
+Beer: Varies By Location,"Coors Light, Bottle, 12 oz",1 drink,item,,,100,0,0,0,0,0,10,5,0,0,0
+Beer: Varies By Location,"Corona Extra, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Beer: Varies By Location,"Dos Equis Lager XX, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Beer: Varies By Location,"Foster's 25.4 oz, Oil Can",1 drink,item,,,290,0,0,0,0,0,25,24,0,0,3
+Beer: Varies By Location,"Foster's Lager, Big Bloke",1 drink,item,,,270,0,0,0,0,0,25,22,0,0,3
+Beer: Varies By Location,"Foster's Lager, Middy",1 drink,item,,,210,0,0,0,0,0,20,17,0,0,2
+Beer: Varies By Location,"Heineken Light, Bottle, 12 oz",1 drink,item,,,100,0,0,0,0,0,10,4,0,0,<1
+Beer: Varies By Location,"Heineken, Bottle, 12 oz",1 drink,item,,,140,0,0,0,0,0,0,0,0,0,0
+Beer: Varies By Location,Heineken 0.0,1 drink,item,,,130,0,0,0,0,0,0,10,0,0,0
+Beer: Varies By Location,"Kentucky Bourbon Barrel, Bottle, 10 oz",1 drink,item,,,160,0,0,0,0,0,10,<1,0,0,3
+Beer: Varies By Location,"Kentucky Bourbon Barrel, Bottle, 11 oz",1 drink,item,,,180,0,0,0,0,0,10,<1,0,0,3
+Beer: Varies By Location,"Kona Island Lager, Big Bloke",1 drink,item,,,230,0,0,0,0,0,20,19,0,0,2
+Beer: Varies By Location,"Kona Island Lager, Bottle, 12 oz",1 drink,item,,,140,0,0,0,0,0,20,11,0,0,2
+Beer: Varies By Location,"Lagunitas IPA, Bottle, 12 oz",1 drink,item,,,190,0,0,0,0,0,15,14,0,0,3
+Beer: Varies By Location,"Lindemans Framboise Lambic, Bottle, 12 oz",1 drink,item,,,230,0,0,0,0,0,15,34,0,33,0
+Beer: Varies By Location,"Magic Hat #9, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Beer: Varies By Location,"Michelob ULTRA Pure Gold, Bottle",1 drink,item,,,90,0,0,0,0,0,10,3,0,0,<1
+Beer: Varies By Location,"Michelob ULTRA, Bottle, 12 oz",1 drink,item,,,90,0,0,0,0,0,10,3,0,0,<1
+Beer: Varies By Location,"Miller Genuine Draft, Bottle, 12 oz",1 drink,item,,,140,0,0,0,0,0,5,13,0,0,<1
+Beer: Varies By Location,"Miller Light, Bottle, 12 oz",1 drink,item,,,100,0,0,0,0,0,5,3,0,0,0
+Beer: Varies By Location,"Modelo Especial, Big Bloke",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Beer: Varies By Location,"Modelo Especial, Bottle, 12 oz",1 drink,item,,,180,0,0,0,0,0,15,15,0,0,2
+Beer: Varies By Location,"Modelo Especial, Middy",1 drink,item,,,230,0,0,0,0,0,20,19,0,0,2
+Beer: Varies By Location,"New Belgium Fat Tire Amber Ale, Big Bloke",1 drink,item,,,230,0,0,0,0,0,20,19,0,0,2
+Beer: Varies By Location,"New Belgium Fat Tire Amber Ale, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Beer: Varies By Location,"New Belgium Fat Tire Amber Ale, Middy",1 drink,item,,,180,0,0,0,0,0,15,15,0,0,2
+Beer: Varies By Location,"Newcastle Brown Ale, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Beer: Varies By Location,"O'Doul's Amber, Bottle, 12 oz",1 drink,item,,,90,0,0,0,0,0,0,18,0,0,2
+Beer: Varies By Location,"O'Doul's, Bottle, 12 oz",1 drink,item,,,70,0,0,0,0,0,0,13,0,0,<1
+Beer: Varies By Location,"Omission Lager, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Beer: Varies By Location,"Omission Pale Ale, Bottle, 12 oz",1 drink,item,,,170,0,0,0,0,0,20,13,0,0,2
+Beer: Varies By Location,"Rebel IPA, Can, 16 oz",1 drink,item,,,260,0,0,0,0,0,25,20,0,<1,3
+Beer: Varies By Location,"Redbridge (Gluten-free), Bottle, 12 oz",1 drink,item,,,130,0,0,0,0,0,0,14,0,0,0
+Beer: Varies By Location,"Rogue Chocolate Stout, Bottle, 22 oz",1 drink,item,,,360,0,0,0,0,0,25,2,0,0,6
+Beer: Varies By Location,"Rogue Hazelnut Brown Nectar, Big Bloke",1 drink,item,,,300,0,0,0,0,0,40,25,0,6,5
+Beer: Varies By Location,"Rogue Hazelnut Brown Nectar, Bottle, 12 oz",1 drink,item,,,190,0,0,0,0,0,25,16,0,4,3
+Beer: Varies By Location,"Rogue Hazelnut Brown Nectar, Middy",1 drink,item,,,230,0,0,0,0,0,30,19,0,5,4
+Beer: Varies By Location,"Sam Adams Nitro Coffee Stout, Bottle",1 drink,item,,,200,0,0,0,0,0,15,<1,0,0,3
+Beer: Varies By Location,"Samuel Adams 76, Can, 16 oz.",1 drink,item,,,200,0,0,0,0,0,20,16,0,0,2
+Beer: Varies By Location,"Samuel Adams Boston Lager, Big Bloke",1 drink,item,,,270,0,0,0,0,0,45,27,0,0,3
+Beer: Varies By Location,"Samuel Adams Boston Lager, Bottle, 12 oz",1 drink,item,,,170,0,0,0,0,0,30,17,0,0,2
+Beer: Varies By Location,"Samuel Adams Boston Lager, Middy",1 drink,item,,,210,0,0,0,0,0,35,21,0,0,2
+Beer: Varies By Location,"Samuel Adams New England IPA, Can, 16 oz",1 drink,item,,,260,0,0,0,0,0,25,20,0,<1,3
+Beer: Varies By Location,"Samuel Adams Nitro Coffee Stout, Can, 16 oz",1 drink,item,,,260,0,0,0,0,0,20,1,0,0,4
+Beer: Varies By Location,"Samuel Adams Rebel IPA, Bottle, 12 oz",1 drink,item,,,200,0,0,0,0,0,15,15,0,<1,2
+Beer: Varies By Location,"Samuel Adams Seasonal (Cold Snap), Big Bloke",1 drink,item,,,260,0,0,0,0,0,50,22,0,<1,4
+Beer: Varies By Location,"Samuel Adams Seasonal (Cold Snap), Bottle, 12 oz",1 drink,item,,,170,0,0,0,0,0,30,14,0,0,2
+Beer: Varies By Location,"Samuel Adams Seasonal (Cold Snap), Middy",1 drink,item,,,200,0,0,0,0,0,35,16,0,0,3
+Beer: Varies By Location,"Samuel Adams Seasonal (Octoberfest), Big Bloke",1 drink,item,,,300,0,0,0,0,0,80,29,0,1,3
+Beer: Varies By Location,"Samuel Adams Seasonal (Octoberfest), Bottle, 12 oz",1 drink,item,,,230,0,0,0,0,0,60,22,0,<1,2
+Beer: Varies By Location,"Samuel Adams Seasonal (Octoberfest), Middy",1 drink,item,,,190,0,0,0,0,0,50,19,0,<1,2
+Beer: Varies By Location,"Samuel Adams Seasonal (Summer Ale), Big Bloke",1 drink,item,,,260,0,0,0,0,0,70,22,0,<1,4
+Beer: Varies By Location,"Samuel Adams Seasonal (Summer Ale), Bottle, 12 oz",1 drink,item,,,170,0,0,0,0,0,45,14,0,0,2
+Beer: Varies By Location,"Samuel Adams Seasonal (Summer Ale), Middy",1 drink,item,,,200,0,0,0,0,0,55,16,0,0,3
+Beer: Varies By Location,"Samuel Adams Seasonal (Winter Lager), Big Bloke",1 drink,item,,,310,0,0,0,0,0,60,29,0,1,4
+Beer: Varies By Location,"Samuel Adams Seasonal (Winter Lager), Bottle, 12 oz",1 drink,item,,,190,0,0,0,0,0,35,19,0,<1,2
+Beer: Varies By Location,"Samuel Adams Seasonal (Winter Lager), Middy",1 drink,item,,,230,0,0,0,0,0,45,22,0,1,3
+Beer: Varies By Location,"Shock Top Belgian White, Big Bloke",1 drink,item,,,260,0,0,0,0,0,0,23,0,0,3
+Beer: Varies By Location,"Shock Top Belgian White, Bottle, 12 oz",1 drink,item,,,170,0,0,0,0,0,0,15,0,0,2
+Beer: Varies By Location,"Shock Top Belgian White, Middy",1 drink,item,,,200,0,0,0,0,0,0,18,0,0,3
+Beer: Varies By Location,"Sierra Nevada Pale Ale, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Beer: Varies By Location,"Stella Artois, Big Bloke",1 drink,item,,,210,0,0,0,0,0,0,17,0,0,2
+Beer: Varies By Location,"Stella Artois, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,0,13,0,0,1
+Beer: Varies By Location,"Stella Artois, Middy Chalice, 15 oz",1 drink,item,,,160,0,0,0,0,0,0,13,0,0,1
+Beer: Varies By Location,"Summit EPA, Big Bloke",1 drink,item,,,230,0,0,0,0,0,20,19,0,0,2
+Beer: Varies By Location,"Summit EPA, Middy",1 drink,item,,,180,0,0,0,0,0,15,15,0,0,2
+Beer: Varies By Location,"Summit Saga IPA, Big Bloke",1 drink,item,,,310,0,0,0,0,0,20,1,0,0,5
+Beer: Varies By Location,"Summit Saga IPA, Middy",1 drink,item,,,240,0,0,0,0,0,15,1,0,0,4
+Beer: Varies By Location,"Surley Furious IRA, Big Bloke",1 drink,item,,,310,0,0,0,0,0,20,1,0,0,5
+Beer: Varies By Location,"Surley Furious IRA, Middy",1 drink,item,,,240,0,0,0,0,0,15,1,0,0,4
+Beer: Varies By Location,"Sweetwater Pale Ale, Big Bloke",1 drink,item,,,230,0,0,0,0,0,20,19,0,0,2
+Beer: Varies By Location,"Sweetwater Pale Ale, Middy",1 drink,item,,,180,0,0,0,0,0,15,15,0,0,2
+Beer: Varies By Location,"Westmalle Trappist Triple, Bottle, 11.2 oz",1 drink,item,,,180,0,0,0,0,0,15,<1,0,0,3
+Beer: Varies By Location,White Claw,1 drink,item,,,100,0,0,0,0,0,20,2,0,2,0
+Beer: Varies By Location,"Yuengling, Bottle, 12 oz",1 drink,item,,,150,0,0,0,0,0,15,12,0,0,2
+Wine: Varies by Location,"Red Wine, 5 oz (Regional)",1 drink,item,,regional,130,0,0,0,0,0,5,4,0,<1,0
+Wine: Varies by Location,"Red Wine, 6 oz",1 drink,item,,,150,0,0,0,0,0,5,5,0,1,0
+Wine: Varies by Location,"Red Wine, 9 oz",1 drink,item,,,230,0,0,0,0,0,10,7,0,2,0
+Wine: Varies by Location,"Red Wine, Bottle",1 drink,item,,,640,0,0,0,0,0,25,20,0,5,<1
+Wine: Varies by Location,"Rose Wine, 5 oz (Regional)",1 drink,item,,regional,130,0,0,0,0,0,5,4,0,1,0
+Wine: Varies by Location,"Sparkling Wine, 6 oz",1 drink,item,,,150,0,0,0,0,0,0,5,0,0,0
+Wine: Varies by Location,"Sparkling Wine, Bottle",1 drink,item,,,600,0,0,0,0,0,0,20,0,0,0
+Wine: Varies by Location,"White Wine, 5 oz (Regional)",1 drink,item,,regional,130,0,0,0,0,0,5,4,0,1,0
+Wine: Varies by Location,"White Wine, 6 oz",1 drink,item,,,150,0,0,0,0,0,5,5,0,2,0
+Wine: Varies by Location,"White Wine, 9 oz",1 drink,item,,,230,0,0,0,0,0,10,7,0,3,0
+Wine: Varies by Location,"White Wine, Bottle",1 drink,item,,,650,0,0,0,0,0,25,19,0,7,<1
+Beverages: Cocktails,Wallaby Darned,1 drink,item,,,230,0,0,0,0,0,5,48,1,45,0
+Beverages: Cocktails,Extra Shot of Peachtree Schnapps,1 drink,item,,,80,0,0,0,0,0,0,11,0,11,0
+Beverages: Cocktails,Blueberry Lavender Lemonade,1 drink,item,,,260,0,0,0,0,0,0,44,24,19,0
+Beverages: Cocktails,Blackberry Martini,1 drink,item,,,150,0,0,0,0,0,0,19,0,18,0
+Beverages: Cocktails,Blackberry Sangria,1 drink,item,,,210,0,0,0,0,0,5,25,1,22,0
+Beverages: Cocktails,Espresso Martini,1 drink,item,,,190,5,0,0,0,0,5,17,1,16,0
+Beverages: Cocktails,Pina Koala,1 drink,item,,,230,15,1.5,1.5,0,0,20,28,1,25,0
+Beverages: Cocktails,Koala Punch,1 drink,item,,,220,0,0,0,0,0,0,32,0,31,0
+Beverages: Cocktails,Cherry Berry Shine,1 drink,item,,,240,5,0,0,0,0,15,46,0,118,0
+Beverages: Cocktails,Sauza Gold Coast Frozen 'Rita,1 drink,item,,,150,0,0,0,0,0,1940,17,0,15,0
+Beverages: Cocktails,Sauza Gold Coast 'Rita (Rocks),1 drink,item,,,190,0,0,0,0,0,1950,25,0,22,0
+Beverages: Cocktails,Extra Shot of Tequila,1 drink,item,,,100,0,0,0,0,0,0,0,0,0,0
+Beverages: Cocktails,Boomarita,1 drink,item,,,270,0,0,0,0,0,75,30,1,26,0
+Beverages: Cocktails,"Top Shelf ""Rita",1 drink,item,,,220,0,0,0,0,0,1940,24,1,18,0
+Beverages: Cocktails,"Strawberry Kiwi ""Rita",1 drink,item,,,230,0,0,0,0,0,15,32,1,29,0
+Beverages: Cocktails,Build Your Own Blackberry Margarita,1 drink,item,,,260,0,0,0,0,0,25,40,0,38,0
+Beverages: Cocktails,Build Your Own Mango Margarita,1 drink,item,,,270,0,0,0,0,0,25,45,0,42,0
+Beverages: Cocktails,Build Your Own Watermelon Margarita,1 drink,item,,,240,0,0,0,0,0,30,37,0,35,0
+Beverages: Cocktails,Build Your Own Strawberry Margarita,1 drink,item,,,270,0,0,0,0,0,30,44,17,29,0
+Beverages: Cocktails,Smoked Old Fashioned,1 drink,item,,,190,0,0,0,0,0,0,11,0,10,0
+Beverages: Cocktails,Tropical Treatment (Regional),1 drink,item,,regional,250,30,3,2.5,0,0,35,30,1,27,0
+Beverages: Cocktails,The Bee & The Barbie (Regional),1 drink,item,,regional,200,0,0,0,0,0,0,26,1,22,0
+Beverages: Cocktails,Smoked Watermelon Paloma (Regional),1 drink,item,,regional,170,0,0,0,0,0,390,29,0,11,0
+Beverages: Cocktails,Root Beer Old Fashioned (Regional),1 drink,item,,regional,210,0,0,0,0,0,5,14,0,13,0
+Beverages: Cocktails,Raspberry Lemon Drop (Regional),1 drink,item,,regional,230,0,0,0,0,0,0,27,0,25,0
+Beverages: Cocktails,Espresso Martini (Regional),1 drink,item,,regional,170,0,0,0,0,0,10,20,0,17,0
+Beverages: Cocktails,Blueberry Desert Pear Burst (Regional),1 drink,item,,regional,200,0,0,0,0,0,0,25,0,21,0
+Beverages: Cocktails,Aussie Rum Punch (Regional),1 drink,item,,regional,270,0,0,0,0,0,15,45,1,41,1
+Beverages: Cocktails,Black Cherry Mule (Regional),1 drink,item,,regional,200,0,0,0,0,0,5,25,0,22,0
+Beverages: Cocktails,Bondi Beach 'Rita (Regional),1 drink,item,,regional,200,0,0,0,0,0,5780,26,0,22,0
+Beverages: Cocktails,Castaway Cocktail (Regional),1 drink,item,,regional,270,0,0,0,0,0,5,43,1,38,1
+Beverages: Cocktails,Peach Perfect (Regional),1 drink,item,,regional,220,0,0,0,0,0,0,26,0,24,0
+Beverages: Cocktails,Dragon Fruit Berry 'Rita (Regional),1 drink,item,,regional,470,0,0,0,0,0,1000,71,1,66,0
+Beverages: Cocktails,Blossoming 'Rita (Regional),1 drink,item,,regional,190,0,0,0,0,0,400,21,0,20,0
+Beverages: Cocktails,Guave 'Rita (Regional),1 drink,item,,regional,320,0,0,0,0,0,20,49,0,40,0
+Beverages: Cocktails,Jameson Cream Soda (Regional),1 drink,item,,regional,230,0,0,0,0,0,10,33,0,28,0
+Beverages: Cocktails,Outback Smash (Regional),1 drink,item,,regional,200,0,0,0,0,0,0,26,1,25,0
+Booze-Free Bevvies,Strawberries & Cream,1 drink,item,,,200,25,2.5,0,0,0,25,46,12,34,0
+Booze-Free Bevvies,Strawberry Peach Refresher,1 drink,item,,,110,0,0,0,0,0,10,28,1,25,0
+Booze-Free Bevvies,Cucumber Kiwi Refresher,1 drink,item,,,120,0,0,0,0,0,0,30,1,26,1
+Booze-Free Bevvies,Blackberry Refresher,1 drink,item,,,110,0,0,0,0,0,10,27,2,24,1
+Booze-Free Bevvies,Strawberry Lemonade,1 drink,item,,,110,0,0,0,0,0,0,29,0,26,0
+Booze-Free Bevvies,No Worries 'Rita,1 drink,item,,,90,0,0,0,0,0,40,25,0,22,0
+Booze-Free Bevvies,Tropic Like Its Hot,1 drink,item,,,80,0,0,0,0,0,5,20,0,19,0
+Booze-Free Bevvies,Strawberry Kiwi Lemonade,1 drink,item,,,210,0,0,0,0,0,0,52,0,49,0

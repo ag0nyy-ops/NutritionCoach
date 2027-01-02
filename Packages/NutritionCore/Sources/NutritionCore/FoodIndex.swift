@@ -441,7 +441,23 @@ public final class LocalFoodIndex: @unchecked Sendable {
             if let i = at[name] { items[i].sizes.append(.init(label: r.variant, key: r.key)) }
             else { at[name] = items.count; items.append(MenuItem(name: name, sizes: [.init(label: r.variant, key: r.key)])) }
         }
+        for i in items.indices where items[i].sizes.count > 1 { items[i].sizes.sort { Self.sizeRank($0.label) < Self.sizeRank($1.label) } }
         return items
+    }
+
+    /// Smallest first: "Mini", "Small", "Medium", "Large" instead of the alphabetical "Large", "Medium", "Mini", "Small".
+    /// Sizes given as a number ("12 fl oz cup", "6 Piece") go by the number; labels it does not know keep their order after the rest.
+    static func sizeRank(_ label: String) -> (Int, Double) {
+        let l = label.lowercased()
+        let words: [(String, Int)] = [("kid", 0), ("kids", 0), ("junior", 0), ("jr", 0), ("mini", 1), ("snack", 1), ("half", 2), ("small", 3), ("regular", 4),
+                                      ("medium", 5), ("large", 7), ("extra large", 8), ("xl", 8), ("giant", 9), ("family", 10), ("pitcher", 11)]
+        var best: Int? = nil, bestLength = 0
+        for (w, r) in words where w.count > bestLength && l.range(of: "\\b\(w)\\b", options: .regularExpression) != nil { best = r; bestLength = w.count }
+        if let best { return (best, 0) }
+        if let m = l.range(of: "[0-9]+(\\.[0-9]+)?", options: .regularExpression), let n = Double(l[m]) { return (20, n) }
+        if l.contains("cup") { return (2, 0) }
+        if l.contains("bowl") { return (6, 0) }
+        return (30, 0)
     }
 }
 

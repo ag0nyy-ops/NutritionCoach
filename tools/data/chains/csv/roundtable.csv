@@ -1,0 +1,487 @@
+section,name,serving,kind,used_in,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g
+Pizza: Original Crust,BBQ Chicken,1 slice (Personal),item,,160,60,6,3,0,20,460,19,1,5,8
+Pizza: Original Crust,BBQ Chicken,1 slice (Small),item,,240,90,10,4.5,0,25,650,26,1,6,12
+Pizza: Original Crust,BBQ Chicken,1 slice (Medium),item,,290,110,12,6,0,35,770,31,2,6,15
+Pizza: Original Crust,BBQ Chicken,1 slice (Large),item,,270,100,11,5,0,30,710,28,2,6,13
+Pizza: Original Crust,BBQ Chicken,1 slice (Extra Large),item,,260,100,11,5,0,30,700,27,2,6,13
+Pizza: Original Crust,Cheese,1 slice (Personal),item,,160,60,7,7,0,20,340,16,,,
+Pizza: Original Crust,Cheese,1 slice (Small),item,,210,80,9,5,0,25,460,22,1,2,11
+Pizza: Original Crust,Cheese,1 slice (Medium),item,,250,90,11,6,0,35,550,27,2,2,13
+Pizza: Original Crust,Cheese,1 slice (Large),item,,230,90,10,6,0,30,500,24,2,2,12
+Pizza: Original Crust,Cheese,1 slice (Extra Large),item,,220,90,10,6,0,30,490,23,2,2,11
+Pizza: Original Crust,Chicken & Garlic Gourmet™,1 slice (Personal),item,,140,50,6,3,0,15,340,14,1,1,7
+Pizza: Original Crust,Chicken & Garlic Gourmet™,1 slice (Small),item,,220,80,9,4.5,0,25,530,22,1,2,12
+Pizza: Original Crust,Chicken & Garlic Gourmet™,1 slice (Medium),item,,260,100,11,5,0,30,630,27,2,2,14
+Pizza: Original Crust,Chicken & Garlic Gourmet™,1 slice (Large),item,,240,90,10,5,0,30,570,24,2,2,13
+Pizza: Original Crust,Chicken & Garlic Gourmet™,1 slice (Extra Large),item,,230,90,10,5,0,30,560,23,1,2,13
+Pizza: Original Crust,Double Play Pepperoni,1 slice (Personal),item,,150,70,7,3.5,0,20,390,14,1,1,7
+Pizza: Original Crust,Double Play Pepperoni,1 slice (Small),item,,240,110,12,6,0,35,640,22,1,2,11
+Pizza: Original Crust,Double Play Pepperoni,1 slice (Medium),item,,280,120,14,7,0,40,730,26,2,2,13
+Pizza: Original Crust,Double Play Pepperoni,1 slice (Large),item,,260,120,13,6,0,35,680,24,2,2,12
+Pizza: Original Crust,Double Play Pepperoni,1 slice (Extra Large),item,,250,110,13,6,0,35,660,23,2,2,12
+Pizza: Original Crust,Gourmet Veggie™,1 slice (Personal),item,,130,50,6,3,0,15,310,15,1,1,6
+Pizza: Original Crust,Gourmet Veggie™,1 slice (Small),item,,210,80,9,4.5,0,25,470,23,2,1,10
+Pizza: Original Crust,Gourmet Veggie™,1 slice (Medium),item,,250,100,11,5,0,30,560,27,2,2,12
+Pizza: Original Crust,Gourmet Veggie™,1 slice (Large),item,,230,90,10,5,0,25,520,25,2,2,11
+Pizza: Original Crust,Gourmet Veggie™,1 slice (Extra Large),item,,220,90,10,5,0,25,520,24,2,2,10
+Pizza: Original Crust,Guinevere’s Garden Delight®,1 slice (Personal),item,,120,40,4.5,2.5,0,15,290,15,1,2,6
+Pizza: Original Crust,Guinevere’s Garden Delight®,1 slice (Small),item,,200,70,8,4,0,20,460,24,2,3,10
+Pizza: Original Crust,Guinevere’s Garden Delight®,1 slice (Medium),item,,240,80,9,5,0,25,550,28,2,3,11
+Pizza: Original Crust,Guinevere’s Garden Delight®,1 slice (Large),item,,220,70,8,4.5,0,25,510,26,2,3,10
+Pizza: Original Crust,Guinevere’s Garden Delight®,1 slice (Extra Large),item,,210,70,8,4.5,0,25,490,25,2,3,10
+Pizza: Original Crust,Hawaiian,1 slice (Personal),item,,130,40,4.5,2.5,0,15,350,16,1,2,7
+Pizza: Original Crust,Hawaiian,1 slice (Small),item,,200,70,7,4,0,25,560,24,2,4,11
+Pizza: Original Crust,Hawaiian,1 slice (Medium),item,,240,80,9,5,0,30,660,29,2,5,13
+Pizza: Original Crust,Hawaiian,1 slice (Large),item,,220,70,8,4.5,0,30,610,27,2,4,12
+Pizza: Original Crust,Hawaiian,1 slice (Extra Large),item,,220,70,8,4.5,0,30,600,26,2,4,11
+Pizza: Original Crust,Italian Garlic Supreme™,1 slice (Personal),item,,150,70,8,3.5,0,20,350,14,1,1,7
+Pizza: Original Crust,Italian Garlic Supreme™,1 slice (Small),item,,250,120,13,6,0,35,590,22,1,1,11
+Pizza: Original Crust,Italian Garlic Supreme™,1 slice (Medium),item,,290,140,15,7,0,40,690,26,2,2,13
+Pizza: Original Crust,Italian Garlic Supreme™,1 slice (Large),item,,270,130,14,6,0,35,620,24,1,1,12
+Pizza: Original Crust,Italian Garlic Supreme™,1 slice (Extra Large),item,,260,120,14,6,0,35,610,23,1,1,12
+Pizza: Original Crust,King Arthur’s Supreme®,1 slice (Personal),item,,150,60,7,3.5,0,20,370,15,1,1,7
+Pizza: Original Crust,King Arthur’s Supreme®,1 slice (Small),item,,240,100,11,6,0,30,620,24,2,2,12
+Pizza: Original Crust,King Arthur’s Supreme®,1 slice (Medium),item,,290,130,14,7,0,40,740,28,2,3,14
+Pizza: Original Crust,King Arthur’s Supreme®,1 slice (Large),item,,270,110,13,6,0,35,680,26,2,3,13
+Pizza: Original Crust,King Arthur’s Supreme®,1 slice (Extra Large),item,,260,110,12,6,0,35,660,25,2,2,13
+Pizza: Original Crust,Maui Zaui™,1 slice (Personal),item,,140,50,5,3,0,20,400,16,1,3,7
+Pizza: Original Crust,Maui Zaui™,1 slice (Small),item,,230,80,9,5,0,25,640,26,1,5,11
+Pizza: Original Crust,Maui Zaui™,1 slice (Medium),item,,280,100,11,5,0,35,770,30,1,6,14
+Pizza: Original Crust,Maui Zaui™,1 slice (Large),item,,260,90,10,5,0,30,710,29,1,6,12
+Pizza: Original Crust,Maui Zaui™,1 slice (Extra Large),item,,250,90,10,5,0,30,690,27,1,5,12
+Pizza: Original Crust,Montague’s All Meat Marvel®,1 slice (Personal),item,,170,80,9,4,0,25,460,14,1,1,8
+Pizza: Original Crust,Montague’s All Meat Marvel®,1 slice (Small),item,,270,120,14,7,0,40,710,22,2,2,13
+Pizza: Original Crust,Montague’s All Meat Marvel®,1 slice (Medium),item,,320,150,17,8,0,50,860,27,2,2,16
+Pizza: Original Crust,Montague’s All Meat Marvel®,1 slice (Large),item,,290,140,15,7,0,45,770,24,2,2,14
+Pizza: Original Crust,Montague’s All Meat Marvel®,1 slice (Extra Large),item,,280,130,15,7,0,45,760,24,2,2,14
+Pizza: Original Crust,Pepperoni,1 slice (Personal),item,,160,70,8,4,0,20,390,16,1,1,8
+Pizza: Original Crust,Pepperoni,1 slice (Small),item,,230,100,11,5,0,30,560,22,1,2,11
+Pizza: Original Crust,Pepperoni,1 slice (Medium),item,,260,110,12,6,0,35,650,26,2,2,12
+Pizza: Original Crust,Pepperoni,1 slice (Large),item,,240,100,11,6,0,30,600,24,2,2,11
+Pizza: Original Crust,Pepperoni,1 slice (Extra Large),item,,240,110,11,6,0,30,580,23,2,2,11
+Pizza: Original Crust,Pizza Crust,1 slice (Personal),item,,120,40,4,2.5,0,15,260,14,1,1,6
+Pizza: Original Crust,Pizza Crust,1 slice (Small),item,,190,60,7,4,0,20,420,22,1,2,9
+Pizza: Original Crust,Pizza Crust,1 slice (Medium),item,,220,70,8,5,0,25,490,26,2,2,11
+Pizza: Original Crust,Pizza Crust,1 slice (Large),item,,200,70,8,4.5,0,25,450,24,2,2,10
+Pizza: Original Crust,Pizza Crust,1 slice (Extra Large),item,,200,70,7,4.5,0,25,440,23,2,2,10
+"Pizza: Original Crust, Sauce",Zesty Red,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,10,1,0,0,0
+"Pizza: Original Crust, Sauce",Zesty Red,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,10,1,0,0,0
+"Pizza: Original Crust, Sauce",Zesty Red,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,20,1,0,1,0
+"Pizza: Original Crust, Sauce",Zesty Red,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,20,1,0,1,0
+"Pizza: Original Crust, Sauce",Zesty Red,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,20,1,0,1,0
+"Pizza: Original Crust, Sauce",Creamy Garlic,1 slice (Personal),component,"pizza, per slice",10,10,1,0,0,0,30,0,0,0,0
+"Pizza: Original Crust, Sauce",Creamy Garlic,1 slice (Small),component,"pizza, per slice",20,15,2,0,0,0,40,0,0,0,0
+"Pizza: Original Crust, Sauce",Creamy Garlic,1 slice (Medium),component,"pizza, per slice",20,20,2,0,0,0,50,0,0,0,0
+"Pizza: Original Crust, Sauce",Creamy Garlic,1 slice (Large),component,"pizza, per slice",20,15,2,0,0,0,40,0,0,0,0
+"Pizza: Original Crust, Sauce",Creamy Garlic,1 slice (Extra Large),component,"pizza, per slice",20,15,2,0,0,0,40,0,0,0,0
+"Pizza: Original Crust, Sauce",Polynesian,1 slice (Personal),component,"pizza, per slice",10,0,0,0,0,0,60,2,0,2,0
+"Pizza: Original Crust, Sauce",Polynesian,1 slice (Small),component,"pizza, per slice",10,0,0,0,0,0,70,3,0,2,0
+"Pizza: Original Crust, Sauce",Polynesian,1 slice (Medium),component,"pizza, per slice",10,0,0,0,0,0,80,3,0,3,0
+"Pizza: Original Crust, Sauce",Polynesian,1 slice (Large),component,"pizza, per slice",10,0,0,0,0,0,70,3,0,2,0
+"Pizza: Original Crust, Sauce",Polynesian,1 slice (Extra Large),component,"pizza, per slice",10,0,0,0,0,0,70,3,0,2,0
+"Pizza: Original Crust, Sauce",BBQ,1 slice (Personal),component,"pizza, per slice",20,20,2.5,0.5,0,0,60,0,0,0,1
+"Pizza: Original Crust, Sauce",BBQ,1 slice (Small),component,"pizza, per slice",30,30,3,0.5,0,0,80,0,0,0,1
+"Pizza: Original Crust, Sauce",BBQ,1 slice (Medium),component,"pizza, per slice",40,40,4,1,0,5,110,0,0,0,1
+"Pizza: Original Crust, Sauce",BBQ,1 slice (Large),component,"pizza, per slice",50,35,4,1,0,5,100,0,0,0,1
+"Pizza: Original Crust, Sauce",BBQ,1 slice (Extra Large),component,"pizza, per slice",40,35,4,1,0,5,100,0,0,0,1
+"Pizza: Original Crust, Cheese",Three-Cheese Blend,1 slice (Personal),component,"pizza, per slice",20,15,2,1,0,5,40,0,0,0,2
+"Pizza: Original Crust, Cheese",Three-Cheese Blend,1 slice (Small),component,"pizza, per slice",20,15,2,1,0,5,40,0,0,0,2
+"Pizza: Original Crust, Cheese",Three-Cheese Blend,1 slice (Medium),component,"pizza, per slice",30,20,2,1,0,5,50,0,0,0,2
+"Pizza: Original Crust, Cheese",Three-Cheese Blend,1 slice (Large),component,"pizza, per slice",40,20,2,1,0,5,50,0,0,0,2
+"Pizza: Original Crust, Cheese",Three-Cheese Blend,1 slice (Extra Large),component,"pizza, per slice",40,20,2,1,0,5,50,0,0,0,2
+"Pizza: Original Crust, Cheese",Cheddar Cheese,1 slice (Personal),component,"pizza, per slice",110,80,9,5,0,25,180,1,0,0,7
+"Pizza: Original Crust, Cheese",Cheddar Cheese,1 slice (Small),component,"pizza, per slice",170,120,14,8,0,38,270,2,0,0,11
+"Pizza: Original Crust, Cheese",Cheddar Cheese,1 slice (Medium),component,"pizza, per slice",280,200,23,13,0,63,450,3,0,0,18
+"Pizza: Original Crust, Cheese",Cheddar Cheese,1 slice (Large),component,"pizza, per slice",390,280,32,18,0,88,630,4,0,0,25
+"Pizza: Original Crust, Cheese",Cheddar Cheese,1 slice (Extra Large),component,"pizza, per slice",500,360,41,23,0,113,810,5,0,0,32
+"Pizza: Original Crust, Meat Topping",Anchovies,1 slice (Personal),component,"pizza, per slice",10,5,0.5,0,0,0,140,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Anchovies,1 slice (Small),component,"pizza, per slice",10,5,0.5,0,0,0,190,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Anchovies,1 slice (Medium),component,"pizza, per slice",10,5,0.5,0,0,0,210,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Anchovies,1 slice (Large),component,"pizza, per slice",10,5,0.5,0,0,0,190,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Anchovies,1 slice (Extra Large),component,"pizza, per slice",10,5,0.5,0,0,0,180,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Bacon,1 slice (Personal),component,"pizza, per slice",30,20,2,1,0,5,90,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Bacon,1 slice (Small),component,"pizza, per slice",30,30,3,1.5,0,5,140,0,0,0,3
+"Pizza: Original Crust, Meat Topping",Bacon,1 slice (Medium),component,"pizza, per slice",40,30,3.5,1.5,0,10,150,0,0,0,3
+"Pizza: Original Crust, Meat Topping",Bacon,1 slice (Large),component,"pizza, per slice",50,30,3,1.5,0,5,140,0,0,0,3
+"Pizza: Original Crust, Meat Topping",Bacon,1 slice (Extra Large),component,"pizza, per slice",40,30,3,1.5,0,5,140,0,0,0,3
+"Pizza: Original Crust, Meat Topping",Grilled Chicken,1 slice (Personal),component,"pizza, per slice",10,1,0,0,0,0,60,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Grilled Chicken,1 slice (Small),component,"pizza, per slice",10,2,0,0,0,0,80,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Grilled Chicken,1 slice (Medium),component,"pizza, per slice",10,2,0,0,0,0,90,0,0,0,3
+"Pizza: Original Crust, Meat Topping",Grilled Chicken,1 slice (Large),component,"pizza, per slice",20,2,0,0,0,0,90,0,0,0,3
+"Pizza: Original Crust, Meat Topping",Grilled Chicken,1 slice (Extra Large),component,"pizza, per slice",20,2,0,0,0,0,90,0,0,0,3
+"Pizza: Original Crust, Meat Topping",Ham,1 slice (Personal),component,"pizza, per slice",10,0,0,0,0,5,80,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Ham,1 slice (Small),component,"pizza, per slice",10,0,0,0,0,5,120,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Ham,1 slice (Medium),component,"pizza, per slice",10,0,0,0,0,5,130,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Ham,1 slice (Large),component,"pizza, per slice",10,0,0,0,0,5,120,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Ham,1 slice (Extra Large),component,"pizza, per slice",10,0,0,0,0,5,120,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Italian Sausage,1 slice (Personal),component,"pizza, per slice",20,20,2,0.5,0,5,60,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Italian Sausage,1 slice (Small),component,"pizza, per slice",30,25,2.5,1,0,5,80,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Italian Sausage,1 slice (Medium),component,"pizza, per slice",30,25,2.5,1,0,10,90,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Italian Sausage,1 slice (Large),component,"pizza, per slice",40,25,2.5,1,0,5,80,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Italian Sausage,1 slice (Extra Large),component,"pizza, per slice",30,20,2,1,0,5,70,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Linguiça,1 slice (Personal),component,"pizza, per slice",15,15,1,0.5,0,5,70,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Linguiça,1 slice (Small),component,"pizza, per slice",20,15,2.5,0.5,0,5,110,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Linguiça,1 slice (Medium),component,"pizza, per slice",20,15,2.5,0.5,0,5,120,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Linguiça,1 slice (Large),component,"pizza, per slice",30,15,2.5,0.5,0,5,110,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Linguiça,1 slice (Extra Large),component,"pizza, per slice",20,15,2,0.5,0,5,100,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Mini Pepperoni,1 slice (Personal),component,"pizza, per slice",20,20,2.5,1,0,5,110,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Mini Pepperoni,1 slice (Small),component,"pizza, per slice",40,30,3.5,1.5,0,10,170,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Mini Pepperoni,1 slice (Medium),component,"pizza, per slice",40,35,4,1.5,0,10,180,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Mini Pepperoni,1 slice (Large),component,"pizza, per slice",50,30,3.5,1.5,0,10,170,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Mini Pepperoni,1 slice (Extra Large),component,"pizza, per slice",40,30,3.5,1.5,0,10,160,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Pepperoni,1 slice (Personal),component,"pizza, per slice",30,20,2.5,1,0,5,90,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Pepperoni,1 slice (Small),component,"pizza, per slice",40,35,4,1.5,0,10,150,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Pepperoni,1 slice (Medium),component,"pizza, per slice",40,40,4,1.5,0,10,160,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Pepperoni,1 slice (Large),component,"pizza, per slice",50,35,4,1.5,0,10,150,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Pepperoni,1 slice (Extra Large),component,"pizza, per slice",40,35,3.5,1.5,0,10,140,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Salami,1 slice (Personal),component,"pizza, per slice",20,15,2,0.5,0,5,90,0,0,0,1
+"Pizza: Original Crust, Meat Topping",Salami,1 slice (Small),component,"pizza, per slice",30,30,3,1,0,10,140,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Salami,1 slice (Medium),component,"pizza, per slice",40,30,3,1,0,10,150,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Salami,1 slice (Large),component,"pizza, per slice",40,25,3,1,0,10,140,0,0,0,2
+"Pizza: Original Crust, Meat Topping",Salami,1 slice (Extra Large),component,"pizza, per slice",40,25,3,1,0,5,140,0,0,0,2
+"Pizza: Original Crust, Vegetable Topping",Artichoke Hearts,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,50,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Artichoke Hearts,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,60,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Artichoke Hearts,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,70,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Artichoke Hearts,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,60,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Artichoke Hearts,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,60,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Banana Peppers,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Banana Peppers,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Banana Peppers,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Banana Peppers,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Banana Peppers,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Black Olives,1 slice (Personal),component,"pizza, per slice",10,10,1,0,0,0,70,1,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Black Olives,1 slice (Small),component,"pizza, per slice",10,10,1,0,0,0,90,1,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Black Olives,1 slice (Medium),component,"pizza, per slice",20,15,1.5,0,0,0,110,1,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Black Olives,1 slice (Large),component,"pizza, per slice",10,10,1,0,0,0,100,1,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Black Olives,1 slice (Extra Large),component,"pizza, per slice",10,10,1,0,0,0,100,1,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Onions,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Onions,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Onions,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Onions,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Onions,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Peppers,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Peppers,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Peppers,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Peppers,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Green Peppers,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Jalapeños,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Jalapeños,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Jalapeños,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Jalapeños,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Jalapeños,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Mushrooms,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Mushrooms,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Mushrooms,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Mushrooms,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Mushrooms,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Pineapple,1 slice (Personal),component,"pizza, per slice",10,0,0,0,0,0,0,2,0,,0
+"Pizza: Original Crust, Vegetable Topping",Pineapple,1 slice (Small),component,"pizza, per slice",10,0,0,0,0,0,0,2,0,,0
+"Pizza: Original Crust, Vegetable Topping",Pineapple,1 slice (Medium),component,"pizza, per slice",10,0,0,0,0,0,0,3,0,,0
+"Pizza: Original Crust, Vegetable Topping",Pineapple,1 slice (Large),component,"pizza, per slice",10,0,0,0,0,0,0,2,0,,0
+"Pizza: Original Crust, Vegetable Topping",Pineapple,1 slice (Extra Large),component,"pizza, per slice",10,0,0,0,0,0,0,2,0,,0
+"Pizza: Original Crust, Vegetable Topping",Red Onions,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Red Onions,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Red Onions,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Red Onions,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Red Onions,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Roma Tomatoes,1 slice (Personal),component,"pizza, per slice",10,0,0,0,0,0,0,2,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Roma Tomatoes,1 slice (Small),component,"pizza, per slice",10,0,0,0,0,0,0,2,0,0,1
+"Pizza: Original Crust, Vegetable Topping",Roma Tomatoes,1 slice (Medium),component,"pizza, per slice",20,0,0,0,0,0,0,3,0,0,1
+"Pizza: Original Crust, Vegetable Topping",Roma Tomatoes,1 slice (Large),component,"pizza, per slice",20,0,0,0,0,0,0,3,0,0,1
+"Pizza: Original Crust, Vegetable Topping",Roma Tomatoes,1 slice (Extra Large),component,"pizza, per slice",20,0,0,0,0,0,0,3,0,0,1
+"Pizza: Original Crust, Vegetable Topping",Chopped Garlic,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Chopped Garlic,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Chopped Garlic,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Chopped Garlic,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Chopped Garlic,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Spinach,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Spinach,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Spinach,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Spinach,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Spinach,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Yellow Onions,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Yellow Onions,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Yellow Onions,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Yellow Onions,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Yellow Onions,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Zucchini,1 slice (Personal),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Zucchini,1 slice (Small),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Zucchini,1 slice (Medium),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Zucchini,1 slice (Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Original Crust, Vegetable Topping",Zucchini,1 slice (Extra Large),component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+Pizza: Pan Crust,BBQ Chicken,1 slice,item,,320,110,12,6,0,30,840,39,2,6,15
+Pizza: Pan Crust,Cheese,1 slice,item,,280,90,10,6,0,30,630,35,2,2,13
+Pizza: Pan Crust,Chicken & Garlic Gourmet™,1 slice,item,,290,90,10,5,0,30,700,35,2,2,15
+Pizza: Pan Crust,Double Play Pepperoni,1 slice,item,,310,120,13,7,0,35,800,34,2,2,14
+Pizza: Pan Crust,Gourmet Veggie™,1 slice,item,,280,90,10,5,0,25,650,35,2,2,12
+Pizza: Pan Crust,Guinevere’s Garden Delight®,1 slice,item,,270,80,9,4.5,0,25,630,36,2,3,12
+Pizza: Pan Crust,Hawaiian,1 slice,item,,280,80,8,5,0,30,730,37,2,4,13
+Pizza: Pan Crust,Italian Garlic Supreme™,1 slice,item,,320,130,14,7,0,35,750,35,2,2,14
+Pizza: Pan Crust,King Arthur’s Supreme®,1 slice,item,,320,120,13,6,0,35,810,35,2,3,15
+Pizza: Pan Crust,Maui Zaui™,1 slice,item,,340,110,12,6,0,35,900,41,2,6,16
+Pizza: Pan Crust,Montague’s All Meat Marvel®,1 slice,item,,340,140,16,7,0,45,900,35,2,2,16
+Pizza: Pan Crust,Pepperoni,1 slice,item,,300,110,12,6,0,30,720,34,2,2,13
+Pizza: Pan Crust,Pizza Crust,1 slice,item,,260,70,8,4.5,0,25,570,34,2,2,12
+"Pizza: Pan Crust, Sauce",Zesty Red,1 slice,component,"pizza, per slice",0,0,0,0,0,0,20,1,0,1,0
+"Pizza: Pan Crust, Sauce",Creamy Garlic,1 slice,component,"pizza, per slice",20,15,2,0,0,0,40,0,0,0,0
+"Pizza: Pan Crust, Sauce",Polynesian,1 slice,component,"pizza, per slice",10,0,0,0,0,0,70,3,0,2,0
+"Pizza: Pan Crust, Sauce",BBQ,1 slice,component,"pizza, per slice",20,0,0,0,0,0,80,4,0,3,0
+"Pizza: Pan Crust, Cheese",Three-Cheese Blend,1 slice,component,"pizza, per slice",40,20,2,1,0,5,50,0,0,0,2
+"Pizza: Pan Crust, Cheese",Cheddar Cheese,1 slice,component,"pizza, per slice",390,280,32,18,0,88,630,4,0,0,25
+"Pizza: Pan Crust, Meat Topping",Anchovies,1 slice,component,"pizza, per slice",10,5,0.5,0,0,0,190,0,0,0,1
+"Pizza: Pan Crust, Meat Topping",Bacon,1 slice,component,"pizza, per slice",50,30,3,1.5,0,5,140,0,0,0,3
+"Pizza: Pan Crust, Meat Topping",Grilled Chicken,1 slice,component,"pizza, per slice",20,2,0,0,0,0,90,0,0,0,3
+"Pizza: Pan Crust, Meat Topping",Ham,1 slice,component,"pizza, per slice",10,0,0,0,0,5,120,0,0,0,1
+"Pizza: Pan Crust, Meat Topping",Italian Sausage,1 slice,component,"pizza, per slice",40,25,2.5,1,0,5,80,0,0,0,1
+"Pizza: Pan Crust, Meat Topping",Linguiça,1 slice,component,"pizza, per slice",30,15,2.5,0.5,0,5,110,0,0,0,1
+"Pizza: Pan Crust, Meat Topping",Mini Pepperoni,1 slice,component,"pizza, per slice",50,30,3.5,1.5,0,10,170,0,0,0,2
+"Pizza: Pan Crust, Meat Topping",Pepperoni,1 slice,component,"pizza, per slice",50,35,4,1.5,0,10,150,0,0,0,1
+"Pizza: Pan Crust, Meat Topping",Salami,1 slice,component,"pizza, per slice",40,25,3,1,0,10,140,0,0,0,2
+"Pizza: Pan Crust, Vegetable Topping",Artichoke Hearts,1 slice,component,"pizza, per slice",0,0,0,0,0,0,60,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Banana Peppers,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Black Olives,1 slice,component,"pizza, per slice",10,10,1,0,0,0,100,1,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Green Onions,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Green Peppers,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Jalapeños,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Mushrooms,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Pineapple,1 slice,component,"pizza, per slice",10,0,0,0,0,0,0,2,0,2,0
+"Pizza: Pan Crust, Vegetable Topping",Red Onions,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Roma Tomatoes,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Chopped Garlic,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Spinach,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Yellow Onions,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Pan Crust, Vegetable Topping",Zucchini,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+Pizza: Cauliflower Crust GF,BBQ Chicken,1 slice,item,,230,100,11,6,0,35,570,21,1,6,11
+Pizza: Cauliflower Crust GF,Cheese,1 slice,item,,200,100,11,7,0,35,390,17,1,2,10
+Pizza: Cauliflower Crust GF,Chicken & Garlic Gourmet™,1 slice,item,,210,100,11,6,0,35,460,17,1,2,12
+Pizza: Cauliflower Crust GF,Double Play Pepperoni,1 slice,item,,210,110,12,7,0,35,480,16,1,2,10
+Pizza: Cauliflower Crust GF,Gourmet Veggie™,1 slice,item,,190,90,10,5,0,30,380,17,1,2,8
+Pizza: Cauliflower Crust GF,Guinevere’s Garden Delight®,1 slice,item,,190,80,9,5,0,30,390,18,2,3,9
+Pizza: Cauliflower Crust GF,Hawaiian,1 slice,item,,190,70,8,5,0,30,460,19,1,4,9
+Pizza: Cauliflower Crust GF,Italian Garlic Supreme™,1 slice,item,,240,130,15,7,0,40,510,16,1,1,11
+Pizza: Cauliflower Crust GF,King Arthur’s Supreme®,1 slice,item,,240,120,14,7,0,40,570,18,2,2,12
+Pizza: Cauliflower Crust GF,Maui Zaui™,1 slice,item,,220,100,11,6,0,40,610,20,1,6,12
+Pizza: Cauliflower Crust GF,Montague’s All Meat Marvel®,1 slice,item,,260,150,16,8,0,50,660,17,1,2,13
+Pizza: Cauliflower Crust GF,Pepperoni,1 slice,item,,220,110,13,7,0,40,520,16,1,2,10
+"Pizza: Cauliflower Crust GF, Crust",Pizza Crust,1 slice,component,"pizza, per slice",170,70,8,5,0,25,320,16,1,2,8
+"Pizza: Cauliflower Crust GF, Sauce",Zesty Red,1 slice,component,"pizza, per slice",0,0,0,0,0,0,10,1,0,0,0
+"Pizza: Cauliflower Crust GF, Sauce",Creamy Garlic,1 slice,component,"pizza, per slice",10,10,1,0,0,0,30,0,0,0,0
+"Pizza: Cauliflower Crust GF, Sauce",Polynesian,1 slice,component,"pizza, per slice",10,0,0,0,0,0,60,4,0,2,0
+"Pizza: Cauliflower Crust GF, Sauce",BBQ,1 slice,component,"pizza, per slice",10,0,0,0,0,0,120,5,0,4,0
+"Pizza: Cauliflower Crust GF, Cheese",Three-Cheese Blend,1 slice,component,"pizza, per slice",20,15,2,1,0,5,40,0,0,0,2
+"Pizza: Cauliflower Crust GF, Cheese",Cheddar Cheese,1 slice,component,"pizza, per slice",170,120,14,8,0,38,270,2,0,0,11
+"Pizza: Cauliflower Crust GF, Meat Topping",Anchovies,1 slice,component,"pizza, per slice",10,5,0.5,0,0,0,140,0,0,0,1
+"Pizza: Cauliflower Crust GF, Meat Topping",Bacon,1 slice,component,"pizza, per slice",30,20,2,1,0,5,90,0,0,0,2
+"Pizza: Cauliflower Crust GF, Meat Topping",Grilled Chicken,1 slice,component,"pizza, per slice",10,1,0,0,0,0,60,0,0,0,2
+"Pizza: Cauliflower Crust GF, Meat Topping",Ham,1 slice,component,"pizza, per slice",10,0,0,0,0,5,80,0,0,0,1
+"Pizza: Cauliflower Crust GF, Meat Topping",Italian Sausage,1 slice,component,"pizza, per slice",20,20,2,0.5,0,5,60,0,0,0,1
+"Pizza: Cauliflower Crust GF, Meat Topping",Linguiça,1 slice,component,"pizza, per slice",15,10,1,0.5,0,5,70,0,0,0,1
+"Pizza: Cauliflower Crust GF, Meat Topping",Mini Pepperoni,1 slice,component,"pizza, per slice",20,20,2.5,1,0,5,110,0,0,0,1
+"Pizza: Cauliflower Crust GF, Meat Topping",Pepperoni,1 slice,component,"pizza, per slice",30,25,2.5,1,0,5,90,0,0,0,1
+"Pizza: Cauliflower Crust GF, Meat Topping",Salami,1 slice,component,"pizza, per slice",20,15,2,0.5,0,5,90,0,0,0,1
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Artichoke Hearts,1 slice,component,"pizza, per slice",0,0,0,0,0,0,50,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Banana Peppers,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Black Olives,1 slice,component,"pizza, per slice",10,10,1,0,0,0,70,1,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Green Onions,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Green Peppers,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Jalapeños,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Mushrooms,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Pineapple,1 slice,component,"pizza, per slice",10,0,0,0,0,0,0,2,0,2,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Red Onions,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Roma Tomatoes,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Chopped Garlic,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Spinach,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Yellow Onions,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+"Pizza: Cauliflower Crust GF, Vegetable Topping",Zucchini,1 slice,component,"pizza, per slice",0,0,0,0,0,0,0,0,0,0,0
+Boneless Wings Oven Roasted,Perfectly Plain (No Sauce),1 Wing,item,,70,20,2,0.5,0,15,270,7,0,0,6
+Boneless Wings Oven Roasted,Mild Buffalo,1 Wing,item,,90,35,4,0.5,0,15,440,7,0,0,6
+Boneless Wings Oven Roasted,Hot Buffalo,1 Wing,item,,90,35,3.5,0.5,0,15,450,8,0,0,6
+Boneless Wings Oven Roasted,BBQ,1 Wing,item,,100,20,2,0.5,0,15,390,13,<1,5,6
+Boneless Wings Oven Roasted,Polynesian,1 Wing,item,,90,20,2,0.5,0,15,370,11,0,4,6
+Boneless Wings Oven Roasted,Mango Habanero,1 Wing,item,,90,20,2.5,0.5,0,15,360,12,0,4,6
+Boneless Wings Oven Roasted,Garlic Parmesan,1 Wing,item,,90,40,4.5,1,0,15,280,7,0,0,6
+Boneless Wings Oven Roasted,Lemon Pepper,1 Wing,item,,80,25,3,0.5,0,15,290,7,0,0,6
+Boneless Wings Fried,Perfectly Plain (No Sauce),1 Wing,item,,130,90,9,1.5,0,15,230,5,0,0,6
+Boneless Wings Fried,Mild Buffalo,1 Wing,item,,150,100,11,1.5,0,15,410,5,0,0,6
+Boneless Wings Fried,Hot Buffalo,1 Wing,item,,140,100,11,1.5,0,15,420,5,0,0,6
+Boneless Wings Fried,BBQ,1 Wing,item,,150,90,9,1.5,0,15,350,10,0,4,6
+Boneless Wings Fried,Polynesian,1 Wing,item,,150,90,9,1.5,0,15,340,8,0,3,6
+Boneless Wings Fried,Mango Habanero,1 Wing,item,,150,90,10,1.5,0,15,330,9,0,4,6
+Boneless Wings Fried,Garlic Parmesan,1 Wing,item,,150,100,12,2,0,15,250,5,0,0,6
+Boneless Wings Fried,Lemon Pepper,1 Wing,item,,140,90,10,1.5,0,15,250,5,0,0,6
+Classic Wings Oven Roasted,Perfectly Plain (No Sauce),1 Wing,item,,90,50,5,1.5,0,50,270,0,0,0,9
+Classic Wings Oven Roasted,Mild Buffalo,1 Wing,item,,100,60,7,2,0,50,450,0,0,0,9
+Classic Wings Oven Roasted,Hot Buffalo,1 Wing,item,,100,60,7,2,0,50,460,0,0,0,9
+Classic Wings Oven Roasted,BBQ,1 Wing,item,,110,50,5,1.5,0,50,390,5,0,4,9
+Classic Wings Oven Roasted,Polynesian,1 Wing,item,,100,50,5,1.5,0,50,380,4,0,3,9
+Classic Wings Oven Roasted,Mango Habanero,1 Wing,item,,100,50,5,1.5,0,50,370,5,0,4,9
+Classic Wings Oven Roasted,Garlic Parmesan,1 Wing,item,,110,70,8,2.5,0,50,290,0,0,0,9
+Classic Wings Oven Roasted,Lemon Pepper,1 Wing,item,,90,50,6,1.5,0,50,300,0,0,0,9
+Classic Wings Fried,Perfectly Plain (No Sauce),1 Wing,item,,110,70,8,2,0,0,250,0,0,0,8
+Classic Wings Fried,Mild Buffalo,1 Wing,item,,130,90,10,2.5,0,0,430,0,0,0,8
+Classic Wings Fried,Hot Buffalo,1 Wing,item,,120,90,10,2.5,0,0,440,0,0,8,7
+Classic Wings Fried,BBQ,1 Wing,item,,130,80,8,2,0,0,370,5,0,4,8
+Classic Wings Fried,Polynesian,1 Wing,item,,120,80,8,2,0,0,360,4,0,3,8
+Classic Wings Fried,Mango Habanero,1 Wing,item,,130,80,8,2,0,0,350,5,0,4,8
+Classic Wings Fried,Garlic Parmesan,1 Wing,item,,130,90,11,3,0,0,270,0,0,0,8
+Classic Wings Fried,Lemon Pepper,1 Wing,item,,110,80,9,2,0,0,270,0,0,0,8
+Shareables,Garlic Parmesan Twists™,1 Twist,item,,170,45,5,2,0,10,460,25,1,1,6
+Shareables,Garlic Bread,1 Slice,item,,70,30,3.5,1.5,0,0,120,9,<1,0,2
+Shareables,Garlic Bread with Cheese,1 Slice,item,,110,50,6,3,0,10,180,9,<1,0,4
+Condiments,Parmesan Cheese Packet,1 packet,component,sauce or condiment,10,4.5,0.5,0,0,0,45,0,0,0,1
+Condiments,Crushed Red Pepper Packet,1 packet,component,sauce or condiment,0,0,0,0,0,0,0,0,0,0,0
+Dipping Sauces,Bleu Cheese,2 oz,component,sauce or condiment,290,280,31,7,0.5,30,395,1,0,<1,3
+Dipping Sauces,Bleu Cheese,5 oz,component,sauce or condiment,730,700,78,17,0.5,80,980,6,0,5,4
+Dipping Sauces,Creamy Ranch,2 oz,component,sauce or condiment,220,210,23,4,0,15,390,2,0,2,2
+Dipping Sauces,Creamy Ranch,5 oz,component,sauce or condiment,560,520,58,10,0.5,40,980,6,0,5,4
+Dipping Sauces,Zesty Red,2 oz,component,sauce or condiment,30,0,0,0,0,0,135,6,1,4,1
+Dipping Sauces,Zesty Red,5 oz,component,sauce or condiment,70,5,0.5,0,0,0,330,15,4,9,3
+Dipping Sauces,Polynesian,2 oz,component,sauce or condiment,90,0,0,0,0,0,590,21,<1,18,0
+Dipping Sauces,Polynesian,5 oz,component,sauce or condiment,220,5,0.5,0,0,0,1480,52,1,46,1
+Dipping Sauces,Thousand Island,2 oz,component,sauce or condiment,280,250,28,4.5,0,20,390,7,0,6,<1
+Dipping Sauces,Thousand Island,5 oz,component,sauce or condiment,700,630,70,11,0.5,55,980,18,0,16,1
+Dipping Sauces,Parmesan Italian,2 oz,component,sauce or condiment,230,225,25,4,0,0,550,2,1,2,0
+Dipping Sauces,Parmesan Italian,5 oz,component,sauce or condiment,600,540,60,10,0,0,1400,5,0,5,0
+Dipping Sauces,Marinara,2 oz,component,sauce or condiment,30,0,0,0,0,0,220,6,1,4,<1
+Dipping Sauces,Marinara,5 oz,component,sauce or condiment,70,5,0.5,0,0,0,560,15,4,9,2
+Dipping Sauces,Mango Habanero,2 oz,component,sauce or condiment,80,0,0,0,0,0,440,20,<1,18,0
+Dipping Sauces,Mango Habanero,5 oz,component,sauce or condiment,200,5,0.5,0,0,0,1110,51,1,45,<1
+Dipping Sauces,BBQ,2 oz,component,sauce or condiment,90,0,0,0,0,0,480,22,0,18,0
+Dipping Sauces,BBQ,5 oz,component,sauce or condiment,220,5,0.5,0,0,0,1210,53,2,45,2
+Dipping Sauces,Mild Buffalo,2 oz,component,sauce or condiment,120,110,12,2,0.5,0,1240,2,<1,0,0
+Dipping Sauces,Mild Buffalo,5 oz,component,sauce or condiment,290,280,31,4.5,1,0,3090,4,2,<1,<1
+Dipping Sauces,Hot Buffalo,2 oz,component,sauce or condiment,100,90,10,1.5,0.5,0,1340,2,<1,0,0
+Dipping Sauces,Hot Buffalo,5 oz,component,sauce or condiment,250,230,26,3.5,1,0,3350,5,2,1,1
+Dipping Sauces,Caramel,2 oz,component,sauce or condiment,160,0,0,0,0,0,140,36,0,30,2
+Chips,LAY’S® Classic Potato Chips,1,item,,160,90,10,1.5,0,0,170,15,1,1,2
+Sandwiches,Chicken Club,1,item,,670,250,27,11,0.5,85,1860,58,3,3,46
+Sandwiches,Ham Club,1,item,,670,270,30,12,0.5,95,2430,59,3,4,39
+Sandwiches,Italian Meat,1,item,,840,440,49,18,1,135,3170,59,3,4,41
+Desserts,Churro Twists,1 Twist,item,,180,30,3.5,1,0,0,290,34,1,11,4
+Desserts,Chocolate Chip Cookie,1,item,,310,140,15,7,0,15,310,43,0,25,4
+Desserts,Double Fudge Cookie,1,item,,300,120,13,6,0,10,370,44,0,29,4
+Desserts,Chocolate Chip King Cookie,1 slice,item,,340,140,16,8,0,15,310,47,0,29,4
+Salad Greens,"Lettuce Blend (iceberg, romaine, spinach, red cabbage, carrots)",1 Cup,component,salad bar,5,0,0,0,0,<5,10,1,<1,<1,0
+Salad Greens,Romaine Lettuce,1 Cup,component,salad bar,10,0,0,0,0,0,5,2,1,1,1
+Salad Greens,Spring Mix,1 Cup,component,salad bar,10,0,0,0,0,0,35,2,0,0,0
+Salad Greens,Baby Spinach,1 Cup,component,salad bar,10,0,0,0,0,0,25,1,1,0,1
+Salad Toppings Vegetables,Carrots (matchsticks),1/4 Cup,component,salad bar,5,0,0,0,0,0,10,2,0,0,0
+Salad Toppings Vegetables,Banana Peppers,1/4 Cup,component,salad bar,10,0,0,0,0,0,300,2,1,0,1
+Salad Toppings Vegetables,Beets (sliced or julienne),1 slice,component,salad bar,20,0,0,0,0,0,55,4,0,4,0
+Salad Toppings Vegetables,Black Olives,2 Tbsp,component,salad bar,45,40,4.5,0,0,0,200,2,0,0,0
+Salad Toppings Vegetables,Broccoli (mini florets),1 Floret,component,salad bar,10,0,0,0,0,0,10,2,1,1,1
+Salad Toppings Vegetables,Cauliflower (florets),1 Floret,component,salad bar,5,0,0,0,0,0,4,1,0,0,0
+Salad Toppings Vegetables,Corn (baby),1/4 Cup,component,salad bar,30,0,0,0,0,0,280,4,2,1,2
+Salad Toppings Vegetables,Cucumbers (sliced),1/4 Cup,component,salad bar,5,0,0,0,0,0,0,1,0,0,0
+Salad Toppings Vegetables,Green Bell Peppers,1/4 Cup,component,salad bar,5,0,0,0,0,0,0,1,0,1,0
+Salad Toppings Vegetables,Green Olives,2 Tbsp,component,salad bar,50,5,0.5,0,0,0,350,1,0,0,0
+Salad Toppings Vegetables,Jalapeños,1/4 Cup,component,salad bar,10,0,0,0,0,0,360,2,0,0,0
+Salad Toppings Vegetables,Mushrooms (sliced),1/4 Cup,component,salad bar,5,0,0,0,0,0,0,1,0,1,1
+Salad Toppings Vegetables,Peas (frozen),1/2 Cup,component,salad bar,60,5,0,0,0,0,0,10,3,3,4
+Salad Toppings Vegetables,Pepperoncini,1/4 Cup,component,salad bar,50,0,0,0,0,0,600,2,1,0,0
+Salad Toppings Vegetables,Red Onions (sliced),1/4 Cup,component,salad bar,10,0,0,0,0,0,0,3,0,1,0
+Salad Toppings Vegetables,Garbanzo Beans,1/2 Cup,component,salad bar,110,15,2,0,0,0,410,19,5,3,6
+Salad Toppings Vegetables,Kidney Beans,1/2 Cup,component,salad bar,110,5,0,0,0,0,340,20,6,2,6
+Salad Toppings Vegetables,"Edamame Soybeans (shelled, pre-packed)",1/4 Cup,component,salad bar,50,20,2,0,0,0,10,4,3,0,13
+Salad Toppings Vegetables,Grape Tomatoes,1 tomato,component,salad bar,0,0,0,0,0,0,0,0,0,0,0
+Salad Toppings Proteins,Bacon Bits,1 Tbsp,component,salad bar,35,25,3,1,0,10,115,0,0,0,2
+Salad Toppings Proteins,Ham (diced),1/4 Cup,component,salad bar,60,10,1.5,0,0,25,660,3,0,2,8
+Salad Toppings Proteins,Egg (diced or sliced),1 Tbsp,component,salad bar,15,10,1,0,0,0,10,0,0,0,1
+Salad Toppings Proteins,Egg (whole),1 Egg,component,salad bar,80,50,5,2,0,20,60,1,0,0,6
+Salad Toppings Proteins,Grilled Chicken,1/4 Cup,component,salad bar,50,5,1,0,0,10,340,0,0,0,10
+Salad Toppings Proteins,Cheddar Cheese,1/4 Cup,component,salad bar,110,80,9,5,0,25,180,1,<1,0,7
+Salad Toppings Proteins,Three-Cheese Blend,1/4 Cup,component,salad bar,90,60,7,4,0,25,180,1,0,0,6
+Salad Toppings Proteins,Cottage Cheese,1/2 Cup,component,salad bar,120,45,4.5,3,0,25,460,6,0,5,14
+Salads,Garden Salad - Individual,1,item,,100,30,3.5,0.5,0,<5,150,16,3,5,4
+Salads,Garden Salad - Family,1,item,,210,60,7,0.5,0,<5,320,33,6,9,7
+Beverages,Pepsi®,20 oz,item,,250,0,0,0,0,0,55,69,0,69,0
+Beverages,Pepsi® Zero Sugar,20 oz,item,,0,0,0,0,0,0,65,0,0,0,0
+Beverages,Diet Pepsi®,20 oz,item,,0,0,0,0,0,0,65,0,0,0,0
+Beverages,MUG® Root Beer,20 oz,item,,260,0,0,0,0,0,105,72,0,71,0
+Beverages,Pepsi® Wild Cherry,20 oz,item,,260,0,0,0,0,0,55,70,0,70,0
+Beverages,Starry®,20 oz,item,,240,0,0,0,0,0,55,65,0,65,0
+Beverages,Mountain Dew®,20 oz,item,,290,0,0,0,0,0,105,77,0,77,0
+Beverages,Diet Mountain Dew®,20 oz,item,,0,0,0,0,0,0,55,0,0,0,0
+Beverages,Tropicana® Fruit Punch,20 oz,item,,280,0,0,0,0,0,55,75,0,75,0
+Beverages,Tropicana® Lemonade,20 oz,item,,80,0,0,0,0,0,270,21,0,20,0
+Beverages,Tropicana® Pink Lemonade,20 oz,item,,250,0,0,0,0,0,260,67,0,66,0
+Beverages,Tropicana® Light Lemonade,20 oz,item,,10,0,0,0,0,0,230,0,0,0,0
+Beverages,Lipton® Unsweetened Iced Tea,20 oz,item,,0,0,0,0,0,0,0,0,0,0,0
+Beverages,Lipton® Sweetened Iced Tea,20 oz,item,,170,0,0,0,0,0,85,46,0,45,0
+Beverages,Brisk® Raspberry Iced Tea,20 oz,item,,120,0,0,0,0,0,80,30,0,30,0
+Beverages,Brisk® Unsweetened Tea (no lemon),20 oz,item,,0,0,0,0,0,0,85,0,0,0,0
+Beverages,Stubborn Soda Vanilla Agave Cream,20 oz,item,,250,0,0,0,0,0,105,64,0,64,0
+Beverages,Stubborn Soda Root Beer,20 oz,item,,250,0,0,0,0,0,110,65,0,65,0
+Beverages,Bubly™ Sparkling Water Raspberry,20 oz,item,,0,0,0,0,0,0,105,0,0,0,0
+Beverages,Bubly™ Sparkling Water Lime,20 oz,item,,0,0,0,0,0,0,105,0,0,0,0
+Beverages,Manzanita Sol Red Apple,20 oz,item,,260,0,0,0,0,0,55,71,0,71,0
+Beverages,GATORADE® Fruit Punch,20 oz,item,,140,0,0,0,0,0,270,36,0,34,0
+Beverages,GATORADE® Lemon-Lime,20 oz,item,,140,0,0,0,0,0,270,36,0,34,0
+Beverages,GATORADE® Orange,20 oz,item,,80,0,0,0,0,0,170,22,0,21,0
+Beverages,Pure Craft Mango Lemonade,20 oz,item,,230,0,0,0,0,0,50,62,0,58,0
+Beverages,Pure Craft Strawberry Watermelon,20 oz,item,,240,0,0,0,0,0,12,58,0,58,0
+Dressings,Balsamic Vinegar,1 Tbsp,component,salad bar,10,0,0,0,0,0,5,3,0,2,0
+Dressings,Bleu Cheese,2 Tbsp,component,salad bar,160,150,16,3.5,0,15,230,1,0,0,1
+Dressings,Fat Free Italian,2 Tbsp,component,salad bar,10,0,0,0,0,0,490,3,0,2,0
+Dressings,Honey Mustard,2 Tbsp,component,salad bar,130,100,11,1.5,0,15,180,7,0,6,0
+Dressings,Olive Oil,1 Tbsp,component,salad bar,120,120,13,2,0,0,0,0,0,0,0
+Dressings,Parmesan Italian,2 Tbsp,component,salad bar,120,120,13,2,0,0,320,2,0,1,0
+Dressings,Creamy Ranch,2 Tbsp,component,salad bar,115,95,10.5,2,0,5,135,1,0,1,0
+Dressings,Red Wine Vinegar,1 Tbsp,component,salad bar,3,0,0,0,0,0,0,0,0,0,0
+Dressings,Thousand Island,2 Tbsp,component,salad bar,150,130,15,2.5,0,10,210,4,0,3,0
+Additional Items,Potato Salad,1/2 Cup,item,,220,100,12,2,0,10,540,27,3,7,2
+Additional Items,Macaroni Salad,3/4 Cup,item,,310,190,21,3.5,0,15,810,26,2,7,5
+Additional Items,Pineapple,1/4 Cup,item,,30,0,0,0,0,0,0,8,0.5,8,0
+Additional Items,Tropical Fruit Salad,1/2 Cup,item,,120,0,0,0,0,0,0,22,2,20,1
+Additional Items,Peaches,1/2 Cup,item,,50,0,0,0,0,0,10,15,0,13,1
+Additional Items,Chow Mein Noodles,1/2 Cup,item,,65,22.5,2.5,0,0,0,85,10,0.5,0.5,1.5
+Additional Items,Croutons,2 Tbsp,item,,35,15,1.5,0,0,0,65,4,0,0,1
+Additional Items,Raisins,1/4 Cup,item,,110,0,0,0,0,0,5,29,1,21,1
+Additional Items,Sunflower Seeds,2 Tbsp,item,,190,140,15,1.5,0,0,140,6,3,1,7
+Buffet (participating locations),"BBQ Chicken, Original Crust",1 slice,item,,200,70,8,4,0,25,520,21,1,4,10
+Buffet (participating locations),Cheese Pizza,1 slice,item,,170,60,7,4,0,20,370,18,1,1,9
+Buffet (participating locations),Chicken & Garlic Gourmet™,1 slice,item,,170,60,7,3.5,0,20,420,18,1,1,10
+Buffet (participating locations),(Creamy Garlic Sauce),1 slice,item,,150,50,6,3,0,20,480,17,1,1,9
+Buffet (participating locations),(Zesty Red Sauce),1 slice,item,,160,50,6,3,0,20,510,18,1,1,9
+Buffet (participating locations),Pepperoni & Italian Sausage,1 slice,item,,190,80,9,4.5,0,25,470,17,1,1,9
+Buffet (participating locations),Pepperoni & Mushrooms,1 slice,item,,170,70,8,4,0,25,450,18,1,2,8
+Buffet (participating locations),Pepperoni,1 slice,item,,180,70,8,4.5,0.5,25,430,17,1,1,8
+Buffet (participating locations),Gourmet Veggie™,1 slice,item,,170,60,7,3.5,0,20,380,18,1,1,8
+Buffet (participating locations),Guinevere’s Garden Delight®,1 slice,item,,160,50,6,3.5,0,15,370,19,2,2,8
+Buffet (participating locations),Hawaiian,1 slice,item,,160,50,6,3.5,0,20,440,19,1,3,8
+Buffet (participating locations),Italian Garlic Supreme™,1 slice,item,,200,90,10,4.5,0.5,25,470,17,1,1,9
+Buffet (participating locations),Italian Sausage & Olives,1 slice,item,,170,70,8,3.5,0,20,430,18,1,1,8
+Buffet (participating locations),King Arthur’s Supreme®,1 slice,item,,190,80,9,4.5,0,25,500,19,1,2,10
+Buffet (participating locations),Maui Zaui™,1 slice,item,,190,70,8,3.5,0,20,510,20,1,4,9
+Buffet (participating locations),Maui Zaui™ (Zesty Red Sauce),1 slice,item,,180,70,8,3.5,0,20,480,19,<1,3,9
+Buffet (participating locations),Maui Zaui™ with Pepperoni,1 slice,item,,200,80,9,4.5,0,25,530,20,<1,4,9
+Buffet (participating locations),(Zesty Red Sauce),1 slice,item,,190,80,9,4.5,0,25,500,19,<1,3,9
+Buffet (participating locations),Montague’s All Meat Marvel®,1 slice,item,,210,100,11,5,0.5,30,580,18,1,2,11
+Buffet (participating locations),Mushrooms & Olives,1 slice,item,,150,60,6,3,0,15,410,18,1,2,7
+Buffet (participating locations),"Gourmet Veggie™, Cauliflower Crust",1 slice,item,,190,90,10,5,0,30,380,17,1,2,8
+Buffet (participating locations),Garlic Parmesan Twists™,1/2 twist,item,,80,25,2.5,1,0,5,230,12,0,1,3
+Buffet (participating locations),Churro Twists,1/2 twist,item,,90,15,1.5,0,0,0,150,17,0,5,2
+Dr Pepper BBQ Pizza,"Dr Pepper BBQ Pizza, Original Crust",1 slice (Personal),item,,240,110,12,5,0,30,600,23,1,4,10
+Dr Pepper BBQ Pizza,"Dr Pepper BBQ Pizza, Original Crust",1 slice (Small),item,,270,120,14,6,0,35,690,25,1,5,12
+Dr Pepper BBQ Pizza,"Dr Pepper BBQ Pizza, Original Crust",1 slice (Medium),item,,320,150,17,7,0,40,820,29,1,5,14
+Dr Pepper BBQ Pizza,"Dr Pepper BBQ Pizza, Original Crust",1 slice (Medium buffet cut),item,,210,100,11,5,0,30,550,19,1,3,9
+Dr Pepper BBQ Pizza,"Dr Pepper BBQ Pizza, Original Crust",1 slice (Large),item,,280,130,14,7,0,35,730,26,1,5,13
+Dr Pepper BBQ Pizza,"Dr Pepper BBQ Pizza, Original Crust",1 slice (X-Large),item,,280,130,14,6,0,35,710,25,1,4,14
+Dr Pepper BBQ Pizza,"Dr Pepper BBQ Pizza, Pan Crust",1 slice (Large),item,,340,130,15,7,0,35,860,37,2,5,14
+Dr Pepper BBQ Pizza,"Dr Pepper BBQ Pizza, Cauliflower Crust GF",1 slice (Cauliflower GF),item,,260,140,15,7,0,45,610,19,1,5,11
+Margherita Pizza,"Margherita Pizza, Original Crust",1 slice (Personal),item,,200,80,8,4.5,0,25,430,21,1,2,10
+Margherita Pizza,"Margherita Pizza, Original Crust",1 slice (Small),item,,200,70,8,4.5,0,25,440,21,1,2,10
+Margherita Pizza,"Margherita Pizza, Original Crust",1 slice (Medium),item,,240,90,10,6,0,30,530,26,1,2,12
+Margherita Pizza,"Margherita Pizza, Original Crust",1 slice (Medium buffet cut),item,,160,60,7,4,0,20,360,17,1,1,8
+Margherita Pizza,"Margherita Pizza, Original Crust",1 slice (Large),item,,220,80,9,6,0,25,480,23,1,2,11
+Margherita Pizza,"Margherita Pizza, Original Crust",1 slice (X-Large),item,,210,80,9,5,0,25,470,23,1,2,11
+Margherita Pizza,"Margherita Pizza, Pan Crust",1 slice (Large),item,,270,90,10,5,0,25,610,34,1,2,13
+Margherita Pizza,"Margherita Pizza, Cauliflower Crust GF",1 slice (Cauliflower GF),item,,200,90,10,6,0,30,380,17,1,2,10
+Dr Pepper BBQ Limited Items,"Dr Pepper BBQ Wings, Classic, Oven-Roasted",1 wing,item,,110,50,6,2,0,50,350,4,0,4,9
+Dr Pepper BBQ Limited Items,"Dr Pepper BBQ Wings, Classic, Fried",1 wing,item,,130,80,9,2.5,0,50,320,4,0,4,8
+Dr Pepper BBQ Limited Items,"Dr Pepper BBQ Wings, Boneless, Oven-Roasted",1 wing,item,,100,25,2.5,0.5,0,15,340,12,0,4,7
+Dr Pepper BBQ Limited Items,"Dr Pepper BBQ Wings, Boneless, Fried",1 wing,item,,150,90,10,1.5,0,15,300,9,0,4,6
+Dr Pepper BBQ Limited Items,Bacon & Cheese Tots,1 piece,item,,45,30,3,0.5,0,5,100,4,0,0,1
+Dr Pepper BBQ Limited Items,Dr Pepper BBQ Dipping Sauce,2 oz.,item,,100,0,0,0,0,0,310,26,0,24,0
+Shareables,Mozzarella Sticks,6,item,,560,230,26,12,0,55,1370,51,1,6,31
+Shareables,Jalapeño Poppers,6,item,,560,300,33,15,0,65,1670,59,2,6,12

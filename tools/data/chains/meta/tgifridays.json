@@ -1,0 +1,25 @@
+{
+ "chain": "TGI Fridays",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://tgifridays.com/wp-content/uploads/2026/12/TGI_Fridays_SYSTEM_ANI_Document_Fall_2026_Rollout_Sent_07_27_2026.pdf",
+   "what": "TGI Fridays' Nutrition and Allergen Information, 'as of 07.26.2026v1' (Fall 2026 rollout, 7 pages), linked as 'Nutrition & Allergen Information' from tgifridays.com/nutritional-information. Calories, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein; no calories-from-fat column.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF's text layer and checksummed. Wing sauces are printed once per wing count (combo, 8, 12 and 16 pieces) and each is kept with its count as the serving. The 3 for All page repeats rows printed elsewhere; only its new rows are kept. '--' (not available) is left blank. Steak Frites (3 for All) prints 277 g fiber, which looks like a misprint; it is kept as printed.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sauces_and_sides",
+  "component_sections": [
+   "wing sauces by wing count, wing dressings (1.25 and 2.5 fl oz) and celery",
+   "burger sides, bun and patty swaps, cheese, bacon and avocado",
+   "protein add-ons, salad dressings (1.25 fl oz)",
+   "Fridays Feast picks (listed without sides)"
+  ],
+  "note": "Wings are listed without sauce or dressing; add the sauce row for the same wing count. Burgers are listed without a side unless the name says so."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

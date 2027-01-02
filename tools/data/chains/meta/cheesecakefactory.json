@@ -1,0 +1,26 @@
+{
+ "chain": "The Cheesecake Factory",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.thecheesecakefactory.com/nutrition",
+   "what": "The Cheesecake Factory Nutritional Guide, Summer 2026 (10-page PDF served at thecheesecakefactory.com/nutrition, file media/631/download, '(c)2026 TCF Co. LLC'). Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein, plus calories per serving for shareable plates.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF's text layer and checksummed. Ten rows came out with the name and its first numbers interleaved and were rebuilt by hand from the same characters, in order (listed in tools/cheesecakefactory.py as FIX). Lunch rows identical to the dinner row are dropped; the rest carry '(lunch)'. Gluten-free rows identical to the regular row are dropped and the regular row notes 'also on the gluten-free menu'; the rest carry '(gluten-free)'. Shareable plates ('Serves 2-4') are the whole plate, with the printed calories per serving in the note. Region codes in names (HI, PR, UT, NC, ABQ, TX & OK, Queens/Philly, SUB, MDR) are kept as printed. Kept as printed and noted: sugars above carbohydrates on a few drinks, and Lava Flow Punch printing the same values as The Well-Mannered Dirty Martini. Lunch Miso Salmon prints calories from fat as '4310', which is left blank.",
+ "ordering_model": {
+  "type": "fixed_menu_with_add_ons",
+  "component_sections": [
+   "Glamburger sides (fries, sweet potato fries, green salad)",
+   "salad additions (avocado, chicken, shrimp, salmon, steak) and dressings per tablespoon",
+   "Create an Omelette add-ins (add to Plain Omelette)",
+   "Renee's Special and lunch combo parts (half sandwiches, small salads)",
+   "cheesecake toppings (a la mode, hot fudge), well drink mixers"
+  ],
+  "note": "Glamburgers are listed without their side; add the side row. Salads list their own dressing; extra dressing is per tablespoon."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

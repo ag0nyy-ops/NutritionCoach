@@ -1,0 +1,1598 @@
+{
+ "chain": "Teriyaki Madness",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://teriyakimadness.com/wp-content/uploads/2025/07/Teriyaki-Madness-Nutritional-Summaries-2025-05-20.pdf",
+   "what": "'Teriyaki Madness Nutritional Information' (4 pages, file dated 2025-05-20), linked as 'Download Nutritional PDF' from https://teriyakimadness.com/nutritionals/.",
+   "used_for": "proteins, bases, appetizers, sauces"
+  },
+  {
+   "url": "https://teriyakimadness.com/wp-content/uploads/2026/10/ChiliCrispMisoInfo.pdf",
+   "what": "'Nutrition & Allergen Info: Chili Crisp Miso Chicken Yakisoba' (1 page, uploaded October 2026), linked from https://teriyakimadness.com/nutritionals/ ('Click here to download its nutrition and allergen information').",
+   "used_for": "Limited Time section"
+  }
+ ],
+ "extraction_note": "Rows were read from the PDFs' text layers. Item names wrapped over several lines and were joined; the parenthesised bowl size and portion (e.g. 'Reg Bowl - 6oz Chicken & 1oz Thick Sauce') is kept as the serving. The 'Bases' heading ran into the last salmon row's name and was split off. 'NEW' tags became a note. The limited-time PDF prints thousands with commas (2,218), which were dropped. The guide has a calories-from-fat column, kept as printed. Salmon Jr and Reg bowls are printed with the same values and both kept.",
+ "ordering_model": {
+  "type": "build_your_own_bowl",
+  "component_sections": [
+   "Proteins",
+   "Bases",
+   "Sauces"
+  ],
+  "note": "A bowl is one Proteins row (sauce already included) plus one Bases row of the same bowl size (Jr, Reg, Large/Two Protein); 'added on top of base' veggie rows are optional add-ons. Sauces rows are only for sauce served on the side. Appetizers and the limited-time Chili Crisp Miso Yakisoba bowl are whole items."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "component",
+ "rows": [
+  {
+   "section": "Proteins",
+   "name": "Chicken Teriyaki",
+   "kind": "component",
+   "serving": "Jr Bowl or Extra Serving of Chicken - 3oz Chicken & .75oz Thick Sauce",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 53,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 83,
+    "sodium_mg": 682,
+    "carb_g": 16,
+    "fiber_g": 2,
+    "sugar_g": 14,
+    "protein_g": 22
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Teriyaki",
+   "kind": "component",
+   "serving": "Reg Bowl - 6oz Chicken & 1oz Thick Sauce",
+   "nutrients": {
+    "cal": 361,
+    "cal_from_fat": 104,
+    "fat_g": 12,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 1040,
+    "carb_g": 22,
+    "fiber_g": 4,
+    "sugar_g": 20,
+    "protein_g": 43
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Teriyaki",
+   "kind": "component",
+   "serving": "Large Bowl or Side - 8oz Chicken & 1.5oz Thick Sauce",
+   "nutrients": {
+    "cal": 495,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 1494,
+    "carb_g": 32,
+    "fiber_g": 5,
+    "sugar_g": 29,
+    "protein_g": 57
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Teriyaki",
+   "kind": "component",
+   "serving": "Two Protein Plate - 4oz Chicken & .75oz Thick Sauce",
+   "nutrients": {
+    "cal": 247,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 747,
+    "carb_g": 16,
+    "fiber_g": 2,
+    "sugar_g": 15,
+    "protein_g": 28
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Breast Teriyaki",
+   "kind": "component",
+   "serving": "Jr Bowl or Extra Serving of Chicken - 3oz Chicken & .75oz Thick Sauce",
+   "nutrients": {
+    "cal": 188,
+    "cal_from_fat": 26,
+    "fat_g": 3,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 88,
+    "sodium_mg": 529,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 27
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Breast Teriyaki",
+   "kind": "component",
+   "serving": "Reg Bowl - 6oz Chicken & 1oz Thick Sauce",
+   "nutrients": {
+    "cal": 336,
+    "cal_from_fat": 51,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 177,
+    "sodium_mg": 735,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 53
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Breast Teriyaki",
+   "kind": "component",
+   "serving": "Large Bowl or Side - 8oz Chicken & 1.5oz Thick Sauce",
+   "nutrients": {
+    "cal": 461,
+    "cal_from_fat": 69,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 236,
+    "sodium_mg": 1088,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 71
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Breast Teriyaki",
+   "kind": "component",
+   "serving": "Two Protein Plate - 4oz Chicken & .75oz Thick Sauce",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 35,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 118,
+    "sodium_mg": 544,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 35
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Chicken",
+   "kind": "component",
+   "serving": "Jr Bowl or Extra Serving of Chicken - 3oz Chicken tossed in 1oz Spicy Sauce",
+   "nutrients": {
+    "cal": 188,
+    "cal_from_fat": 51,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 83,
+    "sodium_mg": 744,
+    "carb_g": 13,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 21
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Chicken",
+   "kind": "component",
+   "serving": "Reg Bowl - 6oz Chicken tossed in 2oz Spicy Sauce",
+   "nutrients": {
+    "cal": 375,
+    "cal_from_fat": 102,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 1488,
+    "carb_g": 26,
+    "fiber_g": 5,
+    "sugar_g": 21,
+    "protein_g": 43
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Chicken",
+   "kind": "component",
+   "serving": "Large Bowl or Side - 8oz Chicken tossed in 3oz Spicy Sauce",
+   "nutrients": {
+    "cal": 516,
+    "cal_from_fat": 135,
+    "fat_g": 15,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 2167,
+    "carb_g": 38,
+    "fiber_g": 6,
+    "sugar_g": 32,
+    "protein_g": 57
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Chicken",
+   "kind": "component",
+   "serving": "Two Protein Plate - 4oz Chicken tossed in 1.5oz Spicy Sauce",
+   "nutrients": {
+    "cal": 258,
+    "cal_from_fat": 68,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1084,
+    "carb_g": 19,
+    "fiber_g": 3,
+    "sugar_g": 16,
+    "protein_g": 28
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Katsu",
+   "kind": "component",
+   "serving": "Jr Bowl or Extra Serving of Chicken - 3oz Chicken served with 2oz Katsu Sauce",
+   "nutrients": {
+    "cal": 341,
+    "cal_from_fat": 124,
+    "fat_g": 14,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 48,
+    "sodium_mg": 691,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 18,
+    "protein_g": 16
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Katsu",
+   "kind": "component",
+   "serving": "Reg Bowl - 6oz Chicken served with 2oz Katsu Sauce",
+   "nutrients": {
+    "cal": 592,
+    "cal_from_fat": 247,
+    "fat_g": 27,
+    "sat_fat_g": 5,
+    "trans_fat_g": 1,
+    "chol_mg": 95,
+    "sodium_mg": 759,
+    "carb_g": 54,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 33
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Katsu",
+   "kind": "component",
+   "serving": "Large Bowl or Side - 8oz Chicken served with 2oz Katsu Sauce",
+   "nutrients": {
+    "cal": 759,
+    "cal_from_fat": 329,
+    "fat_g": 37,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 127,
+    "sodium_mg": 805,
+    "carb_g": 64,
+    "fiber_g": 2,
+    "sugar_g": 19,
+    "protein_g": 43
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Chicken Katsu",
+   "kind": "component",
+   "serving": "Two Protein Bowl - 4oz Chicken served with 2oz Katsu Sauce",
+   "nutrients": {
+    "cal": 424,
+    "cal_from_fat": 165,
+    "fat_g": 18,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 64,
+    "sodium_mg": 713,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 19,
+    "protein_g": 22
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Orange Chicken",
+   "kind": "component",
+   "serving": "Jr Bowl or Extra Serving of Chicken - 3oz Chicken in 1oz orange sauce",
+   "nutrients": {
+    "cal": 214,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 62,
+    "sodium_mg": 340,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 11
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Orange Chicken",
+   "kind": "component",
+   "serving": "Reg Bowl - 6oz chicken in 2oz orange sauce",
+   "nutrients": {
+    "cal": 429,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 124,
+    "sodium_mg": 680,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": 16,
+    "protein_g": 23
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Orange Chicken",
+   "kind": "component",
+   "serving": "Large Bowl or Side - 8oz chicken in 3oz orange sauce",
+   "nutrients": {
+    "cal": 572,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 166,
+    "sodium_mg": 907,
+    "carb_g": 53,
+    "fiber_g": 5,
+    "sugar_g": 21,
+    "protein_g": 30
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Orange Chicken",
+   "kind": "component",
+   "serving": "Two Protein Bowl - 4oz Chicken in 1oz orange sauce",
+   "nutrients": {
+    "cal": 286,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 83,
+    "sodium_mg": 454,
+    "carb_g": 26,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 15
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Steak Teriyaki",
+   "kind": "component",
+   "serving": "Jr Bowl or Extra Serving of Beef - 3oz marinated, grilled Steak",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 73,
+    "fat_g": 8,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 88,
+    "sodium_mg": 659,
+    "carb_g": 17,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 17
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row",
+   "note": "new"
+  },
+  {
+   "section": "Proteins",
+   "name": "Steak Teriyaki",
+   "kind": "component",
+   "serving": "Reg Bowl - 6oz marinated, grilled Steak",
+   "nutrients": {
+    "cal": 419,
+    "cal_from_fat": 146,
+    "fat_g": 16,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 175,
+    "sodium_mg": 1317,
+    "carb_g": 34,
+    "fiber_g": 4,
+    "sugar_g": 22,
+    "protein_g": 34
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row",
+   "note": "new"
+  },
+  {
+   "section": "Proteins",
+   "name": "Steak Teriyaki",
+   "kind": "component",
+   "serving": "Large Bowl or Side - 8oz marinated, grilled Steak",
+   "nutrients": {
+    "cal": 572,
+    "cal_from_fat": 195,
+    "fat_g": 22,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 234,
+    "sodium_mg": 1864,
+    "carb_g": 49,
+    "fiber_g": 5,
+    "sugar_g": 32,
+    "protein_g": 46
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row",
+   "note": "new"
+  },
+  {
+   "section": "Proteins",
+   "name": "Steak Teriyaki",
+   "kind": "component",
+   "serving": "Two Protein Bowl - 4oz marinated, grilled Steak",
+   "nutrients": {
+    "cal": 266,
+    "cal_from_fat": 97,
+    "fat_g": 11,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 117,
+    "sodium_mg": 770,
+    "carb_g": 20,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "protein_g": 23
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row",
+   "note": "new"
+  },
+  {
+   "section": "Proteins",
+   "name": "Tofu Teriyaki",
+   "kind": "component",
+   "serving": "Jr Bowl or Extra Serving of Tofu - 7 pieces fried tofu tossed in .75oz stir-fry sauce",
+   "nutrients": {
+    "cal": 144,
+    "cal_from_fat": 23,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 1,
+    "sodium_mg": 799,
+    "carb_g": 18,
+    "fiber_g": 8,
+    "sugar_g": 8,
+    "protein_g": 12
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Tofu Teriyaki",
+   "kind": "component",
+   "serving": "Reg Bowl - 14 pieces fried tofu tossed in 1oz stir-fry sauce",
+   "nutrients": {
+    "cal": 263,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 2,
+    "sodium_mg": 1071,
+    "carb_g": 30,
+    "fiber_g": 16,
+    "sugar_g": 10,
+    "protein_g": 24
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Tofu Teriyaki",
+   "kind": "component",
+   "serving": "Large Bowl or Side - 24 pieces fried tofu tossed in 2oz stir-fry sauce",
+   "nutrients": {
+    "cal": 465,
+    "cal_from_fat": 77,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 3,
+    "sodium_mg": 2137,
+    "carb_g": 55,
+    "fiber_g": 27,
+    "sugar_g": 21,
+    "protein_g": 42
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Tofu Teriyaki",
+   "kind": "component",
+   "serving": "Two Protein Bowl - 10 pieces fried tofu tossed in 1oz stir-fry sauce",
+   "nutrients": {
+    "cal": 202,
+    "cal_from_fat": 32,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 1,
+    "sodium_mg": 1066,
+    "carb_g": 25,
+    "fiber_g": 11,
+    "sugar_g": 10,
+    "protein_g": 18
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Tofu Teriyaki",
+   "kind": "component",
+   "serving": "Jr Bowl or Extra Serving of Tofu - 7 pieces fried tofu tossed in .75oz stir-fry sauce & .5oz spicy",
+   "nutrients": {
+    "cal": 167,
+    "cal_from_fat": 23,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 1,
+    "sodium_mg": 1073,
+    "carb_g": 24,
+    "fiber_g": 8,
+    "sugar_g": 12,
+    "protein_g": 13
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Tofu Teriyaki",
+   "kind": "component",
+   "serving": "Reg Bowl - 14 pieces fried tofu tossed in 1oz stir-fry sauce & 1oz spicy",
+   "nutrients": {
+    "cal": 309,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 2,
+    "sodium_mg": 1619,
+    "carb_g": 41,
+    "fiber_g": 16,
+    "sugar_g": 19,
+    "protein_g": 25
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Tofu Teriyaki",
+   "kind": "component",
+   "serving": "Large Bowl or Side - 24 pieces fried tofu tossed in 2oz stir-fry sauce & 1.5oz spicy",
+   "nutrients": {
+    "cal": 534,
+    "cal_from_fat": 77,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 3,
+    "sodium_mg": 2959,
+    "carb_g": 72,
+    "fiber_g": 28,
+    "sugar_g": 34,
+    "protein_g": 43
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Spicy Tofu Teriyaki",
+   "kind": "component",
+   "serving": "Two Protein Bowl - 10 pieces fried tofu tossed in 1oz stir-fry sauce & 1oz spicy",
+   "nutrients": {
+    "cal": 249,
+    "cal_from_fat": 32,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 1,
+    "sodium_mg": 1614,
+    "carb_g": 36,
+    "fiber_g": 12,
+    "sugar_g": 19,
+    "protein_g": 18
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Salmon Teriyaki",
+   "kind": "component",
+   "serving": "Jr Bowl - 4oz grilled salmon with 1/2oz Thick Sauce",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 38,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 544,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 22
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Salmon Teriyaki",
+   "kind": "component",
+   "serving": "Reg Bowl - 4oz grilled salmon with 1/2oz Thick Sauce",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 38,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 544,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 22
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Proteins",
+   "name": "Salmon Teriyaki",
+   "kind": "component",
+   "serving": "Large Bowl - 8oz grilled salmon with .75oz Thick Sauce",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 74,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 927,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 43
+   },
+   "used_in": "bowl or plate protein (sauce included); pair with a Bases row"
+  },
+  {
+   "section": "Bases",
+   "name": "White Rice",
+   "kind": "component",
+   "serving": "Jr Bowl - 6oz",
+   "nutrients": {
+    "cal": 221,
+    "cal_from_fat": 3,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "White Rice",
+   "kind": "component",
+   "serving": "Reg Bowl or Side- 8oz",
+   "nutrients": {
+    "cal": 295,
+    "cal_from_fat": 4,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 65,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 5
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "White Rice",
+   "kind": "component",
+   "serving": "Large Bowl or Two Protein Bowl - 10oz",
+   "nutrients": {
+    "cal": 369,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 81,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 7
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Brown Rice",
+   "kind": "component",
+   "serving": "Jr Bowl - 6oz",
+   "nutrients": {
+    "cal": 191,
+    "cal_from_fat": 13,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Brown Rice",
+   "kind": "component",
+   "serving": "Reg Bowl or Side - 8oz",
+   "nutrients": {
+    "cal": 254,
+    "cal_from_fat": 17,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2,
+    "carb_g": 53,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 5
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Brown Rice",
+   "kind": "component",
+   "serving": "Large Bowl or Two Protein Bowl - 10oz",
+   "nutrients": {
+    "cal": 318,
+    "cal_from_fat": 21,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3,
+    "carb_g": 67,
+    "fiber_g": 5,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Fried Rice",
+   "kind": "component",
+   "serving": "Jr Bowl - 6oz",
+   "nutrients": {
+    "cal": 514,
+    "cal_from_fat": 226,
+    "fat_g": 25,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 127,
+    "sodium_mg": 874,
+    "carb_g": 60,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 10
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Fried Rice",
+   "kind": "component",
+   "serving": "Reg Bowl or Side - 8oz",
+   "nutrients": {
+    "cal": 686,
+    "cal_from_fat": 301,
+    "fat_g": 34,
+    "sat_fat_g": 6,
+    "trans_fat_g": 1,
+    "chol_mg": 169,
+    "sodium_mg": 1166,
+    "carb_g": 81,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "protein_g": 14
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Fried Rice",
+   "kind": "component",
+   "serving": "Large Bowl or Two Protein Bowl - 10oz",
+   "nutrients": {
+    "cal": 857,
+    "cal_from_fat": 376,
+    "fat_g": 42,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 211,
+    "sodium_mg": 1457,
+    "carb_g": 101,
+    "fiber_g": 2,
+    "sugar_g": 15,
+    "protein_g": 17
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Noodles",
+   "kind": "component",
+   "serving": "Jr Bowl - 4oz",
+   "nutrients": {
+    "cal": 315,
+    "cal_from_fat": 81,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 587,
+    "carb_g": 50,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 7
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Noodles",
+   "kind": "component",
+   "serving": "Reg Bowl or Side - 8oz",
+   "nutrients": {
+    "cal": 630,
+    "cal_from_fat": 163,
+    "fat_g": 18,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1175,
+    "carb_g": 100,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 13
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Noodles",
+   "kind": "component",
+   "serving": "Large Bowl, Two Protein Bowl - 10oz",
+   "nutrients": {
+    "cal": 788,
+    "cal_from_fat": 203,
+    "fat_g": 23,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1469,
+    "carb_g": 125,
+    "fiber_g": 5,
+    "sugar_g": 16,
+    "protein_g": 17
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Steamed Veggies (as base in place of rice or noodles)",
+   "kind": "component",
+   "serving": "Jr Bowl - 6oz",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 3,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 39,
+    "carb_g": 10,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 3
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Steamed Veggies (as base in place of rice or noodles)",
+   "kind": "component",
+   "serving": "Reg Bowl - 12oz",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 7,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 103,
+    "carb_g": 26,
+    "fiber_g": 10,
+    "sugar_g": 11,
+    "protein_g": 8
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Steamed Veggies (as base in place of rice or noodles)",
+   "kind": "component",
+   "serving": "Large or Two Protein Bowl - 18oz",
+   "nutrients": {
+    "cal": 135,
+    "cal_from_fat": 8,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 116,
+    "carb_g": 30,
+    "fiber_g": 12,
+    "sugar_g": 12,
+    "protein_g": 9
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Steamed Veggies (added on top of base)",
+   "kind": "component",
+   "serving": "Jr Bowl - 3oz",
+   "nutrients": {
+    "cal": 23,
+    "cal_from_fat": 1,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 19,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "veggie add-on on top of a bowl base"
+  },
+  {
+   "section": "Bases",
+   "name": "Steamed Veggies (added on top of base)",
+   "kind": "component",
+   "serving": "Reg Bowl - 6oz",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 3,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 39,
+    "carb_g": 10,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 3
+   },
+   "used_in": "veggie add-on on top of a bowl base"
+  },
+  {
+   "section": "Bases",
+   "name": "Steamed Veggies (added on top of base)",
+   "kind": "component",
+   "serving": "Lg Bowl - 9oz",
+   "nutrients": {
+    "cal": 68,
+    "cal_from_fat": 4,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 58,
+    "carb_g": 15,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 4
+   },
+   "used_in": "veggie add-on on top of a bowl base"
+  },
+  {
+   "section": "Bases",
+   "name": "Stir-Fried Veggies (as base in place of rice or noodles)",
+   "kind": "component",
+   "serving": "Jr Bowl - 6oz",
+   "nutrients": {
+    "cal": 109,
+    "cal_from_fat": 48,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 444,
+    "carb_g": 14,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 3
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Stir-Fried Veggies (as base in place of rice or noodles)",
+   "kind": "component",
+   "serving": "Reg Bowl - 12oz",
+   "nutrients": {
+    "cal": 218,
+    "cal_from_fat": 96,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 889,
+    "carb_g": 28,
+    "fiber_g": 8,
+    "sugar_g": 16,
+    "protein_g": 6
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Stir-Fried Veggies (as base in place of rice or noodles)",
+   "kind": "component",
+   "serving": "Large or Two Protein Bowl - 18oz",
+   "nutrients": {
+    "cal": 327,
+    "cal_from_fat": 143,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1333,
+    "carb_g": 42,
+    "fiber_g": 11,
+    "sugar_g": 24,
+    "protein_g": 10
+   },
+   "used_in": "bowl or plate base"
+  },
+  {
+   "section": "Bases",
+   "name": "Stir-Fried Veggies (added on top of base)",
+   "kind": "component",
+   "serving": "Jr Bowl - 3oz",
+   "nutrients": {
+    "cal": 55,
+    "cal_from_fat": 24,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 222,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 2
+   },
+   "used_in": "veggie add-on on top of a bowl base"
+  },
+  {
+   "section": "Bases",
+   "name": "Stir-Fried Veggies (added on top of base)",
+   "kind": "component",
+   "serving": "Reg Bowl - 6oz",
+   "nutrients": {
+    "cal": 109,
+    "cal_from_fat": 48,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 444,
+    "carb_g": 14,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 3
+   },
+   "used_in": "veggie add-on on top of a bowl base"
+  },
+  {
+   "section": "Bases",
+   "name": "Stir-Fried Veggies (added on top of base)",
+   "kind": "component",
+   "serving": "Lg Bowl - 9oz",
+   "nutrients": {
+    "cal": 164,
+    "cal_from_fat": 72,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 667,
+    "carb_g": 21,
+    "fiber_g": 6,
+    "sugar_g": 12,
+    "protein_g": 5
+   },
+   "used_in": "veggie add-on on top of a bowl base"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Eggroll",
+   "kind": "item",
+   "serving": "1 with 1oz Gyoza Sauce",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 44,
+    "fat_g": 5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 6,
+    "sodium_mg": 394,
+    "carb_g": 23,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Potstickers",
+   "kind": "item",
+   "serving": "6 with 1oz Gyoza Sauce",
+   "nutrients": {
+    "cal": 318,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 19,
+    "sodium_mg": 772,
+    "carb_g": 47,
+    "fiber_g": 4,
+    "sugar_g": 16,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Potstickers",
+   "kind": "item",
+   "serving": "8 with 1oz Gyoza Sauce",
+   "nutrients": {
+    "cal": 408,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 26,
+    "sodium_mg": 986,
+    "carb_g": 58,
+    "fiber_g": 5,
+    "sugar_g": 17,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Crab Rangoons",
+   "kind": "item",
+   "serving": "4 with 1oz Sweet & Sour Sauce",
+   "nutrients": {
+    "cal": 409,
+    "cal_from_fat": 202,
+    "fat_g": 22,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 37,
+    "sodium_mg": 588,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 14,
+    "protein_g": 8
+   },
+   "note": "new"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Crab Rangoons",
+   "kind": "item",
+   "serving": "6 with 1oz Sweet & Sour Sauce",
+   "nutrients": {
+    "cal": 589,
+    "cal_from_fat": 302,
+    "fat_g": 34,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 56,
+    "sodium_mg": 840,
+    "carb_g": 60,
+    "fiber_g": 3,
+    "sugar_g": 15,
+    "protein_g": 11
+   },
+   "note": "new"
+  },
+  {
+   "section": "Appetizers",
+   "name": "Edamame",
+   "kind": "item",
+   "serving": "5oz",
+   "nutrients": {
+    "cal": 191,
+    "cal_from_fat": 78,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 337,
+    "carb_g": 15,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Shrimp Tempura",
+   "kind": "item",
+   "serving": "4 shrimps with 1oz Gyoza",
+   "nutrients": {
+    "cal": 319,
+    "cal_from_fat": 159,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 48,
+    "sodium_mg": 531,
+    "carb_g": 33,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Sauces",
+   "name": "Spicy Sauce",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 46,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 548,
+    "carb_g": 11,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 1
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)"
+  },
+  {
+   "section": "Sauces",
+   "name": "Mad Spicy Sauce",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 42,
+    "cal_from_fat": 2,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 581,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)"
+  },
+  {
+   "section": "Sauces",
+   "name": "Teriyaki Thin Sauce",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 92,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 880,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 1
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)"
+  },
+  {
+   "section": "Sauces",
+   "name": "Teriyaki Thick Sauce",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 79,
+    "cal_from_fat": 3,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 647,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 1
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)"
+  },
+  {
+   "section": "Sauces",
+   "name": "Gyoza Sauce",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 49,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)"
+  },
+  {
+   "section": "Sauces",
+   "name": "Sweet & Sour",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 48,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)"
+  },
+  {
+   "section": "Sauces",
+   "name": "Stir-Fry Sauce",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 51,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1054,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 1
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)"
+  },
+  {
+   "section": "Sauces",
+   "name": "Katsu Sauce",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 1,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 311,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)"
+  },
+  {
+   "section": "Limited Time",
+   "name": "Chili Crisp Miso Chicken Yakisoba Bowl",
+   "kind": "item",
+   "serving": "junior",
+   "nutrients": {
+    "cal": 819,
+    "cal_from_fat": 312,
+    "fat_g": 35,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 83,
+    "sodium_mg": 2218,
+    "carb_g": 93,
+    "fiber_g": 7,
+    "sugar_g": 30,
+    "protein_g": 35
+   },
+   "note": "limited time"
+  },
+  {
+   "section": "Limited Time",
+   "name": "Chili Crisp Miso Chicken Yakisoba Bowl",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 1392,
+    "cal_from_fat": 517,
+    "fat_g": 57,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 165,
+    "sodium_mg": 4131,
+    "carb_g": 157,
+    "fiber_g": 12,
+    "sugar_g": 55,
+    "protein_g": 64
+   },
+   "note": "limited time"
+  },
+  {
+   "section": "Limited Time",
+   "name": "Chili Crisp Miso Chicken Yakisoba Bowl",
+   "kind": "item",
+   "serving": "large",
+   "nutrients": {
+    "cal": 1800,
+    "cal_from_fat": 671,
+    "fat_g": 75,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 5463,
+    "carb_g": 201,
+    "fiber_g": 16,
+    "sugar_g": 73,
+    "protein_g": 85
+   },
+   "note": "limited time"
+  },
+  {
+   "section": "Limited Time",
+   "name": "Miso Chili-Crisp Sauce",
+   "kind": "component",
+   "serving": "1 fl oz",
+   "nutrients": {
+    "cal": 84,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 739,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 1
+   },
+   "used_in": "sauce served separately (already included in protein, appetizer and bowl rows)",
+   "note": "limited time"
+  }
+ ],
+ "counts": {
+  "items": 10,
+  "components": 68
+ }
+}

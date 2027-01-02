@@ -1,0 +1,1176 @@
+{
+ "chain": "Pei Wei",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.peiwei.com/nutritional-information/",
+   "what": "Pei Wei Asian Kitchen 'Nutritional Information' page (HTML tables, undated), linked as 'Nutritional Info' in the site menu and 'Nutritional Information' in the footer of https://www.peiwei.com/.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows were copied cell by cell from the page's HTML tables and checksummed. Values are per serving: entrées, bowls, the chopped salad, rice and noodles list 2 servings per portion, so those rows are a half portion (a full portion is double). The Gluten-Free and Tofu Entrées tables repeat rows from other tables; repeats were dropped and the kept rows carry a 'gluten-free menu' note. Fixes: two dumpling calorie cells read '60 (1 pc)' and '70 (1pc)' (1-piece servings), one sodium cell read '300mg', and 'Mixes Salad Greens' was corrected to Mixed. Fountain Drink is printed as ranges; the highest value is shown and the ranges are in its note. Wagyu Spring Rolls has a blank calories-from-fat cell. Dan Dan Chicken Noodles' calories from fat (12) and Thai Coconut Curry Chicken's (310, equal to calories) are kept as printed. Values are as printed ('<1', '<5').",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": [
+   "Grains",
+   "Greens",
+   "Noodles"
+  ],
+  "note": "Entrées are listed without their base: add a rice, noodle or greens row (each also per serving, half a regular portion). Double half-portion rows for a full portion."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Entrées",
+   "name": "Orange Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 770,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 24
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Firecracker Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1160,
+    "carb_g": 54,
+    "fiber_g": 1,
+    "sugar_g": 17,
+    "protein_g": 25
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Honey-Seared Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 630,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 24
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Mongolian Steak",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 180,
+    "fat_g": 34,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1340,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 20
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Spicy General Tso's Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1330,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 21,
+    "protein_g": 27
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Kung Pao Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 160,
+    "fat_g": 22,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1440,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 17,
+    "protein_g": 21
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Sesame Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 850,
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 25,
+    "protein_g": 27
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Spicy Korean BBQ Steak",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 160,
+    "fat_g": 36,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1180,
+    "carb_g": 17,
+    "fiber_g": 1,
+    "sugar_g": 10,
+    "protein_g": 20
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Thai Coconut Curry Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 310,
+    "fat_g": 21,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 900,
+    "carb_g": 24,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 10
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Beef & Broccoli",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 180,
+    "fat_g": 35,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1360,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 14,
+    "protein_g": 21
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Firecracker Shrimp",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 80,
+    "fat_g": 14,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 52.5,
+    "sodium_mg": 1250,
+    "carb_g": 45,
+    "fiber_g": 1.5,
+    "sugar_g": 18.5,
+    "protein_g": 8.5
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Teriyaki Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1500,
+    "carb_g": 45,
+    "fiber_g": 1,
+    "sugar_g": 23,
+    "protein_g": 18
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Kung Pao Shrimp",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 150,
+    "fat_g": 19,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 1190,
+    "carb_g": 34,
+    "fiber_g": 2,
+    "sugar_g": 21,
+    "protein_g": 13.5
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Bourbon Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 135,
+    "sodium_mg": 1930,
+    "carb_g": 32,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 28
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Mongolian Chicken",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1170,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 8
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Pei Wei Original Shrimp",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 400,
+    "carb_g": 57,
+    "fiber_g": 2,
+    "sugar_g": 40,
+    "protein_g": 17
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Firecracker Tofu",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 880,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 8
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Teriyaki Crispy Tofu",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1120,
+    "carb_g": 49,
+    "fiber_g": 2,
+    "sugar_g": 23,
+    "protein_g": 9
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Honey-Seared Crispy Tofu",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 130,
+    "fat_g": 17,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 350,
+    "carb_g": 42,
+    "fiber_g": 0.5,
+    "sugar_g": 19,
+    "protein_g": 7
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Chicken & Broccoli",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1190,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 15,
+    "protein_g": 9
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Entrées",
+   "name": "Spicy General Tso's Crispy Tofu",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1050,
+    "carb_g": 46,
+    "fiber_g": 2,
+    "sugar_g": 19,
+    "protein_g": 10
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Entrées",
+   "name": "Thai Coconut Crispy Tofu",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 110,
+    "fat_g": 11,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 770,
+    "carb_g": 41,
+    "fiber_g": 5,
+    "sugar_g": 12,
+    "protein_g": 11
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Rice + Noodle Bowls",
+   "name": "Spicy Drunken Chicken Noodles",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 1540,
+    "carb_g": 109,
+    "fiber_g": 2,
+    "sugar_g": 15,
+    "protein_g": 19
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Rice + Noodle Bowls",
+   "name": "Chicken Pad Thai",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 140,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 1640,
+    "carb_g": 114,
+    "fiber_g": 2,
+    "sugar_g": 24,
+    "protein_g": 27
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Rice + Noodle Bowls",
+   "name": "Chicken Lo Mein",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 80,
+    "fat_g": 13,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1620,
+    "carb_g": 62,
+    "fiber_g": 3,
+    "sugar_g": 17,
+    "protein_g": 16
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Rice + Noodle Bowls",
+   "name": "Dan Dan Chicken Noodles",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 12,
+    "fat_g": 18,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1620,
+    "carb_g": 62,
+    "fiber_g": 3,
+    "sugar_g": 17,
+    "protein_g": 20
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Rice + Noodle Bowls",
+   "name": "Chicken Fried Rice",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 1150,
+    "carb_g": 71,
+    "fiber_g": 3,
+    "sugar_g": 11,
+    "protein_g": 17
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Soup + Salad",
+   "name": "Asian Chopped Chicken Salad",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 70,
+    "fat_g": 26,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 880,
+    "carb_g": 28,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "protein_g": 16
+   },
+   "note": "values per serving; the site lists 2 servings per portion; gluten-free menu"
+  },
+  {
+   "section": "Soup + Salad",
+   "name": "Thai Wonton Soup",
+   "kind": "item",
+   "serving": "bowl",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 15,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 4070,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 15,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Soup + Salad",
+   "name": "Hot and Sour Soup",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 180,
+    "fat_g": 21,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 240,
+    "sodium_mg": 4030,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Sweet Soy Chicken Dumplings",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 20,
+    "fat_g": 3,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 300,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Firecracker Chicken Dumplings",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 20,
+    "fat_g": 3,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 220,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Wagyu Spring Rolls",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 4,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 210,
+    "carb_g": 12,
+    "fiber_g": "<1",
+    "sugar_g": 3,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Signature Chicken Lettuce Wraps",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 290,
+    "fat_g": 36,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 4160,
+    "carb_g": 58,
+    "fiber_g": 5,
+    "sugar_g": 28,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Egg Rolls",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 60,
+    "fat_g": 9,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 380,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Pork Egg Rolls",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 270,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Chicken Dumplings",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 80,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Crab Wontons",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 60,
+    "fat_g": 6,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 125,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Vegetable Spring Rolls",
+   "kind": "item",
+   "serving": "1 piece",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 16,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Appetizers",
+   "name": "Edamame",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1180,
+    "carb_g": 20,
+    "fiber_g": 12,
+    "sugar_g": 5,
+    "protein_g": 27
+   },
+   "note": "gluten-free menu"
+  },
+  {
+   "section": "Tofu Entrées",
+   "name": "Sesame Crispy Tofu",
+   "kind": "item",
+   "serving": "1/2 portion",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 47,
+    "fiber_g": 2,
+    "sugar_g": 25,
+    "protein_g": 9
+   },
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Desserts",
+   "name": "Thai Donuts",
+   "kind": "item",
+   "serving": "6 count",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 470,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 17,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Fudge Brownie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 153,
+    "fat_g": 17,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 115,
+    "carb_g": 36,
+    "fiber_g": 3,
+    "sugar_g": 25,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Firecracker Chicken",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1590,
+    "carb_g": 69,
+    "fiber_g": 1,
+    "sugar_g": 25,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Orange Chicken",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 1000,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Honey-Seared Chicken",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 780,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Teriyaki Chicken",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 2040,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 31,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Kid's Chicken Lo Mein",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 140,
+    "fat_g": 20,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 1620,
+    "carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 15,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Fountain Drink",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 0
+   },
+   "note": "varies by drink: the site gives ranges (cal 0-290, sodium_mg 60-170, carb_g 1-73, sugar_g 1-65); the highest value is shown"
+  },
+  {
+   "section": "Beverages",
+   "name": "Dasani Bottled Water",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Mandarin Orange Tea",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Honest Kid's Apple Juice",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Grains",
+   "name": "Brown Rice",
+   "kind": "component",
+   "serving": "1/2 regular portion",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "used_in": "base for entrées",
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Grains",
+   "name": "Fried Rice",
+   "kind": "component",
+   "serving": "1/2 regular portion",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 105,
+    "sodium_mg": 1180,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 12,
+    "protein_g": 11
+   },
+   "used_in": "base for entrées",
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Grains",
+   "name": "White Rice",
+   "kind": "component",
+   "serving": "1/2 regular portion",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "used_in": "base for entrées",
+   "note": "values per serving; the site lists 2 servings per portion"
+  },
+  {
+   "section": "Greens",
+   "name": "Lettuce Cups",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 2
+   },
+   "used_in": "base for entrées"
+  },
+  {
+   "section": "Greens",
+   "name": "Mixed Salad Greens",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 22,
+    "fiber_g": 6,
+    "sugar_g": 8,
+    "protein_g": 5
+   },
+   "used_in": "base for entrées"
+  },
+  {
+   "section": "Noodles",
+   "name": "Noodles",
+   "kind": "component",
+   "serving": "1/2 regular portion",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 36,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 430,
+    "carb_g": 42,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 7
+   },
+   "used_in": "base for entrées",
+   "note": "values per serving; the site lists 2 servings per portion"
+  }
+ ],
+ "counts": {
+  "items": 52,
+  "components": 6
+ }
+}

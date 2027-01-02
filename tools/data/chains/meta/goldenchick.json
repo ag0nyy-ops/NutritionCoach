@@ -1,0 +1,16 @@
+{
+ "chain": "Golden Chick",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://goldenchick.com/nutrition/", "what": "Golden Chick 'Nutritional Information' page: Proteins, Salads and Sides tables (HTML, page last modified 2022-10-13), linked from the goldenchick.com menu. The page also links two older PDFs (2019) that were not used.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied from the page's three visible tables. The page also carries a hidden older mobile copy of the tables (French Fries, Corn on the Cob, Fruit Salad instead of the current items); it was not used. Chicken pieces, tenders, wings, livers, gizzards and catfish are per piece; chicken salad in Proteins is per 100 g. Page glitches: the Extras 'Chicken Salad' row repeats the Fried Catfish values and was dropped (the Proteins row has the real chicken salad values); Corn Nuggets repeat in Extras and were merged; BBQ Wings print sodium 7932 mg and carbs 7 g, kept as printed with a note. Asterisks on the wing rows have no footnote on the page. 'N/A' stays as printed. No calories-from-fat column.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Proteins", "Salads - Dressing", "Sides", "Sides - Extras"],
+  "note": "Chicken, tender, wing and catfish meals are built from per-piece rows (multiply by piece count), plus sides, a yeast roll, sauces or gravy and a drink. Salads are listed without dressing; add a dressing packet."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

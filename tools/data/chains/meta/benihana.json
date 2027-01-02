@@ -1,0 +1,31 @@
+{
+ "chain": "Benihana",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.benihana.com/wp-content/uploads/2025/02/c114d5a3-benihana-food-nutritional-info-1.2025_d.pdf",
+   "what": "Benihana's food nutritional information PDF, U.S., dated January 2025 (8 pages), linked from benihana.com/benihana-nutritional-information. Serving size in ounces, calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://www.benihana.com/benihana-nutritional-information/",
+   "what": "Benihana's nutrition page, which links the food, beverage and catering PDFs.",
+   "used_for": "finding the PDF"
+  }
+ ],
+ "extraction_note": "Every row of the food PDF was read from its text layer, column by column, and checksummed. Serving sizes are printed in ounces; serving_g is that weight converted (1 oz = 28.35 g). Where the PDF prints a count instead of a weight (Lobster Tail 1 tail, Shrimp 10 EA, Colossal Shrimp 4), the count is the serving. The group (event) menu pages repeat rows printed elsewhere and are left out. The beverage and catering PDFs are not included yet.",
+ "ordering_model": {
+  "type": "course_dinner_built_from_parts",
+  "component_sections": [
+   "5-Course Hibachi Dinner and 6-Course Hibachi Dinner: the soup, salad, shrimp appetizer, vegetables, sauces, rice and dessert that come with a hibachi entrée",
+   "Specialties and Seafood combos: each protein part printed separately",
+   "Lunch: sides, the lunch duet (pick 2), the lunch sushi combination and the lunch boat (fixed sides plus 1 protein)",
+   "Sushi entrées: each piece of the combinations and assortments",
+   "Poke bowl bases, entrée add-ons, to-go sauces"
+  ],
+  "note": "A hibachi dinner is the entrée protein row plus the course rows it comes with (for example Hibachi Chicken + onion soup + salad + shrimp appetizer + onions + zucchini + rice + the sauces actually used). Specialties are the sum of their protein parts plus the 6-course rows."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

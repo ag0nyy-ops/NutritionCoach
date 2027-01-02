@@ -1,0 +1,2319 @@
+{
+ "chain": "True Food Kitchen",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Nutritional-Guide-Summer-2026.pdf",
+   "what": "True Food Kitchen 'Summer 2026 Nutritional Guide' (10 pages, every page footed 'Summer 2026'; its disclaimer says values are current as of September 2025), linked as 'Download Guide' and 'Seasonal Menu Nutritional & Allergen Guide - click to open' from https://www.truefoodkitchen.com/nutritionalguide/ (reached from /nutrition).",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed; the allergen notes column was dropped except for its 'Analysis and allergens do not include the choice of protein/side/milk' line, which is kept as a note. The guide's columns are calories, fat, saturated fat, cholesterol, sodium, carbs, fiber, sugars, protein: it has no trans fat and no calories-from-fat column, so those are blank. Ranges (Tender Plate, Matcha Latte) are kept as printed. An asterisk ('may be served raw or undercooked') is kept as a note. Dip and sauce sizes, muffin counts and mimosa/wine pours are in serving. 'Sustainably - Raised' was joined to 'Sustainably-Raised'. The page's embedded viewer also shows a file uploaded in September 2026 (September_2026-Nutritional-Guide.pdf) whose pages are labelled Spring/April 2026; the dated-later Summer 2026 guide was used.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": [
+   "Sides"
+  ],
+  "note": "Bowls and some salads are listed without the choice of protein: add an add-on protein row (Bowls section). Burgers and kids' burger/tender plates are listed without the choice of side: add a Sides row. Coffee drinks are listed without the choice of milk. Salads are also listed with no dressing."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Starters",
+   "name": "Seasonal Soup - Summer Corn",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1290,
+    "carb_g": 57,
+    "fiber_g": 5,
+    "sugar_g": 31,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Edamame Dumplings",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": null,
+    "fat_g": 27,
+    "sat_fat_g": 10,
+    "trans_fat_g": null,
+    "chol_mg": 35,
+    "sodium_mg": 1190,
+    "carb_g": 32,
+    "fiber_g": 8,
+    "sugar_g": 7,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Mediterranean Hummus",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 990,
+    "cal_from_fat": null,
+    "fat_g": 65,
+    "sat_fat_g": 9,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1400,
+    "carb_g": 79,
+    "fiber_g": 21,
+    "sugar_g": 16,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Charred Cauliflower",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": null,
+    "fat_g": 35,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1570,
+    "carb_g": 24,
+    "fiber_g": 9,
+    "sugar_g": 13,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Starters",
+   "name": "Lemon & Feta Hummus",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": null,
+    "fat_g": 53,
+    "sat_fat_g": 9,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 1040,
+    "carb_g": 74,
+    "fiber_g": 19,
+    "sugar_g": 14,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Chopped Salad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": null,
+    "fat_g": 36,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 470,
+    "carb_g": 72,
+    "fiber_g": 11,
+    "sugar_g": 33,
+    "protein_g": 15
+   },
+   "note": "values do not include the choice of protein"
+  },
+  {
+   "section": "Salads",
+   "name": "Chopped Salad (No Dressing)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 370,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": null,
+    "chol_mg": 15,
+    "sodium_mg": 150,
+    "carb_g": 58,
+    "fiber_g": 10,
+    "sugar_g": 22,
+    "protein_g": 13
+   },
+   "note": "values do not include the choice of protein"
+  },
+  {
+   "section": "Salads",
+   "name": "Chinese Chicken Salad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": null,
+    "fat_g": 53,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 95,
+    "sodium_mg": 1230,
+    "carb_g": 44,
+    "fiber_g": 15,
+    "sugar_g": 17,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Chinese Chicken Salad (No Dressing)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 33,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": null,
+    "chol_mg": 95,
+    "sodium_mg": 560,
+    "carb_g": 20,
+    "fiber_g": 10,
+    "sugar_g": 6,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Organic Tuscan Kale Salad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": null,
+    "fat_g": 36,
+    "sat_fat_g": 7,
+    "trans_fat_g": null,
+    "chol_mg": 10,
+    "sodium_mg": 870,
+    "carb_g": 19,
+    "fiber_g": 7,
+    "sugar_g": 4,
+    "protein_g": 11
+   },
+   "note": "values do not include the choice of protein"
+  },
+  {
+   "section": "Salads",
+   "name": "Organic Tuscan Kale Salad (No Dressing)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 10,
+    "sodium_mg": 240,
+    "carb_g": 11,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 7
+   },
+   "note": "values do not include the choice of protein"
+  },
+  {
+   "section": "Pizzas",
+   "name": "Spinach & Wild Mushroom Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1530,
+    "cal_from_fat": null,
+    "fat_g": 73,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 3470,
+    "carb_g": 189,
+    "fiber_g": 19,
+    "sugar_g": 26,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Pizzas",
+   "name": "GF Spinach & Mushroom Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1220,
+    "cal_from_fat": null,
+    "fat_g": 66,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 2320,
+    "carb_g": 145,
+    "fiber_g": 20,
+    "sugar_g": 25,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Pizzas",
+   "name": "Pepperoni Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1070,
+    "cal_from_fat": null,
+    "fat_g": 38,
+    "sat_fat_g": 17,
+    "trans_fat_g": null,
+    "chol_mg": 90,
+    "sodium_mg": 2270,
+    "carb_g": 129,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Pizzas",
+   "name": "GF Pepperoni Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": null,
+    "fat_g": 27,
+    "sat_fat_g": 15,
+    "trans_fat_g": null,
+    "chol_mg": 75,
+    "sodium_mg": 910,
+    "carb_g": 84,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 29
+   }
+  },
+  {
+   "section": "Pizzas",
+   "name": "Margarita Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 920,
+    "cal_from_fat": null,
+    "fat_g": 26,
+    "sat_fat_g": 13,
+    "trans_fat_g": null,
+    "chol_mg": 50,
+    "sodium_mg": 1660,
+    "carb_g": 129,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Pizzas",
+   "name": "GF Margarita Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 13,
+    "trans_fat_g": null,
+    "chol_mg": 50,
+    "sodium_mg": 510,
+    "carb_g": 84,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Pizzas",
+   "name": "House-Made Original Ranch",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": null,
+    "fat_g": 25,
+    "sat_fat_g": 3,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 6,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 3
+   },
+   "used_in": "pizza dip"
+  },
+  {
+   "section": "Bowls",
+   "name": "Teriyaki Quinoa Bowl",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 850,
+    "carb_g": 77,
+    "fiber_g": 13,
+    "sugar_g": 29,
+    "protein_g": 12
+   },
+   "note": "values do not include the choice of protein"
+  },
+  {
+   "section": "Bowls",
+   "name": "Korean Noodle Bowl",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 16,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1710,
+    "carb_g": 93,
+    "fiber_g": 9,
+    "sugar_g": 16,
+    "protein_g": 13
+   },
+   "note": "values do not include the choice of protein"
+  },
+  {
+   "section": "Bowls",
+   "name": "Spicy Panang Curry Bowl",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": null,
+    "fat_g": 27,
+    "sat_fat_g": 17,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1750,
+    "carb_g": 128,
+    "fiber_g": 10,
+    "sugar_g": 78,
+    "protein_g": 11
+   },
+   "note": "values do not include the choice of protein"
+  },
+  {
+   "section": "Bowls",
+   "name": "Ancient Grain Bowl",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 42,
+    "sat_fat_g": 5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1330,
+    "carb_g": 56,
+    "fiber_g": 12,
+    "sugar_g": 18,
+    "protein_g": 13
+   },
+   "note": "values do not include the choice of protein"
+  },
+  {
+   "section": "Bowls",
+   "name": "Antibiotic-Free Chicken Breast",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 120,
+    "sodium_mg": 550,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 44
+   },
+   "used_in": "protein add-on for bowls and salads"
+  },
+  {
+   "section": "Bowls",
+   "name": "Organic 100% Grass-Fed Steak",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 315,
+    "cal_from_fat": null,
+    "fat_g": 33,
+    "sat_fat_g": 10,
+    "trans_fat_g": null,
+    "chol_mg": 115,
+    "sodium_mg": 2160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 43
+   },
+   "used_in": "protein add-on for bowls and salads",
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Bowls",
+   "name": "Sustainably-Raised Shrimp",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": null,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 335,
+    "sodium_mg": 3240,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 33
+   },
+   "used_in": "protein add-on for bowls and salads"
+  },
+  {
+   "section": "Bowls",
+   "name": "Sustainably-Raised Salmon",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": null,
+    "fat_g": 21,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": null,
+    "chol_mg": 85,
+    "sodium_mg": 90,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 29
+   },
+   "used_in": "protein add-on for bowls and salads",
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Bowls",
+   "name": "Tahitian Tombo Tuna",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 40,
+    "sodium_mg": 45,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 26
+   },
+   "used_in": "protein add-on for bowls and salads",
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Bowls",
+   "name": "Organic Grilled Tofu",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 2,
+    "fiber_g": 2,
+    "sugar_g": 0,
+    "protein_g": 14
+   },
+   "used_in": "protein add-on for bowls and salads"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "TFK Classic Chicken Sandwich",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": null,
+    "fat_g": 33,
+    "sat_fat_g": 4,
+    "trans_fat_g": null,
+    "chol_mg": 120,
+    "sodium_mg": 1350,
+    "carb_g": 85,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Buffalo Chicken Sandwich",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1140,
+    "cal_from_fat": null,
+    "fat_g": 56,
+    "sat_fat_g": 7,
+    "trans_fat_g": null,
+    "chol_mg": 120,
+    "sodium_mg": 1580,
+    "carb_g": 102,
+    "fiber_g": 6,
+    "sugar_g": 20,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Lemon Oregano Chicken Wrap",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 740,
+    "cal_from_fat": null,
+    "fat_g": 50,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 75,
+    "sodium_mg": 1230,
+    "carb_g": 35,
+    "fiber_g": 6,
+    "sugar_g": 10,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Grilled Chicken & Mozzarella Panini",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": null,
+    "fat_g": 27,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 65,
+    "sodium_mg": 1320,
+    "carb_g": 63,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Grass-Fed Burger",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": null,
+    "fat_g": 47,
+    "sat_fat_g": 11,
+    "trans_fat_g": null,
+    "chol_mg": 120,
+    "sodium_mg": 2340,
+    "carb_g": 68,
+    "fiber_g": 9,
+    "sugar_g": 19,
+    "protein_g": 57
+   },
+   "note": "may be served raw or undercooked; values do not include the choice of side"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Turkey Burger",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": null,
+    "fat_g": 33,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 165,
+    "sodium_mg": 1260,
+    "carb_g": 35,
+    "fiber_g": 4,
+    "sugar_g": 6,
+    "protein_g": 43
+   },
+   "note": "values do not include the choice of side"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "Vegan Double Cheeseburger",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": null,
+    "fat_g": 48,
+    "sat_fat_g": 7,
+    "trans_fat_g": null,
+    "chol_mg": 5,
+    "sodium_mg": 1890,
+    "carb_g": 68,
+    "fiber_g": 9,
+    "sugar_g": 14,
+    "protein_g": 20
+   },
+   "note": "values do not include the choice of side"
+  },
+  {
+   "section": "Burgers & Sandwiches",
+   "name": "All-American Burger",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": null,
+    "fat_g": 42,
+    "sat_fat_g": 13,
+    "trans_fat_g": null,
+    "chol_mg": 135,
+    "sodium_mg": 1340,
+    "carb_g": 37,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 51
+   },
+   "note": "may be served raw or undercooked; values do not include the choice of side"
+  },
+  {
+   "section": "Sides",
+   "name": "Tuscan Kale Salad",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 13,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 7,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "used_in": "side for burgers, sandwiches and entrées"
+  },
+  {
+   "section": "Sides",
+   "name": "True Crisp'd Air Fried French Fries",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": null,
+    "fat_g": 26,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1170,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 3
+   },
+   "used_in": "side for burgers, sandwiches and entrées"
+  },
+  {
+   "section": "Sides",
+   "name": "Simple Salad",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": null,
+    "fat_g": 17,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 0
+   },
+   "used_in": "side for burgers, sandwiches and entrées"
+  },
+  {
+   "section": "Sides",
+   "name": "Sweet Potato Chips",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 24,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 2
+   },
+   "used_in": "side for burgers, sandwiches and entrées"
+  },
+  {
+   "section": "Sides",
+   "name": "Seasonal Roasted Veggies",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 1500,
+    "carb_g": 27,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "protein_g": 5
+   },
+   "used_in": "side for burgers, sandwiches and entrées"
+  },
+  {
+   "section": "Sides",
+   "name": "Peri Peri Ketchup",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 0
+   },
+   "used_in": "sauce or dressing on the side"
+  },
+  {
+   "section": "Sides",
+   "name": "Chili Garlic Crunch",
+   "kind": "component",
+   "serving": "1 oz",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 26,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 560,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "sauce or dressing on the side"
+  },
+  {
+   "section": "Sides",
+   "name": "Thai Basil Vinaigrette",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 5,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "sauce or dressing on the side"
+  },
+  {
+   "section": "Sides",
+   "name": "TFK Special Sauce",
+   "kind": "component",
+   "serving": "1.5 oz",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "sauce or dressing on the side"
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Sustainable Salmon",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": null,
+    "fat_g": 49,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 95,
+    "sodium_mg": 2850,
+    "carb_g": 15,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 37
+   },
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Entrées",
+   "name": "Tender Plate",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": "920-1120",
+    "cal_from_fat": null,
+    "fat_g": "50-77",
+    "sat_fat_g": "8-12",
+    "trans_fat_g": null,
+    "chol_mg": 205,
+    "sodium_mg": "1430-2190",
+    "carb_g": "33-42",
+    "fiber_g": 2,
+    "sugar_g": 10,
+    "protein_g": 60
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Steak Frites",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1210,
+    "cal_from_fat": null,
+    "fat_g": 91,
+    "sat_fat_g": 24,
+    "trans_fat_g": null,
+    "chol_mg": 235,
+    "sodium_mg": 2540,
+    "carb_g": 24,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 78
+   },
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Entrées",
+   "name": "Chicken Parmesan",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": null,
+    "fat_g": 42,
+    "sat_fat_g": 12,
+    "trans_fat_g": null,
+    "chol_mg": 155,
+    "sodium_mg": 3400,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 56
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Tahitian Tombo Tuna Poke",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 4,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 3380,
+    "carb_g": 69,
+    "fiber_g": 9,
+    "sugar_g": 19,
+    "protein_g": 27
+   },
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Entrées",
+   "name": "Lasagne al Pesto",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 790,
+    "cal_from_fat": null,
+    "fat_g": 48,
+    "sat_fat_g": 13,
+    "trans_fat_g": null,
+    "chol_mg": 120,
+    "sodium_mg": 2270,
+    "carb_g": 52,
+    "fiber_g": 7,
+    "sugar_g": 9,
+    "protein_g": 35
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Spaghetti Squash Casserole",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 10,
+    "trans_fat_g": null,
+    "chol_mg": 45,
+    "sodium_mg": 1530,
+    "carb_g": 68,
+    "fiber_g": 12,
+    "sugar_g": 29,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Flourless Chocolate Cake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": null,
+    "fat_g": 46,
+    "sat_fat_g": 30,
+    "trans_fat_g": null,
+    "chol_mg": 110,
+    "sodium_mg": 300,
+    "carb_g": 87,
+    "fiber_g": 7,
+    "sugar_g": 77,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Chip Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 13,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 54,
+    "fiber_g": 3,
+    "sugar_g": 27,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Chip Cookie A La Mode",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": null,
+    "fat_g": 28,
+    "sat_fat_g": 22,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 74,
+    "fiber_g": 4,
+    "sugar_g": 44,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Cosmic Bliss Ice Cream",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": null,
+    "fat_g": 19,
+    "sat_fat_g": 12,
+    "trans_fat_g": null,
+    "chol_mg": 85,
+    "sodium_mg": 90,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Vegan Vanilla Ice Cream",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 17,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 31,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Buttered Noodles",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": null,
+    "chol_mg": 30,
+    "sodium_mg": 40,
+    "carb_g": 107,
+    "fiber_g": 8,
+    "sugar_g": 3,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Chicken Teriyaki Bowl",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": null,
+    "chol_mg": 75,
+    "sodium_mg": 1490,
+    "carb_g": 47,
+    "fiber_g": 9,
+    "sugar_g": 24,
+    "protein_g": 43
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Grass-Fed Cheeseburger",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 120,
+    "sodium_mg": 2370,
+    "carb_g": 44,
+    "fiber_g": 6,
+    "sugar_g": 8,
+    "protein_g": 52
+   },
+   "note": "values do not include the choice of side"
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Tomato Sauce Noodles",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 540,
+    "cal_from_fat": null,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 111,
+    "fiber_g": 9,
+    "sugar_g": 6,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Cheese Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": null,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "trans_fat_g": null,
+    "chol_mg": 35,
+    "sodium_mg": 1680,
+    "carb_g": 131,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids True Crisp'd Chicken Tender Plate",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": null,
+    "fat_g": 23,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": null,
+    "chol_mg": 105,
+    "sodium_mg": 1670,
+    "carb_g": 72,
+    "fiber_g": 13,
+    "sugar_g": 33,
+    "protein_g": 36
+   },
+   "note": "values do not include the choice of side"
+  },
+  {
+   "section": "Kids",
+   "name": "Kid's Cookie and Ice Cream Sundae",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": null,
+    "fat_g": 26,
+    "sat_fat_g": 20,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 70,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Brunch",
+   "name": "Lemon Blueberry Muffin",
+   "kind": "item",
+   "serving": "1 count",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 240,
+    "carb_g": 53,
+    "fiber_g": 1,
+    "sugar_g": 35,
+    "protein_g": 5
+   }
+  },
+  {
+   "section": "Brunch",
+   "name": "Lemon Blueberry Muffin",
+   "kind": "item",
+   "serving": "3 count",
+   "nutrients": {
+    "cal": 900,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 60,
+    "sodium_mg": 720,
+    "carb_g": 159,
+    "fiber_g": 3,
+    "sugar_g": 105,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Brunch",
+   "name": "Avocado Toast",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": null,
+    "fat_g": 84,
+    "sat_fat_g": 11,
+    "trans_fat_g": null,
+    "chol_mg": 20,
+    "sodium_mg": 1310,
+    "carb_g": 49,
+    "fiber_g": 9,
+    "sugar_g": 4,
+    "protein_g": 10
+   },
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Brunch",
+   "name": "Blueberry Pancakes",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 780,
+    "cal_from_fat": null,
+    "fat_g": 36,
+    "sat_fat_g": 18,
+    "trans_fat_g": null,
+    "chol_mg": 170,
+    "sodium_mg": 1240,
+    "carb_g": 107,
+    "fiber_g": 5,
+    "sugar_g": 57,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Brunch",
+   "name": "Farmers Market Scramble",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": null,
+    "fat_g": 63,
+    "sat_fat_g": 20,
+    "trans_fat_g": null,
+    "chol_mg": 870,
+    "sodium_mg": 2720,
+    "carb_g": 23,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 43
+   },
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Brunch",
+   "name": "Rancher's Hash",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1290,
+    "cal_from_fat": null,
+    "fat_g": 84,
+    "sat_fat_g": 23,
+    "trans_fat_g": null,
+    "chol_mg": 535,
+    "sodium_mg": 3350,
+    "carb_g": 70,
+    "fiber_g": 10,
+    "sugar_g": 15,
+    "protein_g": 66
+   },
+   "note": "may be served raw or undercooked"
+  },
+  {
+   "section": "Brunch",
+   "name": "Southwest Tofu Scramble",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": null,
+    "fat_g": 38,
+    "sat_fat_g": 6,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 2590,
+    "carb_g": 69,
+    "fiber_g": 16,
+    "sugar_g": 21,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Brunch",
+   "name": "Mediterranean Breakfast Bowl",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": null,
+    "fat_g": 24,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": null,
+    "chol_mg": 35,
+    "sodium_mg": 1410,
+    "carb_g": 43,
+    "fiber_g": 10,
+    "sugar_g": 13,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Brunch",
+   "name": "Single Pancake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": null,
+    "chol_mg": 85,
+    "sodium_mg": 630,
+    "carb_g": 67,
+    "fiber_g": 2,
+    "sugar_g": 40,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Brunch",
+   "name": "Kid's Blueberry Pancake",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": null,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": null,
+    "chol_mg": 85,
+    "sodium_mg": 630,
+    "carb_g": 67,
+    "fiber_g": 2,
+    "sugar_g": 40,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Brunch",
+   "name": "Bananas Foster Chia Seed Pudding",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": null,
+    "fat_g": 25,
+    "sat_fat_g": 12,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 77,
+    "fiber_g": 9,
+    "sugar_g": 60,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Pink Lemonade",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 25,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Kale Aid",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 15,
+    "fiber_g": 4,
+    "sugar_g": 9,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Bright Eyes",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": null,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 26,
+    "fiber_g": 5,
+    "sugar_g": 16,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "The O.G.",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Green or Black Iced Tea",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Jasmine Pearl Green Tea",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Passport Loose Leaf Tea: Darjeeling",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Passport Loose Leaf Tea: Classic Chai",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Passport Loose Leaf Tea: Peppermint Herbal",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Passport Loose Leaf Tea: Chamomile Herbal",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Prickly Pear Tisane",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Lemon-Lime Spritzer",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Pineapple Spritzer",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Pomegranate Spritzer",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Refreshers, Tea, Spritzers",
+   "name": "Mountain Valley Water",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Espresso",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Americano",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Cappuccino",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 1
+   },
+   "note": "values do not include the choice of milk"
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Caffe Latte",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 1
+   },
+   "note": "values do not include the choice of milk"
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Organic Fair Trade Coffee",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Shakerato",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 28,
+    "protein_g": 1
+   },
+   "note": "values do not include the choice of milk"
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Matcha Latte",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": "60-100",
+    "cal_from_fat": null,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "note": "values do not include the choice of milk"
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Lavender Matcha Latte",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": null,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 31,
+    "protein_g": 1
+   },
+   "note": "values do not include the choice of milk"
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Iced Matcha Horchata",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 1
+   },
+   "note": "values do not include the choice of milk"
+  },
+  {
+   "section": "Organic Fair Trade Coffee & Matcha",
+   "name": "Matcha Horchata",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": null,
+    "fat_g": 6,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 22,
+    "protein_g": 1
+   },
+   "note": "values do not include the choice of milk"
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Moscow Mule",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 18,
+    "fiber_g": 6,
+    "sugar_g": 11,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Spicy Pineapple Margarita",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Citrus Skinny Margarita",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Smoke Show Old Fashioned",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 9,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Ginger Margarita",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Blueberry 75 (Non-Alc)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 5,
+    "sodium_mg": 5,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Mimosa",
+   "kind": "item",
+   "serving": "glass",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Mimosa",
+   "kind": "item",
+   "serving": "half bottle",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 17,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Mimosa",
+   "kind": "item",
+   "serving": "full bottle",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 28,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Craft Cocktails & Non-Alcoholic Cocktails",
+   "name": "Espresso Martini",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sparkling, Red & White Wine",
+   "name": "Wine",
+   "kind": "item",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sparkling, Red & White Wine",
+   "name": "Wine",
+   "kind": "item",
+   "serving": "9 oz",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Sparkling, Red & White Wine",
+   "name": "Wine",
+   "kind": "item",
+   "serving": "bottle",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Stella Artois",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Modelo Especial",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 145,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Athletic Brewing Run Wild IPA",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 65,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Michelob Ultra",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 95,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Voodoo Ranger Juicy Haze IPA",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": null,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": null,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  }
+ ],
+ "counts": {
+  "items": 102,
+  "components": 16
+ }
+}

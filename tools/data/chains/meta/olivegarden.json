@@ -1,0 +1,25 @@
+{
+ "chain": "Olive Garden",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://media.olivegarden.com/en_us/pdf/olive_garden_nutrition.pdf",
+   "what": "Olive Garden's Nutrition Information PDF (U.S. restaurants, excludes Hawaii; footer US_112326), linked as 'Nutritional Menu' from olivegarden.com/nutrition. Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF's 24 table pages was read from its text layer and checksummed. 'Less than 1 g' is written <1 and 'less than 5' mg cholesterol <5. 'Add ...' rows under a dish are its add-ons (components). The Create Your Own Pasta section's pastas, sauces, proteins and toppings are components. Lighter Portions repeat the lunch values and are kept once. Serving weights are not published. Some catering drinks sit under the catering pans heading in the PDF and are kept there.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "Create Your Own Pasta"
+  ],
+  "note": "Create Your Own Pasta: one pasta + one sauce, plus optional protein (grilled chicken, crispy chicken fritta, sausage, meatballs, shrimp) and broccoli. Every other dish is listed whole, with its add-ons as separate rows."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

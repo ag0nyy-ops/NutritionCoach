@@ -1,0 +1,17 @@
+{
+ "chain": "Dickey's Barbecue Pit",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.dickeys.com/company/nutritional", "what": "Dickey's 'Nutritional & Allergen Info' page (linked from the dickeys.com footer), which links the calculator below.", "used_for": "finding the official calculator"},
+  {"url": "https://www.dickeys.com/static/nutriCalculator/nutracalc.html", "what": "Dickey's official Nutrition Calculator ('NutraCalc 3.4', Nutritional Information Services) on dickeys.com: the menu data the page builds for itself (each item's ingredients and choices with calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbs, fiber, sugars and protein).", "used_for": "every row"}
+ ],
+ "extraction_note": "The calculator shows a label only for a meal built on the page, so its menu data was copied and each item's default build (every listed ingredient ticked, no choices) was added up the way the calculator does, then rounded as its label shows values (under 10 to one decimal, otherwise whole numbers); checked against the calculator's own labels for four items. Choices the guest picks (meats, sides, beverages, sauces, rubs, chips, toppings) are component rows at the portion each item uses, listed once per distinct portion with the items that offer it. Lists with no default ingredients (meats by the pound, sauce cups, sides for plates, extra large sides) have each choice as an item. 'Choose ...' meals with no default ingredients (Classic Sandwich Plate, buffets, kids plates) have no item row of their own; add their component rows. Catering pans and packs are listed as the calculator gives them, both per serving and whole. No serving weights are published.",
+ "ordering_model": {
+  "type": "entree_with_choices",
+  "component_sections": ["Meat Choice", "Side Choice", "Beverage Choice", "Sauce Choice", "Rub Choice", "Wing Sauce Choice", "Wing Rub Choice", "Dipping Sauce Choice", "Chip Choice", "Topping Choice", "Seasoning Choice", "Add-on"],
+  "note": "An item row is the default build without any choices. For meals with choices (plates, combos, sandwiches with a meat choice, wings with sauce or rub), add one component row per choice, using the row whose used_in names that item (the same choice can have different portions on different items)."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

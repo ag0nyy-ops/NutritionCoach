@@ -1,0 +1,2133 @@
+{
+ "chain": "Sbarro",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://sbarro.com/wp-content/uploads/2022/10/Sbarro-Nutrition-and-Allergen-Info-10.12.22.pdf",
+   "what": "Sbarro 'USA Nutritional Guide and allergen statement' (4 pages, dated 10/12/22), linked as 'Ingredients and Allergy Sheet - USA' from https://sbarro.com/us-nutritional-information/ (reached from https://sbarro.com/nutritional-information/). This is the guide Sbarro's site links today; it is from October 2022.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer; allergen and ingredient columns were left out. The guide prints each item's weight in grams (kept as serving_g) and a calories-from-fat column. Pizzas are printed per full pizza only (17 in or 14 in NY, Roman, Pan, Sicilian, Stuffed) and strombolis per full log of 4 pieces; there are no per-slice figures and no separate crust, sauce or topping rows, so pizzas are whole items. Sizes in names (10oz, 12 fl oz, Large/Reg Side, Side/Entree) were moved into the serving. Mixed Vegetables is printed as 1 serving at 2703 g, kept as printed with a note. The guide is dated October 2022, the newest the site links.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sizes",
+  "component_sections": [],
+  "note": "Pizzas and strombolis are whole (divide by slices eaten). Steam-table and salad sides are component rows that are also sold on their own; pasta sauce and meatballs are add-ons."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Pizza",
+   "name": "NY Cheese Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 2750,
+    "cal_from_fat": 860,
+    "fat_g": 96,
+    "sat_fat_g": 46,
+    "trans_fat_g": 1.5,
+    "chol_mg": 250,
+    "sodium_mg": 6300,
+    "carb_g": 340,
+    "fiber_g": 20,
+    "sugar_g": 36,
+    "protein_g": 135
+   },
+   "serving_g": 1237
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Pepperoni Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 3110,
+    "cal_from_fat": 1190,
+    "fat_g": 132,
+    "sat_fat_g": 54,
+    "trans_fat_g": 3,
+    "chol_mg": 320,
+    "sodium_mg": 7690,
+    "carb_g": 341,
+    "fiber_g": 21,
+    "sugar_g": 36,
+    "protein_g": 145
+   },
+   "serving_g": 1293
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Supremo Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 3420,
+    "cal_from_fat": 1390,
+    "fat_g": 156,
+    "sat_fat_g": 56,
+    "trans_fat_g": 2.5,
+    "chol_mg": 345,
+    "sodium_mg": 8170,
+    "carb_g": 357,
+    "fiber_g": 25,
+    "sugar_g": 43,
+    "protein_g": 153
+   },
+   "serving_g": 1627
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Sausage Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 3540,
+    "cal_from_fat": 1460,
+    "fat_g": 163,
+    "sat_fat_g": 58,
+    "trans_fat_g": 1.5,
+    "chol_mg": 405,
+    "sodium_mg": 7790,
+    "carb_g": 354,
+    "fiber_g": 22,
+    "sugar_g": 40,
+    "protein_g": 167
+   },
+   "serving_g": 1453
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Mushroom Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 2770,
+    "cal_from_fat": 930,
+    "fat_g": 104,
+    "sat_fat_g": 40,
+    "trans_fat_g": 1.5,
+    "chol_mg": 205,
+    "sodium_mg": 6550,
+    "carb_g": 341,
+    "fiber_g": 20,
+    "sugar_g": 35,
+    "protein_g": 123
+   },
+   "serving_g": 1466
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Spinach and Tomato Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 2850,
+    "cal_from_fat": 930,
+    "fat_g": 105,
+    "sat_fat_g": 40,
+    "trans_fat_g": 1.5,
+    "chol_mg": 205,
+    "sodium_mg": 6860,
+    "carb_g": 355,
+    "fiber_g": 27,
+    "sugar_g": 41,
+    "protein_g": 129
+   },
+   "serving_g": 1494
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Chicken, Bacon and Ranch Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 4030,
+    "cal_from_fat": 2010,
+    "fat_g": 225,
+    "sat_fat_g": 64,
+    "trans_fat_g": 1,
+    "chol_mg": 420,
+    "sodium_mg": 8100,
+    "carb_g": 323,
+    "fiber_g": 13,
+    "sugar_g": 21,
+    "protein_g": 179
+   },
+   "serving_g": 1435
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Buffalo Chicken Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 3230,
+    "cal_from_fat": 1290,
+    "fat_g": 145,
+    "sat_fat_g": 46,
+    "trans_fat_g": 1.5,
+    "chol_mg": 370,
+    "sodium_mg": 10410,
+    "carb_g": 315,
+    "fiber_g": 11,
+    "sugar_g": 16,
+    "protein_g": 171
+   },
+   "serving_g": 1370
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Classic Hawaiian Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 2880,
+    "cal_from_fat": 800,
+    "fat_g": 89,
+    "sat_fat_g": 41,
+    "trans_fat_g": 1.5,
+    "chol_mg": 255,
+    "sodium_mg": 8500,
+    "carb_g": 369,
+    "fiber_g": 21,
+    "sugar_g": 60,
+    "protein_g": 156
+   },
+   "serving_g": 1513
+  },
+  {
+   "section": "Pizza",
+   "name": "NY 4 Cheese White Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 3300,
+    "cal_from_fat": 1460,
+    "fat_g": 164,
+    "sat_fat_g": 68,
+    "trans_fat_g": 1.5,
+    "chol_mg": 340,
+    "sodium_mg": 6640,
+    "carb_g": 330,
+    "fiber_g": 11,
+    "sugar_g": 17,
+    "protein_g": 144
+   },
+   "serving_g": 1195
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Veggie Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 2780,
+    "cal_from_fat": 870,
+    "fat_g": 97,
+    "sat_fat_g": 40,
+    "trans_fat_g": 1.5,
+    "chol_mg": 205,
+    "sodium_mg": 6540,
+    "carb_g": 357,
+    "fiber_g": 26,
+    "sugar_g": 45,
+    "protein_g": 126
+   },
+   "serving_g": 1642
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Meat Primo Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 3990,
+    "cal_from_fat": 1730,
+    "fat_g": 192,
+    "sat_fat_g": 75,
+    "trans_fat_g": 4,
+    "chol_mg": 490,
+    "sodium_mg": 10360,
+    "carb_g": 356,
+    "fiber_g": 22,
+    "sugar_g": 41,
+    "protein_g": 206
+   },
+   "serving_g": 1602
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Mama's Meatball Pizza",
+   "kind": "item",
+   "serving": "17 in, full pizza",
+   "nutrients": {
+    "cal": 3780,
+    "cal_from_fat": 1630,
+    "fat_g": 182,
+    "sat_fat_g": 77,
+    "trans_fat_g": 6,
+    "chol_mg": 420,
+    "sodium_mg": 7580,
+    "carb_g": 352,
+    "fiber_g": 18,
+    "sugar_g": 32,
+    "protein_g": 173
+   },
+   "serving_g": 1572
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Cheese Pizza",
+   "kind": "item",
+   "serving": "14 in, full pizza",
+   "nutrients": {
+    "cal": 1850,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 31,
+    "trans_fat_g": 1,
+    "chol_mg": 170,
+    "sodium_mg": 4260,
+    "carb_g": 228,
+    "fiber_g": 14,
+    "sugar_g": 25,
+    "protein_g": 91
+   },
+   "serving_g": 839
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Pepperoni Pizza",
+   "kind": "item",
+   "serving": "14 in, full pizza",
+   "nutrients": {
+    "cal": 2110,
+    "cal_from_fat": 820,
+    "fat_g": 91,
+    "sat_fat_g": 37,
+    "trans_fat_g": 2,
+    "chol_mg": 220,
+    "sodium_mg": 5240,
+    "carb_g": 229,
+    "fiber_g": 14,
+    "sugar_g": 25,
+    "protein_g": 99
+   },
+   "serving_g": 881
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Supremo Pizza",
+   "kind": "item",
+   "serving": "14 in, full pizza",
+   "nutrients": {
+    "cal": 2350,
+    "cal_from_fat": 980,
+    "fat_g": 110,
+    "sat_fat_g": 40,
+    "trans_fat_g": 1.5,
+    "chol_mg": 250,
+    "sodium_mg": 5680,
+    "carb_g": 239,
+    "fiber_g": 17,
+    "sugar_g": 29,
+    "protein_g": 107
+   },
+   "serving_g": 1094
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Veggie Pizza",
+   "kind": "item",
+   "serving": "14 in, full pizza",
+   "nutrients": {
+    "cal": 1930,
+    "cal_from_fat": 620,
+    "fat_g": 70,
+    "sat_fat_g": 29,
+    "trans_fat_g": 1,
+    "chol_mg": 155,
+    "sodium_mg": 4650,
+    "carb_g": 240,
+    "fiber_g": 18,
+    "sugar_g": 31,
+    "protein_g": 90
+   },
+   "serving_g": 1138
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Classic Hawaiian Pizza",
+   "kind": "item",
+   "serving": "14 in, full pizza",
+   "nutrients": {
+    "cal": 1960,
+    "cal_from_fat": 550,
+    "fat_g": 61,
+    "sat_fat_g": 28,
+    "trans_fat_g": 1,
+    "chol_mg": 175,
+    "sodium_mg": 5870,
+    "carb_g": 248,
+    "fiber_g": 15,
+    "sugar_g": 42,
+    "protein_g": 107
+   },
+   "serving_g": 1039
+  },
+  {
+   "section": "Pizza",
+   "name": "NY 4 Cheese White Pizza",
+   "kind": "item",
+   "serving": "14 in, full pizza",
+   "nutrients": {
+    "cal": 2260,
+    "cal_from_fat": 1020,
+    "fat_g": 114,
+    "sat_fat_g": 47,
+    "trans_fat_g": 1,
+    "chol_mg": 240,
+    "sodium_mg": 4540,
+    "carb_g": 222,
+    "fiber_g": 7,
+    "sugar_g": 12,
+    "protein_g": 99
+   },
+   "serving_g": 821
+  },
+  {
+   "section": "Pizza",
+   "name": "NY Mama's Meatball Pizza",
+   "kind": "item",
+   "serving": "14 in, full pizza",
+   "nutrients": {
+    "cal": 2620,
+    "cal_from_fat": 1150,
+    "fat_g": 129,
+    "sat_fat_g": 54,
+    "trans_fat_g": 4,
+    "chol_mg": 295,
+    "sodium_mg": 5220,
+    "carb_g": 237,
+    "fiber_g": 12,
+    "sugar_g": 22,
+    "protein_g": 120
+   },
+   "serving_g": 1084
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Classic Cheese Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 3670,
+    "cal_from_fat": 1690,
+    "fat_g": 193,
+    "sat_fat_g": 53,
+    "trans_fat_g": 1.5,
+    "chol_mg": 250,
+    "sodium_mg": 6670,
+    "carb_g": 357,
+    "fiber_g": 17,
+    "sugar_g": 36,
+    "protein_g": 137
+   },
+   "serving_g": 1449
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Pepperoni and Bacon Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4580,
+    "cal_from_fat": 2390,
+    "fat_g": 271,
+    "sat_fat_g": 76,
+    "trans_fat_g": 3.5,
+    "chol_mg": 435,
+    "sodium_mg": 9690,
+    "carb_g": 360,
+    "fiber_g": 18,
+    "sugar_g": 37,
+    "protein_g": 185
+   },
+   "serving_g": 1618
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Veggie Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 3810,
+    "cal_from_fat": 1770,
+    "fat_g": 202,
+    "sat_fat_g": 51,
+    "trans_fat_g": 1.5,
+    "chol_mg": 230,
+    "sodium_mg": 7090,
+    "carb_g": 375,
+    "fiber_g": 24,
+    "sugar_g": 44,
+    "protein_g": 135
+   },
+   "serving_g": 1906
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Double Duo Pepperoni Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4790,
+    "cal_from_fat": 2640,
+    "fat_g": 298,
+    "sat_fat_g": 94,
+    "trans_fat_g": 2,
+    "chol_mg": 490,
+    "sodium_mg": 10920,
+    "carb_g": 358,
+    "fiber_g": 18,
+    "sugar_g": 39,
+    "protein_g": 178
+   },
+   "serving_g": 1665
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Meat Primo Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 5000,
+    "cal_from_fat": 2610,
+    "fat_g": 295,
+    "sat_fat_g": 86,
+    "trans_fat_g": 4,
+    "chol_mg": 515,
+    "sodium_mg": 10900,
+    "carb_g": 374,
+    "fiber_g": 20,
+    "sugar_g": 41,
+    "protein_g": 215
+   },
+   "serving_g": 1841
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Buffalo Chicken Ranch Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4120,
+    "cal_from_fat": 2050,
+    "fat_g": 232,
+    "sat_fat_g": 57,
+    "trans_fat_g": 1.5,
+    "chol_mg": 415,
+    "sodium_mg": 11140,
+    "carb_g": 332,
+    "fiber_g": 12,
+    "sugar_g": 18,
+    "protein_g": 187
+   },
+   "serving_g": 1527
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Supremo Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4500,
+    "cal_from_fat": 2330,
+    "fat_g": 264,
+    "sat_fat_g": 68,
+    "trans_fat_g": 2.5,
+    "chol_mg": 385,
+    "sodium_mg": 8840,
+    "carb_g": 376,
+    "fiber_g": 22,
+    "sugar_g": 44,
+    "protein_g": 167
+   },
+   "serving_g": 1865
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Sausage and Pepperoni Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4810,
+    "cal_from_fat": 2570,
+    "fat_g": 290,
+    "sat_fat_g": 77,
+    "trans_fat_g": 2.5,
+    "chol_mg": 485,
+    "sodium_mg": 9200,
+    "carb_g": 373,
+    "fiber_g": 20,
+    "sugar_g": 41,
+    "protein_g": 187
+   },
+   "serving_g": 1749
+  },
+  {
+   "section": "Pizza",
+   "name": "Roman Classic Hawaiian Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 3890,
+    "cal_from_fat": 1690,
+    "fat_g": 192,
+    "sat_fat_g": 52,
+    "trans_fat_g": 1.5,
+    "chol_mg": 275,
+    "sodium_mg": 9050,
+    "carb_g": 386,
+    "fiber_g": 19,
+    "sugar_g": 61,
+    "protein_g": 165
+   },
+   "serving_g": 1752
+  },
+  {
+   "section": "Pizza",
+   "name": "Pan Classic Hawaiian Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4510,
+    "cal_from_fat": 1710,
+    "fat_g": 195,
+    "sat_fat_g": 60,
+    "trans_fat_g": 2,
+    "chol_mg": 330,
+    "sodium_mg": 10800,
+    "carb_g": 497,
+    "fiber_g": 22,
+    "sugar_g": 66,
+    "protein_g": 203
+   },
+   "serving_g": 2010
+  },
+  {
+   "section": "Pizza",
+   "name": "Pan Spinach and Tomato Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4470,
+    "cal_from_fat": 1870,
+    "fat_g": 213,
+    "sat_fat_g": 59,
+    "trans_fat_g": 2,
+    "chol_mg": 275,
+    "sodium_mg": 8940,
+    "carb_g": 481,
+    "fiber_g": 28,
+    "sugar_g": 43,
+    "protein_g": 173
+   },
+   "serving_g": 1989
+  },
+  {
+   "section": "Pizza",
+   "name": "Pan Spinach and Mushroom Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4580,
+    "cal_from_fat": 2000,
+    "fat_g": 228,
+    "sat_fat_g": 60,
+    "trans_fat_g": 2,
+    "chol_mg": 275,
+    "sodium_mg": 8740,
+    "carb_g": 474,
+    "fiber_g": 27,
+    "sugar_g": 38,
+    "protein_g": 173
+   },
+   "serving_g": 2059
+  },
+  {
+   "section": "Pizza",
+   "name": "Pan Meat Primo Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 5570,
+    "cal_from_fat": 2630,
+    "fat_g": 297,
+    "sat_fat_g": 93,
+    "trans_fat_g": 4.5,
+    "chol_mg": 560,
+    "sodium_mg": 12300,
+    "carb_g": 479,
+    "fiber_g": 23,
+    "sugar_g": 42,
+    "protein_g": 248
+   },
+   "serving_g": 2045
+  },
+  {
+   "section": "Pizza",
+   "name": "Pan Veggie Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 4580,
+    "cal_from_fat": 1980,
+    "fat_g": 225,
+    "sat_fat_g": 62,
+    "trans_fat_g": 2,
+    "chol_mg": 275,
+    "sodium_mg": 8640,
+    "carb_g": 482,
+    "fiber_g": 28,
+    "sugar_g": 43,
+    "protein_g": 171
+   },
+   "serving_g": 2023
+  },
+  {
+   "section": "Pizza",
+   "name": "Pan Sausage and Pepperoni Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 5450,
+    "cal_from_fat": 2650,
+    "fat_g": 298,
+    "sat_fat_g": 86,
+    "trans_fat_g": 3,
+    "chol_mg": 545,
+    "sodium_mg": 10810,
+    "carb_g": 479,
+    "fiber_g": 23,
+    "sugar_g": 42,
+    "protein_g": 224
+   },
+   "serving_g": 1966
+  },
+  {
+   "section": "Pizza",
+   "name": "Pan Chicken and Broccoli Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 5070,
+    "cal_from_fat": 2300,
+    "fat_g": 260,
+    "sat_fat_g": 88,
+    "trans_fat_g": 2,
+    "chol_mg": 565,
+    "sodium_mg": 9340,
+    "carb_g": 461,
+    "fiber_g": 21,
+    "sugar_g": 24,
+    "protein_g": 242
+   },
+   "serving_g": 1944
+  },
+  {
+   "section": "Pizza",
+   "name": "Pan Double Duo Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 5810,
+    "cal_from_fat": 2970,
+    "fat_g": 334,
+    "sat_fat_g": 123,
+    "trans_fat_g": 3,
+    "chol_mg": 645,
+    "sodium_mg": 13200,
+    "carb_g": 466,
+    "fiber_g": 21,
+    "sugar_g": 42,
+    "protein_g": 243
+   },
+   "serving_g": 2005
+  },
+  {
+   "section": "Pizza",
+   "name": "Sicilian Cheese Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 3870,
+    "cal_from_fat": 1460,
+    "fat_g": 164,
+    "sat_fat_g": 58,
+    "trans_fat_g": 2,
+    "chol_mg": 275,
+    "sodium_mg": 7720,
+    "carb_g": 447,
+    "fiber_g": 26,
+    "sugar_g": 57,
+    "protein_g": 159
+   },
+   "serving_g": 1610
+  },
+  {
+   "section": "Pizza",
+   "name": "Sicilian Sausage and Pepperoni Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 5580,
+    "cal_from_fat": 2870,
+    "fat_g": 322,
+    "sat_fat_g": 93,
+    "trans_fat_g": 3,
+    "chol_mg": 530,
+    "sodium_mg": 10370,
+    "carb_g": 460,
+    "fiber_g": 32,
+    "sugar_g": 64,
+    "protein_g": 216
+   },
+   "serving_g": 1971
+  },
+  {
+   "section": "Pizza",
+   "name": "Stuffed Sausage and Pepperoni Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 7200,
+    "cal_from_fat": 3320,
+    "fat_g": 372,
+    "sat_fat_g": 112,
+    "trans_fat_g": 4.5,
+    "chol_mg": 850,
+    "sodium_mg": 15720,
+    "carb_g": 661,
+    "fiber_g": 34,
+    "sugar_g": 49,
+    "protein_g": 314
+   },
+   "serving_g": 2499
+  },
+  {
+   "section": "Pizza",
+   "name": "Stuffed Spinach and Broccoli Pizza",
+   "kind": "item",
+   "serving": "full pizza",
+   "nutrients": {
+    "cal": 5890,
+    "cal_from_fat": 2410,
+    "fat_g": 272,
+    "sat_fat_g": 83,
+    "trans_fat_g": 2.5,
+    "chol_mg": 465,
+    "sodium_mg": 10750,
+    "carb_g": 650,
+    "fiber_g": 37,
+    "sugar_g": 33,
+    "protein_g": 233
+   },
+   "serving_g": 2466
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Pepperoni and Cheese",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 3430,
+    "cal_from_fat": 1610,
+    "fat_g": 180,
+    "sat_fat_g": 61,
+    "trans_fat_g": 4,
+    "chol_mg": 445,
+    "sodium_mg": 7830,
+    "carb_g": 311,
+    "fiber_g": 12,
+    "sugar_g": 13,
+    "protein_g": 152
+   },
+   "serving_g": 1090
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Spinach and Cheese",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 2970,
+    "cal_from_fat": 1220,
+    "fat_g": 138,
+    "sat_fat_g": 42,
+    "trans_fat_g": 1.5,
+    "chol_mg": 280,
+    "sodium_mg": 5210,
+    "carb_g": 319,
+    "fiber_g": 17,
+    "sugar_g": 13,
+    "protein_g": 124
+   },
+   "serving_g": 1172
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Fresh Spinach and Cheese",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 3090,
+    "cal_from_fat": 1260,
+    "fat_g": 141,
+    "sat_fat_g": 62,
+    "trans_fat_g": 1.5,
+    "chol_mg": 395,
+    "sodium_mg": 6060,
+    "carb_g": 325,
+    "fiber_g": 13,
+    "sugar_g": 14,
+    "protein_g": 145
+   },
+   "serving_g": 1212
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Sausage, Pepperoni and Bacon",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 3510,
+    "cal_from_fat": 1640,
+    "fat_g": 184,
+    "sat_fat_g": 58,
+    "trans_fat_g": 2.5,
+    "chol_mg": 440,
+    "sodium_mg": 7310,
+    "carb_g": 313,
+    "fiber_g": 12,
+    "sugar_g": 14,
+    "protein_g": 156
+   },
+   "serving_g": 1122
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Chicken and Four Cheese",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 3180,
+    "cal_from_fat": 1250,
+    "fat_g": 142,
+    "sat_fat_g": 53,
+    "trans_fat_g": 1,
+    "chol_mg": 455,
+    "sodium_mg": 6440,
+    "carb_g": 314,
+    "fiber_g": 11,
+    "sugar_g": 10,
+    "protein_g": 173
+   },
+   "serving_g": 1162
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Chicken, Pepper and Onion",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 2960,
+    "cal_from_fat": 1060,
+    "fat_g": 120,
+    "sat_fat_g": 38,
+    "trans_fat_g": 1,
+    "chol_mg": 385,
+    "sodium_mg": 5960,
+    "carb_g": 318,
+    "fiber_g": 14,
+    "sugar_g": 16,
+    "protein_g": 160
+   },
+   "serving_g": 1199
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Veggie",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 2780,
+    "cal_from_fat": 1040,
+    "fat_g": 117,
+    "sat_fat_g": 38,
+    "trans_fat_g": 1,
+    "chol_mg": 250,
+    "sodium_mg": 5440,
+    "carb_g": 320,
+    "fiber_g": 16,
+    "sugar_g": 18,
+    "protein_g": 116
+   },
+   "serving_g": 1271
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Meat Primo",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 4040,
+    "cal_from_fat": 1940,
+    "fat_g": 217,
+    "sat_fat_g": 72,
+    "trans_fat_g": 3.5,
+    "chol_mg": 530,
+    "sodium_mg": 9190,
+    "carb_g": 324,
+    "fiber_g": 14,
+    "sugar_g": 17,
+    "protein_g": 196
+   },
+   "serving_g": 1329
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Buffalo Chicken",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 3110,
+    "cal_from_fat": 1200,
+    "fat_g": 136,
+    "sat_fat_g": 41,
+    "trans_fat_g": 1.5,
+    "chol_mg": 415,
+    "sodium_mg": 8080,
+    "carb_g": 314,
+    "fiber_g": 13,
+    "sugar_g": 14,
+    "protein_g": 166
+   },
+   "serving_g": 1268
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Classic Hawaiian",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 3170,
+    "cal_from_fat": 1260,
+    "fat_g": 142,
+    "sat_fat_g": 44,
+    "trans_fat_g": 1.5,
+    "chol_mg": 300,
+    "sodium_mg": 7560,
+    "carb_g": 336,
+    "fiber_g": 13,
+    "sugar_g": 36,
+    "protein_g": 146
+   },
+   "serving_g": 1268
+  },
+  {
+   "section": "Stromboli",
+   "name": "Stromboli Supremo",
+   "kind": "item",
+   "serving": "full log (4 pieces)",
+   "nutrients": {
+    "cal": 3450,
+    "cal_from_fat": 1590,
+    "fat_g": 178,
+    "sat_fat_g": 53,
+    "trans_fat_g": 2,
+    "chol_mg": 385,
+    "sodium_mg": 6950,
+    "carb_g": 325,
+    "fiber_g": 16,
+    "sugar_g": 19,
+    "protein_g": 143
+   },
+   "serving_g": 1327
+  },
+  {
+   "section": "Breadsticks",
+   "name": "Garlic Breadsticks",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 490,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 8
+   },
+   "serving_g": 91
+  },
+  {
+   "section": "Steam",
+   "name": "Pasta Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 270,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "serving_g": 57,
+   "used_in": "pasta sauce (side or add-on)"
+  },
+  {
+   "section": "Steam",
+   "name": "Baked Ziti",
+   "kind": "item",
+   "serving": "side",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 220,
+    "fat_g": 24,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1110,
+    "carb_g": 48,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 19
+   },
+   "serving_g": 369
+  },
+  {
+   "section": "Steam",
+   "name": "Baked Ziti with Chicken",
+   "kind": "item",
+   "serving": "side",
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 2170,
+    "carb_g": 58,
+    "fiber_g": 7,
+    "sugar_g": 12,
+    "protein_g": 48
+   },
+   "serving_g": 580
+  },
+  {
+   "section": "Steam",
+   "name": "Baked Ziti with Meatballs",
+   "kind": "item",
+   "serving": "side",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 470,
+    "fat_g": 53,
+    "sat_fat_g": 22,
+    "trans_fat_g": 2,
+    "chol_mg": 120,
+    "sodium_mg": 2250,
+    "carb_g": 59,
+    "fiber_g": 7,
+    "sugar_g": 12,
+    "protein_g": 39
+   },
+   "serving_g": 566
+  },
+  {
+   "section": "Steam",
+   "name": "Baked Ziti",
+   "kind": "item",
+   "serving": "entree",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1800,
+    "carb_g": 70,
+    "fiber_g": 7,
+    "sugar_g": 13,
+    "protein_g": 28
+   },
+   "serving_g": 567
+  },
+  {
+   "section": "Steam",
+   "name": "Spaghetti",
+   "kind": "item",
+   "serving": "entree",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1240,
+    "carb_g": 103,
+    "fiber_g": 8,
+    "sugar_g": 9,
+    "protein_g": 20
+   },
+   "serving_g": 567
+  },
+  {
+   "section": "Steam",
+   "name": "Spaghetti",
+   "kind": "item",
+   "serving": "side",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 170,
+    "fat_g": 20,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 620,
+    "carb_g": 52,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 10
+   },
+   "serving_g": 284
+  },
+  {
+   "section": "Steam",
+   "name": "Spaghetti with Meatballs",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 990,
+    "cal_from_fat": 500,
+    "fat_g": 56,
+    "sat_fat_g": 16,
+    "trans_fat_g": 1.5,
+    "chol_mg": 65,
+    "sodium_mg": 1850,
+    "carb_g": 83,
+    "fiber_g": 8,
+    "sugar_g": 9,
+    "protein_g": 34
+   },
+   "serving_g": 566
+  },
+  {
+   "section": "Steam",
+   "name": "Meatballs",
+   "kind": "component",
+   "serving": "2 meatballs",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1.5,
+    "chol_mg": 65,
+    "sodium_mg": 1070,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 20
+   },
+   "serving_g": 177,
+   "used_in": "add to pasta"
+  },
+  {
+   "section": "Steam",
+   "name": "Baked Lasagna",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1250,
+    "cal_from_fat": 560,
+    "fat_g": 63,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1.5,
+    "chol_mg": 165,
+    "sodium_mg": 3050,
+    "carb_g": 112,
+    "fiber_g": 8,
+    "sugar_g": 11,
+    "protein_g": 58
+   },
+   "serving_g": 755
+  },
+  {
+   "section": "Steam",
+   "name": "Chicken Parmesan (a la carte)",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 770,
+    "carb_g": 15,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "serving_g": 189
+  },
+  {
+   "section": "Steam",
+   "name": "Chicken Parmesan Entree Baked Ziti",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 380,
+    "fat_g": 43,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 2310,
+    "carb_g": 66,
+    "fiber_g": 7,
+    "sugar_g": 13,
+    "protein_g": 52
+   },
+   "serving_g": 637
+  },
+  {
+   "section": "Steam",
+   "name": "Chicken Parmesan Entree with Spaghetti",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1850,
+    "carb_g": 77,
+    "fiber_g": 7,
+    "sugar_g": 9,
+    "protein_g": 44
+   },
+   "serving_g": 580
+  },
+  {
+   "section": "Steam",
+   "name": "Chicken Parmesan",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 790,
+    "carb_g": 14,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 32
+   },
+   "serving_g": 183
+  },
+  {
+   "section": "Steam",
+   "name": "Roasted Potatoes",
+   "kind": "component",
+   "serving": "large side",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 530,
+    "carb_g": 82,
+    "fiber_g": 8,
+    "sugar_g": 6,
+    "protein_g": 10
+   },
+   "serving_g": 454,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Roasted Potatoes",
+   "kind": "component",
+   "serving": "regular side",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 50,
+    "fat_g": 5,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 52,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 6
+   },
+   "serving_g": 284,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Roasted Carrots",
+   "kind": "component",
+   "serving": "large side",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1180,
+    "carb_g": 41,
+    "fiber_g": 12,
+    "sugar_g": 19,
+    "protein_g": 4
+   },
+   "serving_g": 454,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Roasted Carrots",
+   "kind": "component",
+   "serving": "regular side",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 660,
+    "carb_g": 23,
+    "fiber_g": 7,
+    "sugar_g": 11,
+    "protein_g": 2
+   },
+   "serving_g": 255,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Sausage and Peppers",
+   "kind": "item",
+   "serving": "1 full tray",
+   "nutrients": {
+    "cal": 4360,
+    "cal_from_fat": 3030,
+    "fat_g": 345,
+    "sat_fat_g": 69,
+    "trans_fat_g": 0,
+    "chol_mg": 565,
+    "sodium_mg": 16840,
+    "carb_g": 190,
+    "fiber_g": 42,
+    "sugar_g": 90,
+    "protein_g": 199
+   },
+   "serving_g": 3831
+  },
+  {
+   "section": "Steam",
+   "name": "Sausage and Peppers Entree with Baked Ziti",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 840,
+    "cal_from_fat": 460,
+    "fat_g": 51,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 2080,
+    "carb_g": 63,
+    "fiber_g": 8,
+    "sugar_g": 16,
+    "protein_g": 35
+   },
+   "serving_g": 634
+  },
+  {
+   "section": "Steam",
+   "name": "Sausage and Peppers Entree with Spaghetti",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 440,
+    "fat_g": 49,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1620,
+    "carb_g": 72,
+    "fiber_g": 8,
+    "sugar_g": 12,
+    "protein_g": 27
+   },
+   "serving_g": 561
+  },
+  {
+   "section": "Steam",
+   "name": "Vegetable Rice",
+   "kind": "component",
+   "serving": "10 oz",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1220,
+    "carb_g": 48,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 5
+   },
+   "serving_g": 284,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Vegetable Rice",
+   "kind": "component",
+   "serving": "14 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1710,
+    "carb_g": 67,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 6
+   },
+   "serving_g": 397,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Yellow Rice",
+   "kind": "component",
+   "serving": "10 oz",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1500,
+    "carb_g": 65,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "serving_g": 284,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Yellow Rice",
+   "kind": "component",
+   "serving": "16 oz",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2400,
+    "carb_g": 104,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "serving_g": 454,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Mixed Vegetables",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 2210,
+    "cal_from_fat": 1570,
+    "fat_g": 178,
+    "sat_fat_g": 27,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 4240,
+    "carb_g": 145,
+    "fiber_g": 45,
+    "sugar_g": 68,
+    "protein_g": 42
+   },
+   "serving_g": 2703,
+   "used_in": "side (also sold on its own)",
+   "note": "printed as 1 serving at 2703 g (likely a full pan)"
+  },
+  {
+   "section": "Steam",
+   "name": "Mac and Cheese",
+   "kind": "item",
+   "serving": "side",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 340,
+    "fat_g": 37,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 1740,
+    "carb_g": 47,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 31
+   },
+   "serving_g": 326
+  },
+  {
+   "section": "Steam",
+   "name": "Macaroni and Cheese",
+   "kind": "item",
+   "serving": "entree",
+   "nutrients": {
+    "cal": 1090,
+    "cal_from_fat": 550,
+    "fat_g": 61,
+    "sat_fat_g": 36,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 2790,
+    "carb_g": 82,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 50
+   },
+   "serving_g": 503
+  },
+  {
+   "section": "Steam",
+   "name": "Mushroom & Three Pepper Salad",
+   "kind": "component",
+   "serving": "10 oz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 12,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 7
+   },
+   "serving_g": 284,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Steam",
+   "name": "Mushroom & Three Pepper Salad",
+   "kind": "component",
+   "serving": "14 oz",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 700,
+    "carb_g": 17,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "protein_g": 10
+   },
+   "serving_g": 397,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad",
+   "kind": "item",
+   "serving": "entree",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 5,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 10,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 2
+   },
+   "serving_g": 263
+  },
+  {
+   "section": "Salads",
+   "name": "Garden Salad",
+   "kind": "component",
+   "serving": "side",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 5,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 1
+   },
+   "serving_g": 132,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Caesar Salad",
+   "kind": "component",
+   "serving": "side",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 8,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "serving_g": 121,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Caesar Salad",
+   "kind": "item",
+   "serving": "entree",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 13,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 3
+   },
+   "serving_g": 127
+  },
+  {
+   "section": "Salads",
+   "name": "Tomato Cucumber Salad",
+   "kind": "component",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 290,
+    "carb_g": 15,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 3
+   },
+   "serving_g": 340,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Tomato Cucumber Salad",
+   "kind": "component",
+   "serving": "16 oz",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 390,
+    "carb_g": 20,
+    "fiber_g": 4,
+    "sugar_g": 12,
+    "protein_g": 3
+   },
+   "serving_g": 454,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Pasta Primavera Salad",
+   "kind": "component",
+   "serving": "10 oz",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 980,
+    "carb_g": 39,
+    "fiber_g": 5,
+    "sugar_g": 5,
+    "protein_g": 7
+   },
+   "serving_g": 284,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Pasta Primavera Salad",
+   "kind": "component",
+   "serving": "14 oz",
+   "nutrients": {
+    "cal": 680,
+    "cal_from_fat": 430,
+    "fat_g": 49,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1380,
+    "carb_g": 55,
+    "fiber_g": 6,
+    "sugar_g": 7,
+    "protein_g": 10
+   },
+   "serving_g": 397,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Greek Salad",
+   "kind": "component",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 620,
+    "carb_g": 12,
+    "fiber_g": 5,
+    "sugar_g": 7,
+    "protein_g": 9
+   },
+   "serving_g": 340,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Greek Salad",
+   "kind": "component",
+   "serving": "8 oz",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 210,
+    "carb_g": 4,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "serving_g": 113,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Fruit Salad",
+   "kind": "component",
+   "serving": "12 oz",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 29,
+    "fiber_g": 2,
+    "sugar_g": 24,
+    "protein_g": 2
+   },
+   "serving_g": 340,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Salads",
+   "name": "Fruit Salad",
+   "kind": "component",
+   "serving": "16 oz",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 38,
+    "fiber_g": 3,
+    "sugar_g": 33,
+    "protein_g": 3
+   },
+   "serving_g": 454,
+   "used_in": "side (also sold on its own)"
+  },
+  {
+   "section": "Desserts",
+   "name": "NY Cheesecake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 430,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 6
+   },
+   "serving_g": 175
+  },
+  {
+   "section": "Desserts",
+   "name": "Strawberry Cheesecake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 430,
+    "carb_g": 64,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "protein_g": 6
+   },
+   "serving_g": 203
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Cake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 530,
+    "carb_g": 56,
+    "fiber_g": 0,
+    "sugar_g": 40,
+    "protein_g": 5
+   },
+   "serving_g": 122
+  },
+  {
+   "section": "Desserts",
+   "name": "Carrot Cake",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 380,
+    "carb_g": 58,
+    "fiber_g": 1,
+    "sugar_g": 43,
+    "protein_g": 5
+   },
+   "serving_g": 141
+  },
+  {
+   "section": "Desserts",
+   "name": "Cannoli",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 120,
+    "fat_g": 13,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 60,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 5
+   },
+   "serving_g": 78
+  },
+  {
+   "section": "Desserts",
+   "name": "NY Tiramisu",
+   "kind": "item",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 95,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 2
+   },
+   "serving_g": 73
+  },
+  {
+   "section": "Beverages",
+   "name": "Iced Tea",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "serving_g": 356
+  },
+  {
+   "section": "Beverages",
+   "name": "Sweet Iced Tea",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 34,
+    "protein_g": 0
+   },
+   "serving_g": 373
+  },
+  {
+   "section": "Beverages",
+   "name": "Lemonade",
+   "kind": "item",
+   "serving": "12 fl oz",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0
+   },
+   "serving_g": 356
+  }
+ ],
+ "counts": {
+  "items": 81,
+  "components": 23
+ }
+}

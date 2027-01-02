@@ -1,0 +1,99 @@
+section,name,serving,kind,used_in,note,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g
+Charburgers,Charburger,,item,,,480,,24,5,0.5,55,1300,43,3,7,21
+Charburgers,Charburger with Cheese,,item,,,540,,29,9,0.5,70,1620,45,3,8,24
+Charburgers,Double Charburger,,item,,,630,,33,9,1,100,1950,44,3,7,34
+Charburgers,Double Char with Cheese,,item,,,750,,43,15,1,130,2600,47,3,8,41
+Charburgers,Teriyaki Char,,item,,,580,,29,9,1,70,1750,53,3,14,25
+Charburgers,BBQ Bacon Char,,item,,,650,,35,11,0.5,80,2040,51,2,11,29
+Charburgers,Portabella Char,,item,,,700,,46,11,0.5,80,1830,47,3,8,25
+Charburgers,Santa Barbara Char,,item,,,1070,,69,23,1,135,3160,65,8,6,45
+Charburgers,Lettuce Wrap Charburger,,item,,,290,,21,5,0.5,55,990,8,2,5,15
+Sandwiches,Grilled Chicken Sandwich on Wheat,,item,,,550,,26,7,0,125,1470,42,4,11,40
+Sandwiches,Chicken Club on Sourdough,,item,,,900,,52,13,0,135,1700,57,6,3,48
+Sandwiches,Ahi Tuna Filet on Seeded Bun,,item,,,400,,8,1,0,50,1190,43,2,8,35
+Sandwiches,Sirloin Steak Sandwich on Sourdough,,item,,,760,,40,14,0,75,2090,65,5,9,32
+Sandwiches,Veggie Burger on Wheat Bun with Cheese,,item,,,480,,23,5,0,20,1120,51,9,8,24
+Salads (with Dressing),Garden Ranch Salad,,item,,with dressing,420,,31,7,0.5,30,740,26,6,6,9
+Salads (with Dressing),Grilled Chicken Caesar,,item,,with dressing,580,,35,8,0,150,1720,25,5,5,43
+Salads (with Dressing),BBQ Chicken Salad,,item,,with dressing,750,,47,12,0.5,155,1940,35,7,18,47
+Salads (with Dressing),Mango Miso Crunch,,item,,with dressing,550,,29,5,0,105,1440,35,6,22,36
+Salads (with Dressing),Santa Barbara Cobb,,item,,with dressing,770,,54,14,0.5,335,1730,17,8,6,51
+Sides,French Fries,,item,,,440,,27,5,0,0,820,60,4,1,4
+Sides,Onion Rings,,item,,,500,,24,6,0,0,990,62,3,28,10
+Sides,Sweet Potato Fries,,item,,,374,,11,0,0,0,347,50,8,19,3
+Sides,Tempura Green Beans,,item,,,250,,11,1,0,0,680,34,7,6,3
+Sides,Side Garden Ranch Salad,,item,,,240,,19,4,0,20,420,13,3,3,5
+Sides,Crispy Chicken Bites,5 piece,item,,,240,,8,1,0,65,840,23,0,0,21
+Sides,Crispy Chicken Bites,10 piece,item,,,480,,15,3,0,125,1680,45,0,0,43
+Kid's Meals,Kid's Charburger,,item,,,330,,12,3.5,0,45,1010,35,1,6,19
+Kid's Meals,Kid's Grilled Cheese,,item,,,510,,26,11,0,30,1250,53,2,2,15
+Kid's Meals,Kid's Crispy Chicken Bites,,item,,,240,,8,1,0,65,840,23,0,0,21
+Kid's Meals,Kids Fries,,item,,,190,,12,2,0,0,356,26,2,1,2
+Desserts (with Whipped Cream),Vanilla Shake,,item,,with whipped cream,520,,22,13,0,85,230,69,0,57,12
+Desserts (with Whipped Cream),Chocolate Shake,,item,,with whipped cream,670,,20,13,0,75,230,108,2,90,12
+Desserts (with Whipped Cream),Strawberry Shake,,item,,with whipped cream,580,,20,12,0,75,200,88,<1,76,11
+Desserts (with Whipped Cream),Cookies & Cream Shake,,item,,with whipped cream,670,,28,14,0,75,330,94,1,70,12
+Desserts (with Whipped Cream),Blue Wave Shake,,item,,with whipped cream,550,,20,12,0,75,280,80,0,65,11
+Desserts (with Whipped Cream),Orange Dream Shake,,item,,with whipped cream,560,,20,12,0,75,210,82,0,69,11
+Desserts (with Whipped Cream),Salted Caramel Shake,,item,,with whipped cream,640,,21,13,0,80,750,97,0,80,12
+Desserts (with Whipped Cream),Chocolate Sundae,,item,,with whipped cream,670,,22,12,0,70,210,107,3,88,12
+Desserts (with Whipped Cream),Strawberry Sundae,,item,,with whipped cream,580,,21,12,0,70,180,87,1,87,11
+Desserts (with Whipped Cream),Vanilla Sundae,,item,,with whipped cream,490,,21,12,0,70,180,65,<1,53,10
+Desserts (with Whipped Cream),Cone,,item,,with whipped cream,210,,6,4,0,20,95,34,0,22,5
+Beverages,Pepsi,,item,,,100,,0,0,0,0,20,28,0,28,0
+Beverages,Pepsi Zero,,item,,,0,,0,0,0,0,26,0,0,0,0
+Beverages,Starry,,item,,,100,,0,0,0,0,20,26,0,26,0
+Beverages,Brisk Iced Tea Raspberry,,item,,,45,,0,0,0,0,30,12,0,12,0
+Beverages,Tropicana Fruit Punch,,item,,,110,,0,0,0,0,20,30,0,30,0
+Beverages,Tropicana Lemonade Low Sugar,,item,,,35,,0,0,0,0,105,8,0,8,0
+Beverages,Dr Pepper,,item,,,100,,0,0,0,0,35,27,0,27,0
+Beverages,Mug Root Beer,,item,,,110,,0,0,0,0,43,29,0,29,0
+Beverages,Black Iced Tea,,item,,,0,,0,0,0,0,0,<1,0,0,0
+Beverages,Tropical Tea,,item,,,0,,0,0,0,0,0,<2,0,0,0
+Beverages,Strawberry Limeade,,item,,,130,,0,0,0,0,0,32,0,30,0
+Beverages,Mug Rootbeer,,item,,,100,,0,0,0,0,40,27,0,27,0
+Beverages,Pepsi Zero Sugar,,item,,,0,,0,0,0,0,25,0,0,0,0
+Beverages,Tropicana Original Lemonade,,item,,,35,,0,0,0,0,105,8,0,8,0
+Beverages,Kids Milk,,item,,,210,,11,7,0,50,160,15,0,15,11
+Bread Options,Seeded Bun,,component,bun or bread for burgers and sandwiches (iceberg lettuce = lettuce wrap),,200,,2.5,0,0,0,310,37,1,4,6
+Bread Options,Sourdough with Butter,,component,bun or bread for burgers and sandwiches (iceberg lettuce = lettuce wrap),,390,,16,5,0,0,610,49,2,0,9
+Bread Options,Wheat Bun,,component,bun or bread for burgers and sandwiches (iceberg lettuce = lettuce wrap),,150,,2,0,0,0,230,27,2,1,5
+Bread Options,Plain Bun,,component,bun or bread for burgers and sandwiches (iceberg lettuce = lettuce wrap),,170,,2,0,0,0,260,31,1,3,5
+Bread Options,Iceberg Lettuce,,component,bun or bread for burgers and sandwiches (iceberg lettuce = lettuce wrap),,10,,0,0,0,0,10,2,1,1,1
+Dressings & Sauces,Classic Ranch Dressing,1 oz,component,dressing or sauce,,130,,14,2.5,0,10,190,1,0,<1,<1
+Dressings & Sauces,Classic Ranch Dressing,2 oz,component,dressing or sauce,,210,,22,3.5,0,15,300,2,0,<1,1
+Dressings & Sauces,BBQ Sauce,1 oz,component,dressing or sauce,,60,,0,0,0,0,380,15,0,13,0
+Dressings & Sauces,Lemon Caesar Dressing,2 oz,component,dressing or sauce,,200,,19,3.5,0,30,660,5,0,<1,2
+Dressings & Sauces,Miso Ginger Dressing,2 oz,component,dressing or sauce,,210,,17,3,0,0,520,9,0,7,0
+Dressings & Sauces,House Dressing,2 oz,component,dressing or sauce,,350,,35,4.5,0,0,370,9,0,9,0
+Dressings & Sauces,Roasted Garlic Aioli,1 oz,component,dressing or sauce,,210,,22,4,0,0,170,1,0,0,0
+Dressings & Sauces,Sweet Mustard (Vegan),1 oz,component,dressing or sauce,,160,,15,2,0,0,200,7,0,7,0
+Dressings & Sauces,Tartar,1 oz,component,dressing or sauce,,140,,14,2.5,0,15,190,2,0,2,0
+Dressings & Sauces,Teriyaki Sauce,1 oz,component,dressing or sauce,,70,,0,0,0,0,660,16,0,12,2
+Optional Items,Ahi Tuna,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,130,,0.5,0,0,45,680,0,0,0,28
+Optional Items,Beef Patty,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,150,,10,3.5,0,45,650,0,0,0,14
+Optional Items,Chicken Breast,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,180,,6,1.5,0,105,670,1,0,<1,30
+Optional Items,Sirloin Steak,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,140,,6,2.5,0,40,760,3,1,1,17
+Optional Items,Veggie Patty,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,140,,4,0,0,5,490,18,6,2,15
+Optional Items,American Cheese,1 slice,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,60,,5,3,0,15,320,2,0,0,3
+Optional Items,Apple Juice,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,100,,0,0,0,0,25,24,0,23,0
+Optional Items,Apple Sauce,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,50,,0,0,0,0,0,13,1,11,0
+Optional Items,Chunky Avocado,1 scoop,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,80,,7,1,0,0,35,4,3,0,<1
+Optional Items,Avocado Half,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,80,,8,1,0,0,0,4,3,0,<1
+Optional Items,Bacon,2 strips,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,100,,7,2.5,0,20,350,0,0,0,7
+Optional Items,Caramelized Onions,1 oz,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,25,,1.5,0,0,0,35,2,0,1,0
+Optional Items,Corn & Black Bean Salsa,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,50,,1.5,0,0,0,70,8,2,3,2
+Optional Items,Croutons,2 tbsp,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,90,,3.5,0,0,0,230,13,<1,<1,2
+Optional Items,Crumbled Cheddar Cheese,1 slice,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,80,,6,4,0,20,125,0,0,0,5
+Optional Items,Hardboiled Egg,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,70,,5,1.5,0,180,60,<1,0,<1,6
+Optional Items,Mango Salsa,2 oz,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,45,,0,0,0,0,75,10,1,8,<1
+Optional Items,Margarine,2 tsp,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,140,,14,5,0,0,110,0,0,0,0
+Optional Items,Mayo,1 tbsp,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,100,,12,2,0,5,50,0,0,0,0
+Optional Items,Onion Tanglers,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,60,,4,0.5,0,0,35,4,0,<1,0
+Optional Items,Pineapple Slice,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,20,,0,0,0,0,0,5,0,4,0
+Optional Items,Parmesan Cheese,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,70,,5,3,0,15,160,0,0,0,6
+Optional Items,Pickled Red Onion,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,10,,0,0,0,0,105,0,0,1,0
+Optional Items,Portabella Mushrooms,2 oz,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,130,,13,1,0,0,200,2,<1,1,<1
+Optional Items,Whipped Cream,2 tbsp,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,15,,1,0.5,0,5,0,1,0,1,0
+Optional Items,White American,1 slice,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,70,,5,3.5,0,0,330,1,0,<1,3
+Optional Items,Wonton Almond Mix,,component,"add-on or swap for burgers, sandwiches, salads and kids meals",,80,,5,0,0,0,150,7,1,<1,3

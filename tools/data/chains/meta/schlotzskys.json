@@ -1,0 +1,27 @@
+{
+ "chain": "Schlotzsky's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/zqt8tllj2cy0/3wkZtcobeRUvoOcOWjhR44/a2b753f659f5e4f470076c541e2df7f4/SCH_1899730_Nutritional_and_allergen_chart_2.26_v3.Digital_Upload.pdf",
+   "what": "Schlotzsky's Nutritional and Allergen Chart (2.26), linked from schlotzskys.com. Calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF text layer and checked for a full set of columns. Values are as printed, likely typos included. Serving weights are not published. Sizes are part of the item names. Three rows that print only ten values (Thousand Island 4 fl oz and two catering salad proteins) are left out.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "dressings",
+   "sides",
+   "buns and tortillas"
+  ],
+  "note": "Add dressings and sides as their own rows."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

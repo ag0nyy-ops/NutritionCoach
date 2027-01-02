@@ -1,0 +1,7674 @@
+{
+ "chain": "Mellow Mushroom",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.nutritionix.com/mellow-mushroom/menu/premium",
+   "what": "Mellow Mushroom's Interactive Nutrition Menu, hosted by its nutrition vendor Nutritionix ('Last Updated: 12/11/2026'): calories, calories from fat, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein per row.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://www.nutritionix.com/mellow-mushroom/portal",
+   "what": "Mellow Mushroom's Nutrition Portal, linked as 'Nutrition' from the mellowmushroom.com footer (e.g. https://www.mellowmushroom.com/locations/ga/rome/238-broad-st/); it links the Interactive Nutrition Menu above.",
+   "used_for": "source link"
+  }
+ ],
+ "extraction_note": "Every row of the 12/11/2026 table was copied as printed ('<1', '<5' kept). Section notes (wing flavors are sauce or rub only; pizza slices are per slice, Small = 1 of 4, Medium and Large = 1 of 8; subs use a French hoagie) are kept on their rows. Sizes in names (counts, slice sizes, half/whole/regular, tray sizes, wing counts for sauces) were moved into serving. The Toast Points row repeated under Miscellaneous with the same values is kept once (Munchies). The crust rows give only a size; their values are on the per-slice scale of the topping rows. Meats and pizza sauces are not in this table, and it prints no serving weights. Coke Zero is printed with 75 in the trans fat column and 0 sodium; kept as printed and noted. Names are as published, typos included.",
+ "ordering_model": {
+  "type": "build_your_own_pizza",
+  "component_sections": [
+   "Wing Flavors",
+   "Boneless Wing Flavors",
+   "Wing Dipping Sauce",
+   "Cheeses",
+   "Fruits & Veggies",
+   "Miscellaneous",
+   "Salad Bases",
+   "Salad Dressings"
+  ],
+  "note": "Specialty pizzas are items per slice. To build a pizza, add a crust row (per slice, by size) plus cheese and topping rows for the same slice size, times the number of slices. Wings are listed plain: add the flavor row for the same wing count and a dipping sauce row. Topping rows with no slice size are other portions (salads, subs, calzones). Subs are listed on a French hoagie; Bread Multi Grain and Hoagie Roll rows let you swap the bread."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Munchies",
+   "name": "Bruschetta",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 430,
+    "fat_g": 48,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1570,
+    "carb_g": 50,
+    "fiber_g": 5,
+    "sugar_g": 12,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Cheese Bread",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 410,
+    "fat_g": 46,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 1740,
+    "carb_g": 91,
+    "fiber_g": 8,
+    "sugar_g": 8,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Greek Feta Mellow Rollz",
+   "kind": "item",
+   "serving": "4 count",
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1730,
+    "carb_g": 103,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 38
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Greek Feta Mellow Rollz",
+   "kind": "item",
+   "serving": "8 count",
+   "nutrients": {
+    "cal": 1560,
+    "cal_from_fat": 460,
+    "fat_g": 52,
+    "sat_fat_g": 30,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 3480,
+    "carb_g": 205,
+    "fiber_g": 6,
+    "sugar_g": 21,
+    "protein_g": 76
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Magic Meatballs",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1810,
+    "carb_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Pepperoni Mellow Rollz",
+   "kind": "item",
+   "serving": "4 count",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 2010,
+    "carb_g": 99,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Pepperoni Mellow Rollz",
+   "kind": "item",
+   "serving": "8 count",
+   "nutrients": {
+    "cal": 1760,
+    "cal_from_fat": 640,
+    "fat_g": 72,
+    "sat_fat_g": 37,
+    "trans_fat_g": 0,
+    "chol_mg": 185,
+    "sodium_mg": 4040,
+    "carb_g": 199,
+    "fiber_g": 4,
+    "sugar_g": 18,
+    "protein_g": 91
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Pretzel Bites with Beer Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 2850,
+    "carb_g": 190,
+    "fiber_g": 5,
+    "sugar_g": 18,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Pretzel Bites with Spicy Beer Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1290,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 60,
+    "sodium_mg": 2950,
+    "carb_g": 191,
+    "fiber_g": 5,
+    "sugar_g": 19,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Spinach Artichoke Dip, App",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1330,
+    "carb_g": 58,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Toast Points",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 620,
+    "carb_g": 64,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Boneless Wings",
+   "kind": "item",
+   "serving": "5 count",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1230,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Boneless Wings",
+   "kind": "item",
+   "serving": "10 count",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 250,
+    "fat_g": 29,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 95,
+    "sodium_mg": 2450,
+    "carb_g": 51,
+    "fiber_g": 3,
+    "sugar_g": 0,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Boneless Wings",
+   "kind": "item",
+   "serving": "15 count",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 380,
+    "fat_g": 43,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 3680,
+    "carb_g": 76,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 67
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Wings",
+   "kind": "item",
+   "serving": "5 count",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 145,
+    "sodium_mg": 140,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Wings",
+   "kind": "item",
+   "serving": "10 count",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 600,
+    "fat_g": 67,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 285,
+    "sodium_mg": 280,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 91
+   }
+  },
+  {
+   "section": "Munchies",
+   "name": "Wings",
+   "kind": "item",
+   "serving": "15 count",
+   "nutrients": {
+    "cal": 1500,
+    "cal_from_fat": 890,
+    "fat_g": 101,
+    "sat_fat_g": 28,
+    "trans_fat_g": 0,
+    "chol_mg": 430,
+    "sodium_mg": 420,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 137
+   }
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 750,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Garlic Parmesan Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 310,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Garlic Parmesan Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 280,
+    "fat_g": 32,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 530,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Garlic Parmesan Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 640,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Honey Sriracha",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Honey Sriracha",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 970,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Honey Sriracha",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1450,
+    "carb_g": 58,
+    "fiber_g": 0,
+    "sugar_g": 54,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Hot Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 720,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Hot Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1440,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Hot Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2160,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Jerk Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 650,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Jerk Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1300,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 14,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Jerk Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1940,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 22,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Lemon Pepper Dry",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1730,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Lemon Pepper Dry",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2590,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Lemon Pepper Dry",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3460,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Lemon Pepper Wet",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1730,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Lemon Pepper Wet",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 2590,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Lemon Pepper Wet",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 3460,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Mild Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 590,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Mild Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1180,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Mild Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1760,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Teriyaki Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 680,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": "<1"
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Teriyaki Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1360,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 2
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Teriyaki Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2040,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 3
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Thai Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 640,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Thai Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1200,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 43,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Flavors",
+   "name": "Thai Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1910,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 68,
+    "protein_g": 0
+   },
+   "used_in": "wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 24,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "BBQ Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 750,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Garlic Parmesan Sauce",
+   "kind": "component",
+   "serving": "for 5 boneless wings",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 490,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Garlic Parmesan Sauce",
+   "kind": "component",
+   "serving": "for 10 boneless wings",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 330,
+    "fat_g": 38,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 790,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 18
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Garlic Parmesan Sauce",
+   "kind": "component",
+   "serving": "for 15 boneless wings",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 910,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 19
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Honey Sriracha",
+   "kind": "component",
+   "serving": "for 5 boneless wings",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 550,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Honey Sriracha",
+   "kind": "component",
+   "serving": "for 10 boneless wings",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1100,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": "<1"
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Honey Sriracha",
+   "kind": "component",
+   "serving": "for 15 boneless wings",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1100,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": "<1"
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Hot Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 960,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Hot Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1920,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Hot Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1920,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Jerk Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 720,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Jerk Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1440,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Jerk Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1440,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Lemon Pepper Dry",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1730,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Lemon Pepper Dry",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2590,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Lemon Pepper Dry",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3460,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Lemon Pepper Wet",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1730,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Lemon Pepper Wet",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 2590,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Lemon Pepper Wet",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 3460,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Mild Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 60,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 620,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Mild Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1230,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Mild Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1230,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Teriyaki Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 680,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": "<1"
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Teriyaki Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1360,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": 2
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Teriyaki Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2040,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 3
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Thai Sauce",
+   "kind": "component",
+   "serving": "for 5 wings",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 800,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Thai Sauce",
+   "kind": "component",
+   "serving": "for 10 wings",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1600,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Boneless Wing Flavors",
+   "name": "Thai Sauce",
+   "kind": "component",
+   "serving": "for 15 wings",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1600,
+    "carb_g": 61,
+    "fiber_g": 0,
+    "sugar_g": 57,
+    "protein_g": 0
+   },
+   "used_in": "boneless wings (sauce or rub only)",
+   "note": "nutrition is for sauce or rub only."
+  },
+  {
+   "section": "Wing Dipping Sauce",
+   "name": "Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": "with 5 count wings",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 380,
+    "fat_g": 42,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 840,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 7
+   },
+   "used_in": "wings"
+  },
+  {
+   "section": "Wing Dipping Sauce",
+   "name": "Ranch Dressing",
+   "kind": "component",
+   "serving": "with 5 count wings",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 400,
+    "fat_g": 46,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 650,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "used_in": "wings"
+  },
+  {
+   "section": "Wing Dipping Sauce",
+   "name": "Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": "with 10 or 15 count wings",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 750,
+    "fat_g": 85,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 1670,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 13
+   },
+   "used_in": "wings"
+  },
+  {
+   "section": "Wing Dipping Sauce",
+   "name": "Ranch Dressing",
+   "kind": "component",
+   "serving": "with 10 or 15 count wings",
+   "nutrients": {
+    "cal": 880,
+    "cal_from_fat": 810,
+    "fat_g": 91,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1290,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 7
+   },
+   "used_in": "wings"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Buffalo Chicken",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 330,
+    "cal_from_fat": 170,
+    "fat_g": 20,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 720,
+    "carb_g": 22,
+    "fiber_g": "<1",
+    "sugar_g": 2,
+    "protein_g": 16
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Buffalo Chicken",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 1350,
+    "carb_g": 60,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 30
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Buffalo Chicken",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 940,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 23
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Buffalo Chicken",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1060,
+    "carb_g": 50,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 24
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 90,
+    "fat_g": 11,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 490,
+    "carb_g": 22,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 9
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1010,
+    "carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 8,
+    "protein_g": 21
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 700,
+    "carb_g": 43,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 15
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Cheese",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 820,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 16
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Funky Q. Chicken",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 700,
+    "carb_g": 29,
+    "fiber_g": "<1",
+    "sugar_g": 9,
+    "protein_g": 15
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Funky Q. Chicken",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1270,
+    "carb_g": 70,
+    "fiber_g": 2,
+    "sugar_g": 16,
+    "protein_g": 28
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Funky Q. Chicken",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 880,
+    "carb_g": 50,
+    "fiber_g": 1,
+    "sugar_g": 12,
+    "protein_g": 21
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Funky Q. Chicken",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1030,
+    "carb_g": 58,
+    "fiber_g": 1,
+    "sugar_g": 12,
+    "protein_g": 23
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Great White",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 500,
+    "carb_g": 22,
+    "fiber_g": "<1",
+    "sugar_g": 2,
+    "protein_g": 9
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Great White",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 560,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1040,
+    "carb_g": 61,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 22
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Great White",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 710,
+    "carb_g": 43,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 15
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Great White",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 830,
+    "carb_g": 50,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 16
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Holy Shiitake Pie",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 390,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 7
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Holy Shiitake Pie",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 870,
+    "carb_g": 59,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 20
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Holy Shiitake Pie",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 610,
+    "carb_g": 42,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 14
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Holy Shiitake Pie",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 730,
+    "carb_g": 49,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 15
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "House Special",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 690,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 12
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "House Special",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1250,
+    "carb_g": 62,
+    "fiber_g": 3,
+    "sugar_g": 8,
+    "protein_g": 27
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "House Special",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 860,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 18
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "House Special",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1010,
+    "carb_g": 52,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 20
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Kosmic Karma",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 530,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 9
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Kosmic Karma",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1070,
+    "carb_g": 62,
+    "fiber_g": 3,
+    "sugar_g": 8,
+    "protein_g": 22
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Kosmic Karma",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 750,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 15
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Kosmic Karma",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 860,
+    "carb_g": 52,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 17
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Mighty Meaty",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 800,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 14
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Mighty Meaty",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 1370,
+    "carb_g": 61,
+    "fiber_g": 3,
+    "sugar_g": 8,
+    "protein_g": 28
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Mighty Meaty",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 960,
+    "carb_g": 43,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 20
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Mighty Meaty",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1120,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 21
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Pacific Rim Pizza",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 760,
+    "carb_g": 25,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 10
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Pacific Rim Pizza",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 490,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1330,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 11,
+    "protein_g": 25
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Pacific Rim Pizza",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 100,
+    "fat_g": 11,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 930,
+    "carb_g": 46,
+    "fiber_g": 2,
+    "sugar_g": 7,
+    "protein_g": 16
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Pacific Rim Pizza",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 1080,
+    "carb_g": 54,
+    "fiber_g": 2,
+    "sugar_g": 8,
+    "protein_g": 18
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Super Pepp Pizza",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 710,
+    "carb_g": 30,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 10
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Super Pepp Pizza",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 550,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1230,
+    "carb_g": 71,
+    "fiber_g": 3,
+    "sugar_g": 17,
+    "protein_g": 23
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Super Pepp Pizza",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 880,
+    "carb_g": 51,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 16
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Super Pepp Pizza",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 1020,
+    "carb_g": 58,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 17
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Veg Out Pizza",
+   "kind": "item",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 500,
+    "carb_g": 23,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 8
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Veg Out Pizza",
+   "kind": "item",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 1010,
+    "carb_g": 63,
+    "fiber_g": 4,
+    "sugar_g": 9,
+    "protein_g": 21
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Veg Out Pizza",
+   "kind": "item",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 690,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 14
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Pizza Slices",
+   "name": "Veg Out Pizza",
+   "kind": "item",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 830,
+    "carb_g": 52,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 15
+   },
+   "note": "per slice. Small = 1 of 4 slices, Medium = 1 of 8 slices, Large = 1 of 8 slices"
+  },
+  {
+   "section": "Calzones",
+   "name": "Build Your Own Calzone",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1530,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 3700,
+    "carb_g": 206,
+    "fiber_g": 6,
+    "sugar_g": 24,
+    "protein_g": 69
+   }
+  },
+  {
+   "section": "Calzones",
+   "name": "Steak and Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1820,
+    "cal_from_fat": 610,
+    "fat_g": 69,
+    "sat_fat_g": 34,
+    "trans_fat_g": 1,
+    "chol_mg": 190,
+    "sodium_mg": 3750,
+    "carb_g": 214,
+    "fiber_g": 8,
+    "sugar_g": 28,
+    "protein_g": 92
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Apple Harvest Salad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 280,
+    "fat_g": 32,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0.5,
+    "chol_mg": 45,
+    "sodium_mg": 470,
+    "carb_g": 38,
+    "fiber_g": 10,
+    "sugar_g": 24,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Asian Crunch Salad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 39,
+    "fiber_g": 5,
+    "sugar_g": 13,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Caesar Supreme Salad",
+   "kind": "item",
+   "serving": "half",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 4.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 230,
+    "carb_g": 6,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Caesar Supreme Salad",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 110,
+    "fat_g": 13,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 360,
+    "carb_g": 10,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "House Salad",
+   "kind": "item",
+   "serving": "half",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 35,
+    "fat_g": 4.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 290,
+    "carb_g": 8,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "House Salad",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 460,
+    "carb_g": 13,
+    "fiber_g": 5,
+    "sugar_g": 6,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Keep It Greek Salad",
+   "kind": "item",
+   "serving": "half",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 690,
+    "carb_g": 7,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Keep It Greek Salad",
+   "kind": "item",
+   "serving": "regular",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 170,
+    "fat_g": 20,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 1710,
+    "carb_g": 15,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Salads",
+   "name": "Mellow Cobb Salad",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 260,
+    "fat_g": 30,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 50,
+    "sodium_mg": 970,
+    "carb_g": 22,
+    "fiber_g": 9,
+    "sugar_g": 6,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "Beer Cheese Philly",
+   "kind": "item",
+   "serving": "half",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "chol_mg": 105,
+    "sodium_mg": 1080,
+    "carb_g": 38,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 30
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "Beer Cheese Philly",
+   "kind": "item",
+   "serving": "whole",
+   "nutrients": {
+    "cal": 1590,
+    "cal_from_fat": 1020,
+    "fat_g": 115,
+    "sat_fat_g": 39,
+    "trans_fat_g": 3,
+    "chol_mg": 220,
+    "sodium_mg": 2510,
+    "carb_g": 76,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 60
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "Buffalo Bang Bang Chicken Wrap",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1380,
+    "cal_from_fat": 710,
+    "fat_g": 80,
+    "sat_fat_g": 29,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 4830,
+    "carb_g": 99,
+    "fiber_g": 8,
+    "sugar_g": 3,
+    "protein_g": 63
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "Chicken Caesar Wrap",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1180,
+    "cal_from_fat": 610,
+    "fat_g": 69,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 230,
+    "sodium_mg": 1940,
+    "carb_g": 56,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 89
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "Italian Deluxe",
+   "kind": "item",
+   "serving": "half",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1550,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 20
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "Italian Deluxe",
+   "kind": "item",
+   "serving": "whole",
+   "nutrients": {
+    "cal": 1320,
+    "cal_from_fat": 860,
+    "fat_g": 97,
+    "sat_fat_g": 29,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 3030,
+    "carb_g": 70,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 36
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "Meatball Parmesan",
+   "kind": "item",
+   "serving": "half",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 340,
+    "fat_g": 39,
+    "sat_fat_g": 19,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 1770,
+    "carb_g": 41,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 38
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "Meatball Parmesan",
+   "kind": "item",
+   "serving": "whole",
+   "nutrients": {
+    "cal": 1300,
+    "cal_from_fat": 670,
+    "fat_g": 76,
+    "sat_fat_g": 38,
+    "trans_fat_g": 0,
+    "chol_mg": 240,
+    "sodium_mg": 3440,
+    "carb_g": 83,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 73
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "The Avocado",
+   "kind": "item",
+   "serving": "half",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 390,
+    "fat_g": 44,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 780,
+    "carb_g": 45,
+    "fiber_g": 9,
+    "sugar_g": 4,
+    "protein_g": 14
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Subs & Wraps",
+   "name": "The Avocado",
+   "kind": "item",
+   "serving": "whole",
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 780,
+    "fat_g": 88,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 75,
+    "sodium_mg": 1570,
+    "carb_g": 90,
+    "fiber_g": 19,
+    "sugar_g": 8,
+    "protein_g": 28
+   },
+   "note": "all nutrition values are calculated with a French hoagie. See our interactive calculator for bread alternatives."
+  },
+  {
+   "section": "Burgers",
+   "name": "Mel's All American Smashburger",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1700,
+    "cal_from_fat": 1020,
+    "fat_g": 115,
+    "sat_fat_g": 33,
+    "trans_fat_g": 2.5,
+    "chol_mg": 195,
+    "sodium_mg": 2910,
+    "carb_g": 93,
+    "fiber_g": 5,
+    "sugar_g": 21,
+    "protein_g": 48
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Apple Slices",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 25,
+    "fiber_g": 4,
+    "sugar_g": 19,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids French Bread Cheese Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 920,
+    "carb_g": 46,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids French Bread Pepperoni Pizza",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 1140,
+    "carb_g": 46,
+    "fiber_g": 4,
+    "sugar_g": 4,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Mac & Cheese",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 870,
+    "carb_g": 27,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Naked Boneless Wings",
+   "kind": "item",
+   "serving": "4 count",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1030,
+    "carb_g": 21,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 19
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Tots",
+   "kind": "item",
+   "serving": "4 oz",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1850,
+    "carb_g": 23,
+    "fiber_g": 3,
+    "sugar_g": 1,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Kids",
+   "name": "Kids Tots",
+   "kind": "item",
+   "serving": "6 oz",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 180,
+    "fat_g": 21,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2100,
+    "carb_g": 34,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Gluten Free Brownie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 140,
+    "carb_g": 42,
+    "fiber_g": 3,
+    "sugar_g": 31,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Mary Jane's Triple Chocolate Brownie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 65,
+    "sodium_mg": 170,
+    "carb_g": 68,
+    "fiber_g": 4,
+    "sugar_g": 50,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Peanut Butter Cookie made with Reese's Peanut Butter Cups",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 380,
+    "carb_g": 61,
+    "fiber_g": 4,
+    "sugar_g": 41,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Sugar Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 350,
+    "carb_g": 79,
+    "fiber_g": 1,
+    "sugar_g": 42,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Time for a Sundae with Brownie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 410,
+    "fat_g": 46,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 85,
+    "sodium_mg": 240,
+    "carb_g": 100,
+    "fiber_g": 4,
+    "sugar_g": 56,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Time for a Sundae with Peanut Butter Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1030,
+    "cal_from_fat": 520,
+    "fat_g": 59,
+    "sat_fat_g": 24,
+    "trans_fat_g": 0,
+    "chol_mg": 45,
+    "sodium_mg": 460,
+    "carb_g": 112,
+    "fiber_g": 5,
+    "sugar_g": 64,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Time for a Sundae with Sugar Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1010,
+    "cal_from_fat": 440,
+    "fat_g": 50,
+    "sat_fat_g": 28,
+    "trans_fat_g": 1,
+    "chol_mg": 140,
+    "sodium_mg": 430,
+    "carb_g": 130,
+    "fiber_g": 2,
+    "sugar_g": 65,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Time for a Sundae with Triple Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1030,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 26,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 550,
+    "carb_g": 135,
+    "fiber_g": 4,
+    "sugar_g": 72,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Triple Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 470,
+    "carb_g": 84,
+    "fiber_g": 3,
+    "sugar_g": 49,
+    "protein_g": 6
+   }
+  },
+  {
+   "section": "Cheeses",
+   "name": "Bleu Cheese",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 370,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Bleu Cheese",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 115,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Bleu Cheese",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 95,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Bleu Cheese",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 95,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Follow Your Heart® Dairy-Free Cheese",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 300,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Follow Your Heart® Dairy-Free Cheese",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Follow Your Heart® Dairy-Free Cheese",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Follow Your Heart® Dairy-Free Cheese",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Follow Your Heart® Dairy-Free Cheese",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Fresh Mozzarella",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 45,
+    "fat_g": 4.5,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 75,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 5
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Fresh Mozzarella",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Fresh Mozzarella",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Fresh Mozzarella",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Fresh Mozzarella",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Grated",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 180,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Grated",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Grated",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 10,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Grated",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Grated",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Shaved",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 60,
+    "fat_g": 8,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 390,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Shaved",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Shaved",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Parmesan, Shaved",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 40,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Provolone",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 200,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Provolone",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 30,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Provolone",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Provolone",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Provolone",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Seasoned Ricotta Cheese Blend",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 150,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 2
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Seasoned Ricotta Cheese Blend",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Seasoned Ricotta Cheese Blend",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Seasoned Ricotta Cheese Blend",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Seasoned Ricotta Cheese Blend",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sharp Cheddar",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 180,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 6
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sharp Cheddar",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 70,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sharp Cheddar",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sharp Cheddar",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sharp Cheddar",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sheep's Milk Feta",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 270,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sheep's Milk Feta",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sheep's Milk Feta",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 85,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sheep's Milk Feta",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 70,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Sheep's Milk Feta",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 70,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Shredded Mozzarella",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 190,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Shredded Mozzarella",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Shredded Mozzarella",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Shredded Mozzarella",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 35,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Shredded Mozzarella",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 50,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Swiss Cheese",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 90,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 14
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Wisconsin Aged White Cheddar",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0.5,
+    "chol_mg": 25,
+    "sodium_mg": 180,
+    "carb_g": "<1",
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Wisconsin Aged White Cheddar",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 30,
+    "fat_g": 3,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 70,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Wisconsin Aged White Cheddar",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Cheeses",
+   "name": "Wisconsin Aged White Cheddar",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Artichoke Hearts",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Artichoke Hearts",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Artichoke Hearts",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Artichoke Hearts",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Avocado",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 5,
+    "fiber_g": 4,
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Banana Peppers",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 790,
+    "carb_g": "<1",
+    "fiber_g": "<1",
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Banana Peppers",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Banana Peppers",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Banana Peppers",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 200,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Black Olives",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 35,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 250,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Black Olives",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Black Olives",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Black Olives",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Candied Pecans",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 9,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 3
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Caramelized Onions",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Caramelized Onions",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Caramelized Onions",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Caramelized Onions",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Cucumbers",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Dried Cherries",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 23,
+    "fiber_g": 1,
+    "sugar_g": 20,
+    "protein_g": 1
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Fresh Basil",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Fresh Basil",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Fresh Basil",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Fresh Basil",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Garlic",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 5,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 1
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Garlic",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Garlic",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Garlic",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Garlic Roasted Red Peppers",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 20,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Garlic Roasted Red Peppers",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Garlic Roasted Red Peppers",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Garlic Roasted Red Peppers",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Green Olives",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 40,
+    "fat_g": 4,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 460,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Green Olives",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 115,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Green Olives",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Green Olives",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 5,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Green Peppers",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Green Peppers",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Green Peppers",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Green Peppers",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Grillo's Pickles",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Grillo's Pickles",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Grillo's Pickles",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Iceberg Lettuce",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Jalapeno Peppers",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Jalapeno Peppers",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 160,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Jalapeno Peppers",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Jalapeno Peppers",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Kalamata Olives",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Kalamata Olives",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Kalamata Olives",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Kalamata Olives",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Mushrooms",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Mushrooms",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Mushrooms",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Mushrooms",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Onions",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Onions",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Onions",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Onions",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Pepperoncini",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 490,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Pineapple",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 15,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Pineapple",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Pineapple",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Pineapple",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Portobello Mushrooms",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Portobello Mushrooms",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Portobello Mushrooms",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Portobello Mushrooms",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roasted Mushroom Trio",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roasted Mushroom Trio",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roasted Mushroom Trio",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roasted Mushroom Trio",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roasted Tomatoes",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roasted Tomatoes",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 35,
+    "fat_g": 4.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roasted Tomatoes",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roasted Tomatoes",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roma Tomatoes",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 1,
+    "protein_g": "<1"
+   },
+   "used_in": "topping (portion with no pizza size given)"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roma Tomatoes",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roma Tomatoes",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Roma Tomatoes",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": "<1",
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Spinach",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": "<1",
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Spinach",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Fruits & Veggies",
+   "name": "Spinach",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "build-your-own pizza topping, per slice"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Baked Pizza Crust",
+   "kind": "component",
+   "serving": "large",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 570,
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 10
+   },
+   "used_in": "build-your-own pizza crust",
+   "note": "the table gives the size only; values are on the per-slice scale of the topping rows"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Baked Pizza Crust",
+   "kind": "component",
+   "serving": "medium",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 400,
+    "carb_g": 39,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 7
+   },
+   "used_in": "build-your-own pizza crust",
+   "note": "the table gives the size only; values are on the per-slice scale of the topping rows"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Baked Pizza Crust",
+   "kind": "component",
+   "serving": "small",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 20,
+    "fat_g": 2.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 520,
+    "carb_g": 47,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 9
+   },
+   "used_in": "build-your-own pizza crust",
+   "note": "the table gives the size only; values are on the per-slice scale of the topping rows"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Baked Pizza Thin Crust",
+   "kind": "component",
+   "serving": "large",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 510,
+    "carb_g": 49,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 9
+   },
+   "used_in": "build-your-own pizza crust",
+   "note": "the table gives the size only; values are on the per-slice scale of the topping rows"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Baked Pizza Thin Crust",
+   "kind": "component",
+   "serving": "medium",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 330,
+    "carb_g": 33,
+    "fiber_g": "<1",
+    "sugar_g": 3,
+    "protein_g": 6
+   },
+   "used_in": "build-your-own pizza crust",
+   "note": "the table gives the size only; values are on the per-slice scale of the topping rows"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Baked Pizza Thin Crust",
+   "kind": "component",
+   "serving": "small",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 15,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 420,
+    "carb_g": 38,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 7
+   },
+   "used_in": "build-your-own pizza crust",
+   "note": "the table gives the size only; values are on the per-slice scale of the topping rows"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Black Truffle Oil",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 25,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Black Truffle Oil",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on, per slice"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Black Truffle Oil",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on, per slice"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Black Truffle Oil",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on, per slice"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Black Truffle Oil",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on, per slice"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Bread Multi Grain",
+   "kind": "component",
+   "serving": "half",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 500,
+    "carb_g": 37,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 7
+   },
+   "used_in": "sub bread"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Bread Multi Grain",
+   "kind": "component",
+   "serving": "whole",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 50,
+    "fat_g": 5,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1000,
+    "carb_g": 74,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 14
+   },
+   "used_in": "sub bread"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Croutons",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 190,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 4
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Gluten Free Crust",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 25,
+    "fat_g": 3,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 180,
+    "carb_g": 18,
+    "fiber_g": "<1",
+    "sugar_g": 2,
+    "protein_g": "<1"
+   },
+   "used_in": "build-your-own pizza crust (gluten free)"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Hoagie Roll",
+   "kind": "component",
+   "serving": "half",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 15,
+    "fat_g": 1.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 360,
+    "carb_g": 30,
+    "fiber_g": "<1",
+    "sugar_g": "<1",
+    "protein_g": 6
+   },
+   "used_in": "sub bread"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Hoagie Roll",
+   "kind": "component",
+   "serving": "whole",
+   "nutrients": {
+    "cal": 320,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 720,
+    "carb_g": 60,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 11
+   },
+   "used_in": "sub bread"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Olive Oil",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 130,
+    "fat_g": 14,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Olive Oil",
+   "kind": "component",
+   "serving": "gluten free slice",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on, per slice"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Olive Oil",
+   "kind": "component",
+   "serving": "large slice (1 of 8)",
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 40,
+    "fat_g": 4.5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on, per slice"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Olive Oil",
+   "kind": "component",
+   "serving": "medium slice (1 of 8)",
+   "nutrients": {
+    "cal": 45,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 0.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on, per slice"
+  },
+  {
+   "section": "Miscellaneous",
+   "name": "Olive Oil",
+   "kind": "component",
+   "serving": "small slice (1 of 4)",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 30,
+    "fat_g": 3.5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "pizza or dish add-on, per slice"
+  },
+  {
+   "section": "Salad Bases",
+   "name": "Romaine",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 6,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Bases",
+   "name": "Spring Mix",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 40,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 6,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 0
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Balsamic Vinaigrette Salad Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 790,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": "<1"
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Bleu Cheese Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 770,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 6
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Caesar Salad Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 820,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 4
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Creamy Asian Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 130,
+    "fat_g": 15,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 5,
+    "sodium_mg": 970,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 20,
+    "protein_g": "<1"
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Esperanza Salad Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 420,
+    "fat_g": 48,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 35,
+    "sodium_mg": 780,
+    "carb_g": 2,
+    "fiber_g": "<1",
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Greek Feta Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 210,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 900,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Oil & Vinegar",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 390,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Salad Dressings",
+   "name": "Ranch Dressing",
+   "kind": "component",
+   "serving": null,
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 370,
+    "fat_g": 42,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 600,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 3
+   },
+   "used_in": "salads"
+  },
+  {
+   "section": "Beverages",
+   "name": "1% Chocolate Milk",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 25,
+    "fat_g": 2.5,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 220,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "2% Milk",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 45,
+    "fat_g": 5,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 135,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Abita Root Beer",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Caffeine Free",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Red Creme",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 90,
+    "carb_g": 69,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Barq's Root Beer",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 125,
+    "carb_g": 81,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Brewed Iced Tea (Sweet)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 55,
+    "fiber_g": 0,
+    "sugar_g": 55,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Brewed Iced Tea (Unweet)",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 5,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Cherry Coke",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 76,
+    "fiber_g": 0,
+    "sugar_g": 76,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Coca-Cola",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 80,
+    "carb_g": 73,
+    "fiber_g": 0,
+    "sugar_g": 73,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Coke Zero",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 75,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "note": "as printed: 75 sits in the trans fat column and sodium is 0 (Diet Coke shows 75 mg sodium)"
+  },
+  {
+   "section": "Beverages",
+   "name": "Diet Coke",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Dr. Pepper",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 71,
+    "fiber_g": 0,
+    "sugar_g": 69,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Fanta Orange",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 80,
+    "fiber_g": 0,
+    "sugar_g": 80,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "HI-C Fruit Punch",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 76,
+    "fiber_g": 0,
+    "sugar_g": 76,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "HI-C Pink Lemonade",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 110,
+    "carb_g": 68,
+    "fiber_g": 0,
+    "sugar_g": 68,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Mello Yellow",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 70,
+    "carb_g": 72,
+    "fiber_g": 0,
+    "sugar_g": 72,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Minutemaide Lemonade",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 150,
+    "carb_g": 60,
+    "fiber_g": 0,
+    "sugar_g": 60,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Pibb Xtra",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 70,
+    "fiber_g": 0,
+    "sugar_g": 70,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Powerade Fruit Punch",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Powerade Mountain Blast",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 230,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 33,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "San Pellegrino Sparkling Water",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Seagram's Ginger Ale",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 95,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 51,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Sprite",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 100,
+    "carb_g": 59,
+    "fiber_g": 0,
+    "sugar_g": 59,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beverages",
+   "name": "Strawberry Lemon-Limeade",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Bruschetta Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 3170,
+    "cal_from_fat": 1690,
+    "fat_g": 191,
+    "sat_fat_g": 68,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 6850,
+    "carb_g": 291,
+    "fiber_g": 27,
+    "sugar_g": 33,
+    "protein_g": 78
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Bruschetta Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 1780,
+    "cal_from_fat": 890,
+    "fat_g": 101,
+    "sat_fat_g": 37,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 3730,
+    "carb_g": 178,
+    "fiber_g": 16,
+    "sugar_g": 18,
+    "protein_g": 45
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Caesar Salad Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 4400,
+    "cal_from_fat": 3360,
+    "fat_g": 380,
+    "sat_fat_g": 97,
+    "trans_fat_g": 2,
+    "chol_mg": 405,
+    "sodium_mg": 7340,
+    "carb_g": 149,
+    "fiber_g": 39,
+    "sugar_g": 21,
+    "protein_g": 127
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Caesar Salad Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 2610,
+    "cal_from_fat": 1910,
+    "fat_g": 216,
+    "sat_fat_g": 61,
+    "trans_fat_g": 1.5,
+    "chol_mg": 260,
+    "sodium_mg": 4340,
+    "carb_g": 98,
+    "fiber_g": 26,
+    "sugar_g": 13,
+    "protein_g": 87
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "California Club",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 1090,
+    "carb_g": 44,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Caprese Sandwich",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 18,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1100,
+    "carb_g": 57,
+    "fiber_g": 5,
+    "sugar_g": 14,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Enlightened Spinach Salad Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 4240,
+    "cal_from_fat": 1930,
+    "fat_g": 219,
+    "sat_fat_g": 57,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 3760,
+    "carb_g": 513,
+    "fiber_g": 68,
+    "sugar_g": 267,
+    "protein_g": 102
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Enlightened Spinach Salad Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 2620,
+    "cal_from_fat": 1180,
+    "fat_g": 134,
+    "sat_fat_g": 36,
+    "trans_fat_g": 0,
+    "chol_mg": 115,
+    "sodium_mg": 2380,
+    "carb_g": 318,
+    "fiber_g": 43,
+    "sugar_g": 167,
+    "protein_g": 64
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Greek Salad Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 4530,
+    "cal_from_fat": 3240,
+    "fat_g": 367,
+    "sat_fat_g": 85,
+    "trans_fat_g": 0,
+    "chol_mg": 385,
+    "sodium_mg": 18940,
+    "carb_g": 178,
+    "fiber_g": 60,
+    "sugar_g": 57,
+    "protein_g": 81
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Greek Salad Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 2520,
+    "cal_from_fat": 1800,
+    "fat_g": 203,
+    "sat_fat_g": 51,
+    "trans_fat_g": 0,
+    "chol_mg": 235,
+    "sodium_mg": 12260,
+    "carb_g": 113,
+    "fiber_g": 40,
+    "sugar_g": 38,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "House Salad Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 1290,
+    "cal_from_fat": 580,
+    "fat_g": 66,
+    "sat_fat_g": 30,
+    "trans_fat_g": 0,
+    "chol_mg": 125,
+    "sodium_mg": 4160,
+    "carb_g": 95,
+    "fiber_g": 29,
+    "sugar_g": 27,
+    "protein_g": 79
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "House Salad Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 380,
+    "fat_g": 43,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 2730,
+    "carb_g": 57,
+    "fiber_g": 18,
+    "sugar_g": 17,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Little Italy",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 1300,
+    "cal_from_fat": 740,
+    "fat_g": 84,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 170,
+    "sodium_mg": 3000,
+    "carb_g": 87,
+    "fiber_g": 8,
+    "sugar_g": 12,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Mini Mary Jane's Triple Chocolate Brownie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": 15,
+    "sodium_mg": 40,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Mini Peanut Butter Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 2.5,
+    "trans_fat_g": 0,
+    "chol_mg": "<5",
+    "sodium_mg": 95,
+    "carb_g": 15,
+    "fiber_g": 1,
+    "sugar_g": 10,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Mini Sugar Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 90,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Mini Triple Chocolate Chunk Cookie",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 3.5,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 120,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Multigrain Ciabatta",
+   "kind": "item",
+   "serving": null,
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 320,
+    "carb_g": 39,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Pretzel Bites Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 5250,
+    "cal_from_fat": 1410,
+    "fat_g": 160,
+    "sat_fat_g": 70,
+    "trans_fat_g": 4,
+    "chol_mg": 290,
+    "sodium_mg": 12380,
+    "carb_g": 762,
+    "fiber_g": 18,
+    "sugar_g": 74,
+    "protein_g": 191
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Pretzel Bites Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 2620,
+    "cal_from_fat": 710,
+    "fat_g": 80,
+    "sat_fat_g": 35,
+    "trans_fat_g": 2,
+    "chol_mg": 145,
+    "sodium_mg": 6190,
+    "carb_g": 381,
+    "fiber_g": 9,
+    "sugar_g": 37,
+    "protein_g": 96
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Spinach Artichoke Dip Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 4550,
+    "cal_from_fat": 2340,
+    "fat_g": 265,
+    "sat_fat_g": 144,
+    "trans_fat_g": 3,
+    "chol_mg": 580,
+    "sodium_mg": 10350,
+    "carb_g": 356,
+    "fiber_g": 34,
+    "sugar_g": 28,
+    "protein_g": 206
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Spinach Artichoke Dip Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 2280,
+    "cal_from_fat": 1170,
+    "fat_g": 132,
+    "sat_fat_g": 72,
+    "trans_fat_g": 1.5,
+    "chol_mg": 290,
+    "sodium_mg": 5170,
+    "carb_g": 178,
+    "fiber_g": 17,
+    "sugar_g": 14,
+    "protein_g": 103
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Wings with Bleu Cheese Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 7150,
+    "cal_from_fat": 4830,
+    "fat_g": 547,
+    "sat_fat_g": 140,
+    "trans_fat_g": 0,
+    "chol_mg": 1635,
+    "sodium_mg": 5650,
+    "carb_g": 45,
+    "fiber_g": 6,
+    "sugar_g": 18,
+    "protein_g": 492
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Wings with Bleu Cheese Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 4080,
+    "cal_from_fat": 2710,
+    "fat_g": 307,
+    "sat_fat_g": 79,
+    "trans_fat_g": 0,
+    "chol_mg": 960,
+    "sodium_mg": 2980,
+    "carb_g": 24,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 292
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Wings with Ranch Tray",
+   "kind": "item",
+   "serving": "large tray",
+   "nutrients": {
+    "cal": 7200,
+    "cal_from_fat": 4970,
+    "fat_g": 563,
+    "sat_fat_g": 127,
+    "trans_fat_g": 0,
+    "chol_mg": 1585,
+    "sodium_mg": 4730,
+    "carb_g": 41,
+    "fiber_g": 6,
+    "sugar_g": 13,
+    "protein_g": 471
+   }
+  },
+  {
+   "section": "Catering",
+   "name": "Wings with Ranch Tray",
+   "kind": "item",
+   "serving": "small tray",
+   "nutrients": {
+    "cal": 4110,
+    "cal_from_fat": 2790,
+    "fat_g": 315,
+    "sat_fat_g": 73,
+    "trans_fat_g": 0,
+    "chol_mg": 935,
+    "sodium_mg": 2520,
+    "carb_g": 22,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 281
+   }
+  }
+ ],
+ "counts": {
+  "items": 150,
+  "components": 233
+ }
+}

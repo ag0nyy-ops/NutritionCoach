@@ -1,0 +1,25 @@
+{
+ "chain": "Uno Pizzeria & Grill",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.unos.com/wp-content/uploads/2025/10/nutrition_uno.pdf",
+   "what": "Uno nutrition information PDF, 'information as of July, 2021', served from unos.com.",
+   "used_for": "all rows"
+  }
+ ],
+ "extraction_note": "Read from the PDF's text layer, one row per line, values as printed; pizzas are per slice. The guide is dated July 2021, so values may be out of date. Values that look like typos (such as calories from fat on several desserts and sandwiches) are kept as published.",
+ "ordering_model": {
+  "type": "items_with_choices",
+  "component_sections": [
+   "sauces, dressings and choices of meat"
+  ],
+  "note": "Dishes that come with a choice of sides are listed without them; add a side row."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

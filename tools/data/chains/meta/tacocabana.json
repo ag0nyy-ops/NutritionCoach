@@ -1,0 +1,16 @@
+{
+ "chain": "Taco Cabana",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.tacocabana.com/wp-content/uploads/2025/01/TacoCabana_NutritionalGuide_Jan_2025_R2_LR_M.pdf", "what": "Taco Cabana 'Nutritional Guide' (7 pages, Jan 2025 R2, (c)2025 Texas Taco Cabana, L.P.); https://www.tacocabana.com/nutrition, the 'Nutrition' link on https://www.tacocabana.com/, opens this PDF.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed. Bold headings are doubled in the text layer and were undoubled. The first row on each of pages 2-7 is overlaid with invisible glyphs; those six rows (2 Egg Ranchero & Cheese Tacos, Jr. Cabana Bowl shredded chicken, Honey Sauce, Chorizo & Egg breakfast burrito, and the kids sizes of Diet Dr Pepper without ice and Mug Root Beer with ice) were read glyph by glyph. Sized items print the name once between their size rows; each size became its own row with the size in serving. The guide's serving-size column (ounces; fluid ounces for drinks) is in serving. Group-meal rows marked * (with sides) keep that mark as a note; Taco Duo rows are named Soft or Crispy from the duo sub-labels. Section notes ('includes ...', 'add choice of ...') are kept on each row. Flauta, chip and allergen columns are as printed; the guide has no calories-from-fat column. Allergen marks are kept in raw only. Values are as printed ('<1'); some guide values look off (e.g. Chicken Flautas carbs scale 37 g per flauta, Burrito Beef sodium 248) and were not changed.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Add-ons"],
+  "note": "Cabana bowls and burritos are listed without beans: add a Refried Beans or Black Beans row from the same section. Plates and combos are listed as their base (rice/lettuce/guacamole/tortillas, or chips and dip): add the chosen tacos, flautas or enchiladas. Enchiladas are listed without topping; topping rows are components. The Cabana Salad is listed with Salsa Ranch; add a protein row."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

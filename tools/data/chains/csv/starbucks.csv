@@ -1,6 +1,292 @@
-section,name,serving,serving_g,serving_fl_oz,cal,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g,caffeine_mg,kind,note
-Hot Coffee & Espresso,Caffè Latte,Venti,,20,250,9,6,0,40,220,24,0,23,16,150,item,"Size shown by the product nutrition page. Ingredients: milk, brewed espresso. Caffeine approximate per Starbucks"
-Hot Coffee & Espresso,Flat White,Tall,,12,170,9,5,0,25,115,14,0,13,9,130,item,"Size shown by the product nutrition page. Whole milk, ristretto shots. Caffeine approximate per Starbucks"
-Frappuccino Blended Beverages,Coffee Frappuccino® Blended Beverage,Grande,,16,230,3,2,0,10,230,46,0,45,3,95,item,Caffeine approximate per Starbucks
-Protein Beverages,Iced Vanilla Protein Latte,Grande,,16,270,4,2.5,0,15,125,31,0,29,29,150,item,"Milk, vanilla syrup, espresso, whey protein powder. Caffeine approximate per Starbucks"
-Breakfast,"Sausage, Cheddar & Egg Sandwich",1 serving,157,,480,29,10,0,165,890,34,1,2,18,,item,
+section,name,serving,serving_g,kind,note,cal,cal_from_fat,fat_g,sat_fat_g,trans_fat_g,chol_mg,sodium_mg,carb_g,fiber_g,sugar_g,protein_g,caffeine_mg
+Hot Coffee & Espresso,Peppermint Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),440,140,16,10,0,45,140,63,4,54,13,175
+Hot Coffee & Espresso,Caramel Brulée Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),410,120,14,9,0.5,50,340,61,0,48,12,150
+Hot Coffee & Espresso,Blonde Roast - Starbucks® Christmas Blonde,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,1,315
+Hot Coffee & Espresso,Medium Roast - Pike Place® Roast,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,1,315
+Hot Coffee & Espresso,Featured Dark Roast - Starbucks® Christmas Blend,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,1,315
+Hot Coffee & Espresso,Half-Caff – Pike Place® Roast,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,1,170
+Hot Coffee & Espresso,Decaf Roast - Pike Place® Roast,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,1,25
+Hot Coffee & Espresso,Caffè Misto,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),110,35,4,2,0,15,100,10,0,10,7,150
+Hot Coffee & Espresso,Caffè Americano,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),15,0,0,0,0,0,10,2,0,0,1,225
+Hot Coffee & Espresso,Caffè Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),190,70,7,4.5,0,30,170,19,0,18,13,150
+Hot Coffee & Espresso,Tiramisu Velvet Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),460,170,19,12,0.5,60,180,65,5,55,11,115
+Hot Coffee & Espresso,Sugar Cookie Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),260,60,6,4,0,25,180,39,0,37,11,170
+Hot Coffee & Espresso,Gingerbread Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),310,120,14,9,0.5,50,160,35,0,33,12,170
+Hot Coffee & Espresso,Pumpkin Spice Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),390,130,14,9,0.5,50,230,52,0,50,14,150
+Hot Coffee & Espresso,Pecan Crunch Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),260,60,6,4,0,25,250,39,0,37,11,170
+Hot Coffee & Espresso,Lavender Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),240,60,7,4.5,0,30,280,33,0,32,12,150
+Hot Coffee & Espresso,Toasted Coconut Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),230,60,6,4,0,25,160,31,0,30,11,150
+Hot Coffee & Espresso,Pistachio Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),320,80,9,5,0,25,310,48,0,45,12,150
+Hot Coffee & Espresso,Vanilla Protein Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),310,60,6,4,0,25,160,36,0,34,27,150
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Vanilla Syrup,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),230,60,6,4,0,25,160,17,0,15,27,150
+Hot Coffee & Espresso,Caramel Protein Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),320,60,6,4,0,25,170,38,0,37,27,150
+Hot Coffee & Espresso,Cinnamon Dolce Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),340,130,14,9,0.5,50,160,43,0,40,12,150
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Caramel Syrup,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),230,60,6,4,0,25,170,17,0,15,27,150
+Hot Coffee & Espresso,Starbucks® Blonde Vanilla Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),250,60,6,3.5,0,25,150,37,0,35,12,170
+Hot Coffee & Espresso,Cappuccino,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,45,5,3,0,20,120,14,0,12,9,150
+Hot Coffee & Espresso,Caffè Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),370,140,15,10,0,45,150,43,4,35,14,175
+Hot Coffee & Espresso,Snowcap Marshmallow Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),530,180,20,13,0.5,60,270,76,6,66,13,125
+Hot Coffee & Espresso,Peppermint White Chocolate Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),480,160,18,12,0.5,50,230,68,0,66,14,150
+Hot Coffee & Espresso,White Chocolate Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),390,150,17,11,0.5,50,220,47,0,46,13,150
+Hot Coffee & Espresso,Espresso Macchiato,Doppio 1.6 fl oz,,item,caffeine is approximate (per Starbucks),15,0,0,0,0,0,0,2,0,0,1,150
+Hot Coffee & Espresso,Caramel Macchiato,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),250,60,7,4.5,0,25,150,35,0,33,10,150
+Hot Coffee & Espresso,Flat White,Tall 12 fl oz,,item,caffeine is approximate (per Starbucks),170,80,9,5,0,25,115,14,0,13,9,130
+Hot Coffee & Espresso,Cortado,Short 8 fl oz,,item,caffeine is approximate (per Starbucks),90,40,4.5,2.5,0,15,60,8,0,6,5,230
+Hot Coffee & Espresso,Pecan Cortado,Short 8 fl oz,,item,caffeine is approximate (per Starbucks),130,35,4,2.5,0,10,110,19,0,17,5,230
+Hot Coffee & Espresso,Pistachio Cortado,Short 8 fl oz,,item,caffeine is approximate (per Starbucks),150,45,5,2.5,0,10,140,22,0,19,5,230
+Hot Coffee & Espresso,Brown Sugar Oatmilk Cortado,Short 8 fl oz,,item,caffeine is approximate (per Starbucks),130,30,3.5,0,0,0,125,24,1,14,1,230
+Hot Coffee & Espresso,Espresso,Doppio 1.5 fl oz,,item,caffeine is approximate (per Starbucks),10,0,0,0,0,0,0,2,0,0,1,150
+Hot Coffee & Espresso,Espresso Con Panna,Doppio 1.5 fl oz,,item,caffeine is approximate (per Starbucks),35,25,2.5,1.5,0,10,0,2,0,0,1,150
+Hot Coffee & Espresso,Coffee Traveler – Pike Place® Roast,Traveler 8 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,1,155
+Hot Coffee & Espresso,Coffee Traveler – Decaf Pike Place® Roast,Traveler 8 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,1,15
+Cold Coffee & Espresso,Iced Sugar Cookie Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),210,40,4,2.5,0,15,130,34,0,31,8,195
+Cold Coffee & Espresso,Iced Snowcap Marshmallow Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),500,170,19,12,0.5,55,250,74,6,63,10,125
+Cold Coffee & Espresso,Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,15,0,0,0,0,205
+Cold Coffee & Espresso,Tiramisu Velvet Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),330,140,16,10,0.5,50,80,46,6,37,3,190
+Cold Coffee & Espresso,Pumpkin Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),250,110,12,8,0,40,55,31,0,31,3,185
+Cold Coffee & Espresso,Vanilla Protein Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),300,140,16,10,0.5,50,55,23,0,23,17,205
+Cold Coffee & Espresso,Toasted Coconut Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),240,120,13,9,0,40,40,27,0,27,2,185
+Cold Coffee & Espresso,Pistachio Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),250,120,13,8,0,40,100,33,0,32,2,185
+Cold Coffee & Espresso,Vanilla Sweet Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),110,50,5,3.5,0,15,20,14,0,14,1,185
+Cold Coffee & Espresso,Salted Caramel Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),240,130,14,9,0,45,350,26,0,26,2,185
+Cold Coffee & Espresso,Chocolate Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),240,120,14,9,0.5,40,30,26,1,25,3,190
+Cold Coffee & Espresso,Nondairy Vanilla Sweet Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),100,35,4,0,0,0,25,14,0,13,1,185
+Cold Coffee & Espresso,Nondairy Salted Caramel Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),150,60,6,0,0,0,230,19,0,19,2,185
+Cold Coffee & Espresso,Cold Brew with Nondairy Vanilla Sweet Cream Cold Foam,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),160,80,8,0.5,0,0,35,19,0,18,3,185
+Cold Coffee & Espresso,Nondairy Chocolate Cream Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),190,80,9,1,0,0,35,24,1,22,3,190
+Cold Coffee & Espresso,Nitro Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,0,280
+Cold Coffee & Espresso,Vanilla Sweet Cream Nitro Cold Brew,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),70,50,5,3.5,0,15,20,4,0,4,1,265
+Cold Coffee & Espresso,Iced Coffee,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,10,0,0,0,0,185
+Cold Coffee & Espresso,Iced Shaken Espresso,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),100,20,2,1,0,5,50,17,0,14,4,225
+Cold Coffee & Espresso,Iced Pumpkin Cream Shaken Espresso,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),310,120,14,8,0,40,160,44,1,37,4,255
+Cold Coffee & Espresso,Iced Vanilla Protein Cream Shaken Espresso,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),410,180,20,10,0.5,50,190,41,2,28,19,255
+Cold Coffee & Espresso,Iced Brown Sugar Oatmilk Shaken Espresso,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),150,40,4.5,0,0,0,150,27,2,15,2,255
+Cold Coffee & Espresso,Iced Hazelnut Oatmilk Shaken Espresso,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),150,40,4.5,0,0,0,60,27,1,16,2,255
+Cold Coffee & Espresso,Iced Espresso,Doppio 1.5 fl oz,,item,caffeine is approximate (per Starbucks),10,0,0,0,0,0,0,2,0,0,1,150
+Cold Coffee & Espresso,Iced Caffè Americano,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),15,0,0,0,0,0,15,2,0,0,1,225
+Cold Coffee & Espresso,Aerocano,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),15,0,0,0,0,0,10,2,0,0,1,225
+Cold Coffee & Espresso,Caramel Aerocano,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),80,0,0,0,0,0,10,18,0,16,1,225
+Cold Coffee & Espresso,Iced Caffè Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),130,40,4.5,2.5,0,20,115,13,0,11,8,150
+Cold Coffee & Espresso,Iced Tiramisu Velvet Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),470,180,20,13,0.5,65,170,67,6,56,11,115
+Cold Coffee & Espresso,Iced Caramel Brulée Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),400,140,16,10,0.5,55,290,56,0,44,8,150
+Cold Coffee & Espresso,Iced Gingerbread Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),300,140,16,10,0.5,55,120,30,0,28,9,170
+Cold Coffee & Espresso,Iced Cinnamon Dolce Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),300,110,13,8,0,45,115,38,0,35,8,150
+Cold Coffee & Espresso,Iced Pumpkin Spice Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),370,140,16,10,0.5,55,190,47,0,45,11,150
+Cold Coffee & Espresso,Iced Banana Bread Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),360,130,15,9,0.5,50,180,49,0,47,9,170
+Cold Coffee & Espresso,Iced Pecan Crunch Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),380,170,19,12,0.5,60,230,45,0,43,10,170
+Cold Coffee & Espresso,Iced Lavender Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),180,40,4.5,3,0,20,230,27,0,25,8,150
+Cold Coffee & Espresso,Iced Toasted Coconut Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),170,40,4,2.5,0,15,115,26,0,24,8,150
+Cold Coffee & Espresso,Iced Pistachio Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),260,60,6,3.5,0,15,260,42,0,40,9,150
+Cold Coffee & Espresso,Iced Starbucks® Blonde Vanilla Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),190,35,4,2,0,15,100,30,0,28,7,170
+Cold Coffee & Espresso,Iced Vanilla Protein Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),270,40,4,2.5,0,15,125,31,0,29,29,150
+Cold Coffee & Espresso,Iced Protein Latte with Sugar-Free Vanilla Syrup,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),200,40,4,2.5,0,15,125,12,0,9,29,150
+Cold Coffee & Espresso,Iced Caramel Protein Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),280,40,4,2.5,0,15,125,33,0,31,29,150
+Cold Coffee & Espresso,Iced Protein Latte with Sugar-Free Caramel Syrup,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),200,40,4,2.5,0,15,130,12,0,9,29,150
+Cold Coffee & Espresso,Iced Caffè Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),350,160,17,11,0.5,50,100,38,4,30,10,175
+Cold Coffee & Espresso,Iced Peppermint Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),420,160,17,11,0.5,50,90,57,4,49,9,175
+Cold Coffee & Espresso,Iced Peppermint White Chocolate Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),460,180,20,13,0.5,50,180,63,0,61,10,150
+Cold Coffee & Espresso,Iced Dubai Chocolate Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),470,180,20,13,0.5,55,230,63,2,57,12,165
+Cold Coffee & Espresso,Iced White Chocolate Mocha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),390,180,20,13,0.5,55,190,44,0,42,11,150
+Cold Coffee & Espresso,Iced Caramel Macchiato,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),250,70,7,4.5,0,25,150,37,0,34,10,150
+Cold Coffee & Espresso,Iced Flat White,Tall 12 fl oz,,item,caffeine is approximate (per Starbucks),110,50,6,3.5,0,20,80,10,0,8,6,130
+Protein Beverages,Iced Protein Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),260,40,4.5,2.5,0,15,135,25,1,23,31,65
+Protein Beverages,Iced Caramel Protein Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),270,40,4.5,2.5,0,15,135,26,1,24,31,65
+Protein Beverages,Protein Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),300,60,7,4,0,25,170,32,1,30,28,75
+Protein Beverages,Caramel Protein Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),310,60,7,4.5,0,25,180,34,1,32,28,65
+Protein Beverages,Iced Protein Matcha with Sugar-Free Vanilla Syrup,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),210,40,4.5,2.5,0,15,135,12,1,10,31,65
+Protein Beverages,Iced Protein Matcha with Sugar-Free Caramel Syrup,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),210,40,4.5,2.5,0,15,140,12,1,10,31,65
+Protein Beverages,Protein Matcha with Sugar-Free Caramel Syrup,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),240,60,7,4.5,0,25,180,18,1,16,28,65
+Protein Beverages,Protein Matcha with Sugar-Free Vanilla Syrup,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),240,60,7,4,0,25,170,18,1,16,28,75
+Protein Beverages,Iced Banana Protein Cream Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),400,150,17,11,0.5,55,135,40,1,38,23,55
+Chai,Chai Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),200,35,4.5,2.5,0,15,110,33,0,31,7,55
+Chai,Iced Chai Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),190,30,3.5,2,0,15,100,32,0,31,6,60
+Chai,Caramel Brulée Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),280,30,3.5,2,0,15,240,53,0,51,7,55
+Chai,Iced Caramel Brulée Cream Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),400,120,14,9,0.5,45,180,61,0,58,8,60
+Chai,Gingerbread Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),200,40,4.5,3,0,20,120,31,0,29,8,60
+Chai,Iced Gingerbread Cream Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),310,100,12,7,0,40,110,43,0,41,7,60
+Chai,Pumpkin Spice Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),260,40,4.5,2.5,0,20,180,45,0,43,10,55
+Chai,Iced Pumpkin Cream Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),400,145,16,10,0.5,55,150,57,0,55,9,60
+Chai,Iced Banana Bread Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),350,130,14,9,0.5,50,170,50,0,48,8,60
+Chai,Iced Mango Cream Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),310,100,12,7,0,40,110,43,0,41,7,60
+Chai,Iced Lavender Cream Chai,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),380,150,16,10,0.5,55,170,50,0,48,8,60
+Chai,Iced Chaider,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),90,0,0,0,0,0,20,21,0,20,0,30
+Matcha,Iced Matcha Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),190,45,5,3,0,20,120,27,1,25,9,65
+Matcha,Matcha Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),220,50,6,4,0,25,140,31,1,29,11,65
+Matcha,Matcha Crème Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),320,110,13,8,0,40,230,46,1,45,5,65
+Matcha,Snowcap Marshmallow Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),410,170,19,12,0.5,65,290,51,3,44,12,65
+Matcha,Iced Snowcap Marshmallow Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),340,150,17,10,0.5,55,250,42,3,36,9,55
+Matcha,Iced Sugar Cookie Cream Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),330,140,16,10,0.5,50,125,39,1,38,9,50
+Matcha,Iced Pumpkin Cream Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),350,150,17,11,0.5,55,150,41,1,39,10,55
+Matcha,Iced Dubai Chocolate Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),400,170,19,12,0.5,60,190,48,2,45,10,60
+Matcha,Iced Mango Cream Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),270,110,12,8,0,40,110,32,1,31,8,55
+Matcha,Iced Lavender Cream Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),350,160,17,11,0.5,60,180,40,1,38,9,55
+Matcha,Iced Banana Bread Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),330,140,15,10,0.5,50,180,40,1,39,8,55
+Matcha,Iced Double Berry Matcha,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),310,120,13,8,0,45,115,39,1,37,8,55
+Hot Tea,Royal English Breakfast Tea,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),0,0,0,0,0,0,0,0,0,0,0,40
+Hot Tea,Earl Grey Tea,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),0,0,0,0,0,0,0,0,0,0,0,40
+Hot Tea,London Fog Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),180,40,4,2.5,0,15,105,29,0,29,7,40
+Hot Tea,Emperor's Clouds & Mist® Tea,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),0,0,0,0,0,0,0,0,0,0,0,16
+Hot Tea,Chamomile Mint Blossom Tea,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,0,1,0,0,0,25
+Hot Tea,Mint Majesty® Tea,Grande 16 fl oz,,item,,0,0,0,0,0,0,0,0,0,0,0,0
+Hot Tea,Honey Citrus Mint Tea,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),130,0,0,0,0,0,5,33,0,30,0,16
+Iced Tea,Iced Black Tea,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),0,0,0,0,0,0,10,0,0,0,0,25
+Iced Tea,Iced Black Tea Lemonade,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),50,0,0,0,0,0,10,12,0,11,0,25
+Iced Tea,Iced London Fog Latte,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,20,2.5,1.5,0,10,70,25,0,25,4,40
+Iced Tea,Iced Green Tea,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),0,0,0,0,0,0,10,0,0,0,0,25
+Iced Tea,Iced Green Tea Lemonade,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),50,0,0,0,0,0,10,12,0,11,0,25
+Iced Tea,Iced Peach Green Tea,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),60,0,0,0,0,0,20,15,0,12,0,25
+Iced Tea,Iced Peach Green Tea Lemonade,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),80,0,0,0,0,0,20,21,0,18,0,25
+Iced Tea,Iced Passion Tango® Tea,Grande 16 fl oz,,item,,5,0,0,0,0,0,10,1,0,0,0,0
+Iced Tea,Iced Passion Tango® Tea Lemonade,Grande 16 fl oz,,item,,50,0,0,0,0,0,10,13,0,11,0,0
+Refreshers,Strawberry Açaí Lemonade Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,0,0,0,0,0,35,35,1,32,0,50
+Refreshers,Apple Pomegranate Lemonade Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,0,0,0,0,0,50,33,0,30,0,50
+Refreshers,Mango Strawberry Lemonade Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),180,0,0,0,0,0,40,42,1,39,0,50
+Refreshers,Mango Dragonfruit Lemonade Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,5,0,0,0,0,35,34,1,31,0,50
+Refreshers,Cannon Ball Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),160,4,0,0,0,0,40,38,1,34,1,50
+Refreshers,Pink Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,25,2.5,2.5,0,0,85,28,1,25,0,50
+Refreshers,Snowy Apple Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),130,25,2.5,2.5,0,0,100,26,0,23,0,50
+Refreshers,Mango Dream,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),170,25,2.5,2.5,0,0,90,35,1,32,0,50
+Refreshers,Dragon Drink®,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,25,3,2.5,0,0,85,27,1,24,1,50
+Refreshers,Pink Cannon Ball Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),150,27,3,2.5,0,0,90,31,1,27,1,50
+Refreshers,Strawberry Açaí Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),90,0,0,0,0,0,40,23,1,21,0,50
+Refreshers,Apple Pomegranate Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),90,0,0,0,0,0,50,21,0,19,0,50
+Refreshers,Mango Strawberry Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),130,0,0,0,0,0,40,31,1,28,0,50
+Refreshers,Mango Dragonfruit Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),90,5,0,0,0,0,40,22,0,20,0,50
+Energy Refreshers,Strawberry Açaí Lemonade Energy Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),150,0,0,0,0,0,70,35,1,32,0,125
+Energy Refreshers,Apple Pomegranate Lemonade Energy Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,0,0,0,0,0,85,33,0,30,0,125
+Energy Refreshers,Cannon Ball Energy Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),160,5,0.5,0,0,0,75,38,1,34,1,125
+Energy Refreshers,Mango Strawberry Lemonade Energy Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),180,0,0,0,0,0,75,43,1,39,0,125
+Energy Refreshers,Mango Dragonfruit Lemonade Energy Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,5,0,0,0,0,70,34,1,31,0,125
+Energy Refreshers,Pink Energy Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,25,2.5,2.5,0,0,120,28,1,25,0,125
+Energy Refreshers,Snowy Apple Energy Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,25,2.5,2.5,0,0,135,26,0,23,0,125
+Energy Refreshers,Mango Dream Energy Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),170,25,2.5,2.5,0,0,125,36,1,32,0,125
+Energy Refreshers,Dragon Energy Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),140,25,3,2.5,0,0,120,27,1,24,1,125
+Energy Refreshers,Pink Cannon Ball Energy Drink,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),160,25,3,2.5,0,0,125,31,1,27,1,125
+Energy Refreshers,Strawberry Açaí Energy Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),100,0,0,0,0,0,75,23,1,21,0,125
+Energy Refreshers,Apple Pomegranate Energy Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),90,0,0,0,0,0,85,21,0,19,0,125
+Energy Refreshers,Mango Strawberry Energy Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),130,0,0,0,0,0,75,31,1,28,0,125
+Energy Refreshers,Mango Dragonfruit Energy Refresher,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),100,5,0,0,0,0,70,22,0,20,0,125
+Coffee Frappuccino,Caramel Ribbon Crunch Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),470,190,22,14,0.5,65,280,65,0,60,5,85
+Coffee Frappuccino,Peppermint Mocha Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),430,150,16,10,0,45,240,67,1,63,5,110
+Coffee Frappuccino,Caramel Brulée Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),400,130,15,9,0,45,300,64,0,58,4,90
+Coffee Frappuccino,Pumpkin Spice Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),420,140,15,9,0.5,50,280,66,0,65,6,100
+Coffee Frappuccino,Pistachio Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),380,140,16,9,0,45,280,57,0,55,4,90
+Coffee Frappuccino,Caramel Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),380,140,16,10,0,50,230,55,0,54,4,90
+Coffee Frappuccino,Mocha Cookie Crumble Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),480,220,24,15,0.5,60,270,62,2,55,6,95
+Coffee Frappuccino,Mocha Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),370,140,15,10,0,45,220,54,1,51,5,100
+Coffee Frappuccino,Coffee Frappuccino® Blended Beverage,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),230,30,3,2,0,10,230,46,0,45,3,95
+Creme Frappuccino,Vanilla Bean Crème Frappuccino® Blended Beverage,Grande 16 fl oz,,item,,380,150,16,10,0.5,50,250,53,0,52,5,0
+Creme Frappuccino,Merry Berry Frappuccino® Blended Beverage,Grande 16 fl oz,,item,,370,150,17,11,0,50,230,49,0,48,6,0
+Creme Frappuccino,Pumpkin Spice Crème Frappuccino® Blended Beverage,Grande 16 fl oz,,item,,360,150,16,10,0.5,50,270,47,0,47,6,0
+Creme Frappuccino,Lavender Crème Frappuccino® Blended Beverage,Grande 16 fl oz,,item,,370,140,16,10,0.5,50,330,52,0,52,5,0
+Creme Frappuccino,Pistachio Crème Frappuccino® Blended Beverage,Grande 16 fl oz,,item,,360,150,17,10,0.5,50,310,46,0,45,6,0
+Creme Frappuccino,Strawberry Crème Frappuccino® Blended Beverage,Grande 16 fl oz,,item,,370,140,16,10,0.5,50,240,51,0,51,5,0
+"Hot Chocolate, Lemonade & More",Hot Chocolate,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),370,140,16,10,0.5,50,160,43,4,37,14,25
+"Hot Chocolate, Lemonade & More",Snowcap Marshmallow Hot Chocolate,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),520,180,20,13,0.5,60,270,75,6,66,12,15
+"Hot Chocolate, Lemonade & More",Iced Snowcap Marshmallow Hot Chocolate,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),510,180,20,13,0.5,55,270,75,6,66,11,15
+"Hot Chocolate, Lemonade & More",Peppermint Hot Chocolate,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),440,140,16,10,0,45,150,62,4,56,13,25
+"Hot Chocolate, Lemonade & More",Peppermint White Hot Chocolate,Grande 16 fl oz,,item,caffeine is approximate (per Starbucks),480,160,18,12,0.5,50,230,67,0,67,13,2
+"Hot Chocolate, Lemonade & More",Lemonade,Grande 16 fl oz,,item,,120,0,0,0,0,0,10,28,0,27,0,0
+"Hot Chocolate, Lemonade & More",Strawberry Lemonade,Grande 16 fl oz,,item,,190,0,0,0,0,0,200,46,0,45,0,0
+"Hot Chocolate, Lemonade & More",Cold Milk,Grande 16 fl oz,,item,,260,90,10,5,0,40,250,25,0,25,17,0
+"Hot Chocolate, Lemonade & More",Steamed Milk,Grande 16 fl oz,,item,,200,70,8,4,0,30,190,19,0,19,13,0
+"Hot Chocolate, Lemonade & More",Vanilla Crème,Grande 16 fl oz,,item,,350,130,14,9,0.5,50,180,44,0,43,13,0
+"Hot Chocolate, Lemonade & More",Pistachio Crème,Grande 16 fl oz,,item,,330,80,9,5,0,30,330,48,0,47,13,0
+Bottled Beverages,Waiākea Hawaiian Volcanic Water,500 ml 8 fl oz,,item,,0,0,0,0,0,0,20,0,0,0,0,0
+Bottled Beverages,Ethos® Water,23.7 fl oz,,item,,0,0,0,0,0,0,0,0,0,0,0,0
+Bottled Beverages,Spindrift® Lemon Sparkling Water,12 fl oz,,item,,3,0,0,0,0,0,0,1,0,0,0,0
+Bottled Beverages,Spindrift® Raspberry Lime Sparkling Water,12 fl oz,,item,,9,0,0,0,0,0,0,2,0,1,0,0
+Bottled Beverages,DASANI® Water,20 fl oz,,item,,0,0,0,0,0,0,0,0,0,0,0,0
+Bottled Beverages,Koia® Cacao Bean Nutrition Shake,11 fl oz,,item,,180,0,6,0.5,0,0,240,12,6,3,20,0
+Bottled Beverages,Koia® Vanilla Bean Nutrition Shake,11 fl oz,,item,,180,0,6,0,0,0,250,12,6,3,20,0
+Bottled Beverages,Horizon Organic® Lowfat Chocolate Milk,8 fl oz,,item,,150,25,2.5,1.5,0,15,180,23,0,22,8,0
+Bottled Beverages,Horizon Organic® Lowfat Milk,8 fl oz,,item,,110,25,2.5,1.5,0,10,130,13,0,12,8,0
+Bottled Beverages,Sol-ti® GINGER SuperShot®,2.1 fl oz 1 ct,,item,,20,0,0,0,0,0,0,4,1,4,1,0
+Bottled Beverages,Sol-ti® TURMERIC SuperShot®,2.1 fl oz 1 ct,,item,,20,0,0,0,0,0,0,4,1,1,1,0
+Bottled Beverages,Evolution Fresh® Pure Orange,11 fl oz,,item,,170,0,0,0,0,0,10,39,0,35,3,0
+Bottled Beverages,Evolution Fresh® Organic Defense Up®,11 fl oz,,item,,170,0,0,0,0,0,0,41,0,37,2,0
+Bottled Beverages,Evolution Fresh® Organic Super Fruit Greens,11 fl oz,,item,,180,0,0,0,0,0,170,41,3,36,3,0
+Bottled Beverages,Tree Top® Organic Apple Juice – 6.75 fl oz,6.75 fl oz,,item,,100,0,0,0,0,0,5,24,0,23,0,0
+Bottled Beverages,Poppi® Shirley Temple Soda,12 fl oz,,item,,30,0,0,0,0,0,0,9,3,5,0,0
+Bottled Beverages,Poppi® Grape Soda,12 fl oz,,item,,30,0,0,0,0,0,5,10,3,5,0,0
+Bottled Beverages,Starbucks® Iced Energy Blueberry Lemonade,12 fl oz 1 ct,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,35,0,0,0,0,160
+Bottled Beverages,Starbucks® Iced Energy Tropical Peach,12 fl oz 1 ct,,item,caffeine is approximate (per Starbucks),5,0,0,0,0,0,35,0,0,0,0,160
+Breakfast,"Double-Smoked Bacon, Cheddar & Egg Sandwich",1 serving,148,item,,500,240,27,13,0,225,960,43,2,8,21,
+Breakfast,"Bacon, Gouda & Egg Sandwich",1 serving,120,item,,360,160,18,6,0,155,710,35,1,2,18,
+Breakfast,"Sausage, Cheddar & Egg Sandwich",1 serving,157,item,,480,260,29,10,0,165,890,34,1,2,18,
+Breakfast,"Turkey Bacon, Cheddar & Egg White Sandwich",1 serving,142,item,,260,80,9,3.5,0,25,600,30,2,2,17,
+Breakfast,"Egg, Pesto & Mozzarella Sandwich",1 serving,146,item,,390,140,16,6,0,175,790,36,2,1,21,
+Breakfast,Ham & Swiss Croissant,1 serving,102,item,,330,140,16,10,0,65,670,31,2,6,14,
+Breakfast,Avocado Spread,1 serving,57,item,,90,70,8,1,0,0,210,5,4,0,1,
+Breakfast,"Bacon, Sausage & Egg Wrap",1 serving,214,item,,640,300,33,13,0,340,1050,57,2,2,27,
+Breakfast,Chicken Bacon Protein Pocket,1 serving,124,item,,310,120,13,5,0,35,880,29,4,3,20,
+Breakfast,"Spinach, Feta & Egg White Wrap",1 serving,159,item,,290,70,8,3.5,0,20,840,34,3,5,20,
+Breakfast,Bacon & Gruyère Egg Bites,1 serving,130,item,,300,180,20,12,0,215,680,9,0,2,19,
+Breakfast,Egg White & Roasted Red Pepper Egg Bites,1 serving,130,item,,170,70,8,5,0,25,470,11,0,3,12,
+Breakfast,"Potato, Cheddar & Chive Bakes",1 serving,130,item,,240,130,14,8,0,165,480,14,6,2,12,
+Breakfast,Rolled & Steel-Cut Oatmeal,1 piece,42,item,,160,20,2.5,0.5,0,0,125,28,4,0,5,
+Breakfast,Butter Croissant,1 serving,62,item,,250,130,14,8,0,45,300,26,1,4,5,
+Breakfast,Plain Bagel,1 serving,100,item,,250,10,1,0,0,0,540,51,2,5,9,
+Breakfast,Everything Bagel,1 serving,102,item,,270,20,2.5,0.5,0,0,530,52,2,5,10,
+Breakfast,Cinnamon Pull-Apart,1 serving,82,item,,300,120,13,8,0,35,350,38,0,13,6,
+Breakfast,Sweet Cream Cheese Icing,1 serving,56,item,,140,90,10,6,0.5,30,140,12,0,11,2,
+Breakfast,MUSH Chocolate Peanut Butter Protein Overnight Oats,1 serving,156,item,,290,90,10,2,0,0,280,40,7,14,15,
+Breakfast,Ellenos® Muesli Yogurt – No Added Sugar,1 serving,198,item,,280,100,11,6,0,35,140,28,4,10,18,
+Breakfast,Ellenos Strawberry Shortcake Greek Yogurt,1 serving,198,item,,310,100,11,7,0,45,115,39,3,29,16,
+Breakfast,Ellenos Muesli Yogurt,1 serving,198,item,,340,0,13,7,0,45,125,38,4,28,19,
+Bakery,Sugar Plum Cheese Danish,1 serving,93,item,,330,135,15,9,0,70,390,42,1,16,7,
+Bakery,Chocolate Croissant,1 serving,80,item,,300,160,18,10,0,50,300,34,2,11,5,
+Bakery,Cheese Danish,1 piece,80,item,,290,130,14,9,0.5,45,400,33,1,11,7,
+Bakery,Cookie Croissant Swirl,1 serving,62,item,,270,110,12,7,0,35,270,36,1,13,4,
+Bakery,Pumpkin Mini Pie,1 serving,71,item,,210,90,10,5,0,20,220,27,1,13,4,
+Bakery,Apple Crumble Mini Pie,1 serving,81,item,,290,120,13,7,0,15,210,40,2,17,3,
+Bakery,Pecan Mini Pie,1 serving,58,item,,250,140,15,6,0,30,240,25,1,14,3,
+Bakery,Pumpkin Cream Cheese Muffin,1 serving,113,item,,350,130,14,4,0,55,430,53,1,34,5,
+Bakery,Chocolate Pistachio Loaf,1 serving,105,item,,400,190,21,4.5,0,65,310,49,2,30,6,
+Bakery,"Banana, Walnut & Pecan Loaf",1 piece,113,item,,380,180,20,3,0,50,300,46,2,26,6,
+Bakery,Iced Lemon Loaf,1 serving,115,item,,410,150,17,8,0,90,270,59,1,36,5,
+Bakery,Pumpkin & Pepita Loaf,1 serving,113,item,,360,130,14,2.5,0,45,460,52,2,31,6,
+Bakery,Cinnamon Coffee Cake,1 serving,100,item,,380,140,15,8,0,70,270,57,1,35,4,
+Bakery,Blueberry Streusel Muffin,1 serving,105,item,,370,160,18,4,0,50,330,47,1,27,5,
+Bakery,Petite Vanilla Bean Scone,1 serving,33,item,,140,55,6,3,0,20,100,20,0,9,2,
+Treats,Bearista™ Cake Pop,1 serving,39,item,,160,70,8,4,0,10,115,20,0,15,2,
+Treats,Hedgehog Cake Pop,1 serving,41,item,,160,70,8,4.5,0,10,105,21,1,15,2,
+Treats,Birthday Cake Pop,1 piece,38,item,,160,70,8,4.5,0,10,95,21,0,16,2,
+Treats,Chocolate Cake Pop,1 piece,38,item,,150,70,8,5,0,10,60,21,1,16,2,
+Treats,Snowman Cookie,1 serving,82,item,,400,200,22,14,0,30,140,48,1,27,3,
+Treats,Cranberry Bliss® Bar,1 serving,69,item,,290,140,15,10,0,45,240,39,1,28,3,
+Treats,Berry Blondie,1 serving,78,item,,300,130,14,6,0,40,250,44,1,26,3,
+Treats,Double Chocolate Brownie,1 serving,104,item,,480,250,28,9,0,75,220,55,3,37,6,
+Treats,Chocolate Chip Cookie,1 serving,80,item,,370,170,19,11,0,65,230,47,2,31,5,
+Treats,Cranberry Bliss® Bar Tray,1 serving,69,item,,290,140,15,10,0,45,240,39,1,28,3,
+Lunch,Crispy Grilled Cheese on Sourdough,1 serving,143,item,,520,240,27,16,1,70,1040,47,4,1,21,
+Lunch,Braised Short Rib Grilled Cheese,1 serving,211,item,,640,320,35,18,1,90,1510,56,4,7,26,
+Lunch,Turkey & Stuffing Sandwich,1 serving,283,item,,510,60,7,3,0,45,1460,84,3,23,25,
+Lunch,Ham & Swiss on Baguette,1 serving,176,item,,510,220,25,10,0,80,1230,43,2,1,25,
+Lunch,Tomato & Mozzarella on Focaccia,1 serving,153,item,,360,108,12,4.5,0,20,590,47,1,2,15,
+Lunch,Spicy Falafel Pocket,1 serving,94,item,,230,65,7,1,0,0,430,34,4,4,8,
+Lunch,Jalapeño Chicken Pocket,1 piece,84,item,,200,70,7,4,0,30,460,23,1,3,11,
+Lunch,Honeycrisp Apples & Cheese Trio Protein Box,1 serving,225,item,,470,240,27,15,0,75,830,36,5,15,22,
+Lunch,Cheese Trio Protein Box,1 serving,135,item,,520,220,24,14,1,70,710,59,5,40,20,
+Snacks,Floura Blueberry Matcha Fiber Bar,1 serving,45,item,,160,50,6,1.5,0,0,55,30,15,7,3,
+Snacks,CirC Peanut Chocolate Chip Protein Bites,1 serving,50,item,,210,60,9,1.5,0,5,105,24,3,13,10,
+Snacks,Perfect Bar® – Dark Chocolate Chip Peanut Butter,1 piece,65,item,,330,180,20,4,0,10,105,24,4,18,15,
+Snacks,Perfect Bar® Peanut Butter,1 piece,71,item,,340,170,19,3,0,15,50,27,3,19,17,
+Snacks,KIND® Salted Caramel & Dark Chocolate Nut Bar,1 piece,40,item,,200,140,15,3,0,0,125,16,7,5,6,
+Snacks,"All In™ Madagascar Vanilla, Honey & Almonds Bar",1 serving,40,item,,170,80,9,1,0,0,85,21,7,6,4,
+Snacks,KIND - Almond Coconut Cashew Chai,1 serving,40,item,,200,120,14,4,0,0,15,18,3,8,5,
+Snacks,That's It® – Apple + Mango Bar,1 piece,35,item,,100,0,0,0,0,0,25,27,3,23,0,
+Snacks,That's It® – Apple + Blueberry Bar,1 piece,35,item,,100,0,0,0,0,0,25,26,4,19,1,
+Snacks,Olli Genoa Salami & Fontina Cheese Snack Tray,1 serving,56.7,item,,210,120,13,6,0,40,550,9,0,0,13,
+Snacks,Chomps® Original Beef Stick,1 serving,32,item,,100,60,7,3,0,30,380,0,0,0,10,
+Snacks,Siete Sea Salt Kettle Cooked Potato Chips,1 piece,42.5,item,,210,0,10,1.5,0,0,180,27,2,0,0,
+Snacks,Country Archer™ – Hickory Smoke Turkey Jerky,1 serving,28,item,,70,10,1,0,0,20,330,5,0,4,10,
+Snacks,Khloud™ White Cheddar Protein Popcorn,1 serving,30,item,,160,120,13,2,0,5,160,11,2,2,7,
+Snacks,Khloud™ Sweet & Salty Kettle Corn Protein Popcorn,1 serving,30,item,,150,110,12,4,0,0,170,12,1,5,7,
+Snacks,Madeleines,1 piece,51,item,,220,100,11,7,0,60,105,26,0,17,3,
+Snacks,Marshmallow Dream Bar,1 piece,60,item,,230,50,5,3.5,0,15,220,44,0,24,1,
+Snacks,Vanilla Biscotti with Almonds,1 piece,42,item,,200,80,9,2.5,0,30,135,25,2,10,5,
+Snacks,SkinnyDipped Coconut Almond Bite,1 serving,15,item,,80,50,6,3.5,0,0,0,7,2,3,1,
+Snacks,SkinnyDipped Dark Chocolate Cocoa Almonds,1 piece,28,item,,170,0,12,4.5,0,0,85,15,6,5,5,
+Snacks,Organic Valley Stringles® Mozzarella String Cheese,1 piece,28,item,,80,50,6,3.5,0,20,200,1,0,0,7,
+Snacks,Peter Rabbit™ Organics Strawberry Banana,1 piece,113,item,,80,0,0,0,0,0,0,18,2,17,1,

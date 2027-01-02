@@ -1,0 +1,16 @@
+{
+ "chain": "Pollo Tropical",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.pollotropical.com/nutrition", "what": "Pollo Tropical 'Nutritional Information' page (HTML tables; page description says updated as of February 1, 2026), linked as 'Nutrition' from https://www.pollotropical.com/.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied cell by cell from the page's 17 HTML tables and checksummed. Each table's header row was skipped. Sizes in brackets (Regular, Large, Cup, Bowl, Individual, Platter, Family, box) moved to serving with the printed ounces (fluid ounces for drinks). The page's V/V* marks became vegetarian/vegan notes; allergen letters stay in raw. '1/4' and '1/2' chicken were printed as fraction characters. Drinks are listed without ice and with ice; both are kept. The page has no calories-from-fat column. Values are as printed; the page says values are approximate.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["Build Your TropiChop Bowl: TropiChop Rice & Veggies", "Build Your TropiChop Bowl: TropiChop Meats", "Build Your TropiChop Bowl: TropiChop Toppings", "Salsa / Condiments", "Family Meat Add Ons"],
+  "note": "A TropiChop bowl is a base (rice, beans, mac & cheese or romaine) plus a meat plus toppings, each a component row in regular or large. Platters, sandwiches, salads, kids and family meals are listed whole; sides, salsas and sauces are separate rows. Caesar salads are listed without protein: add Grilled Chicken for Caesar Salad."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

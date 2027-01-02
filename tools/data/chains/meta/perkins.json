@@ -1,0 +1,16 @@
+{
+ "chain": "Perkins Restaurant & Bakery",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://a.storyblok.com/f/99717/x/f41566b855/nutritional-guide.pdf", "what": "Perkins Nutritional Guide (code PERK7F_N_1124), 'This information was updated as of November, 2024', linked as 'Nutritional Guide' from https://www.perkinsrestaurants.com (the guide currently linked; it predates this retrieval by two years).", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer by position and checksummed. The guide has no calories-from-fat column (left blank). Four section headings ran into the first item's name in the text layer and were split off (Benedicts, Build-A-Breakfast, Griddle Greats note, Skillets). Omelet fillings, substitutions, side choices, Build-A-Breakfast choices, Lunch Duo/Trio choices, dressings, dinner sides, kids sides and add-ons are components; the six 'Build Your Own Sampler' rows are sampler portions. Most entrées exclude substitutions and side choices, per the guide's notes. Cup/bowl, slice, small/large are in serving. 'less than 5 mg' is kept as '<5'. Values are as printed. The guide is dated November 2024; it is the one perkinsrestaurants.com links today.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Side Choices", "Substitutions", "Omelet fillings", "Build-A-Breakfast", "Lunch Duo - Lunch Trio", "Salad Dressing Choices", "Dinner Sides"],
+  "note": "Breakfast entrées and dinners exclude side choices; Build-Your-Own omelet = base row plus filling rows; Build-A-Breakfast and Lunch Duo/Trio are built from their choice rows."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

@@ -1,0 +1,31 @@
+{
+ "chain": "BJ's Restaurant & Brewhouse",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://services1.bjsrestaurants.com/BJSS/images/BJsNutritionInfo.pdf",
+   "what": "BJ's Nutritional Guide, June 2026 (footer code 0626_BJS_NUTRI, 31 pages; nutrition on pages 1-15, the allergen menu after), on BJ's own services1.bjsrestaurants.com host. Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein. Its fine print still says 'updated as of April 2025'.",
+   "used_for": "every row"
+  },
+  {
+   "url": "https://www.bjsrestaurants.com/marketing-pages/allergen-and-nutritional-guides",
+   "what": "BJ's Allergen & Nutritional Guides page; on 2026-12-31 its 'NUTRITIONAL GUIDE (PDF)' link pointed to an April 2026 edition (0426_BJS_NUTRI on bjsrestaurants.scene7.com). The June 2026 edition above is newer and was used instead.",
+   "used_for": "where the guide is linked"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF's text layer and checksummed; names that wrap over two or three lines were joined. The Brewhouse Bites Sampler is printed once for every wing, dip and sauce combination and each combination is kept. Pizzas are per slice (deep dish, gluten-free thin crust) or per square (tavern-cut), as printed. Beers are 16 fl oz unless the name says 12 oz, plus a 22 oz section. Rows repeated in the limited-time pages are dropped. Kids' entrees are listed without their side. Kept as printed and noted: seven pizza toppings print saturated fat above total fat or sugars above carbohydrates.",
+ "ordering_model": {
+  "type": "fixed_menu_with_build_your_own_pizza",
+  "component_sections": [
+   "wing sauces and dry rubs (3 fl oz)",
+   "steak toppers, protein add-ons, burger add-ons and cheese choices",
+   "salad dressings",
+   "pizza toppings per slice by size (personal, shareable, large deep dish), per slice on gluten-free thin crust, per square on tavern-cut",
+   "kids' pasta build (pasta, sauce, add), catering salad add-ons"
+  ],
+  "note": "Build-your-own pizza: start from Classic Cheese Deep Dish (same size) per slice and add each topping row for that size. Wings are listed without sauce; add a sauce or rub row."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

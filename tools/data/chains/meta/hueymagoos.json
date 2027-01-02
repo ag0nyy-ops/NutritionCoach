@@ -1,0 +1,16 @@
+{
+ "chain": "Huey Magoo's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://hueymagoos.com/nutritional-allergen-information/", "what": "Huey Magoo's 'Nutritional & Allergen Information' page, Nutrition tab (HTML tables, undated, read 2026-12-31), linked as 'Nutritional & Allergen Information' in the hueymagoos.com footer.", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were copied from the page's HTML tables. Tenders and tender bites (hand-breaded and grilled, each sauce) are printed per piece. Sandwiches, wraps and salads come in hand-breaded and grilled versions; the version is added to the name. Unnamed size rows (Large, 32 oz) belong to the item above. Ranch, Honey Mustard and Blue Cheese appear in both the dips and dressings tables with the same values and are kept in both sections. Baked Beans are catering only; Lemon Pepper as a dip is a guest request, per the page's footnotes. No trans fat or calories-from-fat column. Values are as printed.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": ["Hand-Breaded Tenders", "Hand-Breaded Tender Bites", "Grilled Tenders", "Grilled Tender Bites", "Sides", "Signature Dips", "Dressings"],
+  "note": "Tender meals are built from per-piece rows (multiply by the piece count), plus sides such as Texas Toast, fries or coleslaw, a 2 oz dip and a drink. Sandwiches, wraps and salads are listed whole (salads include their named dressing)."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

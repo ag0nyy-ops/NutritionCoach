@@ -1,0 +1,5655 @@
+{
+ "chain": "Red Lobster",
+ "country": "US",
+ "retrieved": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://img-ecomm-rl-prod-fye5gqbxdtbghqer.a03.azurefd.net/brandsite/documents/US_Nutrition_11-16-26.pdf",
+   "what": "Red Lobster's U.S. Nutritional Information PDF (valid from 11/16/26, 8 pages), linked as 'Nutritional Information' from the redlobster.com footer. Calories, calories from fat, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row of the PDF was read from its text layer and checksummed. Per the PDF, nutritional content includes fixed sides, condiments and dipping sauces but not side choices, which are listed separately (Sides). '<10' and '<1' are copied as printed. Rows printed identically in several sections are kept once. Lunch, kids and family-size versions are marked in the name. Serving weights are not published. Regional items may vary by location.",
+ "ordering_model": {
+  "type": "build_your_own_plus_fixed_menu",
+  "component_sections": [
+   "Entrées (Ultimate Feast choices, Shrimp Your Way choices, Crab Your Way and Seafood Boil sauces)",
+   "Sides",
+   "Add To Any Entrée",
+   "Daily Deals (Endless Shrimp choices)",
+   "Family Meals (Family Feast choices, family sauces)",
+   "Dressings & Condiments"
+  ],
+  "note": "Create Your Own Ultimate Feast and Shrimp Your Way are built from the listed choices. Crab Your Way (1 lb) and Seafood Boils take one sauce, shown as its own row. Entrées come with side choices that are logged separately. Every other dish is listed whole."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item",
+ "rows": [
+  {
+   "section": "Garlic Lover's Lobster, Shrimp & Crab",
+   "name": "Garlic Lover's 6 oz. Filet",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 190,
+    "fat_g": 22,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 960,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 34
+   }
+  },
+  {
+   "section": "Garlic Lover's Lobster, Shrimp & Crab",
+   "name": "Garlic Lover's 7 oz. Sirloin",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 1090,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 46
+   }
+  },
+  {
+   "section": "Garlic Lover's Lobster, Shrimp & Crab",
+   "name": "Garlic Lover's Crab, Bairdi Crab",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 530,
+    "fat_g": 59,
+    "sat_fat_g": 29,
+    "trans_fat_g": 2,
+    "chol_mg": 215,
+    "sodium_mg": 2220,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Garlic Lover's Lobster, Shrimp & Crab",
+   "name": "Garlic Lover's Crab, Snow Crab",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": 530,
+    "fat_g": 59,
+    "sat_fat_g": 29,
+    "trans_fat_g": 2,
+    "chol_mg": 215,
+    "sodium_mg": 2220,
+    "carb_g": 9,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Garlic Lover's Lobster, Shrimp & Crab",
+   "name": "Garlic Lover's Dream",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 990,
+    "cal_from_fat": 670,
+    "fat_g": 74,
+    "sat_fat_g": 28,
+    "trans_fat_g": 2,
+    "chol_mg": 305,
+    "sodium_mg": 3040,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 41
+   }
+  },
+  {
+   "section": "Garlic Lover's Lobster, Shrimp & Crab",
+   "name": "Garlic Lover's Lobster",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 480,
+    "fat_g": 54,
+    "sat_fat_g": 25,
+    "trans_fat_g": 2,
+    "chol_mg": 280,
+    "sodium_mg": 1530,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Garlic Lover's Lobster, Shrimp & Crab",
+   "name": "Garlic Lover's Salmon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 390,
+    "fat_g": 43,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 810,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "3-course Celebration Menu",
+   "name": "Maine Lobster Tail & Shrimp Scampi",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 850,
+    "cal_from_fat": 680,
+    "fat_g": 76,
+    "sat_fat_g": 29,
+    "trans_fat_g": 1,
+    "chol_mg": 400,
+    "sodium_mg": 2680,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "3-course Celebration Menu",
+   "name": "Salmon New Orleans",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1170,
+    "cal_from_fat": 690,
+    "fat_g": 77,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 350,
+    "sodium_mg": 1460,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 103
+   }
+  },
+  {
+   "section": "3-course Celebration Menu",
+   "name": "Shrimp Cocktail (4)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 30,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 1180,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "3-course Celebration Menu",
+   "name": "Warm Brownie a la Mode",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1040,
+    "cal_from_fat": 500,
+    "fat_g": 56,
+    "sat_fat_g": 29,
+    "trans_fat_g": 1,
+    "chol_mg": 190,
+    "sodium_mg": 390,
+    "carb_g": 129,
+    "fiber_g": 0,
+    "sugar_g": 89,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Bacon Wrapped Sea Scallops",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1400,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 6,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Calamari",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 620,
+    "fat_g": 70,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 680,
+    "sodium_mg": 2070,
+    "carb_g": 44,
+    "fiber_g": 1,
+    "sugar_g": 5,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Cheesy Garlic Bread",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1120,
+    "cal_from_fat": 175,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "trans_fat_g": 1,
+    "chol_mg": 35,
+    "sodium_mg": 1620,
+    "carb_g": 19,
+    "fiber_g": 4,
+    "sugar_g": 8,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Chicken Tortilla Soup, cup",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 80,
+    "fat_g": 8,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 25,
+    "sodium_mg": 920,
+    "carb_g": 14,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 9
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Chicken Tortilla Soup, bowl",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 110,
+    "fat_g": 12,
+    "sat_fat_g": 1.5,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1770,
+    "carb_g": 22,
+    "fiber_g": 3,
+    "sugar_g": 7,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Crab Queso",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": 500,
+    "fat_g": 56,
+    "sat_fat_g": 21,
+    "trans_fat_g": 1,
+    "chol_mg": 150,
+    "sodium_mg": 2100,
+    "carb_g": 76,
+    "fiber_g": 8,
+    "sugar_g": 5,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Crispy Dragon Shrimp®",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1010,
+    "cal_from_fat": 640,
+    "fat_g": 72,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 2010,
+    "carb_g": 67,
+    "fiber_g": 4,
+    "sugar_g": 22,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Lobster Dip",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 890,
+    "cal_from_fat": 320,
+    "fat_g": 35,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 1910,
+    "carb_g": 82,
+    "fiber_g": 9,
+    "sugar_g": 7,
+    "protein_g": 30
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Meatballs & Marinara",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 425,
+    "fat_g": 48,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "chol_mg": 105,
+    "sodium_mg": 2500,
+    "carb_g": 36,
+    "fiber_g": 5,
+    "sugar_g": 9,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Mozzarella Cheesesticks",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 730,
+    "cal_from_fat": 370,
+    "fat_g": 41,
+    "sat_fat_g": 13,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 2130,
+    "carb_g": 58,
+    "fiber_g": 4,
+    "sugar_g": 7,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "New England Clam Chowder, Cup",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 280,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 780,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "New England Clam Chowder, Bowl",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 1490,
+    "carb_g": 35,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Parrot Isle Coconut Shrimp",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 660,
+    "cal_from_fat": 360,
+    "fat_g": 41,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 910,
+    "carb_g": 55,
+    "fiber_g": 5,
+    "sugar_g": 20,
+    "protein_g": 20
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Popcorn Shrimp",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 820,
+    "cal_from_fat": 450,
+    "fat_g": 51,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 200,
+    "sodium_mg": 1300,
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Seafood Stuffed Mushrooms",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 1000,
+    "carb_g": 17,
+    "fiber_g": 2,
+    "sugar_g": 5,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Shrimp Cocktail (6)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 30,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 260,
+    "sodium_mg": 1180,
+    "carb_g": 10,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Starters & Soups",
+   "name": "Signature Seaside Sampler",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1740,
+    "cal_from_fat": 960,
+    "fat_g": 107,
+    "sat_fat_g": 36,
+    "trans_fat_g": 1,
+    "chol_mg": 250,
+    "sodium_mg": 3540,
+    "carb_g": 140,
+    "fiber_g": 1,
+    "sugar_g": 20,
+    "protein_g": 58
+   }
+  },
+  {
+   "section": "Flatbreads",
+   "name": "Chicken Alfredo Flatbread",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 620,
+    "fat_g": 68,
+    "sat_fat_g": 27,
+    "trans_fat_g": 2,
+    "chol_mg": 195,
+    "sodium_mg": 3350,
+    "carb_g": 87,
+    "fiber_g": 1,
+    "sugar_g": 9,
+    "protein_g": 73
+   }
+  },
+  {
+   "section": "Flatbreads",
+   "name": "Four-Cheese Flatbread",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 15,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 2130,
+    "carb_g": 76,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 27
+   }
+  },
+  {
+   "section": "Flatbreads",
+   "name": "Lobster Flatbread",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 14,
+    "trans_fat_g": 2,
+    "chol_mg": 110,
+    "sodium_mg": 2310,
+    "carb_g": 77,
+    "fiber_g": 5,
+    "sugar_g": 8,
+    "protein_g": 39
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Admiral's Feast",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1670,
+    "cal_from_fat": 880,
+    "fat_g": 99,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 4820,
+    "carb_g": 131,
+    "fiber_g": 7,
+    "sugar_g": 16,
+    "protein_g": 57
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Cajun Chicken Linguini Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1050,
+    "cal_from_fat": 460,
+    "fat_g": 51,
+    "sat_fat_g": 18,
+    "trans_fat_g": 2.5,
+    "chol_mg": 165,
+    "sodium_mg": 2800,
+    "carb_g": 87,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 65
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Cheeseburger with fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1450,
+    "cal_from_fat": 650,
+    "fat_g": 72,
+    "sat_fat_g": 20,
+    "trans_fat_g": 2,
+    "chol_mg": 180,
+    "sodium_mg": 3220,
+    "carb_g": 130,
+    "fiber_g": 9,
+    "sugar_g": 23,
+    "protein_g": 64
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Classic Chicken Linguini Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1010,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 18,
+    "trans_fat_g": 3,
+    "chol_mg": 170,
+    "sodium_mg": 2460,
+    "carb_g": 77,
+    "fiber_g": 0,
+    "sugar_g": 5,
+    "protein_g": 64
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Crab & Shrimp Linguini Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1450,
+    "cal_from_fat": 560,
+    "fat_g": 62,
+    "sat_fat_g": 20,
+    "trans_fat_g": 3,
+    "chol_mg": 130,
+    "sodium_mg": 3590,
+    "carb_g": 173,
+    "fiber_g": 8,
+    "sugar_g": 12,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Entrées: Crab Your Way",
+   "name": "Bairdi Crab, 1 lb. with crispy potatoes",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 3800,
+    "carb_g": 55,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Entrées: Crab Your Way",
+   "name": "Snow Crab, 1 lb. with crispy potatoes",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 3490,
+    "carb_g": 55,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 42
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Cajun Butter Sauce (Crab Your Way, 1 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 620,
+    "fat_g": 69,
+    "sat_fat_g": 43,
+    "trans_fat_g": 3,
+    "chol_mg": 180,
+    "sodium_mg": 860,
+    "carb_g": 9,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "sauce for Crab Your Way (1 lb crab)"
+  },
+  {
+   "section": "Entrées",
+   "name": "OLD BAY® & Butter Sauce (Crab Your Way, 1 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 590,
+    "cal_from_fat": 570,
+    "fat_g": 63,
+    "sat_fat_g": 36,
+    "trans_fat_g": 2,
+    "chol_mg": 140,
+    "sodium_mg": 1790,
+    "carb_g": 8,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "sauce for Crab Your Way (1 lb crab)"
+  },
+  {
+   "section": "Entrées",
+   "name": "RL Signature Butter Sauce (Crab Your Way, 1 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 740,
+    "fat_g": 82,
+    "sat_fat_g": 46,
+    "trans_fat_g": 3,
+    "chol_mg": 180,
+    "sodium_mg": 1700,
+    "carb_g": 7,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 2
+   },
+   "used_in": "sauce for Crab Your Way (1 lb crab)"
+  },
+  {
+   "section": "Entrées",
+   "name": "Roasted Garlic Butter Sauce (Crab Your Way, 1 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 860,
+    "cal_from_fat": 790,
+    "fat_g": 88,
+    "sat_fat_g": 36,
+    "trans_fat_g": 3,
+    "chol_mg": 130,
+    "sodium_mg": 1150,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 3
+   },
+   "used_in": "sauce for Crab Your Way (1 lb crab)"
+  },
+  {
+   "section": "Entrées",
+   "name": "Simply Steamed (Crab Your Way, 1 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 290,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "sauce for Crab Your Way (1 lb crab)"
+  },
+  {
+   "section": "Entrées",
+   "name": "7 oz. Garlic Lover's Sirloin (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 400,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 1090,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 46
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Garlic Shrimp Scampi (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 970,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Atlantic Salmon (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 680,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 47
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Shrimp (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 1130,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 16
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Maine Lobster Tail (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 330,
+    "fat_g": 37,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 190,
+    "sodium_mg": 1020,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 14
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Parrot Isle Coconut Shrimp (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 620,
+    "carb_g": 41,
+    "fiber_g": 3,
+    "sugar_g": 18,
+    "protein_g": 13
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Shrimp Linguini Alfredo (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 140,
+    "sodium_mg": 1230,
+    "carb_g": 56,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Snow Crab Legs (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 1070,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 19
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Walt's Favorite Shrimp (Ultimate Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1560,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 10
+   },
+   "used_in": "Create Your Own Ultimate Feast: pick your entrée choices"
+  },
+  {
+   "section": "Entrées",
+   "name": "Crunch Fried Flounder Sandwich with fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1580,
+    "cal_from_fat": 740,
+    "fat_g": 83,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 70,
+    "sodium_mg": 3720,
+    "carb_g": 169,
+    "fiber_g": 10,
+    "sugar_g": 22,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Fish & Chips with fries & coleslaw",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1520,
+    "cal_from_fat": 820,
+    "fat_g": 91,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 3480,
+    "carb_g": 133,
+    "fiber_g": 12,
+    "sugar_g": 20,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Chicken Sandwich with fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1190,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 90,
+    "sodium_mg": 3020,
+    "carb_g": 130,
+    "fiber_g": 9,
+    "sugar_g": 23,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Chicken Sandwich with bacon, fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1290,
+    "cal_from_fat": 510,
+    "fat_g": 57,
+    "sat_fat_g": 11,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 3340,
+    "carb_g": 130,
+    "fiber_g": 9,
+    "sugar_g": 23,
+    "protein_g": 60
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Lobster, Shrimp & Salmon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1180,
+    "cal_from_fat": 680,
+    "fat_g": 76,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "chol_mg": 390,
+    "sodium_mg": 2830,
+    "carb_g": 47,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 76
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Italian Meatballs & Marinara pasta",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1110,
+    "cal_from_fat": 500,
+    "fat_g": 56,
+    "sat_fat_g": 17,
+    "trans_fat_g": 1.5,
+    "chol_mg": 105,
+    "sodium_mg": 3430,
+    "carb_g": 112,
+    "fiber_g": 5,
+    "sugar_g": 19,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Live Maine Lobster",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 290,
+    "sodium_mg": 290,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 33
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Lobster Lover's Duo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 460,
+    "fat_g": 51,
+    "sat_fat_g": 24,
+    "trans_fat_g": 1,
+    "chol_mg": 290,
+    "sodium_mg": 1150,
+    "carb_g": 1,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Lobster & Shrimp Linguini",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 660,
+    "fat_g": 74,
+    "sat_fat_g": 34,
+    "trans_fat_g": 2,
+    "chol_mg": 350,
+    "sodium_mg": 3190,
+    "carb_g": 85,
+    "fiber_g": 7,
+    "sugar_g": 5,
+    "protein_g": 63
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Parmesan-Crusted Chicken",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 650,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 19,
+    "trans_fat_g": 1,
+    "chol_mg": 170,
+    "sodium_mg": 1620,
+    "carb_g": 34,
+    "fiber_g": 1,
+    "sugar_g": 4,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Sailor's Platter with Chesapeake fries",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1910,
+    "cal_from_fat": 1000,
+    "fat_g": 110,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 280,
+    "sodium_mg": 5240,
+    "carb_g": 160,
+    "fiber_g": 10,
+    "sugar_g": 27,
+    "protein_g": 58
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Salmon, Grilled",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 680,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "Entrées: Seafood Boils",
+   "name": "Mariner's Seafood Boil, Snow Crab",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 600,
+    "cal_from_fat": 30,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 340,
+    "sodium_mg": 2160,
+    "carb_g": 80,
+    "fiber_g": 9,
+    "sugar_g": 10,
+    "protein_g": 60
+   }
+  },
+  {
+   "section": "Entrées: Seafood Boils",
+   "name": "Sailor's Seafood Boil",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1320,
+    "cal_from_fat": 640,
+    "fat_g": 71,
+    "sat_fat_g": 25,
+    "trans_fat_g": 0,
+    "chol_mg": 500,
+    "sodium_mg": 4570,
+    "carb_g": 91,
+    "fiber_g": 9,
+    "sugar_g": 14,
+    "protein_g": 83
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Cajun Butter Sauce (Seafood Boil)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1280,
+    "cal_from_fat": 1230,
+    "fat_g": 137,
+    "sat_fat_g": 86,
+    "trans_fat_g": 6,
+    "chol_mg": 360,
+    "sodium_mg": 1720,
+    "carb_g": 15,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "used_in": "sauce for a Seafood Boil"
+  },
+  {
+   "section": "Entrées",
+   "name": "OLD BAY® & Butter Sauce (Seafood Boil)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1290,
+    "cal_from_fat": 1280,
+    "fat_g": 142,
+    "sat_fat_g": 61,
+    "trans_fat_g": 5,
+    "chol_mg": 220,
+    "sodium_mg": 4910,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 1
+   },
+   "used_in": "sauce for a Seafood Boil"
+  },
+  {
+   "section": "Entrées",
+   "name": "RL Signature Butter Sauce (Seafood Boil)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1550,
+    "cal_from_fat": 1510,
+    "fat_g": 168,
+    "sat_fat_g": 87,
+    "trans_fat_g": 4,
+    "chol_mg": 350,
+    "sodium_mg": 3410,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 3
+   },
+   "used_in": "sauce for a Seafood Boil"
+  },
+  {
+   "section": "Entrées",
+   "name": "Roasted Garlic Butter Sauce (Seafood Boil)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1720,
+    "cal_from_fat": 1570,
+    "fat_g": 175,
+    "sat_fat_g": 72,
+    "trans_fat_g": 5,
+    "chol_mg": 260,
+    "sodium_mg": 2300,
+    "carb_g": 34,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 7
+   },
+   "used_in": "sauce for a Seafood Boil"
+  },
+  {
+   "section": "Entrées",
+   "name": "Add Cajun Sausage to Seafood Boil",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1240,
+    "carb_g": 4,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 16
+   },
+   "used_in": "add-on for a Seafood Boil"
+  },
+  {
+   "section": "Entrées",
+   "name": "Shrimp Linguini Alfredo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 930,
+    "cal_from_fat": 400,
+    "fat_g": 45,
+    "sat_fat_g": 18,
+    "trans_fat_g": 2,
+    "chol_mg": 250,
+    "sodium_mg": 2690,
+    "carb_g": 81,
+    "fiber_g": 6,
+    "sugar_g": 5,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Crispy Dragon Shrimp® (Shrimp Your Way choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 300,
+    "fat_g": 30,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1040,
+    "carb_g": 35,
+    "fiber_g": 2,
+    "sugar_g": 12,
+    "protein_g": 13
+   },
+   "used_in": "Shrimp Your Way: pick your shrimp preparations"
+  },
+  {
+   "section": "Entrées",
+   "name": "Garlic Bread-Crusted Shrimp (Shrimp Your Way choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 340,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1430,
+    "carb_g": 33,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 9
+   },
+   "used_in": "Shrimp Your Way: pick your shrimp preparations"
+  },
+  {
+   "section": "Entrées",
+   "name": "Garlic Shrimp Scampi (Shrimp Your Way choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 970,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 12
+   },
+   "used_in": "Shrimp Your Way: pick your shrimp preparations"
+  },
+  {
+   "section": "Entrées",
+   "name": "Grilled Shrimp with rice (Shrimp Your Way choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 120,
+    "sodium_mg": 1130,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 16
+   },
+   "used_in": "Shrimp Your Way: pick your shrimp preparations"
+  },
+  {
+   "section": "Entrées",
+   "name": "Parrot Isle Coconut Shrimp (Shrimp Your Way choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 250,
+    "fat_g": 28,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 610,
+    "carb_g": 40,
+    "fiber_g": 3,
+    "sugar_g": 16,
+    "protein_g": 14
+   },
+   "used_in": "Shrimp Your Way: pick your shrimp preparations"
+  },
+  {
+   "section": "Entrées",
+   "name": "Popcorn Shrimp (Shrimp Your Way choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 940,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 17
+   },
+   "used_in": "Shrimp Your Way: pick your shrimp preparations"
+  },
+  {
+   "section": "Entrées",
+   "name": "Shrimp Linguini Alfredo (Shrimp Your Way choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 13,
+    "trans_fat_g": 2,
+    "chol_mg": 140,
+    "sodium_mg": 1230,
+    "carb_g": 56,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "used_in": "Shrimp Your Way: pick your shrimp preparations"
+  },
+  {
+   "section": "Entrées",
+   "name": "Walt's Favorite Shrimp (Shrimp Your Way choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 90,
+    "fat_g": 11,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1560,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 10
+   },
+   "used_in": "Shrimp Your Way: pick your shrimp preparations"
+  },
+  {
+   "section": "Entrées",
+   "name": "Surf & Turf - Maine Lobster Tail & 6 oz. Garlic Lover's Filet Mignon",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 770,
+    "cal_from_fat": 570,
+    "fat_g": 63,
+    "sat_fat_g": 31.5,
+    "trans_fat_g": 1,
+    "chol_mg": 295,
+    "sodium_mg": 1720,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Surf & Turf - Maine Lobster Tail & 7 oz. Garlic Lover's Sirloin",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 830,
+    "cal_from_fat": 580,
+    "fat_g": 65,
+    "sat_fat_g": 30.5,
+    "trans_fat_g": 1,
+    "chol_mg": 345,
+    "sodium_mg": 1850,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 59
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Ultimate Feast®",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1280,
+    "cal_from_fat": 870,
+    "fat_g": 98,
+    "sat_fat_g": 49,
+    "trans_fat_g": 1,
+    "chol_mg": 510,
+    "sodium_mg": 4180,
+    "carb_g": 35,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Entrées",
+   "name": "Wild-Caught Crunch-Fried Flounder",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1170,
+    "cal_from_fat": 660,
+    "fat_g": 74,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 140,
+    "sodium_mg": 3130,
+    "carb_g": 78,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Lighter Portions",
+   "name": "Cajun Chicken Linguini Alfredo, lighter portion",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 750,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1.5,
+    "chol_mg": 125,
+    "sodium_mg": 1800,
+    "carb_g": 64,
+    "fiber_g": 0,
+    "sugar_g": 4,
+    "protein_g": 54
+   }
+  },
+  {
+   "section": "Lighter Portions",
+   "name": "Classic Chicken Linguini Alfredo, lighter portion",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 710,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 1390,
+    "carb_g": 54,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 53
+   }
+  },
+  {
+   "section": "Lighter Portions",
+   "name": "Crab & Shrimp Linguini Alfredo, lighter portion",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1010,
+    "cal_from_fat": 370,
+    "fat_g": 41,
+    "sat_fat_g": 11,
+    "trans_fat_g": 2,
+    "chol_mg": 100,
+    "sodium_mg": 2290,
+    "carb_g": 127,
+    "fiber_g": 6,
+    "sugar_g": 8,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Lighter Portions",
+   "name": "Fish & Chips with fries, coleslaw, lighter portion",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1160,
+    "cal_from_fat": 610,
+    "fat_g": 68,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 2690,
+    "carb_g": 112,
+    "fiber_g": 9,
+    "sugar_g": 17,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Lighter Portions",
+   "name": "Italian Meatballs & Marinara pasta, lighter portion",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 290,
+    "fat_g": 32,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 55,
+    "sodium_mg": 1790,
+    "carb_g": 78,
+    "fiber_g": 2,
+    "sugar_g": 9,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Lighter Portions",
+   "name": "Lobster & Shrimp Linguini, lighter portion",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 570,
+    "fat_g": 63,
+    "sat_fat_g": 33,
+    "trans_fat_g": 2,
+    "chol_mg": 260,
+    "sodium_mg": 2680,
+    "carb_g": 67,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Lighter Portions",
+   "name": "Shrimp Linguini Alfredo, lighter portion",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 9,
+    "trans_fat_g": 1,
+    "chol_mg": 130,
+    "sodium_mg": 1380,
+    "carb_g": 57,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Lighter Portions",
+   "name": "Wild-Caught Crunch-Fried Flounder, lighter portion",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 430,
+    "fat_g": 48,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1690,
+    "carb_g": 40,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Salads & Bowls",
+   "name": "Chicken Caesar Bowl with rice",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 720,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 1920,
+    "carb_g": 46,
+    "fiber_g": 5,
+    "sugar_g": 4,
+    "protein_g": 50
+   }
+  },
+  {
+   "section": "Salads & Bowls",
+   "name": "Sesame-Soy Salmon Bowl",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1140,
+    "cal_from_fat": 550,
+    "fat_g": 61,
+    "sat_fat_g": 12,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 2320,
+    "carb_g": 86,
+    "fiber_g": 12,
+    "sugar_g": 27,
+    "protein_g": 62
+   }
+  },
+  {
+   "section": "Salads & Bowls",
+   "name": "Southwest Shrimp Bowl",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 700,
+    "cal_from_fat": 400,
+    "fat_g": 45,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 180,
+    "sodium_mg": 2320,
+    "carb_g": 53,
+    "fiber_g": 4,
+    "sugar_g": 10,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Add To Any Entrée",
+   "name": "Bacon-Wrapped Sea Scallops (2 scallops) (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 700,
+    "carb_g": 5,
+    "fiber_g": 1,
+    "sugar_g": 3,
+    "protein_g": 12
+   },
+   "used_in": "add to any entrée"
+  },
+  {
+   "section": "Add To Any Entrée",
+   "name": "Garlic Shrimp Scampi (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 970,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 12
+   },
+   "used_in": "add to any entrée"
+  },
+  {
+   "section": "Add To Any Entrée",
+   "name": "Grilled Shrimp (with rice) (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 1030,
+    "carb_g": 29,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 14
+   },
+   "used_in": "add to any entrée"
+  },
+  {
+   "section": "Add To Any Entrée",
+   "name": "Maine Lobster Tail (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 23,
+    "trans_fat_g": 0,
+    "chol_mg": 190,
+    "sodium_mg": 630,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 12
+   },
+   "used_in": "add to any entrée"
+  },
+  {
+   "section": "Add To Any Entrée",
+   "name": "Rock Lobster Tail (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 480,
+    "cal_from_fat": 370,
+    "fat_g": 41,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 220,
+    "sodium_mg": 1130,
+    "carb_g": 2,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "protein_g": 27
+   },
+   "used_in": "add to any entrée"
+  },
+  {
+   "section": "Add To Any Entrée",
+   "name": "Snow Crab Legs, 1/2 lb. (add-on)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 300,
+    "fat_g": 34,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 150,
+    "sodium_mg": 1020,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 18
+   },
+   "used_in": "add to any entrée"
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Garlic Shrimp Scampi (Endless Shrimp choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 3,
+    "trans_fat_g": 1,
+    "chol_mg": 100,
+    "sodium_mg": 970,
+    "carb_g": 3,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "protein_g": 12
+   },
+   "used_in": "Monday Endless Shrimp: pick a shrimp preparation each round"
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Parrot Isle Coconut Shrimp (Endless Shrimp choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 470,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 620,
+    "carb_g": 41,
+    "fiber_g": 3,
+    "sugar_g": 18,
+    "protein_g": 13
+   },
+   "used_in": "Monday Endless Shrimp: pick a shrimp preparation each round"
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Shrimp Linguini Alfredo (Endless Shrimp choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 620,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 13,
+    "trans_fat_g": 2,
+    "chol_mg": 140,
+    "sodium_mg": 1230,
+    "carb_g": 56,
+    "fiber_g": 4,
+    "sugar_g": 2,
+    "protein_g": 27
+   },
+   "used_in": "Monday Endless Shrimp: pick a shrimp preparation each round"
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Walt's Favorite Shrimp (Endless Shrimp choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 90,
+    "fat_g": 11,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 1560,
+    "carb_g": 31,
+    "fiber_g": 2,
+    "sugar_g": 11,
+    "protein_g": 10
+   },
+   "used_in": "Monday Endless Shrimp: pick a shrimp preparation each round"
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Tuesday Crab Lover's Duo",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1490,
+    "cal_from_fat": 680,
+    "fat_g": 76,
+    "sat_fat_g": 33,
+    "trans_fat_g": 1.5,
+    "chol_mg": 330,
+    "sodium_mg": 4230,
+    "carb_g": 128,
+    "fiber_g": 6,
+    "sugar_g": 8,
+    "protein_g": 78
+   }
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Wednesday Garlic Lover's Steak & Walt's Favorite Shrimp (Sirloin)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 800,
+    "cal_from_fat": 440,
+    "fat_g": 49,
+    "sat_fat_g": 14.5,
+    "trans_fat_g": 0,
+    "chol_mg": 215,
+    "sodium_mg": 3790,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 52
+   }
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Thursday Salmon New Orleans",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1170,
+    "cal_from_fat": 690,
+    "fat_g": 77,
+    "sat_fat_g": 17,
+    "trans_fat_g": 0,
+    "chol_mg": 350,
+    "sodium_mg": 1460,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 103
+   }
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Friday Fish & Chips with fries & coleslaw",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1520,
+    "cal_from_fat": 820,
+    "fat_g": 91,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 70,
+    "sodium_mg": 3480,
+    "carb_g": 133,
+    "fiber_g": 12,
+    "sugar_g": 20,
+    "protein_g": 37
+   }
+  },
+  {
+   "section": "Daily Deals",
+   "name": "Weekday Shrimp Trio",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1840,
+    "cal_from_fat": 850,
+    "fat_g": 95,
+    "sat_fat_g": 20,
+    "trans_fat_g": 2,
+    "chol_mg": 340,
+    "sodium_mg": 4780,
+    "carb_g": 180,
+    "fiber_g": 13,
+    "sugar_g": 27,
+    "protein_g": 63
+   }
+  },
+  {
+   "section": "Lunch Specials",
+   "name": "Garlic Shrimp Scampi (lunch)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 7,
+    "trans_fat_g": 1,
+    "chol_mg": 210,
+    "sodium_mg": 1940,
+    "carb_g": 7,
+    "fiber_g": 2,
+    "sugar_g": 2,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Lunch Specials",
+   "name": "Parrot Isle Coconut Shrimp (lunch)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 110,
+    "sodium_mg": 770,
+    "carb_g": 48,
+    "fiber_g": 4,
+    "sugar_g": 19,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Lunch Specials",
+   "name": "Popcorn Shrimp with Chesapeake fries (lunch)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1000,
+    "cal_from_fat": 410,
+    "fat_g": 46,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 2590,
+    "carb_g": 122,
+    "fiber_g": 8,
+    "sugar_g": 24,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Lunch Specials",
+   "name": "Sailor's Platter with Chesapeake fries (lunch)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1910,
+    "cal_from_fat": 1000,
+    "fat_g": 110,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 280,
+    "sodium_mg": 5240,
+    "carb_g": 160,
+    "fiber_g": 10,
+    "sugar_g": 27,
+    "protein_g": 58
+   }
+  },
+  {
+   "section": "Lunch Specials",
+   "name": "Walt's Favorite Shrimp (lunch)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 150,
+    "fat_g": 16,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 2150,
+    "carb_g": 43,
+    "fiber_g": 3,
+    "sugar_g": 9,
+    "protein_g": 15
+   }
+  },
+  {
+   "section": "Sides",
+   "name": "Add Bacon",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 60,
+    "fat_g": 7,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 350,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   },
+   "used_in": "add-on for a side (baked potato, mac & cheese)"
+  },
+  {
+   "section": "Sides",
+   "name": "Asparagus, Roasted",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 310,
+    "carb_g": 8,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "protein_g": 4
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Bacon Mac & Cheese",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 310,
+    "fat_g": 34,
+    "sat_fat_g": 20,
+    "trans_fat_g": 1,
+    "chol_mg": 110,
+    "sodium_mg": 1590,
+    "carb_g": 48,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 25
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Baked Potato",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 270,
+    "cal_from_fat": 30,
+    "fat_g": 4,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1730,
+    "carb_g": 55,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 7
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Baked Potato, Fully Loaded",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 520,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 12,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 2170,
+    "carb_g": 57,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 17
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Baked Potato, Lobster-Topped",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 160,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 2310,
+    "carb_g": 59,
+    "fiber_g": 6,
+    "sugar_g": 4,
+    "protein_g": 18
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Caesar Salad",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 270,
+    "fat_g": 30,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 700,
+    "carb_g": 14,
+    "fiber_g": 3,
+    "sugar_g": 5,
+    "protein_g": 11
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Cheddar Bay Biscuits® (each)",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 380,
+    "carb_g": 16,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Chesapeake Fries",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 510,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1170,
+    "carb_g": 74,
+    "fiber_g": 6,
+    "sugar_g": 0,
+    "protein_g": 7
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Coleslaw",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 140,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 2
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Crispy Brussels Sprouts",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 150,
+    "fat_g": 17,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 980,
+    "carb_g": 48,
+    "fiber_g": 11,
+    "sugar_g": 20,
+    "protein_g": 12
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "House Salad",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 230,
+    "carb_g": 12,
+    "fiber_g": 2,
+    "sugar_g": 4,
+    "protein_g": 8
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Hush Puppies",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 420,
+    "cal_from_fat": 230,
+    "fat_g": 26,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 760,
+    "carb_g": 40,
+    "fiber_g": 2,
+    "sugar_g": 14,
+    "protein_g": 4
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Lobster Pasta au Gratin",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 350,
+    "fat_g": 39,
+    "sat_fat_g": 23,
+    "trans_fat_g": 2,
+    "chol_mg": 150,
+    "sodium_mg": 1520,
+    "carb_g": 45,
+    "fiber_g": 2,
+    "sugar_g": 3,
+    "protein_g": 34
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Mashed Potatoes",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 670,
+    "carb_g": 27,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Mashed Potatoes, Lobster-Topped",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 350,
+    "cal_from_fat": 200,
+    "fat_g": 22,
+    "sat_fat_g": 9,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 1120,
+    "carb_g": 25,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 15
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Orzo Rice",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 880,
+    "carb_g": 57,
+    "fiber_g": 2,
+    "sugar_g": 1,
+    "protein_g": 6
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Sides",
+   "name": "Seasoned Broccoli",
+   "kind": "component",
+   "serving": "1 side",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 400,
+    "carb_g": 9,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   },
+   "used_in": "side choice for an entrée"
+  },
+  {
+   "section": "Desserts",
+   "name": "Brownie Dippers",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 670,
+    "cal_from_fat": 280,
+    "fat_g": 31,
+    "sat_fat_g": 15,
+    "trans_fat_g": 1,
+    "chol_mg": 95,
+    "sodium_mg": 290,
+    "carb_g": 96,
+    "fiber_g": 0,
+    "sugar_g": 65,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Brownie Overboard®",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1020,
+    "cal_from_fat": 510,
+    "fat_g": 57,
+    "sat_fat_g": 29,
+    "trans_fat_g": 1,
+    "chol_mg": 190,
+    "sodium_mg": 360,
+    "carb_g": 121,
+    "fiber_g": 5,
+    "sugar_g": 84,
+    "protein_g": 13
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Chocolate Wave",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1110,
+    "cal_from_fat": 560,
+    "fat_g": 62,
+    "sat_fat_g": 22,
+    "trans_fat_g": 1,
+    "chol_mg": 120,
+    "sodium_mg": 720,
+    "carb_g": 134,
+    "fiber_g": 6,
+    "sugar_g": 93,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Key Lime Pie",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 580,
+    "cal_from_fat": 240,
+    "fat_g": 27,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 190,
+    "sodium_mg": 270,
+    "carb_g": 76,
+    "fiber_g": 2,
+    "sugar_g": 55,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Desserts",
+   "name": "Strawberry Cheesecake Bliss",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1170,
+    "cal_from_fat": 620,
+    "fat_g": 69,
+    "sat_fat_g": 42,
+    "trans_fat_g": 2,
+    "chol_mg": 220,
+    "sodium_mg": 780,
+    "carb_g": 102,
+    "fiber_g": 3,
+    "sugar_g": 76,
+    "protein_g": 14
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Blackberry Bourbon Smash",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": "<10",
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Cinnamon Bun Bliss",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 120,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Classic Coconut Mojito",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 20,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Grand Patrón Margarita",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2850,
+    "carb_g": 18,
+    "fiber_g": 1,
+    "sugar_g": 17,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Guava Chili Margarita",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1360,
+    "carb_g": 48,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Guava Margarita (non-spicy option)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 290,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": "<10",
+    "carb_g": 43,
+    "fiber_g": 0,
+    "sugar_g": 42,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Henny Margarita",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": "<10",
+    "carb_g": 55,
+    "fiber_g": 2,
+    "sugar_g": 51,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "High Tea with Henny",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Lobster Punch",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 250,
+    "cal_from_fat": "<10",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 43,
+    "fiber_g": 2,
+    "sugar_g": 37,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Main Deck Margarita Flight",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1630,
+    "carb_g": 57,
+    "fiber_g": 1,
+    "sugar_g": 54,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Mistletoe Margarita",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 28,
+    "fiber_g": 1,
+    "sugar_g": 24,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Mistletoe Margarita Mega",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 61,
+    "fiber_g": 1,
+    "sugar_g": 57,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Nauti Peach Long Island",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Passion Star Spritz",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 240,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 26,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Purple Haze",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Seaside Sangria Flight",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 60,
+    "fiber_g": 3,
+    "sugar_g": 45,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Snow Globe Sangria",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 20,
+    "fiber_g": 1,
+    "sugar_g": 12,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Sparkling Strawberry Margarita",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 23,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Sparkling Strawberry Margarita Mega",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 53,
+    "fiber_g": 0,
+    "sugar_g": 47,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Sunset Passion Colada",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 30,
+    "fat_g": 3,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 63,
+    "fiber_g": 1,
+    "sugar_g": 59,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "The \"Old Salt's\" Smoked Old Fashioned",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": "<10",
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Top-Shelf Long Island Iced Tea",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 17,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Triple Berry Sangria",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": "<10",
+    "carb_g": 47,
+    "fiber_g": 3,
+    "sugar_g": 38,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Under the Purple Sea",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 20,
+    "fiber_g": 1,
+    "sugar_g": 17,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Alcoholic Drinks",
+   "name": "Watermelon Mint Martini",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Wine",
+   "name": "Wine (6 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 5,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Wine",
+   "name": "Wine (9 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Wine",
+   "name": "Wine (Bottle)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 40,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Wine",
+   "name": "Wine (Split, 187 mL)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Hard Seltzer (12 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Light Beer (12 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 6,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Regular Beer (12 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 13,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Nonalcoholic Beer (12 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 70,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Light Draft Beer (14 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Regular Draft Beer (14 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Light Draft Beer (20 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 10,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Beer",
+   "name": "Regular Draft Beer (20 oz.)",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 21,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Boston Iced Tea - Classic Cranberry",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 25,
+    "carb_g": 19,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Boston Iced Tea - Mango",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 26,
+    "fiber_g": 1,
+    "sugar_g": 20,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Boston Iced Tea - Raspberry",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 26,
+    "fiber_g": 0,
+    "sugar_g": 21,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Coffee",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 5,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Diet PEPSI®",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 55,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Dr Pepper®",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 45,
+    "carb_g": 39,
+    "fiber_g": 0,
+    "sugar_g": 38,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Iced Tea",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 15,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Lemonade",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 140,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 35,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Mango Fruit Smoothie",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 380,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 240,
+    "carb_g": 88,
+    "fiber_g": 3,
+    "sugar_g": 73,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Mango Lemonade",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 48,
+    "fiber_g": 1,
+    "sugar_g": 44,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "MOUNTAIN DEW®",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 160,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 50,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "MUG® Root Beer",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 60,
+    "carb_g": 52,
+    "fiber_g": 0,
+    "sugar_g": 52,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Organic Hot Tea",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "PEPSI®",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 41,
+    "fiber_g": 0,
+    "sugar_g": 41,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "PEPSI® Zero Sugar",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 0,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 65,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Raspberry Fruit Smoothie",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 460,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 240,
+    "carb_g": 94,
+    "fiber_g": 2,
+    "sugar_g": 79,
+    "protein_g": 7
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "STARRY® Lemon Lime",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 85,
+    "carb_g": 51,
+    "fiber_g": 0,
+    "sugar_g": 51,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Strawberry Fruit Smoothie",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 450,
+    "cal_from_fat": 50,
+    "fat_g": 6,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 30,
+    "sodium_mg": 300,
+    "carb_g": 90,
+    "fiber_g": 1,
+    "sugar_g": 80,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Strawberry Lemonade",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 47,
+    "fiber_g": 0,
+    "sugar_g": 44,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Tropicana® Fruit Punch",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 35,
+    "carb_g": 45,
+    "fiber_g": 0,
+    "sugar_g": 45,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Watermelon Lemonade",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 260,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 130,
+    "carb_g": 62,
+    "fiber_g": 0,
+    "sugar_g": 62,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Zero-Proof Mocktail - Coastal Colada",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 30,
+    "carb_g": 73,
+    "fiber_g": 3,
+    "sugar_g": 65,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Non-alcoholic Drinks",
+   "name": "Zero-Proof Mocktail - Strawberry Breeze",
+   "kind": "item",
+   "serving": "1 drink",
+   "nutrients": {
+    "cal": 180,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 47,
+    "fiber_g": 1,
+    "sugar_g": 43,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Apple Juice (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 110,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 27,
+    "fiber_g": 0,
+    "sugar_g": 26,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Broccoli (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 10,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 400,
+    "carb_g": 9,
+    "fiber_g": 3,
+    "sugar_g": 2,
+    "protein_g": 4
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Cheese Pizza (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 740,
+    "cal_from_fat": 340,
+    "fat_g": 38,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 55,
+    "sodium_mg": 2100,
+    "carb_g": 76,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 26
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Coastal Cooler - Cherry Wave Slushy (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 37,
+    "fiber_g": 0,
+    "sugar_g": 36,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Coastal Cooler - Mango Smoothie (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Coastal Cooler - Raspberry Bay Smoothie (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 44,
+    "fiber_g": 0,
+    "sugar_g": 37,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Coastal Cooler - Sunset Strawberry Smoothie (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 190,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 120,
+    "carb_g": 44,
+    "fiber_g": 1,
+    "sugar_g": 37,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Cranberry Juice (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 120,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 29,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Crispy Chicken Tenders (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 480,
+    "fat_g": 54,
+    "sat_fat_g": 7,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 1150,
+    "carb_g": 29,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 25
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Crunchy Popcorn Shrimp (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 430,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 940,
+    "carb_g": 33,
+    "fiber_g": 1,
+    "sugar_g": 11,
+    "protein_g": 17
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Garlic-Grilled Shrimp (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 80,
+    "cal_from_fat": 30,
+    "fat_g": 4,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 100,
+    "sodium_mg": 580,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Golden-Fried Fish (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 530,
+    "cal_from_fat": 220,
+    "fat_g": 25,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 60,
+    "sodium_mg": 1920,
+    "carb_g": 53,
+    "fiber_g": 2,
+    "sugar_g": 13,
+    "protein_g": 22
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Grilled Chicken (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 170,
+    "cal_from_fat": 50,
+    "fat_g": 5,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 120,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 31
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Lemonade (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 14,
+    "fiber_g": 0,
+    "sugar_g": 13,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Macaroni and Cheese (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 310,
+    "cal_from_fat": 80,
+    "fat_g": 9,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 830,
+    "carb_g": 44,
+    "fiber_g": 2,
+    "sugar_g": 10,
+    "protein_g": 11
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Milk 1% (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 110,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Orange Juice (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 20,
+    "carb_g": 22,
+    "fiber_g": 0,
+    "sugar_g": 19,
+    "protein_g": 2
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Orange Wedges (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 0,
+    "carb_g": 10,
+    "fiber_g": 2,
+    "sugar_g": 6,
+    "protein_g": 1
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Pasta & Meatballs (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 570,
+    "cal_from_fat": 230,
+    "fat_g": 25,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0.5,
+    "chol_mg": 50,
+    "sodium_mg": 1660,
+    "carb_g": 64,
+    "fiber_g": 3,
+    "sugar_g": 10,
+    "protein_g": 23
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Petite Maine Lobster Tail (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 360,
+    "cal_from_fat": 310,
+    "fat_g": 35,
+    "sat_fat_g": 22,
+    "trans_fat_g": 0,
+    "chol_mg": 180,
+    "sodium_mg": 580,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 10
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Pineapple Juice (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 75,
+    "carb_g": 30,
+    "fiber_g": 0,
+    "sugar_g": 30,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Raspberry Lemonade (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 10,
+    "carb_g": 24,
+    "fiber_g": 0,
+    "sugar_g": 23,
+    "protein_g": 0
+   }
+  },
+  {
+   "section": "Kids Menu",
+   "name": "Surf's Up Sundae (kids)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 90,
+    "fat_g": 10,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 50,
+    "carb_g": 25,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 3
+   }
+  },
+  {
+   "section": "Family Meals",
+   "name": "Admiral's Family Feast",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 5590,
+    "cal_from_fat": 2940,
+    "fat_g": 328,
+    "sat_fat_g": 35,
+    "trans_fat_g": 2,
+    "chol_mg": 570,
+    "sodium_mg": 15410,
+    "carb_g": 428,
+    "fiber_g": 22,
+    "sugar_g": 68,
+    "protein_g": 179
+   }
+  },
+  {
+   "section": "Family Meals",
+   "name": "Cajun Chicken Linguini Alfredo Family Meal",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3150,
+    "cal_from_fat": 1380,
+    "fat_g": 153,
+    "sat_fat_g": 54,
+    "trans_fat_g": 7.5,
+    "chol_mg": 495,
+    "sodium_mg": 8400,
+    "carb_g": 261,
+    "fiber_g": 0,
+    "sugar_g": 18,
+    "protein_g": 195
+   }
+  },
+  {
+   "section": "Family Meals: Crab Your Way Family Meal",
+   "name": "Snow Crab, 3 lb. with crispy potatoes",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1830,
+    "cal_from_fat": 690,
+    "fat_g": 78,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 390,
+    "sodium_mg": 10470,
+    "carb_g": 165,
+    "fiber_g": 18,
+    "sugar_g": 9,
+    "protein_g": 126
+   }
+  },
+  {
+   "section": "Family Meals",
+   "name": "Cajun Butter Sauce (Crab Your Way Family Meal, 3 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1950,
+    "cal_from_fat": 1860,
+    "fat_g": 207,
+    "sat_fat_g": 129,
+    "trans_fat_g": 9,
+    "chol_mg": 540,
+    "sodium_mg": 2580,
+    "carb_g": 27,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 6
+   },
+   "used_in": "sauce for the Crab Your Way Family Meal (3 lb crab)"
+  },
+  {
+   "section": "Family Meals",
+   "name": "OLD BAY® & Butter Sauce (Crab Your Way Family Meal, 3 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1770,
+    "cal_from_fat": 1710,
+    "fat_g": 189,
+    "sat_fat_g": 108,
+    "trans_fat_g": 6,
+    "chol_mg": 420,
+    "sodium_mg": 5370,
+    "carb_g": 24,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 6
+   },
+   "used_in": "sauce for the Crab Your Way Family Meal (3 lb crab)"
+  },
+  {
+   "section": "Family Meals",
+   "name": "RL Signature Butter Sauce (Crab Your Way Family Meal, 3 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2250,
+    "cal_from_fat": 2220,
+    "fat_g": 246,
+    "sat_fat_g": 138,
+    "trans_fat_g": 9,
+    "chol_mg": 540,
+    "sodium_mg": 5100,
+    "carb_g": 21,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 6
+   },
+   "used_in": "sauce for the Crab Your Way Family Meal (3 lb crab)"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Roasted Garlic Butter Sauce (Crab Your Way Family Meal, 3 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2580,
+    "cal_from_fat": 2370,
+    "fat_g": 264,
+    "sat_fat_g": 108,
+    "trans_fat_g": 9,
+    "chol_mg": 390,
+    "sodium_mg": 3450,
+    "carb_g": 54,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "used_in": "sauce for the Crab Your Way Family Meal (3 lb crab)"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Simply Steamed (Crab Your Way Family Meal, 3 lb)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 900,
+    "cal_from_fat": 900,
+    "fat_g": 99,
+    "sat_fat_g": 63,
+    "trans_fat_g": 0,
+    "chol_mg": 270,
+    "sodium_mg": 870,
+    "carb_g": 3,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "sauce for the Crab Your Way Family Meal (3 lb crab)"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Grilled Chicken (Family Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 690,
+    "cal_from_fat": 180,
+    "fat_g": 20,
+    "sat_fat_g": 1,
+    "trans_fat_g": 0,
+    "chol_mg": 310,
+    "sodium_mg": 490,
+    "carb_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 122
+   },
+   "used_in": "Create Your Own Family Feast: pick your entrée choices"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Crispy Flounder (Family Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1610,
+    "cal_from_fat": 860,
+    "fat_g": 96,
+    "sat_fat_g": 10,
+    "trans_fat_g": 1,
+    "chol_mg": 200,
+    "sodium_mg": 4500,
+    "carb_g": 119,
+    "fiber_g": 3,
+    "sugar_g": 6,
+    "protein_g": 66
+   },
+   "used_in": "Create Your Own Family Feast: pick your entrée choices"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Parrot Isle Coconut Shrimp (Family Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1150,
+    "cal_from_fat": 600,
+    "fat_g": 67,
+    "sat_fat_g": 23,
+    "trans_fat_g": 1,
+    "chol_mg": 210,
+    "sodium_mg": 1330,
+    "carb_g": 110,
+    "fiber_g": 7,
+    "sugar_g": 60,
+    "protein_g": 28
+   },
+   "used_in": "Create Your Own Family Feast: pick your entrée choices"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Shrimp Scampi (Family Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 870,
+    "cal_from_fat": 620,
+    "fat_g": 70,
+    "sat_fat_g": 13,
+    "trans_fat_g": 2,
+    "chol_mg": 410,
+    "sodium_mg": 3870,
+    "carb_g": 12,
+    "fiber_g": 3,
+    "sugar_g": 3,
+    "protein_g": 48
+   },
+   "used_in": "Create Your Own Family Feast: pick your entrée choices"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Grilled Shrimp (Family Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 980,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 4,
+    "trans_fat_g": 1,
+    "chol_mg": 490,
+    "sodium_mg": 4520,
+    "carb_g": 120,
+    "fiber_g": 5,
+    "sugar_g": 3,
+    "protein_g": 63
+   },
+   "used_in": "Create Your Own Family Feast: pick your entrée choices"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Walt's Favorite Shrimp (Family Feast choice)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 610,
+    "cal_from_fat": 190,
+    "fat_g": 21,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 130,
+    "sodium_mg": 4280,
+    "carb_g": 84,
+    "fiber_g": 7,
+    "sugar_g": 35,
+    "protein_g": 21
+   },
+   "used_in": "Create Your Own Family Feast: pick your entrée choices"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Fish Fry Family Meal",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 7530,
+    "cal_from_fat": 3890,
+    "fat_g": 435,
+    "sat_fat_g": 51,
+    "trans_fat_g": 2,
+    "chol_mg": 580,
+    "sodium_mg": 18740,
+    "carb_g": 664,
+    "fiber_g": 42,
+    "sugar_g": 54,
+    "protein_g": 209
+   }
+  },
+  {
+   "section": "Family Meals: Seafood Boils Family Meal",
+   "name": "Mariner's Seafood Boil Family Meal",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1800,
+    "cal_from_fat": 90,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 1020,
+    "sodium_mg": 6480,
+    "carb_g": 240,
+    "fiber_g": 27,
+    "sugar_g": 30,
+    "protein_g": 180
+   }
+  },
+  {
+   "section": "Family Meals: Seafood Boils Family Meal",
+   "name": "Sailor's Seafood Boil Family Meal",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3960,
+    "cal_from_fat": 1920,
+    "fat_g": 213,
+    "sat_fat_g": 75,
+    "trans_fat_g": 0,
+    "chol_mg": 1500,
+    "sodium_mg": 13710,
+    "carb_g": 273,
+    "fiber_g": 27,
+    "sugar_g": 42,
+    "protein_g": 249
+   }
+  },
+  {
+   "section": "Family Meals",
+   "name": "Cajun Butter Sauce (Family Seafood Boil)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3840,
+    "cal_from_fat": 3690,
+    "fat_g": 411,
+    "sat_fat_g": 258,
+    "trans_fat_g": 18,
+    "chol_mg": 1080,
+    "sodium_mg": 5160,
+    "carb_g": 45,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 12
+   },
+   "used_in": "sauce for a Family Seafood Boil"
+  },
+  {
+   "section": "Family Meals",
+   "name": "OLD BAY® & Butter Sauce (Family Seafood Boil)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 3870,
+    "cal_from_fat": 3840,
+    "fat_g": 426,
+    "sat_fat_g": 183,
+    "trans_fat_g": 15,
+    "chol_mg": 660,
+    "sodium_mg": 14730,
+    "carb_g": 18,
+    "fiber_g": 0,
+    "sugar_g": 3,
+    "protein_g": 3
+   },
+   "used_in": "sauce for a Family Seafood Boil"
+  },
+  {
+   "section": "Family Meals",
+   "name": "RL Signature Butter Sauce (Family Seafood Boil)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4650,
+    "cal_from_fat": 4530,
+    "fat_g": 504,
+    "sat_fat_g": 261,
+    "trans_fat_g": 12,
+    "chol_mg": 1050,
+    "sodium_mg": 10230,
+    "carb_g": 36,
+    "fiber_g": 6,
+    "sugar_g": 3,
+    "protein_g": 9
+   },
+   "used_in": "sauce for a Family Seafood Boil"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Roasted Garlic Butter Sauce (Family Seafood Boil)",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 5160,
+    "cal_from_fat": 4710,
+    "fat_g": 525,
+    "sat_fat_g": 216,
+    "trans_fat_g": 15,
+    "chol_mg": 780,
+    "sodium_mg": 6900,
+    "carb_g": 102,
+    "fiber_g": 6,
+    "sugar_g": 6,
+    "protein_g": 21
+   },
+   "used_in": "sauce for a Family Seafood Boil"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Add Cajun Sausage to Family Seafood Boil",
+   "kind": "component",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1140,
+    "cal_from_fat": 930,
+    "fat_g": 102,
+    "sat_fat_g": 36,
+    "trans_fat_g": 0,
+    "chol_mg": 240,
+    "sodium_mg": 3720,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 6,
+    "protein_g": 48
+   },
+   "used_in": "add-on for a Seafood Boil"
+  },
+  {
+   "section": "Family Meals",
+   "name": "Shrimp Linguini Alfredo Family Meal",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2790,
+    "cal_from_fat": 1200,
+    "fat_g": 135,
+    "sat_fat_g": 54,
+    "trans_fat_g": 6,
+    "chol_mg": 750,
+    "sodium_mg": 8070,
+    "carb_g": 243,
+    "fiber_g": 18,
+    "sugar_g": 15,
+    "protein_g": 150
+   }
+  },
+  {
+   "section": "Family Meals",
+   "name": "Ultimate Family Feast®",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4310,
+    "cal_from_fat": 2970,
+    "fat_g": 320,
+    "sat_fat_g": 134,
+    "trans_fat_g": 3,
+    "chol_mg": 1800,
+    "sodium_mg": 16870,
+    "carb_g": 153,
+    "fiber_g": 15,
+    "sugar_g": 51,
+    "protein_g": 204
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Bacon Mac & Cheese (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2440,
+    "cal_from_fat": 1240,
+    "fat_g": 136,
+    "sat_fat_g": 80,
+    "trans_fat_g": 4,
+    "chol_mg": 440,
+    "sodium_mg": 6360,
+    "carb_g": 192,
+    "fiber_g": 8,
+    "sugar_g": 24,
+    "protein_g": 100
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Baked Potatoes with Butter and Sour Cream (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1080,
+    "cal_from_fat": 120,
+    "fat_g": 14,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 6920,
+    "carb_g": 220,
+    "fiber_g": 24,
+    "sugar_g": 12,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Caesar Salad (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1440,
+    "cal_from_fat": 1080,
+    "fat_g": 120,
+    "sat_fat_g": 32,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 2800,
+    "carb_g": 56,
+    "fiber_g": 12,
+    "sugar_g": 20,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Chesapeake Fries (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2040,
+    "cal_from_fat": 720,
+    "fat_g": 80,
+    "sat_fat_g": 8,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 4680,
+    "carb_g": 296,
+    "fiber_g": 24,
+    "sugar_g": 0,
+    "protein_g": 28
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Coleslaw (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 440,
+    "cal_from_fat": 280,
+    "fat_g": 32,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 560,
+    "carb_g": 40,
+    "fiber_g": 8,
+    "sugar_g": 24,
+    "protein_g": 8
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Crispy Brussels Sprouts (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1520,
+    "cal_from_fat": 600,
+    "fat_g": 68,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3400,
+    "carb_g": 192,
+    "fiber_g": 44,
+    "sugar_g": 76,
+    "protein_g": 44
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "House Salad (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 320,
+    "fat_g": 36,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 80,
+    "sodium_mg": 920,
+    "carb_g": 48,
+    "fiber_g": 8,
+    "sugar_g": 16,
+    "protein_g": 32
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Mashed Potatoes (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 640,
+    "cal_from_fat": 260,
+    "fat_g": 29,
+    "sat_fat_g": 13,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 2000,
+    "carb_g": 81,
+    "fiber_g": 9,
+    "sugar_g": 6,
+    "protein_g": 12
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Orzo Rice (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1240,
+    "cal_from_fat": 200,
+    "fat_g": 24,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 3520,
+    "carb_g": 228,
+    "fiber_g": 8,
+    "sugar_g": 4,
+    "protein_g": 24
+   }
+  },
+  {
+   "section": "Family Sides",
+   "name": "Seasoned Broccoli (family size)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 760,
+    "cal_from_fat": 560,
+    "fat_g": 64,
+    "sat_fat_g": 40,
+    "trans_fat_g": 0,
+    "chol_mg": 160,
+    "sodium_mg": 1600,
+    "carb_g": 36,
+    "fiber_g": 12,
+    "sugar_g": 8,
+    "protein_g": 16
+   }
+  },
+  {
+   "section": "Family Desserts",
+   "name": "Cheesecake (10 slices)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 9870,
+    "cal_from_fat": 5560,
+    "fat_g": 618,
+    "sat_fat_g": 347,
+    "trans_fat_g": 20,
+    "chol_mg": 2230,
+    "sodium_mg": 7820,
+    "carb_g": 705,
+    "fiber_g": 11,
+    "sugar_g": 523,
+    "protein_g": 130
+   }
+  },
+  {
+   "section": "Family Desserts",
+   "name": "Chocolate Wave Cake (14 slices)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 13020,
+    "cal_from_fat": 6720,
+    "fat_g": 746,
+    "sat_fat_g": 226,
+    "trans_fat_g": 9,
+    "chol_mg": 1190,
+    "sodium_mg": 9400,
+    "carb_g": 1564,
+    "fiber_g": 82,
+    "sugar_g": 1085,
+    "protein_g": 118
+   }
+  },
+  {
+   "section": "Family Desserts",
+   "name": "Key Lime Pie (8 slices)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4160,
+    "cal_from_fat": 1580,
+    "fat_g": 176,
+    "sat_fat_g": 88,
+    "trans_fat_g": 0,
+    "chol_mg": 1520,
+    "sodium_mg": 2160,
+    "carb_g": 568,
+    "fiber_g": 16,
+    "sugar_g": 424,
+    "protein_g": 80
+   }
+  },
+  {
+   "section": "Family Desserts",
+   "name": "Triple Chocolate Brownie (24 pieces)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 6220,
+    "cal_from_fat": 3250,
+    "fat_g": 360,
+    "sat_fat_g": 175,
+    "trans_fat_g": 5,
+    "chol_mg": 1150,
+    "sodium_mg": 2330,
+    "carb_g": 720,
+    "fiber_g": 38,
+    "sugar_g": 490,
+    "protein_g": 78
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Admiral's Feast, Family Feast",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 5590,
+    "cal_from_fat": 3130,
+    "fat_g": 349,
+    "sat_fat_g": 40,
+    "trans_fat_g": 0,
+    "chol_mg": 550,
+    "sodium_mg": 15940,
+    "carb_g": 414,
+    "fiber_g": 19,
+    "sugar_g": 72,
+    "protein_g": 173
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Cheddar Bay Biscuits® (Half Dozen)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 970,
+    "cal_from_fat": 530,
+    "fat_g": 59,
+    "sat_fat_g": 26,
+    "trans_fat_g": 1,
+    "chol_mg": 30,
+    "sodium_mg": 2250,
+    "carb_g": 95,
+    "fiber_g": 3,
+    "sugar_g": 4,
+    "protein_g": 18
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Cheddar Bay Biscuits® (One Dozen)",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1940,
+    "cal_from_fat": 1050,
+    "fat_g": 118,
+    "sat_fat_g": 53,
+    "trans_fat_g": 2,
+    "chol_mg": 50,
+    "sodium_mg": 4500,
+    "carb_g": 191,
+    "fiber_g": 6,
+    "sugar_g": 9,
+    "protein_g": 36
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Crab Queso Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4480,
+    "cal_from_fat": 2540,
+    "fat_g": 282,
+    "sat_fat_g": 123,
+    "trans_fat_g": 5,
+    "chol_mg": 710,
+    "sodium_mg": 12240,
+    "carb_g": 328,
+    "fiber_g": 37,
+    "sugar_g": 30,
+    "protein_g": 167
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Crispy Chicken Tenders Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4850,
+    "cal_from_fat": 3350,
+    "fat_g": 375,
+    "sat_fat_g": 44,
+    "trans_fat_g": 1,
+    "chol_mg": 530,
+    "sodium_mg": 8590,
+    "carb_g": 194,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 194
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Crispy Dragon Shrimp® Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4010,
+    "cal_from_fat": 2570,
+    "fat_g": 288,
+    "sat_fat_g": 35,
+    "trans_fat_g": 2,
+    "chol_mg": 790,
+    "sodium_mg": 8010,
+    "carb_g": 263,
+    "fiber_g": 16,
+    "sugar_g": 87,
+    "protein_g": 99
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Mozzarella Cheesestick Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2200,
+    "cal_from_fat": 1220,
+    "fat_g": 137,
+    "sat_fat_g": 47,
+    "trans_fat_g": 1,
+    "chol_mg": 250,
+    "sodium_mg": 4950,
+    "carb_g": 167,
+    "fiber_g": 9,
+    "sugar_g": 13,
+    "protein_g": 86
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Parrot Isle Coconut Shrimp Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2660,
+    "cal_from_fat": 1450,
+    "fat_g": 162,
+    "sat_fat_g": 43,
+    "trans_fat_g": 1,
+    "chol_mg": 530,
+    "sodium_mg": 3630,
+    "carb_g": 222,
+    "fiber_g": 20,
+    "sugar_g": 82,
+    "protein_g": 80
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Popcorn Shrimp Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 2490,
+    "cal_from_fat": 1360,
+    "fat_g": 154,
+    "sat_fat_g": 16,
+    "trans_fat_g": 0,
+    "chol_mg": 600,
+    "sodium_mg": 4840,
+    "carb_g": 182,
+    "fiber_g": 7,
+    "sugar_g": 53,
+    "protein_g": 99
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Shrimp Cocktail, Large Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1010,
+    "cal_from_fat": 140,
+    "fat_g": 15,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 1940,
+    "sodium_mg": 6560,
+    "carb_g": 71,
+    "fiber_g": 3,
+    "sugar_g": 49,
+    "protein_g": 159
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Shrimp Cocktail, Small Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 500,
+    "cal_from_fat": 70,
+    "fat_g": 8,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 970,
+    "sodium_mg": 3280,
+    "carb_g": 35,
+    "fiber_g": 1,
+    "sugar_g": 24,
+    "protein_g": 79
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Ultimate Feast®, Family Feast",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 4310,
+    "cal_from_fat": 2900,
+    "fat_g": 324,
+    "sat_fat_g": 136,
+    "trans_fat_g": 3,
+    "chol_mg": 1800,
+    "sodium_mg": 16480,
+    "carb_g": 147,
+    "fiber_g": 12,
+    "sugar_g": 52,
+    "protein_g": 203
+   }
+  },
+  {
+   "section": "Party Platters",
+   "name": "Walt's Favorite Shrimp Platter",
+   "kind": "item",
+   "serving": "1 order",
+   "nutrients": {
+    "cal": 1220,
+    "cal_from_fat": 450,
+    "fat_g": 50,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 310,
+    "sodium_mg": 7380,
+    "carb_g": 148,
+    "fiber_g": 8,
+    "sugar_g": 49,
+    "protein_g": 47
+   }
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Blue Cheese Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 210,
+    "cal_from_fat": 200,
+    "fat_g": 23,
+    "sat_fat_g": 5,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 360,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 2
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Butter - 100% Pure Melted Butter",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 300,
+    "fat_g": 33,
+    "sat_fat_g": 21,
+    "trans_fat_g": 0,
+    "chol_mg": 90,
+    "sodium_mg": 290,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Butter - 100% Pure Melted Butter, 8 oz.",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1620,
+    "cal_from_fat": 1600,
+    "fat_g": 178,
+    "sat_fat_g": 113,
+    "trans_fat_g": 0,
+    "chol_mg": 490,
+    "sodium_mg": 1540,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Butter - Whipped",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 100,
+    "cal_from_fat": 100,
+    "fat_g": 12,
+    "sat_fat_g": 6,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 60,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Caesar Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 300,
+    "cal_from_fat": 0,
+    "fat_g": 32,
+    "sat_fat_g": 6,
+    "trans_fat_g": 1,
+    "chol_mg": 30,
+    "sodium_mg": 590,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 2
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Cocktail Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 50,
+    "cal_from_fat": "<10",
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 580,
+    "carb_g": 11,
+    "fiber_g": 0,
+    "sugar_g": 10,
+    "protein_g": 1
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Cocktail Sauce, 8 oz.",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 220,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 2680,
+    "carb_g": 50,
+    "fiber_g": 1,
+    "sugar_g": 47,
+    "protein_g": 3
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Honey Mustard Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 200,
+    "cal_from_fat": 170,
+    "fat_g": 19,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 370,
+    "carb_g": 7,
+    "fiber_g": 0,
+    "sugar_g": 7,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Honey Mustard Dressing, 8 oz.",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 940,
+    "cal_from_fat": 810,
+    "fat_g": 90,
+    "sat_fat_g": 14,
+    "trans_fat_g": 1,
+    "chol_mg": 50,
+    "sodium_mg": 1710,
+    "carb_g": 34,
+    "fiber_g": 0,
+    "sugar_g": 32,
+    "protein_g": 2
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Ketchup",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 60,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 480,
+    "carb_g": 15,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Marinara Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 10,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 260,
+    "carb_g": 4,
+    "fiber_g": 1,
+    "sugar_g": 2,
+    "protein_g": 1
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Marinara Sauce, 8 oz.",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 130,
+    "cal_from_fat": 30,
+    "fat_g": 4,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 1320,
+    "carb_g": 23,
+    "fiber_g": 4,
+    "sugar_g": 13,
+    "protein_g": 3
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Pico de Gallo",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 10,
+    "cal_from_fat": 0,
+    "fat_g": 0,
+    "sat_fat_g": 0,
+    "trans_fat_g": 0,
+    "chol_mg": 0,
+    "sodium_mg": 170,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Piña Colada Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 90,
+    "cal_from_fat": 40,
+    "fat_g": 4,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 30,
+    "carb_g": 12,
+    "fiber_g": 0,
+    "sugar_g": 11,
+    "protein_g": 1
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Pina Colada Sauce, 8 oz.",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 410,
+    "cal_from_fat": 170,
+    "fat_g": 18,
+    "sat_fat_g": 14,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 140,
+    "carb_g": 57,
+    "fiber_g": 2,
+    "sugar_g": 51,
+    "protein_g": 4
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Ranch Dressing",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 150,
+    "cal_from_fat": 140,
+    "fat_g": 16,
+    "sat_fat_g": 3,
+    "trans_fat_g": 0,
+    "chol_mg": 20,
+    "sodium_mg": 320,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 1,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Sour Cream",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 30,
+    "cal_from_fat": 20,
+    "fat_g": 2,
+    "sat_fat_g": 2,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 10,
+    "carb_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Tartar Sauce",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 230,
+    "cal_from_fat": 210,
+    "fat_g": 23,
+    "sat_fat_g": 4,
+    "trans_fat_g": 0,
+    "chol_mg": 10,
+    "sodium_mg": 250,
+    "carb_g": 2,
+    "fiber_g": 0,
+    "sugar_g": 2,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  },
+  {
+   "section": "Dressings & Condiments",
+   "name": "Tartar Sauce, 8 oz",
+   "kind": "component",
+   "serving": "1 serving",
+   "nutrients": {
+    "cal": 1210,
+    "cal_from_fat": 1090,
+    "fat_g": 122,
+    "sat_fat_g": 20,
+    "trans_fat_g": 0,
+    "chol_mg": 40,
+    "sodium_mg": 1300,
+    "carb_g": 8,
+    "fiber_g": 0,
+    "sugar_g": 8,
+    "protein_g": 0
+   },
+   "used_in": "dressing or condiment"
+  }
+ ],
+ "counts": {
+  "items": 201,
+  "components": 90
+ }
+}

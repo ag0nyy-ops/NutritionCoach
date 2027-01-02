@@ -1,0 +1,16 @@
+{
+ "chain": "MOD Pizza",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://modpizza.com/nutrition/", "what": "MOD Pizza 'Nutrition Information' HTML table ('Updated August, 2026'), linked as 'Nutrition' / 'Nutrition Facts' from https://modpizza.com/ and https://modpizza.com/menu/.", "used_for": "every row"}
+ ],
+ "extraction_note": "Calories only: MOD publishes no fat, carbohydrate, protein, sodium or other nutrients (the page says additional nutrition information is available on request), so every other nutrient column is blank. Rows were copied from the page's 11 tables. Allergens marked 'contains' on the page are kept in each row's note; an open circle (processed on equipment shared with tree nuts or peanuts) is noted as 'may contain'. Beverages print 16 fl oz / 24 fl oz calories in one cell and are split into two rows. Crust names were split into crust and size. Signature pizza rows do not state their size or crust on the page. 'Limited locations' and 'limited edition' are kept as notes. Values are as printed.",
+ "ordering_model": {
+  "type": "build_your_own",
+  "component_sections": ["Crust", "Sauce", "Cheese", "Meat", "Veggies & Good Stuff", "Salad Dressing"],
+  "note": "A build-your-own pizza = one crust row (whole crust) + sauce rows per 1 tbsp + cheese, meat and veggie rows per 1/4 cup each; the page does not say how much of each goes on a standard pizza. Signature pizzas and salads (dressing included) are whole items. Sea salt caramel sauce, cinnamon, vanilla icing and sugar are dessert toppings."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

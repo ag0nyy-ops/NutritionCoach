@@ -1,0 +1,25 @@
+{
+ "chain": "Auntie Anne's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://assets.ctfassets.net/zqt8tllj2cy0/10Ezjc1ozMDByK7cBBikSn/4ca91079eaac12bb63fcec420cd0ca46/AA_2103518_NutritionAllergenGuide_W2andW3_2026_HIGHRES-1.pdf",
+   "what": "Auntie Anne's Nutritional and Allergen Guide (W2 and W3 2026), linked from auntieannes.com. Serving size, calories, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, total sugars, added sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF text layer and checked for a full set of columns. Names that wrap are joined, and the cup or bucket a nugget or dog serving comes in is added to the name. Values are as printed. Serving weights are not published.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "dips"
+  ],
+  "note": "Add dips as their own rows."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

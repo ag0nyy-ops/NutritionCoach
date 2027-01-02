@@ -1,0 +1,16 @@
+{
+ "chain": "Wienerschnitzel",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {"url": "https://www.wienerschnitzel.com/wp-content/uploads/2026/08/Nutrition-Allergen-Guide-08_01_26.pdf", "what": "Wienerschnitzel 'Nutrition Information, Including Tastee-Freez' guide (2 pages, 'Updated August 1, 2026'), linked as 'Download PDF' from https://www.wienerschnitzel.com/nutrition-and-allergy-info/ (also reached via https://www.wienerschnitzel.com/nutrition).", "used_for": "every row"}
+ ],
+ "extraction_note": "Rows were read from the PDF's text layer; allergen columns were left out. Section headings' '(not available at all locations)' and item-level availability notes are kept as notes, as are 'without ice', 'without ranch dressing' and 'without dipping sauce'. Shake, cone, sundae, float and freezee names were reordered ('Shake, Small Chocolate' -> 'Chocolate Shake', small). Two spelling slips were evened out ('Country Breakfast, with' and '30 oz Coca Cola Zero'). The Substitute Pretzel Bun and Premium Beef Hot Dog rows print '+' differences to add to the base hot dog and are kept as printed. The guide has no calories-from-fat column and leaves out seasonal, regional and limited-time items.",
+ "ordering_model": {
+  "type": "entree_with_sides",
+  "component_sections": [],
+  "note": "Hot dogs, burgers and fan favs are listed alone: add Fries or a drink as separate rows. Poppers and tenders are listed without dipping sauce; add a dipping sauce row. Pretzel bun and premium beef dog substitutions are '+' deltas to add to the listed hot dog."
+ },
+ "modifier_vocabulary": {"confirmed": [], "note": "No official receipt code glossary found."},
+ "default_kind": "item"
+}

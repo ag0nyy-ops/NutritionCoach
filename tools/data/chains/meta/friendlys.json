@@ -1,0 +1,27 @@
+{
+ "chain": "Friendly's",
+ "country": "US",
+ "retrieved": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://friendlysrestaurants.com/wp-content/uploads/2026/09/Friendlys-Nutrition-Facts-9.16.26.pdf",
+   "what": "Friendly's Nutrition Information PDF (9.16.26), linked from friendlysrestaurants.com/nutrition-information. Calories, fat calories, total fat, saturated fat, trans fat, cholesterol, sodium, carbohydrates, fiber, sugars and protein.",
+   "used_for": "every row"
+  }
+ ],
+ "extraction_note": "Every row was read from the PDF text layer and checked for a full set of columns. Values are as printed, likely typos included. Serving weights are not published. 'Choice' rows are options within a dish. The same ice cream flavor is listed per cone or dish type and carries that section name.",
+ "ordering_model": {
+  "type": "fixed_menu_with_sides",
+  "component_sections": [
+   "sides",
+   "breakfast side items",
+   "choice rows"
+  ],
+  "note": "Dishes are listed whole; option rows are marked as components."
+ },
+ "modifier_vocabulary": {
+  "confirmed": [],
+  "note": "No official receipt code glossary found."
+ },
+ "default_kind": "item"
+}

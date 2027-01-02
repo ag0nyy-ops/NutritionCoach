@@ -30,6 +30,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Ingredient data
+        run: python3 -m unittest discover -s tools/data -p "test_*.py"
       - name: NutritionCore tests
         run: swift test --package-path Packages/NutritionCore
       - name: NutritionKit tests

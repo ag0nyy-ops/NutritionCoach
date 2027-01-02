@@ -19,8 +19,9 @@ MATTERS_FOR = {
     "allergy_milk", "allergy_egg", "allergy_peanut", "allergy_tree_nut", "allergy_soy",
     "allergy_wheat", "allergy_fish", "allergy_shellfish", "allergy_sesame",
 }
-REQUIRED = {"id", "name", "category", "flag", "evidence", "why", "aliases", "mattersFor", "sources"}
-OPTIONAL = {"eNumber", "status"}
+CONCERN = {"strong", "mixed", "weak", "none"}
+REQUIRED = {"id", "name", "category", "flag", "evidence", "concern", "why", "aliases", "mattersFor", "sources"}
+OPTIONAL = {"eNumber", "status", "byAmount"}
 # Words that read as scare copy rather than explanation.
 BANNED = re.compile(r"\b(toxic|toxin|toxins|poison|poisonous|deadly|chemicals?|cancerous|nasty)\b", re.I)
 E_NUMBER = re.compile(r"^E\d{3,4}[a-z]?$")
@@ -51,6 +52,15 @@ class IngredientDataTests(unittest.TestCase):
         self.assertEqual(self.doc["version"], 1)
         for key in ("updated", "notes", "sources", "categories", "ingredients"):
             self.assertIn(key, self.doc)
+
+    def test_concern(self):
+        by_id = {i["id"]: i for i in self.items}
+        self.assertTrue(all(i["concern"] in CONCERN for i in self.items))
+        self.assertEqual(by_id["pho"]["concern"], "strong")
+        self.assertEqual(by_id["citric-acid"]["concern"], "none")       # never flagged for sounding technical
+        for i in self.items:
+            if i["category"] == "fortificant": self.assertEqual(i["concern"], "none", i["id"])
+        self.assertTrue(by_id["salt"]["byAmount"] and by_id["sugar"]["byAmount"])
 
     def test_enough_entries(self):
         self.assertGreaterEqual(len(self.items), MIN_ENTRIES)

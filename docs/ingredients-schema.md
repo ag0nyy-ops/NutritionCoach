@@ -40,6 +40,8 @@ US allergens plus other gluten grains.
 | `category` | yes | One of the `categories[].id` values. |
 | `flag` | yes | How much attention it deserves for a typical person (see below). |
 | `evidence` | yes | How solid the evidence is behind what `why` says (see below). |
+| `concern` | yes | How strong the evidence is that it's a health worry at normal amounts: `strong`, `mixed`, `weak` or `none`. Separate from `evidence`, which also covers being sure something is fine. The food score uses this. |
+| `byAmount` | no | `true` for salt and added sugars: they cost score points by how much there is, never a hard cap. |
 | `why` | yes | One or two plain sentences: what it is and why it's flagged, or that it's generally fine. |
 | `aliases` | yes | Lowercase, already-normalized strings to match on a label, including E-numbers (`e129`). |
 | `eNumber` | no | The EU code, e.g. `E129`. Its lowercase form is always one of the aliases. |

@@ -113,6 +113,18 @@ final class FoodScoreTests: XCTestCase {
         XCTAssertGreaterThan(IngredientBase.bundled.ingredients.count, 200)
     }
 
+    func test_ingredientSummary() {
+        let s = IngredientSummary(label: "whole grain oats, sugar, canola oil, corn syrup, thiamine mononitrate, dextrose, zorbium, red 40")
+        XCTAssertEqual(s.total, 6)                                   // the three sugars count as one
+        XCTAssertEqual(s.worth.count, 3)
+        XCTAssertEqual(s.worth.first?.title, "Added sugar under 3 names")
+        XCTAssertTrue(s.worth.contains { $0.title.contains("Red 40") })
+        XCTAssertTrue(s.others.contains { $0.title.contains("vitamin B1") })
+        XCTAssertEqual(s.unknown, ["zorbium"])
+        XCTAssertEqual(IngredientSummary(label: "peanuts", tags: ["allergy_peanut"]).worth.first?.tone, .bad)
+        XCTAssertEqual(IngredientSummary(label: "apples").headline, "1 ingredient, 1 worth knowing")
+    }
+
     func test_labelCutoffs() {
         XCTAssertEqual([95, 90, 89, 80, 79, 60, 59, 40, 39, 20, 19, 10, 9].map { ScoreLabel($0) },
                        [.amazing, .amazing, .great, .great, .good, .good, .okay, .okay, .couldBeBetter, .couldBeBetter, .wouldntRecommend, .wouldntRecommend, .avoid])

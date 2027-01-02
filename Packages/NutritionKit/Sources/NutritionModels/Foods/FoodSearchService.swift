@@ -166,17 +166,17 @@ public actor FoodSearchService {
         var c = URLComponents(string: "https://world.openfoodfacts.org/cgi/search.pl")
         c?.queryItems = [.init(name: "search_terms", value: q), .init(name: "search_simple", value: "1"), .init(name: "action", value: "process"),
                          .init(name: "json", value: "1"), .init(name: "page_size", value: "20"),
-                         .init(name: "fields", value: "code,product_name,brands,nutriments,serving_quantity,serving_size")]
+                         .init(name: "fields", value: "code,product_name,brands,nutriments,serving_quantity,serving_size,ingredients_text,ingredients_text_en,additives_tags,nova_group")]
         return c?.url
     }
     static func offSearchFallbackURL(_ q: String) -> URL? {
         var c = URLComponents(string: "https://search.openfoodfacts.org/search")
-        c?.queryItems = [.init(name: "q", value: q), .init(name: "page_size", value: "20"), .init(name: "fields", value: "code,product_name,brands,nutriments")]
+        c?.queryItems = [.init(name: "q", value: q), .init(name: "page_size", value: "20"), .init(name: "fields", value: "code,product_name,brands,nutriments,ingredients_text,ingredients_text_en,additives_tags,nova_group")]
         return c?.url
     }
     static func offProductURL(_ code: String) -> URL? {
         guard !code.isEmpty, code.allSatisfy(\.isNumber) else { return nil }
-        return URL(string: "https://world.openfoodfacts.org/api/v2/product/\(code).json?fields=code,product_name,brands,nutriments,serving_quantity,serving_size")
+        return URL(string: "https://world.openfoodfacts.org/api/v2/product/\(code).json?fields=code,product_name,brands,nutriments,serving_quantity,serving_size,ingredients_text,ingredients_text_en,additives_tags,nova_group")
     }
     /// The key travels in a header, never in the URL: URLs end up in the on-disk URL cache, logs and error messages.
     static func usdaHeaders(_ key: String) -> [String: String] { ["X-Api-Key": key.isEmpty ? "DEMO_KEY" : key] }

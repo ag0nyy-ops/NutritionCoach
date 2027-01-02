@@ -406,13 +406,6 @@ public final class LocalFoodIndex: @unchecked Sendable {
 
     // MARK: label
 
-    /// What the grocery database knows about a product's label: the ingredient list, and Open Food Facts' additive codes and NOVA group.
-    public struct LabelDetail: Sendable, Equatable {
-        public var ingredients: String?
-        public var additives: [String] = []
-        public var nova: Int?
-    }
-
     /// nil for a food with no label (a generic food, a restaurant item) or an older database without it.
     public func labelDetail(key: String) -> LabelDetail? {
         let sql = "SELECT detail.ingredients, detail.additives, detail.nova FROM detail JOIN food USING(id) WHERE key = ?"
@@ -424,6 +417,23 @@ public final class LocalFoodIndex: @unchecked Sendable {
             own = query("SELECT detail.ingredients FROM detail JOIN food USING(id) WHERE key = ?", [key]) { LabelDetail(ingredients: self.inflated($0, 0)) }.first
         }
         return own ?? base?.labelDetail(key: key)
+    }
+
+    /// The label for a food the app is showing: what came with it, else the database row with its id or barcode.
+    public func labelDetail(for food: FoodCandidate) -> LabelDetail? {
+        if let l = food.label { return l }
+        func find(_ c: FoodCandidate?) -> LabelDetail? {
+            guard let c else { return nil }
+            if let l = c.label { return l }
+            guard let id = c.externalID, !id.isEmpty else { return nil }
+            for key in ["\(c.source.rawValue):\(id)", "usda:\(id)", "off:\(id)", "off:\(id.hasPrefix("off") ? String(id.dropFirst(3)) : id)"] {
+                if let l = labelDetail(key: key) ?? self.food(key: key)?.label { return l }
+            }
+            return nil
+        }
+        if let l = find(food) { return l }
+        guard let code = food.barcode, !code.isEmpty else { return nil }
+        return find(self.food(barcode: code))
     }
 
     private func inflated(_ s: OpaquePointer, _ i: Int32) -> String? {

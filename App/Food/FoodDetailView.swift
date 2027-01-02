@@ -129,6 +129,8 @@ struct FoodDetailView: View {
                     .frame(maxWidth: .infinity)
                     .accessibilityElement(children: .combine)
                 }
+                if !isEdit { Section { FitsTodayLine(kcal: n.kcal, day: target.day) } }
+                ScoreSections(food: food)
                 amountSection
                 if food.source == .restaurant {                                   // a chain's published menu numbers (MenuStat), which are a snapshot of one year
                     Section {

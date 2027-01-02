@@ -41,8 +41,14 @@ public enum FoodAPI {
         let serving = ServingResolver.resolve(.openFoodFacts(servingSize: p["serving_size"] as? String, servingQuantity: num(p["serving_quantity"])))
         let brand = ((p["brands"] as? [String])?.first ?? (p["brands"] as? String)?.split(separator: ",").first.map(String.init) ?? "").trimmingCharacters(in: .whitespaces)
         let code = p["code"] as? String
-        return FoodCandidate(name: name, brand: brand, barcode: code, externalID: code, source: .off, state: Cooking.guessState(from: name),
-                             per100g: per100, servingGrams: serving.serving.grams, servingLabel: serving.serving.label, micros: micros)
+        var c = FoodCandidate(name: name, brand: brand, barcode: code, externalID: code, source: .off, state: Cooking.guessState(from: name),
+                              per100g: per100, servingGrams: serving.serving.grams, servingLabel: serving.serving.label, micros: micros)
+        let text = ((p["ingredients_text_en"] as? String).flatMap { $0.isEmpty ? nil : $0 } ?? p["ingredients_text"] as? String)?.trimmingCharacters(in: .whitespacesAndNewlines)
+        let additives = (p["additives_tags"] as? [String] ?? []).compactMap { $0.split(separator: ":").last.map { $0.lowercased() } }
+        let nova = num(p["nova_group"]).map(Int.init).flatMap { (1...4).contains($0) ? $0 : nil }
+        let label = LabelDetail(ingredients: (text ?? "").isEmpty ? nil : text, additives: additives, nova: nova)
+        if !label.isEmpty { c.label = label }
+        return c
     }
 
     private static func derivedKcal(_ p: Double?, _ c: Double?, _ f: Double?) -> Double? {
@@ -91,6 +97,7 @@ public enum FoodAPI {
                              externalID: id, source: .usda, state: Cooking.guessState(from: desc), per100g: per100,
                              servingGrams: resolved.serving.grams, servingLabel: resolved.serving.label, micros: micros)
         c.servings = resolved.alternates
+        if let text = (f["ingredients"] as? String)?.trimmingCharacters(in: .whitespacesAndNewlines), !text.isEmpty { c.label = LabelDetail(ingredients: text) }
         return c
     }
 

@@ -50,6 +50,7 @@ struct SettingsView: View {
                     NavigationLink { Form { energyProfileSection }.keyboardDone().navigationTitle("Energy Profile").navigationBarTitleDisplayMode(.inline) } label: { settingsLabel("Energy Profile", "person.text.rectangle", .blue) }
                     NavigationLink { Form { targetsSection }.keyboardDone().navigationTitle("Daily Targets").navigationBarTitleDisplayMode(.inline).onAppear(perform: loadTargets) } label: { settingsLabel("Daily Targets", "chart.pie", .pink) }
                     NavigationLink { NutrientTargetsEditor() } label: { settingsLabel("Nutrient Targets", "chart.bar.fill", .teal) }
+                    NavigationLink { ScoreSettingsView() } label: { settingsLabel("Food Score", "checkmark.seal", .green) }
                 }
                 Section("Units") {
                     Picker(selection: prefs.$unit) {

@@ -66,6 +66,8 @@ public enum SharedStore {
 
 /// Keys for `@AppStorage(_, store: SharedStore.defaults)`.
 public enum SettingsKey {
+    public static let scoreTags = "scoreTags"            // comma separated: allergies and conditions for the food score
+    public static let scoreAvoid = "scoreAvoid"          // comma separated words to always avoid
     public static let weightUnit = "weightUnit"          // WeightUnit raw value
     public static let trendAlpha = "trendAlpha"          // Double, EWMA smoothing factor
     public static let healthEnabled = "healthEnabled"    // Bool, Health connected

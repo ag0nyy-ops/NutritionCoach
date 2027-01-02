@@ -22,6 +22,8 @@ public struct FoodCandidate: Sendable, Equatable, Identifiable, Codable {
     /// Which database it came from (set by the index and the network parsers; nil for library foods).
     public var kind: FoodKind?
     public var category = ""
+    /// The product's ingredient label, when the source sent one (network results; the cache keeps it).
+    public var label: LabelDetail?
     // usage, for ranking
     public var isFavorite = false
     public var useCount = 0

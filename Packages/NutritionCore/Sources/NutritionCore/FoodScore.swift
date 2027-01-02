@@ -78,7 +78,6 @@ public enum FoodScorer {
         var majorIDs: Set<String> = []
         var classes: Set<PlainFoodClass> = []
         var unknown: [String] = []
-        var made = false                             // ground, pressed or cultured: good food, but not "barely processed"
         var sugarRank: Int? = nil, sugarOnlyMinor = false, juice = false, plainWater = false
         var foodCount = 0
     }
@@ -90,9 +89,6 @@ public enum FoodScorer {
         }
         let label = IngredientLabel(input.generic ? "" : listText ?? "")
         var read = input.generic ? readGeneric(input, base) : readList(label, base)
-        // yogurt, cheese, nut butter, flour and pasta can be great, not amazing
-        if ["yogurt", "kefir", "cheese", "pasta"].contains(where: { input.name.lowercased().contains($0) })
-            || base.matches(input.name).plain.contains(.milled) { read.made = true }
         for code in input.additives {                // database additive codes the text didn't name
             for id in base.matches(code).ids where !read.ids.contains(id) { read.ids.append(id); read.majorIDs.insert(id) }
         }
@@ -150,17 +146,12 @@ public enum FoodScorer {
         let saltPenalty = saltCounts ? min(25, max(0, salty - 100) * 0.12) : 0
 
         var raw = 0.6 * ingredientScore + 0.4 * nutrition - saltPenalty
-        // a treat made of real food and sugar, and nothing else (ice cream of cream, milk, sugar, eggs, vanilla)
-        let realTreat = read.sugarRank != nil && wholeShare >= 0.75 && read.slots.allSatisfy { $0.whole || $0.quality == 10 }
-            && concerns.isEmpty && !ultra && sugarShare <= 0.3
-        if realTreat { raw += 8 }
 
         // reasons, biggest first
         if water { reasons.append(.init(text: "Just water", points: 0)) }
         else if foodQuality >= 85 { reasons.append(.init(text: "Mostly whole food", points: Int((foodQuality - 60) * 0.6))) }
         else if totalWeight > 0, foodQuality < 55 { reasons.append(.init(text: "Mostly refined ingredients, sugar or oil", points: -Int((60 - foodQuality) * 0.6))) }
         for e in concerns.prefix(3) { reasons.append(.init(text: e.name, points: -Int((e.concern == .strong ? 15.0 : e.concern == .mixed ? 8 : 3) * 0.6))) }
-        if realTreat { reasons.append(.init(text: "Made from real food", points: 8)) }
         if ultra { reasons.append(.init(text: "Ultra-processed", points: -6)) }
         if fiber >= 1.5 { reasons.append(.init(text: "Good fiber", points: Int(min(30, fiber * 12) * 0.4))) }
         if protein >= 5 { reasons.append(.init(text: "Good protein", points: Int(min(30, protein * 3.5) * 0.4))) }
@@ -178,18 +169,17 @@ public enum FoodScorer {
         if curedMeat { limit(20, 39, "Nitrite-cured meat can only score so high") }
         if !meatOrDairy && (input.micros["transFat"] ?? 0) >= 0.5 { limit(20, 39, "Has trans fat") }
         if !juice && sugarShare >= 0.5 && fiber < 1.5 && protein < 3 { limit(10, 19, "Half or more of it is added sugar") }
-        if juice { if raw > 39 { raw = 39; reasons.append(.init(text: "Juice is capped: it's the sugar without the fruit", points: 0)) } }
         let snackText = name + " " + category
-        let fried = ["chips", "crisps", "puffs", "fries", "fried", "doughnut", "donut"].contains { snackText.contains($0) }
-            && !["baked", "chocolate chips", "oven", "air-popped"].contains { snackText.contains($0) } && n.fat >= 10
-        if fried { limit(10, 29, "Deep-fried snack") }
+        let fried = ["chips", "crisps", "puffs", "fries", "fried", "doughnut", "donut", "breaded", "tempura"].contains { snackText.contains($0) }
+            && !["baked", "chocolate chips", "oven", "air-popped", "air-fried", "grilled"].contains { snackText.contains($0) } && n.fat >= 10
+        if fried { limit(10, 29, "Deep-fried") }
         for e in found where !["sugar_added", "sodium_source"].contains(e.category) {
             if e.concern == .strong && !curing.contains(e.id) { limit(20, 39, "\(e.name): strong evidence of harm") }
             // mixed evidence: a smaller cap when it's only in the "2% or less" tail (my reading of "by likely amount")
             if e.concern == .mixed { read.majorIDs.contains(e.id) ? limit(40, 59, "\(e.name): the evidence is mixed") : limit(50, 69, "\(e.name): the evidence is mixed") }
         }
         // amazing is whole or minimally processed only
-        let minimal = !read.made && (input.nova == 1 || wholeShare >= 0.99 && added < 1 && !saltListed && found.allSatisfy { $0.concern == .none } && !ultra)
+        let minimal = (input.nova == 1 || wholeShare >= 0.99 && added < 1 && !saltListed && found.allSatisfy { $0.concern == .none } && !ultra)
             || water && found.isEmpty
         if !minimal { limit(70, 89, "Amazing is for whole and barely processed foods") }
         // great is also open to packaged food: mostly whole, little added sugar, reasonable salt
@@ -231,7 +221,7 @@ public enum FoodScorer {
             if sugar != nil && !(m.plain.contains(.juice) && sugar?.id != "fruit-juice-concentrate") { return (10, false) }
             if m.plain.contains(.juice) { read.juice = true; return (80, false) }
             if m.plain.contains(.refined) { return (45, false) }
-            if m.plain.contains(.milled) { read.made = true; return (100, true) }
+            if m.plain.contains(.milled) { return (100, true) }
             if m.plain.contains(.whole) || m.plain.contains(.meat) || m.plain.contains(.dairy) {
                 if entries.contains(where: { $0.category == "fat_oil" }) { return oil(entries) }     // "peanut oil" is an oil
                 return (100, true)
@@ -320,7 +310,7 @@ public enum FoodScorer {
             slot = Slot(quality: 45, whole: false, weight: 1)
         } else if entries.contains(where: { $0.category == "fat_oil" }) {
             slot = Slot(quality: entries.contains { ["olive-oil", "avocado-oil"].contains($0.id) } ? 75 : 50, whole: false, weight: 1)
-        } else if m.plain.contains(.milled) { read.made = true; slot = Slot(quality: 100, whole: true, weight: 1) }
+        } else if m.plain.contains(.milled) { slot = Slot(quality: 100, whole: true, weight: 1) }
         else if !m.plain.filter({ $0 != .ignored }).isEmpty || entries.contains(where: { $0.category == "allergen" }) { slot = Slot(quality: 100, whole: true, weight: 1) }
         else { read.unknown = [input.name]; slot = Slot(quality: 50, whole: false, weight: 1) }
         read.slots = [slot]

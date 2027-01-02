@@ -18,8 +18,8 @@
 {"name": "Whole milk", "n": [61, 3.2, 4.8, 3.3, 0, 4.8, 43, 1.9], "generic": false, "ingredients": "whole milk, vitamin d3", "lo": 60, "hi": 89},
 {"name": "2% milk", "n": [50, 3.3, 4.9, 2, 0, 4.9, 47, 1.3], "generic": false, "ingredients": "reduced fat milk, vitamin a palmitate, vitamin d3", "lo": 70, "hi": 89},
 {"name": "Cheddar cheese", "n": [403, 25, 1.3, 33, 0, 0.5, 621, 19], "generic": false, "ingredients": "pasteurized milk, cheese cultures, salt, enzymes", "lo": 55, "hi": 79},
-{"name": "Natural peanut butter", "n": [588, 25, 20, 50, 8, 6, 0, 9], "generic": false, "ingredients": "peanuts", "lo": 80, "hi": 89},
-{"name": "100% whole wheat pasta", "n": [348, 14, 73, 2.5, 9, 3, 8, 0.5], "generic": false, "ingredients": "whole wheat durum flour", "lo": 80, "hi": 89},
+{"name": "Natural peanut butter", "n": [588, 25, 20, 50, 8, 6, 0, 9], "generic": false, "ingredients": "peanuts", "lo": 80, "hi": 100},
+{"name": "100% whole wheat pasta", "n": [348, 14, 73, 2.5, 9, 3, 8, 0.5], "generic": false, "ingredients": "whole wheat durum flour", "lo": 80, "hi": 100},
 {"name": "Canned black beans", "n": [91, 6, 16, 0.4, 6.9, 0.3, 240, 0.1], "generic": false, "ingredients": "black beans, water, salt", "lo": 70, "hi": 85},
 {"name": "Canned black beans, drained and rinsed", "n": [91, 6, 16, 0.4, 6.9, 0.3, 140, 0.1], "generic": false, "ingredients": "black beans, water, salt", "lo": 80, "hi": 89},
 {"name": "100% whole wheat bread", "n": [247, 12, 43, 3.5, 6, 5, 450, 0.7], "generic": false, "ingredients": "whole wheat flour, water, sugar, wheat gluten, yeast, soybean oil, salt, calcium propionate", "lo": 55, "hi": 85},
@@ -34,7 +34,7 @@
 {"name": "Oil, olive, extra virgin", "n": [884, 0, 0, 100, 0, 0, 2, 14], "generic": true},
 {"name": "Honey", "n": [304, 0.3, 82, 0, 0.2, 82, 4, 0], "generic": true},
 {"name": "Table salt", "n": [0, 0, 0, 0, 0, 0, 38758, 0], "generic": false, "ingredients": "salt, calcium silicate, dextrose, potassium iodide"},
-{"name": "Orange juice", "n": [45, 0.7, 10.4, 0.2, 0.2, 8.4, 1, 0], "generic": false, "ingredients": "100% orange juice", "lo": 33, "hi": 39},
+{"name": "Orange juice", "n": [45, 0.7, 10.4, 0.2, 0.2, 8.4, 1, 0], "generic": false, "ingredients": "100% orange juice", "lo": 40, "hi": 59},
 {"name": "Coca-Cola", "n": [42, 0, 10.6, 0, 0, 10.6, 4, 0], "generic": false, "ingredients": "carbonated water, high fructose corn syrup, caramel color, phosphoric acid, natural flavors, caffeine", "lo": 10, "hi": 19},
 {"name": "Diet Coke", "n": [0, 0, 0, 0, 0, 0, 12, 0], "generic": false, "ingredients": "carbonated water, caramel color, aspartame, phosphoric acid, potassium benzoate, natural flavors, citric acid, caffeine", "lo": 20, "hi": 59},
 {"name": "Gatorade", "n": [25, 0, 6, 0, 0, 5.9, 45, 0], "generic": false, "ingredients": "water, sugar, dextrose, citric acid, salt, sodium citrate, monopotassium phosphate, natural flavor, red 40", "lo": 10, "hi": 19},
@@ -42,7 +42,7 @@
 {"name": "Pork bacon", "n": [417, 13, 1.4, 39, 0, 1, 1600, 13], "generic": false, "ingredients": "pork, water, salt, sugar, sodium erythorbate, sodium nitrite", "lo": 10, "hi": 39},
 {"name": "Beef hot dog", "n": [290, 11, 4, 26, 0, 2, 1000, 10], "generic": false, "ingredients": "beef, water, corn syrup, salt, sodium lactate, sodium phosphates, sodium diacetate, sodium erythorbate, sodium nitrite", "lo": 10, "hi": 39},
 {"name": "Uncured deli turkey", "n": [100, 18, 3, 1.5, 0, 2, 850, 0.5], "generic": false, "ingredients": "turkey breast, water, sea salt, sugar, cultured celery powder, vinegar", "lo": 20, "hi": 39},
-{"name": "Chicken nuggets", "n": [270, 13, 16, 17, 1, 0, 500, 3.5], "generic": false, "ingredients": "chicken, water, wheat flour, vegetable oil (canola), modified corn starch, salt, sodium phosphates, dextrose, spices", "lo": 25, "hi": 65},
+{"name": "Chicken nuggets, breaded and fried", "n": [270, 13, 16, 17, 1, 0, 500, 3.5], "generic": false, "ingredients": "chicken, water, wheat flour, vegetable oil (canola), modified corn starch, salt, sodium phosphates, dextrose, spices", "lo": 10, "hi": 29},
 {"name": "Canned chicken noodle soup", "n": [40, 2, 5, 1, 0.4, 0.5, 350, 0.3], "generic": false, "ingredients": "chicken broth, enriched egg noodles (wheat flour, eggs, niacin), chicken, carrots, salt, modified corn starch, monosodium glutamate, yeast extract, natural flavor", "lo": 20, "hi": 59},
 {"name": "Instant ramen with seasoning", "n": [440, 9, 60, 18, 2.5, 2, 1800, 8], "generic": false, "ingredients": "enriched wheat flour, palm oil, tapioca starch, salt, less than 2% of: potassium carbonate, sodium carbonate, tbhq. seasoning: salt, monosodium glutamate, sugar, soy sauce powder, disodium inosinate, disodium guanylate, natural flavors", "lo": 10, "hi": 39},
 {"name": "Boxed mac and cheese", "n": [370, 11, 68, 5, 2.5, 10, 900, 2.5], "generic": false, "ingredients": "enriched macaroni (wheat flour, niacin, ferrous sulfate), cheese sauce mix (whey, milkfat, milk protein concentrate, salt, sodium tripolyphosphate, sodium phosphate, citric acid, lactic acid, paprika, turmeric, annatto, enzymes, cheese culture)", "lo": 20, "hi": 59},
@@ -50,6 +50,7 @@
 {"name": "Protein bar", "n": [380, 33, 38, 13, 14, 4, 350, 4], "generic": false, "ingredients": "milk protein isolate, whey protein isolate, soluble corn fiber, almonds, erythritol, water, cocoa butter, natural flavors, sea salt, sunflower lecithin, sucralose", "lo": 25, "hi": 65},
 {"name": "Peanut butter with sugar and oil", "n": [588, 22, 24, 50, 6, 10, 420, 10], "generic": false, "ingredients": "roasted peanuts, sugar, contains 2% or less of: molasses, fully hydrogenated vegetable oils (rapeseed, cottonseed and soybean), mono and diglycerides, salt", "lo": 45, "hi": 85},
 {"name": "Cola with partially hydrogenated oil (made up)", "n": [100, 0, 20, 2, 0, 20, 10, 1], "generic": false, "ingredients": "water, sugar, partially hydrogenated soybean oil", "lo": 0, "hi": 9},
-{"name": "Vanilla ice cream", "n": [207, 3.5, 24, 11, 0.7, 21, 80, 7], "generic": false, "ingredients": "cream, skim milk, sugar, egg yolks, vanilla extract", "lo": 60, "hi": 79},
-{"name": "Vanilla ice cream with syrup and gums", "n": [200, 3, 26, 10, 0.5, 21, 80, 6], "generic": false, "ingredients": "milk, cream, sugar, corn syrup, whey, mono and diglycerides, guar gum, carrageenan, artificial flavor, yellow 5", "lo": 20, "hi": 44}
+{"name": "Vanilla ice cream", "n": [207, 3.5, 24, 11, 0.7, 21, 80, 7], "generic": false, "ingredients": "cream, skim milk, sugar, egg yolks, vanilla extract", "lo": 40, "hi": 69},
+{"name": "Vanilla ice cream with syrup and gums", "n": [200, 3, 26, 10, 0.5, 21, 80, 6], "generic": false, "ingredients": "milk, cream, sugar, corn syrup, whey, mono and diglycerides, guar gum, carrageenan, artificial flavor, yellow 5", "lo": 20, "hi": 44},
+{"name": "Chicken nuggets, grilled", "n": [160, 23, 3, 6, 0, 0.5, 450, 1.5], "generic": false, "ingredients": "chicken breast, water, modified corn starch, salt, sodium phosphates, spices"}
 ]
